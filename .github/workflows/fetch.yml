@@ -3,7 +3,14 @@ name: Fetch threat intel + email digest
 on:
   schedule:
     - cron: "13 * * * *"  # hourly at :13 UTC (avoids top-of-hour queue delays)
-  workflow_dispatch:       # manual "Run workflow" button
+  # Also triggered at :43 by an external cron (cron-job.org) as a backup for
+  # GitHub's scheduler, and by the manual "Run workflow" button.
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Run even if the last run was under 45 minutes ago"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -13,7 +20,40 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  # Two triggers per hour (GitHub schedule + external backup): whichever fires
+  # first does the work; the other sees a recent run and skips, so you still
+  # get at most one digest per hour.
+  gate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      run: ${{ steps.check.outputs.run }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          sparse-checkout: state/state.json
+          sparse-checkout-cone-mode: false
+
+      - id: check
+        env:
+          FORCE: ${{ inputs.force }}
+        run: |
+          python3 - <<'EOF' >> "$GITHUB_OUTPUT"
+          import json, os, sys
+          from datetime import datetime, timezone
+          try:
+              last = json.load(open("state/state.json"))["last_run"]
+              age = (datetime.now(timezone.utc) - datetime.fromisoformat(last.replace("Z", "+00:00"))).total_seconds() / 60
+          except Exception:
+              age = float("inf")
+          run = os.environ.get("FORCE") == "true" or age >= 45
+          print(f"Last run {age:.0f} min ago, force={os.environ.get('FORCE') or 'false'} -> {'RUN' if run else 'SKIP'}", file=sys.stderr)
+          print(f"run={'true' if run else 'false'}")
+          EOF
+
   fetch:
+    needs: gate
+    if: needs.gate.outputs.run == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:

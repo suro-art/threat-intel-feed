@@ -25,9 +25,18 @@ Append an entry under `news:` in `sources.yaml`:
 
 Commit and push the change. The next hourly run picks it up.
 
+## Schedule
+
+Two triggers start the job:
+
+- GitHub's own schedule at **:13** past each hour (UTC).
+- An external backup at **:43**. A [cron-job.org](https://cron-job.org) job calls the GitHub API with a fine-grained token that can only run Actions on this repo.
+
+The first job in each window does the work. Any run that starts within 45 minutes of the last one skips itself, so you get at most one digest per hour.
+
 ## Run now
 
-Open **Actions → Fetch threat intel → Run workflow**, or run `gh workflow run fetch.yml`.
+Open **Actions → Fetch threat intel → Run workflow** and tick **force**. From the terminal, run `gh workflow run fetch.yml -f force=true`.
 
 ## Optional: NVD API key
 
