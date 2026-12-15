@@ -1,0 +1,30 @@
+# Threat intel sources. Edit this file to add/remove sources; no code changes needed.
+#
+# news:  any RSS or Atom feed URL.
+# cve:   built-in CVE fetchers. Toggle with `enabled`.
+
+news:
+  - name: The Hacker News
+    url: https://feeds.feedburner.com/TheHackersNews
+  - name: BleepingComputer
+    url: https://www.bleepingcomputer.com/feed/
+  - name: CISA Cybersecurity Advisories
+    url: https://www.cisa.gov/cybersecurity-advisories/all.xml
+  - name: Krebs on Security
+    url: https://krebsonsecurity.com/feed/
+
+cve:
+  nvd:
+    enabled: true
+    # Only keep CVEs at or above this CVSS base score (0 = keep everything).
+    # Unscored CVEs are skipped when > 0. CISA KEV entries are never filtered.
+    min_cvss: 7.0
+  cisa_kev:
+    enabled: true
+    url: https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json
+
+settings:
+  # Window used for data/latest.json (the file your AI tool should read).
+  latest_window_hours: 24
+  # How long to remember seen item IDs for de-duplication.
+  dedup_days: 30
