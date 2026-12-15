@@ -31,6 +31,14 @@ jobs:
           NVD_API_KEY: ${{ secrets.NVD_API_KEY }}
         run: python fetch.py
 
+      # Claude assesses new vulnerabilities. Never blocks the email: on any failure
+      # the digest just goes out without AI annotations.
+      - name: AI assessment
+        continue-on-error: true
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python assess.py
+
       # Sends only what's new since the last successful email; skips if nothing new.
       # On failure the outbox is kept (and committed) so the items go out next hour.
       - name: Email digest

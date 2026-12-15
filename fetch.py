@@ -292,6 +292,12 @@ def build_latest(window_h: int) -> None:
                     latest[kind].append(item)
     latest["cve"].sort(key=lambda c: (c.get("type") != "kev", -(c.get("cvss") or 0)))
     latest["counts"] = {k: len(latest[k]) for k in kinds}
+    # AI analyst briefings (written by assess.py) in the same window, newest first.
+    briefings = []
+    for day in range(2 + window_h // 24):
+        path = DATA / "briefings" / f"{(NOW - timedelta(days=day)).strftime('%Y-%m-%d')}.json"
+        briefings += [b for b in load_json(path, []) if b["generated"] >= iso(cutoff)]
+    latest["briefings"] = sorted(briefings, key=lambda b: b["generated"], reverse=True)
     save_json(DATA / "latest.json", latest)
 
 

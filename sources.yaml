@@ -49,6 +49,16 @@ osv:
   min_severity: HIGH          # for normal advisories: LOW | MODERATE | HIGH | CRITICAL
   max_per_run: 300            # safety cap on OSV API lookups per run
 
+ai:
+  # Claude assesses new vulnerabilities before each email (needs ANTHROPIC_API_KEY secret).
+  enabled: true
+  model: claude-opus-5-5
+  effort: medium          # low | medium | high - higher = deeper analysis, more tokens
+  max_cves: 40            # NVD CVEs assessed per run (highest CVSS first); KEV + OSV always assessed
+  # Describe your environment so priorities fit you, e.g.
+  # "Microsoft 365, Windows 11 endpoints, Palo Alto firewalls, AWS, Python/npm apps, Jenkins"
+  context: ""
+
 settings:
   # News items published longer ago than this are ignored (stops feeds that
   # expose their whole archive, e.g. MSRC/Wiz, from flooding the digest).
