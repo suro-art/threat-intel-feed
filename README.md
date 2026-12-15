@@ -9,8 +9,10 @@ Hourly threat intel collector running on GitHub Actions. It fetches news from RS
 | `sources.yaml` | **Edit this** to add or remove feeds |
 | `data/latest.json` | Rolling last-24h snapshot. **Point your AI tool here** |
 | `data/news/YYYY-MM-DD.json` | All new news items, grouped by UTC fetch day |
-| `data/cve/YYYY-MM-DD.json` | New or updated CVEs (NVD) and new KEV entries |
+| `data/cve/YYYY-MM-DD.json` | New CVEs (NVD, CVSS ≥ 7) and new KEV entries |
+| `data/osv/YYYY-MM-DD.json` | New OSV.dev malicious-package reports and HIGH/CRITICAL package advisories |
 | `state/state.json` | Last run time, de-dup memory, and last errors |
+| `state/outbox.json` | Items waiting to be emailed |
 
 ## Adding a source
 
@@ -33,7 +35,13 @@ Without a key, NVD allows 5 requests per 30 s, which is enough for an hourly del
 
 ## Email digest
 
-[`digest.py`](digest.py) runs daily at 09:00 IST through `.github/workflows/digest.yml`. It sends an HTML email with three sections: new KEV entries, the top 25 high and critical CVEs, and news grouped by source. If there is no new data, nothing is sent. To send one right away, run `gh workflow run digest.yml` and optionally add `-f hours=72` to cover a longer period.
+[`digest.py`](digest.py) runs **hourly**, right after the fetch, in the same workflow. Each email contains only the items that are new since the last email that was sent:
+
+- `fetch.py` adds newly seen items to `state/outbox.json`. An item's ID is recorded the first time it is seen, so the item is never queued again, even if its source updates it later.
+- `digest.py` emails the outbox and **empties it only after a successful send**. If a send fails, the items go out with the next run.
+- If the outbox is empty, **no email is sent**.
+
+The email has these sections: newly exploited (CISA KEV), high and critical CVEs, malicious packages and package advisories from OSV, then news and research grouped by source.
 
 The workflow needs these repo secrets. They are secrets because this repo is public.
 

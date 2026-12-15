@@ -1,4 +1,4 @@
-name: Fetch threat intel
+name: Fetch threat intel + email digest
 
 on:
   schedule:
@@ -15,7 +15,7 @@ concurrency:
 jobs:
   fetch:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
 
@@ -30,6 +30,19 @@ jobs:
         env:
           NVD_API_KEY: ${{ secrets.NVD_API_KEY }}
         run: python fetch.py
+
+      # Sends only what's new since the last successful email; skips if nothing new.
+      # On failure the outbox is kept (and committed) so the items go out next hour.
+      - name: Email digest
+        continue-on-error: true
+        env:
+          SMTP_HOST: ${{ secrets.SMTP_HOST }}
+          SMTP_PORT: ${{ secrets.SMTP_PORT }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASS: ${{ secrets.SMTP_PASS }}
+          DIGEST_TO: ${{ secrets.DIGEST_TO }}
+          DIGEST_FROM: ${{ secrets.DIGEST_FROM }}
+        run: python digest.py
 
       - name: Commit new data
         run: |

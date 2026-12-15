@@ -1,11 +1,14 @@
 """Hourly threat intel fetcher.
 
-Reads sources.yaml, pulls news (RSS/Atom) and CVE data (NVD API 2.0, CISA KEV),
-de-duplicates, and writes:
-  data/news/YYYY-MM-DD.json   - all new news items, by fetch day (UTC)
-  data/cve/YYYY-MM-DD.json    - all new/updated CVEs, by fetch day (UTC)
-  data/latest.json            - rolling window (default 24h) for the AI tool
-  state/state.json            - last run time + seen IDs (for dedup)
+Reads sources.yaml, pulls news (RSS/Atom), CVEs (NVD API 2.0, CISA KEV) and
+package advisories (OSV.dev), de-duplicates by ID, and writes:
+  data/{news,cve,osv}/YYYY-MM-DD.json  - everything new, by fetch day (UTC)
+  data/latest.json                     - rolling window for the AI tool
+  state/state.json                     - last run time + seen IDs
+  state/outbox.json                    - items not yet emailed (digest.py drains it)
+
+Every item is new exactly once: once its ID is seen it is never re-emitted,
+even if the source later updates it.
 """
 
 from __future__ import annotations
@@ -13,6 +16,7 @@ from __future__ import annotations
 import hashlib
 import json
 import os
+import re
 import sys
 import time
 from datetime import datetime, timedelta, timezone
@@ -25,8 +29,13 @@ import yaml
 ROOT = Path(__file__).resolve().parent
 DATA = ROOT / "data"
 STATE_FILE = ROOT / "state" / "state.json"
-UA = "threat-intel-feed/1.0 (+https://github.com)"
+OUTBOX_FILE = ROOT / "state" / "outbox.json"
+OUTBOX_CAP = 2000
+UA = "threat-intel-feed/1.0 (+https://github.com/suro-art/threat-intel-feed)"
 NVD_URL = "https://services.nvd.nist.gov/rest/json/cves/2.0"
+OSV_INDEX = "https://osv-vulnerabilities.storage.googleapis.com/modified_id.csv"
+OSV_API = "https://api.osv.dev/v1/vulns/"
+SEV_RANK = {"LOW": 1, "MODERATE": 2, "MEDIUM": 2, "HIGH": 3, "CRITICAL": 4}
 
 NOW = datetime.now(timezone.utc)
 TODAY = NOW.strftime("%Y-%m-%d")
@@ -48,45 +57,52 @@ def save_json(path: Path, obj) -> None:
     path.write_text(json.dumps(obj, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
 
 
+def _clean(html: str) -> str:
+    text = re.sub(r"<[^>]+>", " ", html or "")
+    return re.sub(r"\s+", " ", text).strip()
+
+
 # --------------------------------------------------------------------------- news
 
-def fetch_news(sources: list[dict]) -> tuple[list[dict], list[str]]:
+def fetch_news(sources: list[dict], max_age_h: int) -> tuple[list[dict], list[str]]:
     items, errors = [], []
+    oldest = NOW - timedelta(hours=max_age_h)
     for src in sources:
         try:
             resp = requests.get(src["url"], headers={"User-Agent": UA}, timeout=30)
             resp.raise_for_status()
             feed = feedparser.parse(resp.content)
+            if not feed.entries:
+                raise ValueError("feed returned no entries")
         except Exception as e:  # one bad feed must not kill the run
             errors.append(f"news:{src['name']}: {e}")
             continue
         for entry in feed.entries:
-            link = entry.get("link", "")
-            uid = entry.get("id") or link or entry.get("title", "")
             published = None
             for key in ("published_parsed", "updated_parsed"):
                 if entry.get(key):
-                    published = iso(datetime(*entry[key][:6], tzinfo=timezone.utc))
+                    published = datetime(*entry[key][:6], tzinfo=timezone.utc)
                     break
+            if published and published < oldest:
+                continue  # archive item, not news
+            link = entry.get("link", "")
+            uid = entry.get("id") or link or entry.get("title", "")
+            summary = _clean(entry.get("summary", ""))
+            title = (entry.get("title") or "").strip()
+            if not title:  # e.g. Mastodon posts have no title
+                title = summary[:140] + ("…" if len(summary) > 140 else "")
             items.append({
                 "id": "news:" + hashlib.sha256(uid.encode()).hexdigest()[:16],
                 "type": "news",
                 "source": src["name"],
-                "title": entry.get("title", "").strip(),
+                "title": title,
                 "url": link,
-                "published": published,
-                "summary": _clean(entry.get("summary", ""))[:2000],
+                "published": iso(published) if published else None,
+                "summary": summary[:2000],
                 "tags": [t.get("term") for t in entry.get("tags", []) if t.get("term")],
                 "fetched": iso(NOW),
             })
     return items, errors
-
-
-def _clean(html: str) -> str:
-    # Lightweight tag strip; good enough for summaries fed to an LLM.
-    import re
-    text = re.sub(r"<[^>]+>", " ", html)
-    return re.sub(r"\s+", " ", text).strip()
 
 
 # --------------------------------------------------------------------------- CVE: NVD
@@ -115,10 +131,10 @@ def fetch_nvd(cfg: dict, since: datetime) -> tuple[list[dict], list[str]]:
             break
         for v in body.get("vulnerabilities", []):
             c = v["cve"]
-            score, severity, vector = _cvss(c.get("metrics", {}))
-            if score is not None and score < min_cvss:
+            if c.get("vulnStatus") == "Rejected":
                 continue
-            if score is None and min_cvss > 0:
+            score, severity, vector = _cvss(c.get("metrics", {}))
+            if min_cvss > 0 and (score is None or score < min_cvss):
                 continue
             desc = next((d["value"] for d in c.get("descriptions", []) if d.get("lang") == "en"), "")
             out.append({
@@ -180,6 +196,78 @@ def fetch_kev(cfg: dict) -> tuple[list[dict], list[str]]:
     } for v in vulns], []
 
 
+# --------------------------------------------------------------------------- OSV.dev
+
+def fetch_osv(cfg: dict, since: datetime, seen: dict) -> tuple[list[dict], list[str]]:
+    ecos = set(cfg.get("ecosystems") or [])
+    include_mal = cfg.get("include_malicious", True)
+    min_rank = SEV_RANK.get(str(cfg.get("min_severity", "HIGH")).upper(), 3)
+    cap = int(cfg.get("max_per_run", 300))
+    since_s = iso(since)[:19]
+
+    # modified_id.csv is sorted newest-first: "<modified ts>,<ecosystem>/<id>"
+    candidates: list[tuple[str, str]] = []
+    try:
+        with requests.get(OSV_INDEX, headers={"User-Agent": UA}, timeout=120, stream=True) as r:
+            r.raise_for_status()
+            for line in r.iter_lines(decode_unicode=True):
+                if not line:
+                    continue
+                ts, _, path = line.partition(",")
+                if ts[:19] < since_s:
+                    break
+                eco, _, vid = path.rpartition("/")
+                if ecos and eco not in ecos:
+                    continue
+                if vid.startswith("MAL-") and not include_mal:
+                    continue
+                if "osv:" + vid in seen:
+                    continue
+                candidates.append((eco, vid))
+    except Exception as e:
+        return [], [f"osv:index: {e}"]
+
+    candidates = list(dict.fromkeys(candidates))
+    out, errors = [], []
+    sess = requests.Session()
+    sess.headers["User-Agent"] = UA
+    for n, (eco, vid) in enumerate(candidates):
+        if n >= cap:
+            errors.append(f"osv: lookup cap {cap} hit, {len(candidates) - cap} skipped")
+            break
+        try:
+            r = sess.get(OSV_API + vid, timeout=30)
+            r.raise_for_status()
+            v = r.json()
+        except Exception as e:
+            errors.append(f"osv:{vid}: {e}")
+            continue
+        if (v.get("published") or "")[:19] < since_s:
+            continue  # an old advisory that was merely re-indexed
+        malicious = vid.startswith("MAL-")
+        sev = ((v.get("database_specific") or {}).get("severity") or "").upper() or None
+        if not malicious and SEV_RANK.get(sev or "", 0) < min_rank:
+            continue
+        pkgs = sorted({a["package"]["name"] for a in v.get("affected", []) if a.get("package", {}).get("name")})
+        out.append({
+            "id": "osv:" + vid,
+            "type": "osv",
+            "source": "OSV.dev",
+            "osv_id": vid,
+            "ecosystem": eco,
+            "packages": pkgs[:20],
+            "malicious": malicious,
+            "severity": "MALICIOUS" if malicious else sev,
+            "aliases": v.get("aliases", [])[:10],
+            "title": v.get("summary") or _clean(v.get("details", ""))[:200],
+            "description": _clean(v.get("details", ""))[:1500],
+            "published": v.get("published"),
+            "url": f"https://osv.dev/vulnerability/{vid}",
+            "fetched": iso(NOW),
+        })
+    return out, errors
+
+
 # --------------------------------------------------------------------------- storage
 
 def append_daily(kind: str, items: list[dict]) -> None:
@@ -188,21 +276,22 @@ def append_daily(kind: str, items: list[dict]) -> None:
     path = DATA / kind / f"{TODAY}.json"
     existing = {i["id"]: i for i in load_json(path, [])}
     for i in items:
-        existing[i["id"]] = i  # upsert: later CVE updates replace earlier copies
+        existing[i["id"]] = i
     save_json(path, list(existing.values()))
 
 
 def build_latest(window_h: int) -> None:
     cutoff = NOW - timedelta(hours=window_h)
-    latest = {"generated": iso(NOW), "window_hours": window_h, "news": [], "cve": []}
-    for kind in ("news", "cve"):
+    kinds = ("news", "cve", "osv")
+    latest = {"generated": iso(NOW), "window_hours": window_h, **{k: [] for k in kinds}}
+    for kind in kinds:
         for day in range(2 + window_h // 24):
             path = DATA / kind / f"{(NOW - timedelta(days=day)).strftime('%Y-%m-%d')}.json"
             for item in load_json(path, []):
                 if datetime.fromisoformat(item["fetched"].replace("Z", "+00:00")) >= cutoff:
                     latest[kind].append(item)
     latest["cve"].sort(key=lambda c: (c.get("type") != "kev", -(c.get("cvss") or 0)))
-    latest["counts"] = {k: len(latest[k]) for k in ("news", "cve")}
+    latest["counts"] = {k: len(latest[k]) for k in kinds}
     save_json(DATA / "latest.json", latest)
 
 
@@ -210,15 +299,18 @@ def main() -> int:
     cfg = yaml.safe_load((ROOT / "sources.yaml").read_text(encoding="utf-8"))
     settings = cfg.get("settings", {})
     state = load_json(STATE_FILE, {"last_run": None, "seen": {}})
+    seen: dict = state.get("seen", {})
 
-    # NVD window: since last run (15-min overlap), or 24h on first run.
+    # Look-back: since last run (15-min overlap); 24h on first run (2h for OSV,
+    # whose change log is very high volume).
     last = state.get("last_run")
     since = (datetime.fromisoformat(last.replace("Z", "+00:00")) - timedelta(minutes=15)) if last \
         else NOW - timedelta(hours=24)
     since = max(since, NOW - timedelta(days=119))  # NVD max range is 120 days
+    osv_since = since if last else NOW - timedelta(hours=2)
 
     errors: list[str] = []
-    news, e = fetch_news(cfg.get("news", []))
+    news, e = fetch_news(cfg.get("news", []), int(settings.get("news_max_age_hours", 48)))
     errors += e
 
     cves: list[dict] = []
@@ -232,39 +324,48 @@ def main() -> int:
         cves += got
         errors += e
 
-    # Dedup. News & KEV: keep first sighting only. NVD: keep if lastModified changed.
-    seen: dict = state.get("seen", {})
+    osv: list[dict] = []
+    if cfg.get("osv", {}).get("enabled"):
+        osv, e = fetch_osv(cfg["osv"], osv_since, seen)
+        errors += e
+
+    # De-dup by ID only: an item is emitted once, ever (updates are not re-shared).
     def is_new(item):
-        marker = item.get("last_modified") or "1"
-        if seen.get(item["id"], {}).get("m") == marker:
+        if item["id"] in seen:
             return False
-        seen[item["id"]] = {"m": marker, "t": iso(NOW)}
+        seen[item["id"]] = iso(NOW)
         return True
 
     new_news = [i for i in news if is_new(i)]
     new_cves = [i for i in cves if is_new(i)]
+    new_osv = [i for i in osv if is_new(i)]
 
-    # First ever run: don't dump the whole KEV catalog (~1,400+ entries) as "new".
+    # First ever run: mark the whole KEV catalog as seen but only surface the last 7 days.
     if not last:
         recent = (NOW - timedelta(days=7)).strftime("%Y-%m-%d")
         new_cves = [c for c in new_cves if c["type"] != "kev" or (c.get("date_added") or "") >= recent]
 
     append_daily("news", new_news)
     append_daily("cve", new_cves)
+    append_daily("osv", new_osv)
+
+    # Queue for the email digest (drained by digest.py after a successful send).
+    outbox = load_json(OUTBOX_FILE, []) + new_news + new_cves + new_osv
+    save_json(OUTBOX_FILE, outbox[-OUTBOX_CAP:])
 
     cutoff = iso(NOW - timedelta(days=int(settings.get("dedup_days", 30))))
-    state["seen"] = {k: v for k, v in seen.items() if v["t"] >= cutoff or k.startswith("kev:")}
+    state["seen"] = {k: t for k, t in seen.items() if not k.startswith("news:") or t >= cutoff}
     state["last_run"] = iso(NOW)
     state["last_errors"] = errors
     save_json(STATE_FILE, state)
 
     build_latest(int(settings.get("latest_window_hours", 24)))
 
-    print(f"[{iso(NOW)}] new news={len(new_news)} new/updated cve={len(new_cves)} errors={len(errors)}")
+    print(f"[{iso(NOW)}] new news={len(new_news)} cve/kev={len(new_cves)} osv={len(new_osv)} "
+          f"outbox={min(len(outbox), OUTBOX_CAP)} errors={len(errors)}")
     for err in errors:
         print("  WARN", err, file=sys.stderr)
-    # Fail only if *everything* failed, so partial outages still commit data.
-    return 1 if errors and not news and not cves else 0
+    return 1 if errors and not news and not cves and not osv else 0
 
 
 if __name__ == "__main__":

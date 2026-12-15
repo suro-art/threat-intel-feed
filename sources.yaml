@@ -1,17 +1,35 @@
 # Threat intel sources. Edit this file to add/remove sources; no code changes needed.
 #
 # news:  any RSS or Atom feed URL.
-# cve:   built-in CVE fetchers. Toggle with `enabled`.
+# cve / osv: built-in structured fetchers. Toggle with `enabled`.
 
 news:
-  - name: The Hacker News
-    url: https://feeds.feedburner.com/TheHackersNews
   - name: BleepingComputer
     url: https://www.bleepingcomputer.com/feed/
-  - name: CISA Cybersecurity Advisories
-    url: https://www.cisa.gov/cybersecurity-advisories/all.xml
-  - name: Krebs on Security
-    url: https://krebsonsecurity.com/feed/
+  - name: The Hacker News
+    url: https://feeds.feedburner.com/TheHackersNews
+  - name: MSRC Security Update Guide
+    url: https://api.msrc.microsoft.com/update-guide/rss
+  - name: Kevin Beaumont (Mastodon)
+    url: https://cyberplace.social/@GossiTheDog.rss
+  - name: Palo Alto Unit 42
+    url: https://unit42.paloaltonetworks.com/feed/
+  - name: ReversingLabs
+    url: https://www.reversinglabs.com/blog/rss.xml
+  - name: Socket
+    url: https://socket.dev/api/blog/feed.atom
+  - name: Acronis
+    url: https://www.acronis.com/en-us/blog/feed.xml
+  - name: Wiz
+    url: https://www.wiz.io/blog/rss
+  - name: Ars Technica Security
+    url: https://arstechnica.com/security/feed/
+  - name: SecurityWeek
+    url: https://www.securityweek.com/feed/
+  - name: Aikido
+    url: https://www.aikido.dev/blog/rss.xml
+  - name: Sonatype
+    url: https://www.sonatype.com/blog/rss.xml
 
 cve:
   nvd:
@@ -23,8 +41,19 @@ cve:
     enabled: true
     url: https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json
 
+osv:
+  enabled: true
+  # Only newly *published* entries are kept (OSV's change log is mostly re-index noise).
+  ecosystems: [npm, PyPI, Maven, Go, crates.io, NuGet, RubyGems, Packagist, GitHub Actions, Pub, Hex]
+  include_malicious: true     # MAL-* malicious package reports (always kept, no severity)
+  min_severity: HIGH          # for normal advisories: LOW | MODERATE | HIGH | CRITICAL
+  max_per_run: 300            # safety cap on OSV API lookups per run
+
 settings:
-  # Window used for data/latest.json (the file your AI tool should read).
+  # News items published longer ago than this are ignored (stops feeds that
+  # expose their whole archive, e.g. MSRC/Wiz, from flooding the digest).
+  news_max_age_hours: 48
+  # Window used for data/latest.json (for the AI tool).
   latest_window_hours: 24
-  # How long to remember seen item IDs for de-duplication.
+  # How long to remember seen news IDs (CVE/KEV/OSV IDs are remembered forever).
   dedup_days: 30
