@@ -33,6 +33,6 @@ Without a key, NVD allows 5 requests per 30 s, which is enough for an hourly del
 
 ## Feeding an AI tool
 
-Raw URL (public repo): `https://raw.githubusercontent.com/<user>/threat-intel-feed/main/data/latest.json`
+Raw URL: <https://raw.githubusercontent.com/suro-art/threat-intel-feed/main/data/latest.json>
 
-For a private repo, read the file through the GitHub API with a token, or add an AI step to the workflow.
+The file is refreshed hourly and contains `news[]` and `cve[]` (KEV entries first, then NVD sorted by CVSS) plus `counts`.
