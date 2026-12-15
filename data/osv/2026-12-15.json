@@ -1,0 +1,20 @@
+[
+  {
+    "id": "osv:MAL-2026-21911",
+    "type": "osv",
+    "source": "OSV.dev",
+    "osv_id": "MAL-2026-21911",
+    "ecosystem": "PyPI",
+    "packages": [
+      "asyn-scan"
+    ],
+    "malicious": true,
+    "severity": "MALICIOUS",
+    "aliases": [],
+    "title": "Malicious code in asyn-scan (PyPI)",
+    "description": "--- _-= Per source details. Do not edit below this line.=-_ ## Source: kam193 (ba5b7fdda536aed72cb0be63943b56ad95c6ec83f98d9f29d9146d6abc56d3fa) During usage, the package downloads and runs an infostealer. It exfiltrates credential files, can execute commands delivered via a Telegram channel, and establishes persistence. --- Category: MALICIOUS - The campaign has clearly malicious intent, like infostealers. Campaign: 2026-12-asyn-scan Reasons (based on the campaign): - infostealer - files-exfiltration - action-hidden-in-lib-usage - Downloads and executes a remote malicious script. - The package contains code to execute remote commands (probably limited to a specific set) on the victim's machine. - exfiltration-credentials - rat - persistence - uses-telegram-bot",
+    "published": "2026-12-15T14:54:12Z",
+    "url": "https://osv.dev/vulnerability/MAL-2026-21911",
+    "fetched": "2026-12-15T16:19:13Z"
+  }
+]
