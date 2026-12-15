@@ -31,6 +31,23 @@ Open **Actions → Fetch threat intel → Run workflow**, or run `gh workflow ru
 
 Without a key, NVD allows 5 requests per 30 s, which is enough for an hourly delta. To raise the limit, request a free key at <https://nvd.nist.gov/developers/request-an-api-key> and add it as a repo secret named `NVD_API_KEY`.
 
+## Email digest
+
+[`digest.py`](digest.py) runs daily at 09:00 IST through `.github/workflows/digest.yml`. It sends an HTML email with three sections: new KEV entries, the top 25 high and critical CVEs, and news grouped by source. If there is no new data, nothing is sent. To send one right away, run `gh workflow run digest.yml` and optionally add `-f hours=72` to cover a longer period.
+
+The workflow needs these repo secrets. They are secrets because this repo is public.
+
+| Secret | Gmail example |
+|---|---|
+| `SMTP_HOST` | `smtp.gmail.com` |
+| `SMTP_PORT` | `587` |
+| `SMTP_USER` | your Gmail address |
+| `SMTP_PASS` | a Gmail [App Password](https://myaccount.google.com/apppasswords), not your normal password |
+| `DIGEST_TO` | recipient(s), comma-separated |
+| `DIGEST_FROM` | optional |
+
+To preview the email without sending it, run `python digest.py --dry-run`. This writes `digest_preview.html`.
+
 ## Feeding an AI tool
 
 Raw URL: <https://raw.githubusercontent.com/suro-art/threat-intel-feed/main/data/latest.json>
