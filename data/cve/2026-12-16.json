@@ -28611,5 +28611,130 @@
       "https://github.com/openshift/installer/blob/883cadff3d150f00eff8ad4395eee52ed69ceed2/pkg/asset/agent/image/ignition.go#L424"
     ],
     "fetched": "2026-12-16T22:31:09Z"
+  },
+  {
+    "id": "cve:CVE-2026-146805",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-146805",
+    "status": "Received",
+    "published": "2026-12-16T23:17:46.150",
+    "last_modified": "2026-12-16T23:17:46.150",
+    "cvss": 9.3,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-89"
+    ],
+    "cpes": [],
+    "description": "Joomla Extension - tzportfolio.com - Unauthenticated SQL injection in portfolio view in TZ Portfolio+ extension 2.2.5-2.7.3 - The shownIds request value was used in an SQL query of the portfolio view without integer casting.",
+    "exploited": [],
+    "references": [
+      "https://mysites.guru/blog/tz-portfolio-5-0-0-sql-injection/",
+      "https://www.tzportfolio.com/"
+    ],
+    "fetched": "2026-12-16T23:31:16Z"
+  },
+  {
+    "id": "cve:CVE-2026-149327",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-149327",
+    "status": "Received",
+    "published": "2026-12-16T23:17:46.880",
+    "last_modified": "2026-12-16T23:17:46.880",
+    "cvss": 9.1,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-215"
+    ],
+    "cpes": [],
+    "description": "Joomla Extension - hikashop.com - Payment notification bypass through debug output in CardSave payment plugin in HikaShop extension < 6.8.5 - With the debug option enabled, the CardSave payment plugin returned the order data, the merchant password and the expected hash in the response to rejected payment notifications, allowing unauthenticated attackers to forge a valid notification and mark orders as paid.",
+    "exploited": [],
+    "references": [
+      "https://mysites.guru/blog/hikashop-6-8-5-security-release/",
+      "https://www.hikashop.com/",
+      "https://www.hikashop.com/blog/hikashop-6-8-5"
+    ],
+    "fetched": "2026-12-16T23:31:16Z"
+  },
+  {
+    "id": "cve:CVE-2026-149330",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-149330",
+    "status": "Deferred",
+    "published": "2026-12-16T23:17:47.290",
+    "last_modified": "2026-12-16T23:17:47.407",
+    "cvss": 9.2,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-89"
+    ],
+    "cpes": [],
+    "description": "Joomla Extension - vi-solutions - Unauthenticated SQL injection in reload task through input placeholders in Visforms extension 1.0.0-5.6.6, 6.0.0-6.2.3, 6.3.0-6.3.0 - The fix for CVE-2026-129402 was incomplete: escaped values of input placeholders in SQL field statements were inserted as regular expression replacement text, which could revert the escaping and allowed unauthenticated attackers to inject SQL through the public reload task.",
+    "exploited": [],
+    "references": [
+      "https://docs.joomla-6.visforms.vi-solutions.de/en/updates/j5/version-5-6-x/",
+      "https://docs.joomla-6.visforms.vi-solutions.de/en/updates/j6/version-6-2-x/",
+      "https://docs.joomla-6.visforms.vi-solutions.de/en/updates/j6/version-6-3-x/",
+      "https://mysites.guru/blog/visforms-5-6-7-6-2-4-security-release/",
+      "https://vi-solutions.de/en/joomla-form-extension-visforms"
+    ],
+    "fetched": "2026-12-16T23:31:16Z"
+  },
+  {
+    "id": "cve:CVE-2026-149331",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-149331",
+    "status": "Received",
+    "published": "2026-12-16T23:17:47.470",
+    "last_modified": "2026-12-16T23:17:47.470",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-862"
+    ],
+    "cpes": [],
+    "description": "Joomla Extension - joomboost.com - Unauthenticated access to import and mail tasks in JoomCRM extension 1.0.0-6.4.9 - The CSV and zip import, the import file list and the mail tasks lacked authorization checks, and zip imports unpacked files other than CSV files.",
+    "exploited": [],
+    "references": [
+      "https://mysites.guru/blog/joomcrm-6-5-0-security-release/",
+      "https://www.joomboost.com/components-changelogs/146-joomcrm-changelog.html/release-1058",
+      "https://www.joomboost.com/joomla-components/143-joomcrm.html"
+    ],
+    "fetched": "2026-12-16T23:31:16Z"
+  },
+  {
+    "id": "cve:CVE-2026-154160",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-154160",
+    "status": "Deferred",
+    "published": "2026-12-16T23:17:49.007",
+    "last_modified": "2026-12-16T23:17:49.233",
+    "cvss": 9.3,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-119",
+      "CWE-120"
+    ],
+    "cpes": [],
+    "description": "A vulnerability was identified in D-Link DIR-615 5.11RU. This vulnerability affects the function FUN_0042cf54 of the file /sbin/httpd of the component HTTP Request Handler. The manipulation of the argument SOAPAction leads to buffer overflow. The attack is possible to be carried out remotely. The exploit is publicly available and might be used.",
+    "exploited": [],
+    "references": [
+      "https://github.com/i-QvQ-i/first-OvO/issues/20",
+      "https://vuldb.com/cve/CVE-2026-154160",
+      "https://vuldb.com/submit/1130872",
+      "https://vuldb.com/vuln/459408",
+      "https://vuldb.com/vuln/459408/cti",
+      "https://www.dlink.com/"
+    ],
+    "fetched": "2026-12-16T23:31:16Z"
   }
 ]
