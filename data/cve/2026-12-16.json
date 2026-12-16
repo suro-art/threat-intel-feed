@@ -15981,5 +15981,664 @@
       "https://issues.chromium.org/issues/584675198"
     ],
     "fetched": "2026-12-16T14:01:35Z"
+  },
+  {
+    "id": "cve:CVE-2026-136116",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-136116",
+    "status": "Deferred",
+    "published": "2026-11-27T19:16:59.900",
+    "last_modified": "2026-12-16T14:20:00.223",
+    "cvss": 7.1,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:L",
+    "cwe": [
+      "CWE-79"
+    ],
+    "cpes": [],
+    "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Solid Plugins, LLC Solid Affiliate solid_affiliate allows Reflected XSS.This issue affects Solid Affiliate: from n/a through 3.3.0.",
+    "exploited": [],
+    "references": [
+      "https://patchstack.com/database/wordpress/plugin/solid_affiliate/vulnerability/wordpress-solid-affiliate-plugin-3-3-0-cross-site-scripting-xss-vulnerability-2?_s_id=cve"
+    ],
+    "fetched": "2026-12-16T15:01:37Z"
+  },
+  {
+    "id": "cve:CVE-2026-122630",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-122630",
+    "status": "Analyzed",
+    "published": "2026-12-08T18:19:19.563",
+    "last_modified": "2026-12-16T14:04:34.407",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [
+      "microsoft:windows_10_1607",
+      "microsoft:windows_10_1809",
+      "microsoft:windows_10_21h2",
+      "microsoft:windows_10_22h2",
+      "microsoft:windows_11_24h2",
+      "microsoft:windows_11_25h2",
+      "microsoft:windows_11_26h1",
+      "microsoft:windows_11_26h2",
+      "microsoft:windows_server_2016",
+      "microsoft:windows_server_2019",
+      "microsoft:windows_server_2022",
+      "microsoft:windows_server_2025"
+    ],
+    "description": "Use after free in Windows Remote Assistance allows an unauthorized attacker to execute code over a network.",
+    "exploited": [],
+    "references": [
+      "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122630"
+    ],
+    "fetched": "2026-12-16T15:01:37Z"
+  },
+  {
+    "id": "cve:CVE-2026-145320",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-145320",
+    "status": "Analyzed",
+    "published": "2026-12-08T18:23:58.707",
+    "last_modified": "2026-12-16T14:32:00.747",
+    "cvss": 7.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-822"
+    ],
+    "cpes": [
+      "microsoft:windows_10_1607",
+      "microsoft:windows_10_1809",
+      "microsoft:windows_10_21h2",
+      "microsoft:windows_10_22h2",
+      "microsoft:windows_11_24h2",
+      "microsoft:windows_11_25h2",
+      "microsoft:windows_11_26h1",
+      "microsoft:windows_11_26h2",
+      "microsoft:windows_server_2016",
+      "microsoft:windows_server_2019",
+      "microsoft:windows_server_2022",
+      "microsoft:windows_server_2025"
+    ],
+    "description": "Untrusted pointer dereference in Windows Portable Device MTP Driver allows an authorized attacker to elevate privileges locally.",
+    "exploited": [],
+    "references": [
+      "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145320"
+    ],
+    "fetched": "2026-12-16T15:01:37Z"
+  },
+  {
+    "id": "cve:CVE-2026-151176",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-151176",
+    "status": "Received",
+    "published": "2026-12-14T03:17:43.680",
+    "last_modified": "2026-12-16T14:20:04.583",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-674"
+    ],
+    "cpes": [],
+    "description": "fontkit before 3.1.0 contains an uncontrolled recursion vulnerability in CFFGlyph._getPath() that allows attackers to hang the process by supplying crafted CFF or CFF2 fonts. Attackers can make subroutines call each other through callsubr and callgsubr operators, so glyph.path, subsetting, and rendering exhaust CPU or overflow the stack.",
+    "exploited": [],
+    "references": [
+      "https://github.com/foliojs/fontkit/blob/v3.0.0/src/glyph/CFFGlyph.js#L146-L158",
+      "https://github.com/foliojs/fontkit/blob/v3.0.0/src/glyph/CFFGlyph.js#L320-L332",
+      "https://github.com/foliojs/fontkit/commit/f42d8ebc3622d92d53e4074100a7c5df86a7b6cc",
+      "https://www.vulncheck.com/advisories/fontkit-through-3.0.0-denial-of-service-via-unbounded-cff-subroutine-nesting"
+    ],
+    "fetched": "2026-12-16T15:01:37Z"
+  },
+  {
+    "id": "cve:CVE-2026-153275",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-153275",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-16T00:23:54.147",
+    "last_modified": "2026-12-16T14:20:09.197",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [],
+    "description": "Use after free in Editing in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+    "exploited": [],
+    "references": [
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+      "https://issues.chromium.org/issues/593057701"
+    ],
+    "fetched": "2026-12-16T15:01:37Z"
+  },
+  {
+    "id": "cve:CVE-2026-120576",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-120576",
+    "status": "Received",
+    "published": "2026-12-16T14:19:59.387",
+    "last_modified": "2026-12-16T14:19:59.387",
+    "cvss": 7.0,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:A/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-427"
+    ],
+    "cpes": [],
+    "description": "A vulnerability has been identified in Siemens Software Center (All versions < V4.0.9.9). The affected application loads dynamic-link libraries (DLLs) from an uncontrolled search path. \r\nThis could allow an authenticated local attacker to place a specially crafted DLL in a directory that the application searches, leading to arbitrary code execution with the privileges of the affected application.",
+    "exploited": [],
+    "references": [
+      "https://cert-portal.siemens.com/productcert/html/ssa-750527.html"
+    ],
+    "fetched": "2026-12-16T15:01:37Z"
+  },
+  {
+    "id": "cve:CVE-2026-121878",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-121878",
+    "status": "Received",
+    "published": "2026-12-16T14:19:59.600",
+    "last_modified": "2026-12-16T14:19:59.600",
+    "cvss": 9.3,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-798"
+    ],
+    "cpes": [],
+    "description": "A vulnerability has been identified in SICAM FSI Manager (All versions < V1.5.0). Hard-Coded Credentials Authentication Bypass which could allow an unauthenticated remote attacker to execute arbitrary code",
+    "exploited": [],
+    "references": [
+      "https://cert-portal.siemens.com/productcert/html/ssa-376555.html"
+    ],
+    "fetched": "2026-12-16T15:01:37Z"
+  },
+  {
+    "id": "cve:CVE-2026-140914",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-140914",
+    "status": "Received",
+    "published": "2026-12-16T14:20:00.860",
+    "last_modified": "2026-12-16T14:20:00.860",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-321"
+    ],
+    "cpes": [],
+    "description": "The open source AppScan Automation Framework utility contains an optional AppScan Enterprise Proxy component. If that component is installed as a Windows service, it defaults to using a hardcoded encryption key for storing ASE credentials.",
+    "exploited": [],
+    "references": [
+      "https://support.hcl-software.com/csm?id=kb_article&sysparm_article=KB0135847"
+    ],
+    "fetched": "2026-12-16T15:01:37Z"
+  },
+  {
+    "id": "cve:CVE-2026-144165",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-144165",
+    "status": "Deferred",
+    "published": "2026-12-16T14:20:01.050",
+    "last_modified": "2026-12-16T14:20:01.197",
+    "cvss": 7.1,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:L",
+    "cwe": [
+      "CWE-79"
+    ],
+    "cpes": [],
+    "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in VillaTheme EPOW – Custom Product Options for WooCommerce epow-custom-product-options-for-woocommerce allows Stored XSS.This issue affects EPOW – Custom Product Options for WooCommerce: from n/a before 1.0.14.",
+    "exploited": [],
+    "references": [
+      "https://patchstack.com/database/wordpress/plugin/epow-custom-product-options-for-woocommerce/vulnerability/wordpress-epow-custom-product-options-for-woocommerce-plugin-1-0-14-cross-site-scripting-xss-vulnerability?_s_id=cve"
+    ],
+    "fetched": "2026-12-16T15:01:37Z"
+  },
+  {
+    "id": "cve:CVE-2026-148648",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-148648",
+    "status": "Deferred",
+    "published": "2026-12-16T14:20:01.787",
+    "last_modified": "2026-12-16T14:20:01.943",
+    "cvss": 7.1,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:L",
+    "cwe": [
+      "CWE-79"
+    ],
+    "cpes": [],
+    "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in urvanov Urvanov Syntax Highlighter urvanov-syntax-highlighter allows Stored XSS.This issue affects Urvanov Syntax Highlighter: from n/a before 2.9.5.",
+    "exploited": [],
+    "references": [
+      "https://patchstack.com/database/wordpress/plugin/urvanov-syntax-highlighter/vulnerability/wordpress-urvanov-syntax-highlighter-plugin-2-9-5-cross-site-scripting-xss-vulnerability?_s_id=cve"
+    ],
+    "fetched": "2026-12-16T15:01:37Z"
+  },
+  {
+    "id": "cve:CVE-2026-149590",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-149590",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-16T14:20:02.200",
+    "last_modified": "2026-12-16T14:20:02.367",
+    "cvss": 7.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-94"
+    ],
+    "cpes": [],
+    "description": "A flaw was found in emacs. The VHDL mode automatically loads and executes script code from project setup files in the working directory without requesting user confirmation. An attacker could trick a user into opening a VHDL file in a directory containing a specially crafted project file, resulting in arbitrary code execution with the permissions of the victim user.",
+    "exploited": [],
+    "references": [
+      "https://access.redhat.com/security/cve/CVE-2026-149590",
+      "https://bugzilla.redhat.com/show_bug.cgi?id=2596484",
+      "http://www.openwall.com/lists/oss-security/2026/12/12/6"
+    ],
+    "fetched": "2026-12-16T15:01:37Z"
+  },
+  {
+    "id": "cve:CVE-2026-150817",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-150817",
+    "status": "Deferred",
+    "published": "2026-12-16T14:20:02.603",
+    "last_modified": "2026-12-16T14:20:02.760",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-352"
+    ],
+    "cpes": [],
+    "description": "Cross-Site Request Forgery (CSRF) vulnerability in acowebs Product Addons for Woocommerce woo-custom-product-addons allows Cross Site Request Forgery.This issue affects Product Addons for Woocommerce: from n/a before 3.1.15.",
+    "exploited": [],
+    "references": [
+      "https://patchstack.com/database/wordpress/plugin/woo-custom-product-addons/vulnerability/wordpress-product-addons-for-woocommerce-plugin-3-1-15-cross-site-request-forgery-csrf-vulnerability?_s_id=cve"
+    ],
+    "fetched": "2026-12-16T15:01:37Z"
+  },
+  {
+    "id": "cve:CVE-2026-150960",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-150960",
+    "status": "Deferred",
+    "published": "2026-12-16T14:20:03.013",
+    "last_modified": "2026-12-16T14:20:03.187",
+    "cvss": 8.5,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:N/A:L",
+    "cwe": [
+      "CWE-89"
+    ],
+    "cpes": [],
+    "description": "Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in Wp Directory Kit WP Directory Kit wpdirectorykit allows Blind SQL Injection.This issue affects WP Directory Kit: from n/a before 1.6.8.",
+    "exploited": [],
+    "references": [
+      "https://patchstack.com/database/wordpress/plugin/wpdirectorykit/vulnerability/wordpress-wp-directory-kit-plugin-1-6-8-sql-injection-vulnerability?_s_id=cve"
+    ],
+    "fetched": "2026-12-16T15:01:37Z"
+  },
+  {
+    "id": "cve:CVE-2026-152186",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-152186",
+    "status": "Received",
+    "published": "2026-12-16T14:20:06.433",
+    "last_modified": "2026-12-16T14:20:06.433",
+    "cvss": 9.3,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-321"
+    ],
+    "cpes": [],
+    "description": "Use of Hard-coded Cryptographic Key vulnerability in oban-bg oban_web (the standalone ghcr.io/oban-bg/oban-dash image) allows an unauthenticated attacker to take full control of the dashboard via a forged LiveView session.\n\nThe standalone app under standalone/ sets a constant secret_key_base in standalone/config/runtime.exs and a constant LiveView signing salt, so every copy of the image signs and accepts the same session tokens. The /live socket is mounted on ObanDash.Endpoint, outside the router pipeline that runs ObanDash.BasicAuth, and the dashboard's access level travels in the signed session. An attacker who runs the public image, copies the session token from their own dashboard and joins the victim's /live socket with it gets full access, whatever BASIC_AUTH_USER, BASIC_AUTH_PASS and OBAN_READ_ONLY say. They can read all job args and cancel, retry or delete the connected application's jobs. Applications that mount the oban_web dashboard in their own endpoint, with their own secret, are not exposed.\n\nThis issue affects oban_web: from 2.11.8 before 2.13.4.",
+    "exploited": [],
+    "references": [
+      "https://cna.erlef.org/cves/CVE-2026-152186.html",
+      "https://github.com/oban-bg/oban_web/commit/5b59be6ce2ab1c2557cfd7e84da99cca1288de36",
+      "https://github.com/oban-bg/oban_web/commit/bda8319e38fc76931595c5365049cefc391f8d83",
+      "https://github.com/oban-bg/oban_web/security/advisories/GHSA-w6r9-q7f6-fcc4",
+      "https://osv.dev/vulnerability/EEF-CVE-2026-152186"
+    ],
+    "fetched": "2026-12-16T15:01:37Z"
+  },
+  {
+    "id": "cve:CVE-2026-152677",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-152677",
+    "status": "Received",
+    "published": "2026-12-16T14:20:08.420",
+    "last_modified": "2026-12-16T14:20:08.420",
+    "cvss": 8.6,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-522"
+    ],
+    "cpes": [],
+    "description": "A vulnerability has been identified in Mendix Forgot Password (All versions >= V6.4.0 < V6.6.0). The Forgot Password Module lets users reset their password and then signs them in automatically. For this it creates a short-lived sign-in token and stores it in the app's database. In affected versions, the module's access rules allow anyone who is not logged in to read that stored token. A token is valid for about 5 seconds. An attacker who keeps requesting these tokens can obtain one while a user is finishing a password reset, and use it to sign in as that user. \r\n\r\nThis could allow an unauthenticated remote attacker to hijack an account.",
+    "exploited": [],
+    "references": [
+      "https://cert-portal.siemens.com/productcert/html/ssa-282898.html"
+    ],
+    "fetched": "2026-12-16T15:01:37Z"
+  },
+  {
+    "id": "cve:CVE-2026-152983",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-152983",
+    "status": "Received",
+    "published": "2026-12-16T14:20:08.810",
+    "last_modified": "2026-12-16T14:20:08.810",
+    "cvss": 8.6,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-552"
+    ],
+    "cpes": [],
+    "description": "ARTEX-Ultra through commit e71b3b3 contains an information disclosure vulnerability that allows authenticated viewer or auditor users to read signing and credential-encryption keys stored in the workspace data directory. Attackers can download release-signing.key and secrets files via /api/workspace/download to sign trusted policy release packages and decrypt stored API keys and feed tokens.",
+    "exploited": [],
+    "references": [
+      "https://github.com/markmini1234/ARTEX-Ultra/blob/e71b3b3cc66435c99a406b46b704ac3c57145401/server/manager.go#L403-L420",
+      "https://github.com/markmini1234/ARTEX-Ultra/blob/e71b3b3cc66435c99a406b46b704ac3c57145401/server/rbac.go#L55-L72",
+      "https://github.com/markmini1234/ARTEX-Ultra/blob/e71b3b3cc66435c99a406b46b704ac3c57145401/server/workspace.go#L41-L54",
+      "https://github.com/markmini1234/ARTEX-Ultra/pull/3",
+      "https://www.vulncheck.com/advisories/artex-ultra-through-commit-e71b3b3-key-disclosure-via-workspace-file-api"
+    ],
+    "fetched": "2026-12-16T15:01:37Z"
+  },
+  {
+    "id": "cve:CVE-2026-152984",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-152984",
+    "status": "Received",
+    "published": "2026-12-16T14:20:09.013",
+    "last_modified": "2026-12-16T14:20:09.013",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-250"
+    ],
+    "cpes": [],
+    "description": "ARTEX-Ultra through commit e71b3b3 contains an indirect prompt injection vulnerability that allows remote attackers to execute shell commands by bypassing the untrusted-content check in Guard.postToolUse. Attackers controlling a fetched website can embed instructions that evade ScanContent's six fixed regexes, steering Bash, Monitor or custom command tool calls without human approval.",
+    "exploited": [],
+    "references": [
+      "https://github.com/markmini1234/ARTEX-Ultra/blob/e71b3b3cc66435c99a406b46b704ac3c57145401/guard/guard.go#L402-L410",
+      "https://github.com/markmini1234/ARTEX-Ultra/blob/e71b3b3cc66435c99a406b46b704ac3c57145401/security/policy/content.go#L25-L60",
+      "https://github.com/markmini1234/ARTEX-Ultra/pull/5",
+      "https://www.vulncheck.com/advisories/artex-ultra-through-commit-e71b3b3-rce-via-indirect-prompt-injection-in-webfetch"
+    ],
+    "fetched": "2026-12-16T15:01:37Z"
+  },
+  {
+    "id": "cve:CVE-2026-153403",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-153403",
+    "status": "Deferred",
+    "published": "2026-12-16T14:20:09.567",
+    "last_modified": "2026-12-16T14:20:09.830",
+    "cvss": 7.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-119",
+      "CWE-120"
+    ],
+    "cpes": [],
+    "description": "A vulnerability has been found in TOTOLINK EX200 V5.2.3c.7200_B20190524. This affects the function strcpy of the file cstecgi.cgi. Such manipulation of the argument postapIpAddr leads to buffer overflow. It is possible to launch the attack remotely. The exploit has been disclosed to the public and may be used.",
+    "exploited": [],
+    "references": [
+      "https://github.com/qwq-nm/CVE/tree/main/CVE12",
+      "https://vuldb.com/cve/CVE-2026-153403",
+      "https://vuldb.com/submit/1129627",
+      "https://vuldb.com/vuln/459171",
+      "https://vuldb.com/vuln/459171/cti",
+      "https://www.totolink.net/"
+    ],
+    "fetched": "2026-12-16T15:01:37Z"
+  },
+  {
+    "id": "cve:CVE-2026-153404",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-153404",
+    "status": "Deferred",
+    "published": "2026-12-16T14:20:09.870",
+    "last_modified": "2026-12-16T14:20:10.130",
+    "cvss": 7.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-119",
+      "CWE-121"
+    ],
+    "cpes": [],
+    "description": "A vulnerability was found in TOTOLINK EX200 5.2.3c.7200_B20190524. This impacts the function get_action of the file /bin/cste_sub. Performing a manipulation results in stack-based buffer overflow. The attack can be initiated remotely. The exploit has been made public and could be used.",
+    "exploited": [],
+    "references": [
+      "https://github.com/qwq-nm/CVE/tree/main/CVE14",
+      "https://vuldb.com/cve/CVE-2026-153404",
+      "https://vuldb.com/submit/1129629",
+      "https://vuldb.com/vuln/459172",
+      "https://vuldb.com/vuln/459172/cti",
+      "https://www.totolink.net/"
+    ],
+    "fetched": "2026-12-16T15:01:37Z"
+  },
+  {
+    "id": "cve:CVE-2026-153405",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-153405",
+    "status": "Deferred",
+    "published": "2026-12-16T14:20:10.170",
+    "last_modified": "2026-12-16T14:20:10.470",
+    "cvss": 9.3,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-77",
+      "CWE-78"
+    ],
+    "cpes": [],
+    "description": "A vulnerability was determined in Tenda AC18 15.03.05.19. Affected is the function tpi_set_user_policy of the component netctrl. Executing a manipulation can lead to os command injection. The attack can be launched remotely. The exploit has been publicly disclosed and may be utilized.",
+    "exploited": [],
+    "references": [
+      "https://github.com/qwq-nm/CVE/tree/main/CVE15",
+      "https://vuldb.com/cve/CVE-2026-153405",
+      "https://vuldb.com/submit/1129630",
+      "https://vuldb.com/vuln/459173",
+      "https://vuldb.com/vuln/459173/cti",
+      "https://www.tenda.com.cn/"
+    ],
+    "fetched": "2026-12-16T15:01:37Z"
+  },
+  {
+    "id": "cve:CVE-2026-154161",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-154161",
+    "status": "Received",
+    "published": "2026-12-16T14:20:11.073",
+    "last_modified": "2026-12-16T14:20:11.073",
+    "cvss": 9.2,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-863"
+    ],
+    "cpes": [],
+    "description": "Valve Source SDK 2013 before commit f7095e3 contains an incorrect authorization vulnerability in the CC_Ent_Create handler that lets unprivileged players apply arbitrary keyvalues to spawned entities. On servers with sv_cheats 1, attackers can create a logic_auto entity whose OnMapSpawn output runs VScript to spawn point_servercommand, set rcon_password, and take over the server console.",
+    "exploited": [],
+    "references": [
+      "https://github.com/ValveSoftware/source-sdk-2013/blob/c8244ba0afbffc3220826b7c71f1e39257c7c99f/src/game/server/baseentity.cpp#L8516-L8582",
+      "https://github.com/ValveSoftware/source-sdk-2013/blob/f7095e388c7206b2597e82cd33d2f73faa05d90d/src/game/server/baseentity.cpp#L8517-L8540",
+      "https://github.com/ValveSoftware/source-sdk-2013/commit/f7095e388c7206b2597e82cd33d2f73faa05d90d",
+      "https://www.vulncheck.com/advisories/valve-source-sdk-2013-before-commit-f7095e3-incorrect-authorization-via-ent-create"
+    ],
+    "fetched": "2026-12-16T15:01:37Z"
+  },
+  {
+    "id": "cve:CVE-2026-154162",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-154162",
+    "status": "Received",
+    "published": "2026-12-16T14:20:11.263",
+    "last_modified": "2026-12-16T14:20:11.263",
+    "cvss": 9.3,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-787"
+    ],
+    "cpes": [],
+    "description": "aprsc 2.0.20 before 3.0.2 contains a heap-based out-of-bounds write in filter_parse_one_callsignset() that allows unauthenticated attackers to corrupt memory via extended callsign-set filters. Attackers can send one login line to port 14580 with a long callsign-set filter followed by short same-type filters, crashing the server and corrupting filter list pointers.",
+    "exploited": [],
+    "references": [
+      "http://he.fi/aprsc/down/",
+      "https://github.com/hessu/aprsc/blob/f06ea9eb6d27903433d47ea5e97684713adb3e2b/src/filter.c#L1005-L1024",
+      "https://github.com/hessu/aprsc/blob/f06ea9eb6d27903433d47ea5e97684713adb3e2b/src/login.c#L459-L470",
+      "https://github.com/hessu/aprsc/commit/d9512b0a1a7b957c762f6e603f5be6ff0955f938",
+      "https://github.com/hessu/aprsc/pull/129",
+      "https://www.vulncheck.com/advisories/aprsc-2.0.20-before-3.0.2-heap-out-of-bounds-write-via-login-callsign-set-filters"
+    ],
+    "fetched": "2026-12-16T15:01:37Z"
+  },
+  {
+    "id": "cve:CVE-2026-154164",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-154164",
+    "status": "Received",
+    "published": "2026-12-16T14:20:11.650",
+    "last_modified": "2026-12-16T14:20:11.650",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-674"
+    ],
+    "cpes": [],
+    "description": "freeDiameter before 2.0.0 contains an uncontrolled recursion vulnerability in the grouped AVP dictionary parser in libfdproto/messages.c that allows unauthenticated attackers to crash the daemon. Attackers can send a Capabilities-Exchange-Request with deeply nested Grouped AVPs before peer validation to exhaust the thread stack and crash freeDiameterd.",
+    "exploited": [],
+    "references": [
+      "https://github.com/freeDiameter/freeDiameter/blob/1.6.0/libfdcore/server.c#L211-L222",
+      "https://github.com/freeDiameter/freeDiameter/blob/1.6.0/libfdproto/messages.c#L2225-L2227",
+      "https://github.com/freeDiameter/freeDiameter/blob/1.6.0/libfdproto/messages.c#L2308-L2320",
+      "https://github.com/freeDiameter/freeDiameter/commit/dbf94ea90d5303730b633afb8c1784a379ec5526",
+      "https://github.com/freeDiameter/freeDiameter/issues/88",
+      "https://github.com/freeDiameter/freeDiameter/releases/tag/2.0.0",
+      "https://www.vulncheck.com/advisories/freediameter-before-2.0.0-uncontrolled-recursion-via-nested-grouped-avps"
+    ],
+    "fetched": "2026-12-16T15:01:37Z"
+  },
+  {
+    "id": "cve:CVE-2026-154165",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-154165",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-16T14:20:11.843",
+    "last_modified": "2026-12-16T14:20:12.010",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:L/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-787"
+    ],
+    "cpes": [],
+    "description": "libexpat through 2.11.0 contains an out-of-bounds write vulnerability in doProlog() in lib/xmlparse.c because external entity subparsers share the parent parser's element declaration scaffold state. Attackers can supply documents with external DTDs and parameter entities that cause XML_ROLE_GROUP_CLOSE to underflow scaffLevel, corrupting heap memory and crashing the application.",
+    "exploited": [],
+    "references": [
+      "https://github.com/libexpat/libexpat/blob/R_2_11_0/expat/lib/xmlparse.c#L6653-L6662",
+      "https://github.com/libexpat/libexpat/blob/R_2_11_0/expat/lib/xmlparse.c#L6743-L6762",
+      "https://github.com/libexpat/libexpat/commit/0bdbc30831d80b70a02d55502b6985389920bcc8",
+      "https://github.com/libexpat/libexpat/pull/1575",
+      "https://www.vulncheck.com/advisories/libexpat-through-2.11.0-out-of-bounds-write-in-doprolog-via-shared-dtd-scaffold"
+    ],
+    "fetched": "2026-12-16T15:01:37Z"
+  },
+  {
+    "id": "cve:CVE-2026-154172",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-154172",
+    "status": "Received",
+    "published": "2026-12-16T14:20:13.410",
+    "last_modified": "2026-12-16T14:20:13.410",
+    "cvss": 7.2,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-915"
+    ],
+    "cpes": [],
+    "description": "xyOps before 1.1.21 contains a mass assignment vulnerability in the api_user_settings handler in lib/api/user.js that fails to strip the username parameter. Authenticated attackers can submit another account's username, including an administrator's, to overwrite that record with their own password hash and log in as the victim.",
+    "exploited": [],
+    "references": [
+      "https://github.com/pixlcore/xyops/blob/v1.1.20/lib/api/user.js#L45-L87",
+      "https://github.com/pixlcore/xyops/commit/d65c65284a9c2556de373031d12b6c908eadf02b",
+      "https://github.com/pixlcore/xyops/releases/tag/v1.1.21",
+      "https://www.vulncheck.com/advisories/xyops-before-1.1.21-account-overwrite-via-mass-assignment-in-user-settings-api"
+    ],
+    "fetched": "2026-12-16T15:01:37Z"
+  },
+  {
+    "id": "cve:CVE-2026-154202",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-154202",
+    "status": "Deferred",
+    "published": "2026-12-16T14:20:16.530",
+    "last_modified": "2026-12-16T14:20:16.690",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-674"
+    ],
+    "cpes": [],
+    "description": "venomous-maker Grav before 1.19.3 contains an uncontrolled recursion vulnerability in XmlParser.element(), YamlParser.flow() and TomlParser.value() that recurse without depth limits. Attackers can submit deeply nested XML, YAML or TOML documents to exhaust the stack and terminate the entire HttpServer process.",
+    "exploited": [],
+    "references": [
+      "https://github.com/venomous-maker/Grav/blob/v1.19.2/lib/data/toml.grav#L220-L260",
+      "https://github.com/venomous-maker/Grav/blob/v1.19.2/lib/data/xml.grav#L190-L244",
+      "https://github.com/venomous-maker/Grav/commit/4d08baa0e3d62f4499c9abef71434a904e1ce9a6",
+      "https://github.com/venomous-maker/Grav/issues/2",
+      "https://github.com/venomous-maker/Grav/releases/tag/v1.19.3",
+      "https://www.vulncheck.com/advisories/venomous-maker-grav-before-1.19.3-denial-of-service-via-uncontrolled-recursion-in-parsers"
+    ],
+    "fetched": "2026-12-16T15:01:37Z"
   }
 ]
