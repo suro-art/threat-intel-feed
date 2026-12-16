@@ -29,8 +29,11 @@ jobs:
     outputs:
       run: ${{ steps.check.outputs.run }}
     steps:
+      # ref: main = latest commit when the job starts (not when it was triggered),
+      # so a queued run sees the data/state committed by the run before it.
       - uses: actions/checkout@v5
         with:
+          ref: main
           sparse-checkout: state/state.json
           sparse-checkout-cone-mode: false
 
@@ -58,6 +61,8 @@ jobs:
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v5
+        with:
+          ref: main
 
       - uses: actions/setup-python@v6
         with:
