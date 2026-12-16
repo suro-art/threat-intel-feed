@@ -126,8 +126,18 @@ jobs:
           git pull --rebase
           git push
 
-      # Manual runs only: a [TEST] email of the last 24h. Runs last so a mail
-      # error shows as a failed run without affecting data or the hourly digest.
+      # Manual runs only: a [TEST] email of the last 24h, with its own AI assessment
+      # (written only to .work/ai_test.json). Runs last so an error shows as a failed
+      # run without affecting data or the regular digest.
+      - name: Test AI assessment
+        if: inputs.test_email
+        continue-on-error: true
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          TECH_STACK: ${{ secrets.TECH_STACK }}
+          TECH_INVENTORY_B64: ${{ secrets.TECH_INVENTORY_B64 }}
+        run: python assess.py --test
+
       - name: Test email
         if: inputs.test_email
         env:

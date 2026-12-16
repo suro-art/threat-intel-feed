@@ -32,6 +32,7 @@ import stack as stackmod  # noqa: E402
 DATA = ROOT / "data"
 OUTBOX_FILE = ROOT / "state" / "outbox.json"
 WORK_FILE = ROOT / ".work" / "ai.json"
+TEST_WORK_FILE = ROOT / ".work" / "ai_test.json"
 NOW = datetime.now(timezone.utc)
 
 SYSTEM = """You are a senior threat intelligence analyst producing an hourly briefing for a security team.
@@ -121,13 +122,20 @@ def main() -> int:
         print("::warning::ANTHROPIC_API_KEY not set; skipping AI assessment.")
         return 0
 
-    outbox = load_json(OUTBOX_FILE, [])
+    # --test: assess the last 24h (data/latest.json) for the [TEST] email. Output goes only
+    # to .work/ai_test.json; nothing in data/ or state/ is changed.
+    test = "--test" in sys.argv
+    if test:
+        latest = load_json(DATA / "latest.json", {})
+        outbox = latest.get("news", []) + latest.get("cve", []) + latest.get("osv", [])
+    else:
+        outbox = load_json(OUTBOX_FILE, [])
     if not outbox:
         print("Outbox empty: nothing to assess.")
         return 0
 
     stack = stackmod.load()
-    private = bool(stack)
+    private = bool(stack) or test
 
     # Vulnerabilities to assess: every KEV + OSV advisory; NVD CVEs that match the
     # stack first, then the highest CVSS, up to max_cves.
@@ -193,7 +201,7 @@ def main() -> int:
     briefing = {"generated": assessed_at, "model": resp.model, "summary": result.get("summary", ""),
                 "top_actions": result.get("top_actions", []),
                 "counts": {"assessed": len(by_id), "news": len(news), "malicious_packages": len(malicious)}}
-    save_json(WORK_FILE, {"by_id": by_id, "briefing": briefing})
+    save_json(TEST_WORK_FILE if test else WORK_FILE, {"by_id": by_id, "briefing": briefing})
 
     if not private:
         # Generic (non-tailored) assessment: safe to publish for downstream consumers.

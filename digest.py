@@ -491,7 +491,8 @@ def main() -> int:
         print("Outbox empty: nothing new, no email sent.")
         return 0
 
-    ai = json.loads(WORK_FILE.read_text(encoding="utf-8")) if WORK_FILE.exists() and not test else {}
+    ai_file = WORK_FILE.with_name("ai_test.json") if test else WORK_FILE
+    ai = json.loads(ai_file.read_text(encoding="utf-8")) if ai_file.exists() else {}
     stack = stackmod.load()
     subject, text, html = build(items, ai, stack, _late_days())
     if test:
