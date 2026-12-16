@@ -541,5 +541,26 @@
     "published": "2026-12-15T16:22:06Z",
     "url": "https://osv.dev/vulnerability/GHSA-jj2p-32j7-whj2",
     "fetched": "2026-12-16T06:08:09Z"
+  },
+  {
+    "id": "osv:GHSA-p4f5-76q4-ffq7",
+    "type": "osv",
+    "source": "OSV.dev",
+    "osv_id": "GHSA-p4f5-76q4-ffq7",
+    "ecosystem": "npm",
+    "packages": [
+      "vite",
+      "vite-plus"
+    ],
+    "malicious": false,
+    "severity": "CRITICAL",
+    "aliases": [
+      "CVE-2026-140097"
+    ],
+    "title": "Vite: Network-exposed development server permits remote code execution",
+    "description": "### Summary By sending an HTTP request to the dev server, a arbitrary code execution was possible. ### Impact Only apps that match the following condition are affected: - explicitly exposes the Vite dev server to the network (using `--host` or [`server.host` config option](https://vitejs.dev/config/server-options.html#server-host)) ### Details Vite's resolver plugin has `__vite-browser-external: ` virtual module and `__vite-optional-peer-dep: ` virtual module. These modules embedded the module ID, which is derived from the URL, without escaping. The ` ` can be any value, so any code was able to be injected in those modules. Since Vite trusts the module code, there was two problems with this injection. First, the modules referenced by a module are allowed for the `server.fs` check. For example, if the attacker injects `import '/path/to/some-secret-file.txt'`, `/path/to/some-secret-file.txt` can be fetched. Second, Vite uses `eval` to extract the value in the module code for `new Worker` and `import.meta.glob`. By using that functionality, the attacker can make Vite evaluate the injected code on the server. Vite prevents some module / global variables like `exports`, `require` to avoid bugs, but because this is not a security boundary, there's a bypass like `globalThis.process.getBuiltinModule`. ### PoC ```sh printf 'CANARY-SECRET-not-valid-js\\n' > /tmp/decoy-secret.txt # outside the project vite ``` `/tmp/decoy-secret.txt` stands in for any sensitive file outside the allow lis",
+    "published": "2026-12-16T17:26:37Z",
+    "url": "https://osv.dev/vulnerability/GHSA-p4f5-76q4-ffq7",
+    "fetched": "2026-12-16T17:46:19Z"
   }
 ]

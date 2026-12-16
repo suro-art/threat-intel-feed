@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T17:01:45Z",
+  "generated": "2026-12-16T17:46:19Z",
   "window_hours": 24,
   "news": [
     {
@@ -4399,6 +4399,30 @@
       "exploited": [],
       "tags": [],
       "fetched": "2026-12-16T17:01:45Z"
+    },
+    {
+      "id": "news:a55e01e3a2a41ea8",
+      "type": "news",
+      "source": "The Hacker News",
+      "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
+      "url": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
+      "published": "2026-12-16T17:00:55Z",
+      "summary": "Germany's Federal Office for Information Security (BSI) has begun displaying a warning on the screens of Android devices infected with Keenadu, a backdoor that ships from the factory in the firmware and preinstalled apps of low-cost tablets. The agency said it sends commands to the malware itself, over connections it has rerouted to its own servers, and the malware draws the warning on the",
+      "exploited": [],
+      "tags": [],
+      "fetched": "2026-12-16T17:46:19Z"
+    },
+    {
+      "id": "news:af2ba41796a23379",
+      "type": "news",
+      "source": "The Hacker News",
+      "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
+      "url": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
+      "published": "2026-12-16T16:56:17Z",
+      "summary": "Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language, including 4 AWS access keys and 2 PyPI publishing tokens, the project's maintainers disclosed this week. The access issue has been mitigated, and the maintainers do not believe users need to take any action. The project's own checks have turned up no tampered artifacts",
+      "exploited": [],
+      "tags": [],
+      "fetched": "2026-12-16T17:46:19Z"
     }
   ],
   "cve": [
@@ -4474,6 +4498,28 @@
         "https://www.vulncheck.com/advisories/mcp-atlassian-0.22.0-before-0.23.1-authentication-bypass-via-sse-transport"
       ],
       "fetched": "2026-12-16T06:08:09Z"
+    },
+    {
+      "id": "cve:CVE-2026-131524",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-131524",
+      "status": "Received",
+      "published": "2026-12-16T17:17:53.093",
+      "last_modified": "2026-12-16T17:17:53.093",
+      "cvss": 10.0,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-122"
+      ],
+      "cpes": [],
+      "description": "A vulnerability in the VPN web server of Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Cisco Secure Firewall Threat Defense (FTD) Software could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device.\r\n\r\nThis vulnerability is due to improper handling of an internal buffer. An attacker could exploit this vulnerability by sending crafted HTTP requests to an affected device. A successful exploit could allow the attacker to trigger a crash, resulting in a denial of service (DoS) condition, or to execute arbitrary code as root, possibly resulting in the complete compromise of the affected device.",
+      "exploited": [],
+      "references": [
+        "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-vpn-rce-r4rHZ4QV"
+      ],
+      "fetched": "2026-12-16T17:46:19Z"
     },
     {
       "id": "cve:CVE-2026-84981",
@@ -5505,6 +5551,107 @@
         "https://metacpan.org/release/RPETTETT/ClearPress-v2026.12.13/changes"
       ],
       "fetched": "2026-12-16T17:01:45Z"
+    },
+    {
+      "id": "cve:CVE-2026-136561",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-136561",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:22:37.280",
+      "last_modified": "2026-12-16T17:40:01.200",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-122"
+      ],
+      "cpes": [
+        "microsoft:sharepoint_online"
+      ],
+      "description": "Heap-based buffer overflow in Microsoft Office SharePoint allows an unauthorized attacker to execute code over a network.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-136561"
+      ],
+      "fetched": "2026-12-16T17:46:19Z"
+    },
+    {
+      "id": "cve:CVE-2026-136562",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-136562",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:22:37.450",
+      "last_modified": "2026-12-16T17:38:12.723",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-122"
+      ],
+      "cpes": [
+        "microsoft:sharepoint_server"
+      ],
+      "description": "Heap-based buffer overflow in Microsoft Office SharePoint allows an unauthorized attacker to execute code over a network.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-136562"
+      ],
+      "fetched": "2026-12-16T17:46:19Z"
+    },
+    {
+      "id": "cve:CVE-2026-112411",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-112411",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-14T22:17:58.730",
+      "last_modified": "2026-12-16T17:17:52.060",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-200"
+      ],
+      "cpes": [],
+      "description": "A memory initialization issue was addressed with improved memory handling. This issue is fixed in HomeView Software Version 27.3, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, tvOS 27.3, visionOS 27.3, watchOS 27.3. An app may be able to disclose kernel memory.",
+      "exploited": [],
+      "references": [
+        "https://support.apple.com/en-us/150141",
+        "https://support.apple.com/en-us/150143",
+        "https://support.apple.com/en-us/150146",
+        "https://support.apple.com/en-us/150147",
+        "https://support.apple.com/en-us/150148",
+        "https://support.apple.com/en-us/150186"
+      ],
+      "fetched": "2026-12-16T17:46:19Z"
+    },
+    {
+      "id": "cve:CVE-2026-112422",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-112422",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-14T22:17:59.093",
+      "last_modified": "2026-12-16T17:17:52.387",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-787"
+      ],
+      "cpes": [],
+      "description": "An out-of-bounds write was addressed with improved input validation. This issue is fixed in iOS 26.7.2 and iPadOS 26.7.2, iOS 27.2 and iPadOS 27.2, macOS Golden Gate 27.2, macOS Sequoia 15.8.4, macOS Tahoe 26.7.2. An app may be able to cause unexpected system termination or corrupt process memory.",
+      "exploited": [],
+      "references": [
+        "https://support.apple.com/en-us/149227",
+        "https://support.apple.com/en-us/149230",
+        "https://support.apple.com/en-us/149521",
+        "https://support.apple.com/en-us/149522",
+        "https://support.apple.com/en-us/150145"
+      ],
+      "fetched": "2026-12-16T17:46:19Z"
     },
     {
       "id": "cve:CVE-2024-3157",
@@ -7834,6 +7981,28 @@
       "fetched": "2026-12-16T17:01:45Z"
     },
     {
+      "id": "cve:CVE-2026-86568",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-86568",
+      "status": "Received",
+      "published": "2026-12-16T17:17:59.047",
+      "last_modified": "2026-12-16T17:17:59.047",
+      "cvss": 9.3,
+      "severity": "CRITICAL",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-121"
+      ],
+      "cpes": [],
+      "description": "A vulnerability in Microchip eCos, Microchip VSC6810 CEServices, Microchip VSC6812 WebStaX, Microchip VSC6813 SMBStaX, and Microchip VSC6815 IStaX allows Query System for Information.\n\nThis issue affects eCos: through 3.66; VSC6810 CEServices: before 2026.09; VSC6812 WebStaX: before 2026.09; VSC6813 SMBStaX: before 2026.09; VSC6815 IStaX: before 2026.09.",
+      "exploited": [],
+      "references": [
+        "https://www.microchip.com/en-us/solutions/technologies/embedded-security/how-to-report-potential-product-security-vulnerabilities/ecos-sdk-unauthenticated-stack-based-buffer-overflow-in-session-cookie"
+      ],
+      "fetched": "2026-12-16T17:46:19Z"
+    },
+    {
       "id": "cve:CVE-2026-97386",
       "type": "cve",
       "source": "NVD",
@@ -7947,6 +8116,59 @@
         "https://www.vulncheck.com/advisories/valve-source-sdk-2013-before-commit-f7095e3-incorrect-authorization-via-ent-create"
       ],
       "fetched": "2026-12-16T15:01:37Z"
+    },
+    {
+      "id": "cve:CVE-2026-140986",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-140986",
+      "status": "Received",
+      "published": "2026-12-16T17:17:55.337",
+      "last_modified": "2026-12-16T17:17:55.337",
+      "cvss": 9.2,
+      "severity": "CRITICAL",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-444",
+        "CWE-460"
+      ],
+      "cpes": [],
+      "description": "In Eclipse Grizzly versions before 5.0.4, the HTTP/2 implementation does not decode the rest of a request header block after rejecting one of its fields with a stream error (for example, a header value containing a horizontal tab, which RFC 9113 allows), nor certain header blocks it does not process (for example, blocks for unknown streams or streams ignored after GOAWAY, and blocks over the maximum header list size). The connection stays open while the HPACK dynamic table falls out of sync with the peer's encoder. When Grizzly runs behind a reverse proxy that multiplexes requests from several clients onto one upstream HTTP/2 connection, later requests can be decoded with header fields that belong to other clients' requests. An attacker can use this to have their request processed with another client's headers, such as authorization headers or cookies, and so bypass authentication.",
+      "exploited": [],
+      "references": [
+        "https://github.com/eclipse-ee4j/glassfish-grizzly/commit/42d46c57f14ec3044ae2d253a8f8fabf7a068f9c",
+        "https://github.com/eclipse-ee4j/glassfish-grizzly/pull/2420",
+        "https://github.com/eclipse-ee4j/glassfish-grizzly/releases/tag/5.0.4",
+        "https://gitlab.eclipse.org/security/cve-assignment/-/work_items/672",
+        "https://gitlab.eclipse.org/security/vulnerability-reports/-/issues/872"
+      ],
+      "fetched": "2026-12-16T17:46:19Z"
+    },
+    {
+      "id": "cve:CVE-2026-88821",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-88821",
+      "status": "Received",
+      "published": "2026-12-16T17:17:59.187",
+      "last_modified": "2026-12-16T17:17:59.187",
+      "cvss": 9.2,
+      "severity": "CRITICAL",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-502"
+      ],
+      "cpes": [],
+      "description": "In Eclipse Grizzly Memcached versions before 1.4.1, the client deserializes cache values whose flags mark them as Java objects using ObjectInputStream without any ObjectInputFilter. A party that can write to the memcached server, control a memcached node, or tamper with the plaintext memcached traffic can return a crafted value in response to a get request and trigger arbitrary Java deserialization in the application JVM, which can lead to remote code execution when a suitable gadget chain is on the classpath, or to denial of service.",
+      "exploited": [],
+      "references": [
+        "https://github.com/eclipse-ee4j/glassfish-grizzly-memcached/commit/8546fd9b69ac4daf8f03c184f2110ee2f16b5909",
+        "https://github.com/eclipse-ee4j/glassfish-grizzly-memcached/pull/69",
+        "https://github.com/eclipse-ee4j/glassfish-grizzly-memcached/releases/tag/1.4.1",
+        "https://gitlab.eclipse.org/security/cve-assignment/-/work_items/283",
+        "https://gitlab.eclipse.org/security/vulnerability-reports/-/work_items/847#note_8387548"
+      ],
+      "fetched": "2026-12-16T17:46:19Z"
     },
     {
       "id": "cve:CVE-2026-147105",
@@ -11401,6 +11623,209 @@
       "fetched": "2026-12-16T17:01:45Z"
     },
     {
+      "id": "cve:CVE-2026-122597",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-122597",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:19:15.760",
+      "last_modified": "2026-12-16T17:17:24.663",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-122",
+        "CWE-193"
+      ],
+      "cpes": [
+        "microsoft:windows_10_1607",
+        "microsoft:windows_10_1809",
+        "microsoft:windows_10_21h2",
+        "microsoft:windows_10_22h2",
+        "microsoft:windows_11_24h2",
+        "microsoft:windows_11_25h2",
+        "microsoft:windows_11_26h1",
+        "microsoft:windows_11_26h2",
+        "microsoft:windows_server_2016",
+        "microsoft:windows_server_2019",
+        "microsoft:windows_server_2022",
+        "microsoft:windows_server_2025"
+      ],
+      "description": "Off-by-one error in Internet Explorer allows an unauthorized attacker to execute code over a network.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122597"
+      ],
+      "fetched": "2026-12-16T17:46:19Z"
+    },
+    {
+      "id": "cve:CVE-2026-122600",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-122600",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:19:16.233",
+      "last_modified": "2026-12-16T17:16:19.293",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-822"
+      ],
+      "cpes": [
+        "microsoft:windows_10_1607",
+        "microsoft:windows_10_1809",
+        "microsoft:windows_10_21h2",
+        "microsoft:windows_10_22h2",
+        "microsoft:windows_11_24h2",
+        "microsoft:windows_11_25h2",
+        "microsoft:windows_11_26h1",
+        "microsoft:windows_11_26h2",
+        "microsoft:windows_server_2016",
+        "microsoft:windows_server_2019",
+        "microsoft:windows_server_2022",
+        "microsoft:windows_server_2025"
+      ],
+      "description": "Untrusted pointer dereference in Internet Explorer allows an unauthorized attacker to execute code over a network.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122600"
+      ],
+      "fetched": "2026-12-16T17:46:19Z"
+    },
+    {
+      "id": "cve:CVE-2026-135338",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-135338",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:22:33.357",
+      "last_modified": "2026-12-16T17:42:05.717",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-843"
+      ],
+      "cpes": [
+        "microsoft:365_apps",
+        "microsoft:microsoft_365",
+        "microsoft:office_2021",
+        "microsoft:office_2024"
+      ],
+      "description": "Access of resource using incompatible type ('type confusion') in Microsoft Office PowerPoint allows an unauthorized attacker to execute code over a network.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135338"
+      ],
+      "fetched": "2026-12-16T17:46:19Z"
+    },
+    {
+      "id": "cve:CVE-2026-141571",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-141571",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:23:12.590",
+      "last_modified": "2026-12-16T17:36:33.470",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-502"
+      ],
+      "cpes": [
+        "microsoft:sharepoint_server"
+      ],
+      "description": "Deserialization of untrusted data in Microsoft Office SharePoint allows an authorized attacker to execute code over a network.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141571"
+      ],
+      "fetched": "2026-12-16T17:46:19Z"
+    },
+    {
+      "id": "cve:CVE-2026-141659",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-141659",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:23:16.867",
+      "last_modified": "2026-12-16T17:11:06.067",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-122"
+      ],
+      "cpes": [
+        "microsoft:365_apps",
+        "microsoft:microsoft_365",
+        "microsoft:office_2021",
+        "microsoft:office_2024"
+      ],
+      "description": "Heap-based buffer overflow in Microsoft Office PowerPoint allows an unauthorized attacker to execute code over a network.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141659"
+      ],
+      "fetched": "2026-12-16T17:46:19Z"
+    },
+    {
+      "id": "cve:CVE-2026-141662",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-141662",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:23:17.367",
+      "last_modified": "2026-12-16T17:07:00.850",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-122"
+      ],
+      "cpes": [
+        "microsoft:365_apps",
+        "microsoft:microsoft_365",
+        "microsoft:office_2021",
+        "microsoft:office_2024"
+      ],
+      "description": "Heap-based buffer overflow in Microsoft Office PowerPoint allows an unauthorized attacker to execute code over a network.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141662"
+      ],
+      "fetched": "2026-12-16T17:46:19Z"
+    },
+    {
+      "id": "cve:CVE-2026-141665",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-141665",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:23:17.700",
+      "last_modified": "2026-12-16T17:06:17.723",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-122"
+      ],
+      "cpes": [
+        "microsoft:365_apps",
+        "microsoft:microsoft_365",
+        "microsoft:office_2021",
+        "microsoft:office_2024"
+      ],
+      "description": "Heap-based buffer overflow in Microsoft Office PowerPoint allows an unauthorized attacker to execute code over a network.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141665"
+      ],
+      "fetched": "2026-12-16T17:46:19Z"
+    },
+    {
       "id": "cve:CVE-2026-148633",
       "type": "cve",
       "source": "NVD",
@@ -12426,6 +12851,84 @@
       "fetched": "2026-12-16T17:01:45Z"
     },
     {
+      "id": "cve:CVE-2026-104655",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-104655",
+      "status": "Received",
+      "published": "2026-12-16T17:17:51.927",
+      "last_modified": "2026-12-16T17:17:51.927",
+      "cvss": 8.7,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-770"
+      ],
+      "cpes": [],
+      "description": "In Eclipse Grizzly versions before 5.0.3, the asynchronous write queue of a connection has no hard limit: the configured maximum of pending bytes is only reported through the advisory canWrite() check, and writes that do not check it are queued without bound. A remote, unauthenticated client can flood the server with HTTP/2 PING or SETTINGS frames, or with WebSocket PING frames after the handshake, while not reading from the socket, so that the ACK or PONG frames the server sends in reply accumulate in memory until the server runs out of heap.",
+      "exploited": [],
+      "references": [
+        "https://github.com/eclipse-ee4j/glassfish-grizzly/commit/0015a0b250e947035d0c713f172538330ece4c6d",
+        "https://github.com/eclipse-ee4j/glassfish-grizzly/pull/2324",
+        "https://github.com/eclipse-ee4j/glassfish-grizzly/releases/tag/5.0.3",
+        "https://gitlab.eclipse.org/security/cve-assignment/-/work_items/360",
+        "https://gitlab.eclipse.org/security/vulnerability-reports/-/work_items/865"
+      ],
+      "fetched": "2026-12-16T17:46:19Z"
+    },
+    {
+      "id": "cve:CVE-2026-151433",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-151433",
+      "status": "Received",
+      "published": "2026-12-16T17:17:56.750",
+      "last_modified": "2026-12-16T17:17:56.750",
+      "cvss": 8.7,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-1284",
+        "CWE-770"
+      ],
+      "cpes": [],
+      "description": "In Eclipse Cyclone DDS C++ binding (cyclonedds-cxx) versions 0.8.0 through 11.1.0, the C++ code generated by idlc checks the bound of a sequence before the sequence length is read from the received data, and then resizes the sequence to the received length. A remote peer can send a single sample with a huge sequence length to a reader of any type with a sequence member, causing a multi-gigabyte allocation or an uncaught `std::bad_alloc` that terminates the process.\n\n\n\nThe issue is fixed in Eclipse Cyclone DDS C++ binding (cyclonedds-cxx) 11.1.1. Applications must regenerate their type code with the fixed idlc C++ plugin.",
+      "exploited": [],
+      "references": [
+        "https://github.com/eclipse-cyclonedds/cyclonedds-cxx/commit/58af3ee",
+        "https://github.com/eclipse-cyclonedds/cyclonedds-cxx/releases/tag/11.1.1",
+        "https://gitlab.eclipse.org/security/cve-assignment/-/work_items/811",
+        "https://gitlab.eclipse.org/security/vulnerability-reports/-/work_items/1130"
+      ],
+      "fetched": "2026-12-16T17:46:19Z"
+    },
+    {
+      "id": "cve:CVE-2026-154030",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-154030",
+      "status": "Received",
+      "published": "2026-12-16T17:17:58.453",
+      "last_modified": "2026-12-16T17:17:58.453",
+      "cvss": 8.7,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-770"
+      ],
+      "cpes": [],
+      "description": "In Eclipse Grizzly versions before 5.0.4, the HTTP/2 server limits neither the number of CONTINUATION frames in a header block nor the rate of control frames such as PING, SETTINGS and PRIORITY or of frames without payload. Empty CONTINUATION frames do not count toward the maximum header list size, so a remote, unauthenticated client can keep a header block open indefinitely, or flood a connection with cheap frames that the server must process and, for PING and SETTINGS, acknowledge, causing CPU exhaustion and denial of service.",
+      "exploited": [],
+      "references": [
+        "https://github.com/eclipse-ee4j/glassfish-grizzly/commit/a072585e22f3316d2ae399563c70ad9dd9e28cc2",
+        "https://github.com/eclipse-ee4j/glassfish-grizzly/pull/2416",
+        "https://github.com/eclipse-ee4j/glassfish-grizzly/releases/tag/5.0.4",
+        "https://gitlab.eclipse.org/security/cve-assignment/-/work_items/848",
+        "https://gitlab.eclipse.org/security/vulnerability-reports/-/work_items/1231"
+      ],
+      "fetched": "2026-12-16T17:46:19Z"
+    },
+    {
       "id": "cve:CVE-2026-148049",
       "type": "cve",
       "source": "NVD",
@@ -13431,6 +13934,58 @@
         "https://developer.konghq.com/mesh/changelog/"
       ],
       "fetched": "2026-12-16T17:01:45Z"
+    },
+    {
+      "id": "cve:CVE-2026-139946",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-139946",
+      "status": "Received",
+      "published": "2026-12-16T17:17:54.677",
+      "last_modified": "2026-12-16T17:17:54.677",
+      "cvss": 8.5,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-284",
+        "CWE-306",
+        "CWE-862"
+      ],
+      "cpes": [],
+      "description": "A missing authentication vulnerability in WatchGuard Agent's encryption shared memory channel allows a local, unprivileged attacker to inject data that is consumed by the SYSTEM-level agent service. The shared memory channel lacks access restrictions and performs no verification of the writer's identity, allowing an unprivileged local process to craft and submit data that the privileged service treats as trusted.",
+      "exploited": [],
+      "references": [
+        "https://psirt.watchguard.com/CVE-2026-139946"
+      ],
+      "fetched": "2026-12-16T17:46:19Z"
+    },
+    {
+      "id": "cve:CVE-2026-139962",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-139962",
+      "status": "Received",
+      "published": "2026-12-16T17:17:55.197",
+      "last_modified": "2026-12-16T17:17:55.197",
+      "cvss": 8.5,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-284",
+        "CWE-306",
+        "CWE-345",
+        "CWE-367",
+        "CWE-522",
+        "CWE-862",
+        "CWE-863"
+      ],
+      "cpes": [],
+      "description": "A missing authentication vulnerability in WatchGuard Agent's drive encryption enrollment communication channel allows a local, unprivileged or low-integrity-level attacker to forge an encryption response and cause the SYSTEM-level agent service to apply an attacker-chosen BitLocker key protector, without requiring any user interaction.",
+      "exploited": [],
+      "references": [
+        "https://psirt.watchguard.com/CVE-2026-139962"
+      ],
+      "fetched": "2026-12-16T17:46:19Z"
     },
     {
       "id": "cve:CVE-2026-0020",
@@ -15034,6 +15589,30 @@
       "fetched": "2026-12-16T17:01:45Z"
     },
     {
+      "id": "cve:CVE-2026-112436",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-112436",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-14T22:17:59.513",
+      "last_modified": "2026-12-16T17:17:52.540",
+      "cvss": 8.2,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:N",
+      "cwe": [
+        "CWE-693"
+      ],
+      "cpes": [],
+      "description": "A permissions issue was addressed with additional sandbox restrictions. This issue is fixed in macOS Golden Gate 27.2, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. An app may be able to break out of its sandbox.",
+      "exploited": [],
+      "references": [
+        "https://support.apple.com/en-us/149521",
+        "https://support.apple.com/en-us/150144",
+        "https://support.apple.com/en-us/150145"
+      ],
+      "fetched": "2026-12-16T17:46:19Z"
+    },
+    {
       "id": "cve:CVE-2026-70197",
       "type": "cve",
       "source": "NVD",
@@ -15959,6 +16538,30 @@
         "https://community.progress.com/s/article/MOVEit-Transfer-Critical-Security-Bulletin---November-2026"
       ],
       "fetched": "2026-12-16T17:01:45Z"
+    },
+    {
+      "id": "cve:CVE-2026-141572",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-141572",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:23:12.767",
+      "last_modified": "2026-12-16T17:12:38.793",
+      "cvss": 8.1,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
+      "cwe": [
+        "CWE-288"
+      ],
+      "cpes": [
+        "microsoft:sharepoint_server"
+      ],
+      "description": "Authentication bypass using an alternate path or channel in Microsoft Office SharePoint allows an authorized attacker to elevate privileges over a network.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141572"
+      ],
+      "fetched": "2026-12-16T17:46:19Z"
     },
     {
       "id": "cve:CVE-2026-3127",
@@ -17306,6 +17909,178 @@
         "https://github.com/srikanth-lingala/zip4j/commit/e88083314ae90f4863676984dd9ca856f91cfa3a"
       ],
       "fetched": "2026-12-16T17:01:45Z"
+    },
+    {
+      "id": "cve:CVE-2026-122560",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-122560",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:19:11.097",
+      "last_modified": "2026-12-16T17:44:42.003",
+      "cvss": 7.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-416",
+        "CWE-822"
+      ],
+      "cpes": [
+        "microsoft:windows_10_1809",
+        "microsoft:windows_10_21h2",
+        "microsoft:windows_10_22h2",
+        "microsoft:windows_11_24h2",
+        "microsoft:windows_11_25h2",
+        "microsoft:windows_11_26h1",
+        "microsoft:windows_11_26h2",
+        "microsoft:windows_server_2019",
+        "microsoft:windows_server_2022",
+        "microsoft:windows_server_2025"
+      ],
+      "description": "Use after free in Windows Host Guardian Service allows an authorized attacker to elevate privileges locally.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122560"
+      ],
+      "fetched": "2026-12-16T17:46:19Z"
+    },
+    {
+      "id": "cve:CVE-2026-122563",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-122563",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:19:11.537",
+      "last_modified": "2026-12-16T17:43:49.097",
+      "cvss": 7.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-416"
+      ],
+      "cpes": [
+        "microsoft:windows_10_1607",
+        "microsoft:windows_10_1809",
+        "microsoft:windows_10_21h2",
+        "microsoft:windows_10_22h2",
+        "microsoft:windows_11_24h2",
+        "microsoft:windows_11_25h2",
+        "microsoft:windows_11_26h1",
+        "microsoft:windows_11_26h2",
+        "microsoft:windows_server_2016",
+        "microsoft:windows_server_2019",
+        "microsoft:windows_server_2022",
+        "microsoft:windows_server_2025"
+      ],
+      "description": "Use after free in Windows MultiPoint Services allows an authorized attacker to elevate privileges locally.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122563"
+      ],
+      "fetched": "2026-12-16T17:46:19Z"
+    },
+    {
+      "id": "cve:CVE-2026-122566",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-122566",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:19:11.783",
+      "last_modified": "2026-12-16T17:37:25.683",
+      "cvss": 7.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-122"
+      ],
+      "cpes": [
+        "microsoft:windows_10_1607",
+        "microsoft:windows_10_1809",
+        "microsoft:windows_10_21h2",
+        "microsoft:windows_10_22h2",
+        "microsoft:windows_11_24h2",
+        "microsoft:windows_11_25h2",
+        "microsoft:windows_11_26h1",
+        "microsoft:windows_11_26h2",
+        "microsoft:windows_server_2016",
+        "microsoft:windows_server_2019",
+        "microsoft:windows_server_2022",
+        "microsoft:windows_server_2025"
+      ],
+      "description": "Heap-based buffer overflow in Windows exFAT File System allows an authorized attacker to elevate privileges locally.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122566"
+      ],
+      "fetched": "2026-12-16T17:46:19Z"
+    },
+    {
+      "id": "cve:CVE-2026-122573",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-122573",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:19:12.290",
+      "last_modified": "2026-12-16T17:35:13.850",
+      "cvss": 7.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-122"
+      ],
+      "cpes": [
+        "microsoft:windows_10_1809",
+        "microsoft:windows_10_21h2",
+        "microsoft:windows_10_22h2",
+        "microsoft:windows_11_24h2",
+        "microsoft:windows_11_25h2",
+        "microsoft:windows_11_26h1",
+        "microsoft:windows_11_26h2",
+        "microsoft:windows_server_2019",
+        "microsoft:windows_server_2022",
+        "microsoft:windows_server_2025"
+      ],
+      "description": "Heap-based buffer overflow in Windows Imaging Component allows an authorized attacker to elevate privileges locally.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122573"
+      ],
+      "fetched": "2026-12-16T17:46:19Z"
+    },
+    {
+      "id": "cve:CVE-2026-122577",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-122577",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:19:12.533",
+      "last_modified": "2026-12-16T17:34:28.897",
+      "cvss": 7.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-416"
+      ],
+      "cpes": [
+        "microsoft:windows_10_1607",
+        "microsoft:windows_10_1809",
+        "microsoft:windows_10_21h2",
+        "microsoft:windows_10_22h2",
+        "microsoft:windows_11_24h2",
+        "microsoft:windows_11_25h2",
+        "microsoft:windows_11_26h1",
+        "microsoft:windows_11_26h2",
+        "microsoft:windows_server_2016",
+        "microsoft:windows_server_2019",
+        "microsoft:windows_server_2022",
+        "microsoft:windows_server_2025"
+      ],
+      "description": "Use after free in Windows Services and Controller App allows an authorized attacker to elevate privileges locally.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122577"
+      ],
+      "fetched": "2026-12-16T17:46:19Z"
     },
     {
       "id": "cve:CVE-2026-133879",
@@ -19506,6 +20281,55 @@
       "fetched": "2026-12-16T17:01:45Z"
     },
     {
+      "id": "cve:CVE-2026-130100",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-130100",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:21:16.797",
+      "last_modified": "2026-12-16T17:02:48.207",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "cwe": [
+        "CWE-346"
+      ],
+      "cpes": [
+        "microsoft:365_apps",
+        "microsoft:microsoft_365",
+        "microsoft:office_2021",
+        "microsoft:office_2024"
+      ],
+      "description": "Exposure of sensitive information to an unauthorized actor in Microsoft Office Outlook allows an unauthorized attacker to perform spoofing over a network.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130100"
+      ],
+      "fetched": "2026-12-16T17:46:19Z"
+    },
+    {
+      "id": "cve:CVE-2026-86001",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-86001",
+      "status": "Received",
+      "published": "2026-12-16T17:17:58.863",
+      "last_modified": "2026-12-16T17:17:58.863",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "cwe": [
+        "CWE-22"
+      ],
+      "cpes": [],
+      "description": "EleSync's web dashboard serves static assets without checking that the resolved file path stays within the assets directory. Starting in version 1.7.4 and up to but not including 1.15.1, an unauthenticated attacker who can reach the dashboard can read files accessible to the dashboard process, including when optional web authentication is enabled. Version 1.15.1 is patched.",
+      "exploited": [],
+      "references": [
+        "https://github.com/darknodebros/elesync/commit/c36b9b059d4c1a568a323f1eb4a081a4d4c4208d"
+      ],
+      "fetched": "2026-12-16T17:46:19Z"
+    },
+    {
       "id": "cve:CVE-2026-18526",
       "type": "cve",
       "source": "NVD",
@@ -19766,6 +20590,28 @@
         "https://community.progress.com/s/article/MOVEit-Transfer-Critical-Security-Bulletin---November-2026"
       ],
       "fetched": "2026-12-16T17:01:45Z"
+    },
+    {
+      "id": "cve:CVE-2026-131525",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-131525",
+      "status": "Received",
+      "published": "2026-12-16T17:17:53.360",
+      "last_modified": "2026-12-16T17:17:53.360",
+      "cvss": 7.4,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
+      "cwe": [
+        "CWE-1259"
+      ],
+      "cpes": [],
+      "description": "A vulnerability in the remote access SSL VPN user authentication process of Cisco Secure Firewall ASA Software and Cisco Secure FTD Software could allow an unauthenticated, remote attacker to obtain a remote VPN SSL connection with no authentication required.\r\n\r\nThis vulnerability is due to a logic error during user authentication. An attacker could exploit this vulnerability by authenticating with a password that could be rejected and leave a stale remote access VPN authentication handle. A successful exploit could allow the attacker to reuse the remote access VPN authentication handle and connect with no authentication.",
+      "exploited": [],
+      "references": [
+        "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-authbypass-h79qD82x"
+      ],
+      "fetched": "2026-12-16T17:46:19Z"
     },
     {
       "id": "cve:CVE-2023-36561",
@@ -20739,6 +21585,30 @@
         "https://www.vulncheck.com/advisories/xyops-before-1.1.21-account-overwrite-via-mass-assignment-in-user-settings-api"
       ],
       "fetched": "2026-12-16T15:01:37Z"
+    },
+    {
+      "id": "cve:CVE-2026-139960",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-139960",
+      "status": "Received",
+      "published": "2026-12-16T17:17:54.947",
+      "last_modified": "2026-12-16T17:17:54.947",
+      "cvss": 7.2,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:L/AC:L/AT:P/PR:L/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-345",
+        "CWE-522",
+        "CWE-863"
+      ],
+      "cpes": [],
+      "description": "A logic flaw in WatchGuard Agent's drive encryption response handling allows a local, unprivileged attacker to escalate privileges to SYSTEM by injecting a forged encryption response during an active encryption enrollment, causing the agent to add an attacker-chosen BitLocker protector or record a forged user consent.",
+      "exploited": [],
+      "references": [
+        "https://psirt.watchguard.com/CVE-2026-139960"
+      ],
+      "fetched": "2026-12-16T17:46:19Z"
     },
     {
       "id": "cve:CVE-2026-112336",
@@ -22929,6 +23799,76 @@
         "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139930"
       ],
       "fetched": "2026-12-16T17:01:45Z"
+    },
+    {
+      "id": "cve:CVE-2026-122555",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-122555",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:19:10.867",
+      "last_modified": "2026-12-16T17:45:40.243",
+      "cvss": 7.0,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-476"
+      ],
+      "cpes": [
+        "microsoft:windows_10_1607",
+        "microsoft:windows_10_1809",
+        "microsoft:windows_10_21h2",
+        "microsoft:windows_10_22h2",
+        "microsoft:windows_11_24h2",
+        "microsoft:windows_11_25h2",
+        "microsoft:windows_11_26h1",
+        "microsoft:windows_11_26h2",
+        "microsoft:windows_server_2016",
+        "microsoft:windows_server_2019",
+        "microsoft:windows_server_2022",
+        "microsoft:windows_server_2025"
+      ],
+      "description": "Null pointer dereference in Microsoft Graphics Component allows an authorized attacker to elevate privileges locally.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122555"
+      ],
+      "fetched": "2026-12-16T17:46:19Z"
+    },
+    {
+      "id": "cve:CVE-2026-122572",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-122572",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:19:12.023",
+      "last_modified": "2026-12-16T17:36:30.293",
+      "cvss": 7.0,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-362"
+      ],
+      "cpes": [
+        "microsoft:windows_10_1607",
+        "microsoft:windows_10_1809",
+        "microsoft:windows_10_21h2",
+        "microsoft:windows_10_22h2",
+        "microsoft:windows_11_24h2",
+        "microsoft:windows_11_25h2",
+        "microsoft:windows_11_26h1",
+        "microsoft:windows_11_26h2",
+        "microsoft:windows_server_2016",
+        "microsoft:windows_server_2019",
+        "microsoft:windows_server_2022",
+        "microsoft:windows_server_2025"
+      ],
+      "description": "Concurrent execution using shared resource with improper synchronization ('race condition') in Windows GDI allows an authorized attacker to elevate privileges locally.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122572"
+      ],
+      "fetched": "2026-12-16T17:46:19Z"
     }
   ],
   "osv": [
@@ -23474,12 +24414,33 @@
       "published": "2026-12-15T16:22:06Z",
       "url": "https://osv.dev/vulnerability/GHSA-jj2p-32j7-whj2",
       "fetched": "2026-12-16T06:08:09Z"
+    },
+    {
+      "id": "osv:GHSA-p4f5-76q4-ffq7",
+      "type": "osv",
+      "source": "OSV.dev",
+      "osv_id": "GHSA-p4f5-76q4-ffq7",
+      "ecosystem": "npm",
+      "packages": [
+        "vite",
+        "vite-plus"
+      ],
+      "malicious": false,
+      "severity": "CRITICAL",
+      "aliases": [
+        "CVE-2026-140097"
+      ],
+      "title": "Vite: Network-exposed development server permits remote code execution",
+      "description": "### Summary By sending an HTTP request to the dev server, a arbitrary code execution was possible. ### Impact Only apps that match the following condition are affected: - explicitly exposes the Vite dev server to the network (using `--host` or [`server.host` config option](https://vitejs.dev/config/server-options.html#server-host)) ### Details Vite's resolver plugin has `__vite-browser-external: ` virtual module and `__vite-optional-peer-dep: ` virtual module. These modules embedded the module ID, which is derived from the URL, without escaping. The ` ` can be any value, so any code was able to be injected in those modules. Since Vite trusts the module code, there was two problems with this injection. First, the modules referenced by a module are allowed for the `server.fs` check. For example, if the attacker injects `import '/path/to/some-secret-file.txt'`, `/path/to/some-secret-file.txt` can be fetched. Second, Vite uses `eval` to extract the value in the module code for `new Worker` and `import.meta.glob`. By using that functionality, the attacker can make Vite evaluate the injected code on the server. Vite prevents some module / global variables like `exports`, `require` to avoid bugs, but because this is not a security boundary, there's a bypass like `globalThis.process.getBuiltinModule`. ### PoC ```sh printf 'CANARY-SECRET-not-valid-js\\n' > /tmp/decoy-secret.txt # outside the project vite ``` `/tmp/decoy-secret.txt` stands in for any sensitive file outside the allow lis",
+      "published": "2026-12-16T17:26:37Z",
+      "url": "https://osv.dev/vulnerability/GHSA-p4f5-76q4-ffq7",
+      "fetched": "2026-12-16T17:46:19Z"
     }
   ],
   "counts": {
-    "news": 337,
-    "cve": 824,
-    "osv": 29
+    "news": 339,
+    "cve": 857,
+    "osv": 30
   },
   "briefings": []
 }
