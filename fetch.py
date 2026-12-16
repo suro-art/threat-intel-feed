@@ -62,6 +62,36 @@ def _clean(html: str) -> str:
     return re.sub(r"\s+", " ", text).strip()
 
 
+# ---------------------------------------------------------------- zero-day / exploitation signals
+_ITW = [(re.compile(p, re.I), label) for p, label in (
+    (r"zero[- ]?days?\b|\b0[- ]?days?\b", "zero-day"),
+    (r"exploit\w* (?:\S+ ){0,8}exists? in the wild", "exploit in the wild"),
+    (r"exploited in the wild|in[- ]the[- ]wild exploitation|exploitation in the wild", "exploited in the wild"),
+    (r"actively exploited|active(?:ly)? exploitation|under active (?:attack|exploitation)", "actively exploited"),
+    (r"(?:has|have|had|may have) been exploited|(?:is|are) being (?:actively )?exploited|"
+     r"exploited in (?:limited,? |targeted |real-world |ongoing )*attacks|exploited by (?:threat actors|attackers|hackers)",
+     "exploited"),
+    (r"mass[- ]exploit", "mass exploitation"),
+    (r"emergency (?:patch|update|fix|security update)|out[- ]of[- ]band (?:patch|update|security update|fix)",
+     "emergency patch"),
+    (r"exploitation detected", "exploitation detected"),
+)]
+# Phrases that contain "zero day" but are not about exploitation.
+_ITW_SCRUB = re.compile(r"zero[- ]?day (?:initiative|quest)|zeroday\.cloud|\bZDI\b|zero[- ]?day\.cloud", re.I)
+# A signal in the same sentence as a negation ("not aware of ... being exploited") is ignored.
+_ITW_NEG = re.compile(r"\b(?:not|no|never|unaware|without|isn't|aren't|hasn't|haven't|wasn't|weren't)\b", re.I)
+
+
+def exploit_signals(*texts: str | None) -> list[str]:
+    text = _ITW_SCRUB.sub(" ", " ".join(t for t in texts if t))
+    found = set()
+    for sentence in re.split(r"(?<=[.!?])\s+|\n+", text):
+        hits = {label for rx, label in _ITW if rx.search(sentence)}
+        if hits and not _ITW_NEG.search(sentence):
+            found |= hits
+    return sorted(found)
+
+
 # --------------------------------------------------------------------------- news
 
 def fetch_news(sources: list[dict], max_age_h: int) -> tuple[list[dict], list[str]]:
@@ -77,7 +107,12 @@ def fetch_news(sources: list[dict], max_age_h: int) -> tuple[list[dict], list[st
         except Exception as e:  # one bad feed must not kill the run
             errors.append(f"news:{src['name']}: {e}")
             continue
+        include = re.compile(src["include"], re.I) if src.get("include") else None
+        exclude = re.compile(src["exclude"], re.I) if src.get("exclude") else None
         for entry in feed.entries:
+            etitle = entry.get("title") or ""
+            if (include and not include.search(etitle)) or (exclude and exclude.search(etitle)):
+                continue
             published = None
             for key in ("published_parsed", "updated_parsed"):
                 if entry.get(key):
@@ -99,6 +134,7 @@ def fetch_news(sources: list[dict], max_age_h: int) -> tuple[list[dict], list[st
                 "url": link,
                 "published": iso(published) if published else None,
                 "summary": summary[:2000],
+                "exploited": exploit_signals(title, summary),
                 "tags": [t.get("term") for t in entry.get("tags", []) if t.get("term")],
                 "fetched": iso(NOW),
             })
@@ -156,6 +192,7 @@ def fetch_nvd(cfg: dict, since: datetime) -> tuple[list[dict], list[str]]:
                 "cwe": sorted({d["value"] for w in c.get("weaknesses", []) for d in w.get("description", [])}),
                 "cpes": _cpes(c),
                 "description": desc,
+                "exploited": exploit_signals(desc),
                 "references": [ref["url"] for ref in c.get("references", [])][:10],
                 "fetched": iso(NOW),
             })

@@ -32,6 +32,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT))
 import stack as stackmod  # noqa: E402
+from fetch import exploit_signals  # noqa: E402
 
 OUTBOX_FILE = ROOT / "state" / "outbox.json"
 WORK_FILE = ROOT / ".work" / "ai.json"
@@ -154,6 +155,9 @@ def _card(i: dict) -> str:
     else:
         meta = f"Published {e(when)}" if when else ""
     meta_html = f'<div style="font-size:12px;color:#667085;margin-top:2px;">{meta}</div>' if meta else ""
+    if i.get("exploited"):
+        meta_html += (f'<div style="font-size:12px;color:#b42318;font-weight:600;margin-top:2px;">'
+                      f'Exploitation reported: {e(", ".join(i["exploited"]))}</div>')
     return (f'<div style="background:#fff;border-left:4px solid {_tag_color(i)};padding:10px 12px;margin-bottom:8px;">'
             f'<a href="{e(_link(i))}" style="font-weight:600;color:#101828;">{e(_label(i))}</a>{prio}{rw}'
             f'<span style="color:{_tag_color(i)};font-size:12px;font-weight:600;"> · {e(_tag(i))}</span>{meta_html}'
@@ -226,6 +230,8 @@ def build(items: list[dict], ai: dict, stack: stackmod.Stack) -> tuple[str, str,
     by_id = ai.get("by_id", {})
     briefing = ai.get("briefing")
     for i in items:
+        if "exploited" not in i and i["type"] in ("news", "cve"):  # items stored before signals existed
+            i["exploited"] = exploit_signals(i.get("title"), i.get("summary") or i.get("description"))
         i["_ai"] = by_id.get(i["id"])
         i["_hits"] = stackmod.match(stack, i)
         rel = (i["_ai"] or {}).get("stack_relevance")
@@ -240,21 +246,35 @@ def build(items: list[dict], ai: dict, stack: stackmod.Stack) -> tuple[str, str,
     kev = [i for i in vulns if i["type"] == "kev"]
     mal = [i for i in vulns if i.get("malicious")]
     p1 = sum(1 for i in vulns if (i.get("_ai") or {}).get("priority") == "P1")
+    stack_total = sum(1 for i in vulns + news if i["_hits"])
+
+    # Zero-day / actively exploited: every new KEV entry, plus CVEs and news/advisories whose
+    # text reports exploitation (see fetch.exploit_signals). Your stack first, then newest.
+    zd_vulns = sorted((i for i in vulns if i["type"] == "kev" or i.get("exploited")),
+                      key=lambda i: (not i["_hits"], _sort_key(i)))
+    zd_news = sorted((n for n in news if n.get("exploited")), key=lambda n: n.get("published") or "", reverse=True)
+    zd_news.sort(key=lambda n: not n["_hits"])
+    zd_ids = {i["id"] for i in zd_vulns + zd_news}
+    zd_stack = sum(1 for i in zd_vulns + zd_news if i["_hits"])
+    vulns_rest = [i for i in vulns if i["id"] not in zd_ids]
+    news_rest = [n for n in news if n["id"] not in zd_ids]
 
     if stack:
-        mine = [i for i in vulns if i["_hits"]]
-        other = [i for i in vulns if not i["_hits"] and not i.get("malicious")]
+        mine = [i for i in vulns_rest if i["_hits"]]
+        other = [i for i in vulns_rest if not i["_hits"] and not i.get("malicious")]
         other_mal = [i for i in mal if not i["_hits"]]
-        my_news = [n for n in news if n["_hits"]]
-        other_news = [n for n in news if not n["_hits"]]
+        my_news = [n for n in news_rest if n["_hits"]]
+        other_news = [n for n in news_rest if not n["_hits"]]
     else:
         mine, other_mal, my_news = [], [], []
-        other = [i for i in vulns if not i.get("malicious")]
-        other_news = news
+        other = [i for i in vulns_rest if not i.get("malicious")]
+        other_news = news_rest
 
     stamp = datetime.now(IST).strftime("%d %b %Y %H:%M IST")
-    parts = [f"{len(mine)} affecting your stack" if stack else "", f"{p1} P1" if p1 else "",
-             f"{len(kev)} KEV" if kev else "", f"{len(vulns) - len(kev) - len(mal)} CVE/advisories" if not stack else "",
+    n_zd = len(zd_vulns) + len(zd_news)
+    parts = [f"{n_zd} zero-day/exploited" + (f" ({zd_stack} in your stack)" if zd_stack else "") if n_zd else "",
+             f"{stack_total} affecting your stack" if stack else "", f"{p1} P1" if p1 else "",
+             f"{len(vulns) - len(kev) - len(mal)} CVE/advisories" if not stack else "",
              f"{len(mal)} malicious pkg" if mal else "", f"{len(news)} news" if news else ""]
     subject = f"[Threat Intel] {stamp}: " + ", ".join(p for p in parts if p)
 
@@ -263,6 +283,17 @@ def build(items: list[dict], ai: dict, stack: stackmod.Stack) -> tuple[str, str,
     if briefing:
         t += ["== AI analyst briefing ==", briefing["summary"], ""]
         t += [f"{n}. {a}" for n, a in enumerate(briefing.get("top_actions", []), 1)] + [""]
+    if n_zd:
+        t.append(f"== ZERO-DAY / ACTIVELY EXPLOITED: {n_zd} ==")
+        for i in zd_vulns[:MAX_CARDS]:
+            t += _text_line(i, full=True)
+            if i.get("exploited"):
+                t.append(f"  Exploitation reported: {', '.join(i['exploited'])}")
+        for n in zd_news[:MAX_STACK_NEWS]:
+            t.append(f"- [{', '.join(n['exploited'])}] {n['title']} ({n['source']}"
+                     + (f"; {_when(n)}" if _when(n) else "") + ")"
+                     + (f" [YOUR STACK: {_hits_str(n['_hits'])}]" if n["_hits"] else "") + f"\n  {n['url']}")
+        t.append("")
     if stack:
         t.append(f"== Affecting your stack: {len(mine)} ==")
         for i in mine[:MAX_CARDS]:
@@ -288,14 +319,16 @@ def build(items: list[dict], ai: dict, stack: stackmod.Stack) -> tuple[str, str,
     text = "\n".join(t)
 
     # ---------------- HTML (all feed content escaped: it is untrusted input)
-    first_stat = _stat(len(mine), "Affecting your stack", "#175cd3") if stack else _stat(len(kev), "Newly exploited", "#b42318")
+    second_stat = (_stat(stack_total, "Affecting your stack", "#175cd3") if stack
+                   else _stat(len(vulns) - len(kev) - len(mal), "CVEs / advisories", "#c4320a"))
+    third_stat = _stat(p1, "P1 (act now)", "#b42318") if by_id else _stat(len(mal), "Malicious pkgs", "#7a2e0e")
     h = [f"""<!doctype html><html><body style="margin:0;padding:0;background:#f4f5f7;">
 <div style="max-width:720px;margin:0 auto;padding:24px 16px;font-family:-apple-system,Segoe UI,Roboto,Arial,sans-serif;color:#101828;">
 <h1 style="font-size:20px;margin:0 0 4px;">Threat Intel Digest</h1>
 <div style="color:#667085;font-size:13px;margin-bottom:16px;">{e(stamp)} · new since last digest</div>
 <table role="presentation" style="width:100%;border-collapse:collapse;margin-bottom:20px;"><tr>
-{first_stat}{_stat(p1, 'P1 (act now)', '#b42318') if by_id else _stat(len(kev), 'Newly exploited', '#b42318')}
-{_stat(len(mal), 'Malicious pkgs', '#7a2e0e')}{_stat(len(news), 'News', '#344054')}
+{_stat(n_zd, 'Zero-day / exploited', '#b42318')}{second_stat}
+{third_stat}{_stat(len(news), 'News', '#344054')}
 </tr></table>"""]
 
     if briefing:
@@ -306,12 +339,34 @@ def build(items: list[dict], ai: dict, stack: stackmod.Stack) -> tuple[str, str,
 {f'<div style="font-weight:600;font-size:13px;margin-top:10px;">Top actions</div><ol style="margin:4px 0 0;padding-left:20px;font-size:14px;">{acts}</ol>' if acts else ''}
 <div style="font-size:11px;color:#98a2b3;margin-top:8px;">Generated by {e(briefing.get('model'))}. AI output; verify before acting.</div></div>""")
 
+    if n_zd:
+        h.append('<h2 style="font-size:16px;margin:24px 0 10px;border-bottom:2px solid #b42318;color:#b42318;'
+                 f'padding-bottom:4px;">Zero-day / actively exploited ({n_zd})</h2>')
+        if zd_stack:
+            h.append(f'<div style="font-size:13px;font-weight:600;color:#175cd3;margin-bottom:8px;">'
+                     f'{zd_stack} of these match your stack and are listed first.</div>')
+        h += [_card(i) for i in zd_vulns[:MAX_CARDS]]
+        if zd_news:
+            h.append('<div style="font-weight:600;font-size:14px;margin:14px 0 6px;">Reported in news &amp; vendor advisories</div>'
+                     '<ul style="margin:0;padding-left:18px;">')
+            for n in zd_news[:MAX_STACK_NEWS]:
+                mine_tag = _pill("YOUR STACK", "#175cd3") if n["_hits"] else ""
+                h.append(f'<li style="margin-bottom:8px;font-size:14px;">{_pill(", ".join(n["exploited"]), "#b42318")}{mine_tag} '
+                         f'<a href="{e(n["url"])}" style="color:#101828;font-weight:600;">{e(n["title"])}</a>'
+                         f'<br><span style="color:#667085;font-size:12px;">{e(n["source"])}'
+                         f'{" · " + e(_when(n)) if _when(n) else ""}'
+                         f'{" · matches " + e(_hits_str(n["_hits"])) if n["_hits"] else ""}</span></li>')
+            h.append("</ul>" + _more(len(zd_news), MAX_STACK_NEWS))
+
     if stack:
         h.append(_h2(f"Affecting your stack ({len(mine)})"))
+        if zd_stack:
+            h.append(f'<div style="font-size:12px;color:#667085;margin-bottom:6px;">'
+                     f'Plus {zd_stack} exploited item(s) matching your stack, shown above.</div>')
         if mine:
             h += [_card(i) for i in mine[:MAX_CARDS]]
             h.append(_more(len(mine), MAX_CARDS))
-        else:
+        elif not zd_stack:
             h.append('<div style="font-size:14px;color:#667085;">Nothing new matched your stack this time.</div>')
         if my_news:
             h.append('<div style="font-weight:600;font-size:14px;margin:14px 0 6px;">News mentioning your stack</div><ul style="margin:0;padding-left:18px;">')

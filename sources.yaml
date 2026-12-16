@@ -31,6 +31,20 @@ news:
   - name: Sonatype
     url: https://www.sonatype.com/blog/rss.xml
 
+  # ---- Vendor security advisories (first official word on in-the-wild exploitation).
+  # Optional `include` / `exclude`: regex on the entry title.
+  - name: Fortinet PSIRT
+    url: https://filestore.fortinet.com/fortiguard/rss/ir.xml
+  - name: Chrome Releases
+    url: https://chromereleases.googleblog.com/feeds/posts/default
+    include: "Stable Channel Update for Desktop|Extended Stable"
+  - name: Cisco PSIRT
+    url: https://sec.cloudapps.cisco.com/security/center/psirtrss20/CiscoSecurityAdvisory.xml
+  - name: Ivanti Security Advisories
+    url: https://www.ivanti.com/blog/topics/security-advisory/rss
+  # No working RSS (checked 2026-12-16): Citrix/NetScaler, VMware/Broadcom, MSRC blog, Apple.
+  # These remain covered via CISA KEV, NVD, MSRC Update Guide and the news feeds.
+
 cve:
   nvd:
     enabled: true
