@@ -19442,5 +19442,4010 @@
       "https://gitlab.eclipse.org/security/vulnerability-reports/-/work_items/847#note_8387548"
     ],
     "fetched": "2026-12-16T17:46:19Z"
+  },
+  {
+    "id": "cve:CVE-2026-79062",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-79062",
+    "status": "Received",
+    "published": "2026-12-14T20:18:48.747",
+    "last_modified": "2026-12-16T18:19:34.987",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-122"
+    ],
+    "cpes": [],
+    "description": "In wlan, there is a possible out of bounds write due to a missing bounds check. This could lead to remote (proximal/adjacent) code execution with no additional execution privileges needed. User interaction is not needed for exploitation. Patch ID: WCNCR00549997; Issue ID: MSV-12098.",
+    "exploited": [],
+    "references": [
+      "https://www.mediatek.com/product-security-bulletin/December-2026",
+      "http://www.openwall.com/lists/oss-security/2026/12/14/18",
+      "http://www.openwall.com/lists/oss-security/2026/12/15/16",
+      "https://www.kb.cert.org/vuls/id/171529"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-112458",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-112458",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-14T22:18:00.307",
+    "last_modified": "2026-12-16T18:18:41.430",
+    "cvss": 8.2,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:N",
+    "cwe": [
+      "CWE-22"
+    ],
+    "cpes": [],
+    "description": "A path handling issue was addressed with improved validation. This issue is fixed in macOS Golden Gate 27.2, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. A malicious app may be able to break out of its sandbox.",
+    "exploited": [],
+    "references": [
+      "https://support.apple.com/en-us/149521",
+      "https://support.apple.com/en-us/150144",
+      "https://support.apple.com/en-us/150145"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-112527",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-112527",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-14T22:18:01.207",
+    "last_modified": "2026-12-16T18:18:41.740",
+    "cvss": 7.1,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:H",
+    "cwe": [
+      "CWE-125"
+    ],
+    "cpes": [],
+    "description": "An out-of-bounds read was addressed with improved bounds checking. This issue is fixed in iOS 26.7.2 and iPadOS 26.7.2, iOS 27.2 and iPadOS 27.2, macOS Golden Gate 27.2, macOS Sequoia 15.8.4, macOS Tahoe 26.7.2, tvOS 27.2. An app may be able to cause unexpected process termination or disclose process memory.",
+    "exploited": [],
+    "references": [
+      "https://support.apple.com/en-us/149227",
+      "https://support.apple.com/en-us/149230",
+      "https://support.apple.com/en-us/149521",
+      "https://support.apple.com/en-us/149522",
+      "https://support.apple.com/en-us/149524",
+      "https://support.apple.com/en-us/150145"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-112549",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-112549",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-14T22:18:01.423",
+    "last_modified": "2026-12-16T18:18:42.067",
+    "cvss": 8.4,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-125"
+    ],
+    "cpes": [],
+    "description": "An out-of-bounds write issue was addressed with improved bounds checking. This issue is fixed in iOS 26.7.4 and iPadOS 26.7.4, iOS 27.2 and iPadOS 27.2, macOS Golden Gate 27.2, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, visionOS 27.2. An app may be able to cause unexpected system termination or write kernel memory.",
+    "exploited": [],
+    "references": [
+      "https://support.apple.com/en-us/149230",
+      "https://support.apple.com/en-us/149521",
+      "https://support.apple.com/en-us/149526",
+      "https://support.apple.com/en-us/150142",
+      "https://support.apple.com/en-us/150144",
+      "https://support.apple.com/en-us/150145"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-112564",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-112564",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-14T22:18:01.663",
+    "last_modified": "2026-12-16T18:18:42.243",
+    "cvss": 9.8,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-287"
+    ],
+    "cpes": [],
+    "description": "An authorization issue was addressed with improved state management. This issue is fixed in iOS 26.7.4 and iPadOS 26.7.4, iOS 27.2 and iPadOS 27.2. An app may be able to fingerprint the user.",
+    "exploited": [],
+    "references": [
+      "https://support.apple.com/en-us/149230",
+      "https://support.apple.com/en-us/150142"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-112573",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-112573",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-14T22:18:01.977",
+    "last_modified": "2026-12-16T18:18:42.400",
+    "cvss": 7.5,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+    "cwe": [
+      "CWE-200"
+    ],
+    "cpes": [],
+    "description": "A privacy issue was addressed with improved handling of user preferences. This issue is fixed in iOS 26.7.4 and iPadOS 26.7.4, iOS 27.2 and iPadOS 27.2, macOS Golden Gate 27.2, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, visionOS 27.2. An app may be able to identify what other apps a user has installed.",
+    "exploited": [],
+    "references": [
+      "https://support.apple.com/en-us/149230",
+      "https://support.apple.com/en-us/149521",
+      "https://support.apple.com/en-us/149526",
+      "https://support.apple.com/en-us/150142",
+      "https://support.apple.com/en-us/150144",
+      "https://support.apple.com/en-us/150145"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-112574",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-112574",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-14T22:18:02.080",
+    "last_modified": "2026-12-16T18:18:42.567",
+    "cvss": 9.6,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-284"
+    ],
+    "cpes": [],
+    "description": "An authorization issue was addressed with improved state management. This issue is fixed in macOS Golden Gate 27.2, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. A malicious app may be able to break out of its sandbox.",
+    "exploited": [],
+    "references": [
+      "https://support.apple.com/en-us/149521",
+      "https://support.apple.com/en-us/150144",
+      "https://support.apple.com/en-us/150145"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-112581",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-112581",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-14T22:18:02.647",
+    "last_modified": "2026-12-16T18:18:42.737",
+    "cvss": 7.7,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [],
+    "description": "A use-after-free issue was addressed with improved memory management. This issue is fixed in macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. An app may be able to disclose kernel memory.",
+    "exploited": [],
+    "references": [
+      "https://support.apple.com/en-us/150143",
+      "https://support.apple.com/en-us/150144",
+      "https://support.apple.com/en-us/150145"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-112586",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-112586",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-14T22:18:02.967",
+    "last_modified": "2026-12-16T18:18:43.067",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-190"
+    ],
+    "cpes": [],
+    "description": "An integer overflow was addressed with improved input validation. This issue is fixed in macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. Connecting to a malicious Xsan server may cause unexpected system termination or corrupt kernel memory.",
+    "exploited": [],
+    "references": [
+      "https://support.apple.com/en-us/150143",
+      "https://support.apple.com/en-us/150144",
+      "https://support.apple.com/en-us/150145"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-112589",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-112589",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-14T22:18:03.310",
+    "last_modified": "2026-12-16T18:18:43.230",
+    "cvss": 7.0,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-362"
+    ],
+    "cpes": [],
+    "description": "A race condition was addressed with improved handling of symbolic links. This issue is fixed in macOS Golden Gate 27.3. An app may be able to gain root privileges.",
+    "exploited": [],
+    "references": [
+      "https://support.apple.com/en-us/150143"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-113920",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-113920",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-14T22:18:10.343",
+    "last_modified": "2026-12-16T18:18:43.527",
+    "cvss": 9.8,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-119"
+    ],
+    "cpes": [],
+    "description": "The issue was addressed with improved memory handling. This issue is fixed in HomeView Software Version 27.3, iOS 26.7.4 and iPadOS 26.7.4, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, tvOS 27.3, visionOS 27.3, watchOS 27.3. An app may be able to cause unexpected system termination or corrupt process memory.",
+    "exploited": [],
+    "references": [
+      "https://support.apple.com/en-us/150141",
+      "https://support.apple.com/en-us/150142",
+      "https://support.apple.com/en-us/150143",
+      "https://support.apple.com/en-us/150145",
+      "https://support.apple.com/en-us/150146",
+      "https://support.apple.com/en-us/150147",
+      "https://support.apple.com/en-us/150148",
+      "https://support.apple.com/en-us/150186"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-113925",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-113925",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-14T22:18:10.687",
+    "last_modified": "2026-12-16T18:18:43.860",
+    "cvss": 9.8,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-843"
+    ],
+    "cpes": [],
+    "description": "A type confusion issue was addressed with improved checks. This issue is fixed in iOS 26.7.4 and iPadOS 26.7.4, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. An attacker on the local network may cause an unexpected app termination.",
+    "exploited": [],
+    "references": [
+      "https://support.apple.com/en-us/150141",
+      "https://support.apple.com/en-us/150142",
+      "https://support.apple.com/en-us/150143",
+      "https://support.apple.com/en-us/150144",
+      "https://support.apple.com/en-us/150145"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-113926",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-113926",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-14T22:18:10.793",
+    "last_modified": "2026-12-16T18:18:44.100",
+    "cvss": 9.8,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-119"
+    ],
+    "cpes": [],
+    "description": "The issue was addressed with improved memory handling. This issue is fixed in HomeView Software Version 27.3, iOS 26.7.4 and iPadOS 26.7.4, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, tvOS 27.3, visionOS 27.3, watchOS 27.3. An app with arbitrary kernel read and write capability may be able to bypass Pointer Authentication.",
+    "exploited": [],
+    "references": [
+      "https://support.apple.com/en-us/150141",
+      "https://support.apple.com/en-us/150142",
+      "https://support.apple.com/en-us/150143",
+      "https://support.apple.com/en-us/150144",
+      "https://support.apple.com/en-us/150145",
+      "https://support.apple.com/en-us/150146",
+      "https://support.apple.com/en-us/150147",
+      "https://support.apple.com/en-us/150148",
+      "https://support.apple.com/en-us/150186"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-113988",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-113988",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-14T22:18:12.260",
+    "last_modified": "2026-12-16T18:18:44.933",
+    "cvss": 9.8,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [],
+    "description": "A use after free issue was addressed with improved memory management. This issue is fixed in macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. An app may be able to cause unexpected system termination.",
+    "exploited": [],
+    "references": [
+      "https://support.apple.com/en-us/150143",
+      "https://support.apple.com/en-us/150144",
+      "https://support.apple.com/en-us/150145"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-113996",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-113996",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-14T22:18:12.807",
+    "last_modified": "2026-12-16T18:18:45.090",
+    "cvss": 7.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-269"
+    ],
+    "cpes": [],
+    "description": "This issue was addressed with improved state management. This issue is fixed in macOS Golden Gate 27.3. An app may be able to gain root privileges.",
+    "exploited": [],
+    "references": [
+      "https://support.apple.com/en-us/150143"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-114003",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-114003",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-14T22:18:13.307",
+    "last_modified": "2026-12-16T18:18:45.413",
+    "cvss": 7.7,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+    "cwe": [
+      "CWE-284"
+    ],
+    "cpes": [],
+    "description": "A logic issue was addressed with improved restrictions. This issue is fixed in macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. An attacker may gain access to protected parts of the file system.",
+    "exploited": [],
+    "references": [
+      "https://support.apple.com/en-us/150143",
+      "https://support.apple.com/en-us/150144",
+      "https://support.apple.com/en-us/150145"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-114013",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-114013",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-14T22:18:13.833",
+    "last_modified": "2026-12-16T18:18:45.733",
+    "cvss": 9.8,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-787"
+    ],
+    "cpes": [],
+    "description": "An out-of-bounds write issue was addressed with improved bounds checking. This issue is fixed in macOS Golden Gate 27.3. An app may be able to break out of its sandbox.",
+    "exploited": [],
+    "references": [
+      "https://support.apple.com/en-us/150143"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-114014",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-114014",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-14T22:18:13.940",
+    "last_modified": "2026-12-16T18:18:45.890",
+    "cvss": 7.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-787"
+    ],
+    "cpes": [],
+    "description": "An out-of-bounds write issue was addressed with improved bounds checking. This issue is fixed in macOS Golden Gate 27.3. Connecting to a malicious VNC server may lead to unexpected app termination or heap corruption.",
+    "exploited": [],
+    "references": [
+      "https://support.apple.com/en-us/150143"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-132292",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-132292",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-14T22:18:19.267",
+    "last_modified": "2026-12-16T18:18:47.823",
+    "cvss": 9.8,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-787"
+    ],
+    "cpes": [],
+    "description": "An out-of-bounds write issue was addressed with improved input validation. This issue is fixed in macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. A remote attacker may be able to cause unexpected system termination.",
+    "exploited": [],
+    "references": [
+      "https://support.apple.com/en-us/150143",
+      "https://support.apple.com/en-us/150144",
+      "https://support.apple.com/en-us/150145"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-132304",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-132304",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-14T22:18:19.580",
+    "last_modified": "2026-12-16T18:18:48.213",
+    "cvss": 8.2,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:N",
+    "cwe": [
+      "CWE-284"
+    ],
+    "cpes": [],
+    "description": "This issue was addressed with additional entitlement checks. This issue is fixed in macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. A malicious app may be able to break out of its sandbox.",
+    "exploited": [],
+    "references": [
+      "https://support.apple.com/en-us/150143",
+      "https://support.apple.com/en-us/150144",
+      "https://support.apple.com/en-us/150145"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-132305",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-132305",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-14T22:18:19.693",
+    "last_modified": "2026-12-16T18:18:48.393",
+    "cvss": 7.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-190"
+    ],
+    "cpes": [],
+    "description": "An integer overflow was addressed with improved input validation. This issue is fixed in HomeView Software Version 27.3, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, tvOS 27.3, visionOS 27.3. Processing a maliciously crafted USD file may lead to an out-of-bounds write.",
+    "exploited": [],
+    "references": [
+      "https://support.apple.com/en-us/150141",
+      "https://support.apple.com/en-us/150143",
+      "https://support.apple.com/en-us/150146",
+      "https://support.apple.com/en-us/150148",
+      "https://support.apple.com/en-us/150186"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-132309",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-132309",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-14T22:18:20.203",
+    "last_modified": "2026-12-16T18:18:49.173",
+    "cvss": 7.1,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
+    "cwe": [
+      "CWE-863"
+    ],
+    "cpes": [],
+    "description": "An authorization issue was addressed with improved state management. This issue is fixed in macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. A local attacker may gain access to Keychain items.",
+    "exploited": [],
+    "references": [
+      "https://support.apple.com/en-us/150143",
+      "https://support.apple.com/en-us/150144",
+      "https://support.apple.com/en-us/150145"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-132312",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-132312",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-14T22:18:20.317",
+    "last_modified": "2026-12-16T18:18:49.500",
+    "cvss": 9.8,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-787"
+    ],
+    "cpes": [],
+    "description": "An out-of-bounds write issue was addressed with improved bounds checking. This issue is fixed in macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. An app may be able to cause unexpected system termination or write kernel memory.",
+    "exploited": [],
+    "references": [
+      "https://support.apple.com/en-us/150143",
+      "https://support.apple.com/en-us/150144",
+      "https://support.apple.com/en-us/150145"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-132317",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-132317",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-14T22:18:20.830",
+    "last_modified": "2026-12-16T18:18:49.753",
+    "cvss": 7.1,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:N",
+    "cwe": [
+      "CWE-862"
+    ],
+    "cpes": [],
+    "description": "This issue was addressed with improved checks. This issue is fixed in macOS Golden Gate 27.3, macOS Tahoe 26.7.4. An app may be able to capture a user's screen.",
+    "exploited": [],
+    "references": [
+      "https://support.apple.com/en-us/150143",
+      "https://support.apple.com/en-us/150144"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-132318",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-132318",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-14T22:18:20.933",
+    "last_modified": "2026-12-16T18:18:49.977",
+    "cvss": 9.8,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-190"
+    ],
+    "cpes": [],
+    "description": "An integer overflow was addressed with improved input validation. This issue is fixed in macOS Golden Gate 27.3. A remote attacker may be able to cause unexpected application termination or heap corruption.",
+    "exploited": [],
+    "references": [
+      "https://support.apple.com/en-us/150143"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-153096",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-153096",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-16T00:23:32.267",
+    "last_modified": "2026-12-16T18:18:52.810",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-843"
+    ],
+    "cpes": [],
+    "description": "Type confusion in V8 in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+    "exploited": [],
+    "references": [
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+      "https://issues.chromium.org/issues/592453632"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-153098",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-153098",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-16T00:23:32.547",
+    "last_modified": "2026-12-16T18:18:52.987",
+    "cvss": 8.3,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [],
+    "description": "Use after free in Bluetooth in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+    "exploited": [],
+    "references": [
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+      "https://issues.chromium.org/issues/590071820"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-153099",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-153099",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-16T00:23:32.657",
+    "last_modified": "2026-12-16T18:18:53.147",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [],
+    "description": "Use after free in Ruby in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+    "exploited": [],
+    "references": [
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+      "https://issues.chromium.org/issues/591950863"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-153101",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-153101",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-16T00:23:32.893",
+    "last_modified": "2026-12-16T18:18:53.290",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [],
+    "description": "Use after free in CSS in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+    "exploited": [],
+    "references": [
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+      "https://issues.chromium.org/issues/591883281"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-153103",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-153103",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-16T00:23:33.143",
+    "last_modified": "2026-12-16T18:18:53.437",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [],
+    "description": "Use after free in PDF in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+    "exploited": [],
+    "references": [
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+      "https://issues.chromium.org/issues/590071828"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-153104",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-153104",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-16T00:23:33.260",
+    "last_modified": "2026-12-16T18:18:53.580",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [],
+    "description": "Use after free in Parser in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+    "exploited": [],
+    "references": [
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+      "https://issues.chromium.org/issues/590071829"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-153107",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-153107",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-16T00:23:33.627",
+    "last_modified": "2026-12-16T18:18:53.870",
+    "cvss": 9.6,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [],
+    "description": "Use after free in ServiceWorker in Google Chrome prior to 159.0.8154.107 allowed a remote attacker leveraging social engineering to execute arbitrary code outside the sandbox via a crafted Chrome extension. (Chromium security severity: High)",
+    "exploited": [],
+    "references": [
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+      "https://issues.chromium.org/issues/591500833"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-153110",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-153110",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-16T00:23:34.017",
+    "last_modified": "2026-12-16T18:18:54.220",
+    "cvss": 8.3,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [],
+    "description": "Use after free in WebUI in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+    "exploited": [],
+    "references": [
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+      "https://issues.chromium.org/issues/583149616"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-153111",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-153111",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-16T00:23:34.130",
+    "last_modified": "2026-12-16T18:18:54.377",
+    "cvss": 8.3,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-362"
+    ],
+    "cpes": [],
+    "description": "Concurrent execution using shared resource with improper synchronization in FileSystem in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+    "exploited": [],
+    "references": [
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+      "https://issues.chromium.org/issues/584272432"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-153112",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-153112",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-16T00:23:34.247",
+    "last_modified": "2026-12-16T18:18:54.523",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [],
+    "description": "Use after free in CSS in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+    "exploited": [],
+    "references": [
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+      "https://issues.chromium.org/issues/590200884"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-153113",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-153113",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-16T00:23:34.363",
+    "last_modified": "2026-12-16T18:18:54.680",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [],
+    "description": "Use after free in DOM in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+    "exploited": [],
+    "references": [
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+      "https://issues.chromium.org/issues/589812277"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-153114",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-153114",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-16T00:23:34.480",
+    "last_modified": "2026-12-16T18:18:54.827",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-190"
+    ],
+    "cpes": [],
+    "description": "Integer overflow in Core in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+    "exploited": [],
+    "references": [
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+      "https://issues.chromium.org/issues/584004150"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-153116",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-153116",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-16T00:23:34.710",
+    "last_modified": "2026-12-16T18:18:54.980",
+    "cvss": 8.3,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [],
+    "description": "Use after free in Core in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process and leveraged social engineering to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+    "exploited": [],
+    "references": [
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+      "https://issues.chromium.org/issues/590077499"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-153118",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-153118",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-16T00:23:34.930",
+    "last_modified": "2026-12-16T18:18:55.130",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-362"
+    ],
+    "cpes": [],
+    "description": "Concurrent execution using shared resource with improper synchronization in CacheStorage in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+    "exploited": [],
+    "references": [
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+      "https://issues.chromium.org/issues/589800509"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-153122",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-153122",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-16T00:23:35.390",
+    "last_modified": "2026-12-16T18:18:55.327",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [],
+    "description": "Use after free in Scroll in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+    "exploited": [],
+    "references": [
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+      "https://issues.chromium.org/issues/589800514"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-153123",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-153123",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-16T00:23:35.503",
+    "last_modified": "2026-12-16T18:18:55.503",
+    "cvss": 8.3,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [],
+    "description": "Use after free in WebAppInstalls in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process and leveraged social engineering to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+    "exploited": [],
+    "references": [
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+      "https://issues.chromium.org/issues/590077504"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-153124",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-153124",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-16T00:23:35.620",
+    "last_modified": "2026-12-16T18:18:55.643",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [],
+    "description": "Use after free in Layout in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: Critical)",
+    "exploited": [],
+    "references": [
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+      "https://issues.chromium.org/issues/589800521"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-153125",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-153125",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-16T00:23:35.727",
+    "last_modified": "2026-12-16T18:18:55.800",
+    "cvss": 8.3,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [],
+    "description": "Use after free in Serial in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process and leveraged social engineering to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+    "exploited": [],
+    "references": [
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+      "https://issues.chromium.org/issues/585117773"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-153129",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-153129",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-16T00:23:36.180",
+    "last_modified": "2026-12-16T18:18:56.200",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-843"
+    ],
+    "cpes": [],
+    "description": "Type confusion in V8 in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+    "exploited": [],
+    "references": [
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+      "https://issues.chromium.org/issues/592533078"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-153130",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-153130",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-16T00:23:36.293",
+    "last_modified": "2026-12-16T18:18:56.373",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [],
+    "description": "Use after free in Paint in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to potentially execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+    "exploited": [],
+    "references": [
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+      "https://issues.chromium.org/issues/523691608"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-153131",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-153131",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-16T00:23:36.430",
+    "last_modified": "2026-12-16T18:18:56.523",
+    "cvss": 8.1,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-362"
+    ],
+    "cpes": [],
+    "description": "Concurrent execution using shared resource with improper synchronization in Core in Google Chrome on on Windows prior to 159.0.8154.107 allowed a local attacker to potentially execute arbitrary code outside the sandbox via a local program. (Chromium security severity: High)",
+    "exploited": [],
+    "references": [
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+      "https://issues.chromium.org/issues/584006235"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-153133",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-153133",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-16T00:23:36.727",
+    "last_modified": "2026-12-16T18:18:56.680",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-190"
+    ],
+    "cpes": [],
+    "description": "Integer overflow in Workers in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+    "exploited": [],
+    "references": [
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+      "https://issues.chromium.org/issues/590795360"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-153137",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-153137",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-16T00:23:37.260",
+    "last_modified": "2026-12-16T18:18:56.830",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [],
+    "description": "Use after free in Preload in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+    "exploited": [],
+    "references": [
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+      "https://issues.chromium.org/issues/589816930"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-153138",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-153138",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-16T00:23:37.390",
+    "last_modified": "2026-12-16T18:18:56.977",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [],
+    "description": "Use after free in Loader in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+    "exploited": [],
+    "references": [
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+      "https://issues.chromium.org/issues/590435432"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-153141",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-153141",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-16T00:23:37.747",
+    "last_modified": "2026-12-16T18:18:57.117",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [],
+    "description": "Use after free in PDF in Google Chrome prior to 159.0.8154.107 allowed a remote attacker leveraging social engineering to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+    "exploited": [],
+    "references": [
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+      "https://issues.chromium.org/issues/585383535"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-153142",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-153142",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-16T00:23:37.867",
+    "last_modified": "2026-12-16T18:18:57.263",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-121"
+    ],
+    "cpes": [],
+    "description": "Buffer overflow in PDFium in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+    "exploited": [],
+    "references": [
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+      "https://issues.chromium.org/issues/591529584"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-153144",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-153144",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-16T00:23:38.117",
+    "last_modified": "2026-12-16T18:18:57.410",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [],
+    "description": "Use after free in Fullscreen in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+    "exploited": [],
+    "references": [
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+      "https://issues.chromium.org/issues/591946354"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-153147",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-153147",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-16T00:23:38.463",
+    "last_modified": "2026-12-16T18:18:57.697",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-843"
+    ],
+    "cpes": [],
+    "description": "Type confusion in V8 in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+    "exploited": [],
+    "references": [
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+      "https://issues.chromium.org/issues/592434809"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-153150",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-153150",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-16T00:23:38.810",
+    "last_modified": "2026-12-16T18:18:58.140",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [],
+    "description": "Use after free in Preload in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+    "exploited": [],
+    "references": [
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+      "https://issues.chromium.org/issues/567651964"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-153151",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-153151",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-16T00:23:38.930",
+    "last_modified": "2026-12-16T18:18:58.300",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [],
+    "description": "Use after free in DOM in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+    "exploited": [],
+    "references": [
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+      "https://issues.chromium.org/issues/591885440"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-153153",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-153153",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-16T00:23:39.217",
+    "last_modified": "2026-12-16T18:18:58.467",
+    "cvss": 9.6,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [],
+    "description": "Use after free in Sessions in Google Chrome prior to 159.0.8154.107 allowed a remote attacker leveraging social engineering to potentially execute arbitrary code outside the sandbox via a crafted Chrome extension. (Chromium security severity: Low)",
+    "exploited": [],
+    "references": [
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+      "https://issues.chromium.org/issues/585798277"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-153159",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-153159",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-16T00:23:39.967",
+    "last_modified": "2026-12-16T18:19:00.393",
+    "cvss": 7.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [],
+    "description": "Use after free in Extensions in Google Chrome on on Windows prior to 159.0.8154.107 allowed a local attacker to execute arbitrary code outside the sandbox via a local program. (Chromium security severity: High)",
+    "exploited": [],
+    "references": [
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+      "https://issues.chromium.org/issues/583119511"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-153162",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-153162",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-16T00:23:40.320",
+    "last_modified": "2026-12-16T18:19:00.880",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [],
+    "description": "Use after free in XML in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+    "exploited": [],
+    "references": [
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+      "https://issues.chromium.org/issues/590263462"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-153164",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-153164",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-16T00:23:40.550",
+    "last_modified": "2026-12-16T18:19:01.030",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [],
+    "description": "Use after free in Input in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+    "exploited": [],
+    "references": [
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+      "https://issues.chromium.org/issues/591913137"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-153165",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-153165",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-16T00:23:40.660",
+    "last_modified": "2026-12-16T18:19:01.177",
+    "cvss": 7.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [],
+    "description": "Use after free in WebUI in Google Chrome prior to 159.0.8154.107 allowed a local attacker to potentially execute arbitrary code outside the sandbox via UI Interaction. (Chromium security severity: High)",
+    "exploited": [],
+    "references": [
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+      "https://issues.chromium.org/issues/583149235"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-153168",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-153168",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-16T00:23:41.010",
+    "last_modified": "2026-12-16T18:19:01.327",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [],
+    "description": "Use after free in Grid in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+    "exploited": [],
+    "references": [
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+      "https://issues.chromium.org/issues/592157376"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-153169",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-153169",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-16T00:23:41.130",
+    "last_modified": "2026-12-16T18:19:01.480",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [],
+    "description": "Use after free in CSS in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+    "exploited": [],
+    "references": [
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+      "https://issues.chromium.org/issues/591913153"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-153170",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-153170",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-16T00:23:41.253",
+    "last_modified": "2026-12-16T18:19:01.753",
+    "cvss": 8.3,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [],
+    "description": "Use after free in Ozone in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+    "exploited": [],
+    "references": [
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+      "https://issues.chromium.org/issues/578051265"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-153173",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-153173",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-16T00:23:41.603",
+    "last_modified": "2026-12-16T18:19:01.937",
+    "cvss": 7.4,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [],
+    "description": "Use after free in CustomTabs in Google Chrome on on Android prior to 159.0.8154.107 allowed a local attacker leveraging social engineering to execute arbitrary code outside the sandbox via a co-installed app. (Chromium security severity: High)",
+    "exploited": [],
+    "references": [
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+      "https://issues.chromium.org/issues/568899783"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-153174",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-153174",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-16T00:23:41.713",
+    "last_modified": "2026-12-16T18:19:02.123",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [],
+    "description": "Use after free in Inline in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+    "exploited": [],
+    "references": [
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+      "https://issues.chromium.org/issues/591253706"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-153176",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-153176",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-16T00:23:41.953",
+    "last_modified": "2026-12-16T18:19:02.283",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [],
+    "description": "Use after free in Layout in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+    "exploited": [],
+    "references": [
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+      "https://issues.chromium.org/issues/589701327"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-153177",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-153177",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-16T00:23:42.060",
+    "last_modified": "2026-12-16T18:19:02.440",
+    "cvss": 8.3,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [],
+    "description": "Use after free in Input in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+    "exploited": [],
+    "references": [
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+      "https://issues.chromium.org/issues/591253712"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-153178",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-153178",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-16T00:23:42.177",
+    "last_modified": "2026-12-16T18:19:02.603",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [],
+    "description": "Use after free in ViewTransitions in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+    "exploited": [],
+    "references": [
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+      "https://issues.chromium.org/issues/591887568"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-153179",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-153179",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-16T00:23:42.293",
+    "last_modified": "2026-12-16T18:19:02.777",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [],
+    "description": "Use after free in CSS in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+    "exploited": [],
+    "references": [
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+      "https://issues.chromium.org/issues/591253717"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-153181",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-153181",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-16T00:23:42.530",
+    "last_modified": "2026-12-16T18:19:03.100",
+    "cvss": 8.3,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [],
+    "description": "Use after free in WebAppInstalls in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process and leveraged social engineering to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+    "exploited": [],
+    "references": [
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+      "https://issues.chromium.org/issues/584656604"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-153182",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-153182",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-16T00:23:42.657",
+    "last_modified": "2026-12-16T18:19:03.270",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [],
+    "description": "Use after free in XML in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+    "exploited": [],
+    "references": [
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+      "https://issues.chromium.org/issues/573533411"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-153183",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-153183",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-16T00:23:42.777",
+    "last_modified": "2026-12-16T18:19:03.423",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [],
+    "description": "Use after free in CSS in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+    "exploited": [],
+    "references": [
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+      "https://issues.chromium.org/issues/590209766"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-153184",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-153184",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-16T00:23:42.900",
+    "last_modified": "2026-12-16T18:19:03.580",
+    "cvss": 8.3,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-863"
+    ],
+    "cpes": [],
+    "description": "Incorrect authorization in Headless in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+    "exploited": [],
+    "references": [
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+      "https://issues.chromium.org/issues/584295143"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-153187",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-153187",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-16T00:23:43.240",
+    "last_modified": "2026-12-16T18:19:03.737",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [],
+    "description": "Use after free in Inline in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+    "exploited": [],
+    "references": [
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+      "https://issues.chromium.org/issues/591079666"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-153188",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-153188",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-16T00:23:43.360",
+    "last_modified": "2026-12-16T18:19:03.880",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [],
+    "description": "Use after free in CSS in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+    "exploited": [],
+    "references": [
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+      "https://issues.chromium.org/issues/591937780"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-153189",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-153189",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-16T00:23:43.480",
+    "last_modified": "2026-12-16T18:19:04.023",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [],
+    "description": "Use after free in CSS in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+    "exploited": [],
+    "references": [
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+      "https://issues.chromium.org/issues/591937781"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-153190",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-153190",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-16T00:23:43.590",
+    "last_modified": "2026-12-16T18:19:04.170",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [],
+    "description": "Use after free in Ruby in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+    "exploited": [],
+    "references": [
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+      "https://issues.chromium.org/issues/591937782"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-153192",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-153192",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-16T00:23:43.833",
+    "last_modified": "2026-12-16T18:19:04.330",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-843"
+    ],
+    "cpes": [],
+    "description": "Type confusion in V8 in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+    "exploited": [],
+    "references": [
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+      "https://issues.chromium.org/issues/585624822"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-153194",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-153194",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-16T00:23:44.070",
+    "last_modified": "2026-12-16T18:19:04.533",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [],
+    "description": "Use after free in File in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to potentially execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+    "exploited": [],
+    "references": [
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+      "https://issues.chromium.org/issues/589865723"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-153195",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-153195",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-16T00:23:44.220",
+    "last_modified": "2026-12-16T18:19:04.703",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-362"
+    ],
+    "cpes": [],
+    "description": "Concurrent execution using shared resource with improper synchronization in V8 in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+    "exploited": [],
+    "references": [
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+      "https://issues.chromium.org/issues/585624829"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-153196",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-153196",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-16T00:23:44.367",
+    "last_modified": "2026-12-16T18:19:04.917",
+    "cvss": 8.3,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [],
+    "description": "Use after free in WebUI in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+    "exploited": [],
+    "references": [
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+      "https://issues.chromium.org/issues/580286718"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-153197",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-153197",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-16T00:23:44.520",
+    "last_modified": "2026-12-16T18:19:05.083",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [],
+    "description": "Use after free in Layout in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to potentially execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+    "exploited": [],
+    "references": [
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+      "https://issues.chromium.org/issues/591012095"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-153198",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-153198",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-16T00:23:44.660",
+    "last_modified": "2026-12-16T18:19:05.227",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [],
+    "description": "Use after free in Messaging in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+    "exploited": [],
+    "references": [
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+      "https://issues.chromium.org/issues/592597760"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-153199",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-153199",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-16T00:23:44.800",
+    "last_modified": "2026-12-16T18:19:05.380",
+    "cvss": 8.3,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [],
+    "description": "Use after free in Skia in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+    "exploited": [],
+    "references": [
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+      "https://issues.chromium.org/issues/591012098"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-153200",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-153200",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-16T00:23:44.917",
+    "last_modified": "2026-12-16T18:19:05.520",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [],
+    "description": "Use after free in Ruby in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+    "exploited": [],
+    "references": [
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+      "https://issues.chromium.org/issues/591012099"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-153202",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-153202",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-16T00:23:45.160",
+    "last_modified": "2026-12-16T18:19:05.867",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [],
+    "description": "Use after free in DOM in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to potentially execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+    "exploited": [],
+    "references": [
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+      "https://issues.chromium.org/issues/590760710"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-153203",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-153203",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-16T00:23:45.277",
+    "last_modified": "2026-12-16T18:19:06.010",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [],
+    "description": "Use after free in Loader in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+    "exploited": [],
+    "references": [
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+      "https://issues.chromium.org/issues/589824263"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-153204",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-153204",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-16T00:23:45.393",
+    "last_modified": "2026-12-16T18:19:06.163",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [],
+    "description": "Use after free in Geometry in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to potentially execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+    "exploited": [],
+    "references": [
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+      "https://issues.chromium.org/issues/589824264"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-153211",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-153211",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-16T00:23:46.237",
+    "last_modified": "2026-12-16T18:19:06.610",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [],
+    "description": "Use after free in ViewTransitions in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+    "exploited": [],
+    "references": [
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+      "https://issues.chromium.org/issues/591927059"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-153215",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-153215",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-16T00:23:46.810",
+    "last_modified": "2026-12-16T18:19:06.757",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [],
+    "description": "Use after free in Grid in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+    "exploited": [],
+    "references": [
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+      "https://issues.chromium.org/issues/591927073"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-153217",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-153217",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-16T00:23:47.120",
+    "last_modified": "2026-12-16T18:19:06.893",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [],
+    "description": "Use after free in DOMStorage in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+    "exploited": [],
+    "references": [
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+      "https://issues.chromium.org/issues/588924710"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-153219",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-153219",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-16T00:23:47.367",
+    "last_modified": "2026-12-16T18:19:07.047",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [],
+    "description": "Use after free in Frames in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+    "exploited": [],
+    "references": [
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+      "https://issues.chromium.org/issues/589392168"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-153222",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-153222",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-16T00:23:47.737",
+    "last_modified": "2026-12-16T18:19:07.230",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-843"
+    ],
+    "cpes": [],
+    "description": "Type confusion in Workers in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to potentially execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+    "exploited": [],
+    "references": [
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+      "https://issues.chromium.org/issues/589392172"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-153230",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-153230",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-16T00:23:48.680",
+    "last_modified": "2026-12-16T18:19:07.567",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [],
+    "description": "Use after free in Blink in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+    "exploited": [],
+    "references": [
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+      "https://issues.chromium.org/issues/590289210"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-153233",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-153233",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-16T00:23:49.030",
+    "last_modified": "2026-12-16T18:19:07.947",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [],
+    "description": "Use after free in Canvas in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+    "exploited": [],
+    "references": [
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+      "https://issues.chromium.org/issues/590196548"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-153235",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-153235",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-16T00:23:49.270",
+    "last_modified": "2026-12-16T18:19:08.243",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [],
+    "description": "Use after free in DOM in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+    "exploited": [],
+    "references": [
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+      "https://issues.chromium.org/issues/591965513"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-153238",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-153238",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-16T00:23:49.607",
+    "last_modified": "2026-12-16T18:19:08.387",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [],
+    "description": "Use after free in Paint in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+    "exploited": [],
+    "references": [
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+      "https://issues.chromium.org/issues/589094220"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-153239",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-153239",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-16T00:23:49.747",
+    "last_modified": "2026-12-16T18:19:08.527",
+    "cvss": 8.3,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:A/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-122"
+    ],
+    "cpes": [],
+    "description": "Buffer overflow in Device in Google Chrome prior to 159.0.8154.107 allowed an adjacent attacker to execute arbitrary code outside the sandbox via a malicious peripheral. (Chromium security severity: High)",
+    "exploited": [],
+    "references": [
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+      "https://issues.chromium.org/issues/589385544"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-153242",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-153242",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-16T00:23:50.150",
+    "last_modified": "2026-12-16T18:19:08.800",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [],
+    "description": "Use after free in Layout in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to potentially execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+    "exploited": [],
+    "references": [
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+      "https://issues.chromium.org/issues/591409498"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-153244",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-153244",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-16T00:23:50.393",
+    "last_modified": "2026-12-16T18:19:08.943",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-122"
+    ],
+    "cpes": [],
+    "description": "Buffer overflow in V8 in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+    "exploited": [],
+    "references": [
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+      "https://issues.chromium.org/issues/588793692"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-153247",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-153247",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-16T00:23:50.760",
+    "last_modified": "2026-12-16T18:19:09.207",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [],
+    "description": "Use after free in Inline in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+    "exploited": [],
+    "references": [
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+      "https://issues.chromium.org/issues/591244133"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-153248",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-153248",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-16T00:23:50.877",
+    "last_modified": "2026-12-16T18:19:09.347",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [],
+    "description": "Use after free in Animation in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to potentially execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+    "exploited": [],
+    "references": [
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+      "https://issues.chromium.org/issues/584278375"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-153249",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-153249",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-16T00:23:50.990",
+    "last_modified": "2026-12-16T18:19:09.487",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-843"
+    ],
+    "cpes": [],
+    "description": "Type confusion in V8 in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+    "exploited": [],
+    "references": [
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+      "https://issues.chromium.org/issues/589215591"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-153250",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-153250",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-16T00:23:51.107",
+    "last_modified": "2026-12-16T18:19:09.630",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [],
+    "description": "Use after free in DOM in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+    "exploited": [],
+    "references": [
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+      "https://issues.chromium.org/issues/579285865"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-153251",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-153251",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-16T00:23:51.223",
+    "last_modified": "2026-12-16T18:19:09.767",
+    "cvss": 8.3,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [],
+    "description": "Use after free in Desktop in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process and leveraged social engineering to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+    "exploited": [],
+    "references": [
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+      "https://issues.chromium.org/issues/589895018"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-153258",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-153258",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-16T00:23:52.080",
+    "last_modified": "2026-12-16T18:19:10.067",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-590"
+    ],
+    "cpes": [],
+    "description": "Free of non-heap memory in XML in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to potentially execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+    "exploited": [],
+    "references": [
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+      "https://issues.chromium.org/issues/584257394"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-153263",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-153263",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-16T00:23:52.680",
+    "last_modified": "2026-12-16T18:19:10.353",
+    "cvss": 9.0,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-706"
+    ],
+    "cpes": [],
+    "description": "Incorrect reference resolution in Desktop in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process to execute arbitrary code outside the sandbox via crafted network traffic. (Chromium security severity: Low)",
+    "exploited": [],
+    "references": [
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+      "https://issues.chromium.org/issues/582744956"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-153265",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-153265",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-16T00:23:52.923",
+    "last_modified": "2026-12-16T18:19:10.497",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-122"
+    ],
+    "cpes": [],
+    "description": "Buffer overflow in V8 in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+    "exploited": [],
+    "references": [
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+      "https://issues.chromium.org/issues/592581501"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-153266",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-153266",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-16T00:23:53.043",
+    "last_modified": "2026-12-16T18:19:10.637",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-843"
+    ],
+    "cpes": [],
+    "description": "Type confusion in Turbolev in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+    "exploited": [],
+    "references": [
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+      "https://issues.chromium.org/issues/589666176"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-153269",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-153269",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-16T00:23:53.403",
+    "last_modified": "2026-12-16T18:19:10.950",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [],
+    "description": "Use after free in Workers in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+    "exploited": [],
+    "references": [
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+      "https://issues.chromium.org/issues/575891843"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-153270",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-153270",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-16T00:23:53.540",
+    "last_modified": "2026-12-16T18:19:11.097",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [],
+    "description": "Use after free in SVG in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: Critical)",
+    "exploited": [],
+    "references": [
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+      "https://issues.chromium.org/issues/589666181"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-153271",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-153271",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-16T00:23:53.667",
+    "last_modified": "2026-12-16T18:19:11.237",
+    "cvss": 9.6,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [],
+    "description": "Use after free in Sessions in Google Chrome prior to 159.0.8154.107 allowed a remote attacker leveraging social engineering to execute arbitrary code outside the sandbox via a crafted Chrome extension. (Chromium security severity: Medium)",
+    "exploited": [],
+    "references": [
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+      "https://issues.chromium.org/issues/579214222"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-153273",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-153273",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-16T00:23:53.910",
+    "last_modified": "2026-12-16T18:19:11.380",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [],
+    "description": "Use after free in Selection in Google Chrome prior to 159.0.8154.107 allowed a remote attacker leveraging social engineering to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+    "exploited": [],
+    "references": [
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+      "https://issues.chromium.org/issues/591919003"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-153278",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-153278",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-16T00:23:54.513",
+    "last_modified": "2026-12-16T18:19:11.523",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [],
+    "description": "Use after free in WebCodecs in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+    "exploited": [],
+    "references": [
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+      "https://issues.chromium.org/issues/590253993"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-153282",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-153282",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-16T00:23:54.983",
+    "last_modified": "2026-12-16T18:19:11.660",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [],
+    "description": "Use after free in Media in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+    "exploited": [],
+    "references": [
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+      "https://issues.chromium.org/issues/589323181"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-153286",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-153286",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-16T00:23:55.523",
+    "last_modified": "2026-12-16T18:19:11.813",
+    "cvss": 8.3,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [],
+    "description": "Use after free in Accessibility in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process and leveraged social engineering to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+    "exploited": [],
+    "references": [
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+      "https://issues.chromium.org/issues/590106545"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-153289",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-153289",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-16T00:23:55.910",
+    "last_modified": "2026-12-16T18:19:11.960",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-787"
+    ],
+    "cpes": [],
+    "description": "Out of bounds write in V8 in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+    "exploited": [],
+    "references": [
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+      "https://issues.chromium.org/issues/592265138"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-153292",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-153292",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-16T00:23:56.260",
+    "last_modified": "2026-12-16T18:19:12.117",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [],
+    "description": "Use after free in Canvas in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+    "exploited": [],
+    "references": [
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+      "https://issues.chromium.org/issues/589323194"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-153294",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-153294",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-16T00:23:56.517",
+    "last_modified": "2026-12-16T18:19:12.267",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-119"
+    ],
+    "cpes": [],
+    "description": "Memory corruption in ShapeDetection in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to potentially execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+    "exploited": [],
+    "references": [
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+      "https://issues.chromium.org/issues/591866822"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-153296",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-153296",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-16T00:23:56.763",
+    "last_modified": "2026-12-16T18:19:12.600",
+    "cvss": 8.3,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [],
+    "description": "Use after free in Navigation in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+    "exploited": [],
+    "references": [
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+      "https://issues.chromium.org/issues/591378379"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-153301",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-153301",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-16T00:23:57.443",
+    "last_modified": "2026-12-16T18:19:12.943",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-843"
+    ],
+    "cpes": [],
+    "description": "Type confusion in V8 in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+    "exploited": [],
+    "references": [
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+      "https://issues.chromium.org/issues/589412816"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-153302",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-153302",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-16T00:23:57.577",
+    "last_modified": "2026-12-16T18:19:13.113",
+    "cvss": 8.3,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-863"
+    ],
+    "cpes": [],
+    "description": "Incorrect authorization in SiteIsolation in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+    "exploited": [],
+    "references": [
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+      "https://issues.chromium.org/issues/585383377"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-153303",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-153303",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-16T00:23:57.700",
+    "last_modified": "2026-12-16T18:19:13.300",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [],
+    "description": "Use after free in MediaStream in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+    "exploited": [],
+    "references": [
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+      "https://issues.chromium.org/issues/591378381"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-153306",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-153306",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-16T00:23:58.060",
+    "last_modified": "2026-12-16T18:19:13.503",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [],
+    "description": "Use after free in Loader in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+    "exploited": [],
+    "references": [
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+      "https://issues.chromium.org/issues/589555669"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-153308",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-153308",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-16T00:23:58.300",
+    "last_modified": "2026-12-16T18:19:13.823",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-122"
+    ],
+    "cpes": [],
+    "description": "Buffer overflow in ThreadPool in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+    "exploited": [],
+    "references": [
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+      "https://issues.chromium.org/issues/578297817"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-153315",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-153315",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-16T00:23:59.163",
+    "last_modified": "2026-12-16T18:19:14.660",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [],
+    "description": "Use after free in Paint in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: Critical)",
+    "exploited": [],
+    "references": [
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+      "https://issues.chromium.org/issues/589815785"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-153320",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-153320",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-16T00:23:59.753",
+    "last_modified": "2026-12-16T18:19:14.800",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [],
+    "description": "Use after free in Layout in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+    "exploited": [],
+    "references": [
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+      "https://issues.chromium.org/issues/592731119"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-153322",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-153322",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-16T00:24:00.003",
+    "last_modified": "2026-12-16T18:19:14.950",
+    "cvss": 8.3,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [],
+    "description": "Use after free in Bluetooth in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+    "exploited": [],
+    "references": [
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+      "https://issues.chromium.org/issues/591240686"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-153323",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-153323",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-16T00:24:00.127",
+    "last_modified": "2026-12-16T18:19:15.087",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [],
+    "description": "Use after free in Fieldset in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+    "exploited": [],
+    "references": [
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+      "https://issues.chromium.org/issues/591240690"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-153325",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-153325",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-16T00:24:00.383",
+    "last_modified": "2026-12-16T18:19:15.227",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [],
+    "description": "Use after free in CSS in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+    "exploited": [],
+    "references": [
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+      "https://issues.chromium.org/issues/589815788"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-153331",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-153331",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-16T00:24:01.137",
+    "last_modified": "2026-12-16T18:19:15.510",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-787"
+    ],
+    "cpes": [],
+    "description": "Out of bounds write in V8 in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+    "exploited": [],
+    "references": [
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+      "https://issues.chromium.org/issues/587037183"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-154124",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-154124",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-16T14:20:10.750",
+    "last_modified": "2026-12-16T18:19:15.843",
+    "cvss": 7.7,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:C/C:H/I:L/A:L",
+    "cwe": [
+      "CWE-269"
+    ],
+    "cpes": [],
+    "description": "A flaw was found in the Tempo Operator for Red Hat OpenShift distributed tracing. When the operator's Subscription is configured with the ROLEARN environment variable, a user with namespace-level edit or admin permissions can indirectly trigger the creation of a CredentialsRequest custom resource for the operand ServiceAccount, causing AWS cloud credentials to be delivered into the tenant namespace. Depending on the Cloud Credential Operator's credentialsMode, this can expose the cluster's existing AWS credentials (Passthrough mode) or issue new credentials granting list, read, write, and delete permissions across all S3 buckets (Mint mode).",
+    "exploited": [],
+    "references": [
+      "https://access.redhat.com/security/cve/CVE-2026-133354",
+      "https://access.redhat.com/security/cve/CVE-2026-154124",
+      "https://access.redhat.com/security/vulnerabilities/RHSB-2026-022",
+      "https://bugzilla.redhat.com/show_bug.cgi?id=2596870"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-106168",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-106168",
+    "status": "Received",
+    "published": "2026-12-16T18:18:41.080",
+    "last_modified": "2026-12-16T18:18:41.080",
+    "cvss": 8.6,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:H/VI:H/VA:N/SC:H/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:Clear",
+    "cwe": [
+      "CWE-367",
+      "CWE-441"
+    ],
+    "cpes": [],
+    "description": "A Confused Deputy vulnerability in the synchronization process of Google Cloud API Hub prior to 2026-09-23 allowed an authenticated attacker to manipulate pending configuration tasks via a time-of-check to time-of-use (TOCTOU) condition, enabling the exfiltration of OpenAPI specifications, deployment resource names, public endpoints, and operational topology metadata from another tenant's API Gateway.\n\n\nThis vulnerability was mitigated on 23 September 2026, and no customer action is needed.",
+    "exploited": [],
+    "references": [
+      "https://docs.cloud.google.com/apigee/docs/security-bulletins/security-bulletins#gcp-2026-098",
+      "https://docs.cloud.google.com/support/bulletins#gcp-2026-098"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-141969",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-141969",
+    "status": "Received",
+    "published": "2026-12-16T18:18:51.400",
+    "last_modified": "2026-12-16T18:18:51.400",
+    "cvss": 7.2,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-639"
+    ],
+    "cpes": [],
+    "description": "Joomla Extension - phoca.cz - Authorisation bypass through user-controlled key (IDOR) in category view image actions in Phoca Gallery extension 4.0.0-6.1.7 - The delete, publish and unpublish tasks of the category view checked permissions against a category id taken from the request instead of the category of the image, allowing authenticated users with delete permission for one category to delete, publish or unpublish images of other categories.",
+    "exploited": [],
+    "references": [
+      "https://www.phoca.cz/news/1562-phoca-gallery-version-6-1-8-has-been-released",
+      "https://www.phoca.cz/phocagallery"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-144190",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-144190",
+    "status": "Received",
+    "published": "2026-12-16T18:18:51.810",
+    "last_modified": "2026-12-16T18:18:51.810",
+    "cvss": 7.1,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:L/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-22"
+    ],
+    "cpes": [],
+    "description": "Joomla Extension - norrnext.com - Path Traversal in Quantum Manager extension 1.0.0-3.3.0 - The path filter of the file manager only removed parent directory segments written with the directory separator of the operating system. Segments written with a backslash passed the filter, allowing administrators to list, create and delete files and directories outside the configured folder scope.",
+    "exploited": [],
+    "references": [
+      "https://norrnext.com/blog/quantum-manager-3-3-1-security-release",
+      "https://norrnext.com/joomla-extensions/quantum-manager"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-146567",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-146567",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-16T18:18:51.993",
+    "last_modified": "2026-12-16T18:18:52.143",
+    "cvss": 7.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-269"
+    ],
+    "cpes": [],
+    "description": "A flaw was found in SSSD. This flaw allows privilege escalation to root on host systems configured with the Microsoft Entra ID identity provider. When default short-name group mapping is enabled, SSSD derives local Linux system group names directly from group display names defined in Entra ID. An unprivileged user can create an Entra ID security group with a display name matching privileged local system groups, gaining unauthorized root privileges upon logging in.",
+    "exploited": [],
+    "references": [
+      "https://access.redhat.com/security/cve/CVE-2026-146567",
+      "https://bugzilla.redhat.com/show_bug.cgi?id=2592383"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-149818",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-149818",
+    "status": "Received",
+    "published": "2026-12-16T18:18:52.200",
+    "last_modified": "2026-12-16T18:18:52.200",
+    "cvss": 9.2,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-248",
+      "CWE-416"
+    ],
+    "cpes": [],
+    "description": "A use after free and an uncaught exception in the AsyncIO server (grpc.aio) of gRPC Python (grpcio) allow a remote attacker who can connect to the server to cause a denial of service and, on servers with registered methods, memory corruption that can lead to remote code execution, via an HTTP/2 request whose :path header (the method name) is not valid UTF-8. The request is processed before server interceptors and handlers run, including any authentication they perform. Turning the memory corruption into code execution also requires other RPCs that the attacker has open on the same server.",
+    "exploited": [],
+    "references": [
+      "https://github.com/grpc/grpc/commit/2bed7b30629f078bd24d29658aef6d585d754b30",
+      "https://github.com/grpc/grpc/security/advisories/GHSA-7cp4-9h55-9589"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-154139",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-154139",
+    "status": "Deferred",
+    "published": "2026-12-16T18:19:16.427",
+    "last_modified": "2026-12-16T18:19:16.660",
+    "cvss": 8.6,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:A/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-77",
+      "CWE-78"
+    ],
+    "cpes": [],
+    "description": "A vulnerability was identified in Tenda AC6 15.03.05.16. The impacted element is the function R7WebsSecurityHandler of the file /goform/ate of the component ATE Service. The manipulation leads to os command injection. The exploit is publicly available and might be used.",
+    "exploited": [],
+    "references": [
+      "https://github.com/qwq-nm/CVE/tree/main/CVE17",
+      "https://vuldb.com/cve/CVE-2026-154139",
+      "https://vuldb.com/submit/1129666",
+      "https://vuldb.com/vuln/459390",
+      "https://vuldb.com/vuln/459390/cti",
+      "https://www.tenda.com.cn/"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-154140",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-154140",
+    "status": "Deferred",
+    "published": "2026-12-16T18:19:16.700",
+    "last_modified": "2026-12-16T18:19:16.927",
+    "cvss": 8.9,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-119",
+      "CWE-121"
+    ],
+    "cpes": [],
+    "description": "A security flaw has been discovered in Tenda AC18 15.03.05.05. This affects the function formGetPortStatus of the file /bin/httpd. The manipulation of the argument wan.ipv6.en results in stack-based buffer overflow. It is possible to launch the attack remotely. The exploit has been released to the public and may be used for attacks.",
+    "exploited": [],
+    "references": [
+      "https://github.com/qwq-nm/CVE/tree/main/CVE19",
+      "https://vuldb.com/cve/CVE-2026-154140",
+      "https://vuldb.com/submit/1129705",
+      "https://vuldb.com/vuln/459391",
+      "https://vuldb.com/vuln/459391/cti",
+      "https://www.tenda.com.cn/"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-154227",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-154227",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-16T18:19:18.117",
+    "last_modified": "2026-12-16T18:19:18.287",
+    "cvss": 8.5,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:C/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-269"
+    ],
+    "cpes": [],
+    "description": "Source review identified potential unauthorized control of shared Kafka eventing infrastructure through KnativeKafka resources. Its controller can process resources outside the intended namespace when a fail-open admission webhook is unavailable, allowing a tenant resource to affect the shared data plane. Additional endpoint and Secret references may direct privileged operand behavior beyond the tenant's authority.",
+    "exploited": [],
+    "references": [
+      "https://access.redhat.com/security/cve/CVE-2026-133354",
+      "https://access.redhat.com/security/cve/CVE-2026-154227",
+      "https://access.redhat.com/security/vulnerabilities/RHSB-2026-022",
+      "https://bugzilla.redhat.com/show_bug.cgi?id=2596813"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-154347",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-154347",
+    "status": "Received",
+    "published": "2026-12-16T18:19:18.937",
+    "last_modified": "2026-12-16T18:19:18.937",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-407"
+    ],
+    "cpes": [],
+    "description": "fast-csv and @fast-csv/parse before 5.0.9 contain an inefficient algorithmic complexity vulnerability in CsvParserStream._transform() and CsvParserStream.parse() that re-parses the buffered unfinished row on every chunk. Remote attackers can supply CSV input with an unclosed quoted field or no line break, causing quadratic CPU usage and unbounded memory growth that exhausts server resources.",
+    "exploited": [],
+    "references": [
+      "https://github.com/C2FO/fast-csv/blob/v5.0.8/packages/parse/src/CsvParserStream.ts#L74-L112",
+      "https://github.com/C2FO/fast-csv/commit/4fc614925ad4c13c08ecfd8833217303c34d8ad0",
+      "https://github.com/C2FO/fast-csv/commit/df7b43b680f606dbc61f1148c6f6eba288f2ee0b",
+      "https://github.com/C2FO/fast-csv/releases/tag/v5.0.9",
+      "https://github.com/C2FO/fast-csv/security/advisories/GHSA-5c2q-v5mr-xv2r",
+      "https://www.vulncheck.com/advisories/fast-csv-before-5.0.9-denial-of-service-via-unterminated-rows-and-quoted-fields"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-154349",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-154349",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-16T18:19:19.330",
+    "last_modified": "2026-12-16T18:19:19.497",
+    "cvss": 7.0,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-863"
+    ],
+    "cpes": [],
+    "description": "BookStack before 26.12.1 contains an incorrect authorization vulnerability in PermissionsUpdater::updateBookPermissionsFromShelf() that checks only RestrictionsManage, not View, on shelf books. Authenticated users with permission-management rights can POST to /shelves/{slug}/copy-permissions to overwrite hidden books' restrictions and gain read access to them.",
+    "exploited": [],
+    "references": [
+      "https://github.com/BookStackApp/BookStack/blob/v26.12/app/Entities/Tools/PermissionsUpdater.php#L144-L161",
+      "https://github.com/BookStackApp/BookStack/commit/be62c310a52d53944395459b10ab5511f4e31873",
+      "https://github.com/BookStackApp/BookStack/releases/tag/v26.12.1",
+      "https://www.bookstackapp.com/blog/bookstack-release-v26-12-1/",
+      "https://www.vulncheck.com/advisories/bookstack-before-26.12.1-incorrect-authorization-via-shelf-copy-permissions-action"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-154351",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-154351",
+    "status": "Received",
+    "published": "2026-12-16T18:19:19.747",
+    "last_modified": "2026-12-16T18:19:19.747",
+    "cvss": 8.5,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-122"
+    ],
+    "cpes": [],
+    "description": "nhwcodec through 0.3.7+5 contains a heap-based buffer overflow in decode_image() in decoder/nhw_decoder.c that allows attackers to write past allocated buffers via crafted .nhw files. Attackers can set nhw_res segment lengths exceeding bit_len-derived allocation sizes so nhw-dec overflows heap buffers, crashing the decoder or potentially executing code.",
+    "exploited": [],
+    "references": [
+      "https://github.com/rcanut/nhwcodec/blob/v0.3.7%2B5/decoder/nhw_decoder.c#L315-L349",
+      "https://github.com/rcanut/nhwcodec/commit/04e1b718c9f8b0dbb8093bcc89bd4fcbb24c3a61",
+      "https://www.vulncheck.com/advisories/nhwcodec-through-0.3.7-5-heap-buffer-overflow-via-decode-image"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-154353",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-154353",
+    "status": "Received",
+    "published": "2026-12-16T18:19:20.130",
+    "last_modified": "2026-12-16T18:19:20.130",
+    "cvss": 8.5,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-122"
+    ],
+    "cpes": [],
+    "description": "xpopple through 3.04+git20260802 contains a heap-based buffer overflow in XPDFCore::updateTileData() that allows attackers to corrupt heap memory by writing bitmap pixels without clipping to tile dimensions. Attackers can supply a crafted PDF with a very large MediaBox x origin, causing out-of-bounds XPutPixel() writes that crash the xpdf viewer or potentially execute code.",
+    "exploited": [],
+    "references": [
+      "https://bugs.debian.org/1157841",
+      "https://offog.org/code/xpopple/",
+      "https://sources.debian.org/src/xpdf/3.04+git20260802-1/xpdf/PDFCore.cc/#L2093-L2095",
+      "https://sources.debian.org/src/xpdf/3.04+git20260802-1/xpdf/XPDFCore.cc/#L1262-L1290",
+      "https://www.vulncheck.com/advisories/xpopple-through-3.04-git20260802-heap-buffer-overflow-via-xpdfcore-updatetiledata"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-154354",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-154354",
+    "status": "Received",
+    "published": "2026-12-16T18:19:20.327",
+    "last_modified": "2026-12-16T18:19:20.327",
+    "cvss": 8.5,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-787"
+    ],
+    "cpes": [],
+    "description": "nomarch through 1.4 contains an out-of-bounds write vulnerability in readlzw.c that allows attackers to corrupt memory by supplying an unchecked maxstr value for method 127 archive members. Attackers can craft a .arc or .ark archive whose first compressed byte is 30 or more, overflowing the st_chr array when a user lists, tests, or extracts it, causing crashes or potential code execution.",
+    "exploited": [],
+    "references": [
+      "https://bugs.debian.org/1157860",
+      "https://sources.debian.org/src/nomarch/1.4-5.1/readlzw.c/#L280-L296",
+      "https://sources.debian.org/src/nomarch/1.4-5.1/readlzw.c/#L92-L93",
+      "https://www.vulncheck.com/advisories/nomarch-through-1.4-out-of-bounds-write-via-convert-lzw-dynamic-maxstr"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-154361",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-154361",
+    "status": "Received",
+    "published": "2026-12-16T18:19:24.727",
+    "last_modified": "2026-12-16T18:19:24.727",
+    "cvss": 7.1,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-22"
+    ],
+    "cpes": [],
+    "description": "rotki through 1.44.3 contains a path traversal vulnerability in rotkehlchen/api/v1/resources.py that allows API users to write files outside the temporary directory via multipart filenames. Attackers can send absolute paths or ../ sequences to the asset icon or snapshot upload endpoints to create or overwrite image or .csv files.",
+    "exploited": [],
+    "references": [
+      "https://github.com/rotki/rotki/blob/v1.44.3/rotkehlchen/api/v1/resources.py#L2511-L2521",
+      "https://github.com/rotki/rotki/blob/v1.44.3/rotkehlchen/api/v1/resources.py#L3016-L3030",
+      "https://github.com/rotki/rotki/commit/e4904ab0ea926082863db59310dc6ce969865f9e",
+      "https://github.com/rotki/rotki/pull/13795",
+      "https://www.vulncheck.com/advisories/rotki-through-1.44.3-path-traversal-via-multipart-filename-in-uploads"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-154365",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-154365",
+    "status": "Received",
+    "published": "2026-12-16T18:19:27.057",
+    "last_modified": "2026-12-16T18:19:27.057",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-287"
+    ],
+    "cpes": [],
+    "description": "Many Notes before 0.19.0 contains an improper authentication vulnerability in OAuthController::store() that links OAuth identities to existing accounts by matching only email addresses. Attackers controlling an identity provider account with an unverified email matching a victim's can log in through OpenID Connect, Keycloak or Authentik to take over the victim's account and vaults.",
+    "exploited": [],
+    "references": [
+      "https://github.com/brufdev/many-notes/blob/v0.18.1/app/Http/Controllers/Auth/OAuthController.php#L92-L114",
+      "https://github.com/brufdev/many-notes/commit/f21515902373cfe80032cb07f30a6d5bdf36a814",
+      "https://github.com/brufdev/many-notes/issues/151",
+      "https://github.com/brufdev/many-notes/releases/tag/v0.19.0",
+      "https://www.vulncheck.com/advisories/many-notes-before-0.19.0-improper-authentication-via-oauth-email-account-linking"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-154368",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-154368",
+    "status": "Received",
+    "published": "2026-12-16T18:19:27.693",
+    "last_modified": "2026-12-16T18:19:27.693",
+    "cvss": 8.6,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-639"
+    ],
+    "cpes": [],
+    "description": "FeatBit before 6.1.3 contains an authorization bypass vulnerability in DefaultPermissionChecker.IsGrantedAsync() that resolves project and environment resource names without filtering on organization. Authenticated members of any organization can supply another organization's project or environment identifiers to read and modify its projects, environments, SDK keys and feature flags.",
+    "exploited": [],
+    "references": [
+      "https://github.com/featbit/featbit/blob/6.1.2/modules/back-end/src/Api/Authorization/DefaultPermissionChecker.cs#L13-L33",
+      "https://github.com/featbit/featbit/blob/6.1.2/modules/back-end/src/Infrastructure/Services/EntityFrameworkCore/ResourceService.cs#L36-L58",
+      "https://github.com/featbit/featbit/commit/6c2622e92403e3a34b0556426de397a12046a5ef",
+      "https://github.com/featbit/featbit/issues/1048",
+      "https://github.com/featbit/featbit/releases/tag/6.1.3",
+      "https://www.vulncheck.com/advisories/featbit-before-6.1.3-authorization-bypass-via-organization-unscoped-resource-names"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-154373",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-154373",
+    "status": "Deferred",
+    "published": "2026-12-16T18:19:28.770",
+    "last_modified": "2026-12-16T18:19:28.943",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-89"
+    ],
+    "cpes": [],
+    "description": "Worklenz before 3.3.0 contains an sql injection vulnerability in PtTaskStatusesController.updateName that allows authenticated team owners or administrators to execute arbitrary SQL via PUT /api/v1/pt-statuses/name/:id. Attackers can inject SQL through the name, template_id, or id values interpolated into a PL/pgSQL DO block to modify or access other teams' data in the shared database.",
+    "exploited": [],
+    "references": [
+      "https://github.com/Worklenz/worklenz/blob/v3.2.1/worklenz-backend/src/controllers/project-templates/pt-task-statuses-controller.ts#L122-L143",
+      "https://github.com/Worklenz/worklenz/commit/f58c7dbcc68fcda31a5cd4ce68d02af7ea8c37e1",
+      "https://github.com/Worklenz/worklenz/releases/tag/v3.3.0",
+      "https://github.com/Worklenz/worklenz/security/advisories/GHSA-w3xx-j285-mrqf",
+      "https://www.vulncheck.com/advisories/worklenz-before-3.3.0-sql-injection-via-project-template-status-rename-endpoint"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-154377",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-154377",
+    "status": "Received",
+    "published": "2026-12-16T18:19:29.553",
+    "last_modified": "2026-12-16T18:19:29.553",
+    "cvss": 7.1,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-862"
+    ],
+    "cpes": [],
+    "description": "AxonHub before 1.0.0-rc.6 contains a missing authorization vulnerability that allows authenticated users to read other projects' RequestExecution data by querying the GraphQL node resolver. Attackers with any account or service account API key can enumerate sequential RequestExecution IDs on /admin/graphql to read stored LLM request and response bodies and headers.",
+    "exploited": [],
+    "references": [
+      "https://github.com/looplj/axonhub/blob/v1.0.0-rc.5/internal/server/gql/ent.resolvers.go#L341-L349",
+      "https://github.com/looplj/axonhub/blob/v1.0.0-rc.5/internal/server/gql/graphql.go#L309",
+      "https://github.com/looplj/axonhub/commit/6d0373d7e4d5434fbf4e424d66b13e3978e74d7d",
+      "https://github.com/looplj/axonhub/releases/tag/v1.0.0-rc.6",
+      "https://github.com/looplj/axonhub/security/advisories/GHSA-mhgh-8mjg-q657",
+      "https://www.vulncheck.com/advisories/axonhub-before-1.0.0-rc.6-missing-authorization-via-graphql-node-query-on-requestexecution"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-154379",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-154379",
+    "status": "Received",
+    "published": "2026-12-16T18:19:29.920",
+    "last_modified": "2026-12-16T18:19:29.920",
+    "cvss": 7.1,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-73"
+    ],
+    "cpes": [],
+    "description": "October CMS before 4.3.8 contains an arbitrary file read vulnerability that allows authenticated backend users with mail.templates permission to read server files by injecting LESS directives into mail brand color fields. Attackers can set a color value like body_bg that closes the LESS assignment and adds an @import (inline) directive, exposing file contents in the Mail Branding preview and outbound emails.",
+    "exploited": [],
+    "references": [
+      "https://github.com/octobercms/october/blob/v4.3.6/modules/system/models/MailBrandSetting.php#L141-L165",
+      "https://github.com/octobercms/october/commit/22c0725ad6f2de7bcbf01745decdcd0c67338f62",
+      "https://github.com/octobercms/october/releases/tag/v4.3.8",
+      "https://github.com/octobercms/october/security/advisories/GHSA-vjh9-jmjx-pmxg",
+      "https://www.vulncheck.com/advisories/october-cms-before-4.3.8-arbitrary-file-read-via-less-import-injection"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-154382",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-154382",
+    "status": "Received",
+    "published": "2026-12-16T18:19:30.513",
+    "last_modified": "2026-12-16T18:19:30.513",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-22"
+    ],
+    "cpes": [],
+    "description": "Monibuca through 5.1.6 contains a path traversal vulnerability in the LogRotate plugin log download API that allows unauthenticated attackers to read files outside the log directory. Attackers can send URL-encoded ../ sequences in the fileName parameter of /logrotate/api/get to read any file readable by the server process.",
+    "exploited": [],
+    "references": [
+      "https://github.com/langhuihui/monibuca/blob/v5.1.6/plugin/logrotate/api.go#L33-L48",
+      "https://github.com/langhuihui/monibuca/commit/28289ba50dab43dcebbd252e756f0c1b1fef2e76",
+      "https://github.com/langhuihui/monibuca/issues/411",
+      "https://www.vulncheck.com/advisories/monibuca-through-5.1.6-unauthenticated-path-traversal-via-logrotate-log-download-api"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-154385",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-154385",
+    "status": "Received",
+    "published": "2026-12-16T18:19:31.087",
+    "last_modified": "2026-12-16T18:19:31.087",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-212"
+    ],
+    "cpes": [],
+    "description": "Buildbot through 4.4.0rc1 contains an improper removal of sensitive information vulnerability that allows users with build read access to retrieve plaintext secrets from build properties. Attackers, including anonymous users under the default www configuration, can query the builds properties REST API endpoints to obtain util.Secret values persisted unredacted by Properties.setBuildProperties().",
+    "exploited": [],
+    "references": [
+      "https://github.com/buildbot/buildbot/blob/v4.3.0/master/buildbot/data/properties.py#L126-L143",
+      "https://github.com/buildbot/buildbot/blob/v4.3.0/master/buildbot/data/properties.py#L43-L55",
+      "https://github.com/buildbot/buildbot/blob/v4.3.0/master/buildbot/steps/master.py#L194-L208",
+      "https://github.com/buildbot/buildbot/commit/1f13da5b5887638097c7c23eaec8037770e2080a",
+      "https://github.com/buildbot/buildbot/issues/9275",
+      "https://www.vulncheck.com/advisories/buildbot-through-4.4-0rc1-secret-disclosure-via-unredacted-build-properties-api"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-154388",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-154388",
+    "status": "Deferred",
+    "published": "2026-12-16T18:19:31.687",
+    "last_modified": "2026-12-16T18:19:31.860",
+    "cvss": 7.1,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-862"
+    ],
+    "cpes": [],
+    "description": "ntopng through 7.0 contains a missing authorization vulnerability in the REST v2 delete/am_host/alerts.lua and acknowledge/<type>/alerts.lua endpoints that lets authenticated non-administrator users modify alerts. Attackers without the alerts capability can delete all active monitoring alerts and acknowledge alerts across all hosts, networks and interfaces to hide security events.",
+    "exploited": [],
+    "references": [
+      "https://github.com/ntop/ntopng/blob/7.0/scripts/lua/rest/v2/acknowledge/system/alerts.lua#L20-L32",
+      "https://github.com/ntop/ntopng/blob/7.0/scripts/lua/rest/v2/delete/am_host/alerts.lua#L19-L32",
+      "https://github.com/ntop/ntopng/commit/2ff378e9e6ff9533727aa180a241a1319c4e32f6",
+      "https://github.com/ntop/ntopng/commit/8855a1e4557767aff63708888b7844229565fd36",
+      "https://github.com/ntop/ntopng/pull/11261",
+      "https://www.vulncheck.com/advisories/ntopng-through-7.0-missing-authorization-via-rest-v2-alert-delete-and-acknowledge-endpoints"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-154389",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-154389",
+    "status": "Received",
+    "published": "2026-12-16T18:19:31.897",
+    "last_modified": "2026-12-16T18:19:31.897",
+    "cvss": 8.6,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-863"
+    ],
+    "cpes": [],
+    "description": "nopCommerce 4.70.0 through 5.00.2 contains an incorrect authorization vulnerability in ImportManager.ImportCustomersFromXlsxAsync that allows staff users with customer import rights to modify administrator accounts and roles. Attackers can upload a crafted .xlsx file to POST /Admin/Customer/ImportExcel to change administrator e-mails or assign the Administrators role, gaining full store control.",
+    "exploited": [],
+    "references": [
+      "https://github.com/nopSolutions/nopCommerce/blob/release-5.00.2/src/Libraries/Nop.Services/ExportImport/ImportManager.cs#L1969-L1970",
+      "https://github.com/nopSolutions/nopCommerce/blob/release-5.00.2/src/Libraries/Nop.Services/ExportImport/ImportManager.cs#L2124-L2147",
+      "https://github.com/nopSolutions/nopCommerce/blob/release-5.00.2/src/Presentation/Nop.Web/Areas/Admin/Controllers/CustomerController.cs#L1720-L1723",
+      "https://github.com/nopSolutions/nopCommerce/commit/02e7fb412be4f285fc434fa84bfa7ab2de5e21ef",
+      "https://github.com/nopSolutions/nopCommerce/commit/f4a41ef00f08874df5ca9d95c005f44de32c022e",
+      "https://github.com/nopSolutions/nopCommerce/issues/8544",
+      "https://www.vulncheck.com/advisories/nopcommerce-4.70.0-through-5.00.2-privilege-escalation-via-customer-excel-import"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-85466",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-85466",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-16T18:19:35.177",
+    "last_modified": "2026-12-16T18:19:35.340",
+    "cvss": 7.7,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:N/I:H/A:N",
+    "cwe": [
+      "CWE-441"
+    ],
+    "cpes": [],
+    "description": "A flaw was found in quay-bridge-operator. A low-privileged tenant can exploit this by manipulating a Build object's annotation. This manipulation allows the operator to create an ImageStreamImport in a victim namespace, overwriting the victim's ImageStreamTag with an attacker-controlled image. This leads to a cross-tenant supply-chain compromise, where other deployments or builds referencing the overwritten tag will pull and run the malicious image.",
+    "exploited": [],
+    "references": [
+      "https://access.redhat.com/security/cve/CVE-2026-85466",
+      "https://bugzilla.redhat.com/show_bug.cgi?id=2528216"
+    ],
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "kev:CVE-2022-32793",
+    "type": "kev",
+    "source": "CISA KEV",
+    "cve_id": "CVE-2022-32793",
+    "vendor": "Apple",
+    "product": "Multiple Products",
+    "title": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
+    "date_added": "2026-12-16",
+    "due_date": "2026-12-19",
+    "ransomware_use": "Unknown",
+    "description": "Apple iOS, iPadOS, macOS, tvOS, and watchOS contain an out-of-bounds write vulnerability in the GPU Drivers component that may allow an application to disclose kernel memory.",
+    "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "kev:CVE-2022-26771",
+    "type": "kev",
+    "source": "CISA KEV",
+    "cve_id": "CVE-2022-26771",
+    "vendor": "Apple",
+    "product": "Multiple Products",
+    "title": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
+    "date_added": "2026-12-16",
+    "due_date": "2026-12-19",
+    "ransomware_use": "Unknown",
+    "description": "Apple iOS, iPadOS, watchOS, and tvOS contain a memory corruption vulnerability that could allow a malicious application to execute arbitrary code with kernel privileges. Apple identifies the affected component as IOSurfaceAccelerator.",
+    "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "kev:CVE-2024-3157",
+    "type": "kev",
+    "source": "CISA KEV",
+    "cve_id": "CVE-2024-3157",
+    "vendor": "Google",
+    "product": "Chromium",
+    "title": "Google Chromium Out-of-Bounds Write Vulnerability",
+    "date_added": "2026-12-16",
+    "due_date": "2026-12-30",
+    "ransomware_use": "Unknown",
+    "description": "Google Chromium contains an out-of-bounds write vulnerability in the Compositing component that may allow a remote attacker who has compromised the GPU process to potentially perform a sandbox escape via specific UI gestures. This vulnerability could affect multiple web browsers that utilize Chromium, including, but not limited to, Google Chrome, Microsoft Edge, and Opera.",
+    "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "kev:CVE-2026-120017",
+    "type": "kev",
+    "source": "CISA KEV",
+    "cve_id": "CVE-2026-120017",
+    "vendor": "SAP",
+    "product": "NetWeaver AS ABAP and ABAP Platform",
+    "title": "SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability",
+    "date_added": "2026-12-16",
+    "due_date": "2026-12-19",
+    "ransomware_use": "Unknown",
+    "description": "SAP NetWeaver AS ABAP and ABAP Platform contain an improper verification of cryptographic signature vulnerability that, under certain configurations, could allow an unauthenticated attacker to bypass authentication and impersonate users, including privileged accounts. Successful exploitation could result in full system compromise, potentially affecting connected systems.",
+    "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "kev:CVE-2025-29927",
+    "type": "kev",
+    "source": "CISA KEV",
+    "cve_id": "CVE-2025-29927",
+    "vendor": "Vercel",
+    "product": "Next.js",
+    "title": "Vercel Next.js Improper Authorization Vulnerability",
+    "date_added": "2026-12-16",
+    "due_date": "2026-12-19",
+    "ransomware_use": "Unknown",
+    "description": "\"Vercel Next.js contains an improper authorization vulnerability that could allow an attacker to bypass authorization checks when an application relies on Next.js middleware to enforce them. This could allow unauthorized access to protected application resources.",
+    "required_action": "Apply mitigations per vendor instructions, follow applicable BOD 22-01 guidance for cloud services, or discontinue use of the product if mitigations are unavailable.",
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "kev:CVE-2026-86934",
+    "type": "kev",
+    "source": "CISA KEV",
+    "cve_id": "CVE-2026-86934",
+    "vendor": "Claris",
+    "product": "FileMaker Server",
+    "title": "Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability",
+    "date_added": "2026-12-16",
+    "due_date": "2026-12-19",
+    "ransomware_use": "Unknown",
+    "description": "Claris FileMaker Server contains an authorization bypass vulnerability that could allow a request containing an extended privilege header to bypass the disabled Custom Web Publishing with XML setting and access the XML Web Publishing interface.",
+    "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "kev:CVE-2026-58072",
+    "type": "kev",
+    "source": "CISA KEV",
+    "cve_id": "CVE-2026-58072",
+    "vendor": "Veeam",
+    "product": "Service Provider Console",
+    "title": "Veeam Service Provider Console Path Traversal Vulnerability",
+    "date_added": "2026-12-16",
+    "due_date": "2026-12-19",
+    "ransomware_use": "Unknown",
+    "description": "Veeam Service Provider Console contains a path traversal vulnerability that could allow an attacker to write arbitrary files to the management server, potentially resulting in remote code execution.",
+    "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "kev:CVE-2026-58073",
+    "type": "kev",
+    "source": "CISA KEV",
+    "cve_id": "CVE-2026-58073",
+    "vendor": "Veeam",
+    "product": "Service Provider Console",
+    "title": "Veeam Service Provider Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+    "date_added": "2026-12-16",
+    "due_date": "2026-12-19",
+    "ransomware_use": "Unknown",
+    "description": "Veeam Service Provider Console contains an authentication bypass using an alternate path or channel vulnerability that could allow an unauthenticated attacker to impersonate a managed agent and obtain that agent’s credentials.",
+    "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "kev:CVE-2026-41225",
+    "type": "kev",
+    "source": "CISA KEV",
+    "cve_id": "CVE-2026-41225",
+    "vendor": "F5",
+    "product": "BIG-IP",
+    "title": "F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability",
+    "date_added": "2026-12-16",
+    "due_date": "2026-12-19",
+    "ransomware_use": "Unknown",
+    "description": "F5 BIG-IP contains an incorrect use of privileged APIs vulnerability in iControl REST that could allow a highly privileged, authenticated attacker with at least the Manager role to create configuration objects that run arbitrary commands.",
+    "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "kev:CVE-2025-54249",
+    "type": "kev",
+    "source": "CISA KEV",
+    "cve_id": "CVE-2025-54249",
+    "vendor": "Adobe",
+    "product": "Experience Manager",
+    "title": "Adobe Experience Manager Server-Side Request Forgery Vulnerability",
+    "date_added": "2026-12-16",
+    "due_date": "2026-12-30",
+    "ransomware_use": "Unknown",
+    "description": "Adobe Experience Manager contains a server-side request forgery vulnerability that could allow a low-privileged attacker to manipulate server-side requests, bypass security controls, and obtain unauthorized read access",
+    "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "kev:CVE-2025-4576",
+    "type": "kev",
+    "source": "CISA KEV",
+    "cve_id": "CVE-2025-4576",
+    "vendor": "Liferay",
+    "product": "Portal and DXP",
+    "title": "Liferay Portal and DXP Cross-Site Scripting Vulnerability",
+    "date_added": "2026-12-16",
+    "due_date": "2026-12-19",
+    "ransomware_use": "Unknown",
+    "description": "Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the blogs component that could allow an unauthenticated remote attacker to inject JavaScript into a blog entry’s cover image caption. The script could execute in a user’s browser.",
+    "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "kev:CVE-2025-4123",
+    "type": "kev",
+    "source": "CISA KEV",
+    "cve_id": "CVE-2025-4123",
+    "vendor": "Grafana",
+    "product": "Grafana",
+    "title": "Grafana Cross-Site Scripting and Open Redirect Vulnerability",
+    "date_added": "2026-12-16",
+    "due_date": "2026-12-30",
+    "ransomware_use": "Unknown",
+    "description": "Grafana contains a cross-site scripting involving client-side path traversal and an open redirect vulnerability where an attacker could redirect a user to a site hosting a malicious frontend plugin, resulting in arbitrary JavaScript execution in the user’s browser. If the Grafana Image Renderer plugin is installed, the open redirect could also enable server-side request forgery and unauthorized reading of resources.",
+    "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "kev:CVE-2025-4388",
+    "type": "kev",
+    "source": "CISA KEV",
+    "cve_id": "CVE-2025-4388",
+    "vendor": "Liferay",
+    "product": "Portal and DXP",
+    "title": "Liferay Portal and DXP Cross-Site Scripting Vulnerability",
+    "date_added": "2026-12-16",
+    "due_date": "2026-12-19",
+    "ransomware_use": "Unknown",
+    "description": "Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the Marketplace App Manager component that could allow an unauthenticated remote attacker to inject JavaScript that executes in a user’s browser.",
+    "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "kev:CVE-2025-46337",
+    "type": "kev",
+    "source": "CISA KEV",
+    "cve_id": "CVE-2025-46337",
+    "vendor": "ADOdb",
+    "product": "ADOdb",
+    "title": "ADOdb SQL Injection Vulnerability",
+    "date_added": "2026-12-16",
+    "due_date": "2026-12-19",
+    "ransomware_use": "Unknown",
+    "description": "ADOdb contains an SQL injection vulnerability that could allow an attacker to execute arbitrary SQL statements when an application connects to a PostgreSQL database and passes user-supplied data to the affected pg_insert_id() method.",
+    "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "kev:CVE-2024-38474",
+    "type": "kev",
+    "source": "CISA KEV",
+    "cve_id": "CVE-2024-38474",
+    "vendor": "Apache",
+    "product": "HTTP Server",
+    "title": "Apache HTTP Server Improper Encoding or Escaping of Output Vulnerability",
+    "date_added": "2026-12-16",
+    "due_date": "2026-12-19",
+    "ransomware_use": "Unknown",
+    "description": "Apache HTTP Server contains an improper encoding or escaping of output vulnerability in mod_rewrite that could allow an attacker to execute scripts in directories permitted by the server configuration but not directly reachable by a URL, or disclose the source of scripts intended to execute as CGI. Exploitability depends on the server’s rewrite rules and configuration.",
+    "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "kev:CVE-2024-25608",
+    "type": "kev",
+    "source": "CISA KEV",
+    "cve_id": "CVE-2024-25608",
+    "vendor": "Liferay",
+    "product": "Portal and DXP",
+    "title": "Liferay Portal and DXP Open Redirect Vulnerability",
+    "date_added": "2026-12-16",
+    "due_date": "2026-12-30",
+    "ransomware_use": "Unknown",
+    "description": "Liferay Portal and Liferay DXP contain an open redirect vulnerability that could allow a remote attacker to bypass redirect validation and send users to an arbitrary external URL.",
+    "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "kev:CVE-2024-37152",
+    "type": "kev",
+    "source": "CISA KEV",
+    "cve_id": "CVE-2024-37152",
+    "vendor": "Argo Project",
+    "product": "Argo CD",
+    "title": "Argo Project Argo CD Improper Authentication Vulnerability",
+    "date_added": "2026-12-16",
+    "due_date": "2026-12-19",
+    "ransomware_use": "Unknown",
+    "description": "Argo CD contains an improper authentication vulnerability that could allow an unauthenticated attacker to access settings through the /api/v1/settings endpoint. The affected response hides other sensitive settings but exposes the passwordPattern setting.",
+    "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "kev:CVE-2023-45648",
+    "type": "kev",
+    "source": "CISA KEV",
+    "cve_id": "CVE-2023-45648",
+    "vendor": "Apache",
+    "product": "Tomcat",
+    "title": "Apache Tomcat Improper Input Validation Vulnerability",
+    "date_added": "2026-12-16",
+    "due_date": "2026-12-19",
+    "ransomware_use": "Unknown",
+    "description": "Apache Tomcat contains an improper input validation vulnerability in the parsing of HTTP trailer headers. An unauthenticated remote attacker can submit a specially crafted invalid trailer header that may cause Tomcat to treat a single request as multiple requests, potentially enabling HTTP request smuggling when Tomcat is deployed behind a reverse proxy.",
+    "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "kev:CVE-2022-0342",
+    "type": "kev",
+    "source": "CISA KEV",
+    "cve_id": "CVE-2022-0342",
+    "vendor": "Zyxel",
+    "product": "Multiple Firewalls",
+    "title": "Zyxel Multiple Firewalls Improper Authentication Vulnerability",
+    "date_added": "2026-12-16",
+    "due_date": "2026-12-19",
+    "ransomware_use": "Unknown",
+    "description": "Zyxel USG/ZyWALL, USG FLEX, ATP, VPN, and NSG series firewalls contain an improper authentication vulnerability in the CGI program due to a lack of a proper access control mechanism. An unauthenticated remote attacker could exploit this vulnerability to bypass web authentication and obtain administrative access to an affected device.",
+    "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "kev:CVE-2026-142383",
+    "type": "kev",
+    "source": "CISA KEV",
+    "cve_id": "CVE-2026-142383",
+    "vendor": "Fortinet",
+    "product": "FortiWeb",
+    "title": "Fortinet FortiWeb Path Traversal Vulnerability",
+    "date_added": "2026-12-16",
+    "due_date": "2026-12-19",
+    "ransomware_use": "Unknown",
+    "description": "Fortinet FortiWeb contains a path traversal vulnerability in the GUI that may allow an unauthenticated remote attacker to bypass authentication and execute requests as an administrator.",
+    "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "fetched": "2026-12-16T18:31:14Z"
+  },
+  {
+    "id": "kev:CVE-2026-131524",
+    "type": "kev",
+    "source": "CISA KEV",
+    "cve_id": "CVE-2026-131524",
+    "vendor": "Cisco",
+    "product": "Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software",
+    "title": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability",
+    "date_added": "2026-12-16",
+    "due_date": "2026-12-19",
+    "ransomware_use": "Unknown",
+    "description": "Cisco Secure Firewall ASA Software and Secure Firewall FTD Software contain a heap-based buffer overflow vulnerability that could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device.",
+    "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "fetched": "2026-12-16T18:31:14Z"
   }
 ]
