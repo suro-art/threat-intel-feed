@@ -7,6 +7,8 @@ stack contents. Format: see docs/tech-stack-template.txt.
 
 from __future__ import annotations
 
+import base64
+import binascii
 import os
 import re
 from dataclasses import dataclass, field
@@ -29,6 +31,12 @@ class Stack:
     def __bool__(self) -> bool:
         return bool(self.tech or self.pkgs)
 
+    def summary(self) -> str:
+        """Counts only: safe to print in public CI logs."""
+        vp = sum(1 for t in self.tech if t.vendor)
+        return (f"{len(self.tech) + len(self.pkgs)} entries "
+                f"({vp} vendor/product, {len(self.pkgs)} packages, {len(self.tech) - vp} free-form keyword lines)")
+
 
 def _norm(s: str | None) -> str:
     return re.sub(r"[\s/]+", "_", (s or "").strip().lower())
@@ -38,10 +46,30 @@ def _kw(phrase: str) -> re.Pattern:
     return re.compile(r"(?<![\w-])" + re.escape(phrase.strip()) + r"(?![\w-])", re.IGNORECASE)
 
 
+def _decode_b64(value: str) -> str:
+    data = base64.b64decode("".join(value.split()), validate=False)
+    if data[:2] in (b"\xff\xfe", b"\xfe\xff") or (len(data) > 1 and data[1:2] == b"\x00"):
+        return data.decode("utf-16")  # e.g. PowerShell [Text.Encoding]::Unicode
+    return data.decode("utf-8-sig", errors="replace")
+
+
+def _source() -> str:
+    """TECH_STACK (plain text) or TECH_INVENTORY_B64 (base64 of the same file)."""
+    if os.environ.get("TECH_STACK", "").strip():
+        return os.environ["TECH_STACK"]
+    b64 = os.environ.get("TECH_INVENTORY_B64", "").strip()
+    if b64:
+        try:
+            return _decode_b64(b64)
+        except (binascii.Error, ValueError, UnicodeDecodeError):
+            print("::warning::TECH_INVENTORY_B64 is not valid base64; stack filter disabled.")
+    return ""
+
+
 def load(text: str | None = None) -> Stack:
-    text = os.environ.get("TECH_STACK", "") if text is None else text
+    text = _source() if text is None else text
     tech, pkgs, raw = [], set(), []
-    for line in text.splitlines():
+    for line in text.replace("\r", "").splitlines():
         line = line.strip()
         if not line or line.startswith("#") or line.startswith("["):
             continue
@@ -50,6 +78,11 @@ def load(text: str | None = None) -> Stack:
             parts = [p.strip() for p in line[4:].split("|")]
             if len(parts) >= 2 and parts[0] and parts[1]:
                 pkgs.add((parts[0].lower(), parts[1].lower()))
+            continue
+        if "|" not in line:
+            # Free-form line (e.g. "FortiGate 7.2"): match it as a keyword phrase.
+            if len(line) >= 3:
+                tech.append(Tech("", "", [_kw(line)], line))
             continue
         parts = [p.strip() for p in line.split("|")]
         if not parts[0]:

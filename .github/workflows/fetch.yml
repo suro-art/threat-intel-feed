@@ -71,6 +71,14 @@ jobs:
           NVD_API_KEY: ${{ secrets.NVD_API_KEY }}
         run: python fetch.py
 
+      # Prints counts only (never contents) so you can confirm the secret parsed.
+      - name: Check tech stack
+        continue-on-error: true
+        env:
+          TECH_STACK: ${{ secrets.TECH_STACK }}
+          TECH_INVENTORY_B64: ${{ secrets.TECH_INVENTORY_B64 }}
+        run: python -c "import stack; s = stack.load(); print('Tech stack:', s.summary() if s else 'not set')"
+
       # Claude assesses new vulnerabilities. Never blocks the email: on any failure
       # the digest just goes out without AI annotations.
       - name: AI assessment
@@ -78,6 +86,7 @@ jobs:
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           TECH_STACK: ${{ secrets.TECH_STACK }}
+          TECH_INVENTORY_B64: ${{ secrets.TECH_INVENTORY_B64 }}
         run: python assess.py
 
       # Sends only what's new since the last successful email; skips if nothing new.
@@ -92,6 +101,7 @@ jobs:
           DIGEST_TO: ${{ secrets.DIGEST_TO }}
           DIGEST_FROM: ${{ secrets.DIGEST_FROM }}
           TECH_STACK: ${{ secrets.TECH_STACK }}
+          TECH_INVENTORY_B64: ${{ secrets.TECH_INVENTORY_B64 }}
         run: python digest.py
 
       - name: Commit new data

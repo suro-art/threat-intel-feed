@@ -319,7 +319,9 @@ def main() -> int:
     ai = json.loads(WORK_FILE.read_text(encoding="utf-8")) if WORK_FILE.exists() else {}
     stack = stackmod.load()
     subject, text, html = build(items, ai, stack)
-    print(f"Digest built: {len(items)} items, AI notes: {'yes' if ai else 'no'}, stack filter: {'on' if stack else 'off'}")
+    matched = sum(1 for i in items if i.get("_hits"))
+    print(f"Digest built: {len(items)} items, AI notes: {'yes' if ai else 'no'}, "
+          f"stack filter: {'on, ' + stack.summary() + f', {matched} items matched' if stack else 'off'}")
 
     if "--dry-run" in sys.argv:
         (ROOT / "digest_preview.html").write_text(html, encoding="utf-8")
