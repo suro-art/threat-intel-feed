@@ -118,6 +118,38 @@ def _when(i: dict) -> str:
     return dt.astimezone(IST).strftime("%d %b %Y, %H:%M IST")
 
 
+def _news_cves(n: dict, limit: int = 4) -> str:
+    """CVE IDs named in a news item / vendor advisory (title + summary), e.g. 'CVE-2026-1, CVE-2026-2 +3 more'."""
+    ids = list(dict.fromkeys(CVE_RE.findall(f"{n.get('title') or ''} {n.get('summary') or ''}")))
+    if not ids:
+        return ""
+    return ", ".join(ids[:limit]) + (f" +{len(ids) - limit} more" if len(ids) > limit else "")
+
+
+def _news_cves_html(n: dict) -> str:
+    c = _news_cves(n)
+    return f' <span style="color:#b54708;font-size:12px;font-weight:600;">{e(c)}</span>' if c else ""
+
+
+def _is_late(i: dict, cutoff: datetime | None) -> bool:
+    """NVD CVE published before `cutoff`: an older CVE that only now (re)entered the feed
+    because NVD scored, re-analysed or modified it."""
+    if cutoff is None or i["type"] != "cve" or not i.get("published"):
+        return False
+    try:
+        pub = datetime.fromisoformat(i["published"].replace("Z", "+00:00"))
+    except ValueError:
+        return False
+    return (pub if pub.tzinfo else pub.replace(tzinfo=timezone.utc)) < cutoff
+
+
+def _status_line(i: dict) -> str:
+    """'published 08 Dec 2026, 11:47 IST · NVD status: Analyzed, updated 16 Dec 2026, 03:21 IST'"""
+    upd = _when({"type": "cve", "published": i.get("last_modified")}) if i.get("last_modified") else ""
+    return (f"published {_when(i)} · NVD status: {i.get('status') or 'unknown'}"
+            + (f", updated {upd}" if upd else ""))
+
+
 def _hits_str(hits: list[str]) -> str:
     return ", ".join(hits[:3]) + (f" +{len(hits) - 3} more" if len(hits) > 3 else "")
 
@@ -207,7 +239,7 @@ def _news_html(items: list[dict]) -> list[str]:
             when = _when(n)
             when_html = f'<br><span style="color:#98a2b3;font-size:12px;">{e(when)}</span>' if when else ""
             h.append(f'<li style="margin-bottom:6px;font-size:14px;"><a href="{e(n["url"])}" style="color:#175cd3;">'
-                     f'{e(n["title"])}</a>{tag}{when_html}</li>')
+                     f'{e(n["title"])}</a>{_news_cves_html(n)}{tag}{when_html}</li>')
         h.append("</ul>" + _more(len(its), MAX_NEWS_PER_SOURCE))
     return h
 
@@ -219,14 +251,16 @@ def _news_text(items: list[dict]) -> list[str]:
         by_src.setdefault(n["source"], []).append(n)
     for src, its in by_src.items():
         t.append(f"-- {src} ({len(its)})")
-        t += [f"- {n['title']}" + (f" ({_when(n)})" if _when(n) else "") + f"\n  {n['url']}"
+        t += [f"- {n['title']}" + (f" [{_news_cves(n)}]" if _news_cves(n) else "")
+              + (f" ({_when(n)})" if _when(n) else "") + f"\n  {n['url']}"
               for n in its[:MAX_NEWS_PER_SOURCE]]
     return t
 
 
 # --------------------------------------------------------------------------- build
 
-def build(items: list[dict], ai: dict, stack: stackmod.Stack) -> tuple[str, str, str]:
+def build(items: list[dict], ai: dict, stack: stackmod.Stack, late_days: int = 0) -> tuple[str, str, str]:
+    cutoff = datetime.now(timezone.utc) - timedelta(days=late_days) if late_days > 0 else None
     by_id = ai.get("by_id", {})
     briefing = ai.get("briefing")
     for i in items:
@@ -256,7 +290,14 @@ def build(items: list[dict], ai: dict, stack: stackmod.Stack) -> tuple[str, str,
     zd_news.sort(key=lambda n: not n["_hits"])
     zd_ids = {i["id"] for i in zd_vulns + zd_news}
     zd_stack = sum(1 for i in zd_vulns + zd_news if i["_hits"])
-    vulns_rest = [i for i in vulns if i["id"] not in zd_ids]
+    # Older CVEs whose NVD status changed (late scoring / re-analysis) get their own section,
+    # your stack first. Exploited ones stay in the zero-day section above.
+    late = sorted((i for i in vulns if i["id"] not in zd_ids and _is_late(i, cutoff)),
+                  key=lambda i: (not i["_hits"], _sort_key(i)))
+    late_ids = {i["id"] for i in late}
+    late_mine = [i for i in late if i["_hits"]]
+    late_other = [i for i in late if not i["_hits"]]
+    vulns_rest = [i for i in vulns if i["id"] not in zd_ids and i["id"] not in late_ids]
     news_rest = [n for n in news if n["id"] not in zd_ids]
 
     if stack:
@@ -275,7 +316,8 @@ def build(items: list[dict], ai: dict, stack: stackmod.Stack) -> tuple[str, str,
     parts = [f"{n_zd} zero-day/exploited" + (f" ({zd_stack} in your stack)" if zd_stack else "") if n_zd else "",
              f"{stack_total} affecting your stack" if stack else "", f"{p1} P1" if p1 else "",
              f"{len(vulns) - len(kev) - len(mal)} CVE/advisories" if not stack else "",
-             f"{len(mal)} malicious pkg" if mal else "", f"{len(news)} news" if news else ""]
+             f"{len(mal)} malicious pkg" if mal else "",
+             f"{len(late)} older CVEs updated" if late else "", f"{len(news)} news" if news else ""]
     subject = f"[Threat Intel] {stamp}: " + ", ".join(p for p in parts if p)
 
     # ---------------- plain text
@@ -300,7 +342,8 @@ def build(items: list[dict], ai: dict, stack: stackmod.Stack) -> tuple[str, str,
             t += _text_line(i, full=True)
         if my_news:
             t.append("-- News mentioning your stack")
-            t += [f"- {n['title']} [{_hits_str(n['_hits'])}]" + (f" ({_when(n)})" if _when(n) else "")
+            t += [f"- {n['title']} [{_hits_str(n['_hits'])}]" + (f" [{_news_cves(n)}]" if _news_cves(n) else "")
+                  + (f" ({_when(n)})" if _when(n) else "")
                   + f"\n  {n['url']}" for n in my_news[:MAX_STACK_NEWS]]
         t.append("")
         t.append(f"== Other notable: {len(other)} ==")
@@ -315,6 +358,14 @@ def build(items: list[dict], ai: dict, stack: stackmod.Stack) -> tuple[str, str,
         if mal:
             t.append(f"== Malicious packages: {len(mal)} ==")
             t += [f"- [{m['ecosystem']}] {', '.join(m['packages'][:3])}  {m['url']}" for m in mal[:MAX_ONELINERS]]
+    if late:
+        t += ["", f"== Older CVEs with a status change: {len(late)} ==",
+              f"(published more than {late_days} days ago; NVD only now scored or updated them)"]
+        for i in late_mine[:MAX_CARDS]:
+            t += [f"- {i['cve_id']} [{_tag(i)}] {_status_line(i)}",
+                  f"  Matches your stack: {_hits_str(i['_hits'])}", f"  {_desc(i)[:200]}"]
+        for i in late_other[:MAX_ONELINERS]:
+            t.append(f"- {i['cve_id']} [{_tag(i)}] {_status_line(i)} {_desc(i)[:90]}")
     t += ["", "== News & research =="] + _news_text(other_news) + ["", f"Full data: {REPO_URL}/tree/main/data"]
     text = "\n".join(t)
 
@@ -353,7 +404,7 @@ def build(items: list[dict], ai: dict, stack: stackmod.Stack) -> tuple[str, str,
                 mine_tag = _pill("YOUR STACK", "#175cd3") if n["_hits"] else ""
                 h.append(f'<li style="margin-bottom:8px;font-size:14px;">{_pill(", ".join(n["exploited"]), "#b42318")}{mine_tag} '
                          f'<a href="{e(n["url"])}" style="color:#101828;font-weight:600;">{e(n["title"])}</a>'
-                         f'<br><span style="color:#667085;font-size:12px;">{e(n["source"])}'
+                         f'{_news_cves_html(n)}<br><span style="color:#667085;font-size:12px;">{e(n["source"])}'
                          f'{" · " + e(_when(n)) if _when(n) else ""}'
                          f'{" · matches " + e(_hits_str(n["_hits"])) if n["_hits"] else ""}</span></li>')
             h.append("</ul>" + _more(len(zd_news), MAX_STACK_NEWS))
@@ -371,7 +422,7 @@ def build(items: list[dict], ai: dict, stack: stackmod.Stack) -> tuple[str, str,
         if my_news:
             h.append('<div style="font-weight:600;font-size:14px;margin:14px 0 6px;">News mentioning your stack</div><ul style="margin:0;padding-left:18px;">')
             h += [f'<li style="margin-bottom:6px;font-size:14px;"><a href="{e(n["url"])}" style="color:#175cd3;">{e(n["title"])}</a>'
-                  f' <span style="color:#667085;font-size:12px;">({e(n["source"])}; {e(_hits_str(n["_hits"]))})'
+                  f'{_news_cves_html(n)} <span style="color:#667085;font-size:12px;">({e(n["source"])}; {e(_hits_str(n["_hits"]))})'
                   f'{"<br>" + e(_when(n)) if _when(n) else ""}</span></li>'
                   for n in my_news[:MAX_STACK_NEWS]]
             h.append("</ul>" + _more(len(my_news), MAX_STACK_NEWS))
@@ -392,6 +443,23 @@ def build(items: list[dict], ai: dict, stack: stackmod.Stack) -> tuple[str, str,
             h.append('<ul style="margin:0;padding-left:18px;">' + "".join(_oneliner(i) for i in mal[:MAX_ONELINERS]) + "</ul>")
             h.append(_more(len(mal), MAX_ONELINERS))
 
+    if late:
+        h.append(_h2(f"Older CVEs with a status change ({len(late)})"))
+        h.append(f'<div style="font-size:12px;color:#667085;margin-bottom:8px;">Published more than {late_days} days ago; '
+                 'NVD only now scored, re-analysed or updated them, so this is their first appearance here.'
+                 + (f' {len(late_mine)} match your stack and are listed first.' if late_mine else '') + '</div>')
+        for i in late_mine[:MAX_CARDS]:
+            s = _status_line(i)
+            h.append(_card(i).replace(f"Published {e(_when(i))}", e(s[:1].upper() + s[1:]), 1))
+        h.append(_more(len(late_mine), MAX_CARDS))
+        if late_other:
+            h.append('<ul style="margin:0;padding-left:18px;">' + "".join(
+                f'<li style="margin-bottom:4px;font-size:13px;"><a href="{e(_link(i))}" style="color:#101828;">{e(i["cve_id"])}</a> '
+                f'<span style="color:{_tag_color(i)};">[{e(_tag(i))}]</span> <span style="color:#475467;">{e(_desc(i)[:100])}</span>'
+                f' <span style="color:#98a2b3;font-size:12px;">· {e(_status_line(i))}</span></li>'
+                for i in late_other[:MAX_ONELINERS]) + "</ul>")
+            h.append(_more(len(late_other), MAX_ONELINERS))
+
     if other_news:
         h.append(_h2("News &amp; research"))
         h += _news_html(other_news)
@@ -411,30 +479,6 @@ def _late_days() -> int:
         return 3
 
 
-def drop_late_cves(items: list[dict], ai: dict, stack, days: int) -> tuple[list[dict], int]:
-    """NVD often scores CVEs days after publication, so they pass the CVSS filter late and look
-    like old news. Drop NVD CVEs published > `days` ago unless they match the stack, show
-    exploitation signals, or the AI rated them relevant. KEV/OSV/news are never dropped."""
-    if days <= 0:
-        return items, 0
-    cutoff = datetime.now(timezone.utc) - timedelta(days=days)
-    by_id = ai.get("by_id", {})
-    keep = []
-    for i in items:
-        if i["type"] == "cve" and i.get("published"):
-            pub = datetime.fromisoformat(i["published"].replace("Z", "+00:00"))
-            if pub.tzinfo is None:
-                pub = pub.replace(tzinfo=timezone.utc)
-            relevant = (stackmod.match(stack, i)
-                        or i.get("exploited") or exploit_signals(i.get("description"))
-                        or (by_id.get(i["id"]) or {}).get("stack_relevance") in ("affected", "possibly")
-                        or (by_id.get(i["id"]) or {}).get("priority") == "P1")
-            if pub < cutoff and not relevant:
-                continue
-        keep.append(i)
-    return keep, len(items) - len(keep)
-
-
 def main() -> int:
     test = "--test" in sys.argv
     if test:
@@ -449,16 +493,7 @@ def main() -> int:
 
     ai = json.loads(WORK_FILE.read_text(encoding="utf-8")) if WORK_FILE.exists() and not test else {}
     stack = stackmod.load()
-    items, late = drop_late_cves(items, ai, stack, _late_days())
-    if late:
-        print(f"Left out {late} CVE(s) published more than {_late_days()} days ago that NVD only scored now "
-              "(no stack match / exploitation); still stored in data/.")
-    if not items:
-        print("Nothing new worth sending after filtering: no email sent.")
-        if not test and "--dry-run" not in sys.argv:
-            OUTBOX_FILE.write_text("[]\n", encoding="utf-8")
-        return 0
-    subject, text, html = build(items, ai, stack)
+    subject, text, html = build(items, ai, stack, _late_days())
     if test:
         subject = "[TEST] " + subject.replace("[Threat Intel]", "[Threat Intel] last 24h")
     matched = sum(1 for i in items if i.get("_hits"))

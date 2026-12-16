@@ -79,9 +79,9 @@ settings:
   # News items published longer ago than this are ignored (stops feeds that
   # expose their whole archive, e.g. MSRC/Wiz, from flooding the digest).
   news_max_age_hours: 48
-  # NVD often scores CVEs days after publication. In the email, skip CVEs published more
-  # than this many days ago unless they match your stack or are exploited (0 = show all).
-  # They are still stored in data/ for the AI tool.
+  # NVD often scores / re-analyses CVEs days after publication. In the email, CVEs published
+  # more than this many days ago go to a separate "Older CVEs with a status change" section
+  # (your stack first; exploited ones stay in the zero-day section). 0 = no separate section.
   email_late_cve_days: 3
   # Window used for data/latest.json (for the AI tool).
   latest_window_hours: 24
