@@ -68,7 +68,7 @@ osv:
 ai:
   # Claude assesses new vulnerabilities before each email (needs ANTHROPIC_API_KEY secret).
   enabled: true
-  model: claude-opus-5-5
+  model: claude-sonnet-5-5
   effort: medium          # low | medium | high - higher = deeper analysis, more tokens
   max_cves: 40            # NVD CVEs assessed per run (highest CVSS first); KEV + OSV always assessed
   # Your environment comes from the TECH_STACK secret (docs/tech-stack-template.txt).
