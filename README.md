@@ -1,6 +1,6 @@
 # threat-intel-feed
 
-Hourly threat intel collector running on GitHub Actions. It fetches news from RSS/Atom feeds and CVE data from NVD and CISA KEV, then commits the results back into this repo.
+Threat intel collector (every 15 minutes) running on GitHub Actions. It fetches news from RSS/Atom feeds and CVE data from NVD and CISA KEV, then commits the results back into this repo.
 
 ## Layout
 
@@ -29,10 +29,10 @@ Commit and push the change. The next hourly run picks it up.
 
 Two triggers start the job:
 
-- GitHub's own schedule at **:13** past each hour (UTC).
-- An external backup at **:43**. A [cron-job.org](https://cron-job.org) job calls the GitHub API with a fine-grained token that can only run Actions on this repo.
+- An external trigger every **15 minutes**. A [cron-job.org](https://cron-job.org) job calls the GitHub API with a fine-grained token that can only run Actions on this repo.
+- GitHub's own schedule at **:08, :23, :38 and :53** (UTC), as a backup.
 
-The first job in each window does the work. Any run that starts within 45 minutes of the last one skips itself, so you get at most one digest per hour.
+The first job in each window does the work. Any run that starts within 12 minutes of the last one skips itself, so you get at most one digest every 15 minutes, and none when nothing is new.
 
 ## Run now
 
@@ -44,7 +44,7 @@ Without a key, NVD allows 5 requests per 30 s, which is enough for an hourly del
 
 ## Email digest
 
-[`digest.py`](digest.py) runs **hourly**, right after the fetch, in the same workflow. Each email contains only the items that are new since the last email that was sent:
+[`digest.py`](digest.py) runs **every 15 minutes**, right after the fetch, in the same workflow. Each email contains only the items that are new since the last email that was sent:
 
 - `fetch.py` adds newly seen items to `state/outbox.json`. An item's ID is recorded the first time it is seen, so the item is never queued again, even if its source updates it later.
 - `digest.py` emails the outbox and **empties it only after a successful send**. If a send fails, the items go out with the next run.

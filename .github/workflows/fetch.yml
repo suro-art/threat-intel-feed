@@ -2,13 +2,13 @@ name: Fetch threat intel + email digest
 
 on:
   schedule:
-    - cron: "13 * * * *"  # hourly at :13 UTC (avoids top-of-hour queue delays)
-  # Also triggered at :43 by an external cron (cron-job.org) as a backup for
+    - cron: "8,23,38,53 * * * *"  # every 15 min, offset from the external trigger
+  # Also triggered every 15 min by an external cron (cron-job.org) as a backup for
   # GitHub's scheduler, and by the manual "Run workflow" button.
   workflow_dispatch:
     inputs:
       force:
-        description: "Run even if the last run was under 45 minutes ago"
+        description: "Run even if the last run was under 12 minutes ago"
         type: boolean
         default: false
       test_email:
@@ -24,9 +24,9 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  # Two triggers per hour (GitHub schedule + external backup): whichever fires
+  # Two triggers every 15 min (GitHub schedule + external backup): whichever fires
   # first does the work; the other sees a recent run and skips, so you still
-  # get at most one digest per hour.
+  # get at most one digest per 15 minutes.
   gate:
     runs-on: ubuntu-latest
     timeout-minutes: 5
@@ -53,7 +53,7 @@ jobs:
               age = (datetime.now(timezone.utc) - datetime.fromisoformat(last.replace("Z", "+00:00"))).total_seconds() / 60
           except Exception:
               age = float("inf")
-          run = os.environ.get("FORCE") == "true" or age >= 45
+          run = os.environ.get("FORCE") == "true" or age >= 12
           print(f"Last run {age:.0f} min ago, force={os.environ.get('FORCE') or 'false'} -> {'RUN' if run else 'SKIP'}", file=sys.stderr)
           print(f"run={'true' if run else 'false'}")
           EOF
