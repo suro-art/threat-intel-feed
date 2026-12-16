@@ -144,10 +144,10 @@ def _is_late(i: dict, cutoff: datetime | None) -> bool:
 
 
 def _status_line(i: dict) -> str:
-    """'published 08 Dec 2026, 11:47 IST · NVD status: Analyzed, updated 16 Dec 2026, 03:21 IST'"""
+    """'published 08 Dec 2026 · changed 16 Dec 2026, 03:21 IST · What changed: NVD Initial Analysis: added CVSS V3.1 score, ...'"""
     upd = _when({"type": "cve", "published": i.get("last_modified")}) if i.get("last_modified") else ""
-    return (f"published {_when(i)} · NVD status: {i.get('status') or 'unknown'}"
-            + (f", updated {upd}" if upd else ""))
+    what = i.get("changes") or f"NVD status is now {i.get('status') or 'unknown'} (details not in NVD's change history yet)"
+    return (f"published {_when(i)[:11]}" + (f" · changed {upd}" if upd else "") + f" · What changed: {what}")
 
 
 MAX_TOP = 10
@@ -266,6 +266,8 @@ def _group_line_html(i: dict, reason: bool) -> str:
     ai = (f'<div style="font-size:12px;color:#344054;margin-top:2px;"><b>AI:</b> {e(a.get("rationale"))} '
           f'<b>Action:</b> {e(a.get("action"))}</div>') if a else ""
     when_html = f' <span style="color:#98a2b3;font-size:12px;">· {e(when)}</span>' if when else ""
+    if i.get("_late"):
+        when_html = f'<div style="font-size:12px;color:#6941c6;margin-top:2px;">{e(_status_line(i))}</div>'
     return (f'<li style="margin-bottom:6px;font-size:13px;"><a href="{e(_link(i))}" style="color:#101828;font-weight:600;">{e(_label(i))}</a>'
             f' <span style="color:{_tag_color(i)};font-weight:600;">[{e(_tag(i))}]</span>{prio}{rs} '
             f'<span style="color:#475467;">{e(_desc(i)[:140])}</span>{when_html}{exp}{ai}</li>')
@@ -301,7 +303,9 @@ def _groups_text(items: list[dict], reason: bool = False, max_groups: int = 25) 
             else:
                 a = i.get("_ai")
                 t.append(f"   - {'[' + a['priority'] + '] ' if a else ''}{_label(i)} [{_tag(i)}]{rs} {_desc(i)[:120]}"
-                         + (f" ({_when(i)})" if _when(i) else ""))
+                         + (f" ({_when(i)})" if _when(i) and not i.get("_late") else ""))
+                if i.get("_late"):
+                    t.append(f"     {_status_line(i)}")
                 if a:
                     t.append(f"     AI: {a['rationale']} Action: {a['action']}")
         if len(its) > MAX_PER_GROUP:
@@ -434,6 +438,15 @@ def build(items: list[dict], ai: dict, stack: stackmod.Stack, late_days: int = 0
     vulns = sorted((i for i in items if i["type"] in ("kev", "cve", "osv")), key=_sort_key)
     # Advisory feeds (e.g. MSRC) post one "news" item per CVE; drop those already shown as CVEs.
     vuln_cves = {i.get("cve_id") for i in vulns if i.get("cve_id")}
+    by_cve = {}
+    for i in vulns:
+        if i.get("cve_id"):
+            by_cve.setdefault(i["cve_id"], []).append(i)
+    for n in items:  # vendor flags (e.g. Microsoft "Exploited: Yes") carry over to the CVE shown instead
+        if n["type"] == "news" and n.get("exploited"):
+            for c in set(CVE_RE.findall(n.get("title") or "")) & vuln_cves:
+                for v in by_cve[c]:
+                    v["exploited"] = list(dict.fromkeys((v.get("exploited") or []) + n["exploited"]))
     news = [i for i in items if i["type"] == "news"
             and not (set(CVE_RE.findall(i.get("title") or "")) & vuln_cves)]
     kev = [i for i in vulns if i["type"] == "kev"]
@@ -483,6 +496,8 @@ def build(items: list[dict], ai: dict, stack: stackmod.Stack, late_days: int = 0
     late = sorted((i for i in vulns if i["id"] not in zd_ids and _is_late(i, cutoff)),
                   key=lambda i: (not i["_hits"], _sort_key(i)))
     late_ids = {i["id"] for i in late}
+    for i in late:
+        i["_late"] = True
     late_mine = [i for i in late if i["_hits"]]
     late_other = [i for i in late if not i["_hits"]]
     vulns_rest = [i for i in vulns if i["id"] not in zd_ids and i["id"] not in late_ids]

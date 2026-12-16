@@ -23,7 +23,17 @@ Append an entry under `news:` in `sources.yaml`:
     url: https://example.com/feed.xml
 ```
 
-Commit and push the change. The next hourly run picks it up.
+Commit and push the change. The next run picks it up.
+
+Sources without RSS are fetched by [`advisories.py`](advisories.py) and toggled under `advisories:` in `sources.yaml`:
+
+| Source | What it adds |
+|---|---|
+| Microsoft Patch Tuesday (MSRC CVRF API) | Microsoft's own "Exploited: Yes" / "Publicly disclosed" flags, severity and KB numbers for Microsoft-issued CVEs (Critical, exploited or disclosed only) |
+| Broadcom / VMware advisories | VMSA advisories for vSphere, ESXi, vCenter and the rest of VMware Cloud Foundation |
+| CERT-In advisories | CIAD advisories from the Indian CERT |
+
+Older CVEs that NVD scores or re-analyses late also carry a `changes` field, taken from NVD's change history (for example "NVD Initial Analysis: added CVSS V3.1 score, affected products (CPE)"). The email shows this as "What changed".
 
 ## Schedule
 
@@ -33,6 +43,12 @@ Two triggers start the job:
 - GitHub's own schedule at **:08, :23, :38 and :53** (UTC), as a backup.
 
 The first job in each window does the work. Any run that starts within 12 minutes of the last one skips itself, so you get at most one digest every 15 minutes, and none when nothing is new.
+
+## Health check
+
+Every run that does work pings [healthchecks.io](https://healthchecks.io) (free). A run where the fetch, commit or email failed sends a failure ping instead. healthchecks.io emails you on a failure ping, or when pings stop arriving because the trigger or GitHub Actions stopped running.
+
+Setup: create a check with period **15 minutes** and grace **2 hours**, then store its ping URL as the `HEALTHCHECK_URL` repo secret. Without the secret the step does nothing.
 
 ## Run now
 

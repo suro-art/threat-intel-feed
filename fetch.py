@@ -375,6 +375,22 @@ def main() -> int:
     news, e = fetch_news(cfg.get("news", []), int(settings.get("news_max_age_hours", 48)))
     errors += e
 
+    # Advisory sources without RSS (see advisories.py).
+    import advisories
+    adv = cfg.get("advisories", {})
+    if adv.get("msrc", {}).get("enabled"):
+        got, e = advisories.fetch_msrc(adv["msrc"], since if last else NOW - timedelta(hours=24))
+        news += got
+        errors += e
+    if adv.get("broadcom", {}).get("enabled"):
+        got, e = advisories.fetch_broadcom(adv["broadcom"], since if last else NOW - timedelta(days=7))
+        news += got
+        errors += e
+    if adv.get("certin", {}).get("enabled"):
+        got, e = advisories.fetch_certin(adv["certin"], int(settings.get("news_max_age_hours", 48)))
+        news += got
+        errors += e
+
     cves: list[dict] = []
     cve_cfg = cfg.get("cve", {})
     if cve_cfg.get("nvd", {}).get("enabled"):
@@ -406,6 +422,18 @@ def main() -> int:
     if not last:
         recent = (NOW - timedelta(days=7)).strftime("%Y-%m-%d")
         new_cves = [c for c in new_cves if c["type"] != "kev" or (c.get("date_added") or "") >= recent]
+
+    # Older CVEs re-entering the feed (NVD scored / re-analysed them late): record what
+    # changed, from NVD's change history, so the email can say so.
+    late_days = int(settings.get("email_late_cve_days", 3))
+    if late_days > 0:
+        late_cut = iso(NOW - timedelta(days=late_days))[:19]
+        late = {c["cve_id"]: c for c in new_cves if c["type"] == "cve" and (c.get("published") or "")[:19] < late_cut}
+        if late:
+            changes, e = advisories.nvd_changes(set(late), since - timedelta(hours=1))
+            errors += e
+            for cve_id, text in changes.items():
+                late[cve_id]["changes"] = text
 
     append_daily("news", new_news)
     append_daily("cve", new_cves)

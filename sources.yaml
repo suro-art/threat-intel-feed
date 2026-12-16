@@ -42,8 +42,19 @@ news:
     url: https://sec.cloudapps.cisco.com/security/center/psirtrss20/CiscoSecurityAdvisory.xml
   - name: Ivanti Security Advisories
     url: https://www.ivanti.com/blog/topics/security-advisory/rss
-  # No working RSS (checked 2026-12-16): Citrix/NetScaler, VMware/Broadcom, MSRC blog, Apple.
-  # These remain covered via CISA KEV, NVD, MSRC Update Guide and the news feeds.
+  # No usable feed (checked 2026-12-17): Citrix/NetScaler (login-only portal), Apple, CERT-In
+  # vulnerability notes. Covered via CISA KEV, NVD and the news feeds.
+
+# Advisory sources without RSS, fetched from their APIs / pages (advisories.py).
+advisories:
+  msrc:                 # Microsoft Patch Tuesday (CVRF API): Microsoft's exploited/disclosed flags + KBs
+    enabled: true
+    min_severity: Critical   # also always includes anything exploited or publicly disclosed
+  broadcom:             # Broadcom / VMware security advisories (VMSA)
+    enabled: true
+    segments: [VC]      # VC = VMware Cloud Foundation (vSphere/ESXi/vCenter...). Also: VT Tanzu, ES, SE Symantec
+  certin:               # CERT-In (Indian CERT) advisories, CIAD-*
+    enabled: true
 
 cve:
   nvd:

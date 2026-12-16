@@ -101,6 +101,7 @@ jobs:
       # Sends only what's new since the last successful email; skips if nothing new.
       # On failure the outbox is kept (and committed) so the items go out next hour.
       - name: Email digest
+        id: email
         continue-on-error: true
         env:
           SMTP_HOST: ${{ secrets.SMTP_HOST }}
@@ -125,6 +126,22 @@ jobs:
           git commit -m "data: $(date -u +%Y-%m-%dT%H:%MZ)"
           git pull --rebase
           git push
+
+      # Dead-man's switch (healthchecks.io): pings on every run; /fail if the fetch,
+      # commit or email failed. healthchecks.io emails you on a failure ping or when
+      # pings stop arriving (e.g. the cron trigger died). No-op until the secret is set.
+      - name: Health check ping
+        if: always()
+        env:
+          HC_URL: ${{ secrets.HEALTHCHECK_URL }}
+          JOB: ${{ job.status }}
+          EMAIL: ${{ steps.email.outcome }}
+        run: |
+          if [ -z "$HC_URL" ]; then echo "HEALTHCHECK_URL not set; skipping"; exit 0; fi
+          errs=$(python3 -c 'import json; e = json.load(open("state/state.json")).get("last_errors", []); print(len(e)); [print(x[:200]) for x in e]' 2>/dev/null || echo "?")
+          if [ "$JOB" = "success" ] && [ "$EMAIL" = "success" ]; then path=""; else path="/fail"; fi
+          curl -fsS -m 10 --retry 3 --data-raw "job=$JOB email=$EMAIL source_errors=$errs" "$HC_URL$path" > /dev/null || true
+          echo "Health check pinged (${path:-/ok})"
 
       # Manual runs only: a [TEST] email of the last 24h, with its own AI assessment
       # (written only to .work/ai_test.json). Runs last so an error shows as a failed
