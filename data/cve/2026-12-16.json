@@ -23820,5 +23820,194 @@
     ],
     "fetched": "2026-12-16T19:46:03Z",
     "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-126761",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-126761",
+    "status": "Analyzed",
+    "published": "2026-11-23T15:17:30.333",
+    "last_modified": "2026-12-16T19:53:12.613",
+    "cvss": 8.1,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
+    "cwe": [
+      "CWE-639"
+    ],
+    "cpes": [
+      "devolutions:devolutions_server"
+    ],
+    "description": "Authorization bypass through user-controlled key in the RDM folder duplication endpoint in Devolutions Server 2026.3.14.0 and earlier allows an authenticated low-privileged attacker to overwrite and move arbitrary vault entries and read their history via a client-supplied entry identifier.",
+    "exploited": [],
+    "references": [
+      "https://devolutions.net/security/advisories/DEVO-2026-0046/"
+    ],
+    "fetched": "2026-12-16T20:01:31Z",
+    "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-133231",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-133231",
+    "status": "Analyzed",
+    "published": "2026-11-23T15:17:33.747",
+    "last_modified": "2026-12-16T19:52:14.030",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:H/I:H/A:N",
+    "cwe": [
+      "CWE-79"
+    ],
+    "cpes": [
+      "devolutions:devolutions_server"
+    ],
+    "description": "Stored cross-site scripting in the documentation editor in Devolutions Server 2026.3.14.0 and earlier allows an authenticated user with documentation write access to execute script in another user's session via an unencoded image caption parameter.",
+    "exploited": [],
+    "references": [
+      "https://devolutions.net/security/advisories/DEVO-2026-0046/"
+    ],
+    "fetched": "2026-12-16T20:01:31Z",
+    "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-130109",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-130109",
+    "status": "Analyzed",
+    "published": "2026-12-08T18:21:18.387",
+    "last_modified": "2026-12-16T19:58:33.373",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-122"
+    ],
+    "cpes": [
+      "microsoft:365_apps",
+      "microsoft:microsoft_365",
+      "microsoft:office_2021",
+      "microsoft:office_2024"
+    ],
+    "description": "Heap-based buffer overflow in Microsoft Office PowerPoint allows an unauthorized attacker to execute code over a network.",
+    "exploited": [],
+    "references": [
+      "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130109"
+    ],
+    "fetched": "2026-12-16T20:01:31Z",
+    "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-130133",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-130133",
+    "status": "Analyzed",
+    "published": "2026-12-08T18:21:22.727",
+    "last_modified": "2026-12-16T19:58:09.720",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-122"
+    ],
+    "cpes": [
+      "microsoft:365_apps",
+      "microsoft:microsoft_365",
+      "microsoft:office_2021",
+      "microsoft:office_2024"
+    ],
+    "description": "Heap-based buffer overflow in Microsoft Office PowerPoint allows an unauthorized attacker to execute code over a network.",
+    "exploited": [],
+    "references": [
+      "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130133"
+    ],
+    "fetched": "2026-12-16T20:01:31Z",
+    "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-130143",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-130143",
+    "status": "Analyzed",
+    "published": "2026-12-08T18:21:24.480",
+    "last_modified": "2026-12-16T19:57:43.260",
+    "cvss": 7.5,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [
+      "microsoft:365_apps",
+      "microsoft:microsoft_365",
+      "microsoft:office_2021",
+      "microsoft:office_2024"
+    ],
+    "description": "Use after free in Microsoft Office PowerPoint allows an unauthorized attacker to execute code over a network.",
+    "exploited": [],
+    "references": [
+      "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130143"
+    ],
+    "fetched": "2026-12-16T20:01:31Z",
+    "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-130228",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-130228",
+    "status": "Analyzed",
+    "published": "2026-12-08T18:21:45.320",
+    "last_modified": "2026-12-16T19:57:16.660",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-122"
+    ],
+    "cpes": [
+      "microsoft:365_apps",
+      "microsoft:office_2021",
+      "microsoft:office_2024"
+    ],
+    "description": "Heap-based buffer overflow in Microsoft Office PowerPoint allows an unauthorized attacker to execute code over a network.",
+    "exploited": [],
+    "references": [
+      "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130228"
+    ],
+    "fetched": "2026-12-16T20:01:31Z",
+    "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-130237",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-130237",
+    "status": "Analyzed",
+    "published": "2026-12-08T18:21:46.153",
+    "last_modified": "2026-12-16T19:56:31.997",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-122",
+      "CWE-190"
+    ],
+    "cpes": [
+      "microsoft:365_apps",
+      "microsoft:office_2021",
+      "microsoft:office_2024"
+    ],
+    "description": "Heap-based buffer overflow in Microsoft Office PowerPoint allows an unauthorized attacker to execute code over a network.",
+    "exploited": [],
+    "references": [
+      "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130237"
+    ],
+    "fetched": "2026-12-16T20:01:31Z",
+    "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
   }
 ]
