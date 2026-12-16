@@ -27484,5 +27484,41 @@
     ],
     "fetched": "2026-12-16T22:01:37Z",
     "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-125505",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-125505",
+    "status": "Analyzed",
+    "published": "2026-12-08T18:20:28.143",
+    "last_modified": "2026-12-16T22:12:11.483",
+    "cvss": 7.0,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-476"
+    ],
+    "cpes": [
+      "microsoft:windows_10_1607",
+      "microsoft:windows_10_1809",
+      "microsoft:windows_10_21h2",
+      "microsoft:windows_10_22h2",
+      "microsoft:windows_11_24h2",
+      "microsoft:windows_11_25h2",
+      "microsoft:windows_11_26h1",
+      "microsoft:windows_11_26h2",
+      "microsoft:windows_server_2016",
+      "microsoft:windows_server_2019",
+      "microsoft:windows_server_2022",
+      "microsoft:windows_server_2025"
+    ],
+    "description": "Null pointer dereference in Microsoft Windows Search Component allows an authorized attacker to execute code locally.",
+    "exploited": [],
+    "references": [
+      "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125505"
+    ],
+    "fetched": "2026-12-16T22:16:00Z",
+    "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
   }
 ]
