@@ -1,0 +1,538 @@
+# =============================================================================
+#  TECH STACK: what you run. Used to pick out the CVEs that affect you.
+# =============================================================================
+#
+#  HOW TO USE
+#  1. Copy this file somewhere OUTSIDE the repo, e.g. C:\Users\<you>\tech-stack.txt
+#  2. KEEP the lines for technology you run. DELETE everything else.
+#     Lines starting with # are ignored, so you can also comment lines out.
+#  3. Add anything that's missing (formats below).
+#  4. Store it as a GitHub secret. It never goes in the public repo:
+#       Get-Content C:\Users\<you>\tech-stack.txt -Raw | gh secret set TECH_STACK -R suro-art/threat-intel-feed
+#     Re-run that command whenever you change the file.
+#
+#  LINE FORMATS
+#    vendor | product | keywords
+#        Software, OS, hardware or appliances.
+#        - vendor / product: NVD CPE names (lowercase, underscores). The product
+#          matches by prefix, so "windows_server" also matches windows_server_2022.
+#        - keywords: comma-separated phrases to look for in CVE text, for CVEs NVD
+#          hasn't tagged yet. Use specific phrases ("Microsoft Teams", not "Teams").
+#          Leave empty to match on vendor/product data only.
+#
+#    pkg: ecosystem | package
+#        Open-source libraries. Ecosystems: npm, PyPI, Maven, Go, NuGet, RubyGems,
+#        Packagist, crates.io, GitHub Actions. Maven uses group:artifact.
+#
+#  TIPS
+#  - More lines catch more CVEs but make "Affecting your stack" noisier.
+#  - Container components are at the end (section 16 onwards).
+#  - Finding a CPE name: search https://nvd.nist.gov/products/cpe/search
+# =============================================================================
+
+
+# ---------------------------------------------------------------- 1. OPERATING SYSTEMS
+microsoft | windows_10 | Windows 10
+microsoft | windows_11 | Windows 11
+microsoft | windows_server | Windows Server
+microsoft | windows | Microsoft Windows, Windows Kernel, Windows SMB, Windows Remote Desktop, Windows Hyper-V, Windows Print Spooler, Windows Win32k, Windows LDAP, Windows NTLM, Windows Kerberos
+apple | macos | macOS
+apple | iphone_os | iOS, iPadOS
+google | android | Android
+google | chrome_os | ChromeOS
+linux | linux_kernel | Linux kernel
+canonical | ubuntu_linux | Ubuntu
+debian | debian_linux | Debian
+redhat | enterprise_linux | Red Hat Enterprise Linux, RHEL
+suse | linux_enterprise_server | SUSE Linux Enterprise, SLES
+oracle | linux | Oracle Linux
+amazon | linux_2 | Amazon Linux
+rockylinux | rocky_linux | Rocky Linux
+almalinux | almalinux | AlmaLinux
+freebsd | freebsd | FreeBSD
+
+# ---------------------------------------------------------------- 2. MICROSOFT APPS & CLOUD
+microsoft | exchange_server | Microsoft Exchange, Exchange Server
+microsoft | sharepoint | SharePoint
+microsoft | office | Microsoft Office
+microsoft | 365_apps | Microsoft 365 Apps, Office 365
+microsoft | outlook | Microsoft Outlook
+microsoft | word | Microsoft Word
+microsoft | excel | Microsoft Excel
+microsoft | teams | Microsoft Teams
+microsoft | edge_chromium | Microsoft Edge
+microsoft | sql_server | Microsoft SQL Server, SQL Server
+microsoft | .net | .NET Framework, .NET Core, ASP.NET
+microsoft | asp.net_core | ASP.NET Core
+microsoft | internet_information_services | Internet Information Services, IIS
+microsoft | visual_studio | Visual Studio
+microsoft | visual_studio_code | Visual Studio Code, VS Code
+microsoft | defender | Microsoft Defender
+microsoft | intune | Microsoft Intune
+microsoft | dynamics_365 | Dynamics 365
+microsoft | power_bi | Power BI
+microsoft | azure | Microsoft Azure, Azure
+microsoft | entra_id | Microsoft Entra, Azure Active Directory, Azure AD
+microsoft | windows_admin_center | Windows Admin Center
+microsoft | system_center_configuration_manager | Configuration Manager, SCCM, MECM
+microsoft | copilot | Microsoft Copilot, Copilot Studio
+
+# ---------------------------------------------------------------- 3. BROWSERS & DESKTOP APPS
+google | chrome | Google Chrome, Chromium
+mozilla | firefox | Firefox
+mozilla | thunderbird | Thunderbird
+apple | safari | Safari, WebKit
+adobe | acrobat_reader | Acrobat Reader
+adobe | acrobat | Adobe Acrobat
+7-zip | 7-zip | 7-Zip
+rarlab | winrar | WinRAR
+notepad-plus-plus | notepad\+\+ | Notepad++
+simon_tatham | putty | PuTTY
+zoom | zoom | Zoom Workplace, Zoom Client
+slack | slack | Slack
+videolan | vlc_media_player | VLC
+libreoffice | libreoffice | LibreOffice
+
+# ---------------------------------------------------------------- 4. FIREWALLS, VPN & NETWORK SECURITY
+fortinet | fortios | FortiOS, FortiGate
+fortinet | fortiproxy | FortiProxy
+fortinet | fortimanager | FortiManager
+fortinet | fortianalyzer | FortiAnalyzer
+fortinet | fortiweb | FortiWeb
+fortinet | fortisiem | FortiSIEM
+fortinet | forticlient | FortiClient
+fortinet | fortiswitch | FortiSwitch
+fortinet | fortimail | FortiMail
+fortinet | fortisandbox | FortiSandbox
+paloaltonetworks | pan-os | PAN-OS, GlobalProtect
+paloaltonetworks | globalprotect | GlobalProtect
+paloaltonetworks | cortex_xdr_agent | Cortex XDR
+paloaltonetworks | expedition | Palo Alto Expedition
+cisco | adaptive_security_appliance | Cisco ASA, Adaptive Security Appliance
+cisco | firepower_threat_defense | Firepower Threat Defense, Cisco FTD
+cisco | secure_firewall_management_center | Firepower Management Center, Secure Firewall Management Center
+cisco | identity_services_engine | Cisco ISE, Identity Services Engine
+cisco | secure_client | Cisco Secure Client, AnyConnect
+checkpoint | quantum_security_gateway | Check Point
+sonicwall | sonicos | SonicOS, SonicWall
+sonicwall | sma_100 | SonicWall SMA, Secure Mobile Access
+sophos | firewall | Sophos Firewall, Sophos XG
+watchguard | fireware | WatchGuard, Fireware
+zyxel | | Zyxel
+barracuda | email_security_gateway | Barracuda
+juniper | junos | Junos OS, Juniper
+ivanti | connect_secure | Ivanti Connect Secure, Pulse Connect Secure
+ivanti | policy_secure | Ivanti Policy Secure
+ivanti | neurons_for_zero-trust_access | Ivanti Neurons for ZTA
+zscaler | client_connector | Zscaler
+cloudflare | | Cloudflare
+netskope | | Netskope
+
+# ---------------------------------------------------------------- 5. ROUTERS, SWITCHES, WIRELESS & LOAD BALANCERS
+cisco | ios | Cisco IOS
+cisco | ios_xe | Cisco IOS XE
+cisco | ios_xr | Cisco IOS XR
+cisco | nx-os | Cisco NX-OS
+cisco | small_business | Cisco Small Business
+cisco | meraki | Cisco Meraki
+arista | eos | Arista EOS
+arubanetworks | arubaos | ArubaOS, Aruba
+hpe | aruba | HPE Aruba
+f5 | big-ip | F5 BIG-IP, BIG-IP
+f5 | big-ip_next | BIG-IP Next
+citrix | netscaler_adc | NetScaler ADC, Citrix ADC
+citrix | netscaler_gateway | NetScaler Gateway, Citrix Gateway
+ui | unifi | UniFi, Ubiquiti
+mikrotik | routeros | MikroTik, RouterOS
+tp-link | | TP-Link
+d-link | | D-Link
+netgear | | Netgear
+draytek | vigor | DrayTek, Vigor
+juniper | junos_os_evolved | Junos OS Evolved
+
+# ---------------------------------------------------------------- 6. VIRTUALISATION & HYPERCONVERGED
+vmware | esxi | VMware ESXi, ESXi
+vmware | vcenter_server | vCenter Server, vCenter
+vmware | workstation | VMware Workstation
+vmware | fusion | VMware Fusion
+vmware | tools | VMware Tools
+vmware | aria_operations | Aria Operations, vRealize Operations
+vmware | horizon | VMware Horizon
+vmware | nsx | VMware NSX
+vmware | cloud_foundation | VMware Cloud Foundation
+citrix | virtual_apps_and_desktops | Citrix Virtual Apps, Citrix Workspace
+citrix | hypervisor | Citrix Hypervisor, XenServer
+proxmox | virtual_environment | Proxmox
+nutanix | | Nutanix
+oracle | vm_virtualbox | VirtualBox
+microsoft | hyper-v | Hyper-V
+
+# ---------------------------------------------------------------- 7. IDENTITY, PAM & REMOTE ACCESS
+okta | | Okta
+pingidentity | | Ping Identity, PingFederate
+cyberark | | CyberArk
+beyondtrust | remote_support | BeyondTrust Remote Support
+beyondtrust | privileged_remote_access | BeyondTrust Privileged Remote Access
+connectwise | screenconnect | ScreenConnect, ConnectWise Control
+teamviewer | teamviewer | TeamViewer
+anydesk | anydesk | AnyDesk
+splashtop | | Splashtop
+cisco | duo | Cisco Duo, Duo Security
+forgerock | | ForgeRock
+sailpoint | identityiq | SailPoint
+redhat | keycloak | Keycloak
+hashicorp | vault | HashiCorp Vault
+
+# ---------------------------------------------------------------- 8. BACKUP & STORAGE
+veeam | veeam_backup_\&_replication | Veeam Backup
+veeam | | Veeam
+commvault | | Commvault
+veritas | netbackup | NetBackup
+veritas | backup_exec | Backup Exec
+netapp | ontap | NetApp ONTAP
+dell | powerscale_onefs | PowerScale, Isilon
+dell | | Dell EMC
+synology | diskstation_manager | Synology, DiskStation Manager
+qnap | qts | QNAP, QTS
+rubrik | | Rubrik
+cohesity | | Cohesity
+acronis | cyber_protect | Acronis Cyber Protect
+
+# ---------------------------------------------------------------- 9. FILE TRANSFER (frequently exploited)
+progress | moveit_transfer | MOVEit Transfer
+progress | moveit_cloud | MOVEit Cloud
+progress | ws_ftp_server | WS_FTP
+fortra | goanywhere_managed_file_transfer | GoAnywhere
+crushftp | crushftp | CrushFTP
+cleo | harmony | Cleo Harmony, Cleo VLTrader, Cleo LexiCom
+kiteworks | | Kiteworks, Accellion
+citrix | sharefile | ShareFile
+solarwinds | serv-u | Serv-U
+
+# ---------------------------------------------------------------- 10. WEB & APPLICATION SERVERS
+apache | http_server | Apache HTTP Server, httpd
+apache | tomcat | Apache Tomcat
+f5 | nginx | nginx
+oracle | weblogic_server | WebLogic
+ibm | websphere_application_server | WebSphere
+redhat | jboss_enterprise_application_platform | JBoss
+eclipse | jetty | Jetty
+lighttpd | lighttpd | lighttpd
+caddyserver | caddy | Caddy
+haproxy | haproxy | HAProxy
+apache | struts | Apache Struts
+apache | activemq | ActiveMQ
+apache | ofbiz | Apache OFBiz
+
+# ---------------------------------------------------------------- 11. DEVELOPER, CI/CD & COLLABORATION
+atlassian | confluence | Confluence
+atlassian | jira | Jira
+atlassian | bitbucket | Bitbucket
+atlassian | bamboo | Atlassian Bamboo
+gitlab | gitlab | GitLab
+github | enterprise_server | GitHub Enterprise Server
+jenkins | jenkins | Jenkins
+jetbrains | teamcity | TeamCity
+sonarsource | sonarqube | SonarQube
+jfrog | artifactory | Artifactory, JFrog
+sonatype | nexus_repository_manager | Nexus Repository
+mattermost | mattermost_server | Mattermost
+synacor | zimbra_collaboration_suite | Zimbra
+roundcube | webmail | Roundcube
+nextcloud | nextcloud_server | Nextcloud
+owncloud | owncloud | ownCloud
+
+# ---------------------------------------------------------------- 12. DATABASES
+oracle | database_server | Oracle Database
+oracle | mysql | MySQL
+mariadb | mariadb | MariaDB
+postgresql | postgresql | PostgreSQL
+mongodb | mongodb | MongoDB
+redis | redis | Redis
+elastic | elasticsearch | Elasticsearch
+elastic | kibana | Kibana
+apache | cassandra | Apache Cassandra
+apache | couchdb | CouchDB
+influxdata | influxdb | InfluxDB
+clickhouse | clickhouse | ClickHouse
+
+# ---------------------------------------------------------------- 13. BUSINESS APPS, ITSM & MONITORING
+sap | netweaver | SAP NetWeaver
+sap | | SAP
+oracle | e-business_suite | Oracle E-Business Suite
+oracle | peoplesoft_enterprise | PeopleSoft
+servicenow | | ServiceNow
+solarwinds | orion_platform | SolarWinds Orion
+solarwinds | web_help_desk | SolarWinds Web Help Desk
+zohocorp | manageengine | ManageEngine
+paessler | prtg_network_monitor | PRTG
+nagios | | Nagios
+zabbix | zabbix | Zabbix
+grafana | grafana | Grafana
+splunk | splunk | Splunk
+connectwise | | ConnectWise
+kaseya | vsa | Kaseya VSA
+nable | | N-able, N-central
+ivanti | endpoint_manager | Ivanti Endpoint Manager, Ivanti EPM
+ivanti | endpoint_manager_mobile | Ivanti EPMM, MobileIron
+
+# ---------------------------------------------------------------- 14. ENDPOINT SECURITY & EMAIL
+crowdstrike | falcon | CrowdStrike Falcon
+sentinelone | | SentinelOne
+trendmicro | apex_one | Trend Micro Apex One
+trendmicro | | Trend Micro
+broadcom | symantec_endpoint_protection | Symantec Endpoint Protection
+trellix | | Trellix, McAfee
+eset | | ESET
+sophos | | Sophos
+bitdefender | | Bitdefender
+kaspersky | | Kaspersky
+proofpoint | | Proofpoint
+postfix | postfix | Postfix
+exim | exim | Exim
+dovecot | dovecot | Dovecot
+
+# ---------------------------------------------------------------- 15. CMS, WEB PLATFORMS & HARDWARE
+wordpress | wordpress | WordPress
+drupal | drupal | Drupal
+joomla | joomla\! | Joomla
+adobe | commerce | Adobe Commerce, Magento
+adobe | experience_manager | Adobe Experience Manager, AEM
+adobe | coldfusion | ColdFusion
+sitecore | | Sitecore
+liferay | | Liferay
+dell | idrac | iDRAC
+hp | integrated_lights-out | HPE iLO, Integrated Lights-Out
+supermicro | | Supermicro
+lenovo | xclarity | XClarity
+intel | | Intel processor, Intel firmware, Intel CPU
+amd | | AMD processor, AMD CPU
+hikvision | | Hikvision
+dahua | | Dahua
+siemens | | Siemens SIMATIC, Siemens
+schneider-electric | | Schneider Electric
+rockwellautomation | | Rockwell Automation
+
+# ---------------------------------------------------------------- 16. AI / ML PLATFORMS
+ollama | ollama | Ollama
+lfprojects | mlflow | MLflow
+ray_project | ray | Anyscale Ray
+jupyter | | Jupyter
+nvidia | | NVIDIA Triton, NVIDIA Container Toolkit, NVIDIA GPU Display Driver
+pkg: PyPI | langchain
+pkg: PyPI | langchain-core
+pkg: PyPI | transformers
+pkg: PyPI | torch
+pkg: PyPI | gradio
+pkg: PyPI | vllm
+pkg: PyPI | llama-index
+pkg: npm | @modelcontextprotocol/sdk
+
+
+# #############################################################################
+#  CONTAINERS
+# #############################################################################
+
+# ---------------------------------------------------------------- 17. CONTAINER RUNTIMES & BUILD TOOLS
+mobyproject | moby | Docker Engine, Moby
+docker | desktop | Docker Desktop
+docker | docker | Docker
+linuxfoundation | containerd | containerd
+linuxfoundation | runc | runc
+kubernetes | cri-o | CRI-O
+podman_project | podman | Podman
+mobyproject | buildkit | BuildKit
+buildah_project | buildah | Buildah
+nvidia | container_toolkit | NVIDIA Container Toolkit
+pkg: Go | github.com/docker/docker
+pkg: Go | github.com/containerd/containerd
+pkg: Go | github.com/opencontainers/runc
+
+# ---------------------------------------------------------------- 18. ORCHESTRATION & PLATFORM
+kubernetes | kubernetes | Kubernetes, kubelet, kube-apiserver, kubectl
+rancher | k3s | K3s
+rancher | rke2 | RKE2
+suse | rancher | Rancher
+redhat | openshift_container_platform | OpenShift
+amazon | elastic_kubernetes_service | Amazon EKS
+microsoft | azure_kubernetes_service | Azure Kubernetes Service, AKS
+google | kubernetes_engine | Google Kubernetes Engine, GKE
+helm | helm | Helm
+etcd | etcd | etcd
+coredns.io | coredns | CoreDNS
+pkg: Go | k8s.io/kubernetes
+pkg: Go | helm.sh/helm/v3
+
+# ---------------------------------------------------------------- 19. INGRESS, SERVICE MESH & NETWORKING
+kubernetes | ingress-nginx | ingress-nginx, NGINX Ingress Controller
+f5 | nginx_ingress_controller | NGINX Ingress Controller
+traefik | traefik | Traefik
+envoyproxy | envoy | Envoy
+istio | istio | Istio
+linkerd | linkerd | Linkerd
+tigera | calico | Calico
+cilium | cilium | Cilium
+metallb | metallb | MetalLB
+jetstack | cert-manager | cert-manager
+kong | kong_gateway | Kong Gateway
+
+# ---------------------------------------------------------------- 20. GITOPS, REGISTRY & SUPPLY CHAIN
+argoproj | argo_cd | Argo CD
+argoproj | argo_workflows | Argo Workflows
+fluxcd | flux2 | Flux CD
+linuxfoundation | harbor | Harbor
+kyverno | kyverno | Kyverno
+openpolicyagent | gatekeeper | Gatekeeper, Open Policy Agent
+external-secrets | external-secrets | External Secrets Operator
+velero | velero | Velero
+keda | keda | KEDA
+gitlab | gitlab_runner | GitLab Runner
+pkg: GitHub Actions | actions/checkout
+pkg: GitHub Actions | tj-actions/changed-files
+
+# ---------------------------------------------------------------- 21. BASE IMAGES
+alpinelinux | alpine_linux | Alpine Linux
+debian | debian_linux | Debian
+canonical | ubuntu_linux | Ubuntu
+redhat | universal_base_image | Red Hat UBI, Universal Base Image
+amazon | linux_2023 | Amazon Linux 2023
+google | distroless | distroless
+busybox | busybox | BusyBox
+wolfi | | Wolfi, Chainguard
+
+# ---------------------------------------------------------------- 22. OS PACKAGES INSIDE IMAGES
+openssl | openssl | OpenSSL
+gnu | glibc | glibc, GNU C Library
+musl-libc | musl | musl libc
+zlib | zlib | zlib
+haxx | curl | curl
+haxx | libcurl | libcurl
+xmlsoft | libxml2 | libxml2
+libexpat_project | libexpat | libexpat, Expat
+sqlite | sqlite | SQLite
+gnu | bash | GNU Bash
+systemd_project | systemd | systemd
+openbsd | openssh | OpenSSH
+sudo_project | sudo | sudo
+gnu | tar | GNU tar
+tukaani | xz | xz-utils, liblzma
+git-scm | git | Git
+libssh2 | libssh2 | libssh2
+libssh | libssh | libssh
+gnu | ncurses | ncurses
+pcre | pcre2 | PCRE2
+mit | kerberos_5 | MIT Kerberos, krb5
+gnu | gnutls | GnuTLS
+gnupg | libgcrypt | Libgcrypt
+gnupg | gnupg | GnuPG
+nghttp2 | nghttp2 | nghttp2
+c-ares | c-ares | c-ares
+libarchive | libarchive | libarchive
+kernel | util-linux | util-linux
+gnu | coreutils | GNU coreutils
+libtiff | libtiff | LibTIFF
+libpng | libpng | libpng
+webmproject | libwebp | libwebp
+imagemagick | imagemagick | ImageMagick
+ffmpeg | ffmpeg | FFmpeg
+artifex | ghostscript | Ghostscript
+openldap | openldap | OpenLDAP
+cyrus | cyrus-sasl | Cyrus SASL
+python | python | CPython
+perl | perl | Perl
+gnu | wget | GNU Wget
+
+# ---------------------------------------------------------------- 23. LANGUAGE RUNTIMES IN IMAGES
+nodejs | node.js | Node.js
+oracle | openjdk | OpenJDK
+oracle | jdk | Java SE, Oracle JDK
+golang | go | Go standard library, golang
+microsoft | .net | .NET runtime
+php | php | PHP
+ruby-lang | ruby | Ruby
+eclipse | temurin | Eclipse Temurin
+
+# ---------------------------------------------------------------- 24. SERVICES COMMONLY RUN IN CONTAINERS
+apache | kafka | Apache Kafka
+apache | zookeeper | Apache ZooKeeper
+vmware | rabbitmq | RabbitMQ
+memcached | memcached | Memcached
+minio | minio | MinIO
+hashicorp | consul | HashiCorp Consul
+prometheus | prometheus | Prometheus
+grafana | loki | Grafana Loki
+fluentd | fluentd | Fluentd
+treasuredata | fluent_bit | Fluent Bit
+elastic | logstash | Logstash
+amazon | opensearch | OpenSearch
+jaegertracing | jaeger | Jaeger
+opentelemetry | collector | OpenTelemetry Collector
+squid-cache | squid | Squid
+varnish-cache | varnish | Varnish
+
+# ---------------------------------------------------------------- 25. APPLICATION LIBRARIES (inside your images)
+# Java / Maven
+pkg: Maven | org.apache.logging.log4j:log4j-core
+pkg: Maven | org.springframework:spring-core
+pkg: Maven | org.springframework:spring-webmvc
+pkg: Maven | org.springframework.boot:spring-boot
+pkg: Maven | org.springframework.security:spring-security-core
+pkg: Maven | com.fasterxml.jackson.core:jackson-databind
+pkg: Maven | io.netty:netty-codec-http
+pkg: Maven | org.apache.commons:commons-text
+pkg: Maven | org.yaml:snakeyaml
+pkg: Maven | org.apache.tomcat.embed:tomcat-embed-core
+pkg: Maven | com.thoughtworks.xstream:xstream
+pkg: Maven | com.h2database:h2
+# JavaScript / npm
+pkg: npm | lodash
+pkg: npm | express
+pkg: npm | axios
+pkg: npm | jsonwebtoken
+pkg: npm | node-forge
+pkg: npm | ws
+pkg: npm | tar
+pkg: npm | semver
+pkg: npm | next
+pkg: npm | vite
+pkg: npm | webpack
+pkg: npm | socket.io
+pkg: npm | undici
+pkg: npm | follow-redirects
+pkg: npm | xml2js
+pkg: npm | body-parser
+# Python / PyPI
+pkg: PyPI | django
+pkg: PyPI | flask
+pkg: PyPI | requests
+pkg: PyPI | urllib3
+pkg: PyPI | jinja2
+pkg: PyPI | werkzeug
+pkg: PyPI | pyyaml
+pkg: PyPI | cryptography
+pkg: PyPI | pillow
+pkg: PyPI | setuptools
+pkg: PyPI | paramiko
+pkg: PyPI | aiohttp
+pkg: PyPI | fastapi
+pkg: PyPI | starlette
+pkg: PyPI | gunicorn
+pkg: PyPI | sqlalchemy
+# Go
+pkg: Go | golang.org/x/net
+pkg: Go | golang.org/x/crypto
+pkg: Go | google.golang.org/grpc
+pkg: Go | github.com/gin-gonic/gin
+# .NET / NuGet
+pkg: NuGet | Newtonsoft.Json
+pkg: NuGet | System.Text.Json
+pkg: NuGet | Microsoft.AspNetCore.App.Runtime.linux-x64
+# Ruby / PHP / Rust
+pkg: RubyGems | rails
+pkg: RubyGems | nokogiri
+pkg: RubyGems | rack
+pkg: Packagist | laravel/framework
+pkg: Packagist | symfony/http-kernel
+pkg: crates.io | openssl
+pkg: crates.io | hyper
+pkg: crates.io | tokio

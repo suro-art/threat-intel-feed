@@ -3,11 +3,16 @@
 - Nothing in the outbox -> no email.
 - Send fails -> outbox is kept and goes out with the next run (nothing lost,
   nothing sent twice).
+- If a TECH_STACK secret is set, the email leads with "Affecting your stack" and
+  lists everything else as short one-liners. Stack matches are computed in memory
+  only and never written to disk.
+- AI notes come from .work/ai.json (written by assess.py) when present.
 
 Config (env vars, from GitHub repo secrets):
   SMTP_HOST, SMTP_PORT (default 587), SMTP_USER, SMTP_PASS
   DIGEST_TO      comma-separated recipients
   DIGEST_FROM    optional, defaults to SMTP_USER
+  TECH_STACK     optional, see docs/tech-stack-template.txt
 
 `--dry-run` writes digest_preview.html and leaves the outbox untouched.
 """
@@ -16,6 +21,7 @@ from __future__ import annotations
 
 import json
 import os
+import re
 import smtplib
 import sys
 from datetime import datetime, timedelta, timezone
@@ -24,58 +30,197 @@ from html import escape
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
+sys.path.insert(0, str(ROOT))
+import stack as stackmod  # noqa: E402
+
 OUTBOX_FILE = ROOT / "state" / "outbox.json"
-BRIEFING_FILE = ROOT / "state" / "briefing.json"
+WORK_FILE = ROOT / ".work" / "ai.json"
 REPO_URL = "https://github.com/suro-art/threat-intel-feed"
 IST = timezone(timedelta(hours=5, minutes=30))
 
-MAX_CVE = 25
-MAX_OSV = 25
+MAX_CARDS = 50
+MAX_ONELINERS = 40
 MAX_NEWS_PER_SOURCE = 15
+MAX_STACK_NEWS = 20
+CVE_RE = re.compile(r"CVE-\d{4}-\d{4,}")
 SEV_COLOR = {"CRITICAL": "#b42318", "HIGH": "#c4320a", "MEDIUM": "#b54708", "MODERATE": "#b54708",
              "LOW": "#475467", "MALICIOUS": "#7a2e0e"}
+PRIO_COLOR = {"P1": "#b42318", "P2": "#c4320a", "P3": "#b54708", "P4": "#475467"}
 
 e = lambda s: escape(str(s or ""))
 
 
-PRIO_COLOR = {"P1": "#b42318", "P2": "#c4320a", "P3": "#b54708", "P4": "#475467"}
-
+# --------------------------------------------------------------------------- item helpers
 
 def _prio(i: dict) -> int:
-    return int((i.get("ai") or {}).get("priority", "P9")[1:])
+    return int((i.get("_ai") or {}).get("priority", "P9")[1:])
 
 
-def _ai_html(i: dict) -> str:
-    a = i.get("ai")
-    if not a:
+def _sort_key(i: dict):
+    order = {"kev": 0, "osv": 1, "cve": 2}
+    return (_prio(i), order.get(i["type"], 3), -(i.get("cvss") or 0))
+
+
+def _link(i: dict) -> str:
+    if i["type"] in ("kev", "cve"):
+        return f"https://nvd.nist.gov/vuln/detail/{i['cve_id']}"
+    return i.get("url") or ""
+
+
+def _label(i: dict) -> str:
+    if i["type"] == "kev":
+        return i["cve_id"]
+    if i["type"] == "cve":
+        return i["cve_id"]
+    return ", ".join(i.get("packages", [])[:2]) if i.get("malicious") else i["osv_id"]
+
+
+def _tag(i: dict) -> str:
+    if i["type"] == "kev":
+        return f"EXPLOITED · {i.get('vendor')} {i.get('product')}"
+    if i["type"] == "cve":
+        return f"CVSS {i.get('cvss')} {i.get('severity') or ''}".strip()
+    if i.get("malicious"):
+        return f"MALICIOUS · {i.get('ecosystem')}"
+    return f"{i.get('severity')} · {i.get('ecosystem')} · {', '.join(i.get('packages', [])[:2])}"
+
+
+def _desc(i: dict) -> str:
+    if i["type"] == "kev":
+        return i.get("description") or i.get("title") or ""
+    return (i.get("title") if i["type"] == "osv" else None) or i.get("description") or ""
+
+
+def _tag_color(i: dict) -> str:
+    if i["type"] == "kev":
+        return "#b42318"
+    return SEV_COLOR.get((i.get("severity") or "").upper(), "#475467")
+
+
+def _pill(label: str, color: str) -> str:
+    return (f'<span style="background:{color};color:#fff;font-size:11px;padding:1px 6px;'
+            f'border-radius:3px;margin-left:6px;white-space:nowrap;">{e(label)}</span>')
+
+
+# --------------------------------------------------------------------------- HTML blocks
+
+def _h2(title: str) -> str:
+    return f'<h2 style="font-size:16px;margin:24px 0 10px;border-bottom:2px solid #101828;padding-bottom:4px;">{title}</h2>'
+
+
+def _stat(n, label, color):
+    return (f'<td style="background:#fff;padding:10px;text-align:center;border:4px solid #f4f5f7;">'
+            f'<div style="font-size:22px;font-weight:700;color:{color};">{n}</div>'
+            f'<div style="font-size:12px;color:#667085;">{label}</div></td>')
+
+
+def _card(i: dict) -> str:
+    a = i.get("_ai")
+    prio = _pill(a["priority"], PRIO_COLOR.get(a["priority"], "#475467")) if a else ""
+    rw = _pill("RANSOMWARE", "#b42318") if i.get("ransomware_use") == "Known" else ""
+    hits = i.get("_hits") or []
+    match = (f'<div style="font-size:12px;color:#175cd3;margin-top:4px;">Matches your stack: {e(", ".join(hits))}</div>'
+             if hits else "")
+    ai = (f'<div style="font-size:13px;margin-top:6px;padding:6px 8px;background:#f9fafb;border-radius:4px;">'
+          f'<b>AI:</b> {e(a.get("rationale"))}<br><b>Action:</b> {e(a.get("action"))}'
+          f'<span style="color:#667085;"> · exploitation: {e(a.get("exploitation"))}</span></div>') if a else ""
+    due = (f'<div style="font-size:12px;color:#667085;margin-top:4px;">KEV added {e(i.get("date_added"))} · '
+           f'remediation due {e(i.get("due_date"))}</div>') if i["type"] == "kev" else ""
+    return (f'<div style="background:#fff;border-left:4px solid {_tag_color(i)};padding:10px 12px;margin-bottom:8px;">'
+            f'<a href="{e(_link(i))}" style="font-weight:600;color:#101828;">{e(_label(i))}</a>{prio}{rw}'
+            f'<span style="color:{_tag_color(i)};font-size:12px;font-weight:600;"> · {e(_tag(i))}</span>'
+            f'<div style="font-size:14px;margin-top:4px;">{e(_desc(i)[:400])}</div>{match}{ai}{due}</div>')
+
+
+def _oneliner(i: dict) -> str:
+    a = i.get("_ai")
+    prio = f'<b style="color:{PRIO_COLOR.get(a["priority"])};">{a["priority"]}</b> ' if a else ""
+    return (f'<li style="margin-bottom:4px;font-size:13px;">{prio}<a href="{e(_link(i))}" style="color:#101828;">'
+            f'{e(_label(i))}</a> <span style="color:{_tag_color(i)};">[{e(_tag(i))}]</span> '
+            f'<span style="color:#475467;">{e(_desc(i)[:110])}</span></li>')
+
+
+def _text_line(i: dict, full: bool) -> list[str]:
+    a = i.get("_ai")
+    pr = f"[{a['priority']}] " if a else ""
+    out = [f"- {pr}{_label(i)} [{_tag(i)}] {_desc(i)[:200 if full else 110]}"]
+    if full and i.get("_hits"):
+        out.append(f"  Matches your stack: {', '.join(i['_hits'])}")
+    if full and a:
+        out.append(f"  AI: {a['rationale']} Action: {a['action']}")
+    return out
+
+
+def _more(total: int, shown: int) -> str:
+    if total <= shown:
         return ""
-    return (f'<div style="font-size:13px;margin-top:6px;padding:6px 8px;background:#f9fafb;border-radius:4px;">'
-            f'<b>AI:</b> {e(a.get("rationale"))}<br><b>Action:</b> {e(a.get("action"))}'
-            f'<span style="color:#667085;"> · exploitation: {e(a.get("exploitation"))}</span></div>')
+    return (f'<div style="font-size:12px;margin:6px 0 0;"><a href="{REPO_URL}/tree/main/data" style="color:#667085;">'
+            f'+{total - shown} more in the repo</a></div>')
 
 
-def _ai_pill(i: dict) -> str:
-    p = (i.get("ai") or {}).get("priority")
-    return _pill(p, PRIO_COLOR.get(p, "#475467")) if p else ""
-
-
-def build(items: list[dict], briefing: dict | None = None) -> tuple[str, str, str]:
-    kev = sorted((i for i in items if i["type"] == "kev"), key=lambda c: (_prio(c), c.get("date_added") or ""))
-    nvd = sorted((i for i in items if i["type"] == "cve"), key=lambda c: (_prio(c), -(c.get("cvss") or 0)))
-    osv = [i for i in items if i["type"] == "osv"]
-    mal = [i for i in osv if i.get("malicious")]
-    adv = sorted((i for i in osv if not i.get("malicious")), key=lambda i: (_prio(i), i.get("severity") != "CRITICAL"))
-    p1 = sum(1 for i in items if (i.get("ai") or {}).get("priority") == "P1")
-    news = [i for i in items if i["type"] == "news"]
-    crit = sum(1 for c in nvd if (c.get("severity") or "").upper() == "CRITICAL")
+def _news_html(items: list[dict]) -> list[str]:
     by_src: dict[str, list[dict]] = {}
-    for n in sorted(news, key=lambda n: n.get("published") or "", reverse=True):
+    for n in sorted(items, key=lambda n: n.get("published") or "", reverse=True):
         by_src.setdefault(n["source"], []).append(n)
+    h = []
+    for src, its in by_src.items():
+        h.append(f'<div style="font-weight:600;font-size:14px;margin:14px 0 6px;">{e(src)} '
+                 f'<span style="color:#667085;font-weight:400;">({len(its)})</span></div><ul style="margin:0;padding-left:18px;">')
+        for n in its[:MAX_NEWS_PER_SOURCE]:
+            tag = f' <span style="color:#175cd3;font-size:12px;">[{e(", ".join(n["_hits"]))}]</span>' if n.get("_hits") else ""
+            h.append(f'<li style="margin-bottom:6px;font-size:14px;"><a href="{e(n["url"])}" style="color:#175cd3;">'
+                     f'{e(n["title"])}</a>{tag}</li>')
+        h.append("</ul>" + _more(len(its), MAX_NEWS_PER_SOURCE))
+    return h
+
+
+def _news_text(items: list[dict]) -> list[str]:
+    t = []
+    by_src: dict[str, list[dict]] = {}
+    for n in items:
+        by_src.setdefault(n["source"], []).append(n)
+    for src, its in by_src.items():
+        t.append(f"-- {src} ({len(its)})")
+        t += [f"- {n['title']}\n  {n['url']}" for n in its[:MAX_NEWS_PER_SOURCE]]
+    return t
+
+
+# --------------------------------------------------------------------------- build
+
+def build(items: list[dict], ai: dict, stack: stackmod.Stack) -> tuple[str, str, str]:
+    by_id = ai.get("by_id", {})
+    briefing = ai.get("briefing")
+    for i in items:
+        i["_ai"] = by_id.get(i["id"])
+        i["_hits"] = stackmod.match(stack, i)
+        rel = (i["_ai"] or {}).get("stack_relevance")
+        if stack and not i["_hits"] and rel in ("affected", "possibly") and i["type"] != "news":
+            i["_hits"] = [f"AI: {rel} ({(i['_ai'].get('affected') or '')[:60]})"]
+
+    vulns = sorted((i for i in items if i["type"] in ("kev", "cve", "osv")), key=_sort_key)
+    # Advisory feeds (e.g. MSRC) post one "news" item per CVE; drop those already shown as CVEs.
+    vuln_cves = {i.get("cve_id") for i in vulns if i.get("cve_id")}
+    news = [i for i in items if i["type"] == "news"
+            and not (set(CVE_RE.findall(i.get("title") or "")) & vuln_cves)]
+    kev = [i for i in vulns if i["type"] == "kev"]
+    mal = [i for i in vulns if i.get("malicious")]
+    p1 = sum(1 for i in vulns if (i.get("_ai") or {}).get("priority") == "P1")
+
+    if stack:
+        mine = [i for i in vulns if i["_hits"]]
+        other = [i for i in vulns if not i["_hits"] and not i.get("malicious")]
+        other_mal = [i for i in mal if not i["_hits"]]
+        my_news = [n for n in news if n["_hits"]]
+        other_news = [n for n in news if not n["_hits"]]
+    else:
+        mine, other_mal, my_news = [], [], []
+        other = [i for i in vulns if not i.get("malicious")]
+        other_news = news
 
     stamp = datetime.now(IST).strftime("%d %b %Y %H:%M IST")
-    parts = [f"{p1} P1" if p1 else "", f"{len(kev)} KEV" if kev else "", f"{crit} critical CVE" if crit else "",
-             f"{len(nvd)} CVE" if nvd and not crit else "", f"{len(mal)} malicious pkg" if mal else "",
-             f"{len(news)} news" if news else ""]
+    parts = [f"{len(mine)} affecting your stack" if stack else "", f"{p1} P1" if p1 else "",
+             f"{len(kev)} KEV" if kev else "", f"{len(vulns) - len(kev) - len(mal)} CVE/advisories" if not stack else "",
+             f"{len(mal)} malicious pkg" if mal else "", f"{len(news)} news" if news else ""]
     subject = f"[Threat Intel] {stamp}: " + ", ".join(p for p in parts if p)
 
     # ---------------- plain text
@@ -83,50 +228,37 @@ def build(items: list[dict], briefing: dict | None = None) -> tuple[str, str, st
     if briefing:
         t += ["== AI analyst briefing ==", briefing["summary"], ""]
         t += [f"{n}. {a}" for n, a in enumerate(briefing.get("top_actions", []), 1)] + [""]
-    if kev:
-        t.append(f"== Newly exploited (CISA KEV): {len(kev)} ==")
-        for c in kev:
-            rw = " [RANSOMWARE]" if c.get("ransomware_use") == "Known" else ""
-            pr = f"[{c['ai']['priority']}] " if c.get("ai") else ""
-            t.append(f"- {pr}{c['cve_id']} {c.get('vendor')} {c.get('product')}{rw}: {c.get('title')} (due {c.get('due_date')})")
-            if c.get("ai"):
-                t.append(f"  AI: {c['ai']['rationale']} Action: {c['ai']['action']}")
+    if stack:
+        t.append(f"== Affecting your stack: {len(mine)} ==")
+        for i in mine[:MAX_CARDS]:
+            t += _text_line(i, full=True)
+        if my_news:
+            t.append("-- News mentioning your stack")
+            t += [f"- {n['title']} [{', '.join(n['_hits'])}]\n  {n['url']}" for n in my_news[:MAX_STACK_NEWS]]
         t.append("")
-    if nvd:
-        t.append(f"== High/Critical CVEs: {len(nvd)} ==")
-        for c in nvd[:MAX_CVE]:
-            pr = f"[{c['ai']['priority']}] " if c.get("ai") else ""
-            t.append(f"- {pr}{c['cve_id']} [{c.get('cvss')} {c.get('severity')}] {(c.get('description') or '')[:200]}")
-            if c.get("ai"):
-                t.append(f"  AI: {c['ai']['rationale']} Action: {c['ai']['action']}")
-        if len(nvd) > MAX_CVE:
-            t.append(f"  ... +{len(nvd) - MAX_CVE} more in repo data/cve/")
-        t.append("")
-    if mal:
-        t.append(f"== Malicious packages (OSV): {len(mal)} ==")
-        for m in mal[:MAX_OSV]:
-            t.append(f"- [{m['ecosystem']}] {', '.join(m['packages'][:3])}  {m['url']}")
-        t.append("")
-    if adv:
-        t.append(f"== Package advisories (OSV): {len(adv)} ==")
-        for a in adv[:MAX_OSV]:
-            t.append(f"- {a['osv_id']} [{a.get('severity')}] [{a['ecosystem']}] {', '.join(a['packages'][:3])}: {a.get('title')}")
-        t.append("")
-    for src, its in by_src.items():
-        t.append(f"== {src} ({len(its)}) ==")
-        for n in its[:MAX_NEWS_PER_SOURCE]:
-            t.append(f"- {n['title']}\n  {n['url']}")
-        t.append("")
-    t.append(f"Full data: {REPO_URL}/tree/main/data")
+        t.append(f"== Other notable: {len(other)} ==")
+        for i in other[:MAX_ONELINERS]:
+            t += _text_line(i, full=False)
+        if other_mal:
+            t.append(f"- Plus {len(other_mal)} malicious packages not in your stack (see repo data/osv/)")
+    else:
+        t.append(f"== Vulnerabilities: {len(other)} ==")
+        for i in other[:MAX_CARDS]:
+            t += _text_line(i, full=True)
+        if mal:
+            t.append(f"== Malicious packages: {len(mal)} ==")
+            t += [f"- [{m['ecosystem']}] {', '.join(m['packages'][:3])}  {m['url']}" for m in mal[:MAX_ONELINERS]]
+    t += ["", "== News & research =="] + _news_text(other_news) + ["", f"Full data: {REPO_URL}/tree/main/data"]
     text = "\n".join(t)
 
     # ---------------- HTML (all feed content escaped: it is untrusted input)
+    first_stat = _stat(len(mine), "Affecting your stack", "#175cd3") if stack else _stat(len(kev), "Newly exploited", "#b42318")
     h = [f"""<!doctype html><html><body style="margin:0;padding:0;background:#f4f5f7;">
 <div style="max-width:720px;margin:0 auto;padding:24px 16px;font-family:-apple-system,Segoe UI,Roboto,Arial,sans-serif;color:#101828;">
 <h1 style="font-size:20px;margin:0 0 4px;">Threat Intel Digest</h1>
 <div style="color:#667085;font-size:13px;margin-bottom:16px;">{e(stamp)} · new since last digest</div>
 <table role="presentation" style="width:100%;border-collapse:collapse;margin-bottom:20px;"><tr>
-{_stat(len(kev), 'Newly exploited', '#b42318')}{_stat(len(nvd), 'High+ CVEs', '#c4320a')}
+{first_stat}{_stat(p1, 'P1 (act now)', '#b42318') if by_id else _stat(len(kev), 'Newly exploited', '#b42318')}
 {_stat(len(mal), 'Malicious pkgs', '#7a2e0e')}{_stat(len(news), 'News', '#344054')}
 </tr></table>"""]
 
@@ -138,85 +270,44 @@ def build(items: list[dict], briefing: dict | None = None) -> tuple[str, str, st
 {f'<div style="font-weight:600;font-size:13px;margin-top:10px;">Top actions</div><ol style="margin:4px 0 0;padding-left:20px;font-size:14px;">{acts}</ol>' if acts else ''}
 <div style="font-size:11px;color:#98a2b3;margin-top:8px;">Generated by {e(briefing.get('model'))}. AI output; verify before acting.</div></div>""")
 
-    if kev:
-        h.append(_h2("Newly exploited in the wild (CISA KEV)"))
-        for c in kev:
-            rw = _pill("RANSOMWARE", "#b42318") if c.get("ransomware_use") == "Known" else ""
-            h.append(f"""<div style="background:#fff;border-left:4px solid #b42318;padding:10px 12px;margin-bottom:8px;">
-<a href="https://nvd.nist.gov/vuln/detail/{e(c['cve_id'])}" style="font-weight:600;color:#101828;">{e(c['cve_id'])}</a>{_ai_pill(c)}{rw}
-<span style="color:#667085;"> · {e(c.get('vendor'))} {e(c.get('product'))}</span>
-<div style="font-size:14px;margin-top:4px;">{e(c.get('description'))}</div>{_ai_html(c)}
-<div style="font-size:12px;color:#667085;margin-top:4px;">Added {e(c.get('date_added'))} · Remediation due {e(c.get('due_date'))}</div></div>""")
+    if stack:
+        h.append(_h2(f"Affecting your stack ({len(mine)})"))
+        if mine:
+            h += [_card(i) for i in mine[:MAX_CARDS]]
+            h.append(_more(len(mine), MAX_CARDS))
+        else:
+            h.append('<div style="font-size:14px;color:#667085;">Nothing new matched your stack this time.</div>')
+        if my_news:
+            h.append('<div style="font-weight:600;font-size:14px;margin:14px 0 6px;">News mentioning your stack</div><ul style="margin:0;padding-left:18px;">')
+            h += [f'<li style="margin-bottom:6px;font-size:14px;"><a href="{e(n["url"])}" style="color:#175cd3;">{e(n["title"])}</a>'
+                  f' <span style="color:#667085;font-size:12px;">({e(n["source"])}; {e(", ".join(n["_hits"]))})</span></li>'
+                  for n in my_news[:MAX_STACK_NEWS]]
+            h.append("</ul>" + _more(len(my_news), MAX_STACK_NEWS))
+        if other or other_mal:
+            h.append(_h2(f"Other notable ({len(other)})"))
+            h.append('<ul style="margin:0;padding-left:18px;">' + "".join(_oneliner(i) for i in other[:MAX_ONELINERS]) + "</ul>")
+            h.append(_more(len(other), MAX_ONELINERS))
+            if other_mal:
+                h.append(f'<div style="font-size:13px;color:#667085;margin-top:8px;">Plus {len(other_mal)} newly reported '
+                         f'malicious packages not in your stack (<a href="{REPO_URL}/tree/main/data/osv" style="color:#667085;">list</a>).</div>')
+    else:
+        if other:
+            h.append(_h2(f"Vulnerabilities ({len(other)})"))
+            h += [_card(i) for i in other[:MAX_CARDS]]
+            h.append(_more(len(other), MAX_CARDS))
+        if mal:
+            h.append(_h2(f"Malicious packages ({len(mal)})"))
+            h.append('<ul style="margin:0;padding-left:18px;">' + "".join(_oneliner(i) for i in mal[:MAX_ONELINERS]) + "</ul>")
+            h.append(_more(len(mal), MAX_ONELINERS))
 
-    if nvd:
-        h.append(_h2(f"High &amp; critical CVEs ({len(nvd)})"))
-        h.append('<table style="width:100%;border-collapse:collapse;background:#fff;font-size:13px;">')
-        for c in nvd[:MAX_CVE]:
-            h.append(_row(f"https://nvd.nist.gov/vuln/detail/{c['cve_id']}", c["cve_id"],
-                          f"{c.get('cvss')} {c.get('severity')}", c.get("severity"),
-                          e((c.get("description") or "")[:300]) + _ai_html(c), raw=True, pill=_ai_pill(c)))
-        h.append("</table>" + _more(len(nvd), MAX_CVE, "data/cve"))
-
-    if mal:
-        h.append(_h2(f"Malicious packages ({len(mal)})"))
-        h.append('<table style="width:100%;border-collapse:collapse;background:#fff;font-size:13px;">')
-        for m in mal[:MAX_OSV]:
-            h.append(_row(m["url"], ", ".join(m["packages"][:3]) or m["osv_id"], m["ecosystem"], "MALICIOUS",
-                          (m.get("title") or "")[:200]))
-        h.append("</table>" + _more(len(mal), MAX_OSV, "data/osv"))
-
-    if adv:
-        h.append(_h2(f"Package advisories ({len(adv)})"))
-        h.append('<table style="width:100%;border-collapse:collapse;background:#fff;font-size:13px;">')
-        for a in adv[:MAX_OSV]:
-            h.append(_row(a["url"], a["osv_id"], f"{a.get('severity')} · {a['ecosystem']}", a.get("severity"),
-                          f"<b>{e(', '.join(a['packages'][:3]))}</b>: {e((a.get('title') or '')[:250])}" + _ai_html(a),
-                          raw=True, pill=_ai_pill(a)))
-        h.append("</table>" + _more(len(adv), MAX_OSV, "data/osv"))
-
-    if by_src:
+    if other_news:
         h.append(_h2("News &amp; research"))
-        for src, its in by_src.items():
-            h.append(f'<div style="font-weight:600;font-size:14px;margin:14px 0 6px;">{e(src)} '
-                     f'<span style="color:#667085;font-weight:400;">({len(its)})</span></div><ul style="margin:0;padding-left:18px;">')
-            for n in its[:MAX_NEWS_PER_SOURCE]:
-                h.append(f'<li style="margin-bottom:6px;font-size:14px;"><a href="{e(n["url"])}" style="color:#175cd3;">{e(n["title"])}</a></li>')
-            h.append("</ul>" + _more(len(its), MAX_NEWS_PER_SOURCE, "data/news"))
+        h += _news_html(other_news)
 
     h.append(f"""<div style="margin-top:28px;font-size:12px;color:#667085;border-top:1px solid #eaecf0;padding-top:12px;">
 Generated automatically from <a href="{REPO_URL}" style="color:#667085;">threat-intel-feed</a>.
 Each item is sent once; you'll only get an email when something new arrives.</div></div></body></html>""")
     return subject, text, "\n".join(h)
-
-
-def _stat(n, label, color):
-    return (f'<td style="background:#fff;padding:10px;text-align:center;border:4px solid #f4f5f7;">'
-            f'<div style="font-size:22px;font-weight:700;color:{color};">{n}</div>'
-            f'<div style="font-size:12px;color:#667085;">{label}</div></td>')
-
-
-def _h2(title):
-    return f'<h2 style="font-size:16px;margin:24px 0 10px;border-bottom:2px solid #101828;padding-bottom:4px;">{title}</h2>'
-
-
-def _pill(label, color):
-    return (f'<span style="background:{color};color:#fff;font-size:11px;padding:1px 6px;'
-            f'border-radius:3px;margin-left:6px;">{label}</span>')
-
-
-def _row(url, label, tag, sev, body, raw=False, pill=""):
-    col = SEV_COLOR.get((sev or "").upper(), "#475467")
-    return (f'<tr style="border-bottom:1px solid #eaecf0;vertical-align:top;">'
-            f'<td style="padding:8px;white-space:nowrap;"><a href="{e(url)}" style="color:#101828;font-weight:600;">{e(label)}</a>{pill}<br>'
-            f'<span style="color:{col};font-weight:600;">{e(tag)}</span></td>'
-            f'<td style="padding:8px;">{body if raw else e(body)}</td></tr>')
-
-
-def _more(total, shown, path):
-    if total <= shown:
-        return ""
-    return (f'<div style="font-size:12px;margin:6px 0 0;"><a href="{REPO_URL}/tree/main/{path}" style="color:#667085;">'
-            f'+{total - shown} more in the repo</a></div>')
 
 
 def main() -> int:
@@ -225,14 +316,14 @@ def main() -> int:
         print("Outbox empty: nothing new, no email sent.")
         return 0
 
-    briefing = json.loads(BRIEFING_FILE.read_text(encoding="utf-8")) if BRIEFING_FILE.exists() else None
-    if briefing and not set(briefing.get("covered_ids", [])) & {i["id"] for i in items}:
-        briefing = None  # stale briefing from an earlier batch
-    subject, text, html = build(items, briefing)
-    print(subject)
+    ai = json.loads(WORK_FILE.read_text(encoding="utf-8")) if WORK_FILE.exists() else {}
+    stack = stackmod.load()
+    subject, text, html = build(items, ai, stack)
+    print(f"Digest built: {len(items)} items, AI notes: {'yes' if ai else 'no'}, stack filter: {'on' if stack else 'off'}")
 
     if "--dry-run" in sys.argv:
         (ROOT / "digest_preview.html").write_text(html, encoding="utf-8")
+        print(subject)
         print("Dry run: wrote digest_preview.html (outbox untouched)")
         return 0
 
@@ -260,7 +351,6 @@ def main() -> int:
             s.send_message(msg)
 
     OUTBOX_FILE.write_text("[]\n", encoding="utf-8")  # only after a successful send
-    BRIEFING_FILE.unlink(missing_ok=True)
     print(f"Sent {len(items)} items; outbox cleared.")
     return 0
 

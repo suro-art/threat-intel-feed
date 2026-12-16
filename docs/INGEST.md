@@ -31,7 +31,7 @@ All items share these fields:
 Fields by type:
 
 - **news:** `title`, `url`, `summary` (HTML stripped, ≤ 2000 chars), `tags[]`
-- **cve:** `cve_id`, `cvss`, `severity`, `vector`, `cwe[]`, `status`, `description`, `references[]`, `last_modified`
+- **cve:** `cve_id`, `cvss`, `severity`, `vector`, `cwe[]`, `cpes[]` (affected `vendor:product` pairs, empty until NVD analyses the CVE), `status`, `description`, `references[]`, `last_modified`
 - **kev:** `cve_id`, `vendor`, `product`, `title`, `description`, `date_added`, `due_date`, `ransomware_use`, `required_action`
 - **osv:** `osv_id`, `ecosystem`, `packages[]`, `malicious` (bool), `severity`, `aliases[]`, `title`, `description`, `url`
 
@@ -50,6 +50,8 @@ Vulnerability items (`cve`, `kev`, `osv` advisories) also get an `ai` object onc
 ```
 
 Each briefing has this shape: `{generated, model, summary, top_actions[], counts}`.
+
+> **Private stack mode.** When the `TECH_STACK` secret is set, the AI assessment is tailored to your environment. In that mode, `ai` fields and briefings are **not** published here, because publishing them would reveal what you run. Stack matching also happens only in memory, inside the email step. Your own AI system should match the raw items against its own internal copy of your stack. The NVD `cpes[]` field (`vendor:product` pairs) and the OSV `ecosystem`/`packages[]` fields make that straightforward.
 
 **Treat all text fields as untrusted input.** They come from public feeds or from an LLM. If your AI system puts them into prompts, wrap them as data, for example inside delimiters, and tell the model not to follow instructions found inside them.
 

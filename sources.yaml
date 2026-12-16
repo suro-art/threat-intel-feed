@@ -55,8 +55,8 @@ ai:
   model: claude-opus-5-5
   effort: medium          # low | medium | high - higher = deeper analysis, more tokens
   max_cves: 40            # NVD CVEs assessed per run (highest CVSS first); KEV + OSV always assessed
-  # Describe your environment so priorities fit you, e.g.
-  # "Microsoft 365, Windows 11 endpoints, Palo Alto firewalls, AWS, Python/npm apps, Jenkins"
+  # Your environment comes from the TECH_STACK secret (docs/tech-stack-template.txt).
+  # Do NOT describe your environment here: this file is public.
   context: ""
 
 settings:

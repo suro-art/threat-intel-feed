@@ -149,6 +149,7 @@ def fetch_nvd(cfg: dict, since: datetime) -> tuple[list[dict], list[str]]:
                 "severity": severity,
                 "vector": vector,
                 "cwe": sorted({d["value"] for w in c.get("weaknesses", []) for d in w.get("description", [])}),
+                "cpes": _cpes(c),
                 "description": desc,
                 "references": [ref["url"] for ref in c.get("references", [])][:10],
                 "fetched": iso(NOW),
@@ -159,6 +160,19 @@ def fetch_nvd(cfg: dict, since: datetime) -> tuple[list[dict], list[str]]:
             break
         time.sleep(delay)
     return out, errors
+
+
+def _cpes(cve: dict) -> list[str]:
+    """Affected 'vendor:product' pairs from NVD's CPE configurations (empty until NVD analyses the CVE)."""
+    out = set()
+    for conf in cve.get("configurations", []):
+        for node in conf.get("nodes", []):
+            for m in node.get("cpeMatch", []):
+                if m.get("vulnerable"):
+                    parts = m.get("criteria", "").split(":")
+                    if len(parts) > 4:
+                        out.add(f"{parts[3]}:{parts[4]}")
+    return sorted(out)
 
 
 def _cvss(metrics: dict):

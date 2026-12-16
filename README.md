@@ -65,6 +65,16 @@ The workflow needs these repo secrets. They are secrets because this repo is pub
 
 To preview the email without sending it, run `python digest.py --dry-run`. This writes `digest_preview.html`.
 
+## Tech stack filter
+
+Fill in [docs/tech-stack-template.txt](docs/tech-stack-template.txt): keep what you run, delete the rest. It includes a full section for container components. Store the result as the `TECH_STACK` secret (never commit it):
+
+```powershell
+Get-Content C:\Users\<you>\tech-stack.txt -Raw | gh secret set TECH_STACK -R suro-art/threat-intel-feed
+```
+
+With the secret set, the email opens with **Affecting your stack**: full cards for the CVEs, KEV entries, OSV advisories and news that match your list. Everything else is listed under **Other notable** as one-liners. Matching uses NVD's vendor/product data, the KEV vendor and product fields, OSV package names, and keywords in the CVE text. When an AI key is set, Claude also flags related items the fixed rules missed. Match results stay in memory and are never written to the public repo.
+
 ## AI assessment
 
 Before each email, [`assess.py`](assess.py) sends the hour's new vulnerabilities to Claude, along with the hour's news headlines for context. The batch includes every KEV entry, every OSV advisory, and the 40 highest-CVSS NVD CVEs. Claude returns:
