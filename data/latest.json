@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T08:53:16Z",
+  "generated": "2026-12-16T10:01:31Z",
   "window_hours": 24,
   "news": [
     {
@@ -3913,6 +3913,37 @@
       "fetched": "2026-12-16T08:53:16Z"
     },
     {
+      "id": "news:d151caade2fef17a",
+      "type": "news",
+      "source": "BleepingComputer",
+      "title": "Allstate blames service disruptions on AI-driven cyberattacks",
+      "url": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/",
+      "published": "2026-12-16T09:34:00Z",
+      "summary": "Allstate Corporation, one of the largest property and casualty insurers in the United States, blamed service disruptions that began in mid-November on \"artificial intelligence-driven cyberattacks.\" [...]",
+      "tags": [
+        "Security"
+      ],
+      "fetched": "2026-12-16T10:01:31Z"
+    },
+    {
+      "id": "news:614c04c69e881480",
+      "type": "news",
+      "source": "SecurityWeek",
+      "title": "CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day",
+      "url": "https://www.securityweek.com/cisa-urges-immediate-patching-of-onlyoffice-flaw-exploited-as-zero-day/",
+      "published": "2026-12-16T09:30:43Z",
+      "summary": "The critical vulnerability allows remote, unauthenticated attackers to execute arbitrary commands. The post CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day appeared first on SecurityWeek .",
+      "tags": [
+        "Vulnerabilities",
+        "CISA KEV",
+        "exploited",
+        "OnlyOffice",
+        "vulnerability",
+        "Zero-Day"
+      ],
+      "fetched": "2026-12-16T10:01:31Z"
+    },
+    {
       "id": "news:c157087e4efda944",
       "type": "news",
       "source": "BleepingComputer",
@@ -5284,6 +5315,27 @@
       "fetched": "2026-12-16T06:08:09Z"
     },
     {
+      "id": "cve:CVE-2026-150559",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-150559",
+      "status": "Deferred",
+      "published": "2026-12-16T09:17:54.537",
+      "last_modified": "2026-12-16T09:17:54.710",
+      "cvss": 9.9,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-434"
+      ],
+      "cpes": [],
+      "description": "Unrestricted Upload of File with Dangerous Type vulnerability in Pixar Labs Master Addons for Elementor master-addons allows Upload a Web Shell to a Web Server.This issue affects Master Addons for Elementor: from n/a before 3.2.9.",
+      "references": [
+        "https://patchstack.com/database/wordpress/plugin/master-addons/vulnerability/wordpress-master-addons-for-elementor-plugin-3-2-9-arbitrary-file-upload-vulnerability?_s_id=cve"
+      ],
+      "fetched": "2026-12-16T10:01:31Z"
+    },
+    {
       "id": "cve:CVE-2026-125851",
       "type": "cve",
       "source": "NVD",
@@ -6349,6 +6401,57 @@
         "https://www.wordfence.com/threat-intel/vulnerabilities/id/03a52ae2-6d1c-4dff-95e9-f3442cde3c64?source=cve"
       ],
       "fetched": "2026-12-16T08:53:16Z"
+    },
+    {
+      "id": "cve:CVE-2026-125284",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-125284",
+      "status": "Deferred",
+      "published": "2026-12-16T09:17:45.367",
+      "last_modified": "2026-12-16T09:17:45.533",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-434"
+      ],
+      "cpes": [],
+      "description": "The VikAppointments Services Booking Calendar plugin for WordPress is vulnerable to Arbitrary File Upload in all versions up to, and including, 1.2.23 via the upload function. This is due to missing executable-extension validation in the upload function, which bypasses WordPress file upload APIs entirely by calling move_uploaded_file() directly without wp_handle_upload(), wp_check_filetype_and_ext(), or any deny-list for executable extensions. This makes it possible for unauthenticated attackers to upload files that may be executable, which makes remote code execution possible. Exploitation requires the administrator to have enabled Editable Fields and configured a File custom field with a wildcard or permissive extension filter, which is the default behavior.",
+      "references": [
+        "https://plugins.trac.wordpress.org/browser/vikappointments/tags/1.2.22/libraries/adapter/filesystem/file.php#L66",
+        "https://plugins.trac.wordpress.org/browser/vikappointments/tags/1.2.22/site/controllers/order.php#L652",
+        "https://plugins.trac.wordpress.org/browser/vikappointments/tags/1.2.22/site/helpers/lib.vikappointments.php#L1287",
+        "https://plugins.trac.wordpress.org/browser/vikappointments/tags/1.2.22/site/helpers/libraries/customfields/types/file.php#L125",
+        "https://plugins.trac.wordpress.org/browser/vikappointments/tags/1.2.22/vikappointments.php#L237",
+        "https://plugins.trac.wordpress.org/changeset?reponame=&new=3849487%40vikappointments%2Ftags%2F1.2.24&old=3758713%40vikappointments%2Ftags%2F1.2.23",
+        "https://www.wordfence.com/threat-intel/vulnerabilities/id/8bf66056-1aab-474f-9f82-8cc75ca29381?source=cve"
+      ],
+      "fetched": "2026-12-16T10:01:31Z"
+    },
+    {
+      "id": "cve:CVE-2026-133427",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-133427",
+      "status": "Deferred",
+      "published": "2026-12-16T09:17:45.570",
+      "last_modified": "2026-12-16T09:17:45.750",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-287"
+      ],
+      "cpes": [],
+      "description": "The WP Steam Auth plugin for WordPress is vulnerable to Authentication Bypass in all versions up to, and including, 0.6.4. This is due to the plugin's OpenID login callback trusting any OpenID provider named in the request's 'openid.claimed_id' parameter, and not stopping when the returned identity is not a Steam identity: the Steam ID is then empty, the user lookup drops its value filter, and the first user who has linked a Steam account is logged in. This makes it possible for unauthenticated attackers to log in as that user, which is an administrator when an administrator has linked their Steam account. The vulnerability can only be exploited if at least one user has linked a Steam account; the attacker cannot choose which account is taken over.",
+      "references": [
+        "https://plugins.trac.wordpress.org/browser/wp-steam-auth/tags/0.6.4/library/openid.php#L911",
+        "https://plugins.trac.wordpress.org/browser/wp-steam-auth/tags/0.6.4/wp-steam-auth.php#L106",
+        "https://plugins.trac.wordpress.org/browser/wp-steam-auth/tags/0.6.4/wp-steam-auth.php#L91",
+        "https://www.wordfence.com/threat-intel/vulnerabilities/id/547a13c8-ec62-4e92-8745-770b961a2290?source=cve"
+      ],
+      "fetched": "2026-12-16T10:01:31Z"
     },
     {
       "id": "cve:CVE-2024-31820",
@@ -10092,6 +10195,29 @@
       "fetched": "2026-12-16T06:08:09Z"
     },
     {
+      "id": "cve:CVE-2026-149647",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-149647",
+      "status": "Received",
+      "published": "2026-12-16T09:17:52.927",
+      "last_modified": "2026-12-16T09:17:52.927",
+      "cvss": 9.2,
+      "severity": "CRITICAL",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-436"
+      ],
+      "cpes": [],
+      "description": "PSR-7 doesn't keep the query params of a server request in sync with its URI. HttpFoundationFactory::createRequest() took the QUERY_STRING server parameter from the URI, and the query bag from the params. With RoadRunner and runtime/roadrunner-symfony-nyholm, a # in the request target ends the query of the URI, but not the query params. nginx, Caddy and Traefik forward such a # with their default configuration. UriSigner and the cache key of HttpCache then read other values than FragmentListener and the controllers.\n\nA client can add parameters after a # to a signed URL, and the signature still matches:\n- A signed /_fragment URL, like the URL of a hinclude fragment in a page, runs another controller with chosen arguments. On 6.4, the controller resolver only triggers a deprecation when the callable isn't an allowed controller. So adding #&_path=... lets the client call any PHP callable, like system(). On 7.4 and later, the client can only call the controllers of the application.\n- A signed link accepts parameters chosen by the client.\n- HttpCache stores a page under the URL of another page.\n\nApplications that don't use the PSR-7 bridge aren't affected. Versions 1.x and 2.x of the standalone symfony/psr-http-message-bridge package have the same code. They aren't maintained anymore.\n\nQUERY_STRING is now built from the query params when they differ from the query of the URI. It's kept as is when the params are empty, since some implementations don't fill them. PsrHttpFactory also encodes a # of the query string, instead of letting it start a fragment of the URI.",
+      "references": [
+        "https://github.com/symfony/symfony/commit/e2f2a86d3ff392a2838a5ac2f44192f511143b4f",
+        "https://github.com/symfony/symfony/security/advisories/GHSA-2gcx-4v3c-p5jr",
+        "https://symfony.com/cve-2026-149647"
+      ],
+      "fetched": "2026-12-16T10:01:31Z"
+    },
+    {
       "id": "cve:CVE-2026-140365",
       "type": "cve",
       "source": "NVD",
@@ -13697,6 +13823,90 @@
       "fetched": "2026-12-16T06:08:09Z"
     },
     {
+      "id": "cve:CVE-2026-147300",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-147300",
+      "status": "Deferred",
+      "published": "2026-12-16T09:17:46.440",
+      "last_modified": "2026-12-16T09:17:46.583",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-502"
+      ],
+      "cpes": [],
+      "description": "Deserialization of Untrusted Data vulnerability in ThemeFusion Avada avada allows Object Injection.This issue affects Avada: from n/a before 7.17.2.",
+      "references": [
+        "https://patchstack.com/database/wordpress/theme/avada/vulnerability/wordpress-avada-theme-7-17-2-php-object-injection-vulnerability?_s_id=cve"
+      ],
+      "fetched": "2026-12-16T10:01:31Z"
+    },
+    {
+      "id": "cve:CVE-2026-148738",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-148738",
+      "status": "Deferred",
+      "published": "2026-12-16T09:17:46.617",
+      "last_modified": "2026-12-16T09:17:46.767",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-352"
+      ],
+      "cpes": [],
+      "description": "Cross-Site Request Forgery (CSRF) vulnerability in FunnelKit Funnel Builder by FunnelKit funnel-builder allows Cross Site Request Forgery.This issue affects Funnel Builder by FunnelKit: from n/a before 3.20.0.",
+      "references": [
+        "https://patchstack.com/database/wordpress/plugin/funnel-builder/vulnerability/wordpress-funnel-builder-by-funnelkit-plugin-3-20-0-cross-site-request-forgery-csrf-vulnerability?_s_id=cve"
+      ],
+      "fetched": "2026-12-16T10:01:31Z"
+    },
+    {
+      "id": "cve:CVE-2026-150563",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-150563",
+      "status": "Deferred",
+      "published": "2026-12-16T09:17:54.913",
+      "last_modified": "2026-12-16T09:17:55.053",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-352"
+      ],
+      "cpes": [],
+      "description": "Cross-Site Request Forgery (CSRF) vulnerability in wpWax Directorist directorist allows Cross Site Request Forgery.This issue affects Directorist: from n/a before 8.13.",
+      "references": [
+        "https://patchstack.com/database/wordpress/plugin/directorist/vulnerability/wordpress-directorist-plugin-8-13-cross-site-request-forgery-csrf-vulnerability?_s_id=cve"
+      ],
+      "fetched": "2026-12-16T10:01:31Z"
+    },
+    {
+      "id": "cve:CVE-2026-150627",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-150627",
+      "status": "Deferred",
+      "published": "2026-12-16T09:17:55.087",
+      "last_modified": "2026-12-16T09:17:55.233",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-352"
+      ],
+      "cpes": [],
+      "description": "Cross-Site Request Forgery (CSRF) vulnerability in Aman FunnelKit Automations wp-marketing-automations allows Cross Site Request Forgery.This issue affects FunnelKit Automations: from n/a before 3.10.0.",
+      "references": [
+        "https://patchstack.com/database/wordpress/plugin/wp-marketing-automations/vulnerability/wordpress-funnelkit-automations-plugin-3-10-0-cross-site-request-forgery-csrf-vulnerability?_s_id=cve"
+      ],
+      "fetched": "2026-12-16T10:01:31Z"
+    },
+    {
       "id": "cve:CVE-2026-76298",
       "type": "cve",
       "source": "NVD",
@@ -16866,6 +17076,52 @@
         "https://www.npmjs.com/package/@across-protocol/sdk/v/4.4.13"
       ],
       "fetched": "2026-12-16T06:08:09Z"
+    },
+    {
+      "id": "cve:CVE-2026-149609",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-149609",
+      "status": "Received",
+      "published": "2026-12-16T09:17:47.957",
+      "last_modified": "2026-12-16T09:17:47.957",
+      "cvss": 8.7,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-789"
+      ],
+      "cpes": [],
+      "description": "CsvEncoder::decode() builds nested arrays from headers like a.b. With a header like a,a.N,a, the nested column wrote to an offset of the string set by the plain column. Each data row then allocated and padded a string of N bytes, and the last column freed it. So memory_limit never stops it, and the time grows with the number of rows. 616 bytes take 7 seconds, and 3 KB fill a time limit of 30 seconds. The budgets added for CVE-2026-133761 don't count this cost, since no array is created.\n\nApplications that decode CSV sent by a client are affected, like an import form, or #[MapRequestPayload] when it accepts CSV.\n\nCsvEncoder::decode() now makes sure that every intermediate value is an array when flat and nested headers overlap. The new arrays count toward the existing budget, and later columns keep precedence.\n\nOn 7.4 and later, CsvEncoder::decode() rejects these headers instead, with a NotEncodableValueException.",
+      "references": [
+        "https://github.com/symfony/symfony/commit/658888e4a68c5e00f60c3177aedb42d15fa23966",
+        "https://github.com/symfony/symfony/security/advisories/GHSA-vrhg-hcq7-w47f",
+        "https://symfony.com/cve-2026-149609"
+      ],
+      "fetched": "2026-12-16T10:01:31Z"
+    },
+    {
+      "id": "cve:CVE-2026-151736",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-151736",
+      "status": "Received",
+      "published": "2026-12-16T09:18:00.280",
+      "last_modified": "2026-12-16T09:18:00.280",
+      "cvss": 8.7,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-770"
+      ],
+      "cpes": [],
+      "description": "Since Symfony 7.4, HtmlSanitizer uses the native HTML5 parser of PHP 8.4 and higher. As the HTML5 specification says, this parser creates the unclosed formatting elements, like <b>, again in each block that follows them. The specification caps the copies of identical elements at three, but not the copies of elements that have distinct attributes. The default input limit, maxInputLength, then doesn't bound the size of the tree.\n\n8 KB of input, like 400 distinct <b id=N> tags followed by <p> tags, exhaust a memory limit of 128 MB. 20 KB take about 30 seconds and 1.8 GB. This happens with the default configuration, in every context and whatever the allowed elements. MastermindsParser, the parser of Symfony 7.4 on lower PHP versions, isn't affected.\n\nNativeParser now renames the formatting tags before parsing, so that the parser handles them as ordinary elements, and renames them back after. Well-formed documents give the same output. For badly nested formatting tags, the output is now close to the one of MastermindsParser.",
+      "references": [
+        "https://github.com/symfony/symfony/commit/60bcba07ad0fd2ba2440e3aa3ea90fe90a273e7a",
+        "https://github.com/symfony/symfony/security/advisories/GHSA-q77m-ghh9-xjvj",
+        "https://symfony.com/cve-2026-151736"
+      ],
+      "fetched": "2026-12-16T10:01:31Z"
     },
     {
       "id": "cve:CVE-2026-74034",
@@ -21365,6 +21621,30 @@
       "fetched": "2026-12-16T06:08:09Z"
     },
     {
+      "id": "cve:CVE-2026-151698",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-151698",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-16T09:17:58.120",
+      "last_modified": "2026-12-16T09:17:58.280",
+      "cvss": 8.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:C/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-269"
+      ],
+      "cpes": [],
+      "description": "Source review identified potential SCC privilege escalation through Tekton Operator's NamespaceSync behavior on legacy configuration. If TektonConfig lacks its OpenShift SCC settings, a tenant-controlled namespace annotation may bypass the maximum-SCC check and cause the pipeline ServiceAccount to receive a requested SCC. This can relax workload restrictions beyond the tenant's own authority.",
+      "references": [
+        "https://access.redhat.com/security/cve/CVE-2026-133354",
+        "https://access.redhat.com/security/cve/CVE-2026-151698",
+        "https://access.redhat.com/security/vulnerabilities/RHSB-2026-022",
+        "https://bugzilla.redhat.com/show_bug.cgi?id=2596876"
+      ],
+      "fetched": "2026-12-16T10:01:31Z"
+    },
+    {
       "id": "cve:CVE-2026-74043",
       "type": "cve",
       "source": "NVD",
@@ -22310,6 +22590,29 @@
       "fetched": "2026-12-16T08:53:16Z"
     },
     {
+      "id": "cve:CVE-2026-149613",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-149613",
+      "status": "Received",
+      "published": "2026-12-16T09:17:48.543",
+      "last_modified": "2026-12-16T09:17:48.543",
+      "cvss": 8.4,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:L/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-73"
+      ],
+      "cpes": [],
+      "description": "The fix for CVE-2026-118515 made DataUriNormalizer refuse to build UploadedFile and other \\SplFileInfo objects from data. This only works when DataUriNormalizer runs before the object normalizers. But the documentation of the Serializer shows how to enable GetSetMethodNormalizer by declaring it as a service. Autoconfiguration then gives it priority 0, ahead of serializer.normalizer.data_uri at -920. ObjectNormalizer and GetSetMethodNormalizer then built these objects through their constructor, so the data chose the file they point at.\n\nTake #[MapRequestPayload] and a DTO that has an UploadedFile property. An anonymous request can then make the application handle any file of the server as an upload. Depending on what the application does with the upload, this exposes the content of a server file. A \\SplFileObject property with \"mode\": \"w\" truncates the file it points at. A serializer built by hand, without DataUriNormalizer first, is affected too.\n\nAbstractNormalizer::instantiateObject() now refuses \\SplFileInfo and its subclasses, with the same error as DataUriNormalizer, whatever the order of the normalizers. On Symfony 6.4 and later, the object normalizers still pass an instance of the expected type through, so real uploads keep working. On 5.4, the object normalizers never accepted such an instance, while DataUriNormalizer still passes it through.",
+      "references": [
+        "https://github.com/symfony/symfony/commit/662112cc9f799426dcc13817f5caa2f4600f42b8",
+        "https://github.com/symfony/symfony/security/advisories/GHSA-9xv3-qgw9-8gm6",
+        "https://symfony.com/cve-2026-149613"
+      ],
+      "fetched": "2026-12-16T10:01:31Z"
+    },
+    {
       "id": "cve:CVE-2026-74033",
       "type": "cve",
       "source": "NVD",
@@ -22842,6 +23145,30 @@
         "https://osv.dev/vulnerability/EEF-CVE-2026-151446"
       ],
       "fetched": "2026-12-16T06:08:09Z"
+    },
+    {
+      "id": "cve:CVE-2026-149628",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-149628",
+      "status": "Received",
+      "published": "2026-12-16T09:17:51.160",
+      "last_modified": "2026-12-16T09:17:51.160",
+      "cvss": 8.3,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-347",
+        "CWE-436"
+      ],
+      "cpes": [],
+      "description": "UriSigner checks the hash of a URI against its query string, as parse_url() and parse_str() read it. These functions rewrite control characters to _, and parse_str() also turns ., spaces and [ in parameter names into _. PHP doesn't always do the same when it fills the query parameters of the request. For example, it keeps a control character in a parameter name. A client could then add a parameter whose name differs from a signed one only by such a byte, like \\x01path next to _path. UriSigner checked the signed value, while the application read the value chosen by the client.\n\nFragmentListener uses UriSigner to check the URIs of fragments, like the ones that render_hinclude() writes in pages. With framework.fragments enabled, an anonymous client needed a single signed fragment URI to run a controller of their choice. The access_control rules of the route of that controller didn't apply. On 5.4 and 6.4, that includes any PHP callable, like system(). On 7.4 and later, the client can only run the controllers of the application. #[IsSignatureValid] is affected too: the holder of a signed URI could change its signed parameters.\n\nThis needs a front server that forwards raw control characters in the query string. Current versions of nginx (1.21.1 and later), Apache httpd, Caddy and FrankenPHP reject them. nginx 1.18 and 1.20, the versions of Ubuntu 22.04 and RHEL 9, forward them, and so does php-cgi without a front server. Under a single-byte locale, like fr_FR.ISO-8859-1, parse_url() also rewrites the bytes 0x80 to 0x9F. Apache httpd and FrankenPHP forward these bytes. The locale is single-byte when the application calls setlocale() with such a locale. On PHP 7, the LC_ALL, LC_CTYPE or LANG environment variables can also set such a locale.\n\nPHP also ignores some pairs of a query string, lets a later pair replace an earlier one, and stops reading after max_input_vars pairs. UriSigner didn't hash these pairs, while other readers of the query string could use them, like Request::create() for ESI and SSI includes.\n\nUriSigner now rejects a URI that contains a byte that parse_url() rewrites, whatever the locale of the process. It also rejects a URI whose parameter names differ from their raw spelling. A URI whose query string has more pairs than values to hash is rejected too. This covers a pair that PHP ignores, the same pair twice, and the pairs after max_input_vars. sign() never creates such URIs, so genuine signed URIs keep working.\n\nOn a PSR-7 runtime, like RoadRunner, the fix of symfony/psr-http-message-bridge for GHSA-2gcx-4v3c-p5jr is needed too.\n\nOn 6.4 and later, UriSigner is in symfony/http-foundation. The patched versions of symfony/http-kernel require the patched symfony/http-foundation.",
+      "references": [
+        "https://github.com/symfony/symfony/commit/2e1ad1b33ae3e080118ee32d6fe83051e31aab8c",
+        "https://github.com/symfony/symfony/security/advisories/GHSA-37r6-p6wq-5762",
+        "https://symfony.com/cve-2026-149628"
+      ],
+      "fetched": "2026-12-16T10:01:31Z"
     },
     {
       "id": "cve:CVE-2026-19706",
@@ -23686,6 +24013,426 @@
         "https://osv.dev/vulnerability/EEF-CVE-2026-134907"
       ],
       "fetched": "2026-12-16T06:08:09Z"
+    },
+    {
+      "id": "cve:CVE-2026-149603",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-149603",
+      "status": "Received",
+      "published": "2026-12-16T09:17:47.123",
+      "last_modified": "2026-12-16T09:17:47.123",
+      "cvss": 8.2,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-73"
+      ],
+      "cpes": [],
+      "description": "PHP builds $_FILES from multipart requests. A crafted body can make PHP build an entry that misses some of the file keys. Its other keys then contain values sent by the client, like file names or content types. FileBag didn't recognize such an entry as a file, and read its children instead. One of them could look like a complete file record, and became an UploadedFile with a path chosen by the client.\n\nUploadedFile::isValid() returns false for such a file, but some code reads its path anyway:\n- PsrHttpFactory of the PSR-7 bridge opens the path. A PSR-7 request handler then gets a successful upload with the content of a file of the server, like .env.\n- Request::createFromGlobals() throws when the path doesn't exist, which tells whether a file exists on the server. With an ftp:// URL as path, it opens a connection to any host.\n- Upload handlers that don't call isValid() read or move the file.\n\nFileBag now ignores an entry that contains only some of the file keys, like a missing file.",
+      "references": [
+        "https://github.com/symfony/symfony/commit/b45535668b04f68022d328ebc4ac6748eed4bdd5",
+        "https://github.com/symfony/symfony/security/advisories/GHSA-6gx6-v73q-47p5",
+        "https://symfony.com/cve-2026-149603"
+      ],
+      "fetched": "2026-12-16T10:01:31Z"
+    },
+    {
+      "id": "cve:CVE-2026-149604",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-149604",
+      "status": "Received",
+      "published": "2026-12-16T09:17:47.270",
+      "last_modified": "2026-12-16T09:17:47.270",
+      "cvss": 8.2,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-407"
+      ],
+      "cpes": [],
+      "description": "CharacterStream::read() skipped an invalid UTF-8 sequence, but didn't move the end of the pending run with its start. substr() then returned the rest of the data again. Encoding a header that contains invalid UTF-8 used memory that grew with the square of its length. A subject of 6,000 bytes in ISO-8859-1 exhausts a memory_limit of 128 MB in Email::toString().\n\nEvery header that goes through QpEncoder or Rfc2231Encoder is affected. This includes subjects and other text headers, display names, file names of attachments and names of form-data fields. An application that puts bytes sent by a client in such a header, without checking their encoding, lets one small request exhaust the memory. A contact form that puts the name or the subject it receives in a header is enough. When Messenger sends the email, the message kills a worker at each redelivery.\n\nThe end of the pending run now moves with its start, so encoding a header takes linear memory.",
+      "references": [
+        "https://github.com/symfony/symfony/commit/8b9ad4212b053afafd87926efe33b5b508f3ca00",
+        "https://github.com/symfony/symfony/security/advisories/GHSA-ccrv-mvvc-r998",
+        "https://symfony.com/cve-2026-149604"
+      ],
+      "fetched": "2026-12-16T10:01:31Z"
+    },
+    {
+      "id": "cve:CVE-2026-149605",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-149605",
+      "status": "Received",
+      "published": "2026-12-16T09:17:47.403",
+      "last_modified": "2026-12-16T09:17:47.403",
+      "cvss": 8.2,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-1333"
+      ],
+      "cpes": [],
+      "description": "AbstractHeader::createPhrase() checks whether a display name is a valid phrase with the PHRASE_PATTERN regular expression. This pattern lets two atoms follow each other without a separator. A name that isn't a phrase was then tried under every split of its letters, until PCRE reached its backtrack limit.\n\nA display name of 30 letters followed by 50,000 spaces and an @ takes about 9 seconds in Email::toString(). Memory stays flat, so memory_limit doesn't stop it. Applications that put a value sent by a client in a display name are affected, like replyTo(new Address($email, $name)) in a contact form. Each request can then keep a PHP worker busy for seconds.\n\ncreatePhrase() now checks names against the same grammar written with possessive quantifiers, which takes linear time. The public PHRASE_PATTERN constant keeps its value.",
+      "references": [
+        "https://github.com/symfony/symfony/commit/6762f86c745a1a39a17c6421cc7dd170f672ba3a",
+        "https://github.com/symfony/symfony/security/advisories/GHSA-4wh3-jg2c-wgp3",
+        "https://symfony.com/cve-2026-149605"
+      ],
+      "fetched": "2026-12-16T10:01:31Z"
+    },
+    {
+      "id": "cve:CVE-2026-149606",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-149606",
+      "status": "Received",
+      "published": "2026-12-16T09:17:47.540",
+      "last_modified": "2026-12-16T09:17:47.540",
+      "cvss": 8.2,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-407"
+      ],
+      "cpes": [],
+      "description": "Since 5.4.45, 6.4.13 and 7.1.6, AbstractHeader::getEncodableWordTokens() called array_splice() each time it merged two encoded words. This rebuilt the list of tokens each time. Since 6.4.43, 7.4.15, 8.0.15 and 8.1.2, the method also scanned the rest of a run of white space again for each of its tokens.\n\nOn 6.4 and later, a subject made of a, 20,000 spaces and b takes about 19 seconds in Email::toString(). 8,000 tabs in a display name take 3 seconds. On 5.4, 64 KB of \"  é\" take 1 second, and 256 KB take about 16 seconds.\n\nEvery text header goes through this method, whatever its content. Applications that put a value sent by a client in a header are affected, like the subject or the name of a contact form. Each request can then keep a worker busy for seconds. Mailer usually sends emails from Messenger workers, which have no time limit.\n\nThe merged list of tokens is now built aside instead of spliced, and runs of white space are scanned once. Both take linear time, with the same output.",
+      "references": [
+        "https://github.com/symfony/symfony/commit/a1e44385007203977aa91f712c3705fcc047873e",
+        "https://github.com/symfony/symfony/security/advisories/GHSA-6g86-9gc6-82p4",
+        "https://symfony.com/cve-2026-149606"
+      ],
+      "fetched": "2026-12-16T10:01:31Z"
+    },
+    {
+      "id": "cve:CVE-2026-149611",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-149611",
+      "status": "Received",
+      "published": "2026-12-16T09:17:48.237",
+      "last_modified": "2026-12-16T09:17:48.237",
+      "cvss": 8.2,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-776"
+      ],
+      "cpes": [],
+      "description": "XmlEncoder::decode() refuses documents that have a document type, but it checked them after loading the document. libxml processes the internal subset of the document type first. With libxml before 2.11, a body of 16 KB grows the process by about 410 MB outside memory_limit, before the error. With libxml before 2.12, a body of 54 KB takes about 6 seconds of CPU. Debian 12 and 13, Ubuntu 24.04 and the official PHP images still ship such versions of libxml.\n\nApplications that decode XML sent by a client are affected, like with #[MapRequestPayload], which accepts XML unless its acceptFormat option says otherwise.\n\nXmlEncoder::decode() now refuses documents that may have a document type, before loading them. Documents in UTF-16 or UCS-4, and in encodings like Shift_JIS or UTF-7, are refused when they contain <!DOCTYPE, even as text. In other documents, <!DOCTYPE as text is refused when more than 50,000 bytes of comments, processing instructions and white space come before the root element. This limit is 16,666 bytes when the XML declaration names another encoding than UTF-8 or ASCII. An XML declaration that isn't well-formed is refused too.\n\nUTF-16 and UCS-4 documents that declare UCS-4, UTF-32 or UCS-2 are refused. EBCDIC documents are refused, and so are documents in another encoding that iconv can't convert. Without the iconv extension, all the documents in another encoding are refused. So are the encoding names that only libxml knows, like ISO-LATIN-1. Where libxml converts with ICU, like on Ubuntu and on Debian up to 12, libxml knows about 500 more encoding labels than iconv, like ks_c_5601-1987. Documents with these labels are refused too. All these refusals give the error \"Document types are not allowed.\", even when the document has no document type. An application can convert such a document to UTF-8 and remove its XML declaration before decoding it.\n\nXML_DOCUMENT_TYPE_NODE in the decoder_ignored_node_types context option still skips the check.",
+      "references": [
+        "https://github.com/symfony/symfony/commit/b09fe24f1ba7bc4f2e9ac26700a50886198d9aaa",
+        "https://github.com/symfony/symfony/security/advisories/GHSA-jc94-c3hf-g97m",
+        "https://symfony.com/cve-2026-149611"
+      ],
+      "fetched": "2026-12-16T10:01:31Z"
+    },
+    {
+      "id": "cve:CVE-2026-149614",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-149614",
+      "status": "Received",
+      "published": "2026-12-16T09:17:48.690",
+      "last_modified": "2026-12-16T09:17:48.690",
+      "cvss": 8.2,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-407"
+      ],
+      "cpes": [],
+      "description": "Since 5.4.23 and 6.2.10, when errors are collected, a TypeError thrown by a constructor makes instantiateObject() fall back to newInstanceWithoutConstructor(). The arguments already denormalized stayed in the data, so denormalize() denormalized them again. With a recursive constructor, like Category(array $children, string $name), the work doubled at each level. A body of 329 bytes uses 376 MB, and 225 bytes take 5.9 seconds.\n\n#[MapRequestPayload] collects errors by default. So an anonymous request to an action whose DTO has such a recursive constructor can exhaust the memory or the CPU of the server.\n\nThe arguments already denormalized are now set without being denormalized again, variadic ones included. Their errors are no longer reported twice.",
+      "references": [
+        "https://github.com/symfony/symfony/commit/dccfd24ab3c6caf211b28269174c7a7f35159fa9",
+        "https://github.com/symfony/symfony/security/advisories/GHSA-7gg2-22c7-xxvj",
+        "https://symfony.com/cve-2026-149614"
+      ],
+      "fetched": "2026-12-16T10:01:31Z"
+    },
+    {
+      "id": "cve:CVE-2026-149617",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-149617",
+      "status": "Received",
+      "published": "2026-12-16T09:17:49.150",
+      "last_modified": "2026-12-16T09:17:49.150",
+      "cvss": 8.2,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-674",
+        "CWE-79"
+      ],
+      "cpes": [],
+      "description": "Esi and Ssi applied their patterns to the whole body of a response, so they also processed the tags found inside CDATA sections and comments. XmlEncoder puts values that contain <, > or & in CDATA sections. When an XML response contains a value sent by the client, the client can make HttpCache process ESI tags of their choice. The application doesn't need to use ESI on that response, since SurrogateListener enables ESI on any response whose body contains <esi:include.\n\nSince Symfony 6.3, the validation errors of #[MapRequestPayload] and #[MapQueryString] contain the invalid value in a CDATA section when the client asks for XML. On older versions, the application must serialize a client value to XML itself.\n\nEach level of nested includes doubles the work. A GET request of 1.5 KB made 4,095 requests to the kernel, and a request of 2.2 KB exhausted a memory limit of 128 MB.\n\nA client can also close the CDATA section with an <esi:remove> block. The value then becomes markup in an XML response that a victim opens through a link.\n\nEsi and Ssi now skip CDATA sections, like Varnish. Esi also skips comments, except <!--esi ones. Includes can't be nested more than 15 levels deep. When a response reflects raw markup sent by the client, this limit doesn't stop the amplification. Each of the 15 levels can still double the work.\n\nESI tags inside comments, and ESI and SSI tags inside CDATA sections, like a render_esi() in an RSS description, aren't processed anymore. Like in Varnish, a CDATA section or a comment that isn't closed runs to the end of the body. The tags after it aren't processed either.\n\nSymfony 8.0 is no longer maintained and won't get a patch. Users of 8.0 have to upgrade to 8.1.15.",
+      "references": [
+        "https://github.com/symfony/symfony/commit/4003fc93e45f3cb92a50e3e95835aac7f5ffbe12",
+        "https://github.com/symfony/symfony/security/advisories/GHSA-f86g-j348-2m4q",
+        "https://symfony.com/cve-2026-149617"
+      ],
+      "fetched": "2026-12-16T10:01:31Z"
+    },
+    {
+      "id": "cve:CVE-2026-149633",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-149633",
+      "status": "Received",
+      "published": "2026-12-16T09:17:51.933",
+      "last_modified": "2026-12-16T09:17:51.933",
+      "cvss": 8.2,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-674"
+      ],
+      "cpes": [],
+      "description": "The fix for CVE-2026-109449 made the parser of the ExpressionLanguage component reject node trees deeper than 256 levels. This check exists since Symfony 5.4.54, 6.4.48, 7.4.21 and 8.1.9. But the parser checked the depth only once the whole tree was built. Chains of operators or of property accesses inside nested parentheses, like ((a + a + a) + a + a), still built trees of about 30,000 levels. An expression of 62 kB is enough. Throwing the SyntaxError then freed this tree, and freeing such a deep tree needs a large stack.\n\nOn a main stack of 8 MB, the parser throws the SyntaxError. In a fiber, the stack is 2 MB by default, and PHP crashes with a segmentation fault. Threads that have a stack of 2 MB or less crash too. Servers based on Revolt or Amp handle each request in a fiber, and so does messenger:consume --concurrency on Symfony 8.2.\n\nAny code that parses or lints untrusted expressions in a fiber is affected, including the ExpressionSyntax validation constraint. On 5.4 and 6.4, the ExpressionLanguageSyntax constraint is affected too. evaluate() and compile() parse the expression first, so they crash too.\n\nThe parser now checks the depth of each node when it creates it. It throws the SyntaxError before the tree gets too deep.",
+      "references": [
+        "https://github.com/symfony/symfony/commit/210eb79c4037292322617f942a19adf5298c661b",
+        "https://github.com/symfony/symfony/security/advisories/GHSA-g53j-jxcv-g78j",
+        "https://symfony.com/cve-2026-149633"
+      ],
+      "fetched": "2026-12-16T10:01:31Z"
+    },
+    {
+      "id": "cve:CVE-2026-149635",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-149635",
+      "status": "Received",
+      "published": "2026-12-16T09:17:52.220",
+      "last_modified": "2026-12-16T09:17:52.220",
+      "cvss": 8.2,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-319"
+      ],
+      "cpes": [],
+      "description": "With a rediss: or valkeys: DSN and Redis Sentinel, Symfony connected to the sentinel over TLS. But it connected to the master returned by the sentinel over plain TCP. The password and all the data then went in clear to anyone on the network path to the master.\n\nThis affects the cache pools, RedisSessionHandler, and the Lock and Semaphore stores. They create their connection from a DSN through the Cache component.\n\nWith phpredis, ssl[...] options in the DSN hide the issue, because phpredis uses TLS as soon as it gets a stream context. With Predis and Relay, these options don't help.\n\nThe connection to the master returned by Redis Sentinel now uses TLS too. A master that only listens on a plaintext port now fails, instead of downgrading silently. The certificate of the master is checked against the address that the sentinel returns, which is often an IP address.",
+      "references": [
+        "https://github.com/symfony/symfony/commit/019f8537c7828dee5af36d82810eb675b46bb602",
+        "https://github.com/symfony/symfony/security/advisories/GHSA-85w3-pj39-qc55",
+        "https://symfony.com/cve-2026-149635"
+      ],
+      "fetched": "2026-12-16T10:01:31Z"
+    },
+    {
+      "id": "cve:CVE-2026-149637",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-149637",
+      "status": "Received",
+      "published": "2026-12-16T09:17:52.523",
+      "last_modified": "2026-12-16T09:17:52.523",
+      "cvss": 8.2,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-319"
+      ],
+      "cpes": [],
+      "description": "With a rediss: or valkeys: DSN and Redis Cluster, Symfony connected to the seed nodes over TLS. But with phpredis RedisCluster, it then connected to every node of the cluster over plain TCP. phpredis uses the seeds only to discover the nodes. It uses TLS for the nodes only when it gets a stream context. Symfony gave no stream context when the DSN had no ssl[...] options. phpredis older than 5.3.2 can't use TLS for the nodes of a cluster, with or without these options. The password and all the data then went in clear to anyone on the network path to the nodes.\n\nWith Predis < 2.4, the connections to the nodes reached through MOVED redirects used plain TCP too, even with ssl[...] options.\n\nThis affects the cache pools, RedisSessionHandler, and the Lock and Semaphore stores. They create their connection from a DSN through the Cache component.\n\nThe connections to the nodes of a Redis Cluster now use TLS too, with phpredis and with Predis. With phpredis older than 5.3.2, a rediss: DSN with Redis Cluster now throws a CacheException, since these versions can't use TLS for the nodes. Upgrade the extension to 5.3.2 or higher, or use Predis. The Predis part is fixed by the patch for GHSA-85w3-pj39-qc55. A cluster that returns plaintext ports now fails, instead of downgrading silently. The certificates of the nodes are checked against the addresses that the cluster returns, which are often IP addresses.",
+      "references": [
+        "https://github.com/symfony/symfony/commit/7b604e0e73502341af5418dec9fe04ec98daf6d8",
+        "https://github.com/symfony/symfony/security/advisories/GHSA-8h6x-mcjj-6x39",
+        "https://symfony.com/cve-2026-149637"
+      ],
+      "fetched": "2026-12-16T10:01:31Z"
+    },
+    {
+      "id": "cve:CVE-2026-149653",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-149653",
+      "status": "Received",
+      "published": "2026-12-16T09:17:53.760",
+      "last_modified": "2026-12-16T09:17:53.760",
+      "cvss": 8.2,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-319"
+      ],
+      "cpes": [],
+      "description": "With a rediss: or valkeys: DSN and Redis Sentinel, the Redis transport of Messenger connected to the sentinel over TLS. But it connected to the master returned by the sentinel over plain TCP. The password and all the messages then went in clear to anyone on the network path to the master. The same happened when the sentinel is reached through a Unix socket.\n\nWith phpredis, ssl[...] options in the DSN hide the issue, because phpredis uses TLS as soon as it gets a stream context. With Relay, these options don't help.\n\nThe connection to the master returned by Redis Sentinel now uses TLS too. This also applies when the sentinel is reached through a Unix socket. A master that only listens on a plaintext port now fails, instead of downgrading silently. The certificate of the master is checked against the address that the sentinel returns, which is often an IP address.",
+      "references": [
+        "https://github.com/symfony/symfony/commit/97afd4d13498d25881eb7a9f25c3f9e7dcd7b49b",
+        "https://github.com/symfony/symfony/security/advisories/GHSA-8mxv-gx35-vr9q",
+        "https://symfony.com/cve-2026-149653"
+      ],
+      "fetched": "2026-12-16T10:01:31Z"
+    },
+    {
+      "id": "cve:CVE-2026-149654",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-149654",
+      "status": "Received",
+      "published": "2026-12-16T09:17:53.883",
+      "last_modified": "2026-12-16T09:17:53.883",
+      "cvss": 8.2,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-319"
+      ],
+      "cpes": [],
+      "description": "With a rediss: or valkeys: DSN and Redis Cluster, the Redis transport of Messenger connected to the seed nodes over TLS. But with phpredis, it then connected to every node of the cluster over plain TCP. phpredis uses the seeds only to discover the nodes. It uses TLS for the nodes only when it gets a stream context. Symfony gave no stream context when the DSN had no ssl[...] options. The password and all the messages then went in clear to anyone on the network path to the nodes.\n\nThe connections to the nodes of a Redis Cluster now use TLS too. A cluster that returns plaintext ports now fails, instead of downgrading silently. The certificates of the nodes are checked against the addresses that the cluster returns, which are often IP addresses.",
+      "references": [
+        "https://github.com/symfony/symfony/commit/9437181283f8f7e9e9a31d459e28a7714e73ef79",
+        "https://github.com/symfony/symfony/security/advisories/GHSA-3934-cmmx-4p9f",
+        "https://symfony.com/cve-2026-149654"
+      ],
+      "fetched": "2026-12-16T10:01:31Z"
+    },
+    {
+      "id": "cve:CVE-2026-151723",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-151723",
+      "status": "Received",
+      "published": "2026-12-16T09:17:58.323",
+      "last_modified": "2026-12-16T09:17:58.323",
+      "cvss": 8.2,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-200",
+        "CWE-522"
+      ],
+      "cpes": [],
+      "description": "HttpBrowser follows redirects itself, and sends each hop as a new request through its HTTP client. Before a redirect to another origin, it removes the Authorization and Cookie headers of the previous request. But the client then added its own default options again. These include the auth_basic, auth_bearer and auth_ntlm credentials, and the Authorization and Cookie headers it was created with. The client alone drops them when it follows the same redirect. NoPrivateNetworkHttpClient didn't help, since HttpBrowser asks it not to follow redirects.\n\nThese credentials were then sent to any origin that a visited site redirected to, for example through an open redirect on that site. A <meta http-equiv=\"refresh\"> had the same effect when followMetaRefresh() is enabled.\n\nApplications are affected when they browse sites with HttpBrowser and a client created with default credentials. A client scoped with ScopingHttpClient::forBaseUri() isn't affected.\n\nOn a redirect to another origin than the one of the main request, HttpBrowser now tells the client to skip its default credentials. The client needs symfony/http-client 5.4.57, 6.4.51, 7.4.24, 8.1.12 or higher to read this option.",
+      "references": [
+        "https://github.com/symfony/symfony/commit/d1dc15f1937b5e4a53a58212b75918dcc94a81fa",
+        "https://github.com/symfony/symfony/security/advisories/GHSA-x55v-hrf9-hx4j",
+        "https://symfony.com/cve-2026-151723"
+      ],
+      "fetched": "2026-12-16T10:01:31Z"
+    },
+    {
+      "id": "cve:CVE-2026-151725",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-151725",
+      "status": "Received",
+      "published": "2026-12-16T09:17:58.633",
+      "last_modified": "2026-12-16T09:17:58.633",
+      "cvss": 8.2,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-407"
+      ],
+      "cpes": [],
+      "description": "When a property is typed with a union, like Node|Leaf, the Serializer tries each type of the union in turn. When a type fails after it denormalized nested values, the next type denormalizes these values again. Two types of a union can contain the same union, for example when Node and Leaf both have a $child property typed Node|Leaf|null. Each level of nesting then repeats the work of the levels below it, so the work doubles at each level. A JSON document of 292 bytes takes 1.6 seconds, and each 36 more bytes multiply the time by four.\n\nA type fails after the nested value when the document puts a value of the wrong type after the nested value. This works with a plain deserialize() call and the default context. #[MapRequestPayload] collects errors, so the attack needs one more condition there. Its context must set allow_extra_attributes to false, and the document must have an unknown key after the nested value.\n\nSo an anonymous request to an action that denormalizes such classes can exhaust the CPU of the server.\n\nThe Serializer now counts the nested values that the types of a union denormalize again. The next types of a union are skipped once this work exceeds 16 times the size of the value. Below this limit, nothing changes. Above this limit, a valid document is rejected with the usual error about the expected types. This happens when 8 nested values all need the second type of their union. It also happens with 5 nested levels of a union of three types.",
+      "references": [
+        "https://github.com/symfony/symfony/commit/04e3edfa856beb8375a8ff197d23001d94e06f78",
+        "https://github.com/symfony/symfony/commit/99b45defa3593586dbb90845501c19c0ecffc737",
+        "https://github.com/symfony/symfony/commit/b0b83214a8a31c9a5bf8bb0109cc8550446cc100",
+        "https://github.com/symfony/symfony/security/advisories/GHSA-w3r4-vc2q-wmv2",
+        "https://symfony.com/cve-2026-151725"
+      ],
+      "fetched": "2026-12-16T10:01:31Z"
+    },
+    {
+      "id": "cve:CVE-2026-151726",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-151726",
+      "status": "Received",
+      "published": "2026-12-16T09:17:58.790",
+      "last_modified": "2026-12-16T09:17:58.790",
+      "cvss": 8.2,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-295",
+        "CWE-319"
+      ],
+      "cpes": [],
+      "description": "PdoSessionHandler accepts a database URL, like the DATABASE_URL that Doctrine DBAL uses, and turns it into a PDO DSN. For PostgreSQL, it ignored the query string of the URL. The sslmode, sslrootcert, sslcert, sslkey, sslcrl and gssencmode options were then dropped silently. For example, pgsql://app:secret@db.example/app?sslmode=verify-full&sslrootcert=/etc/ca.pem became pgsql:host=db.example;dbname=app;.\n\nlibpq then used its default mode, prefer. In this mode, libpq doesn't verify the certificate of the server, and connects without TLS when the server refuses TLS. An attacker on the network path between the application and PostgreSQL could refuse TLS or present any certificate. They then got the password of the database and could read and change the session data. Doctrine DBAL keeps these options for the same URL, so the connections of the application looked protected.\n\nApplications are affected when they configure PdoSessionHandler with a PostgreSQL URL that sets these options, for example with framework.session.handler_id: '%env(DATABASE_URL)%'.\n\nPdoSessionHandler now keeps the sslmode, sslrootcert, sslcert, sslkey, sslcrl and gssencmode options of PostgreSQL URLs, like Doctrine DBAL. A server that doesn't satisfy the requested mode now fails the connection.",
+      "references": [
+        "https://github.com/symfony/symfony/commit/94d234ceed1067915f2d4aabccf5be7798139e65",
+        "https://github.com/symfony/symfony/security/advisories/GHSA-h97q-4pp5-xh9v",
+        "https://symfony.com/cve-2026-151726"
+      ],
+      "fetched": "2026-12-16T10:01:31Z"
+    },
+    {
+      "id": "cve:CVE-2026-151738",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-151738",
+      "status": "Received",
+      "published": "2026-12-16T09:18:00.537",
+      "last_modified": "2026-12-16T09:18:00.537",
+      "cvss": 8.2,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-776"
+      ],
+      "cpes": [],
+      "description": "The Xml constraint, added in Symfony 8.1, parses the value with simplexml_load_string() to check that it's well-formed. libxml processes the internal subset of the document type first. Before libxml 2.11, the entities declared there make parsing cost much more than the value itself. A value of 25 KB takes about 1 GB of memory outside memory_limit, and 2.7 seconds of CPU. Before libxml 2.12, attribute defaults do the same with CPU time, and a value of 61 KB takes 7 to 10 seconds. Debian 12 and 13, Ubuntu 24.04 and the official PHP images still ship such versions of libxml.\n\nThe constraint is meant for untrusted values, like a property of a #[MapRequestPayload] DTO or a form field. Its default maxSize of 5 MB doesn't prevent this.\n\nWith libxml before 2.12, XmlValidator now refuses a value whose document type declares entities or attribute lists, before parsing it. The value gets the existing INVALID_XML_ERROR violation. The check reads the value as libxml decodes it, so encodings like UTF-16, UTF-7 or ISO-2022-JP can't hide the declarations. Values that can't be decoded, like EBCDIC ones, are invalid too, and so are values that aren't UTF-8 when the iconv extension is missing.",
+      "references": [
+        "https://github.com/symfony/symfony/commit/119bf27630a3e92b23d87c0bd7dca746fe25e993",
+        "https://github.com/symfony/symfony/security/advisories/GHSA-h2wv-q3pj-r273",
+        "https://symfony.com/cve-2026-151738"
+      ],
+      "fetched": "2026-12-16T10:01:31Z"
+    },
+    {
+      "id": "cve:CVE-2026-151740",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-151740",
+      "status": "Received",
+      "published": "2026-12-16T09:18:00.810",
+      "last_modified": "2026-12-16T09:18:00.810",
+      "cvss": 8.2,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-200",
+        "CWE-522"
+      ],
+      "cpes": [],
+      "description": "GuzzleHttpHandler, added in Symfony 8.1, sends Guzzle requests through a Symfony HTTP client. It maps Guzzle's allow_redirects option to max_redirects, so the Symfony client follows the first redirects itself, 5 by default. It removes the credentials when a redirect leaves the origin of the request. When the chain is longer, the client returns the next redirect to Guzzle. Guzzle's RedirectMiddleware, which HandlerStack::create() adds, then sends it through the handler as a new request. The client added its default auth_basic, auth_bearer or Authorization header again, on whatever origin the chain had reached.\n\nThese credentials were then sent to any origin that a response redirected to, for example through an open redirect on a server the application calls. Once one redirect reaches the host of the attacker, this host only has to redirect a few more times to itself.\n\nThe handler now tracks the origin of the first request of each chain of redirects. Requests that Guzzle sends to another origin get neither the default credentials of the client nor Guzzle's auth option, which Guzzle 7 keeps on redirects.",
+      "references": [
+        "https://github.com/symfony/symfony/commit/5ee1020a8e61826cf7ecadeef6874a9594e2d986",
+        "https://github.com/symfony/symfony/security/advisories/GHSA-84f2-c4r8-p375",
+        "https://symfony.com/cve-2026-151740"
+      ],
+      "fetched": "2026-12-16T10:01:31Z"
+    },
+    {
+      "id": "cve:CVE-2026-151744",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-151744",
+      "status": "Received",
+      "published": "2026-12-16T09:18:01.317",
+      "last_modified": "2026-12-16T09:18:01.317",
+      "cvss": 8.2,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-409"
+      ],
+      "cpes": [],
+      "description": "With detectCorrupted, the Image constraint decodes the whole image with GD to check that the image isn't corrupted. It did so even after maxHeight, minPixels, maxPixels, a ratio or an orientation option had rejected the image. A small PNG can declare large dimensions. With maxHeight: 4000, a PNG of 97 KB and 4000x200000 pixels took 4.4 seconds and 1.5 GB of memory. A PNG of 243 KB took 3.9 GB.\n\nWhen PHP uses the system libgd, like the PHP packages of Debian or deb.sury.org, this memory isn't counted against memory_limit. So the options that the application set to refuse such images didn't protect the server. With the bundled GD, the decode stops at memory_limit and ends the request with a fatal error.\n\nApplications are affected when they validate uploads with detectCorrupted: true and one of these options.\n\nImageValidator no longer decodes an image that already has a violation.",
+      "references": [
+        "https://github.com/symfony/symfony/commit/b809ed4fcf7b232e2fc084fda7416ceb24ea0481",
+        "https://github.com/symfony/symfony/security/advisories/GHSA-q9vc-w6wc-8rhc",
+        "https://symfony.com/cve-2026-151744"
+      ],
+      "fetched": "2026-12-16T10:01:31Z"
     },
     {
       "id": "cve:CVE-2026-93569",
@@ -25979,6 +26726,36 @@
         "https://bugzilla.redhat.com/show_bug.cgi?id=2442352"
       ],
       "fetched": "2026-12-16T06:08:09Z"
+    },
+    {
+      "id": "cve:CVE-2026-135055",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-135055",
+      "status": "Awaiting Analysis",
+      "published": "2026-11-23T11:17:00.207",
+      "last_modified": "2026-12-16T09:17:45.783",
+      "cvss": 8.0,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:N/A:H",
+      "cwe": [
+        "CWE-125"
+      ],
+      "cpes": [],
+      "description": "A flaw was found in the GLib DMA-BUF path of WebKitGTK. The UIProcess trusted fds.size() as the DMA-BUF plane count when handling AcceleratedBackingStore::DidCreateDMABufBuffer and copied offsets and strides without verifying that those vectors had the same length. A compromised WebProcess can send mismatched vector lengths, causing an out-of-bounds read in the privileged UIProcess. This can disclose UIProcess memory and crash the UIProcess, and may be used as part of a Web Content sandbox-escape chain.",
+      "references": [
+        "https://access.redhat.com/errata/RHSA-2026:102841",
+        "https://access.redhat.com/errata/RHSA-2026:102842",
+        "https://access.redhat.com/errata/RHSA-2026:107652",
+        "https://access.redhat.com/errata/RHSA-2026:107653",
+        "https://access.redhat.com/errata/RHSA-2026:107654",
+        "https://access.redhat.com/errata/RHSA-2026:107655",
+        "https://access.redhat.com/errata/RHSA-2026:116482",
+        "https://access.redhat.com/security/cve/CVE-2026-135055",
+        "https://bugs.webkit.org/show_bug.cgi?id=329646",
+        "https://bugs.webkit.org/show_bug.cgi?id=330367"
+      ],
+      "fetched": "2026-12-16T10:01:31Z"
     },
     {
       "id": "cve:CVE-2026-122988",
@@ -29495,6 +30272,30 @@
         "https://osv.dev/vulnerability/EEF-CVE-2026-147604"
       ],
       "fetched": "2026-12-16T06:08:09Z"
+    },
+    {
+      "id": "cve:CVE-2026-149632",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-149632",
+      "status": "Received",
+      "published": "2026-12-16T09:17:51.803",
+      "last_modified": "2026-12-16T09:17:51.803",
+      "cvss": 7.6,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-290",
+        "CWE-346"
+      ],
+      "cpes": [],
+      "description": "A firewall that uses persistent remember-me tokens stores them in a token provider. Several firewalls can use the same token provider, like the rememberme_token table of token_provider: { doctrine: true }. Nothing in a token told which firewall created it. So a firewall accepted the tokens that another firewall created in the same token provider. It logged in its own user that has the same identifier, with the roles of this user. For example, a customer who signs up as root on a customers firewall is logged in as the administrator root on an admin firewall. The attacker needs an account on one firewall, with the identifier of a user of the other firewall. This is possible when users choose their user name, or when e-mail addresses aren't verified. The login is a remembered one, so the pages that require IS_AUTHENTICATED_FULLY stay protected.\n\nSince Symfony 6.4.45, 7.4.18 and 8.1.6, a token also contains a digest of the signature_properties of its user, which default to the password. But a user class that doesn't expose a password gets no digest by default, as often with login links, OAuth or SSO. The tokens of such users still work on any firewall. Before these versions, this works for any user. One firewall is enough when an authenticator uses another user provider than the firewall. Signature-based cookies are affected too, when both users have the same values for the signature_properties and the firewalls use the same secret. On Symfony 5.4, the remember-me services of the legacy system are affected too.\n\nRemember-me now loads users from the user provider of the authenticators that can create its cookie, like form_login or login_link, instead of the user provider of the firewall. When an application has two or more entries under security.providers, remember-me cookies are also bound to this user provider. A persistent token then ends with a digest of the service id of the user provider, and a signature cookie is signed with a key derived from this service id. Firewalls that use the same user provider still accept each other's cookies. The container now fails to build when the authenticators that can create the cookie use different user providers. Custom authenticators that load users on their own, and Security::login() with a RememberMeBadge, still use the user provider of the firewall. On 5.4, the remember-me services of the legacy system now bind cookies and stored tokens to the user providers of their firewall too. Remember-me services set with remember_me.service aren't changed.\n\nIn applications with two or more user providers, remembered users log in again once after the upgrade. In such applications, custom token providers that store a hash of the token value and check it with their own token verifier now refuse the tokens. A later patch release will fix this. Update symfony/security-bundle too: with an older SecurityBundle, the patched symfony/security-http leaves the issue open.",
+      "references": [
+        "https://github.com/symfony/symfony/commit/8f4236c9d3518aa51110bde1c3cda0ee910bcc70",
+        "https://github.com/symfony/symfony/security/advisories/GHSA-qv5j-6mf7-gx8x",
+        "https://symfony.com/cve-2026-149632"
+      ],
+      "fetched": "2026-12-16T10:01:31Z"
     },
     {
       "id": "cve:CVE-2026-80186",
@@ -35850,6 +36651,32 @@
       "fetched": "2026-12-16T08:53:16Z"
     },
     {
+      "id": "cve:CVE-2026-137139",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-137139",
+      "status": "Deferred",
+      "published": "2026-12-16T09:17:46.063",
+      "last_modified": "2026-12-16T09:17:46.223",
+      "cvss": 7.2,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
+      "cwe": [
+        "CWE-79"
+      ],
+      "cpes": [],
+      "description": "The Event Tickets with Ticket Scanner plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'sasoEventtickets_seat_selection' parameter in all versions up to, and including, 3.4.2 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. The injected payload persists through cart item meta, order item meta, and the ticket's wc_ticket.seat_label metaObj without sanitization at any storage step, and the esc_html mitigation present in the ticket-scanner UI does not apply to the Twig renderer used by the public ticket detail page.",
+      "references": [
+        "https://plugins.trac.wordpress.org/browser/event-tickets-with-ticket-scanner/tags/3.4.1/includes/woocommerce/class-frontend.php#L2201",
+        "https://plugins.trac.wordpress.org/browser/event-tickets-with-ticket-scanner/tags/3.4.1/sasoEventtickets_AdminSettings.php#L3293",
+        "https://plugins.trac.wordpress.org/browser/event-tickets-with-ticket-scanner/tags/3.4.1/sasoEventtickets_TicketDesigner.php#L279",
+        "https://plugins.trac.wordpress.org/browser/event-tickets-with-ticket-scanner/tags/3.4.1/sasoEventtickets_TicketDesigner.php#L526",
+        "https://plugins.trac.wordpress.org/changeset/3847760/event-tickets-with-ticket-scanner/trunk/sasoEventtickets_TicketDesigner.php",
+        "https://www.wordfence.com/threat-intel/vulnerabilities/id/c1505794-ff88-40cf-b24c-173926aab326?source=cve"
+      ],
+      "fetched": "2026-12-16T10:01:31Z"
+    },
+    {
       "id": "cve:CVE-2026-0234",
       "type": "cve",
       "source": "NVD",
@@ -37639,6 +38466,90 @@
         "https://patchstack.com/database/wordpress/plugin/wc-frontend-manager/vulnerability/wordpress-wcfm-frontend-manager-for-woocommerce-plugin-6-8-2-cross-site-scripting-xss-vulnerability?_s_id=cve"
       ],
       "fetched": "2026-12-16T08:53:16Z"
+    },
+    {
+      "id": "cve:CVE-2026-150560",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-150560",
+      "status": "Deferred",
+      "published": "2026-12-16T09:17:54.740",
+      "last_modified": "2026-12-16T09:17:54.883",
+      "cvss": 7.1,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:L",
+      "cwe": [
+        "CWE-79"
+      ],
+      "cpes": [],
+      "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in LottieFiles LottieFiles lottiefiles allows Stored XSS.This issue affects LottieFiles: from n/a before 3.1.1.",
+      "references": [
+        "https://patchstack.com/database/wordpress/plugin/lottiefiles/vulnerability/wordpress-lottiefiles-plugin-3-1-1-cross-site-scripting-xss-vulnerability?_s_id=cve"
+      ],
+      "fetched": "2026-12-16T10:01:31Z"
+    },
+    {
+      "id": "cve:CVE-2026-151007",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-151007",
+      "status": "Deferred",
+      "published": "2026-12-16T09:17:57.403",
+      "last_modified": "2026-12-16T09:17:57.570",
+      "cvss": 7.1,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:L",
+      "cwe": [
+        "CWE-79"
+      ],
+      "cpes": [],
+      "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Live Composer Team Page Builder: Live Composer live-composer-page-builder allows Stored XSS.This issue affects Page Builder: Live Composer: from n/a through 2.1.24.",
+      "references": [
+        "https://patchstack.com/database/wordpress/plugin/live-composer-page-builder/vulnerability/wordpress-page-builder-live-composer-plugin-2-1-24-cross-site-scripting-xss-vulnerability?_s_id=cve"
+      ],
+      "fetched": "2026-12-16T10:01:31Z"
+    },
+    {
+      "id": "cve:CVE-2026-151008",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-151008",
+      "status": "Deferred",
+      "published": "2026-12-16T09:17:57.603",
+      "last_modified": "2026-12-16T09:17:57.753",
+      "cvss": 7.1,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:L",
+      "cwe": [
+        "CWE-79"
+      ],
+      "cpes": [],
+      "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Live Composer Team Page Builder: Live Composer live-composer-page-builder allows Stored XSS.This issue affects Page Builder: Live Composer: from n/a through 2.1.24.",
+      "references": [
+        "https://patchstack.com/database/wordpress/plugin/live-composer-page-builder/vulnerability/wordpress-page-builder-live-composer-plugin-2-1-24-cross-site-scripting-xss-vulnerability-2?_s_id=cve"
+      ],
+      "fetched": "2026-12-16T10:01:31Z"
+    },
+    {
+      "id": "cve:CVE-2026-151010",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-151010",
+      "status": "Deferred",
+      "published": "2026-12-16T09:17:57.787",
+      "last_modified": "2026-12-16T09:17:57.933",
+      "cvss": 7.1,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:L",
+      "cwe": [
+        "CWE-79"
+      ],
+      "cpes": [],
+      "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in 10Web Form Maker by 10Web form-maker allows Reflected XSS.This issue affects Form Maker by 10Web: from n/a through 1.15.52.",
+      "references": [
+        "https://patchstack.com/database/wordpress/plugin/form-maker/vulnerability/wordpress-form-maker-by-10web-plugin-1-15-52-cross-site-scripting-xss-vulnerability?_s_id=cve"
+      ],
+      "fetched": "2026-12-16T10:01:31Z"
     },
     {
       "id": "cve:CVE-2025-7365",
@@ -41363,8 +42274,8 @@
     }
   ],
   "counts": {
-    "news": 366,
-    "cve": 1626,
+    "news": 368,
+    "cve": 1664,
     "osv": 30
   },
   "briefings": []
