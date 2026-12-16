@@ -27412,5 +27412,41 @@
       "https://www.vulncheck.com/advisories/softwarezon-myshop-1.0.2-price-manipulation-via-client-supplied-total-in-post-staff-sell-new"
     ],
     "fetched": "2026-12-16T21:31:12Z"
+  },
+  {
+    "id": "cve:CVE-2026-125516",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-125516",
+    "status": "Analyzed",
+    "published": "2026-12-08T18:20:29.123",
+    "last_modified": "2026-12-16T21:45:45.173",
+    "cvss": 7.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-122"
+    ],
+    "cpes": [
+      "microsoft:windows_10_1607",
+      "microsoft:windows_10_1809",
+      "microsoft:windows_10_21h2",
+      "microsoft:windows_10_22h2",
+      "microsoft:windows_11_24h2",
+      "microsoft:windows_11_25h2",
+      "microsoft:windows_11_26h1",
+      "microsoft:windows_11_26h2",
+      "microsoft:windows_server_2016",
+      "microsoft:windows_server_2019",
+      "microsoft:windows_server_2022",
+      "microsoft:windows_server_2025"
+    ],
+    "description": "Heap-based buffer overflow in Windows COM allows an authorized attacker to elevate privileges locally.",
+    "exploited": [],
+    "references": [
+      "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125516"
+    ],
+    "fetched": "2026-12-16T21:45:59Z",
+    "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
   }
 ]
