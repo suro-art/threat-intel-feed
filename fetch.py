@@ -120,6 +120,9 @@ def fetch_nvd(cfg: dict, since: datetime) -> tuple[list[dict], list[str]]:
         "startIndex": 0,
     }
     min_cvss = float(cfg.get("min_cvss", 0))
+    # NVD's lastModified feed also re-surfaces old CVEs when they are re-analysed;
+    # only CVEs published recently count as "new".
+    oldest = iso(NOW - timedelta(days=int(cfg.get("max_age_days", 30))))
     out, errors = [], []
     while True:
         try:
@@ -132,6 +135,8 @@ def fetch_nvd(cfg: dict, since: datetime) -> tuple[list[dict], list[str]]:
         for v in body.get("vulnerabilities", []):
             c = v["cve"]
             if c.get("vulnStatus") == "Rejected":
+                continue
+            if (c.get("published") or "")[:19] < oldest[:19]:
                 continue
             score, severity, vector = _cvss(c.get("metrics", {}))
             if min_cvss > 0 and (score is None or score < min_cvss):

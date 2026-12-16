@@ -97,6 +97,10 @@ def _tag_color(i: dict) -> str:
     return SEV_COLOR.get((i.get("severity") or "").upper(), "#475467")
 
 
+def _hits_str(hits: list[str]) -> str:
+    return ", ".join(hits[:3]) + (f" +{len(hits) - 3} more" if len(hits) > 3 else "")
+
+
 def _pill(label: str, color: str) -> str:
     return (f'<span style="background:{color};color:#fff;font-size:11px;padding:1px 6px;'
             f'border-radius:3px;margin-left:6px;white-space:nowrap;">{e(label)}</span>')
@@ -119,7 +123,7 @@ def _card(i: dict) -> str:
     prio = _pill(a["priority"], PRIO_COLOR.get(a["priority"], "#475467")) if a else ""
     rw = _pill("RANSOMWARE", "#b42318") if i.get("ransomware_use") == "Known" else ""
     hits = i.get("_hits") or []
-    match = (f'<div style="font-size:12px;color:#175cd3;margin-top:4px;">Matches your stack: {e(", ".join(hits))}</div>'
+    match = (f'<div style="font-size:12px;color:#175cd3;margin-top:4px;">Matches your stack: {e(_hits_str(hits))}</div>'
              if hits else "")
     ai = (f'<div style="font-size:13px;margin-top:6px;padding:6px 8px;background:#f9fafb;border-radius:4px;">'
           f'<b>AI:</b> {e(a.get("rationale"))}<br><b>Action:</b> {e(a.get("action"))}'
@@ -145,7 +149,7 @@ def _text_line(i: dict, full: bool) -> list[str]:
     pr = f"[{a['priority']}] " if a else ""
     out = [f"- {pr}{_label(i)} [{_tag(i)}] {_desc(i)[:200 if full else 110]}"]
     if full and i.get("_hits"):
-        out.append(f"  Matches your stack: {', '.join(i['_hits'])}")
+        out.append(f"  Matches your stack: {_hits_str(i['_hits'])}")
     if full and a:
         out.append(f"  AI: {a['rationale']} Action: {a['action']}")
     return out
@@ -167,7 +171,7 @@ def _news_html(items: list[dict]) -> list[str]:
         h.append(f'<div style="font-weight:600;font-size:14px;margin:14px 0 6px;">{e(src)} '
                  f'<span style="color:#667085;font-weight:400;">({len(its)})</span></div><ul style="margin:0;padding-left:18px;">')
         for n in its[:MAX_NEWS_PER_SOURCE]:
-            tag = f' <span style="color:#175cd3;font-size:12px;">[{e(", ".join(n["_hits"]))}]</span>' if n.get("_hits") else ""
+            tag = f' <span style="color:#175cd3;font-size:12px;">[{e(_hits_str(n["_hits"]))}]</span>' if n.get("_hits") else ""
             h.append(f'<li style="margin-bottom:6px;font-size:14px;"><a href="{e(n["url"])}" style="color:#175cd3;">'
                      f'{e(n["title"])}</a>{tag}</li>')
         h.append("</ul>" + _more(len(its), MAX_NEWS_PER_SOURCE))
@@ -234,7 +238,7 @@ def build(items: list[dict], ai: dict, stack: stackmod.Stack) -> tuple[str, str,
             t += _text_line(i, full=True)
         if my_news:
             t.append("-- News mentioning your stack")
-            t += [f"- {n['title']} [{', '.join(n['_hits'])}]\n  {n['url']}" for n in my_news[:MAX_STACK_NEWS]]
+            t += [f"- {n['title']} [{_hits_str(n['_hits'])}]\n  {n['url']}" for n in my_news[:MAX_STACK_NEWS]]
         t.append("")
         t.append(f"== Other notable: {len(other)} ==")
         for i in other[:MAX_ONELINERS]:
@@ -280,7 +284,7 @@ def build(items: list[dict], ai: dict, stack: stackmod.Stack) -> tuple[str, str,
         if my_news:
             h.append('<div style="font-weight:600;font-size:14px;margin:14px 0 6px;">News mentioning your stack</div><ul style="margin:0;padding-left:18px;">')
             h += [f'<li style="margin-bottom:6px;font-size:14px;"><a href="{e(n["url"])}" style="color:#175cd3;">{e(n["title"])}</a>'
-                  f' <span style="color:#667085;font-size:12px;">({e(n["source"])}; {e(", ".join(n["_hits"]))})</span></li>'
+                  f' <span style="color:#667085;font-size:12px;">({e(n["source"])}; {e(_hits_str(n["_hits"]))})</span></li>'
                   for n in my_news[:MAX_STACK_NEWS]]
             h.append("</ul>" + _more(len(my_news), MAX_STACK_NEWS))
         if other or other_mal:

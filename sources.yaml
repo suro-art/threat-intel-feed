@@ -37,6 +37,8 @@ cve:
     # Only keep CVEs at or above this CVSS base score (0 = keep everything).
     # Unscored CVEs are skipped when > 0. CISA KEV entries are never filtered.
     min_cvss: 7.0
+    # Ignore CVEs published longer ago than this (NVD re-surfaces old CVEs when re-analysed).
+    max_age_days: 30
   cisa_kev:
     enabled: true
     url: https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json
