@@ -150,6 +150,35 @@ def _status_line(i: dict) -> str:
             + (f", updated {upd}" if upd else ""))
 
 
+MAX_TOP = 10
+TOP_RANK = {"AI: P1": 0, "Exploited + in your stack": 1, "Exploited": 2,
+            "Critical + in your stack": 3, "Critical vendor advisory for your stack": 4}
+_CRIT_RE = re.compile(r"\bcritical\b", re.I)
+
+
+def _top_reason(i: dict, has_stack: bool, cutoff: datetime | None) -> tuple[str] | None:
+    """Why an item belongs in "Top priority", or None. Returned as a 1-tuple (rank key)."""
+    hits = bool(i.get("_hits"))
+    if (i.get("_ai") or {}).get("priority") == "P1":
+        return ("AI: P1",)
+    exploited = i["type"] == "kev" or bool(i.get("exploited"))
+    if i["type"] == "news":
+        if exploited and hits:
+            return ("Exploited + in your stack",)
+        if hits and re.search(r"PSIRT|Advisor", i.get("source", ""), re.I) \
+                and _CRIT_RE.search(f"{i.get('title')} {i.get('summary')}"):
+            return ("Critical vendor advisory for your stack",)
+        return None
+    if exploited and hits:
+        return ("Exploited + in your stack",)
+    if not has_stack and i["type"] == "kev":
+        return ("Exploited",)
+    firm = any("(inferred)" not in h for h in i.get("_hits") or [])  # inferred-only matches don't qualify
+    if firm and (i.get("cvss") or 0) >= 9.0 and not _is_late(i, cutoff):
+        return ("Critical + in your stack",)
+    return None
+
+
 def _hits_str(hits: list[str]) -> str:
     return ", ".join(hits[:3]) + (f" +{len(hits) - 3} more" if len(hits) > 3 else "")
 
@@ -282,6 +311,31 @@ def build(items: list[dict], ai: dict, stack: stackmod.Stack, late_days: int = 0
     p1 = sum(1 for i in vulns if (i.get("_ai") or {}).get("priority") == "P1")
     stack_total = sum(1 for i in vulns + news if i["_hits"])
 
+    # Top priority: the few items to act on first. Shown at the top and removed from
+    # the sections below so nothing is listed twice.
+    for i in vulns + news:
+        i["_top"] = _top_reason(i, bool(stack), cutoff)
+    cand = sorted((i for i in vulns + news if i["_top"]),
+                  key=lambda i: (TOP_RANK[i["_top"][0]], i["type"] == "news", {"kev": 0}.get(i["type"], 1),
+                                 -(i.get("cvss") or 0)))
+    top, top_cves, per_product = [], set(), {}
+    for i in cand:
+        # One entry per CVE (skip NVD/news duplicates); at most 2 per product so one big
+        # release (e.g. 20 Chrome CVEs) can't fill the section; news only if its product is new.
+        cves = {i["cve_id"]} if i.get("cve_id") else set(CVE_RE.findall(f"{i.get('title')} {i.get('summary')}"))
+        prod = (i.get("_hits") or [""])[0]
+        if (cves and cves & top_cves) or (prod and per_product.get(prod, 0) >= (1 if i["type"] == "news" else 2)):
+            continue
+        top.append(i)
+        top_cves |= cves
+        per_product[prod] = per_product.get(prod, 0) + 1
+    top_more = max(0, len(top) - MAX_TOP)
+    top = top[:MAX_TOP]
+    top_ids = {i["id"] for i in top}
+    shown = {i["cve_id"] for i in top if i.get("cve_id")}
+    vulns = [i for i in vulns if i["id"] not in top_ids and i.get("cve_id") not in shown]
+    news = [n for n in news if n["id"] not in top_ids]
+
     # Zero-day / actively exploited: every new KEV entry, plus CVEs and news/advisories whose
     # text reports exploitation (see fetch.exploit_signals). Your stack first, then newest.
     zd_vulns = sorted((i for i in vulns if i["type"] == "kev" or i.get("exploited")),
@@ -313,7 +367,8 @@ def build(items: list[dict], ai: dict, stack: stackmod.Stack, late_days: int = 0
 
     stamp = datetime.now(IST).strftime("%d %b %Y %H:%M IST")
     n_zd = len(zd_vulns) + len(zd_news)
-    parts = [f"{n_zd} zero-day/exploited" + (f" ({zd_stack} in your stack)" if zd_stack else "") if n_zd else "",
+    parts = [f"{len(top)} TOP PRIORITY" if top else "",
+             f"{n_zd} zero-day/exploited" + (f" ({zd_stack} in your stack)" if zd_stack else "") if n_zd else "",
              f"{stack_total} affecting your stack" if stack else "", f"{p1} P1" if p1 else "",
              f"{len(vulns) - len(kev) - len(mal)} CVE/advisories" if not stack else "",
              f"{len(mal)} malicious pkg" if mal else "",
@@ -322,6 +377,20 @@ def build(items: list[dict], ai: dict, stack: stackmod.Stack, late_days: int = 0
 
     # ---------------- plain text
     t = [f"Threat Intel Digest, {stamp}", ""]
+    if top:
+        t.append(f"== TOP PRIORITY: act on these first ({len(top)}) ==")
+        for i in top:
+            if i["type"] == "news":
+                t.append(f"- [{i['_top'][0]}] {i['title']}" + (f" [{_news_cves(i)}]" if _news_cves(i) else "")
+                         + f" ({i['source']}" + (f"; {_when(i)}" if _when(i) else "") + ")")
+                t += [f"  Matches your stack: {_hits_str(i['_hits'])}"] if i["_hits"] else []
+                t.append(f"  {i['url']}")
+            else:
+                t.append(f"  >> {i['_top'][0]}")
+                t += _text_line(i, full=True)
+        if top_more:
+            t.append(f"- Plus {top_more} more high-priority items in the sections below.")
+        t.append("")
     if briefing:
         t += ["== AI analyst briefing ==", briefing["summary"], ""]
         t += [f"{n}. {a}" for n, a in enumerate(briefing.get("top_actions", []), 1)] + [""]
@@ -381,6 +450,29 @@ def build(items: list[dict], ai: dict, stack: stackmod.Stack, late_days: int = 0
 {_stat(n_zd, 'Zero-day / exploited', '#b42318')}{second_stat}
 {third_stat}{_stat(len(news), 'News', '#344054')}
 </tr></table>"""]
+
+    if top:
+        h.append('<div style="background:#fef3f2;border:2px solid #b42318;border-radius:8px;padding:12px 14px 6px;margin-bottom:16px;">'
+                 f'<div style="font-size:17px;font-weight:700;color:#b42318;margin-bottom:2px;">Top priority: act on these first ({len(top)})</div>'
+                 '<div style="font-size:12px;color:#667085;margin-bottom:10px;">'
+                 + ("AI-rated P1, exploited items in your stack, and critical issues in your stack."
+                    if stack else "AI-rated P1 items and known exploited vulnerabilities.") + '</div>')
+        for i in top:
+            reason = _pill(i["_top"][0].upper(), "#b42318")
+            if i["type"] == "news":
+                h.append(f'<div style="background:#fff;border-left:4px solid #b42318;padding:10px 12px;margin-bottom:8px;">'
+                         f'<a href="{e(i["url"])}" style="font-weight:600;color:#101828;">{e(i["title"])}</a>{reason}'
+                         f'{_news_cves_html(i)}<div style="font-size:12px;color:#667085;margin-top:2px;">{e(i["source"])}'
+                         f'{" · " + e(_when(i)) if _when(i) else ""}</div>'
+                         + (f'<div style="font-size:12px;color:#175cd3;margin-top:4px;">Matches your stack: {e(_hits_str(i["_hits"]))}</div>'
+                            if i["_hits"] else "") + "</div>")
+            else:
+                c = _card(i)
+                h.append(c.replace("</a>", "</a>" + reason, 1))
+        if top_more:
+            h.append(f'<div style="font-size:12px;color:#667085;margin:4px 0 6px;">Plus {top_more} more high-priority '
+                     'items in the sections below.</div>')
+        h.append("</div>")
 
     if briefing:
         acts = "".join(f'<li style="margin-bottom:4px;">{e(a)}</li>' for a in briefing.get("top_actions", []))
