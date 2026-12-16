@@ -402,6 +402,39 @@ Each item is sent once; you'll only get an email when something new arrives.</di
     return subject, text, "\n".join(h)
 
 
+def _late_days() -> int:
+    try:
+        import yaml
+        cfg = yaml.safe_load((ROOT / "sources.yaml").read_text(encoding="utf-8")) or {}
+        return int((cfg.get("settings") or {}).get("email_late_cve_days", 3))
+    except Exception:
+        return 3
+
+
+def drop_late_cves(items: list[dict], ai: dict, stack, days: int) -> tuple[list[dict], int]:
+    """NVD often scores CVEs days after publication, so they pass the CVSS filter late and look
+    like old news. Drop NVD CVEs published > `days` ago unless they match the stack, show
+    exploitation signals, or the AI rated them relevant. KEV/OSV/news are never dropped."""
+    if days <= 0:
+        return items, 0
+    cutoff = datetime.now(timezone.utc) - timedelta(days=days)
+    by_id = ai.get("by_id", {})
+    keep = []
+    for i in items:
+        if i["type"] == "cve" and i.get("published"):
+            pub = datetime.fromisoformat(i["published"].replace("Z", "+00:00"))
+            if pub.tzinfo is None:
+                pub = pub.replace(tzinfo=timezone.utc)
+            relevant = (stackmod.match(stack, i)
+                        or i.get("exploited") or exploit_signals(i.get("description"))
+                        or (by_id.get(i["id"]) or {}).get("stack_relevance") in ("affected", "possibly")
+                        or (by_id.get(i["id"]) or {}).get("priority") == "P1")
+            if pub < cutoff and not relevant:
+                continue
+        keep.append(i)
+    return keep, len(items) - len(keep)
+
+
 def main() -> int:
     test = "--test" in sys.argv
     if test:
@@ -416,6 +449,15 @@ def main() -> int:
 
     ai = json.loads(WORK_FILE.read_text(encoding="utf-8")) if WORK_FILE.exists() and not test else {}
     stack = stackmod.load()
+    items, late = drop_late_cves(items, ai, stack, _late_days())
+    if late:
+        print(f"Left out {late} CVE(s) published more than {_late_days()} days ago that NVD only scored now "
+              "(no stack match / exploitation); still stored in data/.")
+    if not items:
+        print("Nothing new worth sending after filtering: no email sent.")
+        if not test and "--dry-run" not in sys.argv:
+            OUTBOX_FILE.write_text("[]\n", encoding="utf-8")
+        return 0
     subject, text, html = build(items, ai, stack)
     if test:
         subject = "[TEST] " + subject.replace("[Threat Intel]", "[Threat Intel] last 24h")
