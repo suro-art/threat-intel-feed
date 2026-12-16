@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T21:45:59Z",
+  "generated": "2026-12-16T22:01:37Z",
   "window_hours": 24,
   "news": [
     {
@@ -4601,6 +4601,34 @@
         "Security"
       ],
       "fetched": "2026-12-16T21:45:59Z"
+    },
+    {
+      "id": "news:92f533512fb843aa",
+      "type": "news",
+      "source": "MSRC Security Update Guide",
+      "title": "Chromium CVE-2026-134401: Improper input validation",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134401",
+      "published": "2026-12-16T16:00:00Z",
+      "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+      "exploited": [],
+      "tags": [
+        "CVE"
+      ],
+      "fetched": "2026-12-16T22:01:37Z"
+    },
+    {
+      "id": "news:29fa8d6e2ebd541a",
+      "type": "news",
+      "source": "MSRC Security Update Guide",
+      "title": "Chromium CVE-2026-126882: Information leak",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-126882",
+      "published": "2026-12-16T16:00:00Z",
+      "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+      "exploited": [],
+      "tags": [
+        "CVE"
+      ],
+      "fetched": "2026-12-16T22:01:37Z"
     }
   ],
   "cve": [
@@ -24551,6 +24579,42 @@
       "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
+      "id": "cve:CVE-2026-125513",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-125513",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:20:28.887",
+      "last_modified": "2026-12-16T21:50:12.267",
+      "cvss": 7.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-843"
+      ],
+      "cpes": [
+        "microsoft:windows_10_1607",
+        "microsoft:windows_10_1809",
+        "microsoft:windows_10_21h2",
+        "microsoft:windows_10_22h2",
+        "microsoft:windows_11_24h2",
+        "microsoft:windows_11_25h2",
+        "microsoft:windows_11_26h1",
+        "microsoft:windows_11_26h2",
+        "microsoft:windows_server_2016",
+        "microsoft:windows_server_2019",
+        "microsoft:windows_server_2022",
+        "microsoft:windows_server_2025"
+      ],
+      "description": "Access of resource using incompatible type ('type confusion') in Windows Management Instrumentation allows an authorized attacker to elevate privileges locally.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125513"
+      ],
+      "fetched": "2026-12-16T22:01:37Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
       "id": "cve:CVE-2026-133879",
       "type": "cve",
       "source": "NVD",
@@ -32716,8 +32780,8 @@
     }
   ],
   "counts": {
-    "news": 352,
-    "cve": 1192,
+    "news": 354,
+    "cve": 1193,
     "osv": 35
   },
   "briefings": []
