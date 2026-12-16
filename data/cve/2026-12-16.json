@@ -15821,5 +15821,165 @@
       "https://www.wordfence.com/threat-intel/vulnerabilities/id/734ccf69-a30d-4c5d-aea8-02ad2f3e4438?source=cve"
     ],
     "fetched": "2026-12-16T13:01:47Z"
+  },
+  {
+    "id": "cve:CVE-2026-122632",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-122632",
+    "status": "Analyzed",
+    "published": "2026-12-08T18:19:19.807",
+    "last_modified": "2026-12-16T13:51:11.537",
+    "cvss": 8.2,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:R/S:C/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-862"
+    ],
+    "cpes": [
+      "microsoft:windows_10_1607",
+      "microsoft:windows_10_1809",
+      "microsoft:windows_10_21h2",
+      "microsoft:windows_10_22h2",
+      "microsoft:windows_11_24h2",
+      "microsoft:windows_11_25h2",
+      "microsoft:windows_11_26h1",
+      "microsoft:windows_11_26h2",
+      "microsoft:windows_server_2016",
+      "microsoft:windows_server_2019",
+      "microsoft:windows_server_2022",
+      "microsoft:windows_server_2025"
+    ],
+    "description": "Improper authorization in Console Window Host allows an authorized attacker to elevate privileges locally.",
+    "exploited": [],
+    "references": [
+      "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122632"
+    ],
+    "fetched": "2026-12-16T14:01:35Z"
+  },
+  {
+    "id": "cve:CVE-2026-148098",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-148098",
+    "status": "Analyzed",
+    "published": "2026-12-09T07:23:35.217",
+    "last_modified": "2026-12-16T13:25:58.850",
+    "cvss": 8.3,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-250"
+    ],
+    "cpes": [
+      "google:chrome"
+    ],
+    "description": "Privilege elevation in Chromoting in Google Chrome prior to 159.0.8154.58 allowed a remote attacker who had compromised the renderer process to potentially execute arbitrary code outside the sandbox via crafted network traffic. (Chromium security severity: Medium)",
+    "exploited": [],
+    "references": [
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01009249016.html",
+      "https://issues.chromium.org/issues/574906195"
+    ],
+    "fetched": "2026-12-16T14:01:35Z"
+  },
+  {
+    "id": "cve:CVE-2026-148100",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-148100",
+    "status": "Analyzed",
+    "published": "2026-12-09T07:23:35.593",
+    "last_modified": "2026-12-16T13:22:33.760",
+    "cvss": 8.3,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-121"
+    ],
+    "cpes": [
+      "google:chrome"
+    ],
+    "description": "Buffer overflow in CrashReporting in Google Chrome on on Windows prior to 159.0.8154.58 allowed a remote attacker who had compromised the renderer process to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Medium)",
+    "exploited": [],
+    "references": [
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01009249016.html",
+      "https://issues.chromium.org/issues/581367648"
+    ],
+    "fetched": "2026-12-16T14:01:35Z"
+  },
+  {
+    "id": "cve:CVE-2026-148105",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-148105",
+    "status": "Analyzed",
+    "published": "2026-12-09T07:23:36.527",
+    "last_modified": "2026-12-16T13:19:36.350",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [
+      "google:chrome"
+    ],
+    "description": "Use after free in WebGL in Google Chrome prior to 159.0.8154.58 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+    "exploited": [],
+    "references": [
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01009249016.html",
+      "https://issues.chromium.org/issues/583036777"
+    ],
+    "fetched": "2026-12-16T14:01:35Z"
+  },
+  {
+    "id": "cve:CVE-2026-148106",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-148106",
+    "status": "Analyzed",
+    "published": "2026-12-09T07:23:36.747",
+    "last_modified": "2026-12-16T13:18:47.677",
+    "cvss": 9.6,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-122"
+    ],
+    "cpes": [
+      "google:chrome"
+    ],
+    "description": "Buffer overflow in ANGLE in Google Chrome prior to 159.0.8154.58 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+    "exploited": [],
+    "references": [
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01009249016.html",
+      "https://issues.chromium.org/issues/573984635"
+    ],
+    "fetched": "2026-12-16T14:01:35Z"
+  },
+  {
+    "id": "cve:CVE-2026-148107",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-148107",
+    "status": "Analyzed",
+    "published": "2026-12-09T07:23:36.977",
+    "last_modified": "2026-12-16T13:16:28.273",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [
+      "google:chrome"
+    ],
+    "description": "Use after free in DOM in Google Chrome prior to 159.0.8154.58 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+    "exploited": [],
+    "references": [
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01009249016.html",
+      "https://issues.chromium.org/issues/584675198"
+    ],
+    "fetched": "2026-12-16T14:01:35Z"
   }
 ]
