@@ -348,14 +348,22 @@ Each item is sent once; you'll only get an email when something new arrives.</di
 
 
 def main() -> int:
-    items = json.loads(OUTBOX_FILE.read_text(encoding="utf-8")) if OUTBOX_FILE.exists() else []
+    test = "--test" in sys.argv
+    if test:
+        # Test email: last 24h of stored items; the outbox is not read or changed.
+        latest = json.loads((ROOT / "data" / "latest.json").read_text(encoding="utf-8"))
+        items = latest.get("news", []) + latest.get("cve", []) + latest.get("osv", [])
+    else:
+        items = json.loads(OUTBOX_FILE.read_text(encoding="utf-8")) if OUTBOX_FILE.exists() else []
     if not items:
         print("Outbox empty: nothing new, no email sent.")
         return 0
 
-    ai = json.loads(WORK_FILE.read_text(encoding="utf-8")) if WORK_FILE.exists() else {}
+    ai = json.loads(WORK_FILE.read_text(encoding="utf-8")) if WORK_FILE.exists() and not test else {}
     stack = stackmod.load()
     subject, text, html = build(items, ai, stack)
+    if test:
+        subject = "[TEST] " + subject.replace("[Threat Intel]", "[Threat Intel] last 24h")
     matched = sum(1 for i in items if i.get("_hits"))
     print(f"Digest built: {len(items)} items, AI notes: {'yes' if ai else 'no'}, "
           f"stack filter: {'on, ' + stack.summary() + f', {matched} items matched' if stack else 'off'}")
@@ -393,6 +401,9 @@ def main() -> int:
             s.login(user, pw)
             s.send_message(msg)
 
+    if test:
+        print(f"TEST email sent ({len(items)} items) to {len(to)} To + {len(bcc)} Bcc recipients; outbox untouched.")
+        return 0
     OUTBOX_FILE.write_text("[]\n", encoding="utf-8")  # only after a successful send
     print(f"Sent {len(items)} items to {len(to)} To + {len(bcc)} Bcc recipients; outbox cleared.")
     return 0

@@ -11,6 +11,10 @@ on:
         description: "Run even if the last run was under 45 minutes ago"
         type: boolean
         default: false
+      test_email:
+        description: "Also send a [TEST] email of the last 24h (does not affect the hourly digest)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -121,3 +125,19 @@ jobs:
           git commit -m "data: $(date -u +%Y-%m-%dT%H:%MZ)"
           git pull --rebase
           git push
+
+      # Manual runs only: a [TEST] email of the last 24h. Runs last so a mail
+      # error shows as a failed run without affecting data or the hourly digest.
+      - name: Test email
+        if: inputs.test_email
+        env:
+          SMTP_HOST: ${{ secrets.SMTP_HOST }}
+          SMTP_PORT: ${{ secrets.SMTP_PORT }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASS: ${{ secrets.SMTP_PASS }}
+          DIGEST_TO: ${{ secrets.DIGEST_TO }}
+          DIGEST_FROM: ${{ secrets.DIGEST_FROM }}
+          DIGEST_BCC: ${{ secrets.DIGEST_BCC }}
+          TECH_STACK: ${{ secrets.TECH_STACK }}
+          TECH_INVENTORY_B64: ${{ secrets.TECH_INVENTORY_B64 }}
+        run: python digest.py --test
