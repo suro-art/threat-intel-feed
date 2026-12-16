@@ -158,7 +158,7 @@ _CRIT_RE = re.compile(r"\bcritical\b", re.I)
 
 def _top_reason(i: dict, has_stack: bool, cutoff: datetime | None) -> tuple[str] | None:
     """Why an item belongs in "Top priority", or None. Returned as a 1-tuple (rank key)."""
-    hits = bool(i.get("_hits"))
+    hits = any("(inferred)" not in h for h in i.get("_hits") or [])  # inferred-only matches don't qualify
     if (i.get("_ai") or {}).get("priority") == "P1":
         return ("AI: P1",)
     exploited = i["type"] == "kev" or bool(i.get("exploited"))
@@ -173,10 +173,140 @@ def _top_reason(i: dict, has_stack: bool, cutoff: datetime | None) -> tuple[str]
         return ("Exploited + in your stack",)
     if not has_stack and i["type"] == "kev":
         return ("Exploited",)
-    firm = any("(inferred)" not in h for h in i.get("_hits") or [])  # inferred-only matches don't qualify
-    if firm and (i.get("cvss") or 0) >= 9.0 and not _is_late(i, cutoff):
+    if hits and (i.get("cvss") or 0) >= 9.0 and not _is_late(i, cutoff):
         return ("Critical + in your stack",)
     return None
+
+
+# --------------------------------------------------------------------------- technology groups
+
+MAX_PER_GROUP = 8
+_FIX_RE = re.compile(r"\b(?:prior to|before|fixed in|upgrade to|update to)\s+(?:version\s+)?v?(\d+(?:\.\d+){1,3}[a-z0-9-]*)", re.I)
+
+
+def _primary(i: dict) -> str:
+    """The technology an item is filed under: first firm (non-inferred) stack match."""
+    hits = i.get("_hits") or []
+    return next((h for h in hits if "(inferred)" not in h), hits[0] if hits else "Other")
+
+
+def _groups(items: list[dict]) -> list[tuple[str, list[dict]]]:
+    g: dict[str, list[dict]] = {}
+    for i in items:
+        g.setdefault(_primary(i), []).append(i)
+    def rank(kv):
+        its = kv[1]
+        return ("(inferred)" in kv[0], -sum(1 for i in its if i["type"] == "kev" or i.get("exploited")),
+                -max((i.get("cvss") or 0) for i in its), -len(its), kv[0])
+    return sorted(((k, sorted(v, key=lambda i: (i["type"] == "news", i["type"] != "kev", -(i.get("cvss") or 0))))
+                   for k, v in g.items()), key=rank)
+
+
+def _sev(i: dict) -> str:
+    if i["type"] == "kev":
+        return "EXPLOITED"
+    s = (i.get("severity") or "").upper()
+    if not s and i.get("cvss"):
+        c = i["cvss"]
+        s = "CRITICAL" if c >= 9 else "HIGH" if c >= 7 else "MEDIUM" if c >= 4 else "LOW"
+    return "HIGH" if s == "MODERATE" else s
+
+
+def _group_summary(its: list[dict]) -> str:
+    """e.g. '12 CVEs (3 critical, 9 high) · 1 exploited · max CVSS 9.6 · fixed in 159.0.8154.107 · 15-16 Dec'"""
+    vul = [i for i in its if i["type"] != "news"]
+    news = len(its) - len(vul)
+    sev = {}
+    for i in vul:
+        s = _sev(i)
+        if s and s != "EXPLOITED":
+            sev[s] = sev.get(s, 0) + 1
+    exp = sum(1 for i in vul if i["type"] == "kev" or i.get("exploited"))
+    cvss = max((i.get("cvss") or 0) for i in its)
+    fixes: dict[str, int] = {}
+    for i in vul:
+        for v in _FIX_RE.findall(i.get("description") or ""):
+            fixes[v] = fixes.get(v, 0) + 1
+    fix = max(fixes, key=lambda v: (fixes[v], [int(x) if x.isdigit() else 0 for x in re.split(r"[.-]", v)])) if fixes else ""
+    if fix and fixes[fix] * 2 < len(vul):  # only when most of this technology's CVEs agree
+        fix = ""
+    days = sorted(d for d in (_when(i)[:6] if i["type"] != "kev" else "" for i in its) if d)
+    parts = []
+    if vul:
+        ids = {i.get("cve_id") or i.get("osv_id") or i["id"] for i in vul}
+        parts.append(f"{len(ids)} vulnerabilit{'y' if len(ids) == 1 else 'ies'}"
+                     + (" (" + ", ".join(f"{n} {s.lower()}" for s, n in sorted(sev.items(), key=lambda x: SEV_ORDER.get(x[0], 9))) + ")" if sev else ""))
+    if exp:
+        parts.append(f"{exp} exploited")
+    if cvss:
+        parts.append(f"max CVSS {cvss}")
+    if fix:
+        parts.append(f"fixed in {fix}")
+    if news:
+        parts.append(f"{news} news/advisor{'y' if news == 1 else 'ies'}")
+    if days:
+        parts.append(days[0] if days[0] == days[-1] else f"{days[0]} – {days[-1]}")
+    return " · ".join(parts)
+
+
+SEV_ORDER = {"CRITICAL": 0, "HIGH": 1, "MEDIUM": 2, "LOW": 3}
+
+
+def _group_line_html(i: dict, reason: bool) -> str:
+    rs = _pill(i["_top"][0], "#b42318") if reason and i.get("_top") else ""
+    a = i.get("_ai")
+    prio = _pill(a["priority"], PRIO_COLOR.get(a["priority"], "#475467")) if a else ""
+    when = _when(i)
+    if i["type"] == "news":
+        return (f'<li style="margin-bottom:6px;font-size:13px;">📰 <a href="{e(i["url"])}" style="color:#175cd3;">{e(i["title"])}</a>'
+                f'{_news_cves_html(i)}{rs} <span style="color:#98a2b3;font-size:12px;">· {e(i["source"])}'
+                f'{" · " + e(when) if when else ""}</span></li>')
+    exp = (f' <span style="color:#b42318;font-size:12px;font-weight:600;">Exploitation reported: {e(", ".join(i["exploited"]))}</span>'
+           if i.get("exploited") else "")
+    ai = (f'<div style="font-size:12px;color:#344054;margin-top:2px;"><b>AI:</b> {e(a.get("rationale"))} '
+          f'<b>Action:</b> {e(a.get("action"))}</div>') if a else ""
+    when_html = f' <span style="color:#98a2b3;font-size:12px;">· {e(when)}</span>' if when else ""
+    return (f'<li style="margin-bottom:6px;font-size:13px;"><a href="{e(_link(i))}" style="color:#101828;font-weight:600;">{e(_label(i))}</a>'
+            f' <span style="color:{_tag_color(i)};font-weight:600;">[{e(_tag(i))}]</span>{prio}{rs} '
+            f'<span style="color:#475467;">{e(_desc(i)[:140])}</span>{when_html}{exp}{ai}</li>')
+
+
+def _groups_html(items: list[dict], reason: bool = False, max_groups: int = 25) -> list[str]:
+    h = []
+    gs = _groups(items)
+    for label, its in gs[:max_groups]:
+        exp = any(i["type"] == "kev" or i.get("exploited") for i in its)
+        color = "#b42318" if exp else ("#c4320a" if max((i.get("cvss") or 0) for i in its) >= 9 else "#175cd3")
+        h.append(f'<div style="background:#fff;border-left:4px solid {color};padding:10px 12px;margin-bottom:10px;">'
+                 f'<div style="font-size:15px;font-weight:700;color:#101828;">{e(label)}</div>'
+                 f'<div style="font-size:12px;color:{color};font-weight:600;margin:2px 0 6px;">{e(_group_summary(its))}</div>'
+                 '<ul style="margin:0;padding-left:18px;">' + "".join(_group_line_html(i, reason) for i in its[:MAX_PER_GROUP])
+                 + "</ul>" + (f'<div style="font-size:12px;color:#667085;margin-top:4px;">+{len(its) - MAX_PER_GROUP} more for {e(label)}'
+                              f' (<a href="{REPO_URL}/tree/main/data" style="color:#667085;">data</a>)</div>'
+                              if len(its) > MAX_PER_GROUP else "") + "</div>")
+    if len(gs) > max_groups:
+        h.append(f'<div style="font-size:12px;color:#667085;">+{len(gs) - max_groups} more technologies in the repo data.</div>')
+    return h
+
+
+def _groups_text(items: list[dict], reason: bool = False, max_groups: int = 25) -> list[str]:
+    t = []
+    for label, its in _groups(items)[:max_groups]:
+        t.append(f"[{label}] {_group_summary(its)}")
+        for i in its[:MAX_PER_GROUP]:
+            rs = f" <{i['_top'][0]}>" if reason and i.get("_top") else ""
+            if i["type"] == "news":
+                t.append(f"   - NEWS: {i['title']}" + (f" [{_news_cves(i)}]" if _news_cves(i) else "")
+                         + f"{rs} ({i['source']}; {_when(i)})\n     {i['url']}")
+            else:
+                a = i.get("_ai")
+                t.append(f"   - {'[' + a['priority'] + '] ' if a else ''}{_label(i)} [{_tag(i)}]{rs} {_desc(i)[:120]}"
+                         + (f" ({_when(i)})" if _when(i) else ""))
+                if a:
+                    t.append(f"     AI: {a['rationale']} Action: {a['action']}")
+        if len(its) > MAX_PER_GROUP:
+            t.append(f"   + {len(its) - MAX_PER_GROUP} more")
+    return t
 
 
 def _hits_str(hits: list[str]) -> str:
@@ -318,19 +448,23 @@ def build(items: list[dict], ai: dict, stack: stackmod.Stack, late_days: int = 0
     cand = sorted((i for i in vulns + news if i["_top"]),
                   key=lambda i: (TOP_RANK[i["_top"][0]], i["type"] == "news", {"kev": 0}.get(i["type"], 1),
                                  -(i.get("cvss") or 0)))
-    top, top_cves, per_product = [], set(), {}
+    top, top_cves, techs, tech_news, top_more = [], set(), [], set(), 0
     for i in cand:
-        # One entry per CVE (skip NVD/news duplicates); at most 2 per product so one big
-        # release (e.g. 20 Chrome CVEs) can't fill the section; news only if its product is new.
+        # One entry per CVE (skip NVD/news duplicates), grouped by technology: at most
+        # MAX_TOP technologies, one news story per technology.
         cves = {i["cve_id"]} if i.get("cve_id") else set(CVE_RE.findall(f"{i.get('title')} {i.get('summary')}"))
-        prod = (i.get("_hits") or [""])[0]
-        if (cves and cves & top_cves) or (prod and per_product.get(prod, 0) >= (1 if i["type"] == "news" else 2)):
+        tech = _primary(i)
+        if (cves and cves & top_cves) or (i["type"] == "news" and tech in tech_news):
             continue
+        if tech not in techs:
+            if len(techs) >= MAX_TOP:
+                top_more += 1
+                continue
+            techs.append(tech)
         top.append(i)
         top_cves |= cves
-        per_product[prod] = per_product.get(prod, 0) + 1
-    top_more = max(0, len(top) - MAX_TOP)
-    top = top[:MAX_TOP]
+        if i["type"] == "news":
+            tech_news.add(tech)
     top_ids = {i["id"] for i in top}
     shown = {i["cve_id"] for i in top if i.get("cve_id")}
     vulns = [i for i in vulns if i["id"] not in top_ids and i.get("cve_id") not in shown]
@@ -367,7 +501,7 @@ def build(items: list[dict], ai: dict, stack: stackmod.Stack, late_days: int = 0
 
     stamp = datetime.now(IST).strftime("%d %b %Y %H:%M IST")
     n_zd = len(zd_vulns) + len(zd_news)
-    parts = [f"{len(top)} TOP PRIORITY" if top else "",
+    parts = [f"TOP PRIORITY: {len(techs)} technolog{'y' if len(techs) == 1 else 'ies'}" if top else "",
              f"{n_zd} zero-day/exploited" + (f" ({zd_stack} in your stack)" if zd_stack else "") if n_zd else "",
              f"{stack_total} affecting your stack" if stack else "", f"{p1} P1" if p1 else "",
              f"{len(vulns) - len(kev) - len(mal)} CVE/advisories" if not stack else "",
@@ -378,16 +512,8 @@ def build(items: list[dict], ai: dict, stack: stackmod.Stack, late_days: int = 0
     # ---------------- plain text
     t = [f"Threat Intel Digest, {stamp}", ""]
     if top:
-        t.append(f"== TOP PRIORITY: act on these first ({len(top)}) ==")
-        for i in top:
-            if i["type"] == "news":
-                t.append(f"- [{i['_top'][0]}] {i['title']}" + (f" [{_news_cves(i)}]" if _news_cves(i) else "")
-                         + f" ({i['source']}" + (f"; {_when(i)}" if _when(i) else "") + ")")
-                t += [f"  Matches your stack: {_hits_str(i['_hits'])}"] if i["_hits"] else []
-                t.append(f"  {i['url']}")
-            else:
-                t.append(f"  >> {i['_top'][0]}")
-                t += _text_line(i, full=True)
+        t.append(f"== TOP PRIORITY: act on these first ({len(top)} items, {len(techs)} technologies) ==")
+        t += _groups_text(top, reason=True)
         if top_more:
             t.append(f"- Plus {top_more} more high-priority items in the sections below.")
         t.append("")
@@ -406,14 +532,8 @@ def build(items: list[dict], ai: dict, stack: stackmod.Stack, late_days: int = 0
                      + (f" [YOUR STACK: {_hits_str(n['_hits'])}]" if n["_hits"] else "") + f"\n  {n['url']}")
         t.append("")
     if stack:
-        t.append(f"== Affecting your stack: {len(mine)} ==")
-        for i in mine[:MAX_CARDS]:
-            t += _text_line(i, full=True)
-        if my_news:
-            t.append("-- News mentioning your stack")
-            t += [f"- {n['title']} [{_hits_str(n['_hits'])}]" + (f" [{_news_cves(n)}]" if _news_cves(n) else "")
-                  + (f" ({_when(n)})" if _when(n) else "")
-                  + f"\n  {n['url']}" for n in my_news[:MAX_STACK_NEWS]]
+        t.append(f"== Affecting your stack: {len(mine)} vulnerabilities, {len(my_news)} news, by technology ==")
+        t += _groups_text(mine + my_news[:MAX_STACK_NEWS])
         t.append("")
         t.append(f"== Other notable: {len(other)} ==")
         for i in other[:MAX_ONELINERS]:
@@ -430,9 +550,7 @@ def build(items: list[dict], ai: dict, stack: stackmod.Stack, late_days: int = 0
     if late:
         t += ["", f"== Older CVEs with a status change: {len(late)} ==",
               f"(published more than {late_days} days ago; NVD only now scored or updated them)"]
-        for i in late_mine[:MAX_CARDS]:
-            t += [f"- {i['cve_id']} [{_tag(i)}] {_status_line(i)}",
-                  f"  Matches your stack: {_hits_str(i['_hits'])}", f"  {_desc(i)[:200]}"]
+        t += _groups_text(late_mine)
         for i in late_other[:MAX_ONELINERS]:
             t.append(f"- {i['cve_id']} [{_tag(i)}] {_status_line(i)} {_desc(i)[:90]}")
     t += ["", "== News & research =="] + _news_text(other_news) + ["", f"Full data: {REPO_URL}/tree/main/data"]
@@ -453,22 +571,12 @@ def build(items: list[dict], ai: dict, stack: stackmod.Stack, late_days: int = 0
 
     if top:
         h.append('<div style="background:#fef3f2;border:2px solid #b42318;border-radius:8px;padding:12px 14px 6px;margin-bottom:16px;">'
-                 f'<div style="font-size:17px;font-weight:700;color:#b42318;margin-bottom:2px;">Top priority: act on these first ({len(top)})</div>'
+                 f'<div style="font-size:17px;font-weight:700;color:#b42318;margin-bottom:2px;">Top priority: act on these first '
+                 f'({len(top)} items in {len(techs)} technolog{"y" if len(techs) == 1 else "ies"})</div>'
                  '<div style="font-size:12px;color:#667085;margin-bottom:10px;">'
-                 + ("AI-rated P1, exploited items in your stack, and critical issues in your stack."
+                 + ("AI-rated P1, exploited items in your stack, and critical issues in your stack, grouped by technology."
                     if stack else "AI-rated P1 items and known exploited vulnerabilities.") + '</div>')
-        for i in top:
-            reason = _pill(i["_top"][0].upper(), "#b42318")
-            if i["type"] == "news":
-                h.append(f'<div style="background:#fff;border-left:4px solid #b42318;padding:10px 12px;margin-bottom:8px;">'
-                         f'<a href="{e(i["url"])}" style="font-weight:600;color:#101828;">{e(i["title"])}</a>{reason}'
-                         f'{_news_cves_html(i)}<div style="font-size:12px;color:#667085;margin-top:2px;">{e(i["source"])}'
-                         f'{" · " + e(_when(i)) if _when(i) else ""}</div>'
-                         + (f'<div style="font-size:12px;color:#175cd3;margin-top:4px;">Matches your stack: {e(_hits_str(i["_hits"]))}</div>'
-                            if i["_hits"] else "") + "</div>")
-            else:
-                c = _card(i)
-                h.append(c.replace("</a>", "</a>" + reason, 1))
+        h += _groups_html(top, reason=True)
         if top_more:
             h.append(f'<div style="font-size:12px;color:#667085;margin:4px 0 6px;">Plus {top_more} more high-priority '
                      'items in the sections below.</div>')
@@ -502,22 +610,15 @@ def build(items: list[dict], ai: dict, stack: stackmod.Stack, late_days: int = 0
             h.append("</ul>" + _more(len(zd_news), MAX_STACK_NEWS))
 
     if stack:
-        h.append(_h2(f"Affecting your stack ({len(mine)})"))
+        n_tech = len(_groups(mine + my_news)) if mine or my_news else 0
+        h.append(_h2(f"Affecting your stack ({len(mine)} vulnerabilities in {n_tech} technologies)"))
         if zd_stack:
             h.append(f'<div style="font-size:12px;color:#667085;margin-bottom:6px;">'
                      f'Plus {zd_stack} exploited item(s) matching your stack, shown above.</div>')
-        if mine:
-            h += [_card(i) for i in mine[:MAX_CARDS]]
-            h.append(_more(len(mine), MAX_CARDS))
+        if mine or my_news:
+            h += _groups_html(mine + my_news[:MAX_STACK_NEWS])
         elif not zd_stack:
             h.append('<div style="font-size:14px;color:#667085;">Nothing new matched your stack this time.</div>')
-        if my_news:
-            h.append('<div style="font-weight:600;font-size:14px;margin:14px 0 6px;">News mentioning your stack</div><ul style="margin:0;padding-left:18px;">')
-            h += [f'<li style="margin-bottom:6px;font-size:14px;"><a href="{e(n["url"])}" style="color:#175cd3;">{e(n["title"])}</a>'
-                  f'{_news_cves_html(n)} <span style="color:#667085;font-size:12px;">({e(n["source"])}; {e(_hits_str(n["_hits"]))})'
-                  f'{"<br>" + e(_when(n)) if _when(n) else ""}</span></li>'
-                  for n in my_news[:MAX_STACK_NEWS]]
-            h.append("</ul>" + _more(len(my_news), MAX_STACK_NEWS))
         if other or other_mal:
             h.append(_h2(f"Other notable ({len(other)})"))
             h.append('<ul style="margin:0;padding-left:18px;">' + "".join(_oneliner(i) for i in other[:MAX_ONELINERS]) + "</ul>")
@@ -540,10 +641,7 @@ def build(items: list[dict], ai: dict, stack: stackmod.Stack, late_days: int = 0
         h.append(f'<div style="font-size:12px;color:#667085;margin-bottom:8px;">Published more than {late_days} days ago; '
                  'NVD only now scored, re-analysed or updated them, so this is their first appearance here.'
                  + (f' {len(late_mine)} match your stack and are listed first.' if late_mine else '') + '</div>')
-        for i in late_mine[:MAX_CARDS]:
-            s = _status_line(i)
-            h.append(_card(i).replace(f"Published {e(_when(i))}", e(s[:1].upper() + s[1:]), 1))
-        h.append(_more(len(late_mine), MAX_CARDS))
+        h += _groups_html(late_mine)
         if late_other:
             h.append('<ul style="margin:0;padding-left:18px;">' + "".join(
                 f'<li style="margin-bottom:4px;font-size:13px;"><a href="{e(_link(i))}" style="color:#101828;">{e(i["cve_id"])}</a> '
