@@ -562,5 +562,27 @@
     "published": "2026-12-16T17:26:37Z",
     "url": "https://osv.dev/vulnerability/GHSA-p4f5-76q4-ffq7",
     "fetched": "2026-12-16T17:46:19Z"
+  },
+  {
+    "id": "osv:GHSA-jrxx-w2m8-5hf5",
+    "type": "osv",
+    "source": "OSV.dev",
+    "osv_id": "GHSA-jrxx-w2m8-5hf5",
+    "ecosystem": "Maven",
+    "packages": [
+      "org.http4s:http4s-ember-core_2.12",
+      "org.http4s:http4s-ember-core_2.13",
+      "org.http4s:http4s-ember-core_3"
+    ],
+    "malicious": false,
+    "severity": "HIGH",
+    "aliases": [
+      "CVE-2026-69209"
+    ],
+    "title": "http4s: Unbounded WebSocket message buffering enables denial of service",
+    "description": "Two related WebSocket buffering defects allow a client that completes the handshake to exhaust server memory: - Defragmentation accumulates fragments into an unbounded accumulator. - The frame transcoder accepts any declared length up to `Int.MaxValue` ## Impact Unauthenticated (post-handshake) remote denial of service via memory exhaustion on any server exposing a WebSocket endpoint. The issues are in the core shared websocket model shared by http4s-blaze-server and http4s-ember-server. ## Preconditions - Server exposes a WebSocket endpoint. - A remote client completes the WebSocket handshake. ## Workarounds None ## Patches A default of 64 MiB is applied to the transcoder (for a single frame) and defragmenter (for a stream). Both limits are configurable in ember-server via the new `withMaxWebSocketMessageSize` on `EmberServerBuilder`. ## Related - [RFC6455 §5.4](https://www.rfc-editor.org/info/rfc6455/#section-5.4): Fragmentation",
+    "published": "2026-12-16T18:24:14Z",
+    "url": "https://osv.dev/vulnerability/GHSA-jrxx-w2m8-5hf5",
+    "fetched": "2026-12-16T18:46:02Z"
   }
 ]
