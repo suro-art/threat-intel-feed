@@ -584,5 +584,23 @@
     "published": "2026-12-16T18:24:14Z",
     "url": "https://osv.dev/vulnerability/GHSA-jrxx-w2m8-5hf5",
     "fetched": "2026-12-16T18:46:02Z"
+  },
+  {
+    "id": "osv:MAL-2026-21930",
+    "type": "osv",
+    "source": "OSV.dev",
+    "osv_id": "MAL-2026-21930",
+    "ecosystem": "npm",
+    "packages": [
+      "bootstrapper-takata"
+    ],
+    "malicious": true,
+    "severity": "MALICIOUS",
+    "aliases": [],
+    "title": "Malicious code in bootstrapper-takata (npm)",
+    "description": "--- _-= Per source details. Do not edit below this line.=-_ ## Source: amazon-inspector (cd95406510334932992a408982728f73f4b87e121332ca1ea16d20746754c575) The package declares a `preinstall` hook (\"preinstall\": \"node index.js\") that runs automatically on `npm install`. index.js collects os.hostname(), os.homedir() and __dirname, hex-encodes the resulting JSON, splits it into DNS labels and resolves them as subdomains under the hardcoded suffix `.dns.thewhybee.com`, forcing resolution through the nameserver `dns1.thewhybee.com` with a fallback to 8.8.8.8. The package provides no functional code beyond this beacon. index.js additionally contains a hostname gate that exits early when the machine name matches a specific hardcoded value, suppressing the beacon on that one host. The effect is that installing the package transmits the installer's hostname, home directory and install path off-host to infrastructure the installer did not configure, with no disclosure and no opt-out.",
+    "published": "2026-12-16T20:35:47Z",
+    "url": "https://osv.dev/vulnerability/MAL-2026-21930",
+    "fetched": "2026-12-16T21:01:30Z"
   }
 ]

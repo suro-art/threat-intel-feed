@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T20:46:00Z",
+  "generated": "2026-12-16T21:01:30Z",
   "window_hours": 24,
   "news": [
     {
@@ -4522,6 +4522,21 @@
         "Security"
       ],
       "fetched": "2026-12-16T20:46:00Z"
+    },
+    {
+      "id": "news:af70d9bd71e2e700",
+      "type": "news",
+      "source": "BleepingComputer",
+      "title": "Resy dining reservation service taken offline after security incident",
+      "url": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
+      "published": "2026-12-16T20:46:03Z",
+      "summary": "Resy has confirmed it's investigating suspicious activity on its systems that knocked its restaurant booking service offline for more than seven hours on Wednesday. [...]",
+      "exploited": [],
+      "tags": [
+        "Security",
+        "Business"
+      ],
+      "fetched": "2026-12-16T21:01:30Z"
     }
   ],
   "cve": [
@@ -4869,6 +4884,21 @@
       "description": "Cisco Secure Firewall ASA Software and Secure Firewall FTD Software contain a heap-based buffer overflow vulnerability that could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device.",
       "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
       "fetched": "2026-12-16T18:31:14Z"
+    },
+    {
+      "id": "kev:CVE-2026-145705",
+      "type": "kev",
+      "source": "CISA KEV",
+      "cve_id": "CVE-2026-145705",
+      "vendor": "Microsoft",
+      "product": "Windows",
+      "title": "Microsoft Windows Out-of-bounds Read Vulnerability",
+      "date_added": "2026-12-16",
+      "due_date": "2026-12-19",
+      "ransomware_use": "Unknown",
+      "description": "Microsoft Windows contains an out-of-bounds read vulnerability in HTTP.sys that allows an unauthenticated remote attacker to disclose sensitive memory by sending crafted HTTP requests.",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "fetched": "2026-12-16T21:01:30Z"
     },
     {
       "id": "cve:CVE-2026-96785",
@@ -24645,6 +24675,34 @@
       "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
+      "id": "cve:CVE-2026-130291",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-130291",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:21:56.393",
+      "last_modified": "2026-12-16T20:58:15.343",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-122"
+      ],
+      "cpes": [
+        "microsoft:365_apps",
+        "microsoft:microsoft_365",
+        "microsoft:office_2021",
+        "microsoft:office_2024"
+      ],
+      "description": "Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130291"
+      ],
+      "fetched": "2026-12-16T21:01:30Z",
+      "changes": "NVD Initial Analysis: added CVSS V3.1 score, affected products (CPE), reference tags"
+    },
+    {
       "id": "cve:CVE-2026-18526",
       "type": "cve",
       "source": "NVD",
@@ -29252,12 +29310,30 @@
       "published": "2026-12-16T18:24:14Z",
       "url": "https://osv.dev/vulnerability/GHSA-jrxx-w2m8-5hf5",
       "fetched": "2026-12-16T18:46:02Z"
+    },
+    {
+      "id": "osv:MAL-2026-21930",
+      "type": "osv",
+      "source": "OSV.dev",
+      "osv_id": "MAL-2026-21930",
+      "ecosystem": "npm",
+      "packages": [
+        "bootstrapper-takata"
+      ],
+      "malicious": true,
+      "severity": "MALICIOUS",
+      "aliases": [],
+      "title": "Malicious code in bootstrapper-takata (npm)",
+      "description": "--- _-= Per source details. Do not edit below this line.=-_ ## Source: amazon-inspector (cd95406510334932992a408982728f73f4b87e121332ca1ea16d20746754c575) The package declares a `preinstall` hook (\"preinstall\": \"node index.js\") that runs automatically on `npm install`. index.js collects os.hostname(), os.homedir() and __dirname, hex-encodes the resulting JSON, splits it into DNS labels and resolves them as subdomains under the hardcoded suffix `.dns.thewhybee.com`, forcing resolution through the nameserver `dns1.thewhybee.com` with a fallback to 8.8.8.8. The package provides no functional code beyond this beacon. index.js additionally contains a hostname gate that exits early when the machine name matches a specific hardcoded value, suppressing the beacon on that one host. The effect is that installing the package transmits the installer's hostname, home directory and install path off-host to infrastructure the installer did not configure, with no disclosure and no opt-out.",
+      "published": "2026-12-16T20:35:47Z",
+      "url": "https://osv.dev/vulnerability/MAL-2026-21930",
+      "fetched": "2026-12-16T21:01:30Z"
     }
   ],
   "counts": {
-    "news": 346,
-    "cve": 1059,
-    "osv": 31
+    "news": 347,
+    "cve": 1061,
+    "osv": 32
   },
   "briefings": []
 }

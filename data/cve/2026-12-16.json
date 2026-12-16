@@ -24138,5 +24138,48 @@
     ],
     "fetched": "2026-12-16T20:46:00Z",
     "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-130291",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-130291",
+    "status": "Analyzed",
+    "published": "2026-12-08T18:21:56.393",
+    "last_modified": "2026-12-16T20:58:15.343",
+    "cvss": 7.5,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-122"
+    ],
+    "cpes": [
+      "microsoft:365_apps",
+      "microsoft:microsoft_365",
+      "microsoft:office_2021",
+      "microsoft:office_2024"
+    ],
+    "description": "Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
+    "exploited": [],
+    "references": [
+      "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130291"
+    ],
+    "fetched": "2026-12-16T21:01:30Z",
+    "changes": "NVD Initial Analysis: added CVSS V3.1 score, affected products (CPE), reference tags"
+  },
+  {
+    "id": "kev:CVE-2026-145705",
+    "type": "kev",
+    "source": "CISA KEV",
+    "cve_id": "CVE-2026-145705",
+    "vendor": "Microsoft",
+    "product": "Windows",
+    "title": "Microsoft Windows Out-of-bounds Read Vulnerability",
+    "date_added": "2026-12-16",
+    "due_date": "2026-12-19",
+    "ransomware_use": "Unknown",
+    "description": "Microsoft Windows contains an out-of-bounds read vulnerability in HTTP.sys that allows an unauthenticated remote attacker to disclose sensitive memory by sending crafted HTTP requests.",
+    "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "fetched": "2026-12-16T21:01:30Z"
   }
 ]
