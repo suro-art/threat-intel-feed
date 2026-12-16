@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T21:01:30Z",
+  "generated": "2026-12-16T21:15:54Z",
   "window_hours": 24,
   "news": [
     {
@@ -4537,6 +4537,30 @@
         "Business"
       ],
       "fetched": "2026-12-16T21:01:30Z"
+    },
+    {
+      "id": "news:ea0db5bbce824761",
+      "type": "news",
+      "source": "Kevin Beaumont (Mastodon)",
+      "title": "People: we’re in dire need of money to eat food and survive Some billionaire: have a token gesture",
+      "url": "https://cyberplace.social/@GossiTheDog/117798023128749123",
+      "published": "2026-12-16T21:06:26Z",
+      "summary": "People: we’re in dire need of money to eat food and survive Some billionaire: have a token gesture",
+      "exploited": [],
+      "tags": [],
+      "fetched": "2026-12-16T21:15:54Z"
+    },
+    {
+      "id": "news:063d460ef38c4f9e",
+      "type": "news",
+      "source": "Kevin Beaumont (Mastodon)",
+      "title": "He’s resurrected this ‘idea’ again",
+      "url": "https://cyberplace.social/@GossiTheDog/117798008919589492",
+      "published": "2026-12-16T21:02:50Z",
+      "summary": "He’s resurrected this ‘idea’ again",
+      "exploited": [],
+      "tags": [],
+      "fetched": "2026-12-16T21:15:54Z"
     }
   ],
   "cve": [
@@ -7880,6 +7904,162 @@
         "https://issues.chromium.org/issues/590071823"
       ],
       "fetched": "2026-12-16T19:46:03Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-141800",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-141800",
+      "status": "Analyzed",
+      "published": "2026-12-09T07:21:39.240",
+      "last_modified": "2026-12-16T21:13:46.287",
+      "cvss": 9.6,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-863"
+      ],
+      "cpes": [
+        "google:chrome"
+      ],
+      "description": "Incorrect authorization in FileSystem in Google Chrome prior to 158.0.8127.107 allowed a remote attacker leveraging social engineering to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Low)",
+      "exploited": [],
+      "references": [
+        "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html",
+        "https://issues.chromium.org/issues/576632066"
+      ],
+      "fetched": "2026-12-16T21:15:54Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-141803",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-141803",
+      "status": "Analyzed",
+      "published": "2026-12-09T07:21:39.750",
+      "last_modified": "2026-12-16T21:13:23.540",
+      "cvss": 9.6,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-787"
+      ],
+      "cpes": [
+        "google:chrome"
+      ],
+      "description": "Out of bounds write in Dawn in Google Chrome prior to 158.0.8127.107 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+      "exploited": [],
+      "references": [
+        "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html",
+        "https://issues.chromium.org/issues/583083283"
+      ],
+      "fetched": "2026-12-16T21:15:54Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-141805",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-141805",
+      "status": "Analyzed",
+      "published": "2026-12-09T07:21:40.110",
+      "last_modified": "2026-12-16T21:12:50.503",
+      "cvss": 9.6,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-416"
+      ],
+      "cpes": [
+        "google:chrome"
+      ],
+      "description": "Use after free in Selection in Google Chrome on on Android prior to 158.0.8127.107 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+      "exploited": [],
+      "references": [
+        "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html",
+        "https://issues.chromium.org/issues/539012373"
+      ],
+      "fetched": "2026-12-16T21:15:54Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-141806",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-141806",
+      "status": "Analyzed",
+      "published": "2026-12-09T07:21:40.327",
+      "last_modified": "2026-12-16T21:12:22.833",
+      "cvss": 9.6,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-863"
+      ],
+      "cpes": [
+        "google:chrome"
+      ],
+      "description": "Incorrect authorization in FileSystem in Google Chrome prior to 158.0.8127.107 allowed a remote attacker leveraging social engineering to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Low)",
+      "exploited": [],
+      "references": [
+        "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html",
+        "https://issues.chromium.org/issues/569370393"
+      ],
+      "fetched": "2026-12-16T21:15:54Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-148114",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-148114",
+      "status": "Analyzed",
+      "published": "2026-12-09T07:23:38.237",
+      "last_modified": "2026-12-16T21:11:18.493",
+      "cvss": 9.6,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-416"
+      ],
+      "cpes": [
+        "google:chrome"
+      ],
+      "description": "Use after free in Contextual Tasks in Google Chrome prior to 159.0.8154.58 allowed a remote attacker to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+      "exploited": [],
+      "references": [
+        "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01009249016.html",
+        "https://issues.chromium.org/issues/573368237"
+      ],
+      "fetched": "2026-12-16T21:15:54Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-148121",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-148121",
+      "status": "Analyzed",
+      "published": "2026-12-09T07:23:39.447",
+      "last_modified": "2026-12-16T21:10:35.357",
+      "cvss": 9.6,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-416"
+      ],
+      "cpes": [
+        "google:chrome"
+      ],
+      "description": "Use after free in Permissions in Google Chrome prior to 159.0.8154.58 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+      "exploited": [],
+      "references": [
+        "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01009249016.html",
+        "https://issues.chromium.org/issues/577322954"
+      ],
+      "fetched": "2026-12-16T21:15:54Z",
       "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
@@ -14867,6 +15047,200 @@
       "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
+      "id": "cve:CVE-2026-130284",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-130284",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:21:54.377",
+      "last_modified": "2026-12-16T21:15:44.160",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-122"
+      ],
+      "cpes": [
+        "microsoft:365_apps",
+        "microsoft:microsoft_365",
+        "microsoft:office_2021",
+        "microsoft:office_2024",
+        "microsoft:office_online_server"
+      ],
+      "description": "Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130284"
+      ],
+      "fetched": "2026-12-16T21:15:54Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-130285",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-130285",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:21:54.600",
+      "last_modified": "2026-12-16T21:13:01.497",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-122"
+      ],
+      "cpes": [
+        "microsoft:365_apps",
+        "microsoft:microsoft_365",
+        "microsoft:office_2021",
+        "microsoft:office_2024",
+        "microsoft:office_online_server"
+      ],
+      "description": "Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130285"
+      ],
+      "fetched": "2026-12-16T21:15:54Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-130287",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-130287",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:21:55.723",
+      "last_modified": "2026-12-16T21:04:09.530",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-122"
+      ],
+      "cpes": [
+        "microsoft:365_apps",
+        "microsoft:microsoft_365",
+        "microsoft:office_2021",
+        "microsoft:office_2024",
+        "microsoft:office_online_server"
+      ],
+      "description": "Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130287"
+      ],
+      "fetched": "2026-12-16T21:15:54Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-130289",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-130289",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:21:56.167",
+      "last_modified": "2026-12-16T21:03:03.633",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-122"
+      ],
+      "cpes": [
+        "microsoft:365_apps",
+        "microsoft:microsoft_365",
+        "microsoft:office_2021",
+        "microsoft:office_2024",
+        "microsoft:office_online_server"
+      ],
+      "description": "Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130289"
+      ],
+      "fetched": "2026-12-16T21:15:54Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-141801",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-141801",
+      "status": "Analyzed",
+      "published": "2026-12-09T07:21:39.390",
+      "last_modified": "2026-12-16T21:13:39.523",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-416"
+      ],
+      "cpes": [
+        "google:chrome"
+      ],
+      "description": "Use after free in Media in Google Chrome prior to 158.0.8127.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+      "exploited": [],
+      "references": [
+        "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html",
+        "https://issues.chromium.org/issues/582925571"
+      ],
+      "fetched": "2026-12-16T21:15:54Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-148115",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-148115",
+      "status": "Analyzed",
+      "published": "2026-12-09T07:23:38.440",
+      "last_modified": "2026-12-16T21:11:12.143",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-122"
+      ],
+      "cpes": [
+        "google:chrome"
+      ],
+      "description": "Buffer overflow in Turbolev in Google Chrome prior to 159.0.8154.58 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+      "exploited": [],
+      "references": [
+        "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01009249016.html",
+        "https://issues.chromium.org/issues/587040689"
+      ],
+      "fetched": "2026-12-16T21:15:54Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-148117",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-148117",
+      "status": "Analyzed",
+      "published": "2026-12-09T07:23:38.760",
+      "last_modified": "2026-12-16T21:10:56.967",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-416"
+      ],
+      "cpes": [
+        "google:chrome"
+      ],
+      "description": "Use after free in Ruby in Google Chrome prior to 159.0.8154.58 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+      "exploited": [],
+      "references": [
+        "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01009249016.html",
+        "https://issues.chromium.org/issues/578672563"
+      ],
+      "fetched": "2026-12-16T21:15:54Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
       "id": "cve:CVE-2026-148633",
       "type": "cve",
       "source": "NVD",
@@ -18676,6 +19050,32 @@
         "https://issues.chromium.org/issues/584014868"
       ],
       "fetched": "2026-12-16T19:46:03Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-141804",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-141804",
+      "status": "Analyzed",
+      "published": "2026-12-09T07:21:39.903",
+      "last_modified": "2026-12-16T21:13:14.223",
+      "cvss": 8.3,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-416"
+      ],
+      "cpes": [
+        "google:chrome"
+      ],
+      "description": "Use after free in Mobile in Google Chrome on on iOS prior to 158.0.8127.107 allowed a remote attacker who had compromised the renderer process to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+      "exploited": [],
+      "references": [
+        "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html",
+        "https://issues.chromium.org/issues/587014421"
+      ],
+      "fetched": "2026-12-16T21:15:54Z",
       "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
@@ -29331,8 +29731,8 @@
     }
   ],
   "counts": {
-    "news": 347,
-    "cve": 1061,
+    "news": 349,
+    "cve": 1075,
     "osv": 32
   },
   "briefings": []
