@@ -366,15 +366,19 @@ def main() -> int:
         print("Dry run: wrote digest_preview.html (outbox untouched)")
         return 0
 
-    host, user, pw, to = (os.environ.get(k) for k in ("SMTP_HOST", "SMTP_USER", "SMTP_PASS", "DIGEST_TO"))
-    if not all((host, user, pw, to)):
+    host, user, pw = (os.environ.get(k) for k in ("SMTP_HOST", "SMTP_USER", "SMTP_PASS"))
+    split = lambda v: [a.strip() for a in re.split(r"[,;\n]", v or "") if a.strip()]
+    to, bcc = split(os.environ.get("DIGEST_TO")), split(os.environ.get("DIGEST_BCC"))
+    if not all((host, user, pw)) or not (to or bcc):
         print("::warning::SMTP secrets not configured; digest not sent, items kept in outbox.")
         return 0
 
     msg = EmailMessage()
     msg["Subject"] = subject
     msg["From"] = os.environ.get("DIGEST_FROM") or user
-    msg["To"] = ", ".join(a.strip() for a in to.split(",") if a.strip())
+    msg["To"] = ", ".join(to) if to else msg["From"]
+    if bcc:
+        msg["Bcc"] = ", ".join(bcc)  # smtplib delivers to these but strips the header
     msg.set_content(text)
     msg.add_alternative(html, subtype="html")
 
@@ -390,7 +394,7 @@ def main() -> int:
             s.send_message(msg)
 
     OUTBOX_FILE.write_text("[]\n", encoding="utf-8")  # only after a successful send
-    print(f"Sent {len(items)} items; outbox cleared.")
+    print(f"Sent {len(items)} items to {len(to)} To + {len(bcc)} Bcc recipients; outbox cleared.")
     return 0
 
 

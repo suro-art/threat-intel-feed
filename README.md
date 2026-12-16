@@ -60,8 +60,9 @@ The workflow needs these repo secrets. They are secrets because this repo is pub
 | `SMTP_PORT` | `587` |
 | `SMTP_USER` | your Gmail address |
 | `SMTP_PASS` | a Gmail [App Password](https://myaccount.google.com/apppasswords), not your normal password |
-| `DIGEST_TO` | recipient(s), comma-separated |
-| `DIGEST_FROM` | optional |
+| `DIGEST_TO` | visible recipient(s), comma-separated |
+| `DIGEST_BCC` | optional hidden recipient(s), comma-separated |
+| `DIGEST_FROM` | optional, e.g. `Threat Intel <alerts@gmail.com>` |
 
 To preview the email without sending it, run `python digest.py --dry-run`. This writes `digest_preview.html`.
 

@@ -105,6 +105,7 @@ jobs:
           SMTP_PASS: ${{ secrets.SMTP_PASS }}
           DIGEST_TO: ${{ secrets.DIGEST_TO }}
           DIGEST_FROM: ${{ secrets.DIGEST_FROM }}
+          DIGEST_BCC: ${{ secrets.DIGEST_BCC }}
           TECH_STACK: ${{ secrets.TECH_STACK }}
           TECH_INVENTORY_B64: ${{ secrets.TECH_INVENTORY_B64 }}
         run: python digest.py
