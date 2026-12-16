@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T19:31:20Z",
+  "generated": "2026-12-16T19:46:03Z",
   "window_hours": 24,
   "news": [
     {
@@ -4466,6 +4466,34 @@
       "exploited": [],
       "tags": [],
       "fetched": "2026-12-16T19:11:46Z"
+    },
+    {
+      "id": "news:9899deee36c60c27",
+      "type": "news",
+      "source": "The Hacker News",
+      "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
+      "url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+      "published": "2026-12-16T19:26:51Z",
+      "summary": "A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher also reported using it to escape from Docker containers to the host under certain conditions. The flaw is tracked as CVE-2026-145930 and sits in kTLS, the part of the kernel that handles TLS encryption for programs. Its vulnerable code dates back to",
+      "exploited": [],
+      "tags": [],
+      "fetched": "2026-12-16T19:46:03Z"
+    },
+    {
+      "id": "news:18a8f2f67d7b8ddc",
+      "type": "news",
+      "source": "The Hacker News",
+      "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+      "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+      "published": "2026-12-16T18:49:03Z",
+      "summary": "A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday. Tracked as CVE-2026-131524 (CVSS score: 10.0), the bug could allow a remote attacker with no login access to run code as root or crash the device. It sits in the VPN web server, which runs when remote-access VPN is turned on. The company said it learned of the attacks in",
+      "exploited": [
+        "actively exploited",
+        "exploited",
+        "exploited in the wild"
+      ],
+      "tags": [],
+      "fetched": "2026-12-16T19:46:03Z"
     }
   ],
   "cve": [
@@ -7744,6 +7772,32 @@
         "https://issues.chromium.org/issues/579214222"
       ],
       "fetched": "2026-12-16T18:31:14Z"
+    },
+    {
+      "id": "cve:CVE-2026-141685",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-141685",
+      "status": "Analyzed",
+      "published": "2026-12-09T07:21:16.860",
+      "last_modified": "2026-12-16T19:39:21.883",
+      "cvss": 9.6,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-416"
+      ],
+      "cpes": [
+        "google:chrome"
+      ],
+      "description": "Use after free in Input in Google Chrome prior to 158.0.8127.107 allowed a remote attacker leveraging social engineering to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+      "exploited": [],
+      "references": [
+        "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html",
+        "https://issues.chromium.org/issues/590071823"
+      ],
+      "fetched": "2026-12-16T19:46:03Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
       "id": "cve:CVE-2026-141957",
@@ -14465,6 +14519,110 @@
       "fetched": "2026-12-16T18:31:14Z"
     },
     {
+      "id": "cve:CVE-2026-141682",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-141682",
+      "status": "Analyzed",
+      "published": "2026-12-09T07:21:16.320",
+      "last_modified": "2026-12-16T19:40:06.650",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-843"
+      ],
+      "cpes": [
+        "google:chrome"
+      ],
+      "description": "Type confusion in Sources in Google Chrome prior to 158.0.8127.107 allowed a remote attacker leveraging social engineering to potentially execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+      "exploited": [],
+      "references": [
+        "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html",
+        "https://issues.chromium.org/issues/587035145"
+      ],
+      "fetched": "2026-12-16T19:46:03Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-141683",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-141683",
+      "status": "Analyzed",
+      "published": "2026-12-09T07:21:16.483",
+      "last_modified": "2026-12-16T19:39:50.007",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-416"
+      ],
+      "cpes": [
+        "google:chrome"
+      ],
+      "description": "Use after free in Canvas in Google Chrome prior to 158.0.8127.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: Critical)",
+      "exploited": [],
+      "references": [
+        "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html",
+        "https://issues.chromium.org/issues/589449226"
+      ],
+      "fetched": "2026-12-16T19:46:03Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-141687",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-141687",
+      "status": "Analyzed",
+      "published": "2026-12-09T07:21:17.283",
+      "last_modified": "2026-12-16T19:38:57.410",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-416"
+      ],
+      "cpes": [
+        "google:chrome"
+      ],
+      "description": "Use after free in SVG in Google Chrome prior to 158.0.8127.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: Critical)",
+      "exploited": [],
+      "references": [
+        "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html",
+        "https://issues.chromium.org/issues/580343312"
+      ],
+      "fetched": "2026-12-16T19:46:03Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-141690",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-141690",
+      "status": "Analyzed",
+      "published": "2026-12-09T07:21:17.850",
+      "last_modified": "2026-12-16T19:37:44.003",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-416"
+      ],
+      "cpes": [
+        "google:chrome"
+      ],
+      "description": "Use after free in Editing in Google Chrome prior to 158.0.8127.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: Critical)",
+      "exploited": [],
+      "references": [
+        "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html",
+        "https://issues.chromium.org/issues/576742430"
+      ],
+      "fetched": "2026-12-16T19:46:03Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
       "id": "cve:CVE-2026-148633",
       "type": "cve",
       "source": "NVD",
@@ -18174,6 +18332,84 @@
       "fetched": "2026-12-16T18:31:14Z"
     },
     {
+      "id": "cve:CVE-2026-141680",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-141680",
+      "status": "Analyzed",
+      "published": "2026-12-09T07:21:15.903",
+      "last_modified": "2026-12-16T19:40:50.550",
+      "cvss": 8.3,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-863"
+      ],
+      "cpes": [
+        "google:chrome"
+      ],
+      "description": "Incorrect authorization in SiteIsolation in Google Chrome prior to 158.0.8127.107 allowed a remote attacker who had compromised the renderer process to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+      "exploited": [],
+      "references": [
+        "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html",
+        "https://issues.chromium.org/issues/586171393"
+      ],
+      "fetched": "2026-12-16T19:46:03Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-141686",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-141686",
+      "status": "Analyzed",
+      "published": "2026-12-09T07:21:17.067",
+      "last_modified": "2026-12-16T19:39:09.953",
+      "cvss": 8.3,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-122"
+      ],
+      "cpes": [
+        "google:chrome"
+      ],
+      "description": "Buffer overflow in Chromecast in Google Chrome prior to 158.0.8127.107 allowed a remote attacker who had compromised the renderer process to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+      "exploited": [],
+      "references": [
+        "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html",
+        "https://issues.chromium.org/issues/562002448"
+      ],
+      "fetched": "2026-12-16T19:46:03Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-141689",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-141689",
+      "status": "Analyzed",
+      "published": "2026-12-09T07:21:17.640",
+      "last_modified": "2026-12-16T19:38:20.497",
+      "cvss": 8.3,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-122"
+      ],
+      "cpes": [
+        "google:chrome"
+      ],
+      "description": "Buffer overflow in IndexedDB in Google Chrome prior to 158.0.8127.107 allowed a remote attacker who had compromised the renderer process to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+      "exploited": [],
+      "references": [
+        "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html",
+        "https://issues.chromium.org/issues/584014868"
+      ],
+      "fetched": "2026-12-16T19:46:03Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
       "id": "cve:CVE-2026-112338",
       "type": "cve",
       "source": "NVD",
@@ -21709,6 +21945,42 @@
         "https://bugzilla.redhat.com/show_bug.cgi?id=2592383"
       ],
       "fetched": "2026-12-16T18:31:14Z"
+    },
+    {
+      "id": "cve:CVE-2026-122589",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-122589",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:19:14.340",
+      "last_modified": "2026-12-16T19:31:44.593",
+      "cvss": 7.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-122"
+      ],
+      "cpes": [
+        "microsoft:windows_10_1607",
+        "microsoft:windows_10_1809",
+        "microsoft:windows_10_21h2",
+        "microsoft:windows_10_22h2",
+        "microsoft:windows_11_24h2",
+        "microsoft:windows_11_25h2",
+        "microsoft:windows_11_26h1",
+        "microsoft:windows_11_26h2",
+        "microsoft:windows_server_2016",
+        "microsoft:windows_server_2019",
+        "microsoft:windows_server_2022",
+        "microsoft:windows_server_2025"
+      ],
+      "description": "Heap-based buffer overflow in Windows Fast FAT Driver allows an authorized attacker to elevate privileges locally.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122589"
+      ],
+      "fetched": "2026-12-16T19:46:03Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
       "id": "cve:CVE-2026-133879",
@@ -27988,6 +28260,64 @@
         "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122591"
       ],
       "fetched": "2026-12-16T19:31:20Z"
+    },
+    {
+      "id": "cve:CVE-2026-122585",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-122585",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:19:13.657",
+      "last_modified": "2026-12-16T19:35:53.800",
+      "cvss": 7.0,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-416",
+        "CWE-822"
+      ],
+      "cpes": [
+        "microsoft:windows_11_24h2",
+        "microsoft:windows_11_25h2",
+        "microsoft:windows_11_26h1",
+        "microsoft:windows_11_26h2"
+      ],
+      "description": "Use after free in Windows MIDI Service Module allows an authorized attacker to elevate privileges locally.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122585"
+      ],
+      "fetched": "2026-12-16T19:46:03Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-122588",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-122588",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:19:14.120",
+      "last_modified": "2026-12-16T19:34:54.640",
+      "cvss": 7.0,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-416",
+        "CWE-822"
+      ],
+      "cpes": [
+        "microsoft:windows_11_24h2",
+        "microsoft:windows_11_25h2",
+        "microsoft:windows_11_26h1",
+        "microsoft:windows_11_26h2"
+      ],
+      "description": "Use after free in Windows MIDI Service Module allows an authorized attacker to elevate privileges locally.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122588"
+      ],
+      "fetched": "2026-12-16T19:46:03Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     }
   ],
   "osv": [
@@ -28579,8 +28909,8 @@
     }
   ],
   "counts": {
-    "news": 342,
-    "cve": 1036,
+    "news": 344,
+    "cve": 1047,
     "osv": 31
   },
   "briefings": []

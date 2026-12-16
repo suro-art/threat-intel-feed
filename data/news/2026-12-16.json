@@ -4463,5 +4463,33 @@
     "exploited": [],
     "tags": [],
     "fetched": "2026-12-16T19:11:46Z"
+  },
+  {
+    "id": "news:9899deee36c60c27",
+    "type": "news",
+    "source": "The Hacker News",
+    "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
+    "url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+    "published": "2026-12-16T19:26:51Z",
+    "summary": "A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher also reported using it to escape from Docker containers to the host under certain conditions. The flaw is tracked as CVE-2026-145930 and sits in kTLS, the part of the kernel that handles TLS encryption for programs. Its vulnerable code dates back to",
+    "exploited": [],
+    "tags": [],
+    "fetched": "2026-12-16T19:46:03Z"
+  },
+  {
+    "id": "news:18a8f2f67d7b8ddc",
+    "type": "news",
+    "source": "The Hacker News",
+    "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+    "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+    "published": "2026-12-16T18:49:03Z",
+    "summary": "A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday. Tracked as CVE-2026-131524 (CVSS score: 10.0), the bug could allow a remote attacker with no login access to run code as root or crash the device. It sits in the VPN web server, which runs when remote-access VPN is turned on. The company said it learned of the attacks in",
+    "exploited": [
+      "actively exploited",
+      "exploited",
+      "exploited in the wild"
+    ],
+    "tags": [],
+    "fetched": "2026-12-16T19:46:03Z"
   }
 ]
