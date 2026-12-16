@@ -97,6 +97,26 @@ def _tag_color(i: dict) -> str:
     return SEV_COLOR.get((i.get("severity") or "").upper(), "#475467")
 
 
+def _when(i: dict) -> str:
+    """Publication time in IST, e.g. '16 Dec 2026, 14:05 IST'. Sources give UTC (NVD omits the 'Z')."""
+    if i["type"] == "kev":
+        d = i.get("date_added")
+        try:
+            return "added " + datetime.strptime(d, "%Y-%m-%d").strftime("%d %b %Y") if d else ""
+        except ValueError:
+            return ""
+    p = i.get("published")
+    if not p:
+        return ""
+    try:
+        dt = datetime.fromisoformat(p.replace("Z", "+00:00")[:32])
+    except ValueError:
+        return ""
+    if dt.tzinfo is None:
+        dt = dt.replace(tzinfo=timezone.utc)
+    return dt.astimezone(IST).strftime("%d %b %Y, %H:%M IST")
+
+
 def _hits_str(hits: list[str]) -> str:
     return ", ".join(hits[:3]) + (f" +{len(hits) - 3} more" if len(hits) > 3 else "")
 
@@ -128,26 +148,34 @@ def _card(i: dict) -> str:
     ai = (f'<div style="font-size:13px;margin-top:6px;padding:6px 8px;background:#f9fafb;border-radius:4px;">'
           f'<b>AI:</b> {e(a.get("rationale"))}<br><b>Action:</b> {e(a.get("action"))}'
           f'<span style="color:#667085;"> · exploitation: {e(a.get("exploitation"))}</span></div>') if a else ""
-    due = (f'<div style="font-size:12px;color:#667085;margin-top:4px;">KEV added {e(i.get("date_added"))} · '
-           f'remediation due {e(i.get("due_date"))}</div>') if i["type"] == "kev" else ""
+    when = _when(i)
+    if i["type"] == "kev":
+        meta = f"Added to CISA KEV {e(when.removeprefix('added '))} · remediation due {e(i.get('due_date'))}"
+    else:
+        meta = f"Published {e(when)}" if when else ""
+    meta_html = f'<div style="font-size:12px;color:#667085;margin-top:2px;">{meta}</div>' if meta else ""
     return (f'<div style="background:#fff;border-left:4px solid {_tag_color(i)};padding:10px 12px;margin-bottom:8px;">'
             f'<a href="{e(_link(i))}" style="font-weight:600;color:#101828;">{e(_label(i))}</a>{prio}{rw}'
-            f'<span style="color:{_tag_color(i)};font-size:12px;font-weight:600;"> · {e(_tag(i))}</span>'
-            f'<div style="font-size:14px;margin-top:4px;">{e(_desc(i)[:400])}</div>{match}{ai}{due}</div>')
+            f'<span style="color:{_tag_color(i)};font-size:12px;font-weight:600;"> · {e(_tag(i))}</span>{meta_html}'
+            f'<div style="font-size:14px;margin-top:4px;">{e(_desc(i)[:400])}</div>{match}{ai}</div>')
 
 
 def _oneliner(i: dict) -> str:
     a = i.get("_ai")
     prio = f'<b style="color:{PRIO_COLOR.get(a["priority"])};">{a["priority"]}</b> ' if a else ""
+    when = _when(i)
+    when_html = f' <span style="color:#98a2b3;font-size:12px;">· {e(when)}</span>' if when else ""
     return (f'<li style="margin-bottom:4px;font-size:13px;">{prio}<a href="{e(_link(i))}" style="color:#101828;">'
             f'{e(_label(i))}</a> <span style="color:{_tag_color(i)};">[{e(_tag(i))}]</span> '
-            f'<span style="color:#475467;">{e(_desc(i)[:110])}</span></li>')
+            f'<span style="color:#475467;">{e(_desc(i)[:110])}</span>{when_html}</li>')
 
 
 def _text_line(i: dict, full: bool) -> list[str]:
     a = i.get("_ai")
     pr = f"[{a['priority']}] " if a else ""
-    out = [f"- {pr}{_label(i)} [{_tag(i)}] {_desc(i)[:200 if full else 110]}"]
+    when = _when(i)
+    out = [f"- {pr}{_label(i)} [{_tag(i)}]{' (' + ('published ' if i['type'] != 'kev' else '') + when + ')' if when else ''} "
+           f"{_desc(i)[:200 if full else 110]}"]
     if full and i.get("_hits"):
         out.append(f"  Matches your stack: {_hits_str(i['_hits'])}")
     if full and a:
@@ -172,8 +200,10 @@ def _news_html(items: list[dict]) -> list[str]:
                  f'<span style="color:#667085;font-weight:400;">({len(its)})</span></div><ul style="margin:0;padding-left:18px;">')
         for n in its[:MAX_NEWS_PER_SOURCE]:
             tag = f' <span style="color:#175cd3;font-size:12px;">[{e(_hits_str(n["_hits"]))}]</span>' if n.get("_hits") else ""
+            when = _when(n)
+            when_html = f'<br><span style="color:#98a2b3;font-size:12px;">{e(when)}</span>' if when else ""
             h.append(f'<li style="margin-bottom:6px;font-size:14px;"><a href="{e(n["url"])}" style="color:#175cd3;">'
-                     f'{e(n["title"])}</a>{tag}</li>')
+                     f'{e(n["title"])}</a>{tag}{when_html}</li>')
         h.append("</ul>" + _more(len(its), MAX_NEWS_PER_SOURCE))
     return h
 
@@ -185,7 +215,8 @@ def _news_text(items: list[dict]) -> list[str]:
         by_src.setdefault(n["source"], []).append(n)
     for src, its in by_src.items():
         t.append(f"-- {src} ({len(its)})")
-        t += [f"- {n['title']}\n  {n['url']}" for n in its[:MAX_NEWS_PER_SOURCE]]
+        t += [f"- {n['title']}" + (f" ({_when(n)})" if _when(n) else "") + f"\n  {n['url']}"
+              for n in its[:MAX_NEWS_PER_SOURCE]]
     return t
 
 
@@ -238,7 +269,8 @@ def build(items: list[dict], ai: dict, stack: stackmod.Stack) -> tuple[str, str,
             t += _text_line(i, full=True)
         if my_news:
             t.append("-- News mentioning your stack")
-            t += [f"- {n['title']} [{_hits_str(n['_hits'])}]\n  {n['url']}" for n in my_news[:MAX_STACK_NEWS]]
+            t += [f"- {n['title']} [{_hits_str(n['_hits'])}]" + (f" ({_when(n)})" if _when(n) else "")
+                  + f"\n  {n['url']}" for n in my_news[:MAX_STACK_NEWS]]
         t.append("")
         t.append(f"== Other notable: {len(other)} ==")
         for i in other[:MAX_ONELINERS]:
@@ -284,7 +316,8 @@ def build(items: list[dict], ai: dict, stack: stackmod.Stack) -> tuple[str, str,
         if my_news:
             h.append('<div style="font-weight:600;font-size:14px;margin:14px 0 6px;">News mentioning your stack</div><ul style="margin:0;padding-left:18px;">')
             h += [f'<li style="margin-bottom:6px;font-size:14px;"><a href="{e(n["url"])}" style="color:#175cd3;">{e(n["title"])}</a>'
-                  f' <span style="color:#667085;font-size:12px;">({e(n["source"])}; {e(_hits_str(n["_hits"]))})</span></li>'
+                  f' <span style="color:#667085;font-size:12px;">({e(n["source"])}; {e(_hits_str(n["_hits"]))})'
+                  f'{"<br>" + e(_when(n)) if _when(n) else ""}</span></li>'
                   for n in my_news[:MAX_STACK_NEWS]]
             h.append("</ul>" + _more(len(my_news), MAX_STACK_NEWS))
         if other or other_mal:
