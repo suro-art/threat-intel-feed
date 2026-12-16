@@ -1,0 +1,43 @@
+name: TEMP encrypted export of tech stack secret
+
+# Temporary: exports TECH_INVENTORY_B64 encrypted to the owner's local RSA key.
+# The log contains only ciphertext. This file is deleted right after use.
+on: workflow_dispatch
+
+permissions:
+  contents: read
+
+jobs:
+  export:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Encrypt secret to owner's public key
+        env:
+          SECRET_B64: ${{ secrets.TECH_INVENTORY_B64 }}
+          PUB: |
+            -----BEGIN PUBLIC KEY-----
+            MIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEAoHdqyVARoQ8dG4auOCqL
+            cEHcl02QUG2NbjXQ+V10S2mUihZVd1VN1CFrajJvcrXrjvx90FlKiEeMTIbmk/Jp
+            0bwhEdTWDqdXx6unqFXH4zn48fNWBoHWgOtQ2rvvFQPBDRxK6UA9vPraZ/K93qOx
+            QTDuCiGYAzUW1M0Lu7rxwoz5JLdl1QI5hsGPVmlR3Qxl6zIErNLXzXHLJsqdvU8/
+            NhCKXGGZ7/4gzlKZqD/voktQ5aWHBXCjadjAWnhkQy1RDrW+Fx9T0qYVH20BiYIr
+            KWAcj/HT95/d7Kf2UTBmTvizjwABdCU9PnW5CwYrg3nNPfywihAMEZRvAlgiH8AF
+            rAiiUUBW5UHDiE5yHeMdLgQWAu5OMxOtp3rmH4n1w77V2WqBDa/06r0XQ9LWb6gk
+            t/cPdDZZr/dDkvtdN120c4umZwmEEu6TIrZZUmltvo1LeW6a/L9LjrgynxmAxQFM
+            WGn3OuJ9cVt8F4fAtXYbo3Q+6jZZaG9BNScnk51UfNidxftboj0zXLt3tY7d6LtY
+            HbUBhYSDw6taq+JoqkXUNNPGn6qKYrIctzQVeONQzYFBj7ML5bMXoH4x4IBlksKL
+            3KWRJKokw3gqHyDPzJHX9g5o0DmbKtzMOoN0caD5tA8uD1gDyzGF1qRRr5oRG4zf
+            tNvJkowCuleI9bHgEbphG7kCAwEAAQ==
+            -----END PUBLIC KEY-----
+        run: |
+          set -eu
+          umask 077
+          printf '%s' "$PUB" > pub.pem
+          printf '%s' "$SECRET_B64" > payload
+          openssl rand -hex 32 > k.txt
+          openssl enc -aes-256-cbc -pbkdf2 -salt -in payload -out payload.enc -pass file:k.txt
+          openssl pkeyutl -encrypt -pubin -inkey pub.pem -pkeyopt rsa_padding_mode:oaep -in k.txt -out k.enc
+          echo "KEY_ENC:$(base64 -w0 k.enc)"
+          echo "DATA_ENC:$(base64 -w0 payload.enc)"
+          rm -f payload k.txt
