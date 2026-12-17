@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T17:01:32Z",
+  "generated": "2026-12-17T17:15:57Z",
   "window_hours": 24,
   "news": [
     {
@@ -566,56 +566,6 @@
         "CVE"
       ],
       "fetched": "2026-12-17T16:46:00Z"
-    },
-    {
-      "id": "news:cac03681124e0dfc",
-      "type": "news",
-      "source": "BleepingComputer",
-      "title": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives",
-      "url": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/",
-      "published": "2026-12-16T16:46:07Z",
-      "summary": "A Rust-based UEFI wiper named 'RandReaper' was deployed in a destructive attack against an Israeli company, designed to erase data on fixed and removable drives while disguising the activity as a legitimate Windows CHKDSK operation. [...]",
-      "exploited": [],
-      "tags": [
-        "Security"
-      ],
-      "fetched": "2026-12-16T17:01:45Z"
-    },
-    {
-      "id": "news:2d18873c0a8c1d40",
-      "type": "news",
-      "source": "The Hacker News",
-      "title": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
-      "url": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
-      "published": "2026-12-16T15:16:11Z",
-      "summary": "Cybersecurity researchers have disclosed details of a new Rust backdoor called Pendlock that executes only on machines the operator has approved. The backdoor, according to Bitdefender, has been detected in two intrusions at a U.K. and an Italian organization. The malware was first detected in October 2026. \"The stager fingerprints the host and waits as the server holds it in 'pending,' and",
-      "exploited": [],
-      "tags": [],
-      "fetched": "2026-12-16T17:01:45Z"
-    },
-    {
-      "id": "news:06e7a94b163287a7",
-      "type": "news",
-      "source": "Wiz",
-      "title": "Collaborating with Google DeepMind on Gemini Titanium, a frontier cybersecurity model",
-      "url": "https://www.wiz.io/blog/gemini-titanium-offensive-security-wiz",
-      "published": "2026-12-16T16:00:03Z",
-      "summary": "How Wiz worked with Google DeepMind to train Gemini Titanium, a frontier cybersecurity model for AI pentesting and cyber defense",
-      "exploited": [],
-      "tags": [],
-      "fetched": "2026-12-16T17:01:45Z"
-    },
-    {
-      "id": "news:0fc0983683f1171d",
-      "type": "news",
-      "source": "Cisco PSIRT",
-      "title": "Vulnerability in Oracle OpenJDK (Java4Shell) Affecting Cisco Products: November 2026",
-      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nov2026-java-rce-eCa6ss9z?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerability%20in%20Oracle%20OpenJDK%20(Java4Shell)%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1",
-      "published": "2026-12-16T16:44:54Z",
-      "summary": "On November 17, 2026, Oracle announced the availability of fixes for a vulnerability in OpenJDK that could lead to remote code execution identified by CVE-2026-114938. The vulnerability affects OpenJDK Java 17.0.6 and later on x86-64 platforms when processing Base64 encoded content.&nbsp; For more information, see the Oracle Critical Security Patch Update Advisory - November 2026 and the OpenJDK Vulnerability Advisory: 2026/11/17 . For additional information, see the Talos blog post: Talos Threat Advisory CVE-2026-114938: Critical vulnerability in OpenJDK JAVA Important : If a product is not listed within this advisory, Cisco's review indicates that the product is not affected by this vulnerability.&nbsp; This advisory is available at the following link: https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nov2026-java-rce-eCa6ss9z &lt;br/&gt;Security Impact Rating: High &lt;br/&gt;CVE: CVE-2026-114938",
-      "exploited": [],
-      "tags": [],
-      "fetched": "2026-12-16T17:01:45Z"
     },
     {
       "id": "news:a55e01e3a2a41ea8",
@@ -2269,101 +2219,48 @@
       "fetched": "2026-12-17T16:46:00Z"
     },
     {
-      "id": "cve:CVE-2026-149052",
+      "id": "cve:CVE-2026-130807",
       "type": "cve",
       "source": "NVD",
-      "cve_id": "CVE-2026-149052",
-      "status": "Received",
-      "published": "2026-12-11T17:20:42.317",
-      "last_modified": "2026-12-16T16:19:49.590",
+      "cve_id": "CVE-2026-130807",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-10T13:17:44.637",
+      "last_modified": "2026-12-17T17:12:20.267",
       "cvss": 9.8,
       "severity": "CRITICAL",
       "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
       "cwe": [
-        "CWE-1336"
+        "CWE-416"
       ],
       "cpes": [],
-      "description": "The Google provider's BigQueryToMySqlOperator rendered its dataset_id and table_id template fields twice. When a Dag passes a value a user controls (a Dag param, the Dag run conf, or an upstream task's output) into one of these fields, a user who can trigger that Dag can run code on the worker and read the credentials of any connection. Users are advised to upgrade apache-airflow-providers-google to 23.1.0 or later.",
+      "description": "Use after free in mod_ssl in Apache Software Foundation Apache HTTP Server 2.4.17 through 2.4.71 on all platforms allows an unauthenticated client to crash a child process or possibly execute arbitrary code via a TLS protocol error sent on an HTTP/2 connection while requests are in progress.",
       "exploited": [],
       "references": [
-        "https://github.com/apache/airflow/pull/77972",
-        "https://lists.apache.org/thread/834brbb1fly99ynhfj6npp1px3ll9xkv",
-        "http://www.openwall.com/lists/oss-security/2026/12/09/32"
+        "https://httpd.apache.org/security/vulnerabilities_24.html"
       ],
-      "fetched": "2026-12-16T17:01:45Z"
+      "fetched": "2026-12-17T17:15:57Z"
     },
     {
-      "id": "cve:CVE-2026-8246",
+      "id": "cve:CVE-2026-137827",
       "type": "cve",
       "source": "NVD",
-      "cve_id": "CVE-2026-8246",
-      "status": "Received",
-      "published": "2026-12-12T03:17:05.670",
-      "last_modified": "2026-12-16T16:19:59.787",
+      "cve_id": "CVE-2026-137827",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-10T13:17:46.313",
+      "last_modified": "2026-12-17T17:12:20.267",
       "cvss": 9.8,
       "severity": "CRITICAL",
       "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
       "cwe": [
-        "CWE-190"
+        "CWE-820"
       ],
       "cpes": [],
-      "description": "XML::LibXML versions before 2.0210_11 for Perl abort on an integer overflow when joining more than 2 GiB of SAX character data.\n\nWith the join-character-data SAX feature enabled, XML::LibXML::SAX buffers each run of character data and joins it in CBufferCharacters. CBufferLength sums the buffered chunk lengths in bytes as a signed int, so a run longer than 2 GiB wraps the total. The output buffer is sized from the wrapped value, and the copy loop detects the mismatch and calls abort().\n\nThe abort cannot be caught with eval, so one untrusted document ends the parsing process.",
+      "description": "Missing synchronization in mod_http2 in Apache HTTP Server 2.4.17 through 2.4.71 allows a remote attacker to corrupt heap memory and crash a child process, possibly leading to remote code execution, via concurrent HTTP/2 requests to a resource that requires a reverse DNS lookup of the client address. Only servers with HTTP/2 enabled in a configuration which performs reverse DNS lookups of the client address (such as \"Require host\" or \"HostnameLookups On\") are affected. All releases of mod_http2 from GitHub are affected by this issue.\nUsers are recommended to upgrade to version 2.4.72, which fixes this issue.",
       "exploited": [],
       "references": [
-        "https://github.com/cpan-authors/XML-LibXML/commit/f8afb1a51da2762a31fe2199198bfebf77db4e73.patch",
-        "https://github.com/cpan-authors/XML-LibXML/issues/135",
-        "https://github.com/cpan-authors/XML-LibXML/pull/142",
-        "https://metacpan.org/release/TODDR/XML-LibXML-2.0211/changes",
-        "http://www.openwall.com/lists/oss-security/2026/12/12/2"
+        "https://httpd.apache.org/security/vulnerabilities_24.html"
       ],
-      "fetched": "2026-12-16T17:01:45Z"
-    },
-    {
-      "id": "cve:CVE-2026-151084",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-151084",
-      "status": "Received",
-      "published": "2026-12-13T23:18:12.040",
-      "last_modified": "2026-12-16T16:19:52.783",
-      "cvss": 9.8,
-      "severity": "CRITICAL",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-95"
-      ],
-      "cpes": [],
-      "description": "Image::ExifTool versions from 13.20 before 13.68 for Perl evaluate Perl code from a JSON object in image metadata when copying tags.\n\nImage::ExifTool reads and writes meta information.\n\nGetValue treats a hash value of any tag with a ValueConv as the tags a Composite tag requires, and calls itself on each entry. An entry that is itself a hash is taken as tag information, and its ValueConv string is passed to eval. With the Struct option set, the JSON reader stores a JSON object as such a hash, and the AdjustmentsSettingsStatisticsLightMap tag has a ValueConv. A JPEG can carry the JSON in EXIF tag 0x9999 (XiaomiSettings).\n\nSetNewValuesFromFile, which serves exiftool -tagsFromFile and tag redirections, enables Struct by default.\n\nAn attacker who supplies an image or JSON file can run arbitrary Perl code as the user who copies its tags or reads it with the Struct option.",
-      "exploited": [],
-      "references": [
-        "https://metacpan.org/release/EXIFTOOL/Image-ExifTool-13.68/changes",
-        "https://metacpan.org/release/EXIFTOOL/Image-ExifTool-13.68/diff/EXIFTOOL/Image-ExifTool-13.66#lib/Image/ExifTool.pm",
-        "http://www.openwall.com/lists/oss-security/2026/12/13/3"
-      ],
-      "fetched": "2026-12-16T17:01:45Z"
-    },
-    {
-      "id": "cve:CVE-2026-149261",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-149261",
-      "status": "Received",
-      "published": "2026-12-14T00:17:47.837",
-      "last_modified": "2026-12-16T16:19:50.550",
-      "cvss": 9.8,
-      "severity": "CRITICAL",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-1394"
-      ],
-      "cpes": [],
-      "description": "ClearPress::authenticator::session versions before 2026.12.13 for Perl use a hard-coded default session key, allowing forged session cookies.\n\nClearPress is a web application framework.\n\nSession tokens are encrypted with a key the application may supply. When it does not, key() returns the constant \"topsecretkey\" from the published source. ClearPress::authdecor creates the session authenticator without a key and takes the username from whatever its session cookie decrypts to.\n\nA remote attacker can forge a session cookie for any username and be authenticated as that user, in applications that use ClearPress::authdecor or create the session authenticator without a key.",
-      "exploited": [],
-      "references": [
-        "https://github.com/rmp/libclearpress-perl/commit/b59171d5b61b40b22ae5c130fc6ab057f328eefa.patch",
-        "https://metacpan.org/release/RPETTETT/ClearPress-v2026.12.13/changes"
-      ],
-      "fetched": "2026-12-16T17:01:45Z"
+      "fetched": "2026-12-17T17:15:57Z"
     },
     {
       "id": "cve:CVE-2026-136561",
@@ -4106,28 +4003,6 @@
       "fetched": "2026-12-17T16:46:00Z"
     },
     {
-      "id": "cve:CVE-2026-122002",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-122002",
-      "status": "Received",
-      "published": "2026-12-16T16:18:51.190",
-      "last_modified": "2026-12-16T16:18:51.190",
-      "cvss": 9.3,
-      "severity": "CRITICAL",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-862"
-      ],
-      "cpes": [],
-      "description": "Missing authorization in the global control plane of Kong Mesh allows a client that can open a KDS connection to install an API token signing key and issue administrator tokens for that control plane.",
-      "exploited": [],
-      "references": [
-        "https://developer.konghq.com/mesh/changelog/"
-      ],
-      "fetched": "2026-12-16T17:01:45Z"
-    },
-    {
       "id": "cve:CVE-2026-86568",
       "type": "cve",
       "source": "NVD",
@@ -5148,100 +5023,6 @@
       "fetched": "2026-12-17T16:46:00Z"
     },
     {
-      "id": "cve:CVE-2026-123098",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-123098",
-      "status": "Received",
-      "published": "2026-12-09T20:23:12.373",
-      "last_modified": "2026-12-16T16:18:52.193",
-      "cvss": 9.1,
-      "severity": "CRITICAL",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H",
-      "cwe": [
-        "CWE-73"
-      ],
-      "cpes": [],
-      "description": "Time::Zone versions from 2.34_02 before 2.36 for Perl pass any zone name containing a slash to the C library as TZ, so a zone naming a FIFO or device blocks the process in tz_offset.\n\nTime::Zone provides miscellaneous time zone manipulation routines.\n\ntz_offset and tz2zone take such a name as an IANA time zone name, set the TZ environment variable to it and call tzset. The C library opens a TZ value that starts with \"/\" as a zone file, so a FIFO or blocking device hangs the process inside tzset. The zone argument of Date::Parse str2time and strptime reaches tz_offset too.",
-      "exploited": [],
-      "references": [
-        "https://github.com/cpan-authors/TimeDate/commit/82a93a7f36e63afb34417b9a2ca24bd18f734795.patch",
-        "https://github.com/cpan-authors/TimeDate/commit/9da4290167f334d391ac6b01ed7d0a58505e793f.patch",
-        "https://github.com/cpan-authors/TimeDate/security/advisories/GHSA-978p-9q5g-2633",
-        "https://metacpan.org/release/ATOOMIC/TimeDate-2.35/source/lib/Time/Zone.pm",
-        "https://metacpan.org/release/ATOOMIC/TimeDate-2.36/changes",
-        "http://www.openwall.com/lists/oss-security/2026/12/09/13"
-      ],
-      "fetched": "2026-12-16T17:01:45Z"
-    },
-    {
-      "id": "cve:CVE-2026-145689",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-145689",
-      "status": "Received",
-      "published": "2026-12-09T20:24:02.760",
-      "last_modified": "2026-12-16T16:19:03.173",
-      "cvss": 9.1,
-      "severity": "CRITICAL",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
-      "cwe": [
-        "CWE-324"
-      ],
-      "cpes": [],
-      "description": "Mojo::OAuth2::Metadata versions before 0.002 for Perl stop refreshing the JSON Web Key Set after one failed fetch, so signing keys the provider removed stay trusted.\n\nMojo::OAuth2::Metadata holds the metadata of an OAuth2 service, including the keys that validate its tokens.\n\nThe refresh timer re-arms itself in a catch handler declared with an empty signature. Mojo::Promise passes the rejection reason to that handler, so it dies before re-arming, and a single connection error, timeout or TLS failure ends refresh for the life of the process. validate_token keeps using the last key set fetched.\n\nAn attacker holding a signing key the provider removed, for example after a compromise, can keep forging tokens that validate.",
-      "exploited": [],
-      "references": [
-        "https://metacpan.org/release/LEONT/Mojo-OAuth2-0.002/changes"
-      ],
-      "fetched": "2026-12-16T17:01:45Z"
-    },
-    {
-      "id": "cve:CVE-2026-147788",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-147788",
-      "status": "Received",
-      "published": "2026-12-09T20:24:20.670",
-      "last_modified": "2026-12-16T16:19:49.117",
-      "cvss": 9.1,
-      "severity": "CRITICAL",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
-      "cwe": [
-        "CWE-117"
-      ],
-      "cpes": [],
-      "description": "HTTP::Message::Signature versions before 0.2.1 for Perl include unescaped key ids from the Signature-Input header in error messages.\n\nHTTP::Message::Signature verifies HTTP Message Signatures (RFC 9421).\n\nWhen a signature's keyid is not found in the public keys, or does not match the signature algorithm, the error message includes the keyid as sent by the client. The error for a query-param component with multiple values includes the parameter name in the same way.\n\nA remote client can insert misleading text into logs that record these errors.",
-      "exploited": [],
-      "references": [
-        "https://github.com/robrwo/perl-HTTP-Message-Signature/commit/c89b5251ae2675afbb895549e3176529ff8e3e02.patch",
-        "https://metacpan.org/release/RRWO/HTTP-Message-Signature-v0.2.1/changes"
-      ],
-      "fetched": "2026-12-16T17:01:45Z"
-    },
-    {
-      "id": "cve:CVE-2026-149243",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-149243",
-      "status": "Received",
-      "published": "2026-12-10T11:17:58.563",
-      "last_modified": "2026-12-16T16:19:50.040",
-      "cvss": 9.1,
-      "severity": "CRITICAL",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H",
-      "cwe": [
-        "CWE-789"
-      ],
-      "cpes": [],
-      "description": "When extracting an entry marked as a symbolic link, zip4j allocates a buffer sized from the entry's declared uncompressed size without any upper limit. A 117-byte archive declaring a link target of about 2 GiB causes an out-of-memory error during extraction, regardless of the configured Java heap size. This issue affects versions 2.4.0 through 2.11.6.",
-      "exploited": [],
-      "references": [
-        "https://github.com/srikanth-lingala/zip4j/commit/607794bf9e19486fef68ba6964777bb4c2dd0056"
-      ],
-      "fetched": "2026-12-16T17:01:45Z"
-    },
-    {
       "id": "cve:CVE-2026-139933",
       "type": "cve",
       "source": "NVD",
@@ -5759,29 +5540,6 @@
         "https://wakefield.co/research"
       ],
       "fetched": "2026-12-17T15:31:30Z"
-    },
-    {
-      "id": "cve:CVE-2026-122034",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-122034",
-      "status": "Received",
-      "published": "2026-12-16T16:18:51.540",
-      "last_modified": "2026-12-16T16:18:51.540",
-      "cvss": 9.0,
-      "severity": "CRITICAL",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-288",
-        "CWE-918"
-      ],
-      "cpes": [],
-      "description": "Server-side request forgery in the dataplane Envoy admin inspection of Kong Mesh allows a party that controls a connected dataplane to obtain the control plane's bootstrap administrator token.",
-      "exploited": [],
-      "references": [
-        "https://developer.konghq.com/mesh/changelog/"
-      ],
-      "fetched": "2026-12-16T17:01:45Z"
     },
     {
       "id": "cve:CVE-2026-153263",
@@ -7663,126 +7421,27 @@
       "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
-      "id": "cve:CVE-2026-136576",
+      "id": "cve:CVE-2026-55109",
       "type": "cve",
       "source": "NVD",
-      "cve_id": "CVE-2026-136576",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:22:39.783",
-      "last_modified": "2026-12-16T16:57:28.857",
-      "cvss": 8.8,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-36"
-      ],
-      "cpes": [
-        "microsoft:visual_studio_2022",
-        "microsoft:visual_studio_2026"
-      ],
-      "description": "Absolute path traversal in Visual Studio allows an unauthorized attacker to execute code over a network.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-136576"
-      ],
-      "fetched": "2026-12-16T17:01:45Z"
-    },
-    {
-      "id": "cve:CVE-2026-139925",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-139925",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:23:10.113",
-      "last_modified": "2026-12-16T16:54:44.940",
-      "cvss": 8.8,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-121",
-        "CWE-190"
-      ],
-      "cpes": [
-        "microsoft:visual_studio_2017",
-        "microsoft:visual_studio_2019",
-        "microsoft:visual_studio_2022",
-        "microsoft:visual_studio_2026"
-      ],
-      "description": "Stack-based buffer overflow in Visual Studio allows an unauthorized attacker to execute code over a network.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139925"
-      ],
-      "fetched": "2026-12-16T17:01:45Z"
-    },
-    {
-      "id": "cve:CVE-2026-120352",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-120352",
-      "status": "Received",
-      "published": "2026-12-10T12:18:26.753",
-      "last_modified": "2026-12-16T16:18:50.503",
+      "cve_id": "CVE-2026-55109",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-04T21:17:58.900",
+      "last_modified": "2026-12-17T17:12:20.267",
       "cvss": 8.8,
       "severity": "HIGH",
       "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
       "cwe": [
-        "CWE-287"
+        "CWE-862"
       ],
       "cpes": [],
-      "description": "In the Apache Airflow FAB provider (apache-airflow-providers-fab), the FAB auth manager's API token endpoint (POST /auth/token) fell back to checking the local password database for every configured authentication type, and its password check could be passed with a password made only of NUL characters. An unauthenticated network client who knows a user name or e-mail address could use this to obtain a valid API token for any account that has no local password, including Admin accounts. This affects deployments that use the FAB auth manager with OAuth, LDAP or REMOTE_USER login, where accounts are registered at first login without a local password (this bypasses single sign-on and any second factor in front of it), and deployments using the default database authentication whose users were loaded with \"airflow users import\". Accounts created with a real local password, and deployments using the default Simple auth manager, are not affected. Users are recommended to upgrade to apache-airflow-providers-fab 3.12.0 or later, which uses only the configured authentication type when creating tokens and rejects empty and NUL-only passwords.",
+      "description": "Missing Authorization vulnerability in Apache Ozone Recon.\n\nRecon exposes a state-changing administrative endpoint, PUT /api/v1/datanodes/remove, to any authenticated but non-administrative user.\n\n\nThis issue affects Apache Ozone: 2.0.0, from 2.1.0 through 2.1.1.\n\n\n\nUsers are recommended to upgrade to version 2.1.2, 2.2.0 or later, which fix the issue.",
       "exploited": [],
       "references": [
-        "https://github.com/apache/airflow/pull/76231",
-        "https://github.com/apache/airflow/pull/77660",
-        "https://lists.apache.org/thread/bd7wkvnjzz6pnz3v4tcqy2gj86jqjx52",
-        "http://www.openwall.com/lists/oss-security/2026/12/09/24"
+        "https://lists.apache.org/thread.html/1l0vnp86zq8p84w6oby5rgb61jynjpbc",
+        "http://www.openwall.com/lists/oss-security/2026/12/04/2"
       ],
-      "fetched": "2026-12-16T17:01:45Z"
-    },
-    {
-      "id": "cve:CVE-2026-122036",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-122036",
-      "status": "Received",
-      "published": "2026-12-16T16:18:51.957",
-      "last_modified": "2026-12-16T16:18:51.957",
-      "cvss": 8.8,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:A/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-79"
-      ],
-      "cpes": [],
-      "description": "Stored cross-site scripting in the control-plane GUI resource viewer of Kong Mesh allows a policy author to run script with an administrator's API access when an administrator opens a crafted link.",
-      "exploited": [],
-      "references": [
-        "https://developer.konghq.com/mesh/changelog/"
-      ],
-      "fetched": "2026-12-16T17:01:45Z"
-    },
-    {
-      "id": "cve:CVE-2026-125649",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-125649",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-16T16:18:58.337",
-      "last_modified": "2026-12-16T16:18:59.587",
-      "cvss": 8.8,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-79"
-      ],
-      "cpes": [],
-      "description": "Improper neutralization of input during web page generation ('cross-site scripting') vulnerability in Progress MOVEit Transfer.\n\nThis issue affects MOVEit Transfer: before 2025.1.8 and from 2026.0.0 before 2026.0.6.",
-      "exploited": [],
-      "references": [
-        "https://community.progress.com/s/article/MOVEit-Transfer-Critical-Security-Bulletin---November-2026"
-      ],
-      "fetched": "2026-12-16T17:01:45Z"
+      "fetched": "2026-12-17T17:15:57Z"
     },
     {
       "id": "cve:CVE-2026-122597",
@@ -11499,50 +11158,30 @@
       "fetched": "2026-12-17T16:46:00Z"
     },
     {
-      "id": "cve:CVE-2026-154255",
+      "id": "cve:CVE-2026-130019",
       "type": "cve",
       "source": "NVD",
-      "cve_id": "CVE-2026-154255",
-      "status": "Received",
-      "published": "2026-12-16T16:19:58.453",
-      "last_modified": "2026-12-16T16:19:58.453",
+      "cve_id": "CVE-2026-130019",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-04T21:17:51.130",
+      "last_modified": "2026-12-17T17:12:20.267",
       "cvss": 8.7,
       "severity": "HIGH",
       "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
       "cwe": [
-        "CWE-95"
+        "CWE-345",
+        "CWE-863"
       ],
       "cpes": [],
-      "description": "XWiki Platform is a generic wiki platform.\n\n\n\nIt's possible for an attacker to perform a remote code execution by editing the title of Help.SupportPanel.Content. The vulnerability is actually located in the XWiki Velocity macro #panelheader: Help.SupportPanel.Content is one known entry point, but it's possible that the vulnerability could be exploited in other pages coming from extensions or custom code. The vulnerability exists since the introduction of the Velocity macro in XWiki 1.3M2.\n\n\n\nThe vulnerability has been patched in XWiki 18.5.0RC1, 18.4.1, 17.10.10 and 16.10.18.\n\n\n\nA vulnerable instance can be patched manually by editing the Velocity template macros.vm with the change provided in  the referenced commit https://github.com/xwiki/xwiki-platform/commit/0f12a2d4ee7ec047047919b9d30268839d0bee30 . Another possible workaround is to protect only Help.SupportPanel.Content by editing Help.SupportPanel.WebHome to escape the call to $xwiki.getDocument('Help.SupportPanel.Content').translatedDocument.title, but note that it will only protect this entry point: the vulnerability will still exist.",
+      "description": "When a table is loaded or committed, Polaris read the table metadata file from the table's own storage and used the location and the write.data.path / write.metadata.path values it contained, without comparing them to the locations recorded for the table in Polaris. A commit then persisted these values as the table's stored locations, and storage credentials vended for the table were scoped to them. A principal with write access to the storage of one table could therefore modify that table's metadata file so that it named the location of another table, and then obtain vended storage credentials covering the other table's data. These credentials allow reading, writing and deleting that data, and are issued even when per-table credential scoping (for example STS) is in use and with default settings.\n\n\n\nExploitation requires an authenticated principal that can write to a table's storage (for example with the credentials vended for its own table) and commit to that table. The data that can be reached is bounded by the storage role the catalog is configured with.\n\n\n\nThis issue affects Apache Polaris: from 0.9.0 before 1.9.0.\n\n\n\nUsers are recommended to upgrade to version 1.9.0, which fixes the issue. In 1.9.0, loading a table whose metadata location or write paths differ from those recorded in Polaris is refused. Tables last committed by Polaris before 1.3.0 do not have these values recorded and are not protected until their next commit, which then validates and records all their locations.",
       "exploited": [],
       "references": [
-        "https://github.com/xwiki/xwiki-platform/commit/0f12a2d4ee7ec047047919b9d30268839d0bee30",
-        "https://github.com/xwiki/xwiki-platform/security/advisories/GHSA-m3hg-mfhx-c88j",
-        "https://jira.xwiki.org/browse/XWIKI-24377"
+        "https://github.com/apache/polaris/pull/5911",
+        "https://github.com/apache/polaris/releases/tag/apache-polaris-1.9.0",
+        "https://lists.apache.org/thread.html/3z1wlrfd6lrrrk73w36xp3x2d7hq7z5q",
+        "http://www.openwall.com/lists/oss-security/2026/12/04/11"
       ],
-      "fetched": "2026-12-16T17:01:45Z"
-    },
-    {
-      "id": "cve:CVE-2026-86569",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-86569",
-      "status": "Received",
-      "published": "2026-12-16T16:19:59.630",
-      "last_modified": "2026-12-16T16:19:59.630",
-      "cvss": 8.7,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-121"
-      ],
-      "cpes": [],
-      "description": "A vulnerability in Microchip eCos, Microchip VSC6810 CEServices, Microchip VSC6812 WebStaX, Microchip VSC6813 SMBStaX, Microchip VSC6815 IStaX, Microchip VSC6816 SMBStaX, Microchip SC6817 IStaX, Microchip VSC6818 CEServices, and Microchip VSC6819 WebStaX allows Query System for Information.\n\nThis issue affects eCos: through 3.66; VSC6810 CEServices: before 2026.09; VSC6812 WebStaX: before 2026.09; VSC6813 SMBStaX: before 2026.09; VSC6815 IStaX: before 2026.09; VSC6816 SMBStaX: before 2026.09; SC6817 IStaX: before 2026.09; VSC6818 CEServices: before 2026.09; VSC6819 WebStaX: before 2026.09.",
-      "exploited": [],
-      "references": [
-        "https://www.microchip.com/en-us/solutions/technologies/embedded-security/how-to-report-potential-product-security-vulnerabilities/ecos-sdk-unauthenticated-stack-based-buffer-overflow-in-url-parameter"
-      ],
-      "fetched": "2026-12-16T17:01:45Z"
+      "fetched": "2026-12-17T17:15:57Z"
     },
     {
       "id": "cve:CVE-2026-104655",
@@ -13384,50 +13023,6 @@
         "https://www.oracle.com/security-alerts/cspunov2026.html"
       ],
       "fetched": "2026-12-17T16:46:00Z"
-    },
-    {
-      "id": "cve:CVE-2026-112711",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-112711",
-      "status": "Received",
-      "published": "2026-12-16T16:18:49.183",
-      "last_modified": "2026-12-16T16:18:49.183",
-      "cvss": 8.5,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-822"
-      ],
-      "cpes": [],
-      "description": "A local privilege escalation vulnerability in a driver configuration involving lvalarmk.sys may allow a local authenticated user without administrator privileges to escalate privileges and execute arbitrary code.  This vulnerability affects NI-DAQmx 2026 Q4 (26.8.0) and prior versions.",
-      "exploited": [],
-      "references": [
-        "https://www.ni.com/en/support/security/available-critical-and-security-updates-for-ni-software/2026/local-privilege-escalation-in-ni-daqmx-driver.html"
-      ],
-      "fetched": "2026-12-16T17:01:45Z"
-    },
-    {
-      "id": "cve:CVE-2026-122035",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-122035",
-      "status": "Received",
-      "published": "2026-12-16T16:18:51.750",
-      "last_modified": "2026-12-16T16:18:51.750",
-      "cvss": 8.5,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:N/VI:H/VA:N/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-863"
-      ],
-      "cpes": [],
-      "description": "Incorrect authorization in Kong Mesh on Kubernetes allows a user who can create a policy in one namespace to apply it to workloads in another namespace in the same zone without access to that namespace.",
-      "exploited": [],
-      "references": [
-        "https://developer.konghq.com/mesh/changelog/"
-      ],
-      "fetched": "2026-12-16T17:01:45Z"
     },
     {
       "id": "cve:CVE-2026-139946",
@@ -15576,33 +15171,6 @@
       "fetched": "2026-12-17T16:46:00Z"
     },
     {
-      "id": "cve:CVE-2026-104654",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-104654",
-      "status": "Received",
-      "published": "2026-12-16T16:18:48.940",
-      "last_modified": "2026-12-16T16:18:48.940",
-      "cvss": 8.2,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-200",
-        "CWE-522"
-      ],
-      "cpes": [],
-      "description": "In Eclipse Grizzly AHC (Async HTTP Client, org.glassfish.grizzly:grizzly-http-client) versions before 5.0.1, when redirect following is enabled and a server redirects a request to a different origin (scheme, host, or port), the Grizzly provider sends the original request's Authorization and Proxy-Authorization headers, its cookies, and its authentication realm to the redirect target. A server that redirects to an attacker-controlled host, for example through an open redirect, can thus expose the client's credentials, such as bearer tokens, Basic credentials, or session cookies, to an untrusted third party.",
-      "exploited": [],
-      "references": [
-        "https://github.com/eclipse-ee4j/glassfish-grizzly-ahc/commit/fd0ae912b7cd16402fa294626fc390cdc8c897eb",
-        "https://github.com/eclipse-ee4j/glassfish-grizzly-ahc/pull/185",
-        "https://github.com/eclipse-ee4j/glassfish-grizzly-ahc/releases/tag/5.0.1",
-        "https://gitlab.eclipse.org/security/cve-assignment/-/work_items/361",
-        "https://gitlab.eclipse.org/security/vulnerability-reports/-/work_items/1103"
-      ],
-      "fetched": "2026-12-16T17:01:45Z"
-    },
-    {
       "id": "cve:CVE-2026-112436",
       "type": "cve",
       "source": "NVD",
@@ -16971,145 +16539,6 @@
         "https://www.oracle.com/security-alerts/cspunov2026.html"
       ],
       "fetched": "2026-12-17T16:46:00Z"
-    },
-    {
-      "id": "cve:CVE-2026-130273",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-130273",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:21:52.370",
-      "last_modified": "2026-12-16T17:00:48.233",
-      "cvss": 8.1,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-122"
-      ],
-      "cpes": [
-        "microsoft:365_apps",
-        "microsoft:office_2021",
-        "microsoft:office_2024"
-      ],
-      "description": "Heap-based buffer overflow in Microsoft Office Outlook allows an unauthorized attacker to execute code over a network.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130273"
-      ],
-      "fetched": "2026-12-16T17:01:45Z"
-    },
-    {
-      "id": "cve:CVE-2026-140280",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-140280",
-      "status": "Received",
-      "published": "2026-12-10T12:18:30.240",
-      "last_modified": "2026-12-16T16:19:01.247",
-      "cvss": 8.1,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
-      "cwe": [
-        "CWE-613"
-      ],
-      "cpes": [],
-      "description": "In the Apache Airflow FAB auth manager (apache-airflow-providers-fab), changing or resetting a user's password did not end the access that user already held: the API/UI JWTs already issued to them stayed valid, and once the session table grew past its size cap, their existing UI sessions were not invalidated either. An attacker who had already obtained a user's token or session cookie could keep using it, and renew the token through the token endpoint, with that user's permissions after the password was changed or reset. Users are advised to upgrade apache-airflow-providers-fab to 3.12.0 or later.",
-      "exploited": [],
-      "references": [
-        "https://github.com/apache/airflow/pull/77138",
-        "https://lists.apache.org/thread/slh9dt65oz3fy6hf4gy1kfk36cxt3k3h",
-        "http://www.openwall.com/lists/oss-security/2026/12/09/23"
-      ],
-      "fetched": "2026-12-16T17:01:45Z"
-    },
-    {
-      "id": "cve:CVE-2026-149263",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-149263",
-      "status": "Received",
-      "published": "2026-12-14T00:17:47.940",
-      "last_modified": "2026-12-16T16:19:50.747",
-      "cvss": 8.1,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
-      "cwe": [
-        "CWE-649"
-      ],
-      "cpes": [],
-      "description": "ClearPress::authenticator::session versions before 2026.12.13 for Perl do not authenticate session tokens, allowing a user to change the username in their own token.\n\nClearPress is a web application framework.\n\nA session token is the CBC-mode encryption of a YAML dump of the user's details, and decode_token decrypts and parses it with no integrity check. The login script shipped with ClearPress puts the username and password in the token, so a user knows the plaintext of their own token. Appending ciphertext blocks that decrypt to a second username line makes the parser return that username instead. Only the last appended block decrypts to chosen text, which limits the new username to a few characters, such as root.\n\nAn authenticated user can become another user without knowing the session key, even when the application sets its own.",
-      "exploited": [],
-      "references": [
-        "https://github.com/rmp/libclearpress-perl/commit/b59171d5b61b40b22ae5c130fc6ab057f328eefa.patch",
-        "https://metacpan.org/release/RPETTETT/ClearPress-v2026.12.13/changes"
-      ],
-      "fetched": "2026-12-16T17:01:45Z"
-    },
-    {
-      "id": "cve:CVE-2026-125639",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-125639",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-16T16:18:54.730",
-      "last_modified": "2026-12-16T16:18:55.667",
-      "cvss": 8.1,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-276"
-      ],
-      "cpes": [],
-      "description": "Improper validation of unsafe equivalence in input vulnerability in Progress MOVEit Transfer.\n\nThis issue affects MOVEit Transfer: before 2025.1.8 and from 2026.0.0 before 2026.0.6.",
-      "exploited": [],
-      "references": [
-        "https://community.progress.com/s/article/MOVEit-Transfer-Critical-Security-Bulletin---November-2026"
-      ],
-      "fetched": "2026-12-16T17:01:45Z"
-    },
-    {
-      "id": "cve:CVE-2026-125645",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-125645",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-16T16:18:57.220",
-      "last_modified": "2026-12-16T16:18:57.430",
-      "cvss": 8.1,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-350"
-      ],
-      "cpes": [],
-      "description": "Reliance on reverse DNS resolution for a Security-Critical action vulnerability in Progress MOVEit Transfer.\n\nThis issue affects MOVEit Transfer: before 2025.1.8 and from 2026.0.0 before 2026.0.6.",
-      "exploited": [],
-      "references": [
-        "https://community.progress.com/s/article/MOVEit-Transfer-Critical-Security-Bulletin---November-2026"
-      ],
-      "fetched": "2026-12-16T17:01:45Z"
-    },
-    {
-      "id": "cve:CVE-2026-125648",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-125648",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-16T16:18:57.953",
-      "last_modified": "2026-12-16T16:18:58.147",
-      "cvss": 8.1,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-1289"
-      ],
-      "cpes": [],
-      "description": "Improper validation of unsafe equivalence in input vulnerability in Progress MOVEit Transfer.\n\nThis issue affects MOVEit Transfer: before 2025.1.8 and from 2026.0.0 before 2026.0.6.",
-      "exploited": [],
-      "references": [
-        "https://community.progress.com/s/article/MOVEit-Transfer-Critical-Security-Bulletin---November-2026"
-      ],
-      "fetched": "2026-12-16T17:01:45Z"
     },
     {
       "id": "cve:CVE-2026-141572",
@@ -18722,56 +18151,6 @@
       "fetched": "2026-12-17T16:46:00Z"
     },
     {
-      "id": "cve:CVE-2026-139929",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-139929",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:23:10.613",
-      "last_modified": "2026-12-16T16:25:32.097",
-      "cvss": 7.8,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-78"
-      ],
-      "cpes": [
-        "microsoft:visual_studio_code"
-      ],
-      "description": "Improper neutralization of special elements used in an os command ('os command injection') in Visual Studio Code allows an unauthorized attacker to execute code locally.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139929"
-      ],
-      "fetched": "2026-12-16T17:01:45Z"
-    },
-    {
-      "id": "cve:CVE-2026-149241",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-149241",
-      "status": "Received",
-      "published": "2026-12-10T11:17:58.227",
-      "last_modified": "2026-12-16T16:19:49.743",
-      "cvss": 7.8,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-22",
-        "CWE-59"
-      ],
-      "cpes": [],
-      "description": "A ZIP archive containing a symbolic-link entry followed by a regular-file entry with the same name causes zip4j to write a file outside the directory it is extracting into. The path-traversal check is bypassed because it does not resolve a symlink whose target does not yet exist. The attacker controls the file's location, content, permissions and modification time, which can lead to code execution when an application extracts an untrusted archive. This issue affects versions 2.4.0 through 2.11.6.",
-      "exploited": [],
-      "references": [
-        "https://github.com/srikanth-lingala/zip4j/commit/64ae609976af94e85a625e41ddc4333c98367be4",
-        "https://github.com/srikanth-lingala/zip4j/commit/7a264b66e96bd43116cb6cedd86e628bf1d56c91",
-        "https://github.com/srikanth-lingala/zip4j/commit/85ef7683571eaf53e46057be4751bb3089df1649",
-        "https://github.com/srikanth-lingala/zip4j/commit/e88083314ae90f4863676984dd9ca856f91cfa3a"
-      ],
-      "fetched": "2026-12-16T17:01:45Z"
-    },
-    {
       "id": "cve:CVE-2026-122560",
       "type": "cve",
       "source": "NVD",
@@ -19552,6 +18931,31 @@
         "https://www.oracle.com/security-alerts/cspunov2026.html"
       ],
       "fetched": "2026-12-17T16:46:00Z"
+    },
+    {
+      "id": "cve:CVE-2026-129974",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-129974",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-04T21:17:49.763",
+      "last_modified": "2026-12-17T17:12:20.267",
+      "cvss": 7.7,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-863"
+      ],
+      "cpes": [],
+      "description": "When a table was renamed into a different namespace, Polaris did not validate the table's stored locations against the destination namespace, as it does when a table is created: neither the catalog's allowed locations, nor the namespace boundary (unless ALLOW_UNSTRUCTURED_TABLE_LOCATION is enabled), nor overlap with the destination's sibling tables was checked, and the renamed table kept its old location. In addition, the location checks applied to existing tables when committing and when vending storage credentials did not compare the table's location with its parent namespace's location. A principal able to create and drop tables in one namespace and create tables in another could therefore cause a table to point outside the boundaries of its namespace, including at the location of tables that are created later by other principals. Storage credentials vended for the renamed table then covered that data and remained valid for access after the principal's privileges on the original namespace were revoked, allowing the data to be read, overwritten or deleted. Views are affected by the same rename gap, but Polaris does not vend credentials for views.\n\n\n\nExploitation requires an authenticated principal with permission to create and drop tables in the source namespace, to create tables in the destination namespace, and to read and write data on the renamed table, plus another principal that later creates tables under the location the attacker has claimed. The optimized sibling check (OPTIMIZED_SIBLING_CHECK), when enabled, prevents the overlap part of the issue but not the missing namespace-boundary validation.\n\n\n\nThis issue affects Apache Polaris: from 0.9.0 before 1.9.0.\n\n\n\nUsers are recommended to upgrade to version 1.9.0, which fixes the issue. In 1.9.0, a table or view rename validates locations as if the entity were created in the destination namespace, and existing tables are validated against their parent namespace's location on commit and credential vending. Note that this is a behavior change: with ALLOW_UNSTRUCTURED_TABLE_LOCATION=false (the default), renaming a table into another namespace is only possible if its location lies within the destination namespace's location, and existing tables whose location lies outside their namespace's location are refused at commit and credential vending with HTTP 403.",
+      "exploited": [],
+      "references": [
+        "https://github.com/apache/polaris/pull/5856",
+        "https://github.com/apache/polaris/releases/tag/apache-polaris-1.9.0",
+        "https://lists.apache.org/thread.html/hzp2jppq41jhc6hb0lco2srtzvlhx5s7",
+        "http://www.openwall.com/lists/oss-security/2026/12/04/8"
+      ],
+      "fetched": "2026-12-17T17:15:57Z"
     },
     {
       "id": "cve:CVE-2026-112581",
@@ -21410,373 +20814,48 @@
       "fetched": "2026-12-17T16:46:00Z"
     },
     {
-      "id": "cve:CVE-2026-135342",
+      "id": "cve:CVE-2026-138782",
       "type": "cve",
       "source": "NVD",
-      "cve_id": "CVE-2026-135342",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:22:34.023",
-      "last_modified": "2026-12-16T17:00:13.310",
-      "cvss": 7.5,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-122"
-      ],
-      "cpes": [
-        "microsoft:365_apps",
-        "microsoft:microsoft_365",
-        "microsoft:office_2021",
-        "microsoft:office_2024"
-      ],
-      "description": "Heap-based buffer overflow in Microsoft Office Outlook allows an unauthorized attacker to execute code over a network.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135342"
-      ],
-      "fetched": "2026-12-16T17:01:45Z"
-    },
-    {
-      "id": "cve:CVE-2026-145688",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-145688",
-      "status": "Received",
-      "published": "2026-12-09T20:24:02.650",
-      "last_modified": "2026-12-16T16:19:03.000",
-      "cvss": 7.5,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
-      "cwe": [
-        "CWE-201"
-      ],
-      "cpes": [],
-      "description": "Mojo::OAuth2::Tokens versions before 0.002 for Perl send the bearer access token to HTTP proxies in the CONNECT request of the user agent from ua.\n\nMojo::OAuth2::Tokens represents an OAuth2 token response.\n\nThe user agent returned by ua adds the Authorization header to every request whose origin matches a configured origin. Mojo::UserAgent builds the CONNECT request for an https:// request through an HTTP proxy from the target URL, so that request matches too, and the token reaches the proxy before TLS is set up.\n\nA proxy operator, or anyone who can read the connection to the proxy, gets the access token and can call the API as the user until it expires.",
-      "exploited": [],
-      "references": [
-        "https://metacpan.org/release/LEONT/Mojo-OAuth2-0.002/changes"
-      ],
-      "fetched": "2026-12-16T17:01:45Z"
-    },
-    {
-      "id": "cve:CVE-2026-141357",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-141357",
-      "status": "Received",
-      "published": "2026-12-10T12:18:30.530",
-      "last_modified": "2026-12-16T16:19:01.630",
-      "cvss": 7.5,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
-      "cwe": [
-        "CWE-613"
-      ],
-      "cpes": [],
-      "description": "With the Apache Airflow FAB auth manager and an Airflow 2 style plugin mounted at /pluginsv2, sessions opened at /pluginsv2 were signed-cookie sessions not stored in the session table. A password reset, logout or the session's maximum lifetime did not end them, so someone already holding such a cookie kept obtaining API tokens for the user. Users are advised to upgrade apache-airflow-providers-fab to 3.12.0 or later.",
-      "exploited": [],
-      "references": [
-        "https://github.com/apache/airflow/pull/77620",
-        "https://lists.apache.org/thread/s393y4syyd5stxjjy7jyqd3z1ql6hhwp",
-        "http://www.openwall.com/lists/oss-security/2026/12/09/27"
-      ],
-      "fetched": "2026-12-16T17:01:45Z"
-    },
-    {
-      "id": "cve:CVE-2026-146866",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-146866",
-      "status": "Received",
-      "published": "2026-12-11T17:20:40.120",
-      "last_modified": "2026-12-16T16:19:48.783",
-      "cvss": 7.5,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
-      "cwe": [
-        "CWE-613"
-      ],
-      "cpes": [],
-      "description": "In the Apache Airflow FAB auth manager, logout did not end the server-side session. Anyone holding a copy of a user's session cookie could keep using it after logout to obtain new API tokens for that user. Users are advised to upgrade apache-airflow-providers-fab to 3.12.0 or later.",
-      "exploited": [],
-      "references": [
-        "https://github.com/apache/airflow/pull/77619",
-        "https://lists.apache.org/thread/1qmlnhsffl1tk4s0vvkkft0bndtfhc24",
-        "http://www.openwall.com/lists/oss-security/2026/12/09/25"
-      ],
-      "fetched": "2026-12-16T17:01:45Z"
-    },
-    {
-      "id": "cve:CVE-2026-124547",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-124547",
-      "status": "Received",
-      "published": "2026-12-14T00:17:47.153",
-      "last_modified": "2026-12-16T16:18:52.793",
-      "cvss": 7.5,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
-      "cwe": [
-        "CWE-407"
-      ],
-      "cpes": [],
-      "description": "Date::Parse versions before 2.37 for Perl take quadratic time to strip nested parenthesised comments in str2time and strptime.\n\nDate::Parse parses date strings into time values.\n\nComments are stripped one innermost parenthesised group at a time, each time rescanning from the start of the string. A run of nested opening parentheses followed by as many closing ones is rescanned once per level, so the time grows with the square of the nesting depth. Nothing limits the length of the date string. The Date::Language parsers are built from the same code.\n\nAn attacker who can supply a date string can exhaust CPU.",
-      "exploited": [],
-      "references": [
-        "https://github.com/cpan-authors/TimeDate/commit/89aa50a5a2e3d673a1e1c9db8556d052a7f1e359.patch",
-        "https://github.com/cpan-authors/TimeDate/security/advisories/GHSA-g2g8-x385-9cv3",
-        "https://metacpan.org/release/ATOOMIC/TimeDate-2.36/source/lib/Date/Parse.pm",
-        "https://metacpan.org/release/ATOOMIC/TimeDate-2.37/changes"
-      ],
-      "fetched": "2026-12-16T17:01:45Z"
-    },
-    {
-      "id": "cve:CVE-2026-124548",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-124548",
-      "status": "Received",
-      "published": "2026-12-14T00:17:47.280",
-      "last_modified": "2026-12-16T16:18:53.650",
-      "cvss": 7.5,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
-      "cwe": [
-        "CWE-1333"
-      ],
-      "cpes": [],
-      "description": "Date::Parse versions before 2.37 for Perl take quadratic time to parse a number followed by a long run of whitespace in str2time and strptime.\n\nDate::Parse parses date strings into time values.\n\nThe regex that matches a day before a month name has two \\s* quantifiers separated only by an optional ordinal suffix such as \"st\" or \"th\". When a number is followed by a long run of whitespace and no month name, the regex engine tries every split of the run between the two quantifiers before failing, so the time grows with the square of the run's length. Nothing limits the length of the date string. The Date::Language parsers are built from the same code.\n\nAn attacker who can supply a date string can exhaust CPU.",
-      "exploited": [],
-      "references": [
-        "https://github.com/cpan-authors/TimeDate/commit/41ff8dacdb701be89843aa30ef5770a50c7d1d77.patch",
-        "https://github.com/cpan-authors/TimeDate/security/advisories/GHSA-7m4f-44h5-c839",
-        "https://metacpan.org/release/ATOOMIC/TimeDate-2.36/source/lib/Date/Parse.pm",
-        "https://metacpan.org/release/ATOOMIC/TimeDate-2.37/changes"
-      ],
-      "fetched": "2026-12-16T17:01:45Z"
-    },
-    {
-      "id": "cve:CVE-2026-129848",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-129848",
-      "status": "Received",
-      "published": "2026-12-14T00:17:47.497",
-      "last_modified": "2026-12-16T16:18:59.790",
-      "cvss": 7.5,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
-      "cwe": [
-        "CWE-1333"
-      ],
-      "cpes": [],
-      "description": "Mail::DKIM2 versions from 0.20 before 0.35 for Perl allow CPU exhaustion via long runs of white space inside DKIM2 tag values in split_tag_list.\n\nMail::DKIM2 signs and verifies email with DKIM2.\n\nThe tag-list parser trims a value's trailing white space with a regular expression that takes quadratic time in a run of white space inside the value. The run can be built from folded lines, so no single line is long. The verifier parses DKIM2-Signature and Message-Instance fields while it reads the header section, before any signature or key check.\n\nAny sender can make verification of one message take minutes of CPU time.",
-      "exploited": [],
-      "references": [
-        "https://metacpan.org/release/BRONG/Mail-DKIM2-0.35/changes"
-      ],
-      "fetched": "2026-12-16T17:01:45Z"
-    },
-    {
-      "id": "cve:CVE-2026-129849",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-129849",
-      "status": "Received",
-      "published": "2026-12-14T00:17:47.607",
-      "last_modified": "2026-12-16T16:18:59.953",
-      "cvss": 7.5,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
-      "cwe": [
-        "CWE-606"
-      ],
-      "cpes": [],
-      "description": "Mail::DKIM2::Validate versions from 0.18 before 0.35 for Perl allow CPU exhaustion via many DKIM2-Signature fields in report.\n\nMail::DKIM2::Validate builds a per-level report of a message's DKIM2 signature chain for display in a validator.\n\nreport walks the chain one level for each i= value it finds on a DKIM2-Signature field, and parses the whole message again at every level. It does not apply the 32-level chain limit, so it walks messages the verifier has already rejected for exceeding it.\n\nA remote attacker who can submit a message to report can consume minutes of CPU time with one request.",
-      "exploited": [],
-      "references": [
-        "https://metacpan.org/release/BRONG/Mail-DKIM2-0.35/changes"
-      ],
-      "fetched": "2026-12-16T17:01:45Z"
-    },
-    {
-      "id": "cve:CVE-2026-149260",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-149260",
-      "status": "Received",
-      "published": "2026-12-14T00:17:47.717",
-      "last_modified": "2026-12-16T16:19:50.340",
-      "cvss": 7.5,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
-      "cwe": [
-        "CWE-759",
-        "CWE-916"
-      ],
-      "cpes": [],
-      "description": "ClearPress::authenticator::db versions before 2026.12.13 for Perl store passwords as unsalted single-iteration digests, SHA-1 by default.\n\nClearPress is a web application framework.\n\nEvery password scheme supported by ClearPress::authenticator::db is one call to a fast digest (MD5, SHA-1, SHA-2 or the MySQL PASSWORD functions) over the password alone. None takes a salt or an iteration count, and no adaptive scheme is available to select instead.\n\nAn attacker who obtains the password table can recover passwords with precomputed tables or fast brute force, and users who share a password have the same stored hash.",
-      "exploited": [],
-      "references": [
-        "https://github.com/rmp/libclearpress-perl/commit/b59171d5b61b40b22ae5c130fc6ab057f328eefa.patch",
-        "https://metacpan.org/release/RPETTETT/ClearPress-v2026.12.13/changes"
-      ],
-      "fetched": "2026-12-16T17:01:45Z"
-    },
-    {
-      "id": "cve:CVE-2026-149264",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-149264",
-      "status": "Received",
-      "published": "2026-12-14T00:17:48.057",
-      "last_modified": "2026-12-16T16:19:50.900",
-      "cvss": 7.5,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
-      "cwe": [
-        "CWE-460"
-      ],
-      "cpes": [],
-      "description": "ClearPress::controller versions before 2026.12.13 for Perl skip request cleanup when a request is rejected, leaking a database handle per request under mod_perl2.\n\nClearPress is a web application framework.\n\nWhen process_request rejects a request, handler calls handle_error, which runs process_request again outside an eval. The second failure propagates out of handler before the session is saved and before the util object's cleanup runs. Under mod_perl2, ClearPress::util keeps each request's util object, with the database handle the controller opened, in a process-wide table that only cleanup removes. Any rejected request triggers this without authentication, for example a method that does not match the aspect.\n\nA remote attacker can exhaust database connections, file descriptors and worker memory by repeating rejected requests. Under CGI the process exits without a response.",
-      "exploited": [],
-      "references": [
-        "https://github.com/rmp/libclearpress-perl/commit/b59171d5b61b40b22ae5c130fc6ab057f328eefa.patch",
-        "https://metacpan.org/release/RPETTETT/ClearPress-v2026.12.13/changes"
-      ],
-      "fetched": "2026-12-16T17:01:45Z"
-    },
-    {
-      "id": "cve:CVE-2026-149265",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-149265",
-      "status": "Received",
-      "published": "2026-12-14T00:17:48.160",
-      "last_modified": "2026-12-16T16:19:51.040",
-      "cvss": 7.5,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
-      "cwe": [
-        "CWE-182",
-        "CWE-22"
-      ],
-      "cpes": [],
-      "description": "ClearPress versions before 2026.12.13 for Perl generate a standalone server that allows path traversal by removing \"../\" from the request path in a single pass.\n\nClearPress is a web application framework.\n\nThe clearpress script writes a standalone development server into each application it creates. The server maps the request path under htdocs and removes \"../\" with one substitution, so \"....//\" becomes \"../\", and serves the result if it is a regular file. It listens on all interfaces. The GrandKids example in the distribution has the same code.\n\nA remote attacker can read files outside htdocs that the server user can read, such as the application's data/config.ini with its database credentials.",
-      "exploited": [],
-      "references": [
-        "https://github.com/rmp/libclearpress-perl/commit/b59171d5b61b40b22ae5c130fc6ab057f328eefa.patch",
-        "https://metacpan.org/release/RPETTETT/ClearPress-v2026.12.13/changes"
-      ],
-      "fetched": "2026-12-16T17:01:45Z"
-    },
-    {
-      "id": "cve:CVE-2026-149266",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-149266",
-      "status": "Received",
-      "published": "2026-12-14T00:17:48.267",
-      "last_modified": "2026-12-16T16:19:51.193",
-      "cvss": 7.5,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
-      "cwe": [
-        "CWE-1333"
-      ],
-      "cpes": [],
-      "description": "ClearPress::controller versions before 2026.12.13 for Perl interpolate the first URL path segment into a regular expression unescaped, allowing denial of service in process_request.\n\nClearPress is a web application framework.\n\nprocess_request takes the entity name from the first segment of the request path and matches the path against a regular expression built from that name without \\Q. The client therefore supplies the pattern: one with catastrophic backtracking holds the match, and an invalid one makes it die. This happens for every request, before view lookup or authentication.\n\nA remote attacker can occupy every worker for as long as they choose with a few short requests.",
-      "exploited": [],
-      "references": [
-        "https://github.com/rmp/libclearpress-perl/commit/b59171d5b61b40b22ae5c130fc6ab057f328eefa.patch",
-        "https://metacpan.org/release/RPETTETT/ClearPress-v2026.12.13/changes"
-      ],
-      "fetched": "2026-12-16T17:01:45Z"
-    },
-    {
-      "id": "cve:CVE-2026-125641",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-125641",
+      "cve_id": "CVE-2026-138782",
       "status": "Awaiting Analysis",
-      "published": "2026-12-16T16:18:55.813",
-      "last_modified": "2026-12-16T16:18:56.233",
+      "published": "2026-12-10T13:17:47.267",
+      "last_modified": "2026-12-17T17:12:20.267",
       "cvss": 7.5,
       "severity": "HIGH",
       "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
       "cwe": [
-        "CWE-770"
+        "CWE-476"
       ],
       "cpes": [],
-      "description": "Allocation of resources without limits or throttling vulnerability in Progress MOVEit Transfer.\n\nThis issue affects MOVEit Transfer: before 2025.1.8 and from 2026.0.0 before 2026.0.6.",
+      "description": "NULL pointer dereference in mod_http2 in Apache HTTP Server 2.4.47 through 2.4.71 allows an unauthenticated client to cause a denial of service (child process crash) via an HTTP/2 request whose :method pseudo-header field exceeds LimitRequestLine and is not the first field of the header block. GitHub releases of mod_http2 from v1.15.17 through v2.0.42 are vulnerable to this issue.\n\n\n\n\nUsers are recommended to upgrade to version 2.4.72, which fixes this issue.",
       "exploited": [],
       "references": [
-        "https://community.progress.com/s/article/MOVEit-Transfer-Critical-Security-Bulletin---November-2026"
+        "https://httpd.apache.org/security/vulnerabilities_24.html"
       ],
-      "fetched": "2026-12-16T17:01:45Z"
+      "fetched": "2026-12-17T17:15:57Z"
     },
     {
-      "id": "cve:CVE-2026-125642",
+      "id": "cve:CVE-2026-141404",
       "type": "cve",
       "source": "NVD",
-      "cve_id": "CVE-2026-125642",
+      "cve_id": "CVE-2026-141404",
       "status": "Awaiting Analysis",
-      "published": "2026-12-16T16:18:56.453",
-      "last_modified": "2026-12-16T16:18:56.650",
+      "published": "2026-12-10T13:17:48.360",
+      "last_modified": "2026-12-17T17:12:20.267",
       "cvss": 7.5,
       "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H",
-      "cwe": [],
-      "cpes": [],
-      "description": "Improper Session Invalidation vulnerability in Progress MOVEit Transfer.\n\nThis issue affects MOVEit Transfer: before 2025.1.8 and from 2026.0.0 before 2026.0.6.",
-      "exploited": [],
-      "references": [
-        "https://community.progress.com/s/article/MOVEit-Transfer-Critical-Security-Bulletin---November-2026"
-      ],
-      "fetched": "2026-12-16T17:01:45Z"
-    },
-    {
-      "id": "cve:CVE-2026-125646",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-125646",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-16T16:18:57.503",
-      "last_modified": "2026-12-16T16:18:57.727",
-      "cvss": 7.5,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
       "cwe": [
-        "CWE-304"
+        "CWE-617"
       ],
       "cpes": [],
-      "description": "Missing critical step in authentication vulnerability in Progress MOVEit Transfer.\n\nThis issue affects MOVEit Transfer: before 2025.1.8 and from 2026.0.0 before 2026.0.6.",
+      "description": "Reachable assertion in mod_http2 in Apache HTTP Server 2.4.55 through 2.4.71 allows an unauthenticated client to cause a denial of service (child process abort, dropping concurrent connections) via a crafted HTTP/2 connection that sends DATA for a stream reset after the client's own GOAWAY. GitHub releases of mod_http2 from v2.0.8 through v2.0.42 are vulnerable to this issue.\n\n\nUsers are recommended to upgrade to version 2.4.72, which fixes this issue.",
       "exploited": [],
       "references": [
-        "https://community.progress.com/s/article/MOVEit-Transfer-Critical-Security-Bulletin---November-2026"
+        "https://httpd.apache.org/security/vulnerabilities_24.html"
       ],
-      "fetched": "2026-12-16T17:01:45Z"
-    },
-    {
-      "id": "cve:CVE-2026-125647",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-125647",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-16T16:18:57.773",
-      "last_modified": "2026-12-16T16:18:57.920",
-      "cvss": 7.5,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H",
-      "cwe": [],
-      "cpes": [],
-      "description": "Improper Session Invalidation vulnerability in Progress MOVEit Transfer.\n\nThis issue affects MOVEit Transfer: before 2025.1.8 and from 2026.0.0 before 2026.0.6.",
-      "exploited": [],
-      "references": [
-        "https://community.progress.com/s/article/MOVEit-Transfer-Critical-Security-Bulletin---November-2026"
-      ],
-      "fetched": "2026-12-16T17:01:45Z"
+      "fetched": "2026-12-17T17:15:57Z"
     },
     {
       "id": "cve:CVE-2026-130100",
@@ -22966,13 +22045,13 @@
       "fetched": "2026-12-17T16:46:00Z"
     },
     {
-      "id": "cve:CVE-2026-125643",
+      "id": "cve:CVE-2026-132172",
       "type": "cve",
       "source": "NVD",
-      "cve_id": "CVE-2026-125643",
+      "cve_id": "CVE-2026-132172",
       "status": "Awaiting Analysis",
-      "published": "2026-12-16T16:18:56.700",
-      "last_modified": "2026-12-16T16:18:56.953",
+      "published": "2026-12-10T19:20:28.567",
+      "last_modified": "2026-12-17T17:12:20.267",
       "cvss": 7.4,
       "severity": "HIGH",
       "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
@@ -22980,12 +22059,15 @@
         "CWE-295"
       ],
       "cpes": [],
-      "description": "Improper certificate validation vulnerability in Progress MOVEit Transfer.\n\nThis issue affects MOVEit Transfer: before 2025.1.8 and from 2026.0.0 before 2026.0.6.",
+      "description": "In Apache Camel Kamelets, the spring-rabbitmq-source and spring-rabbitmq-sink Kamelets support TLS through the protocol option (amqp or amqps). Both build a Spring CachingConnectionFactory from the URI {{protocol}}://{{host}}:{{port}}, and for an amqps:// URI the RabbitMQ client enables TLS with a configuration that does not validate the broker certificate against any trust store and does not verify the broker host name. The Kamelets also expose no option to supply a trust store. A user who selects amqps therefore obtains an encrypted connection with no server authentication, which an attacker on the network path between the integration and the broker can man-in-the-middle to read and modify messages and to capture the broker credentials sent at connection time.\n\n\n\n\nThe vulnerable template has been present since the spring-rabbitmq Kamelets were introduced in 4.4.0 and affects all releases before 4.24.0, as well as the 4.22.x and 4.18.x maintenance lines.\n\n\n\n\nThe issue is fixed in Apache Camel Kamelets 4.24.0 only. The 4.22.x and 4.18.x maintenance lines are not fixed; on those lines, use the camel-spring-rabbitmq component directly with an explicit trust store (SSLContextParameters) instead of the spring-rabbitmq Kamelets with amqps.",
       "exploited": [],
       "references": [
-        "https://community.progress.com/s/article/MOVEit-Transfer-Critical-Security-Bulletin---November-2026"
+        "https://camel.apache.org/security/CVE-2026-132172.html",
+        "https://github.com/apache/camel-kamelets/issues/3210",
+        "https://github.com/apache/camel-kamelets/pull/3211",
+        "http://www.openwall.com/lists/oss-security/2026/12/10/4"
       ],
-      "fetched": "2026-12-16T17:01:45Z"
+      "fetched": "2026-12-17T17:15:57Z"
     },
     {
       "id": "cve:CVE-2026-131525",
@@ -24929,55 +24011,6 @@
       "fetched": "2026-12-17T16:46:00Z"
     },
     {
-      "id": "cve:CVE-2026-149992",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-149992",
-      "status": "Received",
-      "published": "2026-12-12T00:17:53.120",
-      "last_modified": "2026-12-16T16:19:51.680",
-      "cvss": 7.1,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:H",
-      "cwe": [
-        "CWE-125",
-        "CWE-427"
-      ],
-      "cpes": [],
-      "description": "XML::Parser versions before 2.61 for Perl read out of bounds when a document names a crafted encoding map in the current working directory.\n\nXML::Parser is a Perl module for parsing XML documents.\n\nWhen a document's XML declaration names an encoding expat does not support, its map is loaded from a .enc file found through @Encoding_Path. That list ends with the current working directory. convert_to_unicode uses prefix indexes and bytemap offsets from the file without bounds checks.\n\nAn attacker who supplies the document and can write a file into the parser's working directory can crash the process or read heap memory into the parsed character data.",
-      "exploited": [],
-      "references": [
-        "https://github.com/cpan-authors/XML-Parser/pull/271",
-        "https://github.com/cpan-authors/XML-Parser/pull/295",
-        "https://github.com/cpan-authors/XML-Parser/pull/307",
-        "https://metacpan.org/release/TODDR/XML-Parser-2.61/changes",
-        "http://www.openwall.com/lists/oss-security/2026/12/12/1"
-      ],
-      "fetched": "2026-12-16T17:01:45Z"
-    },
-    {
-      "id": "cve:CVE-2026-125644",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-125644",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-16T16:18:56.990",
-      "last_modified": "2026-12-16T16:18:57.180",
-      "cvss": 7.1,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:L",
-      "cwe": [
-        "CWE-304"
-      ],
-      "cpes": [],
-      "description": "Missing critical step in authentication vulnerability in Progress MOVEit Transfer.\n\nThis issue affects MOVEit Transfer: before 2025.1.8 and from 2026.0.0 before 2026.0.6.",
-      "exploited": [],
-      "references": [
-        "https://community.progress.com/s/article/MOVEit-Transfer-Critical-Security-Bulletin---November-2026"
-      ],
-      "fetched": "2026-12-16T17:01:45Z"
-    },
-    {
       "id": "cve:CVE-2026-112527",
       "type": "cve",
       "source": "NVD",
@@ -26312,30 +25345,6 @@
       "fetched": "2026-12-17T16:46:00Z"
     },
     {
-      "id": "cve:CVE-2026-139930",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-139930",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:23:10.797",
-      "last_modified": "2026-12-16T16:22:11.553",
-      "cvss": 7.0,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:L/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-863"
-      ],
-      "cpes": [
-        "microsoft:visual_studio_code"
-      ],
-      "description": "Incorrect authorization in Visual Studio Code allows an unauthorized attacker to bypass a security feature locally.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139930"
-      ],
-      "fetched": "2026-12-16T17:01:45Z"
-    },
-    {
       "id": "cve:CVE-2026-122555",
       "type": "cve",
       "source": "NVD",
@@ -26903,8 +25912,8 @@
     }
   ],
   "counts": {
-    "news": 63,
-    "cve": 1075,
+    "news": 59,
+    "cve": 1035,
     "osv": 6
   },
   "briefings": []
