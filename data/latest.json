@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T22:31:25Z",
+  "generated": "2026-12-17T22:45:56Z",
   "window_hours": 24,
   "news": [
     {
@@ -876,20 +876,6 @@
       "exploited": [],
       "tags": [],
       "fetched": "2026-12-17T22:31:25Z"
-    },
-    {
-      "id": "news:a054b7191c860068",
-      "type": "news",
-      "source": "BleepingComputer",
-      "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
-      "url": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
-      "published": "2026-12-16T22:32:21Z",
-      "summary": "Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data. [...]",
-      "exploited": [],
-      "tags": [
-        "Security"
-      ],
-      "fetched": "2026-12-16T22:45:51Z"
     },
     {
       "id": "news:19fbc63bdedc3dc9",
@@ -16430,6 +16416,42 @@
       "changes": "134c704f-9b21-4f2e-91b3-4a467353bcc0 CVE Modified: added CVSS V3.1 score, weakness (CWE), SSVC"
     },
     {
+      "id": "cve:CVE-2026-125478",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-125478",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:20:24.410",
+      "last_modified": "2026-12-17T22:43:45.537",
+      "cvss": 7.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-122"
+      ],
+      "cpes": [
+        "microsoft:windows_10_1607",
+        "microsoft:windows_10_1809",
+        "microsoft:windows_10_21h2",
+        "microsoft:windows_10_22h2",
+        "microsoft:windows_11_24h2",
+        "microsoft:windows_11_25h2",
+        "microsoft:windows_11_26h1",
+        "microsoft:windows_11_26h2",
+        "microsoft:windows_server_2016",
+        "microsoft:windows_server_2019",
+        "microsoft:windows_server_2022",
+        "microsoft:windows_server_2025"
+      ],
+      "description": "Heap-based buffer overflow in Microsoft Color Management allows an unauthorized attacker to execute code locally.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125478"
+      ],
+      "fetched": "2026-12-17T22:45:56Z",
+      "changes": "NVD Initial Analysis: added CVSS V3.1 score, affected products (CPE), reference tags"
+    },
+    {
       "id": "cve:CVE-2026-146206",
       "type": "cve",
       "source": "NVD",
@@ -25662,13 +25684,62 @@
       ],
       "fetched": "2026-12-17T21:01:21Z",
       "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-125480",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-125480",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:20:24.650",
+      "last_modified": "2026-12-17T22:34:57.913",
+      "cvss": 7.0,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-416"
+      ],
+      "cpes": [
+        "microsoft:windows_11_24h2",
+        "microsoft:windows_11_25h2",
+        "microsoft:windows_11_26h1",
+        "microsoft:windows_11_26h2"
+      ],
+      "description": "Use after free in Windows Isolation Session Service allows an authorized attacker to elevate privileges locally.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125480"
+      ],
+      "fetched": "2026-12-17T22:45:56Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     }
   ],
-  "osv": [],
+  "osv": [
+    {
+      "id": "osv:GHSA-w8m6-r35w-9xrq",
+      "type": "osv",
+      "source": "OSV.dev",
+      "osv_id": "GHSA-w8m6-r35w-9xrq",
+      "ecosystem": "Packagist",
+      "packages": [
+        "baserproject/basercms"
+      ],
+      "malicious": false,
+      "severity": "HIGH",
+      "aliases": [
+        "CVE-2026-59872"
+      ],
+      "title": "baserCMS Admin API SQL injection via unvalidated query conditions",
+      "description": "## Affected versions - baserCMS 5.2.x (confirmed on latest 5.2.x branch as of 2026-05) - Likely affects all 5.x versions ## Vulnerability Description `UploaderFilesService::createAdminIndexConditions()` accepts a raw `conditions` array from user-supplied query parameters and passes it directly to CakePHP's `Query::where()` without any allowlist validation or escaping. **Endpoint:** `GET /baser/api/admin/bc-uploader/uploader_files/index.json` ### Vulnerable code path **File:** `plugins/bc-uploader/src/Service/UploaderFilesService.php` ```php // Line 100–103: user-controlled conditions extracted from request params $conditionsTmp = []; if(!empty($params['conditions'])) { $conditionsTmp = $params['conditions']; // ← raw array from query string unset($params['conditions']); } // Line 135: merged with system conditions (no sanitization) return array_merge_recursive($conditionsTmp, $conditions); // Line 78–81: merged result passed directly to ORM $conditions = $this->createAdminIndexConditions($params); $query = $this->UploaderFiles->find() ->order(['created DESC']) ->where($conditions); // ← raw SQL injected here ``` **Controller** (`plugins/bc-uploader/src/Controller/Api/Admin/UploaderFilesController.php`, line 44): ```php 'uploaderFiles' => $this->paginate($service->getIndex($this->request->getQueryParams())) ``` `getQueryParams()` is passed to the service without any sanitization. When an attacker supplies `conditions[]= `, CakePHP ORM treats the array element as a raw SQL expr",
+      "published": "2026-12-17T22:23:37Z",
+      "url": "https://osv.dev/vulnerability/GHSA-w8m6-r35w-9xrq",
+      "fetched": "2026-12-17T22:45:56Z"
+    }
+  ],
   "counts": {
-    "news": 65,
-    "cve": 1014,
-    "osv": 0
+    "news": 64,
+    "cve": 1016,
+    "osv": 1
   },
   "briefings": []
 }

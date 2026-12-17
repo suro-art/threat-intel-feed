@@ -24613,5 +24613,69 @@
       "https://github.com/kata-containers/kata-containers/security/advisories/GHSA-fgm4-mv68-h344"
     ],
     "fetched": "2026-12-17T22:31:25Z"
+  },
+  {
+    "id": "cve:CVE-2026-125478",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-125478",
+    "status": "Analyzed",
+    "published": "2026-12-08T18:20:24.410",
+    "last_modified": "2026-12-17T22:43:45.537",
+    "cvss": 7.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-122"
+    ],
+    "cpes": [
+      "microsoft:windows_10_1607",
+      "microsoft:windows_10_1809",
+      "microsoft:windows_10_21h2",
+      "microsoft:windows_10_22h2",
+      "microsoft:windows_11_24h2",
+      "microsoft:windows_11_25h2",
+      "microsoft:windows_11_26h1",
+      "microsoft:windows_11_26h2",
+      "microsoft:windows_server_2016",
+      "microsoft:windows_server_2019",
+      "microsoft:windows_server_2022",
+      "microsoft:windows_server_2025"
+    ],
+    "description": "Heap-based buffer overflow in Microsoft Color Management allows an unauthorized attacker to execute code locally.",
+    "exploited": [],
+    "references": [
+      "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125478"
+    ],
+    "fetched": "2026-12-17T22:45:56Z",
+    "changes": "NVD Initial Analysis: added CVSS V3.1 score, affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-125480",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-125480",
+    "status": "Analyzed",
+    "published": "2026-12-08T18:20:24.650",
+    "last_modified": "2026-12-17T22:34:57.913",
+    "cvss": 7.0,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [
+      "microsoft:windows_11_24h2",
+      "microsoft:windows_11_25h2",
+      "microsoft:windows_11_26h1",
+      "microsoft:windows_11_26h2"
+    ],
+    "description": "Use after free in Windows Isolation Session Service allows an authorized attacker to elevate privileges locally.",
+    "exploited": [],
+    "references": [
+      "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125480"
+    ],
+    "fetched": "2026-12-17T22:45:56Z",
+    "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
   }
 ]
