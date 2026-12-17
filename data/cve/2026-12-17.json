@@ -15224,5 +15224,35 @@
       "https://github.com/neo4j/graphql/security/advisories/GHSA-hj6j-4w33-cwmh"
     ],
     "fetched": "2026-12-17T17:31:12Z"
+  },
+  {
+    "id": "kev:CVE-2026-151754",
+    "type": "kev",
+    "source": "CISA KEV",
+    "cve_id": "CVE-2026-151754",
+    "vendor": "Barracuda Networks",
+    "product": "Email Security Gateway (ESG)",
+    "title": "Barracuda Email Security Gateway OS Command Injection Vulnerability",
+    "date_added": "2026-12-17",
+    "due_date": "2026-12-20",
+    "ransomware_use": "Unknown",
+    "description": "Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an unauthenticated remote attacker with access to the web interface to execute arbitrary operating system commands. Successful exploitation may result in root-level access to the appliance.",
+    "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "fetched": "2026-12-17T17:45:57Z"
+  },
+  {
+    "id": "kev:CVE-2026-154269",
+    "type": "kev",
+    "source": "CISA KEV",
+    "cve_id": "CVE-2026-154269",
+    "vendor": "Drupal",
+    "product": "Core",
+    "title": "Drupal Core Missing Authorization Vulnerability",
+    "date_added": "2026-12-17",
+    "due_date": "2026-12-20",
+    "ransomware_use": "Unknown",
+    "description": "Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values. An unauthenticated remote attacker could exploit this vulnerability to access and disclose information that should otherwise be restricted.",
+    "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "fetched": "2026-12-17T17:45:57Z"
   }
 ]

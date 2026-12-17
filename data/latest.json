@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T17:31:12Z",
+  "generated": "2026-12-17T17:45:57Z",
   "window_hours": 24,
   "news": [
     {
@@ -568,6 +568,20 @@
       "fetched": "2026-12-17T16:46:00Z"
     },
     {
+      "id": "news:3ca778241461d5be",
+      "type": "news",
+      "source": "BleepingComputer",
+      "title": "Germany sends Android device alerts to Keenadu malware victims",
+      "url": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
+      "published": "2026-12-17T17:32:37Z",
+      "summary": "Germany's Federal Office for Information Security (BSI) has sinkholed the Keenadu Android backdoor communications and is using the malware itself to display pop-up warnings to users with infected devices. [...]",
+      "exploited": [],
+      "tags": [
+        "Security"
+      ],
+      "fetched": "2026-12-17T17:45:57Z"
+    },
+    {
       "id": "news:a55e01e3a2a41ea8",
       "type": "news",
       "source": "The Hacker News",
@@ -843,6 +857,36 @@
     }
   ],
   "cve": [
+    {
+      "id": "kev:CVE-2026-151754",
+      "type": "kev",
+      "source": "CISA KEV",
+      "cve_id": "CVE-2026-151754",
+      "vendor": "Barracuda Networks",
+      "product": "Email Security Gateway (ESG)",
+      "title": "Barracuda Email Security Gateway OS Command Injection Vulnerability",
+      "date_added": "2026-12-17",
+      "due_date": "2026-12-20",
+      "ransomware_use": "Unknown",
+      "description": "Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an unauthenticated remote attacker with access to the web interface to execute arbitrary operating system commands. Successful exploitation may result in root-level access to the appliance.",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "fetched": "2026-12-17T17:45:57Z"
+    },
+    {
+      "id": "kev:CVE-2026-154269",
+      "type": "kev",
+      "source": "CISA KEV",
+      "cve_id": "CVE-2026-154269",
+      "vendor": "Drupal",
+      "product": "Core",
+      "title": "Drupal Core Missing Authorization Vulnerability",
+      "date_added": "2026-12-17",
+      "due_date": "2026-12-20",
+      "ransomware_use": "Unknown",
+      "description": "Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values. An unauthenticated remote attacker could exploit this vulnerability to access and disclose information that should otherwise be restricted.",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "fetched": "2026-12-17T17:45:57Z"
+    },
     {
       "id": "kev:CVE-2022-32793",
       "type": "kev",
@@ -26398,8 +26442,8 @@
     }
   ],
   "counts": {
-    "news": 59,
-    "cve": 1056,
+    "news": 60,
+    "cve": 1058,
     "osv": 6
   },
   "briefings": []
