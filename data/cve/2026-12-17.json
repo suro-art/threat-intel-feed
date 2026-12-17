@@ -14490,5 +14490,66 @@
       "https://github.com/samwafgo/SamWaf/security/advisories/GHSA-j96w-q8p9-5v4x"
     ],
     "fetched": "2026-12-17T16:46:00Z"
+  },
+  {
+    "id": "cve:CVE-2026-134071",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-134071",
+    "status": "Analyzed",
+    "published": "2026-12-08T18:22:14.573",
+    "last_modified": "2026-12-17T16:51:28.940",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-89"
+    ],
+    "cpes": [
+      "microsoft:sql_server_2017",
+      "microsoft:sql_server_2019",
+      "microsoft:sql_server_2022"
+    ],
+    "description": "Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an authorized attacker to elevate privileges over a network.",
+    "exploited": [],
+    "references": [
+      "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134071"
+    ],
+    "fetched": "2026-12-17T17:01:32Z",
+    "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-148066",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-148066",
+    "status": "Analyzed",
+    "published": "2026-12-09T07:23:29.663",
+    "last_modified": "2026-12-17T16:51:32.717",
+    "cvss": 8.3,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-122"
+    ],
+    "cpes": [
+      "google:chrome"
+    ],
+    "description": "Buffer overflow in ANGLE in Google Chrome on on Android prior to 159.0.8154.58 allowed a remote attacker who had compromised the renderer process to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+    "exploited": [],
+    "references": [
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01009249016.html",
+      "https://issues.chromium.org/issues/574209703",
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01009249016.html",
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01009249016.html",
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01009249016.html",
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01009249016.html",
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01009249016.html",
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01009249016.html",
+      "https://issues.chromium.org/issues/574209703",
+      "https://issues.chromium.org/issues/574209703"
+    ],
+    "fetched": "2026-12-17T17:01:32Z",
+    "changes": "NVD Reanalysis: added affected products (CPE)"
   }
 ]
