@@ -23439,5 +23439,327 @@
       "https://github.com/awslabs/aws-c-mqtt/security/advisories/GHSA-m727-92vg-vj4c"
     ],
     "fetched": "2026-12-17T21:31:11Z"
+  },
+  {
+    "id": "cve:CVE-2026-130493",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-130493",
+    "status": "Awaiting Analysis",
+    "published": "2026-11-20T06:17:20.200",
+    "last_modified": "2026-12-17T21:34:43.713",
+    "cvss": 7.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-321"
+    ],
+    "cpes": [],
+    "description": "A hard-coded cryptographic key vulnerability exists in affected Ethernet swiches. The use of a shared cryptographic key with insufficient key strength could allow an unauthenticated remote attacker, under certain conditions, to impersonate affected devices and potentially compromise the confidentiality and integrity of communications.",
+    "exploited": [],
+    "references": [
+      "https://www.moxa.com/en/support/product-support/security-advisory/mpsa-268140-cve-2026-130493,-cve-2026-130494-multiple-vulnerabilities-in-ethernet-switches"
+    ],
+    "fetched": "2026-12-17T21:45:53Z"
+  },
+  {
+    "id": "cve:CVE-2026-130494",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-130494",
+    "status": "Awaiting Analysis",
+    "published": "2026-11-20T06:17:20.453",
+    "last_modified": "2026-12-17T21:34:43.713",
+    "cvss": 8.6,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-347"
+    ],
+    "cpes": [],
+    "description": "An improper firmware authenticity verification vulnerability exists in the affected Ethernet Switches products. An authenticated remote attacker with administrative privileges could exploit the lack of cryptographic signature verification to install unauthorized firmware, potentially leading to arbitrary code execution on the affected device.",
+    "exploited": [],
+    "references": [
+      "https://www.moxa.com/en/support/product-support/security-advisory/mpsa-268140-cve-2026-130493,-cve-2026-130494-multiple-vulnerabilities-in-ethernet-switches"
+    ],
+    "fetched": "2026-12-17T21:45:53Z"
+  },
+  {
+    "id": "cve:CVE-2026-129971",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-129971",
+    "status": "Awaiting Analysis",
+    "published": "2026-11-20T07:16:50.940",
+    "last_modified": "2026-12-17T21:34:43.713",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-120"
+    ],
+    "cpes": [],
+    "description": "A buffer overflow vulnerability exists in the SNMP service of the Ethernet Remote I/Os products. An unauthenticated remote attacker could exploit improper handling of specially crafted SNMP requests, potentially leading to a denial-of-service condition on the affected device.",
+    "exploited": [],
+    "references": [
+      "https://www.moxa.com/en/support/product-support/security-advisory/mpsa-264520-cve-2026-129971,-cve-2026-129972-buffer-overflow-vulnerabilities-in-ethernet-remote-i-os"
+    ],
+    "fetched": "2026-12-17T21:45:53Z"
+  },
+  {
+    "id": "cve:CVE-2026-129972",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-129972",
+    "status": "Awaiting Analysis",
+    "published": "2026-11-20T07:16:55.603",
+    "last_modified": "2026-12-17T21:34:43.713",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-120"
+    ],
+    "cpes": [],
+    "description": "A buffer overflow vulnerability exists in the web management service of the Ethernet Remote I/Os products. An unauthenticated remote attacker could exploit insufficient bounds checking of specially crafted HTTP requests, potentially causing the web management service to crash and resulting in a denial-of-service condition.",
+    "exploited": [],
+    "references": [
+      "https://www.moxa.com/en/support/product-support/security-advisory/mpsa-264520-cve-2026-129971,-cve-2026-129972-buffer-overflow-vulnerabilities-in-ethernet-remote-i-os"
+    ],
+    "fetched": "2026-12-17T21:45:53Z"
+  },
+  {
+    "id": "cve:CVE-2025-27758",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2025-27758",
+    "status": "Deferred",
+    "published": "2026-11-30T10:16:44.417",
+    "last_modified": "2026-12-17T21:34:07.163",
+    "cvss": 7.5,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+    "cwe": [
+      "CWE-284"
+    ],
+    "cpes": [],
+    "description": "An improper access control vulnerability was discovered in Nokia BMC versions earlier than R14.0. Successful exploitation could potentially lead to data exfiltration.",
+    "exploited": [],
+    "references": [
+      "https://stage.nokia.com/we-are-nokia/security/product-security-advisory/cve-2025-27758/"
+    ],
+    "fetched": "2026-12-17T21:45:53Z"
+  },
+  {
+    "id": "cve:CVE-2026-65427",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-65427",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-01T13:17:16.503",
+    "last_modified": "2026-12-17T21:34:43.713",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-732"
+    ],
+    "cpes": [],
+    "description": "Improper file permissions vulnerability was discovered in some system files and directories in SR Linux.  An authenticated user who can reach CLI or other management paths could potentially alter system files or invoke commands to gain elevated privileges.",
+    "exploited": [],
+    "references": [
+      "https://www.nokia.com/we-are-nokia/security/product-security-advisory/cve-2026-65427/"
+    ],
+    "fetched": "2026-12-17T21:45:53Z"
+  },
+  {
+    "id": "cve:CVE-2026-65429",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-65429",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-01T13:17:17.177",
+    "last_modified": "2026-12-17T21:34:43.713",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-287"
+    ],
+    "cpes": [],
+    "description": "User authentication could be bypassed on the JSON-RPC interface when SPIFFE-IDs are configured in an SR Linux system. An attacker could connect to the system via the JSON-RPC interface without authentication and assume the role of a valid user, including a high privilege admin user.",
+    "exploited": [],
+    "references": [
+      "https://www.nokia.com/we-are-nokia/security/product-security-advisory/cve-2026-65429/"
+    ],
+    "fetched": "2026-12-17T21:45:53Z"
+  },
+  {
+    "id": "cve:CVE-2026-144282",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-144282",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-03T22:17:32.137",
+    "last_modified": "2026-12-17T21:34:43.713",
+    "cvss": 7.1,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-522"
+    ],
+    "cpes": [],
+    "description": "The MongoDB Spark Connector has an insufficiently protected credentials weakness in its catalog table metadata. When the connection string with embedded credentials is set on the catalog, a Spark SQL user with basic privileges can read table metadata and see that connection string in plaintext. The result may be unintended disclosure of the configured database username and password.",
+    "exploited": [],
+    "references": [
+      "https://jira.mongodb.org/browse/SPARK-470"
+    ],
+    "fetched": "2026-12-17T21:45:53Z"
+  },
+  {
+    "id": "cve:CVE-2026-118966",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-118966",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-04T09:17:04.453",
+    "last_modified": "2026-12-17T21:34:43.713",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-306"
+    ],
+    "cpes": [],
+    "description": "A missing authentication vulnerability in the SSH server of Nokia SR Linux allows an unauthenticated attacker with adjacent network access to execute arbitrary system commands on the affected device. This issue affects SR Linux versions earlier than 24.10.9, 25.10.7 and 26.10.1 running on 7215 IXS, 7220 IXR and 7250 IXR hardware platforms.",
+    "exploited": [],
+    "references": [
+      "https://www.nokia.com/we-are-nokia/security/product-security-advisory/cve-2026-118966/"
+    ],
+    "fetched": "2026-12-17T21:45:53Z"
+  },
+  {
+    "id": "cve:CVE-2026-140849",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-140849",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-04T11:17:17.913",
+    "last_modified": "2026-12-17T21:34:43.713",
+    "cvss": 8.6,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:N/A:H",
+    "cwe": [
+      "CWE-20"
+    ],
+    "cpes": [],
+    "description": "Multiple malformed-packet handling vulnerabilities exist in a number of Nokia SR OS control-plane protocols (BGP-LS, BGP SR-TE, CMP, DHCP Client, DNS, FTP, GTPv2, OAM BIER, LSP Ping/Trace, TWAMP, STAMP, OSPFv3, PIMv6, PCEP, PFCP, PTP, RADIUS, RPKI, SNMP, WPP, Subscriber Management HTTP Redirect and the Deepfield Mitigation System ACE QUIC tracker). Successful exploitation can result in a denial of service when receiving specifically crafted malformed packets by causing the CPM or ISA/ESA card to reset.",
+    "exploited": [],
+    "references": [
+      "https://www.nokia.com/we-are-nokia/security/product-security-advisory/cve-2026-140849/"
+    ],
+    "fetched": "2026-12-17T21:45:53Z"
+  },
+  {
+    "id": "cve:CVE-2026-144737",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-144737",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-04T12:18:35.453",
+    "last_modified": "2026-12-17T21:34:43.713",
+    "cvss": 9.8,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-20"
+    ],
+    "cpes": [],
+    "description": "Multiple malformed-packet handling and input validation vulnerabilities exist in a number of Nokia Linux control-plane protocols and functions (BGP, DHCP Relay, FTP, GTPv2, LSP Ping/Trace, TWAMP, STAMP, PCEP, PFCP, PIM, PTP, TFTP, Ethernet CFM, ZTP, CLI prompt environment). Successful exploitation can result in a CPM card reset or arbitrary code execution",
+    "exploited": [],
+    "references": [
+      "https://www.nokia.com/we-are-nokia/security/product-security-advisory/cve-2026-144737/"
+    ],
+    "fetched": "2026-12-17T21:45:53Z"
+  },
+  {
+    "id": "cve:CVE-2026-144739",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-144739",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-07T09:18:48.053",
+    "last_modified": "2026-12-17T21:34:43.713",
+    "cvss": 7.5,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+    "cwe": [
+      "CWE-20"
+    ],
+    "cpes": [],
+    "description": "Multiple malformed-packet handling vulnerabilities exist in a number of Nokia SAR OS control-plane protocols (BGP, FTP, Microwave, Multi-Chassis Firewall, LLDP, LSP Ping/Trace, OSPFv3, PCEP, PIM and SNMP). Successful exploitation can result in a denial of service when receiving specifically crafted malformed packets by causing the CPM card to reset",
+    "exploited": [],
+    "references": [
+      "https://www.nokia.com/we-are-nokia/security/product-security-advisory/cve-2026-144739/"
+    ],
+    "fetched": "2026-12-17T21:45:53Z"
+  },
+  {
+    "id": "cve:CVE-2026-140848",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-140848",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-07T11:17:33.047",
+    "last_modified": "2026-12-17T21:34:43.713",
+    "cvss": 7.5,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+    "cwe": [
+      "CWE-20"
+    ],
+    "cpes": [],
+    "description": "On certain Nokia 7750 SR platforms (SR-2s, SR-2se, SR-1x, SR-1se), a sustained flood of control-plane traffic may cause control protocol session flaps, resulting in a denial of service",
+    "exploited": [],
+    "references": [
+      "https://www.nokia.com/we-are-nokia/security/product-security-advisory/cve-2026-140848/"
+    ],
+    "fetched": "2026-12-17T21:45:53Z"
+  },
+  {
+    "id": "cve:CVE-2026-145318",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-145318",
+    "status": "Analyzed",
+    "published": "2026-12-08T18:23:58.227",
+    "last_modified": "2026-12-17T21:42:40.000",
+    "cvss": 7.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-122"
+    ],
+    "cpes": [
+      "microsoft:windows_10_1607",
+      "microsoft:windows_10_1809",
+      "microsoft:windows_10_21h2",
+      "microsoft:windows_10_22h2",
+      "microsoft:windows_11_24h2",
+      "microsoft:windows_11_25h2",
+      "microsoft:windows_11_26h1",
+      "microsoft:windows_11_26h2",
+      "microsoft:windows_server_2016",
+      "microsoft:windows_server_2019",
+      "microsoft:windows_server_2022",
+      "microsoft:windows_server_2025"
+    ],
+    "description": "Heap-based buffer overflow in Internet Explorer allows an authorized attacker to elevate privileges locally.",
+    "exploited": [],
+    "references": [
+      "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145318"
+    ],
+    "fetched": "2026-12-17T21:45:53Z",
+    "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
   }
 ]
