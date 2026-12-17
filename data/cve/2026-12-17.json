@@ -617,5 +617,57 @@
     ],
     "fetched": "2026-12-17T14:31:10Z",
     "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-133383",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-133383",
+    "status": "Undergoing Analysis",
+    "published": "2026-12-08T18:22:12.213",
+    "last_modified": "2026-12-17T14:43:09.837",
+    "cvss": 8.0,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:H/PR:H/UI:N/S:C/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-122"
+    ],
+    "cpes": [
+      "microsoft:sql_server_2022",
+      "microsoft:sql_server_2025"
+    ],
+    "description": "Heap-based buffer overflow in SQL Server allows an authorized attacker to execute code over a network.",
+    "exploited": [],
+    "references": [
+      "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-133383"
+    ],
+    "fetched": "2026-12-17T14:45:54Z",
+    "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-133384",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-133384",
+    "status": "Analyzed",
+    "published": "2026-12-08T18:22:12.380",
+    "last_modified": "2026-12-17T14:40:25.920",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-122"
+    ],
+    "cpes": [
+      "microsoft:sql_server_2022",
+      "microsoft:sql_server_2025"
+    ],
+    "description": "Heap-based buffer overflow in SQL Server allows an authorized attacker to elevate privileges over a network.",
+    "exploited": [],
+    "references": [
+      "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-133384"
+    ],
+    "fetched": "2026-12-17T14:45:54Z",
+    "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
   }
 ]

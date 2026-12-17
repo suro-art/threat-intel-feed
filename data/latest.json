@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T14:31:10Z",
+  "generated": "2026-12-17T14:45:54Z",
   "window_hours": 24,
   "news": [
     {
@@ -345,6 +345,36 @@
       "exploited": [],
       "tags": [],
       "fetched": "2026-12-17T13:45:53Z"
+    },
+    {
+      "id": "news:c88985c255f744c8",
+      "type": "news",
+      "source": "BleepingComputer",
+      "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
+      "published": "2026-12-17T14:27:54Z",
+      "summary": "Attackers are now exploiting a maximum-severity SAP NetWeaver vulnerability that lets them bypass authentication and impersonate other users. [...]",
+      "exploited": [],
+      "tags": [
+        "Security"
+      ],
+      "fetched": "2026-12-17T14:45:54Z"
+    },
+    {
+      "id": "news:cd897c8222e312b7",
+      "type": "news",
+      "source": "SecurityWeek",
+      "title": "Redis Development Systems Hacked, Customer Data Exposed",
+      "url": "https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/",
+      "published": "2026-12-17T14:41:17Z",
+      "summary": "A threat actor compromised Redis credentials and used them to push malicious workflows to internal and public repositories. The post Redis Development Systems Hacked, Customer Data Exposed appeared first on SecurityWeek .",
+      "exploited": [],
+      "tags": [
+        "Data Breaches",
+        "data breach",
+        "Redis"
+      ],
+      "fetched": "2026-12-17T14:45:54Z"
     },
     {
       "id": "news:49e7d9c0e64f60af",
@@ -4023,6 +4053,32 @@
         "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141660"
       ],
       "fetched": "2026-12-17T14:01:26Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-133384",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-133384",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:22:12.380",
+      "last_modified": "2026-12-17T14:40:25.920",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-122"
+      ],
+      "cpes": [
+        "microsoft:sql_server_2022",
+        "microsoft:sql_server_2025"
+      ],
+      "description": "Heap-based buffer overflow in SQL Server allows an authorized attacker to elevate privileges over a network.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-133384"
+      ],
+      "fetched": "2026-12-17T14:45:54Z",
       "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
@@ -10298,6 +10354,32 @@
       "fetched": "2026-12-16T21:31:12Z"
     },
     {
+      "id": "cve:CVE-2026-133383",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-133383",
+      "status": "Undergoing Analysis",
+      "published": "2026-12-08T18:22:12.213",
+      "last_modified": "2026-12-17T14:43:09.837",
+      "cvss": 8.0,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:H/PR:H/UI:N/S:C/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-122"
+      ],
+      "cpes": [
+        "microsoft:sql_server_2022",
+        "microsoft:sql_server_2025"
+      ],
+      "description": "Heap-based buffer overflow in SQL Server allows an authorized attacker to execute code over a network.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-133383"
+      ],
+      "fetched": "2026-12-17T14:45:54Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
       "id": "cve:CVE-2026-122908",
       "type": "cve",
       "source": "NVD",
@@ -14300,8 +14382,8 @@
     }
   ],
   "counts": {
-    "news": 57,
-    "cve": 547,
+    "news": 59,
+    "cve": 549,
     "osv": 6
   },
   "briefings": []
