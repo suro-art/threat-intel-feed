@@ -1,0 +1,75 @@
+[
+  {
+    "id": "cve:CVE-2026-149332",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-149332",
+    "status": "Received",
+    "published": "2026-12-17T00:18:41.103",
+    "last_modified": "2026-12-17T00:18:41.103",
+    "cvss": 7.2,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:H/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-22",
+      "CWE-434"
+    ],
+    "cpes": [],
+    "description": "Joomla Extension - joomboost.com - Path traversal and unrestricted file upload in documents in JoomCRM extension 1.0.0-6.4.9 - The documents feature did not prevent path traversal, checked only a part of the file extension, allowed shared documents to be changed by other members and stored documents in a folder accessible by URL.",
+    "exploited": [],
+    "references": [
+      "https://mysites.guru/blog/joomcrm-6-5-0-security-release/",
+      "https://www.joomboost.com/components-changelogs/146-joomcrm-changelog.html/release-1058",
+      "https://www.joomboost.com/joomla-components/143-joomcrm.html"
+    ],
+    "fetched": "2026-12-17T00:31:11Z"
+  },
+  {
+    "id": "cve:CVE-2026-149334",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-149334",
+    "status": "Received",
+    "published": "2026-12-17T00:18:41.343",
+    "last_modified": "2026-12-17T00:18:41.343",
+    "cvss": 9.2,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-89"
+    ],
+    "cpes": [],
+    "description": "Joomla Extension - joomboost.com - SQL injection in lead notifier in JoomCRM extension 1.0.0-6.4.9 - The lead notifier used form field values in SQL statements.",
+    "exploited": [],
+    "references": [
+      "https://mysites.guru/blog/joomcrm-6-5-0-security-release/",
+      "https://www.joomboost.com/components-changelogs/146-joomcrm-changelog.html/release-1058",
+      "https://www.joomboost.com/joomla-components/143-joomcrm.html"
+    ],
+    "fetched": "2026-12-17T00:31:11Z"
+  },
+  {
+    "id": "cve:CVE-2026-149339",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-149339",
+    "status": "Received",
+    "published": "2026-12-17T00:18:41.583",
+    "last_modified": "2026-12-17T00:18:41.583",
+    "cvss": 8.6,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:P/VC:H/VI:H/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-79"
+    ],
+    "cpes": [],
+    "description": "Joomla Extension - joomboost.com - Stored XSS in names, descriptions, social links and custom fields in JoomCRM extension 1.0.0-6.4.9 - Names, descriptions and social links in item headers, lists, print views and reports and custom field names and values on company, contact and deal pages were output without escaping.",
+    "exploited": [],
+    "references": [
+      "https://mysites.guru/blog/joomcrm-6-5-0-security-release/",
+      "https://www.joomboost.com/components-changelogs/146-joomcrm-changelog.html/release-1058",
+      "https://www.joomboost.com/joomla-components/143-joomcrm.html"
+    ],
+    "fetched": "2026-12-17T00:31:11Z"
+  }
+]
