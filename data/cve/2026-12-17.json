@@ -16875,5 +16875,222 @@
       "https://github.com/RackTables/racktables/commit/a3aa825f0689b1ac61b363024d46b217b132b83d"
     ],
     "fetched": "2026-12-17T18:31:12Z"
+  },
+  {
+    "id": "cve:CVE-2026-13160",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-13160",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-08T12:18:56.213",
+    "last_modified": "2026-12-17T18:34:21.723",
+    "cvss": 7.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-664"
+    ],
+    "cpes": [],
+    "description": "An unprivileged local process can leave an affected Arm Mali GPU in an incorrect state when the system switches virtual machines.\n\n\n\nAffected products and versions\nMali-G78AE (all versions).\nMali G2-Pro, Mali G2-Premium, Mali G2-Ultra NX (versions before r0p2).",
+    "exploited": [],
+    "references": [
+      "https://support.arm.com/documentation/112525/"
+    ],
+    "fetched": "2026-12-17T18:45:57Z"
+  },
+  {
+    "id": "cve:CVE-2026-19095",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-19095",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-08T12:19:06.410",
+    "last_modified": "2026-12-17T18:34:21.723",
+    "cvss": 7.1,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [],
+    "description": "An unprivileged local process can access freed memory through GPU memory operations in the affected Arm Mali Kbase kernel drivers.\n\n\n\nAffected products and versions\nBifrost GPU Kbase Kernel Driver (r43p0 through r49p5, r50p0 through r51p0, r54p1 through r54p2).\nValhall GPU Kbase Kernel Driver, Arm 5th Gen GPU Architecture Kbase Kernel Driver (r43p0 through r49p5, r50p0 through r54p3, r55p0 through r56p0).",
+    "exploited": [],
+    "references": [
+      "https://support.arm.com/documentation/112525/"
+    ],
+    "fetched": "2026-12-17T18:45:57Z"
+  },
+  {
+    "id": "cve:CVE-2026-19096",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-19096",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-08T12:19:06.520",
+    "last_modified": "2026-12-17T18:34:21.723",
+    "cvss": 7.1,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [],
+    "description": "An unprivileged local process can access freed memory through GPU memory operations in the affected Arm Mali Kbase kernel drivers.\n\n\n\nAffected products and versions\nValhall GPU Kbase Kernel Driver (r40p0 through r49p5, r50p0 through r54p3, r55p0 through r56p0).\nArm 5th Gen GPU Architecture Kbase Kernel Driver (r41p0 through r49p5, r50p0 through r54p3, r55p0 through r56p0).",
+    "exploited": [],
+    "references": [
+      "https://support.arm.com/documentation/112525/"
+    ],
+    "fetched": "2026-12-17T18:45:57Z"
+  },
+  {
+    "id": "cve:CVE-2026-7478",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-7478",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-08T12:19:06.660",
+    "last_modified": "2026-12-17T18:34:21.723",
+    "cvss": 7.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [],
+    "description": "An unprivileged local process can access freed memory through GPU memory operations in the affected Arm Mali Kbase kernel drivers.\n\n\n\nAffected products and versions\nValhall GPU Kbase Kernel Driver, Arm 5th Gen GPU Architecture Kbase Kernel Driver (r41p0 through r49p5, r50p0 through r54p3, r55p0 through r56p0).",
+    "exploited": [],
+    "references": [
+      "https://support.arm.com/documentation/112525/"
+    ],
+    "fetched": "2026-12-17T18:45:57Z"
+  },
+  {
+    "id": "cve:CVE-2026-133381",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-133381",
+    "status": "Analyzed",
+    "published": "2026-12-08T18:22:11.860",
+    "last_modified": "2026-12-17T18:42:48.927",
+    "cvss": 8.5,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:C/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-122"
+    ],
+    "cpes": [
+      "microsoft:sql_server_2017",
+      "microsoft:sql_server_2019",
+      "microsoft:sql_server_2022",
+      "microsoft:sql_server_2025"
+    ],
+    "description": "Heap-based buffer overflow in SQL Server allows an authorized attacker to execute code over a network.",
+    "exploited": [],
+    "references": [
+      "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-133381"
+    ],
+    "fetched": "2026-12-17T18:45:57Z",
+    "changes": "NVD Initial Analysis: added CVSS V3.1 score, affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-145324",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-145324",
+    "status": "Analyzed",
+    "published": "2026-12-08T18:23:59.590",
+    "last_modified": "2026-12-17T18:44:20.640",
+    "cvss": 7.5,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:A/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [
+      "microsoft:windows_10_1607",
+      "microsoft:windows_10_1809",
+      "microsoft:windows_10_21h2",
+      "microsoft:windows_10_22h2",
+      "microsoft:windows_11_24h2",
+      "microsoft:windows_11_25h2",
+      "microsoft:windows_11_26h1",
+      "microsoft:windows_11_26h2",
+      "microsoft:windows_server_2016",
+      "microsoft:windows_server_2019",
+      "microsoft:windows_server_2022",
+      "microsoft:windows_server_2025"
+    ],
+    "description": "Use after free in Windows Remote POS Driver allows an unauthorized attacker to execute code over an adjacent network.",
+    "exploited": [],
+    "references": [
+      "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145324"
+    ],
+    "fetched": "2026-12-17T18:45:57Z",
+    "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-145325",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-145325",
+    "status": "Analyzed",
+    "published": "2026-12-08T18:23:59.803",
+    "last_modified": "2026-12-17T18:43:04.050",
+    "cvss": 7.0,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [
+      "microsoft:windows_10_1607",
+      "microsoft:windows_10_1809",
+      "microsoft:windows_10_21h2",
+      "microsoft:windows_10_22h2",
+      "microsoft:windows_11_24h2",
+      "microsoft:windows_11_25h2",
+      "microsoft:windows_11_26h1",
+      "microsoft:windows_11_26h2",
+      "microsoft:windows_server_2016",
+      "microsoft:windows_server_2019",
+      "microsoft:windows_server_2022",
+      "microsoft:windows_server_2025"
+    ],
+    "description": "Use after free in Windows Link Layer Topology Discovery Protocol allows an authorized attacker to elevate privileges locally.",
+    "exploited": [],
+    "references": [
+      "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145325"
+    ],
+    "fetched": "2026-12-17T18:45:57Z",
+    "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-145331",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-145331",
+    "status": "Analyzed",
+    "published": "2026-12-08T18:24:01.150",
+    "last_modified": "2026-12-17T18:41:49.220",
+    "cvss": 7.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-122"
+    ],
+    "cpes": [
+      "microsoft:windows_11_24h2",
+      "microsoft:windows_11_25h2",
+      "microsoft:windows_11_26h1",
+      "microsoft:windows_11_26h2",
+      "microsoft:windows_server_2025"
+    ],
+    "description": "Heap-based buffer overflow in Windows exFAT File System allows an authorized attacker to elevate privileges locally.",
+    "exploited": [],
+    "references": [
+      "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145331"
+    ],
+    "fetched": "2026-12-17T18:45:57Z",
+    "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
   }
 ]
