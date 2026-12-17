@@ -22119,5 +22119,171 @@
     ],
     "fetched": "2026-12-17T21:01:21Z",
     "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-144689",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-144689",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-08T11:17:35.927",
+    "last_modified": "2026-12-17T21:07:15.120",
+    "cvss": 7.5,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+    "cwe": [
+      "CWE-122"
+    ],
+    "cpes": [],
+    "description": "A heap-based buffer overflow exists in the DSA signature verification of RNP when it is built with the OpenSSL backend (`pgp::dsa::Key::verify()` in `src/lib/crypto/dsa_ossl.cpp`). The function encodes the signature values r and s into a heap buffer whose size is derived from the q parameter of the key, without first checking that r and s lie within the range that q defines. A crafted signature whose values exceed that range makes the encoding write past the end of the buffer. A process that verifies an attacker-supplied DSA signature, for example when checking a detached signature or a signed message, is therefore exposed to memory corruption and a crash. Builds that use the Botan backend are not affected.",
+    "exploited": [],
+    "references": [
+      "https://github.com/rnpgp/rnp/pull/2506",
+      "https://github.com/rnpgp/rnp/releases/tag/v0.19.0",
+      "https://github.com/rnpgp/rnp/security/advisories/GHSA-45gc-pqf8-xjf9"
+    ],
+    "fetched": "2026-12-17T21:16:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-144690",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-144690",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-08T11:17:36.153",
+    "last_modified": "2026-12-17T21:07:15.120",
+    "cvss": 7.5,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+    "cwe": [
+      "CWE-203"
+    ],
+    "cpes": [],
+    "description": "When RNP decrypts a message whose session key is encrypted to a public key (a version 3 PKESK packet) and whose data uses the legacy CFB encryption with a Modification Detection Code, it compares the two quick-check bytes of the decrypted session key and returns when they differ, before it has verified the Modification Detection Code. The caller can therefore tell a wrong session key apart from a tampered message. This is the quick-check oracle that RFC 4880 describes: an attacker who can submit chosen ciphertexts to a decryption service and observe the two different outcomes can test candidate session keys against a captured message and thereby decrypt it without the private key. The password-based path has the same early return.",
+    "exploited": [],
+    "references": [
+      "https://github.com/rnpgp/rnp/releases/tag/v0.19.0",
+      "https://github.com/rnpgp/rnp/security/advisories/GHSA-6vr8-2f6h-j5q2"
+    ],
+    "fetched": "2026-12-17T21:16:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-144697",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-144697",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-08T11:17:37.470",
+    "last_modified": "2026-12-17T21:07:15.120",
+    "cvss": 7.5,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+    "cwe": [
+      "CWE-409"
+    ],
+    "cpes": [],
+    "description": "The streaming decompressor `compressed_src_read()` in `src/librepgp/stream-parse.cpp` inflates Compressed Data packets (ZIP, ZLIB and BZIP2) without any limit on the total decompressed output or on the compression ratio. When RNP verifies or decrypts a message, it drains the compressed stream to its end and forwards every decompressed byte, so the volume of decompressed data is dictated only by the message. A message of about one mebibyte can expand to about one gibibyte, consuming CPU, memory and I/O in the host process; repeated or concurrent processing of such messages denies service to any application built on the library, including the command-line tools.",
+    "exploited": [],
+    "references": [
+      "https://github.com/rnpgp/rnp/pull/2555",
+      "https://github.com/rnpgp/rnp/releases/tag/v0.19.0"
+    ],
+    "fetched": "2026-12-17T21:16:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-145700",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-145700",
+    "status": "Analyzed",
+    "published": "2026-12-08T18:24:04.760",
+    "last_modified": "2026-12-17T21:11:49.160",
+    "cvss": 9.8,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-122"
+    ],
+    "cpes": [
+      "microsoft:tunnel"
+    ],
+    "description": "Heap-based buffer overflow in Microsoft Intune allows an unauthorized attacker to execute code over a network.",
+    "exploited": [],
+    "references": [
+      "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145700"
+    ],
+    "fetched": "2026-12-17T21:16:14Z",
+    "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-145703",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-145703",
+    "status": "Analyzed",
+    "published": "2026-12-08T18:24:05.410",
+    "last_modified": "2026-12-17T21:08:08.707",
+    "cvss": 7.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-59"
+    ],
+    "cpes": [
+      "microsoft:windows_10_1809",
+      "microsoft:windows_10_21h2",
+      "microsoft:windows_10_22h2",
+      "microsoft:windows_11_24h2",
+      "microsoft:windows_11_25h2",
+      "microsoft:windows_11_26h1",
+      "microsoft:windows_11_26h2",
+      "microsoft:windows_server_2016",
+      "microsoft:windows_server_2019",
+      "microsoft:windows_server_2022",
+      "microsoft:windows_server_2025"
+    ],
+    "description": "Improper link resolution before file access ('link following') in Content Delivery Manager allows an authorized attacker to elevate privileges locally.",
+    "exploited": [],
+    "references": [
+      "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145703"
+    ],
+    "fetched": "2026-12-17T21:16:14Z",
+    "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-145704",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-145704",
+    "status": "Analyzed",
+    "published": "2026-12-08T18:24:06.803",
+    "last_modified": "2026-12-17T21:06:37.013",
+    "cvss": 7.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-59"
+    ],
+    "cpes": [
+      "microsoft:windows_10_1607",
+      "microsoft:windows_10_1809",
+      "microsoft:windows_10_21h2",
+      "microsoft:windows_10_22h2",
+      "microsoft:windows_11_24h2",
+      "microsoft:windows_11_25h2",
+      "microsoft:windows_11_26h1",
+      "microsoft:windows_11_26h2",
+      "microsoft:windows_server_2016",
+      "microsoft:windows_server_2019",
+      "microsoft:windows_server_2022",
+      "microsoft:windows_server_2025"
+    ],
+    "description": "Improper link resolution before file access ('link following') in Winlogon allows an authorized attacker to elevate privileges locally.",
+    "exploited": [],
+    "references": [
+      "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145704"
+    ],
+    "fetched": "2026-12-17T21:16:14Z",
+    "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
   }
 ]

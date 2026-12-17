@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T21:01:21Z",
+  "generated": "2026-12-17T21:16:14Z",
   "window_hours": 24,
   "news": [
     {
@@ -728,43 +728,16 @@
       "fetched": "2026-12-17T21:01:21Z"
     },
     {
-      "id": "news:af70d9bd71e2e700",
-      "type": "news",
-      "source": "BleepingComputer",
-      "title": "Resy dining reservation service taken offline after security incident",
-      "url": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
-      "published": "2026-12-16T20:46:03Z",
-      "summary": "Resy has confirmed it's investigating suspicious activity on its systems that knocked its restaurant booking service offline for more than seven hours on Wednesday. [...]",
-      "exploited": [],
-      "tags": [
-        "Security",
-        "Business"
-      ],
-      "fetched": "2026-12-16T21:01:30Z"
-    },
-    {
-      "id": "news:ea0db5bbce824761",
+      "id": "news:7d4a20c0a9ff0667",
       "type": "news",
       "source": "Kevin Beaumont (Mastodon)",
-      "title": "People: we’re in dire need of money to eat food and survive Some billionaire: have a token gesture",
-      "url": "https://cyberplace.social/@GossiTheDog/117798023128749123",
-      "published": "2026-12-16T21:06:26Z",
-      "summary": "People: we’re in dire need of money to eat food and survive Some billionaire: have a token gesture",
+      "title": "Quite like how Cisco’s ASA vulns were patched in September 2026’s release, which they failed to mention yesterday when they finally told cus…",
+      "url": "https://cyberplace.social/@GossiTheDog/117803665895654135",
+      "published": "2026-12-17T21:01:28Z",
+      "summary": "Quite like how Cisco’s ASA vulns were patched in September 2026’s release, which they failed to mention yesterday when they finally told customers about them. They failed to allocate CVEs in September too. Exploitation started in November, but they failed to tell customers too.",
       "exploited": [],
       "tags": [],
-      "fetched": "2026-12-16T21:15:54Z"
-    },
-    {
-      "id": "news:063d460ef38c4f9e",
-      "type": "news",
-      "source": "Kevin Beaumont (Mastodon)",
-      "title": "He’s resurrected this ‘idea’ again",
-      "url": "https://cyberplace.social/@GossiTheDog/117798008919589492",
-      "published": "2026-12-16T21:02:50Z",
-      "summary": "He’s resurrected this ‘idea’ again",
-      "exploited": [],
-      "tags": [],
-      "fetched": "2026-12-16T21:15:54Z"
+      "fetched": "2026-12-17T21:16:14Z"
     },
     {
       "id": "news:200d3fcfc05aaeb7",
@@ -924,21 +897,6 @@
       "description": "Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow an attacker to register a username matching a reserved identity and gain temporary, unintended elevated access. The issue affects default, unhardened self-hosted deployments when self-service registration is exposed in the top-level realm, including certain deployments using PingIDM or ForgeOps.",
       "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
       "fetched": "2026-12-17T20:15:56Z"
-    },
-    {
-      "id": "kev:CVE-2026-145705",
-      "type": "kev",
-      "source": "CISA KEV",
-      "cve_id": "CVE-2026-145705",
-      "vendor": "Microsoft",
-      "product": "Windows",
-      "title": "Microsoft Windows Out-of-bounds Read Vulnerability",
-      "date_added": "2026-12-16",
-      "due_date": "2026-12-19",
-      "ransomware_use": "Unknown",
-      "description": "Microsoft Windows contains an out-of-bounds read vulnerability in HTTP.sys that allows an unauthenticated remote attacker to disclose sensitive memory by sending crafted HTTP requests.",
-      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "fetched": "2026-12-16T21:01:30Z"
     },
     {
       "id": "cve:CVE-2026-116373",
@@ -2649,6 +2607,31 @@
       "fetched": "2026-12-17T20:31:17Z"
     },
     {
+      "id": "cve:CVE-2026-145700",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-145700",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:24:04.760",
+      "last_modified": "2026-12-17T21:11:49.160",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-122"
+      ],
+      "cpes": [
+        "microsoft:tunnel"
+      ],
+      "description": "Heap-based buffer overflow in Microsoft Intune allows an unauthorized attacker to execute code over a network.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145700"
+      ],
+      "fetched": "2026-12-17T21:16:14Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
       "id": "cve:CVE-2026-123794",
       "type": "cve",
       "source": "NVD",
@@ -3193,162 +3176,6 @@
         "https://issues.chromium.org/issues/584036299"
       ],
       "fetched": "2026-12-17T20:45:56Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
-    },
-    {
-      "id": "cve:CVE-2026-141800",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-141800",
-      "status": "Analyzed",
-      "published": "2026-12-09T07:21:39.240",
-      "last_modified": "2026-12-16T21:13:46.287",
-      "cvss": 9.6,
-      "severity": "CRITICAL",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-863"
-      ],
-      "cpes": [
-        "google:chrome"
-      ],
-      "description": "Incorrect authorization in FileSystem in Google Chrome prior to 158.0.8127.107 allowed a remote attacker leveraging social engineering to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Low)",
-      "exploited": [],
-      "references": [
-        "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html",
-        "https://issues.chromium.org/issues/576632066"
-      ],
-      "fetched": "2026-12-16T21:15:54Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
-    },
-    {
-      "id": "cve:CVE-2026-141803",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-141803",
-      "status": "Analyzed",
-      "published": "2026-12-09T07:21:39.750",
-      "last_modified": "2026-12-16T21:13:23.540",
-      "cvss": 9.6,
-      "severity": "CRITICAL",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-787"
-      ],
-      "cpes": [
-        "google:chrome"
-      ],
-      "description": "Out of bounds write in Dawn in Google Chrome prior to 158.0.8127.107 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
-      "exploited": [],
-      "references": [
-        "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html",
-        "https://issues.chromium.org/issues/583083283"
-      ],
-      "fetched": "2026-12-16T21:15:54Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
-    },
-    {
-      "id": "cve:CVE-2026-141805",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-141805",
-      "status": "Analyzed",
-      "published": "2026-12-09T07:21:40.110",
-      "last_modified": "2026-12-16T21:12:50.503",
-      "cvss": 9.6,
-      "severity": "CRITICAL",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-416"
-      ],
-      "cpes": [
-        "google:chrome"
-      ],
-      "description": "Use after free in Selection in Google Chrome on on Android prior to 158.0.8127.107 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
-      "exploited": [],
-      "references": [
-        "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html",
-        "https://issues.chromium.org/issues/539012373"
-      ],
-      "fetched": "2026-12-16T21:15:54Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
-    },
-    {
-      "id": "cve:CVE-2026-141806",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-141806",
-      "status": "Analyzed",
-      "published": "2026-12-09T07:21:40.327",
-      "last_modified": "2026-12-16T21:12:22.833",
-      "cvss": 9.6,
-      "severity": "CRITICAL",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-863"
-      ],
-      "cpes": [
-        "google:chrome"
-      ],
-      "description": "Incorrect authorization in FileSystem in Google Chrome prior to 158.0.8127.107 allowed a remote attacker leveraging social engineering to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Low)",
-      "exploited": [],
-      "references": [
-        "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html",
-        "https://issues.chromium.org/issues/569370393"
-      ],
-      "fetched": "2026-12-16T21:15:54Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
-    },
-    {
-      "id": "cve:CVE-2026-148114",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-148114",
-      "status": "Analyzed",
-      "published": "2026-12-09T07:23:38.237",
-      "last_modified": "2026-12-16T21:11:18.493",
-      "cvss": 9.6,
-      "severity": "CRITICAL",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-416"
-      ],
-      "cpes": [
-        "google:chrome"
-      ],
-      "description": "Use after free in Contextual Tasks in Google Chrome prior to 159.0.8154.58 allowed a remote attacker to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
-      "exploited": [],
-      "references": [
-        "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01009249016.html",
-        "https://issues.chromium.org/issues/573368237"
-      ],
-      "fetched": "2026-12-16T21:15:54Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
-    },
-    {
-      "id": "cve:CVE-2026-148121",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-148121",
-      "status": "Analyzed",
-      "published": "2026-12-09T07:23:39.447",
-      "last_modified": "2026-12-16T21:10:35.357",
-      "cvss": 9.6,
-      "severity": "CRITICAL",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-416"
-      ],
-      "cpes": [
-        "google:chrome"
-      ],
-      "description": "Use after free in Permissions in Google Chrome prior to 159.0.8154.58 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
-      "exploited": [],
-      "references": [
-        "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01009249016.html",
-        "https://issues.chromium.org/issues/577322954"
-      ],
-      "fetched": "2026-12-16T21:15:54Z",
       "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
@@ -8517,200 +8344,6 @@
       "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
-      "id": "cve:CVE-2026-130284",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-130284",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:21:54.377",
-      "last_modified": "2026-12-16T21:15:44.160",
-      "cvss": 8.8,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-122"
-      ],
-      "cpes": [
-        "microsoft:365_apps",
-        "microsoft:microsoft_365",
-        "microsoft:office_2021",
-        "microsoft:office_2024",
-        "microsoft:office_online_server"
-      ],
-      "description": "Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130284"
-      ],
-      "fetched": "2026-12-16T21:15:54Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
-    },
-    {
-      "id": "cve:CVE-2026-130285",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-130285",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:21:54.600",
-      "last_modified": "2026-12-16T21:13:01.497",
-      "cvss": 8.8,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-122"
-      ],
-      "cpes": [
-        "microsoft:365_apps",
-        "microsoft:microsoft_365",
-        "microsoft:office_2021",
-        "microsoft:office_2024",
-        "microsoft:office_online_server"
-      ],
-      "description": "Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130285"
-      ],
-      "fetched": "2026-12-16T21:15:54Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
-    },
-    {
-      "id": "cve:CVE-2026-130287",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-130287",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:21:55.723",
-      "last_modified": "2026-12-16T21:04:09.530",
-      "cvss": 8.8,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-122"
-      ],
-      "cpes": [
-        "microsoft:365_apps",
-        "microsoft:microsoft_365",
-        "microsoft:office_2021",
-        "microsoft:office_2024",
-        "microsoft:office_online_server"
-      ],
-      "description": "Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130287"
-      ],
-      "fetched": "2026-12-16T21:15:54Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
-    },
-    {
-      "id": "cve:CVE-2026-130289",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-130289",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:21:56.167",
-      "last_modified": "2026-12-16T21:03:03.633",
-      "cvss": 8.8,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-122"
-      ],
-      "cpes": [
-        "microsoft:365_apps",
-        "microsoft:microsoft_365",
-        "microsoft:office_2021",
-        "microsoft:office_2024",
-        "microsoft:office_online_server"
-      ],
-      "description": "Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130289"
-      ],
-      "fetched": "2026-12-16T21:15:54Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
-    },
-    {
-      "id": "cve:CVE-2026-141801",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-141801",
-      "status": "Analyzed",
-      "published": "2026-12-09T07:21:39.390",
-      "last_modified": "2026-12-16T21:13:39.523",
-      "cvss": 8.8,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-416"
-      ],
-      "cpes": [
-        "google:chrome"
-      ],
-      "description": "Use after free in Media in Google Chrome prior to 158.0.8127.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
-      "exploited": [],
-      "references": [
-        "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html",
-        "https://issues.chromium.org/issues/582925571"
-      ],
-      "fetched": "2026-12-16T21:15:54Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
-    },
-    {
-      "id": "cve:CVE-2026-148115",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-148115",
-      "status": "Analyzed",
-      "published": "2026-12-09T07:23:38.440",
-      "last_modified": "2026-12-16T21:11:12.143",
-      "cvss": 8.8,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-122"
-      ],
-      "cpes": [
-        "google:chrome"
-      ],
-      "description": "Buffer overflow in Turbolev in Google Chrome prior to 159.0.8154.58 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
-      "exploited": [],
-      "references": [
-        "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01009249016.html",
-        "https://issues.chromium.org/issues/587040689"
-      ],
-      "fetched": "2026-12-16T21:15:54Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
-    },
-    {
-      "id": "cve:CVE-2026-148117",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-148117",
-      "status": "Analyzed",
-      "published": "2026-12-09T07:23:38.760",
-      "last_modified": "2026-12-16T21:10:56.967",
-      "cvss": 8.8,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-416"
-      ],
-      "cpes": [
-        "google:chrome"
-      ],
-      "description": "Use after free in Ruby in Google Chrome prior to 159.0.8154.58 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
-      "exploited": [],
-      "references": [
-        "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01009249016.html",
-        "https://issues.chromium.org/issues/578672563"
-      ],
-      "fetched": "2026-12-16T21:15:54Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
-    },
-    {
       "id": "cve:CVE-2026-130281",
       "type": "cve",
       "source": "NVD",
@@ -12986,32 +12619,6 @@
         "https://issues.chromium.org/issues/575087049"
       ],
       "fetched": "2026-12-17T20:45:56Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
-    },
-    {
-      "id": "cve:CVE-2026-141804",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-141804",
-      "status": "Analyzed",
-      "published": "2026-12-09T07:21:39.903",
-      "last_modified": "2026-12-16T21:13:14.223",
-      "cvss": 8.3,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-416"
-      ],
-      "cpes": [
-        "google:chrome"
-      ],
-      "description": "Use after free in Mobile in Google Chrome on on iOS prior to 158.0.8127.107 allowed a remote attacker who had compromised the renderer process to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
-      "exploited": [],
-      "references": [
-        "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html",
-        "https://issues.chromium.org/issues/587014421"
-      ],
-      "fetched": "2026-12-16T21:15:54Z",
       "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
@@ -17701,6 +17308,77 @@
       "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
+      "id": "cve:CVE-2026-145703",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-145703",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:24:05.410",
+      "last_modified": "2026-12-17T21:08:08.707",
+      "cvss": 7.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-59"
+      ],
+      "cpes": [
+        "microsoft:windows_10_1809",
+        "microsoft:windows_10_21h2",
+        "microsoft:windows_10_22h2",
+        "microsoft:windows_11_24h2",
+        "microsoft:windows_11_25h2",
+        "microsoft:windows_11_26h1",
+        "microsoft:windows_11_26h2",
+        "microsoft:windows_server_2016",
+        "microsoft:windows_server_2019",
+        "microsoft:windows_server_2022",
+        "microsoft:windows_server_2025"
+      ],
+      "description": "Improper link resolution before file access ('link following') in Content Delivery Manager allows an authorized attacker to elevate privileges locally.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145703"
+      ],
+      "fetched": "2026-12-17T21:16:14Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-145704",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-145704",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:24:06.803",
+      "last_modified": "2026-12-17T21:06:37.013",
+      "cvss": 7.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-59"
+      ],
+      "cpes": [
+        "microsoft:windows_10_1607",
+        "microsoft:windows_10_1809",
+        "microsoft:windows_10_21h2",
+        "microsoft:windows_10_22h2",
+        "microsoft:windows_11_24h2",
+        "microsoft:windows_11_25h2",
+        "microsoft:windows_11_26h1",
+        "microsoft:windows_11_26h2",
+        "microsoft:windows_server_2016",
+        "microsoft:windows_server_2019",
+        "microsoft:windows_server_2022",
+        "microsoft:windows_server_2025"
+      ],
+      "description": "Improper link resolution before file access ('link following') in Winlogon allows an authorized attacker to elevate privileges locally.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145704"
+      ],
+      "fetched": "2026-12-17T21:16:14Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
       "id": "cve:CVE-2026-125516",
       "type": "cve",
       "source": "NVD",
@@ -21482,32 +21160,74 @@
       "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
-      "id": "cve:CVE-2026-130291",
+      "id": "cve:CVE-2026-144689",
       "type": "cve",
       "source": "NVD",
-      "cve_id": "CVE-2026-130291",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:21:56.393",
-      "last_modified": "2026-12-16T20:58:15.343",
+      "cve_id": "CVE-2026-144689",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-08T11:17:35.927",
+      "last_modified": "2026-12-17T21:07:15.120",
       "cvss": 7.5,
       "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
       "cwe": [
         "CWE-122"
       ],
-      "cpes": [
-        "microsoft:365_apps",
-        "microsoft:microsoft_365",
-        "microsoft:office_2021",
-        "microsoft:office_2024"
-      ],
-      "description": "Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
+      "cpes": [],
+      "description": "A heap-based buffer overflow exists in the DSA signature verification of RNP when it is built with the OpenSSL backend (`pgp::dsa::Key::verify()` in `src/lib/crypto/dsa_ossl.cpp`). The function encodes the signature values r and s into a heap buffer whose size is derived from the q parameter of the key, without first checking that r and s lie within the range that q defines. A crafted signature whose values exceed that range makes the encoding write past the end of the buffer. A process that verifies an attacker-supplied DSA signature, for example when checking a detached signature or a signed message, is therefore exposed to memory corruption and a crash. Builds that use the Botan backend are not affected.",
       "exploited": [],
       "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130291"
+        "https://github.com/rnpgp/rnp/pull/2506",
+        "https://github.com/rnpgp/rnp/releases/tag/v0.19.0",
+        "https://github.com/rnpgp/rnp/security/advisories/GHSA-45gc-pqf8-xjf9"
       ],
-      "fetched": "2026-12-16T21:01:30Z",
-      "changes": "NVD Initial Analysis: added CVSS V3.1 score, affected products (CPE), reference tags"
+      "fetched": "2026-12-17T21:16:14Z"
+    },
+    {
+      "id": "cve:CVE-2026-144690",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-144690",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-08T11:17:36.153",
+      "last_modified": "2026-12-17T21:07:15.120",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "cwe": [
+        "CWE-203"
+      ],
+      "cpes": [],
+      "description": "When RNP decrypts a message whose session key is encrypted to a public key (a version 3 PKESK packet) and whose data uses the legacy CFB encryption with a Modification Detection Code, it compares the two quick-check bytes of the decrypted session key and returns when they differ, before it has verified the Modification Detection Code. The caller can therefore tell a wrong session key apart from a tampered message. This is the quick-check oracle that RFC 4880 describes: an attacker who can submit chosen ciphertexts to a decryption service and observe the two different outcomes can test candidate session keys against a captured message and thereby decrypt it without the private key. The password-based path has the same early return.",
+      "exploited": [],
+      "references": [
+        "https://github.com/rnpgp/rnp/releases/tag/v0.19.0",
+        "https://github.com/rnpgp/rnp/security/advisories/GHSA-6vr8-2f6h-j5q2"
+      ],
+      "fetched": "2026-12-17T21:16:14Z"
+    },
+    {
+      "id": "cve:CVE-2026-144697",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-144697",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-08T11:17:37.470",
+      "last_modified": "2026-12-17T21:07:15.120",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "cwe": [
+        "CWE-409"
+      ],
+      "cpes": [],
+      "description": "The streaming decompressor `compressed_src_read()` in `src/librepgp/stream-parse.cpp` inflates Compressed Data packets (ZIP, ZLIB and BZIP2) without any limit on the total decompressed output or on the compression ratio. When RNP verifies or decrypts a message, it drains the compressed stream to its end and forwards every decompressed byte, so the volume of decompressed data is dictated only by the message. A message of about one mebibyte can expand to about one gibibyte, consuming CPU, memory and I/O in the host process; repeated or concurrent processing of such messages denies service to any application built on the library, including the command-line tools.",
+      "exploited": [],
+      "references": [
+        "https://github.com/rnpgp/rnp/pull/2555",
+        "https://github.com/rnpgp/rnp/releases/tag/v0.19.0"
+      ],
+      "fetched": "2026-12-17T21:16:14Z"
     },
     {
       "id": "cve:CVE-2026-151151",
@@ -27602,24 +27322,6 @@
   ],
   "osv": [
     {
-      "id": "osv:MAL-2026-21930",
-      "type": "osv",
-      "source": "OSV.dev",
-      "osv_id": "MAL-2026-21930",
-      "ecosystem": "npm",
-      "packages": [
-        "bootstrapper-takata"
-      ],
-      "malicious": true,
-      "severity": "MALICIOUS",
-      "aliases": [],
-      "title": "Malicious code in bootstrapper-takata (npm)",
-      "description": "--- _-= Per source details. Do not edit below this line.=-_ ## Source: amazon-inspector (cd95406510334932992a408982728f73f4b87e121332ca1ea16d20746754c575) The package declares a `preinstall` hook (\"preinstall\": \"node index.js\") that runs automatically on `npm install`. index.js collects os.hostname(), os.homedir() and __dirname, hex-encodes the resulting JSON, splits it into DNS labels and resolves them as subdomains under the hardcoded suffix `.dns.thewhybee.com`, forcing resolution through the nameserver `dns1.thewhybee.com` with a fallback to 8.8.8.8. The package provides no functional code beyond this beacon. index.js additionally contains a hostname gate that exits early when the machine name matches a specific hardcoded value, suppressing the beacon on that one host. The effect is that installing the package transmits the installer's hostname, home directory and install path off-host to infrastructure the installer did not configure, with no disclosure and no opt-out.",
-      "published": "2026-12-16T20:35:47Z",
-      "url": "https://osv.dev/vulnerability/MAL-2026-21930",
-      "fetched": "2026-12-16T21:01:30Z"
-    },
-    {
       "id": "osv:MAL-2026-21939",
       "type": "osv",
       "source": "OSV.dev",
@@ -27675,9 +27377,9 @@
     }
   ],
   "counts": {
-    "news": 62,
-    "cve": 1092,
-    "osv": 4
+    "news": 60,
+    "cve": 1082,
+    "osv": 3
   },
   "briefings": []
 }
