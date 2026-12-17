@@ -553,5 +553,69 @@
     ],
     "fetched": "2026-12-17T14:15:51Z",
     "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-122883",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-122883",
+    "status": "Analyzed",
+    "published": "2026-12-08T18:19:49.257",
+    "last_modified": "2026-12-17T14:27:51.890",
+    "cvss": 7.5,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+    "cwe": [
+      "CWE-125"
+    ],
+    "cpes": [
+      "microsoft:windows_server_2016",
+      "microsoft:windows_server_2019",
+      "microsoft:windows_server_2022",
+      "microsoft:windows_server_2025"
+    ],
+    "description": "Out-of-bounds read in Windows DNS allows an unauthorized attacker to disclose information over a network.",
+    "exploited": [],
+    "references": [
+      "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122883"
+    ],
+    "fetched": "2026-12-17T14:31:10Z",
+    "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-122891",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-122891",
+    "status": "Analyzed",
+    "published": "2026-12-08T18:19:49.700",
+    "last_modified": "2026-12-17T14:27:04.010",
+    "cvss": 7.0,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-362"
+    ],
+    "cpes": [
+      "microsoft:windows_10_1607",
+      "microsoft:windows_10_1809",
+      "microsoft:windows_10_21h2",
+      "microsoft:windows_10_22h2",
+      "microsoft:windows_11_24h2",
+      "microsoft:windows_11_25h2",
+      "microsoft:windows_11_26h1",
+      "microsoft:windows_11_26h2",
+      "microsoft:windows_server_2016",
+      "microsoft:windows_server_2019",
+      "microsoft:windows_server_2022",
+      "microsoft:windows_server_2025"
+    ],
+    "description": "Concurrent execution using shared resource with improper synchronization ('race condition') in Windows Update Stack allows an authorized attacker to elevate privileges locally.",
+    "exploited": [],
+    "references": [
+      "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122891"
+    ],
+    "fetched": "2026-12-17T14:31:10Z",
+    "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
   }
 ]
