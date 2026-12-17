@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T18:16:00Z",
+  "generated": "2026-12-17T18:31:12Z",
   "window_hours": 24,
   "news": [
     {
@@ -1544,6 +1544,55 @@
       "fetched": "2026-12-17T16:46:00Z"
     },
     {
+      "id": "cve:CVE-2026-155139",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-155139",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-17T18:18:35.277",
+      "last_modified": "2026-12-17T18:18:35.423",
+      "cvss": 9.9,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-269"
+      ],
+      "cpes": [],
+      "description": "Source review identified potential node compromise through Kernel Module Management's BootModuleConfig resources. A tenant-supplied MachineConfig, pool and worker image can cause the operator to change cluster-scoped boot configuration and run a selected image with elevated node privileges. Separate Module paths involve privileged workloads and unrestricted node selection. These actions may cross the tenant's namespace and node authorization boundaries.",
+      "exploited": [],
+      "references": [
+        "https://access.redhat.com/kb/7151436",
+        "https://access.redhat.com/security/cve/CVE-2026-133354",
+        "https://access.redhat.com/security/cve/CVE-2026-155139",
+        "https://access.redhat.com/security/vulnerabilities/RHSB-2026-022",
+        "https://bugzilla.redhat.com/show_bug.cgi?id=2596789"
+      ],
+      "fetched": "2026-12-17T18:31:12Z"
+    },
+    {
+      "id": "cve:CVE-2026-74910",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-74910",
+      "status": "Received",
+      "published": "2026-12-17T18:18:43.970",
+      "last_modified": "2026-12-17T18:18:43.970",
+      "cvss": 9.9,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-837",
+        "CWE-96"
+      ],
+      "cpes": [],
+      "description": "An unauthenticated remote code execution is possible in RackTables due to a combination of two weaknesses in the installer.  One contributing weakness is that the function init_config() stores user-provided MySQL/MariaDB connection parameters into the installation-specific configuration file (wwwroot/inc/secret.php), but does not escape the parameter values, which enables injection of PHP code into the file.  Another contributing weakness is that the function does not check whether the file already has any contents, which under specific conditions enables an attacker to overwrite the file.",
+      "exploited": [],
+      "references": [
+        "https://github.com/RackTables/racktables/commit/a3aa825f0689b1ac61b363024d46b217b132b83d"
+      ],
+      "fetched": "2026-12-17T18:31:12Z"
+    },
+    {
       "id": "cve:CVE-2026-130877",
       "type": "cve",
       "source": "NVD",
@@ -2297,6 +2346,34 @@
         "https://lists.apache.org/thread/72zkz4xl0lq01wsjvocrvbhto9yfdght"
       ],
       "fetched": "2026-12-17T17:31:12Z"
+    },
+    {
+      "id": "cve:CVE-2026-132526",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-132526",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-14T22:18:36.653",
+      "last_modified": "2026-12-17T18:18:06.770",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-787"
+      ],
+      "cpes": [],
+      "description": "An out-of-bounds write issue was addressed with improved bounds checking. This issue is fixed in HomeView Software Version 27.3, iOS 27.3 and iPadOS 27.3, iPadOS 26.7.4, macOS Golden Gate 27.3, tvOS 27.3, visionOS 27.3, watchOS 27.3. An attacker in physical proximity may be able to corrupt process memory.",
+      "exploited": [],
+      "references": [
+        "https://support.apple.com/en-us/150141",
+        "https://support.apple.com/en-us/150142",
+        "https://support.apple.com/en-us/150143",
+        "https://support.apple.com/en-us/150146",
+        "https://support.apple.com/en-us/150147",
+        "https://support.apple.com/en-us/150148",
+        "https://support.apple.com/en-us/150186"
+      ],
+      "fetched": "2026-12-17T18:31:12Z"
     },
     {
       "id": "cve:CVE-2026-112564",
@@ -4004,6 +4081,28 @@
       "fetched": "2026-12-17T17:31:12Z"
     },
     {
+      "id": "cve:CVE-2026-136774",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-136774",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-08T21:21:22.413",
+      "last_modified": "2026-12-17T18:20:05.267",
+      "cvss": 9.3,
+      "severity": "CRITICAL",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-940"
+      ],
+      "cpes": [],
+      "description": "On affected versions of DANZ Monitoring Fabric (DMF) Analytics Node, an unauthenticated remote attacker with network access to the appliance could abuse the ElasticSearch alert feature to trigger actions from pre-configured Kibana webhooks which sends emails, HTTP requests or syslog messages to any internal service or any remote server.",
+      "exploited": [],
+      "references": [
+        "https://www.arista.com/en/support/advisories-notices/security-advisory/25280-security-advisory-0233"
+      ],
+      "fetched": "2026-12-17T18:31:12Z"
+    },
+    {
       "id": "cve:CVE-2026-150649",
       "type": "cve",
       "source": "NVD",
@@ -4970,6 +5069,78 @@
         "https://gitlab.eclipse.org/security/cve-assignment/-/work_items/840"
       ],
       "fetched": "2026-12-17T17:31:12Z"
+    },
+    {
+      "id": "cve:CVE-2026-136805",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-136805",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-08T21:21:22.603",
+      "last_modified": "2026-12-17T18:20:05.267",
+      "cvss": 9.1,
+      "severity": "CRITICAL",
+      "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:L/VA:L/SC:H/SI:L/SA:L/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-306"
+      ],
+      "cpes": [],
+      "description": "On affected versions of DANZ Monitoring Fabric (DMF) using any vendor integration (vCenter, CloudVision, NSX, or Nutanix), exposed internal API endpoints allow unauthorized access that can modify mirroring session configuration on the integrated vendor instance, or expose details about the network inventory and current mirroring session configuration on the integrated vendor instance.",
+      "exploited": [],
+      "references": [
+        "https://www.arista.com/en/support/advisories-notices/security-advisory/25281-security-advisory-0234"
+      ],
+      "fetched": "2026-12-17T18:31:12Z"
+    },
+    {
+      "id": "cve:CVE-2026-103947",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-103947",
+      "status": "Received",
+      "published": "2026-12-17T18:17:58.287",
+      "last_modified": "2026-12-17T18:17:58.287",
+      "cvss": 9.1,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-494"
+      ],
+      "cpes": [],
+      "description": "Nessus versions prior to 10.12.5 do not sufficiently verify the integrity of plugin archives obtained through the plugin update channel. An attacker able to supply or alter the downloaded archive could cause unverified plugin content to be installed and run.",
+      "exploited": [],
+      "references": [
+        "https://www.tenable.com/security/tns-2026-26"
+      ],
+      "fetched": "2026-12-17T18:31:12Z"
+    },
+    {
+      "id": "cve:CVE-2026-155172",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-155172",
+      "status": "Received",
+      "published": "2026-12-17T18:18:40.957",
+      "last_modified": "2026-12-17T18:18:40.957",
+      "cvss": 9.1,
+      "severity": "CRITICAL",
+      "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-348"
+      ],
+      "cpes": [],
+      "description": "CoAI through 4.0.0 contains a rate limit bypass vulnerability that allows unauthenticated attackers to evade per-IP limits by spoofing X-Forwarded-For or X-Real-IP headers, because NewEngine() never calls SetTrustedProxies. Attackers can rotate header values per request to brute-force the 6-digit email verification code on /reset and reset passwords of known accounts.",
+      "exploited": [],
+      "references": [
+        "https://github.com/coaidev/coai/blob/v4.0.0/auth/auth.go#L84-L92",
+        "https://github.com/coaidev/coai/blob/v4.0.0/middleware/auth.go#L26-L30",
+        "https://github.com/coaidev/coai/blob/v4.0.0/middleware/throttle.go#L23-L44",
+        "https://github.com/coaidev/coai/blob/v4.0.0/middleware/throttle.go#L59-L63",
+        "https://github.com/coaidev/coai/blob/v4.0.0/utils/config.go#L46-L56",
+        "https://github.com/coaidev/coai/issues/418",
+        "https://www.vulncheck.com/advisories/coai-through-4.0.0-rate-limit-bypass-via-spoofed-x-forwarded-for-header"
+      ],
+      "fetched": "2026-12-17T18:31:12Z"
     },
     {
       "id": "cve:CVE-2026-139933",
@@ -7505,6 +7676,314 @@
         "https://github.com/neo4j/graphql/security/advisories/GHSA-hj6j-4w33-cwmh"
       ],
       "fetched": "2026-12-17T17:31:12Z"
+    },
+    {
+      "id": "cve:CVE-2026-128863",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-128863",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-17T18:18:02.193",
+      "last_modified": "2026-12-17T18:18:02.353",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-94"
+      ],
+      "cpes": [],
+      "description": "IBM Langflow OSS 1.0.0 through 1.13.1 could allow a remote authenticated attacker to execute arbitrary code due to improper control of generation of code.",
+      "exploited": [],
+      "references": [
+        "https://www.ibm.com/support/pages/node/7299648"
+      ],
+      "fetched": "2026-12-17T18:31:12Z"
+    },
+    {
+      "id": "cve:CVE-2026-132158",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-132158",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-17T18:18:03.537",
+      "last_modified": "2026-12-17T18:18:03.700",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-78"
+      ],
+      "cpes": [],
+      "description": "IBM Langflow OSS 1.0.0 through 1.13.1 could allow a remote authenticated attacker to execute arbitrary code due to improper neutralization of special elements used in an OS command.",
+      "exploited": [],
+      "references": [
+        "https://www.ibm.com/support/pages/node/7299648"
+      ],
+      "fetched": "2026-12-17T18:31:12Z"
+    },
+    {
+      "id": "cve:CVE-2026-132160",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-132160",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-17T18:18:03.927",
+      "last_modified": "2026-12-17T18:18:04.093",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-94"
+      ],
+      "cpes": [],
+      "description": "IBM Langflow OSS 1.0.0 through 1.13.1 could allow an attacker to execute arbitrary code due to improper enforcement of security restrictions in the webhook endpoint. By leveraging a flow containing a malicious custom component, an attacker could execute code, access sensitive information, and modify flow configurations.",
+      "exploited": [],
+      "references": [
+        "https://www.ibm.com/support/pages/node/7299648"
+      ],
+      "fetched": "2026-12-17T18:31:12Z"
+    },
+    {
+      "id": "cve:CVE-2026-132162",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-132162",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-17T18:18:04.133",
+      "last_modified": "2026-12-17T18:18:04.297",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-94"
+      ],
+      "cpes": [],
+      "description": "IBM Langflow OSS 1.0.0 through 1.13.1 could allow a remote attacker to place hostile instructions in the Assistant process content that could be executed by a victim leading to potential arbitrary code execution due to improper neutralization of special elements used in code.",
+      "exploited": [],
+      "references": [
+        "https://www.ibm.com/support/pages/node/7299648"
+      ],
+      "fetched": "2026-12-17T18:31:12Z"
+    },
+    {
+      "id": "cve:CVE-2026-132167",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-132167",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-17T18:18:04.777",
+      "last_modified": "2026-12-17T18:18:04.987",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-287"
+      ],
+      "cpes": [],
+      "description": "IBM Langflow OSS 1.0.0 through 1.13.1 could allow an authenticated attacker to bypass authentication and gain administrative access due to improper authentication in the automatic login endpoint. An attacker could obtain administrator session tokens without providing valid credentials.",
+      "exploited": [],
+      "references": [
+        "https://www.ibm.com/support/pages/node/7299648"
+      ],
+      "fetched": "2026-12-17T18:31:12Z"
+    },
+    {
+      "id": "cve:CVE-2026-132168",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-132168",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-17T18:18:05.020",
+      "last_modified": "2026-12-17T18:18:05.180",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-77"
+      ],
+      "cpes": [],
+      "description": "IBM Langflow OSS 1.0.0 through 1.13.1 could allow an authenticated attacker to execute arbitrary code due to improper privilege management in the custom component endpoints. An attacker with a valid user account could submit malicious Python code that is executed by the server process.",
+      "exploited": [],
+      "references": [
+        "https://www.ibm.com/support/pages/node/7299648"
+      ],
+      "fetched": "2026-12-17T18:31:12Z"
+    },
+    {
+      "id": "cve:CVE-2026-132171",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-132171",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-17T18:18:05.403",
+      "last_modified": "2026-12-17T18:18:05.580",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-94"
+      ],
+      "cpes": [],
+      "description": "IBM Langflow OSS 1.0.0 through 1.13.1 could allow a remote authenticated attacker to execute arbitrary code due to improper neutralization of special elements used in code ('code injection'), resulting from an AST sandbox bypass.",
+      "exploited": [],
+      "references": [
+        "https://www.ibm.com/support/pages/node/7299648"
+      ],
+      "fetched": "2026-12-17T18:31:12Z"
+    },
+    {
+      "id": "cve:CVE-2026-134532",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-134532",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-17T18:18:07.257",
+      "last_modified": "2026-12-17T18:18:07.420",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-863"
+      ],
+      "cpes": [],
+      "description": "IBM Langflow OSS 1.0.0 through 1.13.2 could allow a remote authenticated attacker to execute arbitrary code due to improper authorization.",
+      "exploited": [],
+      "references": [
+        "https://www.ibm.com/support/pages/node/7299741"
+      ],
+      "fetched": "2026-12-17T18:31:12Z"
+    },
+    {
+      "id": "cve:CVE-2026-136205",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-136205",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-17T18:18:08.170",
+      "last_modified": "2026-12-17T18:18:08.360",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-94"
+      ],
+      "cpes": [],
+      "description": "IBM Langflow OSS 1.0.0 through 1.13.3 could allow a remote authenticated attacker to execute arbitrary code due to improper control of code generation.",
+      "exploited": [],
+      "references": [
+        "https://www.ibm.com/support/pages/node/7300040"
+      ],
+      "fetched": "2026-12-17T18:31:12Z"
+    },
+    {
+      "id": "cve:CVE-2026-136634",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-136634",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-17T18:18:08.603",
+      "last_modified": "2026-12-17T18:18:08.790",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-94"
+      ],
+      "cpes": [],
+      "description": "IBM Langflow OSS 1.0.0 through 1.13.3 could allow a remote authenticated attacker to execute arbitrary code due to improper control of code generation ('Code Injection') related to the loading of native libraries via the Kafka client configuration.",
+      "exploited": [],
+      "references": [
+        "https://www.ibm.com/support/pages/node/7300040"
+      ],
+      "fetched": "2026-12-17T18:31:12Z"
+    },
+    {
+      "id": "cve:CVE-2026-136636",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-136636",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-17T18:18:08.820",
+      "last_modified": "2026-12-17T18:18:08.997",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-94"
+      ],
+      "cpes": [],
+      "description": "IBM Langflow OSS 1.0.0 through 1.13.3 could allow a remote authenticated attacker to execute arbitrary code due to improper neutralization of special elements used in a code injection, resulting from an incomplete blocklist in the code security scanner.",
+      "exploited": [],
+      "references": [
+        "https://www.ibm.com/support/pages/node/7300040"
+      ],
+      "fetched": "2026-12-17T18:31:12Z"
+    },
+    {
+      "id": "cve:CVE-2026-136662",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-136662",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-17T18:18:09.810",
+      "last_modified": "2026-12-17T18:18:09.977",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-284"
+      ],
+      "cpes": [],
+      "description": "IBM Langflow OSS 1.0.0 through 1.13.3 could allow a remote authenticated attacker to execute arbitrary code due to improper access control.",
+      "exploited": [],
+      "references": [
+        "https://www.ibm.com/support/pages/node/7300040"
+      ],
+      "fetched": "2026-12-17T18:31:12Z"
+    },
+    {
+      "id": "cve:CVE-2026-136664",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-136664",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-17T18:18:10.013",
+      "last_modified": "2026-12-17T18:18:10.180",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-94"
+      ],
+      "cpes": [],
+      "description": "IBM Langflow OSS 1.0.0 through 1.13.3 could allow a remote authenticated attacker to execute arbitrary code due to improper control of code generation.",
+      "exploited": [],
+      "references": [
+        "https://www.ibm.com/support/pages/node/7300040"
+      ],
+      "fetched": "2026-12-17T18:31:12Z"
+    },
+    {
+      "id": "cve:CVE-2026-137608",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-137608",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-17T18:18:10.420",
+      "last_modified": "2026-12-17T18:18:10.577",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-94"
+      ],
+      "cpes": [],
+      "description": "IBM Langflow OSS 1.0.0 through 1.13.3 could allow a remote authenticated attacker to execute arbitrary code due to improper neutralization of special elements used in code ('code injection') related to the use of standard library functions that resolve names to live modules.",
+      "exploited": [],
+      "references": [
+        "https://www.ibm.com/support/pages/node/7300040"
+      ],
+      "fetched": "2026-12-17T18:31:12Z"
     },
     {
       "id": "cve:CVE-2026-79062",
@@ -11070,6 +11549,278 @@
       "fetched": "2026-12-17T17:31:12Z"
     },
     {
+      "id": "cve:CVE-2026-136811",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-136811",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-08T21:21:23.600",
+      "last_modified": "2026-12-17T18:20:05.267",
+      "cvss": 8.7,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-78"
+      ],
+      "cpes": [],
+      "description": "On affected VeloCloud Edge software, Remote Diagnostics does not correctly validate the input of certain remote diagnostic tests. An authenticated user with access to Remote Diagnostics either via API calls or VeloCloud Orchestrator GUI can send a specially crafted request to execute arbitrary operating-system commands on the affected Edge device. Successful exploitation gives the attacker full control of the targeted Edge, including the ability to read sensitive data, modify software and configuration, intercept or redirect network traffic, and disrupt Edge availability.",
+      "exploited": [],
+      "references": [
+        "https://www.arista.com/en/support/advisories-notices/security-advisory/25283-security-advisory-0236"
+      ],
+      "fetched": "2026-12-17T18:31:12Z"
+    },
+    {
+      "id": "cve:CVE-2026-136812",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-136812",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-08T21:21:23.790",
+      "last_modified": "2026-12-17T18:21:52.983",
+      "cvss": 8.7,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-749"
+      ],
+      "cpes": [],
+      "description": "A missing access-control check on the NGFW Reports RPC interface may allow a network-reachable, low-privileged authenticated user with access to Reports to escalate its privilege to potentially expose or alter report data or disrupt the reporting services.",
+      "exploited": [],
+      "references": [
+        "https://www.arista.com/en/support/advisories-notices/security-advisory/25284-security-advisory-0237"
+      ],
+      "fetched": "2026-12-17T18:31:12Z"
+    },
+    {
+      "id": "cve:CVE-2026-21614",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-21614",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-09T20:25:08.013",
+      "last_modified": "2026-12-17T18:20:05.267",
+      "cvss": 8.7,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-863"
+      ],
+      "cpes": [],
+      "description": "This High severity Improper Authorization vulnerability was introduced in versions 12.1.0 and 13.0.1 of Bamboo Data Center. \n\t\n\tThis Improper Authorization vulnerability, with a CVSS Score of 8.7, allows an authenticated attacker to gain unintended access and can lead to the exposure of resources or functionality, possibly providing attackers with sensitive information or even execute arbitrary code. \n\t\n\tAtlassian recommends that Bamboo Data Center customers upgrade to latest version, if you are unable to do so, upgrade your instance to one of the specified supported fixed versions:\n\t\t\n\t\t* Bamboo Data Center 12.1: Upgrade to a release greater than or equal to 12.1.15\n\t\t\n\t\t* Bamboo Data Center 13.0: Upgrade to a release greater than or equal to 13.0.3\n\t\t\n\t\t\n\t\n\tSee the release notes (https://confluence.atlassian.com/bambooreleases/bamboo-release-notes-1189793869.html). You can download the latest version of Bamboo Data Center from the download center (https://www.atlassian.com/software/bamboo/download-archives). \n\t\n\tThis vulnerability was reported via our Penetration Testing program.",
+      "exploited": [],
+      "references": [
+        "https://confluence.atlassian.com/pages/viewpage.action?pageId=1904017739",
+        "https://jira.atlassian.com/browse/BAM-26713"
+      ],
+      "fetched": "2026-12-17T18:31:12Z"
+    },
+    {
+      "id": "cve:CVE-2021-48030",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2021-48030",
+      "status": "Received",
+      "published": "2026-12-17T18:17:56.420",
+      "last_modified": "2026-12-17T18:17:56.420",
+      "cvss": 8.7,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-22"
+      ],
+      "cpes": [],
+      "description": "http-server-spa 1.0.0 through 1.3.0 contains a path traversal vulnerability in the server.js request handler that allows unauthenticated remote attackers to read files outside the served root. Attackers can send ../ or %2e%2e/ sequences in the request path to read dotted files such as .env, .npmrc, or .git-credentials readable by the process.",
+      "exploited": [],
+      "references": [
+        "https://github.com/lukejacksonn/servor/blob/3ec0bf77f5e4374ff64ca53433c33a1f1d44609b/server.js#L74-L94",
+        "https://github.com/lukejacksonn/servor/pull/70",
+        "https://www.vulncheck.com/advisories/http-server-spa-1.0.0-through-1.3.0-unauthenticated-path-traversal-via-server-js"
+      ],
+      "fetched": "2026-12-17T18:31:12Z"
+    },
+    {
+      "id": "cve:CVE-2026-155153",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-155153",
+      "status": "Received",
+      "published": "2026-12-17T18:18:35.870",
+      "last_modified": "2026-12-17T18:18:35.870",
+      "cvss": 8.7,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-22"
+      ],
+      "cpes": [],
+      "description": "Pebble Templates through 4.2.1 contains a path traversal vulnerability in ClasspathLoader that allows attackers to escape the configured template prefix using '..' segments in template names. Attackers who influence names passed to PebbleEngine.getTemplate() or include tags can render arbitrary classpath resources, exposing configuration files containing credentials.",
+      "exploited": [],
+      "references": [
+        "https://github.com/PebbleTemplates/pebble/blob/v4.2.1/pebble/src/main/java/io/pebbletemplates/pebble/loader/ClasspathLoader.java#L51-L89",
+        "https://github.com/PebbleTemplates/pebble/commit/7a74aff8eede8cf423d55100c0f9b7c3a4d998f8",
+        "https://github.com/PebbleTemplates/pebble/pull/875",
+        "https://www.vulncheck.com/advisories/pebble-templates-through-4.2.1-path-traversal-via-classpathloader-template-name"
+      ],
+      "fetched": "2026-12-17T18:31:12Z"
+    },
+    {
+      "id": "cve:CVE-2026-155155",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-155155",
+      "status": "Received",
+      "published": "2026-12-17T18:18:36.447",
+      "last_modified": "2026-12-17T18:18:36.447",
+      "cvss": 8.7,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-22"
+      ],
+      "cpes": [],
+      "description": "pdf.js-extract 1.0.0 before 1.0.2 contains a path traversal vulnerability in getAttachments() that returns raw /EmbeddedFiles name-tree keys as attachment filenames. Attackers can supply a PDF with traversal sequences, absolute paths, or Windows drive paths so applications writing attachments create or overwrite files outside the intended directory.",
+      "exploited": [],
+      "references": [
+        "https://github.com/ffalt/pdf.js-extract/blob/v1.0.1/lib/extraction/attachments.mjs#L9-L15",
+        "https://github.com/ffalt/pdf.js-extract/commit/491a413a5a1419e889ddac80bfc6482d350fc397",
+        "https://github.com/ffalt/pdf.js-extract/releases/tag/v1.0.2",
+        "https://github.com/ffalt/pdf.js-extract/security/advisories/GHSA-gj2j-338h-gm2h",
+        "https://www.vulncheck.com/advisories/pdf-js-extract-1.0.0-before-1.0.2-path-traversal-via-attachment-filenames"
+      ],
+      "fetched": "2026-12-17T18:31:12Z"
+    },
+    {
+      "id": "cve:CVE-2026-155158",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-155158",
+      "status": "Received",
+      "published": "2026-12-17T18:18:37.013",
+      "last_modified": "2026-12-17T18:18:37.013",
+      "cvss": 8.7,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-606"
+      ],
+      "cpes": [],
+      "description": "pdf-reader through 2.16.0 contains an unchecked loop condition vulnerability in XRef#load_xref_table in lib/pdf/reader/xref.rb that trusts subsection entry counts in cross-reference tables. Attackers can supply a small crafted PDF with an oversized subsection header that causes PDF::Reader.new to loop indefinitely, consuming CPU and hanging the process.",
+      "exploited": [],
+      "references": [
+        "https://github.com/yob/pdf-reader/blob/v2.16.0/lib/pdf/reader/xref.rb#L144-L171",
+        "https://github.com/yob/pdf-reader/commit/a37459bad29f3ab3d27086d2aa5b15a9fdee2c35",
+        "https://github.com/yob/pdf-reader/pull/629",
+        "https://www.vulncheck.com/advisories/pdf-reader-through-2.16.0-denial-of-service-via-xref-subsection-entry-count"
+      ],
+      "fetched": "2026-12-17T18:31:12Z"
+    },
+    {
+      "id": "cve:CVE-2026-155159",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-155159",
+      "status": "Received",
+      "published": "2026-12-17T18:18:37.210",
+      "last_modified": "2026-12-17T18:18:37.210",
+      "cvss": 8.7,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-409"
+      ],
+      "cpes": [],
+      "description": "pdf-reader through 2.16.0 contains a denial of service vulnerability in PDF::Reader::Filter::Flate#zlib_inflate that inflates FlateDecode streams without any output size limit. Attackers can supply a crafted PDF of a few kilobytes whose compressed stream inflates to gigabytes, exhausting memory even while PDF::Reader.new opens the document.",
+      "exploited": [],
+      "references": [
+        "https://github.com/yob/pdf-reader/blob/v2.16.0/lib/pdf/reader/filter/flate.rb#L24-L54",
+        "https://github.com/yob/pdf-reader/commit/3d132f6ac27343bc566c0bee9b085635026922cc",
+        "https://github.com/yob/pdf-reader/pull/625",
+        "https://www.vulncheck.com/advisories/pdf-reader-through-2.16.0-denial-of-service-via-flatedecode-decompression-bomb"
+      ],
+      "fetched": "2026-12-17T18:31:12Z"
+    },
+    {
+      "id": "cve:CVE-2026-155165",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-155165",
+      "status": "Received",
+      "published": "2026-12-17T18:18:39.453",
+      "last_modified": "2026-12-17T18:18:39.453",
+      "cvss": 8.7,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-674"
+      ],
+      "cpes": [],
+      "description": "Html2Markdown 8.0.0.21 before 8.1.5.39 contains an uncontrolled recursion vulnerability in MarkdownRenderer that allows attackers to crash applications by supplying deeply nested HTML. Attackers can submit roughly 20,000 nested elements such as span tags to trigger an uncatchable StackOverflowException that terminates the host .NET process.",
+      "exploited": [],
+      "references": [
+        "https://github.com/baynezy/Html2Markdown/blob/8.1.4.36/src/Html2Markdown/Renderers/MarkdownRenderer.cs#L55-L84",
+        "https://github.com/baynezy/Html2Markdown/commit/332193d18049d8800fc5feb194ecf0d4c3182d51",
+        "https://github.com/baynezy/Html2Markdown/releases/tag/8.1.5.39",
+        "https://github.com/baynezy/Html2Markdown/security/advisories/GHSA-98hj-hxm2-gpx6",
+        "https://www.vulncheck.com/advisories/html2markdown-8.0.0.21-before-8.1.5.39-denial-of-service-via-deeply-nested-html"
+      ],
+      "fetched": "2026-12-17T18:31:12Z"
+    },
+    {
+      "id": "cve:CVE-2026-155170",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-155170",
+      "status": "Received",
+      "published": "2026-12-17T18:18:40.573",
+      "last_modified": "2026-12-17T18:18:40.573",
+      "cvss": 8.7,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-89"
+      ],
+      "cpes": [],
+      "description": "pgsql-deparser before 13.20.1, 14.2.1, 15.2.1, 16.2.2, 17.19.1 and 18.5.10 contains an SQL injection vulnerability because the ListenStmt, NotifyStmt, PrepareStmt, ExecuteStmt and CommonTableExpr handlers emit identifiers without quoting. Attackers can supply a quoted identifier containing a semicolon to an application that parses, validates and deparses SQL, smuggling an additional statement that executes later.",
+      "exploited": [],
+      "references": [
+        "https://github.com/constructive-io/pgsql-parser/blob/pgsql-deparser@18.5.9/packages/deparser/src/deparser.ts#L3490-L3495",
+        "https://github.com/constructive-io/pgsql-parser/blob/pgsql-deparser@18.5.9/packages/deparser/src/deparser.ts#L6897-L6930",
+        "https://github.com/constructive-io/pgsql-parser/blob/pgsql-deparser@18.5.9/packages/deparser/src/deparser.ts#L6949-L6975",
+        "https://github.com/constructive-io/pgsql-parser/commit/f5fe525928ce0f2393a3264d3bad8750eabaf73c",
+        "https://github.com/constructive-io/pgsql-parser/pull/413",
+        "https://www.vulncheck.com/advisories/pgsql-deparser-before-13.20.1-14.2.1-15.2.1-16.2.2-17.19.1-and-18.5.10-sql-injection"
+      ],
+      "fetched": "2026-12-17T18:31:12Z"
+    },
+    {
+      "id": "cve:CVE-2026-155175",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-155175",
+      "status": "Received",
+      "published": "2026-12-17T18:18:41.543",
+      "last_modified": "2026-12-17T18:18:41.543",
+      "cvss": 8.7,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-476"
+      ],
+      "cpes": [],
+      "description": "FlightAware dump1090-fa 3.8.0 through 11.1 contains a NULL pointer dereference vulnerability in moveNetClient() in net_io.c that allows unauthenticated remote attackers to crash the decoder. Attackers connected to the Beast output port can send a 1V or 1L mode-change command and reset the connection, triggering a segmentation fault that terminates the process.",
+      "exploited": [],
+      "references": [
+        "https://github.com/flightaware/dump1090/blob/v11.1/net_io.c#L1116-L1134",
+        "https://github.com/flightaware/dump1090/blob/v11.1/net_io.c#L347-L366",
+        "https://github.com/flightaware/dump1090/pull/329",
+        "https://github.com/flightaware/dump1090/pull/329#issuecomment-7791821349",
+        "https://www.security-auditing.com/blog/dump1090-fa-beast-command-null-deref-dos",
+        "https://www.vulncheck.com/advisories/flightaware-dump1090-fa-3.8.0-through-11.1-null-pointer-dereference-via-movenetclient"
+      ],
+      "fetched": "2026-12-17T18:31:12Z"
+    },
+    {
       "id": "cve:CVE-2026-154347",
       "type": "cve",
       "source": "NVD",
@@ -11900,6 +12651,95 @@
         "https://github.com/Dolibarr/dolibarr/releases/tag/24.0.0"
       ],
       "fetched": "2026-12-17T16:46:00Z"
+    },
+    {
+      "id": "cve:CVE-2026-144223",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-144223",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-08T15:17:48.467",
+      "last_modified": "2026-12-17T18:20:05.267",
+      "cvss": 8.6,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-284"
+      ],
+      "cpes": [],
+      "description": "An unauthenticated local process, when accessing the embedded WebView debugging interface in the Autodesk Fusion desktop application, can trigger an Improper Access Control vulnerability. A malicious actor may leverage this vulnerability to execute arbitrary JavaScript within the WebView, read local files, or obtain authentication tokens associated with the current user.",
+      "exploited": [],
+      "references": [
+        "https://dl.appstreaming.autodesk.com/production/installers/Fusion%20Client%20Downloader.dmg",
+        "https://www.autodesk.com/trust/security-advisories/adsk-sa-2026-0027"
+      ],
+      "fetched": "2026-12-17T18:31:12Z"
+    },
+    {
+      "id": "cve:CVE-2026-136813",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-136813",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-08T21:21:24.000",
+      "last_modified": "2026-12-17T18:21:52.983",
+      "cvss": 8.6,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-78"
+      ],
+      "cpes": [],
+      "description": "Improper input validation in the NGFW DaemonManager interface may allow a network-reachable, highly privileged authenticated user to execute unauthorized operating system commands, potentially exposing sensitive information, modifying system data, or disrupting system operation.",
+      "exploited": [],
+      "references": [
+        "https://www.arista.com/en/support/advisories-notices/security-advisory/25284-security-advisory-0237"
+      ],
+      "fetched": "2026-12-17T18:31:12Z"
+    },
+    {
+      "id": "cve:CVE-2026-136817",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-136817",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-08T21:21:24.810",
+      "last_modified": "2026-12-17T18:20:05.267",
+      "cvss": 8.6,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-78"
+      ],
+      "cpes": [],
+      "description": "On affected versions of the Arista Edge Threat Management - Arista Next Generation Firewall (NGFW), an authenticated administrator with access to the NGFW Administration Interface can perform a command injection via a malformed backup file, resulting in full compromise of the NGFW system.",
+      "exploited": [],
+      "references": [
+        "https://www.arista.com/en/support/advisories-notices/security-advisory/25285-security-advisory-0238"
+      ],
+      "fetched": "2026-12-17T18:31:12Z"
+    },
+    {
+      "id": "cve:CVE-2026-132164",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-132164",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-17T18:18:04.560",
+      "last_modified": "2026-12-17T18:18:04.740",
+      "cvss": 8.6,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:N",
+      "cwe": [
+        "CWE-918"
+      ],
+      "cpes": [],
+      "description": "IBM Langflow OSS 1.0.0 through 1.13.1 could allow a remote attacker to obtain sensitive information due to a server-side request forgery (SSRF) vulnerability.",
+      "exploited": [],
+      "references": [
+        "https://www.ibm.com/support/pages/node/7299648"
+      ],
+      "fetched": "2026-12-17T18:31:12Z"
     },
     {
       "id": "cve:CVE-2026-106168",
@@ -12833,6 +13673,28 @@
       "fetched": "2026-12-17T16:46:00Z"
     },
     {
+      "id": "cve:CVE-2026-132163",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-132163",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-17T18:18:04.330",
+      "last_modified": "2026-12-17T18:18:04.523",
+      "cvss": 8.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:C/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-94"
+      ],
+      "cpes": [],
+      "description": "IBM Langflow OSS 1.0.0 through 1.13.1 could allow a remote authenticated attacker to execute arbitrary code due to improper control of generation of code.",
+      "exploited": [],
+      "references": [
+        "https://www.ibm.com/support/pages/node/7299648"
+      ],
+      "fetched": "2026-12-17T18:31:12Z"
+    },
+    {
       "id": "cve:CVE-2026-154227",
       "type": "cve",
       "source": "NVD",
@@ -13239,6 +14101,62 @@
         "https://www.oracle.com/security-alerts/cspunov2026.html"
       ],
       "fetched": "2026-12-17T16:46:00Z"
+    },
+    {
+      "id": "cve:CVE-2026-155143",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-155143",
+      "status": "Deferred",
+      "published": "2026-12-17T18:18:35.460",
+      "last_modified": "2026-12-17T18:18:35.627",
+      "cvss": 8.4,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:L/VA:N/SC:H/SI:L/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-89"
+      ],
+      "cpes": [],
+      "description": "SigNoz from 0.18.0 before 0.156.0 contains an sql injection vulnerability that allows authenticated Viewer users to inject ClickHouse SQL by supplying crafted attribute key names to legacy v3/v4 query_range and autocomplete endpoints. Attackers can place a single quote in key names, filter keys, or orderBy fields to break out of literals, reading system tables and running expensive subqueries that degrade ClickHouse.",
+      "exploited": [],
+      "references": [
+        "https://github.com/SigNoz/signoz/blob/289d644a66f31afef7949f70f4d565fb73e409d1/pkg/query-service/app/clickhouseReader/reader.go#L2629-L2651",
+        "https://github.com/SigNoz/signoz/commit/3ec4ea16cbb2f0ab62389fe29daed5d295e31752",
+        "https://github.com/SigNoz/signoz/commit/76081b7e66074d5aca3b0c960fd34f42500ef44b",
+        "https://github.com/SigNoz/signoz/releases/tag/v0.156.0",
+        "https://github.com/SigNoz/signoz/security/advisories/GHSA-f942-xx3j-q8vj",
+        "https://www.vulncheck.com/advisories/signoz-0.18.0-before-0.156.0-clickhouse-sql-injection-via-attribute-key-names"
+      ],
+      "fetched": "2026-12-17T18:31:12Z"
+    },
+    {
+      "id": "cve:CVE-2026-155144",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-155144",
+      "status": "Deferred",
+      "published": "2026-12-17T18:18:35.667",
+      "last_modified": "2026-12-17T18:18:35.837",
+      "cvss": 8.4,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:L/VA:N/SC:H/SI:L/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-918"
+      ],
+      "cpes": [],
+      "description": "SigNoz from 0.95.0 before 0.156.0 contains a server-side request forgery vulnerability that allows authenticated Editors to send backend HTTP requests to internal addresses via notification channel test endpoints. Attackers can target the unauthenticated internal ClickHouse HTTP interface with SQL in the query parameter to read and write telemetry data, bypassing role-based access control.",
+      "exploited": [],
+      "references": [
+        "https://github.com/SigNoz/signoz/blob/289d644a66f31afef7949f70f4d565fb73e409d1/pkg/apiserver/signozapiserver/alertmanager.go#L102-L135",
+        "https://github.com/SigNoz/signoz/commit/0cf1520f8a5fb1d5d9c7025de611142c6f207113",
+        "https://github.com/SigNoz/signoz/commit/99fc23423c95b4eb9020c50d7f28a004dd435988",
+        "https://github.com/SigNoz/signoz/commit/a077aae6a16555dd6f85170ac23c3293fbda13f9",
+        "https://github.com/SigNoz/signoz/commit/cb09cee4f96b2b1b0bd1b34154d56453e4a23659",
+        "https://github.com/SigNoz/signoz/releases/tag/v0.156.0",
+        "https://github.com/SigNoz/signoz/security/advisories/GHSA-6h9w-5w6x-28w4",
+        "https://www.vulncheck.com/advisories/signoz-0.95.0-before-0.156.0-ssrf-via-notification-channel-test-endpoints"
+      ],
+      "fetched": "2026-12-17T18:31:12Z"
     },
     {
       "id": "cve:CVE-2026-112549",
@@ -13657,6 +14575,50 @@
       ],
       "fetched": "2026-12-17T17:01:32Z",
       "changes": "NVD Reanalysis: added affected products (CPE)"
+    },
+    {
+      "id": "cve:CVE-2026-128873",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-128873",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-17T18:18:02.390",
+      "last_modified": "2026-12-17T18:18:02.560",
+      "cvss": 8.3,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:L",
+      "cwe": [
+        "CWE-918"
+      ],
+      "cpes": [],
+      "description": "IBM Langflow OSS 1.0.0 through 1.13.1 could allow a remote authenticated attacker to obtain sensitive information due to a server-side request forgery (SSRF) vulnerability.",
+      "exploited": [],
+      "references": [
+        "https://www.ibm.com/support/pages/node/7299648"
+      ],
+      "fetched": "2026-12-17T18:31:12Z"
+    },
+    {
+      "id": "cve:CVE-2026-136239",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-136239",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-17T18:18:08.397",
+      "last_modified": "2026-12-17T18:18:08.563",
+      "cvss": 8.3,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:L",
+      "cwe": [
+        "CWE-284"
+      ],
+      "cpes": [],
+      "description": "IBM Langflow OSS 1.0.0 through 1.13.3 could allow a remote authenticated attacker to bypass security restrictions due to improper access control.",
+      "exploited": [],
+      "references": [
+        "https://www.ibm.com/support/pages/node/7300040"
+      ],
+      "fetched": "2026-12-17T18:31:12Z"
     },
     {
       "id": "cve:CVE-2026-153098",
@@ -14925,6 +15887,51 @@
         "https://github.com/rabbitmq/rabbitmq-server/security/advisories/GHSA-cfqc-c682-93mm"
       ],
       "fetched": "2026-12-17T16:46:00Z"
+    },
+    {
+      "id": "cve:CVE-2026-140345",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-140345",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-17T18:18:25.093",
+      "last_modified": "2026-12-17T18:18:25.337",
+      "cvss": 8.2,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:L/A:N",
+      "cwe": [
+        "CWE-284"
+      ],
+      "cpes": [],
+      "description": "IBM Langflow OSS 1.0.0 through 1.13.3 could allow a remote attacker to obtain sensitive information due to improper access control.",
+      "exploited": [],
+      "references": [
+        "https://www.ibm.com/support/pages/node/7300040"
+      ],
+      "fetched": "2026-12-17T18:31:12Z"
+    },
+    {
+      "id": "cve:CVE-2026-150117",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-150117",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-17T18:18:26.970",
+      "last_modified": "2026-12-17T18:18:27.097",
+      "cvss": 8.2,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-862"
+      ],
+      "cpes": [],
+      "description": "Sonatype Nexus Repository 3 does not enforce the \"Allow Anonymous Docker Pulls\" setting on Docker proxy repositories that use path-based routing. When this setting is disabled for a proxy repository, an unauthenticated user (a client that has supplied no credentials) can still pull content from it if anonymous access is enabled and the anonymous user has read permission on the repository.",
+      "exploited": [],
+      "references": [
+        "https://help.sonatype.com/en/sonatype-nexus-repository-3-98-0-release-notes.html",
+        "https://support.sonatype.com/hc/en-us/articles/58501754165011/"
+      ],
+      "fetched": "2026-12-17T18:31:12Z"
     },
     {
       "id": "cve:CVE-2026-112458",
@@ -16295,6 +17302,95 @@
       "fetched": "2026-12-17T17:31:12Z"
     },
     {
+      "id": "cve:CVE-2026-144222",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-144222",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-08T15:17:48.300",
+      "last_modified": "2026-12-17T18:20:05.267",
+      "cvss": 8.1,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:N",
+      "cwe": [
+        "CWE-749"
+      ],
+      "cpes": [],
+      "description": "A maliciously crafted script or add-in, when executed in the Autodesk Fusion desktop application, can trigger an Exposed Dangerous Method or Function vulnerability through an exposed text command. A malicious actor may leverage this vulnerability to obtain a valid authentication token and establish an authenticated web session in the context of the affected user.",
+      "exploited": [],
+      "references": [
+        "https://dl.appstreaming.autodesk.com/production/installers/Fusion%20Client%20Downloader.exe",
+        "https://www.autodesk.com/trust/security-advisories/adsk-sa-2026-0027"
+      ],
+      "fetched": "2026-12-17T18:31:12Z"
+    },
+    {
+      "id": "cve:CVE-2026-129791",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-129791",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-17T18:18:02.767",
+      "last_modified": "2026-12-17T18:18:02.927",
+      "cvss": 8.1,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
+      "cwe": [
+        "CWE-287"
+      ],
+      "cpes": [],
+      "description": "IBM Langflow OSS 1.0.0 through 1.13.1 could allow a low privileged attacker to bypass authentication due to improper validation of trusted identity tokens. An attacker with network access to the backend could supply a forged unsigned token and impersonate a valid user, resulting in unauthorized access to data, execution of actions using the victim's credentials, and potential administrative compromise.",
+      "exploited": [],
+      "references": [
+        "https://www.ibm.com/support/pages/node/7299648"
+      ],
+      "fetched": "2026-12-17T18:31:12Z"
+    },
+    {
+      "id": "cve:CVE-2026-132170",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-132170",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-17T18:18:05.213",
+      "last_modified": "2026-12-17T18:18:05.370",
+      "cvss": 8.1,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
+      "cwe": [
+        "CWE-601"
+      ],
+      "cpes": [],
+      "description": "IBM Langflow OSS 1.0.0 through 1.13.1 could allow a remote authenticated attacker to obtain sensitive information due to improper validation of the X-Forwarded-Prefix header.",
+      "exploited": [],
+      "references": [
+        "https://www.ibm.com/support/pages/node/7299648"
+      ],
+      "fetched": "2026-12-17T18:31:12Z"
+    },
+    {
+      "id": "cve:CVE-2026-132193",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-132193",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-17T18:18:06.217",
+      "last_modified": "2026-12-17T18:18:06.377",
+      "cvss": 8.1,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-287"
+      ],
+      "cpes": [],
+      "description": "IBM Langflow OSS 1.0.0 through 1.13.1 could allow an unauthenticated remote attacker to execute unauthorized workflow actions under certain conditions due to missing authentication on webhook endpoints. An attacker could trigger flows using the privileges and stored credentials of the flow owner.",
+      "exploited": [],
+      "references": [
+        "https://www.ibm.com/support/pages/node/7299648"
+      ],
+      "fetched": "2026-12-17T18:31:12Z"
+    },
+    {
       "id": "cve:CVE-2026-153131",
       "type": "cve",
       "source": "NVD",
@@ -16468,6 +17564,29 @@
         "https://www.wordfence.com/threat-intel/vulnerabilities/id/c2a6657d-631c-4403-8a0c-0902bacfe075?source=cve"
       ],
       "fetched": "2026-12-17T15:31:30Z"
+    },
+    {
+      "id": "cve:CVE-2026-144308",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-144308",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-08T15:17:48.617",
+      "last_modified": "2026-12-17T18:20:05.267",
+      "cvss": 8.0,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:H/A:N",
+      "cwe": [
+        "CWE-200"
+      ],
+      "cpes": [],
+      "description": "A maliciously crafted webpage, when visited by a user with the Autodesk Fusion desktop application running, can trigger an Information Exposure vulnerability in the application's local WebSocket service. A malicious actor may leverage this vulnerability to obtain authentication tokens, access sensitive information, or perform unauthorized file operations in the context of the current user.",
+      "exploited": [],
+      "references": [
+        "https://dl.appstreaming.autodesk.com/production/installers/Fusion%20Client%20Downloader.dmg",
+        "https://www.autodesk.com/trust/security-advisories/adsk-sa-2026-0027"
+      ],
+      "fetched": "2026-12-17T18:31:12Z"
     },
     {
       "id": "cve:CVE-2026-122908",
@@ -18612,6 +19731,50 @@
       "fetched": "2026-12-17T17:31:12Z"
     },
     {
+      "id": "cve:CVE-2026-136773",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-136773",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-08T21:21:22.203",
+      "last_modified": "2026-12-17T18:20:05.267",
+      "cvss": 7.7,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-99"
+      ],
+      "cpes": [],
+      "description": "On affected versions of DANZ Monitoring Fabric (DMF) Analytics Node, any authenticated Kibana user, regardless of their assigned permissions, may read, modify and/or delete any ElasticSearch index, including system and internal indexes that store security configuration and analytic data.",
+      "exploited": [],
+      "references": [
+        "https://www.arista.com/en/support/advisories-notices/security-advisory/25280-security-advisory-0233"
+      ],
+      "fetched": "2026-12-17T18:31:12Z"
+    },
+    {
+      "id": "cve:CVE-2026-136661",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-136661",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-17T18:18:09.617",
+      "last_modified": "2026-12-17T18:18:09.780",
+      "cvss": 7.7,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:N/A:N",
+      "cwe": [
+        "CWE-522"
+      ],
+      "cpes": [],
+      "description": "IBM Langflow OSS 1.0.0 through 1.13.3 could allow a remote authenticated attacker to obtain sensitive information due to insufficiently protecting credentials from being sent to an unintended destination.",
+      "exploited": [],
+      "references": [
+        "https://www.ibm.com/support/pages/node/7300040"
+      ],
+      "fetched": "2026-12-17T18:31:12Z"
+    },
+    {
       "id": "cve:CVE-2026-112581",
       "type": "cve",
       "source": "NVD",
@@ -20512,6 +21675,117 @@
       "fetched": "2026-12-17T17:15:57Z"
     },
     {
+      "id": "cve:CVE-2026-21613",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-21613",
+      "status": "Deferred",
+      "published": "2026-12-09T20:25:07.590",
+      "last_modified": "2026-12-17T18:20:59.947",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-77"
+      ],
+      "cpes": [],
+      "description": "This High severity OS Command Injection vulnerability was introduced in version 4.9.0 of Crucible Server.\r\n\r\nThis OS Command Injection vulnerability, with a CVSS Score of 7.5 and a CVSS Vector of\r\n{code:java}\r\nCVSS:4.0/AV:N/AC:L/AT:P/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N{code}\r\nallows an authenticated attacker to expose assets in your environment susceptible to exploitation, which has high impact to confidentiality, high impact to integrity, high impact to availability, and requires no user interaction.\r\n\r\n \r\n\r\nAtlassian recommends that Crucible Server customers upgrade to latest version, if you are unable to do so, upgrade your instance to one of the specified supported fixed versions:\r\n Crucible Server 4.9: Upgrade to a release greater than or equal to 4.9.17\r\n\r\nSee the release notes ([https://confluence.atlassian.com/crucible/crucible-releases-298977378.html]) and You can download the latest version of Crucible Server from the download center\r\n([https://www.atlassian.com/software/crucible/download-archives]).",
+      "exploited": [],
+      "references": [
+        "https://confluence.atlassian.com/pages/viewpage.action?pageId=1904017739",
+        "https://jira.atlassian.com/browse/CRUC-8801"
+      ],
+      "fetched": "2026-12-17T18:31:12Z"
+    },
+    {
+      "id": "cve:CVE-2026-127059",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-127059",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-17T18:17:59.097",
+      "last_modified": "2026-12-17T18:17:59.263",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "cwe": [
+        "CWE-284"
+      ],
+      "cpes": [],
+      "description": "IBM Langflow OSS 1.0.0 through 1.13.1 could allow a remote attacker to obtain sensitive information due to improper access control.",
+      "exploited": [],
+      "references": [
+        "https://www.ibm.com/support/pages/node/7299648"
+      ],
+      "fetched": "2026-12-17T18:31:12Z"
+    },
+    {
+      "id": "cve:CVE-2026-132178",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-132178",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-17T18:18:06.000",
+      "last_modified": "2026-12-17T18:18:06.183",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-94"
+      ],
+      "cpes": [],
+      "description": "IBM Langflow OSS 1.0.0 through 1.13.1 could allow a remote authenticated attacker to execute arbitrary code due to improper neutralization of special elements used in code.",
+      "exploited": [],
+      "references": [
+        "https://www.ibm.com/support/pages/node/7299648"
+      ],
+      "fetched": "2026-12-17T18:31:12Z"
+    },
+    {
+      "id": "cve:CVE-2026-136646",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-136646",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-17T18:18:09.227",
+      "last_modified": "2026-12-17T18:18:09.390",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "cwe": [
+        "CWE-284"
+      ],
+      "cpes": [],
+      "description": "IBM Langflow OSS 1.0.0 through 1.13.3 could allow a remote attacker to obtain sensitive information due to improper access control.",
+      "exploited": [],
+      "references": [
+        "https://www.ibm.com/support/pages/node/7300040"
+      ],
+      "fetched": "2026-12-17T18:31:12Z"
+    },
+    {
+      "id": "cve:CVE-2026-141292",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-141292",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-17T18:18:26.060",
+      "last_modified": "2026-12-17T18:18:26.253",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "cwe": [
+        "CWE-400"
+      ],
+      "cpes": [],
+      "description": "IBM Langflow OSS 1.0.0 through 1.13.4 could allow a remote attacker to cause a denial of service due to uncontrolled resource consumption.",
+      "exploited": [],
+      "references": [
+        "https://www.ibm.com/support/pages/node/7300041"
+      ],
+      "fetched": "2026-12-17T18:31:12Z"
+    },
+    {
       "id": "cve:CVE-2026-112573",
       "type": "cve",
       "source": "NVD",
@@ -21675,6 +22949,28 @@
       "fetched": "2026-12-17T17:15:57Z"
     },
     {
+      "id": "cve:CVE-2026-135900",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-135900",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-17T18:18:07.450",
+      "last_modified": "2026-12-17T18:18:07.640",
+      "cvss": 7.4,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
+      "cwe": [
+        "CWE-287"
+      ],
+      "cpes": [],
+      "description": "IBM Langflow OSS 1.0.0 through 1.13.3 could allow a remote attacker to bypass security restrictions due to improper authentication.",
+      "exploited": [],
+      "references": [
+        "https://www.ibm.com/support/pages/node/7300040"
+      ],
+      "fetched": "2026-12-17T18:31:12Z"
+    },
+    {
       "id": "cve:CVE-2026-153173",
       "type": "cve",
       "source": "NVD",
@@ -22021,6 +23317,32 @@
         "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39937"
       ],
       "fetched": "2026-12-17T17:31:12Z"
+    },
+    {
+      "id": "cve:CVE-2026-155156",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-155156",
+      "status": "Received",
+      "published": "2026-12-17T18:18:36.650",
+      "last_modified": "2026-12-17T18:18:36.650",
+      "cvss": 7.3,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:L/AC:H/AT:P/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-377"
+      ],
+      "cpes": [],
+      "description": "chrome-php/chrome before 1.17.1 contains an insecure temporary file vulnerability in BrowserProcess::createTempDir() that allows local attackers to supply the browser profile directory by exploiting a tempnam()/unlink()/mkdir() race. Attackers who can write to the shared temporary directory can pre-create the --user-data-dir path to read session cookies or run programs via a planted extension with a native messaging host.",
+      "exploited": [],
+      "references": [
+        "https://github.com/chrome-php/chrome/blob/v1.17.0/src/Browser/BrowserProcess.php#L492-L500",
+        "https://github.com/chrome-php/chrome/commit/804a7606b05b8398608c59a30b7684fc6abeed6d",
+        "https://github.com/chrome-php/chrome/releases/tag/v1.17.1",
+        "https://github.com/chrome-php/chrome/security/advisories/GHSA-4685-2jw3-3x6c",
+        "https://www.vulncheck.com/advisories/chrome-php-chrome-before-1.17.1-insecure-temporary-file-via-browserprocess-createtempdir"
+      ],
+      "fetched": "2026-12-17T18:31:12Z"
     },
     {
       "id": "cve:CVE-2026-149930",
@@ -22679,6 +24001,51 @@
         "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39937"
       ],
       "fetched": "2026-12-17T17:31:12Z"
+    },
+    {
+      "id": "cve:CVE-2026-136807",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-136807",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-08T21:21:22.983",
+      "last_modified": "2026-12-17T18:21:52.983",
+      "cvss": 7.2,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-918"
+      ],
+      "cpes": [],
+      "description": "The filter string input in the Floodlight (FL) RPCs for querying recorded packets directly on a recording device is not handled correctly by FL before the request is submitted to the query server. An attacker who is able to craft a specific filter string through the FL RPC may cause the query server to mistake the request as a packet deletion request and delete recorded traffic.",
+      "exploited": [],
+      "references": [
+        "https://www.arista.com/en/support/advisories-notices/security-advisory/25282-security-advisory-0235"
+      ],
+      "fetched": "2026-12-17T18:31:12Z"
+    },
+    {
+      "id": "cve:CVE-2026-21612",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-21612",
+      "status": "Deferred",
+      "published": "2026-12-09T20:25:07.317",
+      "last_modified": "2026-12-17T18:20:59.947",
+      "cvss": 7.2,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:L/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-22"
+      ],
+      "cpes": [],
+      "description": "This High severity Path Traversal (Arbitrary Read/Write) vulnerability was introduced in version 4.9.0 of Crucible Server.\r\n\r\nThis Path Traversal (Arbitrary Read/Write) vulnerability, with a CVSS Score of 7.2 and a CVSS Vector of CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:L/VA:H/SC:N/SI:N/SA:N allows an authenticated attacker to expose assets in your environment susceptible to exploitation, which has low impact to confidentiality, low impact to integrity, high impact to availability, and requires no user interaction.\r\n\r\nAtlassian recommends that Crucible Server customers upgrade to latest version, if you are unable to do so, upgrade your instance to one of the specified supported fixed versions:\r\n Crucible Server 4.9: Upgrade to a release greater than or equal to 4.9.17\r\n\r\nSee the release notes: https://confluence.atlassian.com/crucible/crucible-releases-298977378.html] and you can download the latest version of Crucible Server from the download center: [https://www.atlassian.com/software/crucible/download-archive",
+      "exploited": [],
+      "references": [
+        "https://confluence.atlassian.com/pages/viewpage.action?pageId=1904017739",
+        "https://jira.atlassian.com/browse/CRUC-8800"
+      ],
+      "fetched": "2026-12-17T18:31:12Z"
     },
     {
       "id": "cve:CVE-2026-141969",
@@ -23634,6 +25001,238 @@
         "https://jira.atlassian.com/browse/JSDSERVER-17000"
       ],
       "fetched": "2026-12-17T16:46:00Z"
+    },
+    {
+      "id": "cve:CVE-2026-21608",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-21608",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-08T19:18:52.907",
+      "last_modified": "2026-12-17T18:20:05.267",
+      "cvss": 7.1,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:L/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-79"
+      ],
+      "cpes": [],
+      "description": "This High severity Reflected XSS vulnerability was introduced in version 11.3.12 of Jira Software Data Center. \n\t\n\tThis Reflected XSS vulnerability, with a CVSS Score of 7.1, allows an unauthenticated attacker to execute arbitrary HTML or JavaScript code on a victims browser. \n\t\n\tAtlassian recommends that Jira Software Data Center customers upgrade to latest version, if you are unable to do so, upgrade your instance to one of the specified supported fixed versions:\n\t\t\n\t\t* Jira Software Data Center 11.3: Upgrade to a release greater than or equal to 11.3.13\n\t\t\n\t\t\n\t\n\tSee the release notes (https://www.atlassian.com/software/jira/download-archives). You can download the latest version of Jira Software Data Center from the download center (https://www.atlassian.com/software/jira/download-archives). \n\t\n\tThis vulnerability was discovered by UpdateLap and reported via our Bug Bounty program",
+      "exploited": [],
+      "references": [
+        "https://confluence.atlassian.com/pages/viewpage.action?pageId=1904017739",
+        "https://jira.atlassian.com/browse/JSWSERVER-27108"
+      ],
+      "fetched": "2026-12-17T18:31:12Z"
+    },
+    {
+      "id": "cve:CVE-2026-136806",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-136806",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-08T21:21:22.797",
+      "last_modified": "2026-12-17T18:21:52.983",
+      "cvss": 7.1,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:A/AC:L/AT:N/PR:N/UI:N/VC:L/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-125"
+      ],
+      "cpes": [],
+      "description": "On affected versions of the DMF Recorder Node, the packet recording process does not properly validate certain fields in received packets. An unauthenticated attacker able to send specially crafted packets that are recorded by the RN may cause the recording process to crash, resulting in an interruption of packet recording.",
+      "exploited": [],
+      "references": [
+        "https://www.arista.com/en/support/advisories-notices/security-advisory/25282-security-advisory-0235"
+      ],
+      "fetched": "2026-12-17T18:31:12Z"
+    },
+    {
+      "id": "cve:CVE-2026-136809",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-136809",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-08T21:21:23.380",
+      "last_modified": "2026-12-17T18:20:05.267",
+      "cvss": 7.1,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC:L/VI:L/VA:L/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-295"
+      ],
+      "cpes": [],
+      "description": "The vulnerability affects both CloudVision Portal (CVP) on-premises and CloudVision Sensor.\n\nOn affected products, Transport Layer Security (TLS) server certificate verification may not be enforced for some connections between the affected product and a subset of endpoints it communicates with. This subset includes the connections between CVP nodes and, as a result, all multi-node CVP on-premises deployments are impacted. An unauthenticated network attacker can exploit this to perform a machine-in-the-middle (MitM) attack. The affected product will accept TLS connections to the attacker's endpoint, allowing the attacker to intercept or modify the HTTPS communications.",
+      "exploited": [],
+      "references": [
+        "https://www.arista.com/en/support/advisories-notices/security-advisory/25279-security-advisory-0232"
+      ],
+      "fetched": "2026-12-17T18:31:12Z"
+    },
+    {
+      "id": "cve:CVE-2026-21610",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-21610",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-09T20:25:06.827",
+      "last_modified": "2026-12-17T18:20:05.267",
+      "cvss": 7.1,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-287"
+      ],
+      "cpes": [],
+      "description": "This High severity BASM (Broken Authentication & Session Management) vulnerability was introduced in versions 9.2.0 and 10.2.0 of Confluence Data Center. \r\n\t\r\n\tThis BASM (Broken Authentication & Session Management) vulnerability, with a CVSS Score of 7.1, allows an authenticated attacker to perform actions as another user. \r\n\t\r\n\tAtlassian recommends that Confluence Data Center customers upgrade to latest version, if you are unable to do so, upgrade your instance to one of the specified supported fixed versions:\r\n\t\t\r\n\t\tConfluence Data Center 9.2: Upgrade to a release greater than or equal to 9.2.27\r\n\t\t\r\n\t\tConfluence Data Center 10.2: Upgrade to a release greater than or equal to 10.2.20\r\n\r\n\t\tConfluence Data Center 11.1: Upgrade to a release greater than or equal to 11.1.0\r\n\t\t\r\n\t\t\r\n\t\r\n\tSee the release notes (https://confluence.atlassian.com/doc/confluence-release-notes-327.html). You can download the latest version of Confluence Data Center from the download center (https://www.atlassian.com/software/confluence/download-archives). \r\n\t\r\n\tThis vulnerability was reported via our Bug Bounty program.",
+      "exploited": [],
+      "references": [
+        "https://confluence.atlassian.com/pages/viewpage.action?pageId=1904017739",
+        "https://jira.atlassian.com/browse/CONFSERVER-104619"
+      ],
+      "fetched": "2026-12-17T18:31:12Z"
+    },
+    {
+      "id": "cve:CVE-2026-132174",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-132174",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-17T18:18:05.787",
+      "last_modified": "2026-12-17T18:18:05.970",
+      "cvss": 7.1,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:L/A:N",
+      "cwe": [
+        "CWE-200"
+      ],
+      "cpes": [],
+      "description": "IBM Langflow OSS 1.0.0 through 1.13.1 could allow a remote authenticated attacker to obtain sensitive information due to exposure of the server's environment API key when a user configures a custom base URL and enables a model without a personal API key.",
+      "exploited": [],
+      "references": [
+        "https://www.ibm.com/support/pages/node/7299648"
+      ],
+      "fetched": "2026-12-17T18:31:12Z"
+    },
+    {
+      "id": "cve:CVE-2026-136176",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-136176",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-17T18:18:07.673",
+      "last_modified": "2026-12-17T18:18:07.860",
+      "cvss": 7.1,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:L/A:N",
+      "cwe": [
+        "CWE-522"
+      ],
+      "cpes": [],
+      "description": "IBM Langflow OSS 1.0.0 through 1.13.3 could allow a remote authenticated attacker to obtain sensitive information due to insufficiently protected credentials.",
+      "exploited": [],
+      "references": [
+        "https://www.ibm.com/support/pages/node/7300040"
+      ],
+      "fetched": "2026-12-17T18:31:12Z"
+    },
+    {
+      "id": "cve:CVE-2026-141278",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-141278",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-17T18:18:25.583",
+      "last_modified": "2026-12-17T18:18:25.787",
+      "cvss": 7.1,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:L/A:N",
+      "cwe": [
+        "CWE-200"
+      ],
+      "cpes": [],
+      "description": "IBM Langflow OSS 1.0.0 through 1.13.4 could allow a remote authenticated attacker to obtain sensitive information due to an exposure of sensitive information to an unauthorized actor.",
+      "exploited": [],
+      "references": [
+        "https://www.ibm.com/support/pages/node/7300041"
+      ],
+      "fetched": "2026-12-17T18:31:12Z"
+    },
+    {
+      "id": "cve:CVE-2026-141284",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-141284",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-17T18:18:25.823",
+      "last_modified": "2026-12-17T18:18:26.023",
+      "cvss": 7.1,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:R/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-94"
+      ],
+      "cpes": [],
+      "description": "IBM Langflow OSS 1.0.0 through 1.13.4 could allow a remote authenticated attacker to execute arbitrary code due to improper control of code generation.",
+      "exploited": [],
+      "references": [
+        "https://www.ibm.com/support/pages/node/7300041"
+      ],
+      "fetched": "2026-12-17T18:31:12Z"
+    },
+    {
+      "id": "cve:CVE-2026-155157",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-155157",
+      "status": "Received",
+      "published": "2026-12-17T18:18:36.837",
+      "last_modified": "2026-12-17T18:18:36.837",
+      "cvss": 7.1,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-863"
+      ],
+      "cpes": [],
+      "description": "GraphQL.EntityFramework 35.0.0 before 38.0.1 contains an incorrect authorization vulnerability in FilterEntry.AddRequirements() that evaluates filters against client-narrowed navigation collections. Authenticated GraphQL clients can supply where or ids arguments on navigation list or connection fields to drop rows that trigger filtering and read hidden entities.",
+      "exploited": [],
+      "references": [
+        "https://github.com/SimonCropp/GraphQL.EntityFramework/blob/38.0.0/src/GraphQL.EntityFramework/Filters/FilterEntry.cs#L102-L147",
+        "https://github.com/SimonCropp/GraphQL.EntityFramework/commit/02eb6cf3b3b0a5408c005e7998fdae40eab20509",
+        "https://github.com/SimonCropp/GraphQL.EntityFramework/releases/tag/38.0.1",
+        "https://github.com/SimonCropp/GraphQL.EntityFramework/security/advisories/GHSA-hw82-q89h-v9qr",
+        "https://www.vulncheck.com/advisories/graphql-entityframework-35.0.0-before-38.0.1-authorization-filter-bypass-via-navigation-field"
+      ],
+      "fetched": "2026-12-17T18:31:12Z"
+    },
+    {
+      "id": "cve:CVE-2026-155174",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-155174",
+      "status": "Deferred",
+      "published": "2026-12-17T18:18:41.330",
+      "last_modified": "2026-12-17T18:18:41.510",
+      "cvss": 7.1,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-22"
+      ],
+      "cpes": [],
+      "description": "DooTask 1.6.51 before 1.12.0 contains a path traversal vulnerability in the GET /api/file/fetch endpoint that allows authenticated users to read files by supplying unnormalized ../ segments in the path parameter. Attackers can request paths prefixed with uploads/ followed by traversal sequences to read the .env file containing database credentials and APP_KEY, plus other users' uploaded files.",
+      "exploited": [],
+      "references": [
+        "https://github.com/kuaifan/dootask/blob/v1.11.0/app/Http/Controllers/Api/FileController.php#L236-L256",
+        "https://github.com/kuaifan/dootask/blob/v1.11.0/app/Module/Manticore/ManticoreFile.php#L420-L437",
+        "https://github.com/kuaifan/dootask/blob/v1.11.0/app/Module/Manticore/ManticoreFile.php#L482-L488",
+        "https://github.com/kuaifan/dootask/commit/d83c52e22282eb8979548ae6ebcb5c1c723801ac",
+        "https://github.com/kuaifan/dootask/issues/307",
+        "https://github.com/kuaifan/dootask/releases/tag/v1.12.0",
+        "https://www.vulncheck.com/advisories/dootask-1.6.51-before-1.12.0-path-traversal-via-api-file-fetch-path-parameter"
+      ],
+      "fetched": "2026-12-17T18:31:12Z"
     },
     {
       "id": "cve:CVE-2026-112527",
@@ -25020,6 +26619,28 @@
       "fetched": "2026-12-17T17:31:12Z"
     },
     {
+      "id": "cve:CVE-2026-136814",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-136814",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-08T21:21:24.197",
+      "last_modified": "2026-12-17T18:21:52.983",
+      "cvss": 7.0,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:L/VA:L/SC:L/SI:L/SA:L/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-20"
+      ],
+      "cpes": [],
+      "description": "Improper Reports restore handling may let a NGFW administrator potentially expose or alter report data or disrupt the Reports service.",
+      "exploited": [],
+      "references": [
+        "https://www.arista.com/en/support/advisories-notices/security-advisory/25284-security-advisory-0237"
+      ],
+      "fetched": "2026-12-17T18:31:12Z"
+    },
+    {
       "id": "cve:CVE-2026-112589",
       "type": "cve",
       "source": "NVD",
@@ -25497,7 +27118,7 @@
   ],
   "counts": {
     "news": 59,
-    "cve": 1025,
+    "cve": 1095,
     "osv": 5
   },
   "briefings": []
