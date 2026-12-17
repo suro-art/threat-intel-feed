@@ -916,5 +916,179 @@
     ],
     "fetched": "2026-12-17T15:01:29Z",
     "changes": "NVD Initial Analysis: added CVSS V3.1 score, affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-122839",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-122839",
+    "status": "Analyzed",
+    "published": "2026-12-08T18:19:42.730",
+    "last_modified": "2026-12-17T15:12:48.297",
+    "cvss": 7.0,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-122"
+    ],
+    "cpes": [
+      "microsoft:windows_10_1607",
+      "microsoft:windows_10_1809",
+      "microsoft:windows_10_21h2",
+      "microsoft:windows_10_22h2",
+      "microsoft:windows_11_24h2",
+      "microsoft:windows_11_25h2",
+      "microsoft:windows_11_26h1",
+      "microsoft:windows_11_26h2",
+      "microsoft:windows_server_2016",
+      "microsoft:windows_server_2019",
+      "microsoft:windows_server_2022",
+      "microsoft:windows_server_2025"
+    ],
+    "description": "Heap-based buffer overflow in Microsoft Graphics Component allows an authorized attacker to elevate privileges locally.",
+    "exploited": [],
+    "references": [
+      "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122839"
+    ],
+    "fetched": "2026-12-17T15:15:53Z",
+    "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-122840",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-122840",
+    "status": "Analyzed",
+    "published": "2026-12-08T18:19:42.970",
+    "last_modified": "2026-12-17T15:11:41.967",
+    "cvss": 7.0,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-362",
+      "CWE-416"
+    ],
+    "cpes": [
+      "microsoft:windows_10_1607",
+      "microsoft:windows_10_1809",
+      "microsoft:windows_10_21h2",
+      "microsoft:windows_10_22h2",
+      "microsoft:windows_11_24h2",
+      "microsoft:windows_11_25h2",
+      "microsoft:windows_11_26h1",
+      "microsoft:windows_11_26h2",
+      "microsoft:windows_server_2016",
+      "microsoft:windows_server_2019",
+      "microsoft:windows_server_2022",
+      "microsoft:windows_server_2025"
+    ],
+    "description": "Use after free in Windows Win32K allows an authorized attacker to elevate privileges locally.",
+    "exploited": [],
+    "references": [
+      "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122840"
+    ],
+    "fetched": "2026-12-17T15:15:53Z",
+    "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-122842",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-122842",
+    "status": "Analyzed",
+    "published": "2026-12-08T18:19:43.417",
+    "last_modified": "2026-12-17T15:09:27.353",
+    "cvss": 7.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-822"
+    ],
+    "cpes": [
+      "microsoft:windows_11_24h2",
+      "microsoft:windows_11_25h2",
+      "microsoft:windows_11_26h1",
+      "microsoft:windows_11_26h2",
+      "microsoft:windows_server_2025"
+    ],
+    "description": "Untrusted pointer dereference in Windows Autopilot allows an authorized attacker to elevate privileges locally.",
+    "exploited": [],
+    "references": [
+      "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122842"
+    ],
+    "fetched": "2026-12-17T15:15:53Z",
+    "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-122843",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-122843",
+    "status": "Analyzed",
+    "published": "2026-12-08T18:19:43.617",
+    "last_modified": "2026-12-17T15:08:26.360",
+    "cvss": 7.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-122"
+    ],
+    "cpes": [
+      "microsoft:windows_10_1607",
+      "microsoft:windows_10_1809",
+      "microsoft:windows_10_21h2",
+      "microsoft:windows_10_22h2",
+      "microsoft:windows_11_24h2",
+      "microsoft:windows_11_25h2",
+      "microsoft:windows_11_26h1",
+      "microsoft:windows_11_26h2",
+      "microsoft:windows_server_2016",
+      "microsoft:windows_server_2019",
+      "microsoft:windows_server_2022",
+      "microsoft:windows_server_2025"
+    ],
+    "description": "Heap-based buffer overflow in Windows Remote Procedure Call allows an authorized attacker to elevate privileges locally.",
+    "exploited": [],
+    "references": [
+      "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122843"
+    ],
+    "fetched": "2026-12-17T15:15:53Z",
+    "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-122845",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-122845",
+    "status": "Analyzed",
+    "published": "2026-12-08T18:19:43.843",
+    "last_modified": "2026-12-17T15:07:06.127",
+    "cvss": 7.0,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-367"
+    ],
+    "cpes": [
+      "microsoft:windows_10_1607",
+      "microsoft:windows_10_1809",
+      "microsoft:windows_10_21h2",
+      "microsoft:windows_10_22h2",
+      "microsoft:windows_11_24h2",
+      "microsoft:windows_11_25h2",
+      "microsoft:windows_11_26h1",
+      "microsoft:windows_11_26h2",
+      "microsoft:windows_server_2016",
+      "microsoft:windows_server_2019",
+      "microsoft:windows_server_2022",
+      "microsoft:windows_server_2025"
+    ],
+    "description": "Time-of-check time-of-use (toctou) race condition in Servicing Stack Updates allows an authorized attacker to elevate privileges locally.",
+    "exploited": [],
+    "references": [
+      "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122845"
+    ],
+    "fetched": "2026-12-17T15:15:53Z",
+    "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
   }
 ]
