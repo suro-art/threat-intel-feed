@@ -23825,5 +23825,30 @@
       "https://github.com/freeDiameter/freeDiameter/security/advisories/GHSA-fcmv-wxqc-vf29"
     ],
     "fetched": "2026-12-17T22:01:20Z"
+  },
+  {
+    "id": "cve:CVE-2026-136558",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-136558",
+    "status": "Analyzed",
+    "published": "2026-12-08T18:22:37.113",
+    "last_modified": "2026-12-17T22:01:56.260",
+    "cvss": 9.9,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-863"
+    ],
+    "cpes": [
+      "microsoft:azure_kubernetes_service"
+    ],
+    "description": "Incorrect authorization in Microsoft Azure Kubernetes Service allows an authorized attacker to elevate privileges over a network.",
+    "exploited": [],
+    "references": [
+      "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-136558"
+    ],
+    "fetched": "2026-12-17T22:15:49Z",
+    "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
   }
 ]

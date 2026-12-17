@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T22:01:20Z",
+  "generated": "2026-12-17T22:15:49Z",
   "window_hours": 24,
   "news": [
     {
@@ -740,34 +740,6 @@
       "fetched": "2026-12-17T21:16:14Z"
     },
     {
-      "id": "news:92f533512fb843aa",
-      "type": "news",
-      "source": "MSRC Security Update Guide",
-      "title": "Chromium CVE-2026-134401: Improper input validation",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134401",
-      "published": "2026-12-16T16:00:00Z",
-      "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-      "exploited": [],
-      "tags": [
-        "CVE"
-      ],
-      "fetched": "2026-12-16T22:01:37Z"
-    },
-    {
-      "id": "news:29fa8d6e2ebd541a",
-      "type": "news",
-      "source": "MSRC Security Update Guide",
-      "title": "Chromium CVE-2026-126882: Information leak",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-126882",
-      "published": "2026-12-16T16:00:00Z",
-      "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-      "exploited": [],
-      "tags": [
-        "CVE"
-      ],
-      "fetched": "2026-12-16T22:01:37Z"
-    },
-    {
       "id": "news:a054b7191c860068",
       "type": "news",
       "source": "BleepingComputer",
@@ -1332,6 +1304,31 @@
         "https://www.tenable.com/security/tns-2026-39"
       ],
       "fetched": "2026-12-17T20:31:17Z"
+    },
+    {
+      "id": "cve:CVE-2026-136558",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-136558",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:22:37.113",
+      "last_modified": "2026-12-17T22:01:56.260",
+      "cvss": 9.9,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-863"
+      ],
+      "cpes": [
+        "microsoft:azure_kubernetes_service"
+      ],
+      "description": "Incorrect authorization in Microsoft Azure Kubernetes Service allows an authorized attacker to elevate privileges over a network.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-136558"
+      ],
+      "fetched": "2026-12-17T22:15:49Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
       "id": "cve:CVE-2026-154632",
@@ -16564,42 +16561,6 @@
       "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
-      "id": "cve:CVE-2026-125513",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-125513",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:20:28.887",
-      "last_modified": "2026-12-16T21:50:12.267",
-      "cvss": 7.8,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-843"
-      ],
-      "cpes": [
-        "microsoft:windows_10_1607",
-        "microsoft:windows_10_1809",
-        "microsoft:windows_10_21h2",
-        "microsoft:windows_10_22h2",
-        "microsoft:windows_11_24h2",
-        "microsoft:windows_11_25h2",
-        "microsoft:windows_11_26h1",
-        "microsoft:windows_11_26h2",
-        "microsoft:windows_server_2016",
-        "microsoft:windows_server_2019",
-        "microsoft:windows_server_2022",
-        "microsoft:windows_server_2025"
-      ],
-      "description": "Access of resource using incompatible type ('type confusion') in Windows Management Instrumentation allows an authorized attacker to elevate privileges locally.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125513"
-      ],
-      "fetched": "2026-12-16T22:01:37Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
-    },
-    {
       "id": "cve:CVE-2026-149919",
       "type": "cve",
       "source": "NVD",
@@ -25931,7 +25892,7 @@
   ],
   "osv": [],
   "counts": {
-    "news": 57,
+    "news": 55,
     "cve": 1029,
     "osv": 0
   },
