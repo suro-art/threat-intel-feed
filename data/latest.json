@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T19:15:51Z",
+  "generated": "2026-12-17T19:31:23Z",
   "window_hours": 24,
   "news": [
     {
@@ -638,6 +638,20 @@
       "fetched": "2026-12-17T19:15:51Z"
     },
     {
+      "id": "news:e4ecb6da9d95a112",
+      "type": "news",
+      "source": "BleepingComputer",
+      "title": "Redis suffers security breach exposing customer database backups",
+      "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+      "published": "2026-12-17T19:24:00Z",
+      "summary": "Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]",
+      "exploited": [],
+      "tags": [
+        "Security"
+      ],
+      "fetched": "2026-12-17T19:31:23Z"
+    },
+    {
       "id": "news:9899deee36c60c27",
       "type": "news",
       "source": "The Hacker News",
@@ -1274,6 +1288,28 @@
         "https://github.com/RackTables/racktables/commit/a3aa825f0689b1ac61b363024d46b217b132b83d"
       ],
       "fetched": "2026-12-17T18:31:12Z"
+    },
+    {
+      "id": "cve:CVE-2026-119541",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-119541",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-17T19:17:57.153",
+      "last_modified": "2026-12-17T19:17:57.337",
+      "cvss": 9.9,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-94"
+      ],
+      "cpes": [],
+      "description": "IBM Content Cortex 26.0.0.0 and 26.0.1.0 could allow a remote authenticated attacker to execute arbitrary code due to improper control of code generation.",
+      "exploited": [],
+      "references": [
+        "https://www.ibm.com/support/pages/node/7298458"
+      ],
+      "fetched": "2026-12-17T19:31:23Z"
     },
     {
       "id": "cve:CVE-2026-130877",
@@ -2057,6 +2093,353 @@
         "https://support.apple.com/en-us/150186"
       ],
       "fetched": "2026-12-17T18:31:12Z"
+    },
+    {
+      "id": "cve:CVE-2026-146667",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-146667",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-09T21:41:35.807",
+      "last_modified": "2026-12-17T19:18:19.643",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-672"
+      ],
+      "cpes": [],
+      "description": "Operation on a resource after expiration or release in the PAM checkout MFA step-up in Devolutions Server 2026.3.16.0 and earlier allows an authenticated user with a session that predates an administrator's MFA reset to pass the checkout step-up with a removed factor via a stale copy of the user's factors held in the session.",
+      "exploited": [],
+      "references": [
+        "https://devolutions.net/security/advisories/DEVO-2026-0049/"
+      ],
+      "fetched": "2026-12-17T19:31:23Z"
+    },
+    {
+      "id": "cve:CVE-2026-132533",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-132533",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-14T22:18:37.230",
+      "last_modified": "2026-12-17T19:18:09.473",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-121"
+      ],
+      "cpes": [],
+      "description": "A stack overflow was addressed with improved input validation. This issue is fixed in macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. An app may be able to cause unexpected system termination.",
+      "exploited": [],
+      "references": [
+        "https://support.apple.com/en-us/150143",
+        "https://support.apple.com/en-us/150144",
+        "https://support.apple.com/en-us/150145"
+      ],
+      "fetched": "2026-12-17T19:31:23Z"
+    },
+    {
+      "id": "cve:CVE-2026-132534",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-132534",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-14T22:18:37.367",
+      "last_modified": "2026-12-17T19:18:09.837",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-362"
+      ],
+      "cpes": [],
+      "description": "A race condition was addressed with improved state handling. This issue is fixed in HomeView Software Version 27.3, iOS 27.3 and iPadOS 27.3, iPadOS 26.7.4, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, tvOS 27.3, visionOS 27.3, watchOS 27.3. A remote attacker may be able to cause unexpected system termination.",
+      "exploited": [],
+      "references": [
+        "https://support.apple.com/en-us/150141",
+        "https://support.apple.com/en-us/150142",
+        "https://support.apple.com/en-us/150143",
+        "https://support.apple.com/en-us/150144",
+        "https://support.apple.com/en-us/150145",
+        "https://support.apple.com/en-us/150146",
+        "https://support.apple.com/en-us/150147",
+        "https://support.apple.com/en-us/150148",
+        "https://support.apple.com/en-us/150186"
+      ],
+      "fetched": "2026-12-17T19:31:23Z"
+    },
+    {
+      "id": "cve:CVE-2026-132541",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-132541",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-14T22:18:37.713",
+      "last_modified": "2026-12-17T19:18:10.607",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-287"
+      ],
+      "cpes": [],
+      "description": "A session management issue was addressed with improved checks. This issue is fixed in iOS 27.3 and iPadOS 27.3, iPadOS 26.7.4, visionOS 27.3. An app may be able to fingerprint the user.",
+      "exploited": [],
+      "references": [
+        "https://support.apple.com/en-us/150141",
+        "https://support.apple.com/en-us/150142",
+        "https://support.apple.com/en-us/150148"
+      ],
+      "fetched": "2026-12-17T19:31:23Z"
+    },
+    {
+      "id": "cve:CVE-2026-132546",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-132546",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-14T22:18:38.363",
+      "last_modified": "2026-12-17T19:18:11.100",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-664"
+      ],
+      "cpes": [],
+      "description": "This issue was addressed with improved state management. This issue is fixed in HomeView Software Version 27.3, iOS 27.3 and iPadOS 27.3, iPadOS 26.7.4, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, tvOS 27.3, visionOS 27.3. A remote attacker may be able to cause unexpected app termination.",
+      "exploited": [],
+      "references": [
+        "https://support.apple.com/en-us/150141",
+        "https://support.apple.com/en-us/150142",
+        "https://support.apple.com/en-us/150143",
+        "https://support.apple.com/en-us/150144",
+        "https://support.apple.com/en-us/150145",
+        "https://support.apple.com/en-us/150146",
+        "https://support.apple.com/en-us/150148",
+        "https://support.apple.com/en-us/150186"
+      ],
+      "fetched": "2026-12-17T19:31:23Z"
+    },
+    {
+      "id": "cve:CVE-2026-132555",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-132555",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-14T22:18:39.440",
+      "last_modified": "2026-12-17T19:18:12.327",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-416"
+      ],
+      "cpes": [],
+      "description": "A use after free issue was addressed with improved memory management. This issue is fixed in iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, tvOS 27.3, visionOS 27.3, watchOS 27.3. An app may be able to cause unexpected system termination.",
+      "exploited": [],
+      "references": [
+        "https://support.apple.com/en-us/150141",
+        "https://support.apple.com/en-us/150143",
+        "https://support.apple.com/en-us/150146",
+        "https://support.apple.com/en-us/150147",
+        "https://support.apple.com/en-us/150148"
+      ],
+      "fetched": "2026-12-17T19:31:23Z"
+    },
+    {
+      "id": "cve:CVE-2026-145376",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-145376",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-14T22:18:52.060",
+      "last_modified": "2026-12-17T19:18:17.270",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-190"
+      ],
+      "cpes": [],
+      "description": "An integer overflow was addressed with improved input validation. This issue is fixed in macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. An app may be able to cause unexpected system termination.",
+      "exploited": [],
+      "references": [
+        "https://support.apple.com/en-us/150143",
+        "https://support.apple.com/en-us/150144",
+        "https://support.apple.com/en-us/150145"
+      ],
+      "fetched": "2026-12-17T19:31:23Z"
+    },
+    {
+      "id": "cve:CVE-2026-145378",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-145378",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-14T22:18:52.270",
+      "last_modified": "2026-12-17T19:18:17.413",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-787"
+      ],
+      "cpes": [],
+      "description": "An out-of-bounds write issue was addressed with improved bounds checking. This issue is fixed in macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. Mounting a maliciously crafted disk image may cause unexpected system termination or corrupt kernel memory.",
+      "exploited": [],
+      "references": [
+        "https://support.apple.com/en-us/150143",
+        "https://support.apple.com/en-us/150144",
+        "https://support.apple.com/en-us/150145"
+      ],
+      "fetched": "2026-12-17T19:31:23Z"
+    },
+    {
+      "id": "cve:CVE-2026-145379",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-145379",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-14T22:18:52.377",
+      "last_modified": "2026-12-17T19:18:17.557",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-787"
+      ],
+      "cpes": [],
+      "description": "An out-of-bounds write issue was addressed with improved bounds checking. This issue is fixed in macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. An app may be able to cause unexpected system termination.",
+      "exploited": [],
+      "references": [
+        "https://support.apple.com/en-us/150143",
+        "https://support.apple.com/en-us/150144",
+        "https://support.apple.com/en-us/150145"
+      ],
+      "fetched": "2026-12-17T19:31:23Z"
+    },
+    {
+      "id": "cve:CVE-2026-145389",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-145389",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-14T22:18:53.103",
+      "last_modified": "2026-12-17T19:18:18.110",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-787"
+      ],
+      "cpes": [],
+      "description": "An out-of-bounds write issue was addressed with improved bounds checking. This issue is fixed in macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. Connecting to a malicious Xsan server may cause unexpected system termination or corrupt kernel memory.",
+      "exploited": [],
+      "references": [
+        "https://support.apple.com/en-us/150143",
+        "https://support.apple.com/en-us/150144",
+        "https://support.apple.com/en-us/150145"
+      ],
+      "fetched": "2026-12-17T19:31:23Z"
+    },
+    {
+      "id": "cve:CVE-2026-145390",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-145390",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-14T22:18:53.213",
+      "last_modified": "2026-12-17T19:18:18.287",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-190"
+      ],
+      "cpes": [],
+      "description": "An integer overflow was addressed with improved input validation. This issue is fixed in macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. Mounting a maliciously crafted disk image may cause unexpected system termination or corrupt kernel memory.",
+      "exploited": [],
+      "references": [
+        "https://support.apple.com/en-us/150143",
+        "https://support.apple.com/en-us/150144",
+        "https://support.apple.com/en-us/150145"
+      ],
+      "fetched": "2026-12-17T19:31:23Z"
+    },
+    {
+      "id": "cve:CVE-2026-145399",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-145399",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-14T22:18:54.093",
+      "last_modified": "2026-12-17T19:18:18.677",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-787"
+      ],
+      "cpes": [],
+      "description": "A buffer overflow was addressed with improved bounds checking. This issue is fixed in iOS 27.3 and iPadOS 27.3. A remote attacker may be able to cause unexpected application termination or heap corruption.",
+      "exploited": [],
+      "references": [
+        "https://support.apple.com/en-us/150141"
+      ],
+      "fetched": "2026-12-17T19:31:23Z"
+    },
+    {
+      "id": "cve:CVE-2026-145401",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-145401",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-14T22:18:54.307",
+      "last_modified": "2026-12-17T19:18:18.863",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-284"
+      ],
+      "cpes": [],
+      "description": "A logic issue was addressed with improved validation. This issue is fixed in HomeView Software Version 27.3, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, tvOS 27.3, visionOS 27.3, watchOS 27.3. An unprivileged app may be able to log keystrokes in other apps including those using secure input mode.",
+      "exploited": [],
+      "references": [
+        "https://support.apple.com/en-us/150141",
+        "https://support.apple.com/en-us/150143",
+        "https://support.apple.com/en-us/150146",
+        "https://support.apple.com/en-us/150147",
+        "https://support.apple.com/en-us/150148",
+        "https://support.apple.com/en-us/150186"
+      ],
+      "fetched": "2026-12-17T19:31:23Z"
+    },
+    {
+      "id": "cve:CVE-2026-143945",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-143945",
+      "status": "Received",
+      "published": "2026-12-17T19:18:16.647",
+      "last_modified": "2026-12-17T19:18:16.647",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-416"
+      ],
+      "cpes": [],
+      "description": "A use-after-free in the JSON parser of V8, the JavaScript engine bundled with Node.js, lets malformed input corrupt process memory. When JSON.parse() rejects certain deeply nested, malformed documents, the iterative parser in JsonParser::ParseJsonValue() returns early from several syntax error paths without unwinding its continuation stack, so the per-level HandleScopes are closed out of order and a handle block that is still in use is released and later reused. The call throws a SyntaxError as expected, and catching it does not help, but the process keeps running with corrupted memory. A remote, unauthenticated attacker who can send JSON to an application, for example through a request body parsed with JSON.parse() or a framework JSON body parser, can crash the process and, as demonstrated to the project, execute arbitrary code. This vulnerability affects Node.js 26.x.",
+      "exploited": [],
+      "references": [
+        "https://cna.openjsf.org/security-advisories.html",
+        "https://nodejs.org/en/blog/vulnerability/december-2026-json-parse-vulnerability"
+      ],
+      "fetched": "2026-12-17T19:31:23Z"
     },
     {
       "id": "cve:CVE-2026-142383",
@@ -3469,6 +3852,32 @@
       "fetched": "2026-12-17T18:31:12Z"
     },
     {
+      "id": "cve:CVE-2022-51036",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2022-51036",
+      "status": "Received",
+      "published": "2026-12-17T19:17:48.820",
+      "last_modified": "2026-12-17T19:17:48.820",
+      "cvss": 9.3,
+      "severity": "CRITICAL",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-306",
+        "CWE-94"
+      ],
+      "cpes": [],
+      "description": "Landray OA contains an unauthenticated remote code execution vulnerability in the /data/sys-common/treexml.tmpl endpoint. The endpoint accepts an s_bean parameter that selects a server-side bean without requiring authentication. When s_bean is set to ruleFormulaValidate, the script parameter is evaluated as Java code by the formula validation engine. Unauthenticated remote attackers can submit a crafted POST request to execute arbitrary Java code and operating system commands with the privileges of the application server process. Exploitation evidence was first observed by the Shadowserver Foundation on 2026-06-26 (UTC).",
+      "exploited": [],
+      "references": [
+        "https://github.com/projectdiscovery/nuclei-templates/blob/be847910f632b6231774b2c010950cf5e15cdde6/http/vulnerabilities/landray/landray-oa-treexml-rce.yaml",
+        "https://github.com/tangxiaofeng7/Landray-OA-Treexml-Rce",
+        "https://www.landray.com.cn/",
+        "https://www.vulncheck.com/advisories/landray-oa-unauthenticated-remote-code-execution-via-treexml-tmpl"
+      ],
+      "fetched": "2026-12-17T19:31:23Z"
+    },
+    {
       "id": "cve:CVE-2026-150649",
       "type": "cve",
       "source": "NVD",
@@ -4485,6 +4894,118 @@
       "fetched": "2026-12-17T18:31:12Z"
     },
     {
+      "id": "cve:CVE-2026-145755",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-145755",
+      "status": "Received",
+      "published": "2026-12-06T09:18:37.660",
+      "last_modified": "2026-12-17T19:18:19.430",
+      "cvss": 9.1,
+      "severity": "CRITICAL",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:H/VA:N/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:Red",
+      "cwe": [
+        "CWE-347"
+      ],
+      "cpes": [],
+      "description": "The OpenSAML C++ library before 3.3.2, as used by the Shibboleth Service Provider (e.g., before 3.6.1 on Windows), combines message processing and security features in a way that lets an unauthenticated remote attacker submit forged SAML assertions to the SAML 2 Enhanced Client/Proxy (ECP) endpoint, which is enabled by default. The forged messages can appear to come from any trusted Identity Provider and contain any attacker-chosen data, letting the attacker create a session and bypass access controls on protected resources. A similar flaw in the SOAP endpoint(s) allows forged messages such as logout requests.",
+      "exploited": [],
+      "references": [
+        "https://codeberg.org/Shibboleth/cpp-opensaml/commit/ba8fb40945176567b50a01c77787f432ddb662cf",
+        "https://shibboleth.net/community/advisories/secadv_20261130.txt",
+        "https://lists.debian.org/debian-lts-announce/2026/12/msg00024.html"
+      ],
+      "fetched": "2026-12-17T19:31:23Z"
+    },
+    {
+      "id": "cve:CVE-2026-149865",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-149865",
+      "status": "Received",
+      "published": "2026-12-15T22:19:54.100",
+      "last_modified": "2026-12-17T19:18:26.790",
+      "cvss": 9.1,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+      "cwe": [
+        "CWE-625"
+      ],
+      "cpes": [],
+      "description": "Cookie::Jar versions before 0.5.0 for Perl accept a Domain attribute for another registrable domain because its dots are matched as regex wildcards.\n\nCookie::Jar is a cookie jar for HTTP servers and clients.\n\nextract accepts a Domain attribute when the request host ends with it, but interpolates the attribute into the regular expression unescaped, so each dot matches any character. A response from www.bank-co.uk with Domain=bank.co.uk passes the check.\n\nA site whose host name differs from another domain only at a dot position can set cookies that the jar sends to that domain.",
+      "exploited": [],
+      "references": [
+        "https://metacpan.org/release/JDEGUEST/Cookie-v0.5.0/changes"
+      ],
+      "fetched": "2026-12-17T19:31:23Z"
+    },
+    {
+      "id": "cve:CVE-2026-131897",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-131897",
+      "status": "Received",
+      "published": "2026-12-17T19:18:08.737",
+      "last_modified": "2026-12-17T19:18:08.737",
+      "cvss": 9.1,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-78"
+      ],
+      "cpes": [],
+      "description": "A command injection vulnerability exists in Tenable Security Center versions prior to 6.10.0 in the import of archive files. File names inside an uploaded archive are executed without proper escaping, allowing an authenticated, remote user with administrative privileges to execute arbitrary operating system commands as the Security Center service account.",
+      "exploited": [],
+      "references": [
+        "https://www.tenable.com/security/tns-2026-39"
+      ],
+      "fetched": "2026-12-17T19:31:23Z"
+    },
+    {
+      "id": "cve:CVE-2026-137380",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-137380",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-17T19:18:15.180",
+      "last_modified": "2026-12-17T19:18:15.320",
+      "cvss": 9.1,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-200"
+      ],
+      "cpes": [],
+      "description": "IBM WebSphere Extreme Scale 8.6.1.0 through 8.6.2.2 could allow a remote authenticated attacker to obtain sensitive information due to exposure of sensitive information to an unauthorized actor.",
+      "exploited": [],
+      "references": [
+        "https://www.ibm.com/support/pages/node/7299469"
+      ],
+      "fetched": "2026-12-17T19:31:23Z"
+    },
+    {
+      "id": "cve:CVE-2026-137661",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-137661",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-17T19:18:15.350",
+      "last_modified": "2026-12-17T19:18:15.487",
+      "cvss": 9.1,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H",
+      "cwe": [
+        "CWE-306"
+      ],
+      "cpes": [],
+      "description": "IBM WebSphere Application Server 8.5 and 9.0 could allow a remote attacker to cause a denial of service due to missing authentication leading to arbitrary file deletion.",
+      "exploited": [],
+      "references": [
+        "https://www.ibm.com/support/pages/node/7300780"
+      ],
+      "fetched": "2026-12-17T19:31:23Z"
+    },
+    {
       "id": "cve:CVE-2026-139933",
       "type": "cve",
       "source": "NVD",
@@ -5038,6 +5559,28 @@
       ],
       "fetched": "2026-12-17T19:01:18Z",
       "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-119540",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-119540",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-17T19:17:56.900",
+      "last_modified": "2026-12-17T19:17:57.117",
+      "cvss": 9.0,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-79"
+      ],
+      "cpes": [],
+      "description": "IBM Content Cortex 26.0.0.0 and 26.0.1.0 could allow a remote authenticated attacker to execute arbitrary code due to improper neutralization of input during web page generation.",
+      "exploited": [],
+      "references": [
+        "https://www.ibm.com/support/pages/node/7298458"
+      ],
+      "fetched": "2026-12-17T19:31:23Z"
     },
     {
       "id": "cve:CVE-2026-150681",
@@ -7375,6 +7918,116 @@
       "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
+      "id": "cve:CVE-2026-124592",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-124592",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-17T19:18:03.197",
+      "last_modified": "2026-12-17T19:18:03.613",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-74"
+      ],
+      "cpes": [],
+      "description": "IBM Content Cortex 26.0.0.0 could allow a remote authenticated attacker to execute arbitrary code due to improper neutralization of special elements in a JNDI reference.",
+      "exploited": [],
+      "references": [
+        "https://www.ibm.com/support/pages/node/7300914"
+      ],
+      "fetched": "2026-12-17T19:31:23Z"
+    },
+    {
+      "id": "cve:CVE-2026-125290",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-125290",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-17T19:18:04.253",
+      "last_modified": "2026-12-17T19:18:04.400",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-470"
+      ],
+      "cpes": [],
+      "description": "IBM Content Cortex 26.0.0.0 could allow an authenticated attacker to execute arbitrary code due to unsafe reflection. An attacker could supply an arbitrary class name that is instantiated before authorization checks are performed, potentially resulting in code execution.",
+      "exploited": [],
+      "references": [
+        "https://www.ibm.com/support/pages/node/7300914"
+      ],
+      "fetched": "2026-12-17T19:31:23Z"
+    },
+    {
+      "id": "cve:CVE-2026-131893",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-131893",
+      "status": "Received",
+      "published": "2026-12-17T19:18:08.283",
+      "last_modified": "2026-12-17T19:18:08.283",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-287"
+      ],
+      "cpes": [],
+      "description": "When certificate authentication is enabled, Tenable Security Center versions prior to 6.10.0 verify certain internal tokens against the connecting client's own certificate. An authenticated, remote user could use this to bypass authentication checks and act as another user.",
+      "exploited": [],
+      "references": [
+        "https://www.tenable.com/security/tns-2026-39"
+      ],
+      "fetched": "2026-12-17T19:31:23Z"
+    },
+    {
+      "id": "cve:CVE-2026-150957",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-150957",
+      "status": "Deferred",
+      "published": "2026-12-17T19:18:29.430",
+      "last_modified": "2026-12-17T19:18:29.653",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-352"
+      ],
+      "cpes": [],
+      "description": "Cross-Site Request Forgery (CSRF) vulnerability in e4jvikwp VikBooking Hotel Booking Engine & PMS vikbooking allows Cross Site Request Forgery.This issue affects VikBooking Hotel Booking Engine & PMS: from n/a before 1.8.24.",
+      "exploited": [],
+      "references": [
+        "https://patchstack.com/database/wordpress/plugin/vikbooking/vulnerability/wordpress-vikbooking-hotel-booking-engine-pms-plugin-1-8-24-cross-site-request-forgery-csrf-vulnerability?_s_id=cve"
+      ],
+      "fetched": "2026-12-17T19:31:23Z"
+    },
+    {
+      "id": "cve:CVE-2026-152696",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-152696",
+      "status": "Received",
+      "published": "2026-12-17T19:18:31.637",
+      "last_modified": "2026-12-17T19:18:31.637",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-862"
+      ],
+      "cpes": [],
+      "description": "A missing authorization vulnerability exists in Tenable Security Center in the function that switches the current user's organization context. The function does not check the caller's role, so an authenticated, remote user without administrative rights could obtain an Administrator token for the default organization.",
+      "exploited": [],
+      "references": [
+        "https://www.tenable.com/security/tns-2026-44"
+      ],
+      "fetched": "2026-12-17T19:31:23Z"
+    },
+    {
       "id": "cve:CVE-2026-141682",
       "type": "cve",
       "source": "NVD",
@@ -9321,6 +9974,28 @@
       "fetched": "2026-12-17T18:31:12Z"
     },
     {
+      "id": "cve:CVE-2026-148670",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-148670",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-17T19:18:23.460",
+      "last_modified": "2026-12-17T19:18:23.767",
+      "cvss": 8.7,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:N",
+      "cwe": [
+        "CWE-918"
+      ],
+      "cpes": [],
+      "description": "IBM WebSphere Application Server - Liberty 17.0.0.3 through 26.0.0.11 and IBM WebSphere Application Server 8.5, and 9.0 could allow a remote attacker to bypass security restrictions due to a server-side request forgery vulnerability.",
+      "exploited": [],
+      "references": [
+        "https://www.ibm.com/support/pages/node/7300800"
+      ],
+      "fetched": "2026-12-17T19:31:23Z"
+    },
+    {
       "id": "cve:CVE-2026-133231",
       "type": "cve",
       "source": "NVD",
@@ -10109,6 +10784,56 @@
         "https://www.ibm.com/support/pages/node/7299648"
       ],
       "fetched": "2026-12-17T18:31:12Z"
+    },
+    {
+      "id": "cve:CVE-2026-122991",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-122991",
+      "status": "Received",
+      "published": "2026-12-09T20:23:11.800",
+      "last_modified": "2026-12-17T19:18:02.570",
+      "cvss": 8.6,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:N",
+      "cwe": [
+        "CWE-306"
+      ],
+      "cpes": [],
+      "description": "In OpenStack Ironic before 39.0.1, an unauthenticated client can send a request to GET /v1/lookup which returns the agent token unredacted. Unlike in the OSSN-0106 issue, this requires no race and also can be used to extract tokens even when a node is using a virtual media-based boot interface.",
+      "exploited": [],
+      "references": [
+        "https://bugs.launchpad.net/ironic/+bug/2172389",
+        "https://docs.openstack.org/security-notes/OSSN-0106.html",
+        "https://security.openstack.org/ossa/OSSA-2026-056.html",
+        "https://www.openwall.com/lists/oss-security/2026/12/09/10",
+        "http://www.openwall.com/lists/oss-security/2026/12/09/10"
+      ],
+      "fetched": "2026-12-17T19:31:23Z"
+    },
+    {
+      "id": "cve:CVE-2026-145385",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-145385",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-14T22:18:52.793",
+      "last_modified": "2026-12-17T19:18:17.873",
+      "cvss": 8.6,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-120"
+      ],
+      "cpes": [],
+      "description": "A buffer overflow was addressed with improved bounds checking. This issue is fixed in macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. A malicious app may be able to break out of its sandbox.",
+      "exploited": [],
+      "references": [
+        "https://support.apple.com/en-us/150143",
+        "https://support.apple.com/en-us/150144",
+        "https://support.apple.com/en-us/150145"
+      ],
+      "fetched": "2026-12-17T19:31:23Z"
     },
     {
       "id": "cve:CVE-2026-148901",
@@ -10983,6 +11708,50 @@
       ],
       "fetched": "2026-12-17T18:45:57Z",
       "changes": "NVD Initial Analysis: added CVSS V3.1 score, affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-119537",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-119537",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-17T19:17:55.600",
+      "last_modified": "2026-12-17T19:17:55.770",
+      "cvss": 8.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:L/A:N",
+      "cwe": [
+        "CWE-918"
+      ],
+      "cpes": [],
+      "description": "IBM Content Cortex 26.0.0.0 and 26.0.1.0 could allow a remote authenticated attacker to obtain sensitive information due to a server-side request forgery.",
+      "exploited": [],
+      "references": [
+        "https://www.ibm.com/support/pages/node/7298458"
+      ],
+      "fetched": "2026-12-17T19:31:23Z"
+    },
+    {
+      "id": "cve:CVE-2026-119539",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-119539",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-17T19:17:56.633",
+      "last_modified": "2026-12-17T19:17:56.853",
+      "cvss": 8.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:L/A:N",
+      "cwe": [
+        "CWE-918"
+      ],
+      "cpes": [],
+      "description": "IBM Content Cortex 26.0.0.0 and 26.0.1.0 could allow a remote authenticated attacker to obtain sensitive information due to a server-side request forgery.",
+      "exploited": [],
+      "references": [
+        "https://www.ibm.com/support/pages/node/7298458"
+      ],
+      "fetched": "2026-12-17T19:31:23Z"
     },
     {
       "id": "cve:CVE-2026-150665",
@@ -12707,6 +13476,28 @@
       "fetched": "2026-12-17T18:31:12Z"
     },
     {
+      "id": "cve:CVE-2026-152689",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-152689",
+      "status": "Received",
+      "published": "2026-12-17T19:18:31.287",
+      "last_modified": "2026-12-17T19:18:31.287",
+      "cvss": 8.2,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:H",
+      "cwe": [
+        "CWE-306"
+      ],
+      "cpes": [],
+      "description": "A missing authentication vulnerability exists in an internal Tenable Security Center service. An unauthenticated, remote attacker could read service metrics, and could send oversized request bodies that are parsed before authentication, which could degrade availability.",
+      "exploited": [],
+      "references": [
+        "https://www.tenable.com/security/tns-2026-44"
+      ],
+      "fetched": "2026-12-17T19:31:23Z"
+    },
+    {
       "id": "cve:CVE-2026-151068",
       "type": "cve",
       "source": "NVD",
@@ -14151,6 +14942,101 @@
       ],
       "fetched": "2026-12-17T19:15:51Z",
       "changes": "NVD Initial Analysis: added CVSS V3.1 score, affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-122941",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-122941",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:19:57.290",
+      "last_modified": "2026-12-17T19:27:47.780",
+      "cvss": 8.1,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-416"
+      ],
+      "cpes": [
+        "microsoft:windows_server_2016",
+        "microsoft:windows_server_2019",
+        "microsoft:windows_server_2022",
+        "microsoft:windows_server_2025"
+      ],
+      "description": "Use after free in Windows DNS allows an unauthorized attacker to execute code over a network.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122941"
+      ],
+      "fetched": "2026-12-17T19:31:23Z"
+    },
+    {
+      "id": "cve:CVE-2026-122975",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-122975",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:20:01.400",
+      "last_modified": "2026-12-17T19:19:49.217",
+      "cvss": 8.1,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-476"
+      ],
+      "cpes": [
+        "microsoft:windows_server_2025"
+      ],
+      "description": "Null pointer dereference in Windows DNS allows an unauthorized attacker to execute code over a network.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122975"
+      ],
+      "fetched": "2026-12-17T19:31:23Z"
+    },
+    {
+      "id": "cve:CVE-2026-152699",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-152699",
+      "status": "Received",
+      "published": "2026-12-17T19:18:31.793",
+      "last_modified": "2026-12-17T19:18:31.793",
+      "cvss": 8.1,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
+      "cwe": [
+        "CWE-269"
+      ],
+      "cpes": [],
+      "description": "An improper privilege management vulnerability exists in Tenable Security Center in the user update API. Role changes are validated against the request instead of the resulting role, so an authenticated, remote user could reassign roles of other users.",
+      "exploited": [],
+      "references": [
+        "https://www.tenable.com/security/tns-2026-44"
+      ],
+      "fetched": "2026-12-17T19:31:23Z"
+    },
+    {
+      "id": "cve:CVE-2026-152701",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-152701",
+      "status": "Received",
+      "published": "2026-12-17T19:18:32.107",
+      "last_modified": "2026-12-17T19:18:32.107",
+      "cvss": 8.1,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
+      "cwe": [
+        "CWE-863"
+      ],
+      "cpes": [],
+      "description": "An incorrect authorization vulnerability exists in Tenable Security Center in the function that switches the current user's organization context. An authenticated, remote user without administrative rights could obtain Security Manager tokens for other organizations without supplying a password.",
+      "exploited": [],
+      "references": [
+        "https://www.tenable.com/security/tns-2026-44"
+      ],
+      "fetched": "2026-12-17T19:31:23Z"
     },
     {
       "id": "cve:CVE-2026-126761",
@@ -15964,6 +16850,61 @@
       "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
+      "id": "cve:CVE-2026-122943",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-122943",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:19:57.730",
+      "last_modified": "2026-12-17T19:27:03.143",
+      "cvss": 7.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-923"
+      ],
+      "cpes": [
+        "microsoft:windows_server_2016",
+        "microsoft:windows_server_2019",
+        "microsoft:windows_server_2022",
+        "microsoft:windows_server_2025"
+      ],
+      "description": "Improper restriction of communication channel to intended endpoints in Windows Storage Management Provider allows an authorized attacker to elevate privileges locally.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122943"
+      ],
+      "fetched": "2026-12-17T19:31:23Z"
+    },
+    {
+      "id": "cve:CVE-2026-124119",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-124119",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:20:09.540",
+      "last_modified": "2026-12-17T19:26:33.077",
+      "cvss": 7.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-125"
+      ],
+      "cpes": [
+        "microsoft:windows_11_24h2",
+        "microsoft:windows_11_25h2",
+        "microsoft:windows_11_26h1",
+        "microsoft:windows_11_26h2",
+        "microsoft:windows_server_2025"
+      ],
+      "description": "Out-of-bounds read in Microsoft Windows Search Component allows an authorized attacker to elevate privileges locally.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124119"
+      ],
+      "fetched": "2026-12-17T19:31:23Z"
+    },
+    {
       "id": "cve:CVE-2026-122589",
       "type": "cve",
       "source": "NVD",
@@ -16554,6 +17495,94 @@
         "https://www.ibm.com/support/pages/node/7300040"
       ],
       "fetched": "2026-12-17T18:31:12Z"
+    },
+    {
+      "id": "cve:CVE-2026-131891",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-131891",
+      "status": "Received",
+      "published": "2026-12-17T19:18:07.967",
+      "last_modified": "2026-12-17T19:18:07.967",
+      "cvss": 7.7,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:N/A:N",
+      "cwe": [
+        "CWE-89"
+      ],
+      "cpes": [],
+      "description": "A stored SQL injection vulnerability exists in Tenable Security Center versions prior to 6.10.0 in report definitions. A value saved by an authenticated, remote user is later used in a database query by the report worker, allowing the user to read data across organizations.",
+      "exploited": [],
+      "references": [
+        "https://www.tenable.com/security/tns-2026-39"
+      ],
+      "fetched": "2026-12-17T19:31:23Z"
+    },
+    {
+      "id": "cve:CVE-2026-131892",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-131892",
+      "status": "Received",
+      "published": "2026-12-17T19:18:08.130",
+      "last_modified": "2026-12-17T19:18:08.130",
+      "cvss": 7.7,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:L",
+      "cwe": [
+        "CWE-284"
+      ],
+      "cpes": [],
+      "description": "Tenable Security Center versions prior to 6.10.0 allow a client to choose the authentication path used for service requests, and then take the caller's identity from client-supplied token claims. A remote attacker able to meet the required conditions could impersonate another identity.",
+      "exploited": [],
+      "references": [
+        "https://www.tenable.com/security/tns-2026-39"
+      ],
+      "fetched": "2026-12-17T19:31:23Z"
+    },
+    {
+      "id": "cve:CVE-2026-131895",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-131895",
+      "status": "Received",
+      "published": "2026-12-17T19:18:08.583",
+      "last_modified": "2026-12-17T19:18:08.583",
+      "cvss": 7.7,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:N/A:N",
+      "cwe": [
+        "CWE-89"
+      ],
+      "cpes": [],
+      "description": "An SQL injection vulnerability exists in Tenable Security Center versions prior to 6.10.0 in a query parameter used when retrieving asset templates. An authenticated, remote user could read data across organizations, including stored credentials.",
+      "exploited": [],
+      "references": [
+        "https://www.tenable.com/security/tns-2026-39"
+      ],
+      "fetched": "2026-12-17T19:31:23Z"
+    },
+    {
+      "id": "cve:CVE-2026-136658",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-136658",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-17T19:18:15.007",
+      "last_modified": "2026-12-17T19:18:15.150",
+      "cvss": 7.7,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:N/A:N",
+      "cwe": [
+        "CWE-209"
+      ],
+      "cpes": [],
+      "description": "IBM WebSphere Application Server - Liberty 17.0.0.3 through 26.0.0.11 could allow a remote authenticated attacker to obtain sensitive information due to generation of error message containing sensitive information.",
+      "exploited": [],
+      "references": [
+        "https://www.ibm.com/support/pages/node/7300691"
+      ],
+      "fetched": "2026-12-17T19:31:23Z"
     },
     {
       "id": "cve:CVE-2026-150287",
@@ -18601,6 +19630,174 @@
       "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
+      "id": "cve:CVE-2026-124120",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-124120",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:20:09.750",
+      "last_modified": "2026-12-17T19:26:27.937",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-416"
+      ],
+      "cpes": [
+        "microsoft:windows_10_1607",
+        "microsoft:windows_10_1809",
+        "microsoft:windows_10_21h2",
+        "microsoft:windows_10_22h2",
+        "microsoft:windows_11_24h2",
+        "microsoft:windows_11_25h2",
+        "microsoft:windows_11_26h1",
+        "microsoft:windows_11_26h2",
+        "microsoft:windows_server_2016",
+        "microsoft:windows_server_2019",
+        "microsoft:windows_server_2022",
+        "microsoft:windows_server_2025"
+      ],
+      "description": "Use after free in Windows Event Logging Service allows an unauthorized attacker to elevate privileges over a network.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124120"
+      ],
+      "fetched": "2026-12-17T19:31:23Z"
+    },
+    {
+      "id": "cve:CVE-2026-132539",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-132539",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-14T22:18:37.600",
+      "last_modified": "2026-12-17T19:18:10.300",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "cwe": [
+        "CWE-125"
+      ],
+      "cpes": [],
+      "description": "An out-of-bounds read was addressed with improved bounds checking. This issue is fixed in iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3. A malicious USB device may be able to cause unexpected system termination or read kernel memory.",
+      "exploited": [],
+      "references": [
+        "https://support.apple.com/en-us/150141",
+        "https://support.apple.com/en-us/150143"
+      ],
+      "fetched": "2026-12-17T19:31:23Z"
+    },
+    {
+      "id": "cve:CVE-2026-118473",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-118473",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-17T17:19:31.900",
+      "last_modified": "2026-12-17T19:17:54.937",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "cwe": [
+        "CWE-1333"
+      ],
+      "cpes": [],
+      "description": "A remote attacker can cause excessive CPU consumption and bypass of spam scoring in SpamAssassin by sending a message with a crafted address header field.\nThis issue affects Apache SpamAssassin: from 4.0.0 before 4.0.3.\nUsers are recommended to upgrade to version 4.0.3, which fixes the issue.",
+      "exploited": [],
+      "references": [
+        "https://lists.apache.org/thread.html/7o6skkx9zto3jdtofrtns0qkwd8yoq99"
+      ],
+      "fetched": "2026-12-17T19:31:23Z"
+    },
+    {
+      "id": "cve:CVE-2026-138680",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-138680",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-17T17:20:26.773",
+      "last_modified": "2026-12-17T19:18:15.780",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "cwe": [
+        "CWE-1333"
+      ],
+      "cpes": [],
+      "description": "A remote attacker can cause excessive CPU consumption and bypass of spam scoring in SpamAssassin by sending a message with crafted headers.\n  This issue affects Apache SpamAssassin: from 3.0.0 before 4.0.3.\n  Users are recommended to upgrade to version 4.0.3, which fixes the issue.",
+      "exploited": [],
+      "references": [
+        "https://lists.apache.org/thread.html/7o6skkx9zto3jdtofrtns0qkwd8yoq99"
+      ],
+      "fetched": "2026-12-17T19:31:23Z"
+    },
+    {
+      "id": "cve:CVE-2026-119453",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-119453",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-17T19:17:55.430",
+      "last_modified": "2026-12-17T19:17:55.570",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-134"
+      ],
+      "cpes": [],
+      "description": "IBM Content Cortex 26.0.0.0 and  26.0.1.0 could allow a remote authenticated attacker to execute arbitrary code due to use of externally-controlled format string.",
+      "exploited": [],
+      "references": [
+        "https://www.ibm.com/support/pages/node/7298458"
+      ],
+      "fetched": "2026-12-17T19:31:23Z"
+    },
+    {
+      "id": "cve:CVE-2026-119538",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-119538",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-17T19:17:55.810",
+      "last_modified": "2026-12-17T19:17:56.587",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-94"
+      ],
+      "cpes": [],
+      "description": "IBM Content Cortex 26.0.0.0 and 26.0.1.0 could allow a remote authenticated attacker to execute arbitrary code due to improper control of generation of code.",
+      "exploited": [],
+      "references": [
+        "https://www.ibm.com/support/pages/node/7298458"
+      ],
+      "fetched": "2026-12-17T19:31:23Z"
+    },
+    {
+      "id": "cve:CVE-2026-123143",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-123143",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-17T19:18:02.780",
+      "last_modified": "2026-12-17T19:18:03.097",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-470"
+      ],
+      "cpes": [],
+      "description": "IBM Content Cortex 26.0.0.0 and 26.0.1.0 could allow a remote authenticated attacker to execute arbitrary code due to use of externally-controlled input to select classes or code.",
+      "exploited": [],
+      "references": [
+        "https://www.ibm.com/support/pages/node/7298458"
+      ],
+      "fetched": "2026-12-17T19:31:23Z"
+    },
+    {
       "id": "cve:CVE-2026-130143",
       "type": "cve",
       "source": "NVD",
@@ -19759,6 +20956,28 @@
       "fetched": "2026-12-17T18:31:12Z"
     },
     {
+      "id": "cve:CVE-2026-80215",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-80215",
+      "status": "Deferred",
+      "published": "2026-12-04T02:17:15.900",
+      "last_modified": "2026-12-17T19:18:40.810",
+      "cvss": 7.4,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
+      "cwe": [
+        "CWE-640"
+      ],
+      "cpes": [],
+      "description": "Mahara before 25.04.8 and 26.04.2 has a weak password recovery mechanism for a forgotten password.",
+      "exploited": [],
+      "references": [
+        "https://mahara.org/interaction/forum/topic.php?id=10104"
+      ],
+      "fetched": "2026-12-17T19:31:23Z"
+    },
+    {
       "id": "cve:CVE-2026-146200",
       "type": "cve",
       "source": "NVD",
@@ -20836,6 +22055,129 @@
         "https://github.com/strands-agents/box/security/advisories/GHSA-7vx8-qqp9-683g"
       ],
       "fetched": "2026-12-17T19:01:18Z"
+    },
+    {
+      "id": "cve:CVE-2026-122978",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-122978",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:20:01.590",
+      "last_modified": "2026-12-17T19:19:10.367",
+      "cvss": 7.2,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:H/PR:H/UI:R/S:C/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-416"
+      ],
+      "cpes": [
+        "microsoft:windows_10_1607",
+        "microsoft:windows_10_1809",
+        "microsoft:windows_10_21h2",
+        "microsoft:windows_10_22h2",
+        "microsoft:windows_11_24h2",
+        "microsoft:windows_11_25h2",
+        "microsoft:windows_11_26h1",
+        "microsoft:windows_11_26h2",
+        "microsoft:windows_server_2016",
+        "microsoft:windows_server_2019",
+        "microsoft:windows_server_2022",
+        "microsoft:windows_server_2025"
+      ],
+      "description": "Use after free in Windows Hyper-V allows an authorized attacker to elevate privileges locally.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122978"
+      ],
+      "fetched": "2026-12-17T19:31:23Z"
+    },
+    {
+      "id": "cve:CVE-2026-149864",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-149864",
+      "status": "Received",
+      "published": "2026-12-15T22:19:54.007",
+      "last_modified": "2026-12-17T19:18:26.620",
+      "cvss": 7.2,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
+      "cwe": [
+        "CWE-346"
+      ],
+      "cpes": [],
+      "description": "Cookie::Jar versions before 0.5.0 for Perl allow any server to set cookies for another host via a Host header in its response.\n\nCookie::Jar is a cookie jar for HTTP servers and clients.\n\nextract takes the host that a Set-Cookie header belongs to from a Host header in the response, then from the request's Host header, and only then from the request URI. The Domain attribute check and the host-only scope are applied to that host.\n\nA server the client contacts can add a Host header naming another site, and the jar stores its cookies for that site and sends them there.",
+      "exploited": [],
+      "references": [
+        "https://metacpan.org/release/JDEGUEST/Cookie-v0.5.0/changes"
+      ],
+      "fetched": "2026-12-17T19:31:23Z"
+    },
+    {
+      "id": "cve:CVE-2026-103948",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-103948",
+      "status": "Received",
+      "published": "2026-12-17T19:17:51.927",
+      "last_modified": "2026-12-17T19:17:51.927",
+      "cvss": 7.2,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-130"
+      ],
+      "cpes": [],
+      "description": "Nessus versions prior to 10.12.5 improperly handle inconsistent length values in compiled plugin files. An authenticated, remote attacker with administrative privileges who can supply a crafted plugin file could cause memory to be read or written outside the intended bounds.",
+      "exploited": [],
+      "references": [
+        "https://www.tenable.com/security/tns-2026-26"
+      ],
+      "fetched": "2026-12-17T19:31:23Z"
+    },
+    {
+      "id": "cve:CVE-2026-103950",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-103950",
+      "status": "Received",
+      "published": "2026-12-17T19:17:52.090",
+      "last_modified": "2026-12-17T19:17:52.090",
+      "cvss": 7.2,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-843"
+      ],
+      "cpes": [],
+      "description": "A type confusion vulnerability exists in Nessus versions prior to 10.12.5 in the processing of compiled plugin files. An authenticated, remote attacker with administrative privileges who can supply a crafted plugin file could corrupt memory, which could lead to code execution.",
+      "exploited": [],
+      "references": [
+        "https://www.tenable.com/security/tns-2026-26"
+      ],
+      "fetched": "2026-12-17T19:31:23Z"
+    },
+    {
+      "id": "cve:CVE-2026-103951",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-103951",
+      "status": "Received",
+      "published": "2026-12-17T19:17:52.250",
+      "last_modified": "2026-12-17T19:17:52.250",
+      "cvss": 7.2,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-787"
+      ],
+      "cpes": [],
+      "description": "An out-of-bounds write vulnerability exists in Nessus versions prior to 10.12.5 in the processing of compiled plugin files. An authenticated, remote attacker with administrative privileges who can supply a crafted plugin file could corrupt memory, which could lead to code execution.",
+      "exploited": [],
+      "references": [
+        "https://www.tenable.com/security/tns-2026-26"
+      ],
+      "fetched": "2026-12-17T19:31:23Z"
     },
     {
       "id": "cve:CVE-2026-134079",
@@ -22044,6 +23386,152 @@
         "https://support.arm.com/documentation/112525/"
       ],
       "fetched": "2026-12-17T18:45:57Z"
+    },
+    {
+      "id": "cve:CVE-2026-132549",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-132549",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-14T22:18:38.710",
+      "last_modified": "2026-12-17T19:18:12.140",
+      "cvss": 7.1,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:H/A:H",
+      "cwe": [
+        "CWE-22"
+      ],
+      "cpes": [],
+      "description": "A permissions issue was addressed with improved path validation. This issue is fixed in HomeView Software Version 27.3, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, tvOS 27.3, visionOS 27.3, watchOS 27.3. Extracting a maliciously crafted archive may lead to unexpected modification of file permissions.",
+      "exploited": [],
+      "references": [
+        "https://support.apple.com/en-us/150141",
+        "https://support.apple.com/en-us/150143",
+        "https://support.apple.com/en-us/150146",
+        "https://support.apple.com/en-us/150147",
+        "https://support.apple.com/en-us/150148",
+        "https://support.apple.com/en-us/150186"
+      ],
+      "fetched": "2026-12-17T19:31:23Z"
+    },
+    {
+      "id": "cve:CVE-2026-132557",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-132557",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-14T22:18:39.710",
+      "last_modified": "2026-12-17T19:18:12.497",
+      "cvss": 7.1,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:H",
+      "cwe": [
+        "CWE-190"
+      ],
+      "cpes": [],
+      "description": "An integer overflow was addressed with improved input validation. This issue is fixed in iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.2, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, tvOS 27.3, visionOS 27.3, watchOS 27.3. An app may be able to cause unexpected system termination or read kernel memory.",
+      "exploited": [],
+      "references": [
+        "https://support.apple.com/en-us/149521",
+        "https://support.apple.com/en-us/150141",
+        "https://support.apple.com/en-us/150143",
+        "https://support.apple.com/en-us/150144",
+        "https://support.apple.com/en-us/150145",
+        "https://support.apple.com/en-us/150146",
+        "https://support.apple.com/en-us/150147",
+        "https://support.apple.com/en-us/150148"
+      ],
+      "fetched": "2026-12-17T19:31:23Z"
+    },
+    {
+      "id": "cve:CVE-2026-145392",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-145392",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-14T22:18:53.423",
+      "last_modified": "2026-12-17T19:18:18.507",
+      "cvss": 7.1,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:H",
+      "cwe": [
+        "CWE-787"
+      ],
+      "cpes": [],
+      "description": "An out-of-bounds access issue was addressed with improved bounds checking. This issue is fixed in macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. Mounting a maliciously crafted disk image may cause unexpected system termination or corrupt kernel memory.",
+      "exploited": [],
+      "references": [
+        "https://support.apple.com/en-us/150143",
+        "https://support.apple.com/en-us/150144",
+        "https://support.apple.com/en-us/150145"
+      ],
+      "fetched": "2026-12-17T19:31:23Z"
+    },
+    {
+      "id": "cve:CVE-2026-150955",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-150955",
+      "status": "Deferred",
+      "published": "2026-12-17T19:18:28.983",
+      "last_modified": "2026-12-17T19:18:29.157",
+      "cvss": 7.1,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:L",
+      "cwe": [
+        "CWE-79"
+      ],
+      "cpes": [],
+      "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in e4jvikwp VikBooking Hotel Booking Engine & PMS vikbooking allows Stored XSS.This issue affects VikBooking Hotel Booking Engine & PMS: from n/a before 1.8.24.",
+      "exploited": [],
+      "references": [
+        "https://patchstack.com/database/wordpress/plugin/vikbooking/vulnerability/wordpress-vikbooking-hotel-booking-engine-pms-plugin-1-8-24-cross-site-scripting-xss-vulnerability-2?_s_id=cve"
+      ],
+      "fetched": "2026-12-17T19:31:23Z"
+    },
+    {
+      "id": "cve:CVE-2026-150956",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-150956",
+      "status": "Deferred",
+      "published": "2026-12-17T19:18:29.193",
+      "last_modified": "2026-12-17T19:18:29.393",
+      "cvss": 7.1,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:L",
+      "cwe": [
+        "CWE-79"
+      ],
+      "cpes": [],
+      "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in e4jvikwp VikBooking Hotel Booking Engine & PMS vikbooking allows Reflected XSS.This issue affects VikBooking Hotel Booking Engine & PMS: from n/a before 1.8.24.",
+      "exploited": [],
+      "references": [
+        "https://patchstack.com/database/wordpress/plugin/vikbooking/vulnerability/wordpress-vikbooking-hotel-booking-engine-pms-plugin-1-8-24-cross-site-scripting-xss-vulnerability?_s_id=cve"
+      ],
+      "fetched": "2026-12-17T19:31:23Z"
+    },
+    {
+      "id": "cve:CVE-2026-152695",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-152695",
+      "status": "Received",
+      "published": "2026-12-17T19:18:31.460",
+      "last_modified": "2026-12-17T19:18:31.460",
+      "cvss": 7.1,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:L/A:N",
+      "cwe": [
+        "CWE-284"
+      ],
+      "cpes": [],
+      "description": "An improper access control vulnerability exists in Tenable Security Center. An authenticated, remote Security Manager in one organization could view log entries that belong to another organization.",
+      "exploited": [],
+      "references": [
+        "https://www.tenable.com/security/tns-2026-44"
+      ],
+      "fetched": "2026-12-17T19:31:23Z"
     },
     {
       "id": "cve:CVE-2026-134078",
@@ -23572,22 +25060,20 @@
       "changes": "NVD Initial Analysis: added CVSS V3.1 score, affected products (CPE), reference tags"
     },
     {
-      "id": "cve:CVE-2026-122590",
+      "id": "cve:CVE-2026-122973",
       "type": "cve",
       "source": "NVD",
-      "cve_id": "CVE-2026-122590",
+      "cve_id": "CVE-2026-122973",
       "status": "Analyzed",
-      "published": "2026-12-08T18:19:14.577",
-      "last_modified": "2026-12-16T19:30:20.940",
+      "published": "2026-12-08T18:20:01.147",
+      "last_modified": "2026-12-17T19:20:45.170",
       "cvss": 7.0,
       "severity": "HIGH",
       "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
       "cwe": [
-        "CWE-416",
-        "CWE-822"
+        "CWE-122"
       ],
       "cpes": [
-        "microsoft:windows_10_1607",
         "microsoft:windows_10_1809",
         "microsoft:windows_10_21h2",
         "microsoft:windows_10_22h2",
@@ -23595,31 +25081,31 @@
         "microsoft:windows_11_25h2",
         "microsoft:windows_11_26h1",
         "microsoft:windows_11_26h2",
-        "microsoft:windows_server_2016",
         "microsoft:windows_server_2019",
         "microsoft:windows_server_2022",
         "microsoft:windows_server_2025"
       ],
-      "description": "Use after free in Winlogon allows an authorized attacker to elevate privileges locally.",
+      "description": "Heap-based buffer overflow in Windows AppX Deployment Service allows an authorized attacker to elevate privileges locally.",
       "exploited": [],
       "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122590"
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122973"
       ],
-      "fetched": "2026-12-16T19:31:20Z"
+      "fetched": "2026-12-17T19:31:23Z"
     },
     {
-      "id": "cve:CVE-2026-122591",
+      "id": "cve:CVE-2026-124111",
       "type": "cve",
       "source": "NVD",
-      "cve_id": "CVE-2026-122591",
+      "cve_id": "CVE-2026-124111",
       "status": "Analyzed",
-      "published": "2026-12-08T18:19:14.817",
-      "last_modified": "2026-12-16T19:29:35.860",
+      "published": "2026-12-08T18:20:08.570",
+      "last_modified": "2026-12-17T19:26:52.457",
       "cvss": 7.0,
       "severity": "HIGH",
       "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
       "cwe": [
-        "CWE-416"
+        "CWE-122",
+        "CWE-197"
       ],
       "cpes": [
         "microsoft:windows_10_1607",
@@ -23635,12 +25121,107 @@
         "microsoft:windows_server_2022",
         "microsoft:windows_server_2025"
       ],
-      "description": "Use after free in Windows exFAT File System allows an authorized attacker to elevate privileges locally.",
+      "description": "Heap-based buffer overflow in Application Virtualization allows an authorized attacker to elevate privileges locally.",
       "exploited": [],
       "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122591"
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124111"
       ],
-      "fetched": "2026-12-16T19:31:20Z"
+      "fetched": "2026-12-17T19:31:23Z"
+    },
+    {
+      "id": "cve:CVE-2026-124117",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-124117",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:20:09.033",
+      "last_modified": "2026-12-17T19:26:43.840",
+      "cvss": 7.0,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-122",
+        "CWE-190"
+      ],
+      "cpes": [
+        "microsoft:windows_10_1607",
+        "microsoft:windows_10_1809",
+        "microsoft:windows_10_21h2",
+        "microsoft:windows_10_22h2",
+        "microsoft:windows_11_24h2",
+        "microsoft:windows_11_25h2",
+        "microsoft:windows_11_26h1",
+        "microsoft:windows_11_26h2",
+        "microsoft:windows_server_2016",
+        "microsoft:windows_server_2019",
+        "microsoft:windows_server_2022",
+        "microsoft:windows_server_2025"
+      ],
+      "description": "Heap-based buffer overflow in Application Virtualization allows an authorized attacker to elevate privileges locally.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124117"
+      ],
+      "fetched": "2026-12-17T19:31:23Z"
+    },
+    {
+      "id": "cve:CVE-2026-124118",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-124118",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:20:09.277",
+      "last_modified": "2026-12-17T19:26:37.940",
+      "cvss": 7.0,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-415"
+      ],
+      "cpes": [
+        "microsoft:windows_10_1607",
+        "microsoft:windows_10_1809",
+        "microsoft:windows_10_21h2",
+        "microsoft:windows_10_22h2",
+        "microsoft:windows_11_24h2",
+        "microsoft:windows_11_25h2",
+        "microsoft:windows_11_26h1",
+        "microsoft:windows_11_26h2",
+        "microsoft:windows_server_2016",
+        "microsoft:windows_server_2019",
+        "microsoft:windows_server_2022",
+        "microsoft:windows_server_2025"
+      ],
+      "description": "Double free in Windows Diagnostic Policy Service allows an authorized attacker to elevate privileges locally.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124118"
+      ],
+      "fetched": "2026-12-17T19:31:23Z"
+    },
+    {
+      "id": "cve:CVE-2026-145375",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-145375",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-14T22:18:51.937",
+      "last_modified": "2026-12-17T19:18:17.123",
+      "cvss": 7.0,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-362"
+      ],
+      "cpes": [],
+      "description": "A race condition was addressed with improved checks. This issue is fixed in macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. A malicious app may be able to delete files for which it does not have privileges.",
+      "exploited": [],
+      "references": [
+        "https://support.apple.com/en-us/150143",
+        "https://support.apple.com/en-us/150144",
+        "https://support.apple.com/en-us/150145"
+      ],
+      "fetched": "2026-12-17T19:31:23Z"
     },
     {
       "id": "cve:CVE-2026-122585",
@@ -23978,8 +25559,8 @@
     }
   ],
   "counts": {
-    "news": 59,
-    "cve": 946,
+    "news": 60,
+    "cve": 1011,
     "osv": 4
   },
   "briefings": []
