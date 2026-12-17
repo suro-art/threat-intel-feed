@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T20:01:27Z",
+  "generated": "2026-12-17T20:15:56Z",
   "window_hours": 24,
   "news": [
     {
@@ -676,18 +676,16 @@
       "fetched": "2026-12-17T19:45:56Z"
     },
     {
-      "id": "news:1d94b84a75e2c847",
+      "id": "news:530ae634379e7070",
       "type": "news",
-      "source": "Socket",
-      "title": "Rhys Arkins Joins Socket as Head of Product, Autonomous Remediation",
-      "url": "https://socket.dev/blog/rhys-arkins-joins-socket?utm_medium=feed",
-      "published": "2026-12-16T18:18:14Z",
-      "summary": "The creator of Renovate shares his vision for autonomous remediation and how AI is transforming dependency management.",
+      "source": "Aikido",
+      "title": "Critical Node.js JSON.parse() RCE (CVE-2026-143945)",
+      "url": "https://www.aikido.dev/blog/nodejs-json-parse-rce-cve-2026-143945",
+      "published": "2026-12-17T20:10:00Z",
+      "summary": "CVE-2026-143945 is a critical Node.js JSON.parse() flaw that can crash apps or allow RCE. See affected Node.js 26 and 27 versions and how to fix it. Category: Vulnerabilities & Threats",
       "exploited": [],
-      "tags": [
-        "Company News"
-      ],
-      "fetched": "2026-12-16T20:01:31Z"
+      "tags": [],
+      "fetched": "2026-12-17T20:15:56Z"
     },
     {
       "id": "news:f01c21f5df2ef604",
@@ -885,6 +883,21 @@
       "description": "Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values. An unauthenticated remote attacker could exploit this vulnerability to access and disclose information that should otherwise be restricted.",
       "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
       "fetched": "2026-12-17T17:45:57Z"
+    },
+    {
+      "id": "kev:CVE-2026-133146",
+      "type": "kev",
+      "source": "CISA KEV",
+      "cve_id": "CVE-2026-133146",
+      "vendor": "Ping Identity",
+      "product": "PingAM",
+      "title": "Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
+      "date_added": "2026-12-17",
+      "due_date": "2026-12-20",
+      "ransomware_use": "Unknown",
+      "description": "Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow an attacker to register a username matching a reserved identity and gain temporary, unintended elevated access. The issue affects default, unhardened self-hosted deployments when self-service registration is exposed in the top-level realm, including certain deployments using PingIDM or ForgeOps.",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "fetched": "2026-12-17T20:15:56Z"
     },
     {
       "id": "kev:CVE-2026-145705",
@@ -7998,117 +8011,6 @@
       "fetched": "2026-12-17T19:31:23Z"
     },
     {
-      "id": "cve:CVE-2026-130109",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-130109",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:21:18.387",
-      "last_modified": "2026-12-16T19:58:33.373",
-      "cvss": 8.8,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-122"
-      ],
-      "cpes": [
-        "microsoft:365_apps",
-        "microsoft:microsoft_365",
-        "microsoft:office_2021",
-        "microsoft:office_2024"
-      ],
-      "description": "Heap-based buffer overflow in Microsoft Office PowerPoint allows an unauthorized attacker to execute code over a network.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130109"
-      ],
-      "fetched": "2026-12-16T20:01:31Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
-    },
-    {
-      "id": "cve:CVE-2026-130133",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-130133",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:21:22.727",
-      "last_modified": "2026-12-16T19:58:09.720",
-      "cvss": 8.8,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-122"
-      ],
-      "cpes": [
-        "microsoft:365_apps",
-        "microsoft:microsoft_365",
-        "microsoft:office_2021",
-        "microsoft:office_2024"
-      ],
-      "description": "Heap-based buffer overflow in Microsoft Office PowerPoint allows an unauthorized attacker to execute code over a network.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130133"
-      ],
-      "fetched": "2026-12-16T20:01:31Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
-    },
-    {
-      "id": "cve:CVE-2026-130228",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-130228",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:21:45.320",
-      "last_modified": "2026-12-16T19:57:16.660",
-      "cvss": 8.8,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-122"
-      ],
-      "cpes": [
-        "microsoft:365_apps",
-        "microsoft:office_2021",
-        "microsoft:office_2024"
-      ],
-      "description": "Heap-based buffer overflow in Microsoft Office PowerPoint allows an unauthorized attacker to execute code over a network.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130228"
-      ],
-      "fetched": "2026-12-16T20:01:31Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
-    },
-    {
-      "id": "cve:CVE-2026-130237",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-130237",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:21:46.153",
-      "last_modified": "2026-12-16T19:56:31.997",
-      "cvss": 8.8,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-122",
-        "CWE-190"
-      ],
-      "cpes": [
-        "microsoft:365_apps",
-        "microsoft:office_2021",
-        "microsoft:office_2024"
-      ],
-      "description": "Heap-based buffer overflow in Microsoft Office PowerPoint allows an unauthorized attacker to execute code over a network.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130237"
-      ],
-      "fetched": "2026-12-16T20:01:31Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
-    },
-    {
       "id": "cve:CVE-2026-134076",
       "type": "cve",
       "source": "NVD",
@@ -9860,31 +9762,6 @@
         "https://www.ibm.com/support/pages/node/7300800"
       ],
       "fetched": "2026-12-17T19:31:23Z"
-    },
-    {
-      "id": "cve:CVE-2026-133231",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-133231",
-      "status": "Analyzed",
-      "published": "2026-11-23T15:17:33.747",
-      "last_modified": "2026-12-16T19:52:14.030",
-      "cvss": 8.7,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:H/I:H/A:N",
-      "cwe": [
-        "CWE-79"
-      ],
-      "cpes": [
-        "devolutions:devolutions_server"
-      ],
-      "description": "Stored cross-site scripting in the documentation editor in Devolutions Server 2026.3.14.0 and earlier allows an authenticated user with documentation write access to execute script in another user's session via an unencoded image caption parameter.",
-      "exploited": [],
-      "references": [
-        "https://devolutions.net/security/advisories/DEVO-2026-0046/"
-      ],
-      "fetched": "2026-12-16T20:01:31Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
       "id": "cve:CVE-2026-150653",
@@ -13286,6 +13163,42 @@
       "fetched": "2026-12-17T19:31:23Z"
     },
     {
+      "id": "cve:CVE-2026-119973",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-119973",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:18:51.687",
+      "last_modified": "2026-12-17T20:05:37.833",
+      "cvss": 8.2,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-416"
+      ],
+      "cpes": [
+        "microsoft:windows_10_1607",
+        "microsoft:windows_10_1809",
+        "microsoft:windows_10_21h2",
+        "microsoft:windows_10_22h2",
+        "microsoft:windows_11_24h2",
+        "microsoft:windows_11_25h2",
+        "microsoft:windows_11_26h1",
+        "microsoft:windows_11_26h2",
+        "microsoft:windows_server_2016",
+        "microsoft:windows_server_2019",
+        "microsoft:windows_server_2022",
+        "microsoft:windows_server_2025"
+      ],
+      "description": "Use after free in Windows Hyper-V allows an authorized attacker to execute code locally.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119973"
+      ],
+      "fetched": "2026-12-17T20:15:56Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
       "id": "cve:CVE-2026-151068",
       "type": "cve",
       "source": "NVD",
@@ -14852,31 +14765,6 @@
         "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122917"
       ],
       "fetched": "2026-12-17T19:45:56Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
-    },
-    {
-      "id": "cve:CVE-2026-126761",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-126761",
-      "status": "Analyzed",
-      "published": "2026-11-23T15:17:30.333",
-      "last_modified": "2026-12-16T19:53:12.613",
-      "cvss": 8.1,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
-      "cwe": [
-        "CWE-639"
-      ],
-      "cpes": [
-        "devolutions:devolutions_server"
-      ],
-      "description": "Authorization bypass through user-controlled key in the RDM folder duplication endpoint in Devolutions Server 2026.3.14.0 and earlier allows an authenticated low-privileged attacker to overwrite and move arbitrary vault entries and read their history via a client-supplied entry identifier.",
-      "exploited": [],
-      "references": [
-        "https://devolutions.net/security/advisories/DEVO-2026-0046/"
-      ],
-      "fetched": "2026-12-16T20:01:31Z",
       "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
@@ -16856,6 +16744,76 @@
         "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122821"
       ],
       "fetched": "2026-12-17T20:01:27Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-122201",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-122201",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:18:53.727",
+      "last_modified": "2026-12-17T20:03:49.747",
+      "cvss": 7.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:C/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-416"
+      ],
+      "cpes": [
+        "microsoft:windows_10_1809",
+        "microsoft:windows_10_21h2",
+        "microsoft:windows_10_22h2",
+        "microsoft:windows_11_24h2",
+        "microsoft:windows_11_25h2",
+        "microsoft:windows_11_26h1",
+        "microsoft:windows_11_26h2",
+        "microsoft:windows_server_2019",
+        "microsoft:windows_server_2022",
+        "microsoft:windows_server_2025"
+      ],
+      "description": "Use after free in Windows Hyper-V allows an authorized attacker to elevate privileges locally.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122201"
+      ],
+      "fetched": "2026-12-17T20:15:56Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-122769",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-122769",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:19:34.147",
+      "last_modified": "2026-12-17T20:03:04.200",
+      "cvss": 7.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-122"
+      ],
+      "cpes": [
+        "microsoft:windows_10_1607",
+        "microsoft:windows_10_1809",
+        "microsoft:windows_10_21h2",
+        "microsoft:windows_10_22h2",
+        "microsoft:windows_11_23h2",
+        "microsoft:windows_11_24h2",
+        "microsoft:windows_11_25h2",
+        "microsoft:windows_11_26h1",
+        "microsoft:windows_server_2016",
+        "microsoft:windows_server_2019",
+        "microsoft:windows_server_2022",
+        "microsoft:windows_server_2025"
+      ],
+      "description": "Heap-based buffer overflow in Windows Biometric Service allows an authorized attacker to elevate privileges locally.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122769"
+      ],
+      "fetched": "2026-12-17T20:15:56Z",
       "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
@@ -19716,31 +19674,39 @@
       "fetched": "2026-12-17T19:31:23Z"
     },
     {
-      "id": "cve:CVE-2026-130143",
+      "id": "cve:CVE-2026-122200",
       "type": "cve",
       "source": "NVD",
-      "cve_id": "CVE-2026-130143",
+      "cve_id": "CVE-2026-122200",
       "status": "Analyzed",
-      "published": "2026-12-08T18:21:24.480",
-      "last_modified": "2026-12-16T19:57:43.260",
+      "published": "2026-12-08T18:18:53.480",
+      "last_modified": "2026-12-17T20:04:34.423",
       "cvss": 7.5,
       "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "vector": "CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:C/C:H/I:H/A:H",
       "cwe": [
-        "CWE-416"
+        "CWE-122"
       ],
       "cpes": [
-        "microsoft:365_apps",
-        "microsoft:microsoft_365",
-        "microsoft:office_2021",
-        "microsoft:office_2024"
+        "microsoft:windows_10_1607",
+        "microsoft:windows_10_1809",
+        "microsoft:windows_10_21h2",
+        "microsoft:windows_10_22h2",
+        "microsoft:windows_11_24h2",
+        "microsoft:windows_11_25h2",
+        "microsoft:windows_11_26h1",
+        "microsoft:windows_11_26h2",
+        "microsoft:windows_server_2016",
+        "microsoft:windows_server_2019",
+        "microsoft:windows_server_2022",
+        "microsoft:windows_server_2025"
       ],
-      "description": "Use after free in Microsoft Office PowerPoint allows an unauthorized attacker to execute code over a network.",
+      "description": "Heap-based buffer overflow in Windows Hyper-V allows an authorized attacker to execute code locally.",
       "exploited": [],
       "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130143"
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122200"
       ],
-      "fetched": "2026-12-16T20:01:31Z",
+      "fetched": "2026-12-17T20:15:56Z",
       "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
@@ -25751,7 +25717,7 @@
   ],
   "counts": {
     "news": 60,
-    "cve": 1015,
+    "cve": 1013,
     "osv": 4
   },
   "briefings": []
