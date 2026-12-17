@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T11:45:57Z",
+  "generated": "2026-12-17T12:01:20Z",
   "window_hours": 24,
   "news": [
     {
@@ -227,6 +227,41 @@
         "Security"
       ],
       "fetched": "2026-12-17T11:31:20Z"
+    },
+    {
+      "id": "news:af2ab165efaf4e09",
+      "type": "news",
+      "source": "SecurityWeek",
+      "title": "Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability",
+      "url": "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/",
+      "published": "2026-12-17T11:53:15Z",
+      "summary": "Tracked as CVE-2026-145705, the HTTP.sys driver flaw allows remote, unauthenticated attackers to view memory from a privileged process. The post Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability appeared first on SecurityWeek .",
+      "exploited": [
+        "exploited in the wild"
+      ],
+      "tags": [
+        "Vulnerabilities",
+        "exploited",
+        "IIS",
+        "IIS2Bleed",
+        "Microsoft",
+        "vulnerability"
+      ],
+      "fetched": "2026-12-17T12:01:20Z"
+    },
+    {
+      "id": "certin:CIAD-2026-0065",
+      "type": "news",
+      "source": "CERT-In Advisories",
+      "title": "CIAD-2026-0065: Multiple Vulnerabilities in SAP Products",
+      "url": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES02&VLCODE=CIAD-2026-0065",
+      "published": "2026-12-17T00:00:00Z",
+      "summary": "Overview Multiple vulnerabilities have been reported in SAP products that could allow an attacker to bypass security restrictions, execute arbitrary code or commands, gain unauthorized access, disclose sensitive information, manipulate data, or cause denial-of-service conditions on affected systems. Target Audience: All organizations using affected SAP products and services. Risk Assessment: High risk of remote code execution, authorization bypass, memory corruption, sensitive information disclo CVEs: CVE-2026-120171, CVE-2026-120164, CVE-2026-109795, CVE-2026-40477, CVE-2026-40478, CVE-2026-41901, CVE-2026-120166, CVE-2026-120172, CVE-2026-91403, CVE-2026-120161, CVE-2026-120008, CVE-2026-111497, CVE-2026-106069, CVE-2026-105482, CVE-2026-89109, CVE-2026-54874, CVE-2026-63072, CVE-2026-63074, CVE-2026-63076, CVE-2026-120174, CVE-2026-66769, CVE-2026-89132, CVE-2026-109792, CVE-2026-89123, CVE-2026-120162, CVE-2026-120179, CVE-2026-109806, CVE-2026-109807, CVE-2026-135833, CVE-2026-135834",
+      "exploited": [],
+      "tags": [
+        "CERT-In"
+      ],
+      "fetched": "2026-12-17T12:01:27Z"
     },
     {
       "id": "news:060ccb7239dabcea",
@@ -15433,7 +15468,7 @@
     }
   ],
   "counts": {
-    "news": 65,
+    "news": 67,
     "cve": 596,
     "osv": 6
   },
