@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T12:01:20Z",
+  "generated": "2026-12-17T12:15:54Z",
   "window_hours": 24,
   "news": [
     {
@@ -262,92 +262,6 @@
         "CERT-In"
       ],
       "fetched": "2026-12-17T12:01:27Z"
-    },
-    {
-      "id": "news:060ccb7239dabcea",
-      "type": "news",
-      "source": "The Hacker News",
-      "title": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
-      "url": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
-      "published": "2026-12-16T11:24:34Z",
-      "summary": "GitLab has released security updates for Community Edition (CE) and Enterprise Edition (EE) to address a critical flaw in the Image::ExifTool library that could be exploited to execute arbitrary Perl code. The vulnerability, tracked as CVE-2026-151084, affects Image::ExifTool versions from 13.20 before 13.68 for Perl. \"This release addresses the security issue CVE-2026-151084, a vulnerability",
-      "exploited": [],
-      "tags": [],
-      "fetched": "2026-12-16T12:09:57Z"
-    },
-    {
-      "id": "news:f6332e48a957833f",
-      "type": "news",
-      "source": "The Hacker News",
-      "title": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
-      "published": "2026-12-16T10:24:02Z",
-      "summary": "Threat actors are actively exploiting a now-patched, maximum-severity security flaw impacting the SAP NetWeaver AS ABAP and ABAP Platform, according to Onapsis. The vulnerability in question is CVE-2026-120017 (CVSS score: 10.0), which relates to a case of missing authentication in SAP NetWeaver AS ABAP and ABAP Platform. It was patched by SAP last month. \"SAP NetWeaver AS ABAP and ABAP",
-      "exploited": [],
-      "tags": [],
-      "fetched": "2026-12-16T12:09:57Z"
-    },
-    {
-      "id": "news:3ded3b3dbb8c40a0",
-      "type": "news",
-      "source": "SecurityWeek",
-      "title": "Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents",
-      "url": "https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward/",
-      "published": "2026-12-16T11:31:30Z",
-      "summary": "Three major US insurers revealed intrusions this week, with MetLife and Athene reporting data exposure and Allstate blaming AI. The post Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents appeared first on SecurityWeek .",
-      "exploited": [],
-      "tags": [
-        "Data Breaches",
-        "Allstate",
-        "Athene",
-        "data breach",
-        "Featured",
-        "insurance",
-        "MetLife"
-      ],
-      "fetched": "2026-12-16T12:09:57Z"
-    },
-    {
-      "id": "news:8ce93f823d5930a6",
-      "type": "news",
-      "source": "Chrome Releases",
-      "title": "Extended Stable Update for Desktop",
-      "url": "http://chromereleases.googleblog.com/2026/12/extended-stable-update-for-desktop_01746129279.html",
-      "published": "2026-12-15T21:49:57Z",
-      "summary": "The Extended Stable channel has been updated to 156.0.8078.157 for Windows and Mac, which will roll out over the coming days/weeks. A full list of changes in this build is available in the Log . Security Fixes Note: Access to bug details and links may be kept restricted until a majority of users are updated with a fix. We will also retain restrictions if the bug exists in a third party library that other projects similarly depend on, but haven’t yet fixed. This update includes 9 security fixes. Please see the Chrome Security Page for more information. [ 567216197 ] Critical CVE-2026-121035 [ 569129173 ] High CVE-2026-121052 [ 567321055 ] High CVE-2026-121083 [ 566377255 ] High CVE-2026-121118 [ 573985028 ] High CVE-2026-147884 [ 576850257 ] High CVE-2026-147895 [ 576136338 ] High CVE-2026-148009 [ 577332970 ] High CVE-2026-148081 [ 575200203 ] Medium CVE-2026-147986 Interested in switching release channels? Find out how here . If you find a new issue, please let us know by filing a bug . The community help forum is also a great place to reach out for help or learn about common issues. Srinivas Sista Google Chrome",
-      "exploited": [],
-      "tags": [
-        "Desktop Update",
-        "Extended Stable updates"
-      ],
-      "fetched": "2026-12-16T12:09:57Z"
-    },
-    {
-      "id": "news:80d755dd4bebe4fb",
-      "type": "news",
-      "source": "Chrome Releases",
-      "title": "Stable Channel Update for Desktop",
-      "url": "http://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
-      "published": "2026-12-15T21:49:52Z",
-      "summary": "The Stable channel has been updated to 159.0.8154.107/.108 for Windows and Mac and 159.0.8154.107 to Linux which will roll out over the coming days/weeks. A full list of changes in this build is available in the Log Security Fixes and Rewards Note: Access to bug details and links may be kept restricted until a majority of users are updated with a fix. We will also retain restrictions if the bug exists in a third party library that other projects similarly depend on, but haven’t yet fixed. This update includes 236 security fixes. Please see the Chrome Security Page for more information. [$10,000][ 589368929 ] Critical CVE-2026-153134: Use after free in Tint. Reported by Zhenpeng (Leo) Lin from depthfirst on 2026-11-22 [$10,000][ 590811404 ] Critical CVE-2026-153207: Use after free in Tint. Reported by fe9ea8882f02ceec7019581f1e1b569c on 2026-11-26 [$10,000][ 592333142 ] Critical CVE-2026-153241: Buffer overflow in Tint. Reported by Tobias Wienand on 2026-12-02 [$4,000][ 587337006 ] Critical CVE-2026-153227: Expired pointer dereference in Tint. Reported by Tobias Wienand on 2026-11-18 [$4,000][ 591192563 ] Critical CVE-2026-153324: Type confusion in Tint. Reported by Zhenpeng (Leo) Lin from depthfirst on 2026-11-28 [$1,000][ 588864303 ] Critical CVE-2026-153226: Buffer overflow in Dawn. Reported by NebuSec (@nebusecurity) on 2026-11-21 [N/A][ 589666177 ] Critical CVE-2026-153268: Use after free in Network. Reported by Xinyang Ge (Anthropic) on 2026-11-23 [N/A][ 589666181 ] Critical CVE-2026-153270: Use after free in SVG. Reported by Xinyang Ge (Anthropic) on 2026-11-23 [N/A][ 589800521 ] Critical CVE-2026-153124: Use after free in Layout. Reported by Xinyang Ge (Anthropic) on 2026-11-24 [N/A][ 589815785 ] Critical CVE-2026-153315: Use after free in Paint. Reported by Xinyang Ge (Anthropic) on 2026-11-23 [N/A][ 589891956 ] Critical CVE-2026-153260: Use after free in Core. Reported by Xinyang Ge (Anthropic) on 2026-11-24 [N/A][ 590071824 ] Critical CVE-2026-153100: Use ",
-      "exploited": [],
-      "tags": [
-        "Desktop Update",
-        "Stable updates"
-      ],
-      "fetched": "2026-12-16T12:09:57Z"
-    },
-    {
-      "id": "news:8507df3d4c99b883",
-      "type": "news",
-      "source": "Cisco PSIRT",
-      "title": "Vulnerabilities in nginx Affecting Cisco Products: November 2026",
-      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerabilities%20in%20nginx%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1",
-      "published": "2026-12-14T18:58:44Z",
-      "summary": "On November 18, 2026, nginx announced the availability of a fix for multiple critical vulnerabilities in nginx that could lead to remote code execution. These vulnerabilities affect nginx releases 1.9.5 through 1.31.8 and is fixed in releases 1.31.9 (mainline) and 1.30.7 (stable).&nbsp; These vulnerabilities were identified by the following CVEs: CVE-2026-113425: NGINX ngx_mail_proxy_module vulnerability CVE-2026-121810: NGINX ngx_http_v3_module vulnerability CVE-2026-123007: NGINX ngx_http_v2_module vulnerability CVE-2026-123633: NGINX ngx_http_v2_module vulnerability CVE-2026-123634: NGINX resolver vulnerability For more information, see the nginx Security Advisories . This advisory will be updated as additional information becomes available. This advisory is available at the following link: https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s &lt;br/&gt;Security Impact Rating: High &lt;br/&gt;CVE: CVE-2026-113425,CVE-2026-121810,CVE-2026-123007,CVE-2026-123633,CVE-2026-123634",
-      "exploited": [],
-      "tags": [],
-      "fetched": "2026-12-16T12:09:57Z"
     },
     {
       "id": "news:1d7447936065563e",
@@ -15468,7 +15382,7 @@
     }
   ],
   "counts": {
-    "news": 67,
+    "news": 61,
     "cve": 596,
     "osv": 6
   },
