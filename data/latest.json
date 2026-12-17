@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T10:45:59Z",
+  "generated": "2026-12-17T11:01:29Z",
   "window_hours": 24,
   "news": [
     {
@@ -172,17 +172,44 @@
       "fetched": "2026-12-17T10:45:59Z"
     },
     {
-      "id": "news:f58ec63d72c96e4a",
+      "id": "news:4844670537f2b680",
       "type": "news",
-      "source": "BleepingComputer",
-      "title": "Microsoft fixes Windows Hello issues caused by December updates",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/",
-      "published": "2026-12-16T10:54:04Z",
-      "summary": "Microsoft has resolved a known issue that caused Windows Hello sign-in problems after installing the December 2026 Windows security updates. [...]",
+      "source": "SecurityWeek",
+      "title": "Abbott Data Breach Reportedly Impacts 14.5 Million People",
+      "url": "https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/",
+      "published": "2026-12-17T10:54:33Z",
+      "summary": "Abbott has started notifying people affected by the cyberattack on its Cancer Diagnostics business, formerly Exact Sciences. The post Abbott Data Breach Reportedly Impacts 14.5 Million People appeared first on SecurityWeek .",
+      "exploited": [],
       "tags": [
-        "Microsoft"
+        "Data Breaches",
+        "Abbott",
+        "data breach",
+        "Featured"
       ],
-      "fetched": "2026-12-16T11:01:29Z"
+      "fetched": "2026-12-17T11:01:29Z"
+    },
+    {
+      "id": "news:41072672407a313f",
+      "type": "news",
+      "source": "Sonatype",
+      "title": "Why Your Artifact Repository Knows More Than Your Security Tools",
+      "url": "https://www.sonatype.com/blog/why-your-artifact-repository-knows-more-than-your-security-tools",
+      "published": "2026-12-17T11:00:01Z",
+      "summary": "When a security tool flags a vulnerable package, can another build still retrieve the affected version through an artifact repository? A vulnerability finding alone may not answer that.",
+      "exploited": [],
+      "tags": [
+        "artifact repository",
+        "repository",
+        "governance",
+        "Enterprise Repository Management",
+        "artifacts",
+        "Nexus Repository",
+        "repository management",
+        "Sonatype Nexus Repository",
+        "Sonatype Guide",
+        "Nexus One Platform"
+      ],
+      "fetched": "2026-12-17T11:01:29Z"
     },
     {
       "id": "news:733c0acb2951b629",
@@ -1328,28 +1355,6 @@
         "https://bugzilla.redhat.com/show_bug.cgi?id=2596783"
       ],
       "fetched": "2026-12-16T22:31:09Z"
-    },
-    {
-      "id": "cve:CVE-2026-121566",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-121566",
-      "status": "Deferred",
-      "published": "2026-12-16T10:17:48.090",
-      "last_modified": "2026-12-16T10:17:48.243",
-      "cvss": 9.8,
-      "severity": "CRITICAL",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-434"
-      ],
-      "cpes": [],
-      "description": "The Gravity Forms plugin for WordPress is vulnerable to Remote Code Execution in all versions up to, and including, 3.2.2 via the copy_post_image function. This is due to insufficient authorization and input validation in the REST API v1 key derivation, a wp_hash() oracle exposed via an unauthenticated admin-ajax handler, and missing path canonicalization in copy_post_image allowing extension bypass and directory traversal. This makes it possible for unauthenticated attackers to execute code on the server. Exploitation requires the administrator to have enabled the legacy v1 REST API and saved its auto-generated default keys unchanged running it as an admin user (default), and a Gravity Form must be publicly embedded on the front end so the attacker can reach the wp_hash() oracle via the freely obtainable gform_ajax_submission nonce.",
-      "references": [
-        "https://docs.gravityforms.com/gravityforms-change-log/",
-        "https://www.wordfence.com/threat-intel/vulnerabilities/id/1974dabf-d8e4-48e5-a52a-4c98cc77c53e?source=cve"
-      ],
-      "fetched": "2026-12-16T11:01:29Z"
     },
     {
       "id": "cve:CVE-2026-137554",
@@ -9872,28 +9877,6 @@
       "fetched": "2026-12-16T22:31:09Z"
     },
     {
-      "id": "cve:CVE-2026-89226",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-89226",
-      "status": "Received",
-      "published": "2026-12-16T10:17:53.083",
-      "last_modified": "2026-12-16T10:17:53.083",
-      "cvss": 8.5,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-287",
-        "CWE-926"
-      ],
-      "cpes": [],
-      "description": "vivo Quick Apps contain an improper authentication vulnerability, allowing malicious applications to perform unauthorized, malicious actions.",
-      "references": [
-        "https://www.vivo.com/en/support/security-advisory-detail?id=33"
-      ],
-      "fetched": "2026-12-16T11:01:29Z"
-    },
-    {
       "id": "cve:CVE-2026-150960",
       "type": "cve",
       "source": "NVD",
@@ -12964,66 +12947,6 @@
         "https://github.com/openshift/installer/blob/883cadff3d150f00eff8ad4395eee52ed69ceed2/pkg/asset/agent/image/ignition.go#L424"
       ],
       "fetched": "2026-12-16T22:31:09Z"
-    },
-    {
-      "id": "cve:CVE-2026-118469",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-118469",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-03T09:18:27.197",
-      "last_modified": "2026-12-16T10:17:46.863",
-      "cvss": 7.5,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
-      "cwe": [
-        "CWE-191"
-      ],
-      "cpes": [],
-      "description": "A flaw was found in 389 Directory Server. The Virtual List View (VLV) request control's beforeCount field is not validated to be within its documented non-negative range. A VLV request using the byIndex option with a negative beforeCount value causes an integer underflow when the server computes the result window size, leading to an attempted oversized memory allocation and denial of service.",
-      "references": [
-        "https://access.redhat.com/errata/RHSA-2026:105331",
-        "https://access.redhat.com/errata/RHSA-2026:105332",
-        "https://access.redhat.com/errata/RHSA-2026:105333",
-        "https://access.redhat.com/errata/RHSA-2026:105334",
-        "https://access.redhat.com/errata/RHSA-2026:105335",
-        "https://access.redhat.com/errata/RHSA-2026:105336",
-        "https://access.redhat.com/errata/RHSA-2026:105337",
-        "https://access.redhat.com/errata/RHSA-2026:105338",
-        "https://access.redhat.com/errata/RHSA-2026:105339",
-        "https://access.redhat.com/errata/RHSA-2026:105340"
-      ],
-      "fetched": "2026-12-16T11:01:29Z"
-    },
-    {
-      "id": "cve:CVE-2026-119584",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-119584",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-03T11:17:21.993",
-      "last_modified": "2026-12-16T10:17:47.260",
-      "cvss": 7.5,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
-      "cwe": [
-        "CWE-401"
-      ],
-      "cpes": [],
-      "description": "A memory leak was found in 389 Directory Server (389-ds-base). When processing an LDAP SearchRequest whose SubstringFilter contains a duplicate initial component, a duplicate final component, or a substring component with an unrecognized tag, the server's filter parser fails to release the associated memory before rejecting the request. A remote attacker who can reach the LDAP service, without needing to authenticate, can repeatedly send such malformed requests to exhaust server memory, resulting in a denial of service.",
-      "references": [
-        "https://access.redhat.com/errata/RHSA-2026:105331",
-        "https://access.redhat.com/errata/RHSA-2026:105332",
-        "https://access.redhat.com/errata/RHSA-2026:105333",
-        "https://access.redhat.com/errata/RHSA-2026:105334",
-        "https://access.redhat.com/errata/RHSA-2026:105335",
-        "https://access.redhat.com/errata/RHSA-2026:105336",
-        "https://access.redhat.com/errata/RHSA-2026:105337",
-        "https://access.redhat.com/errata/RHSA-2026:105338",
-        "https://access.redhat.com/errata/RHSA-2026:105339",
-        "https://access.redhat.com/errata/RHSA-2026:105340"
-      ],
-      "fetched": "2026-12-16T11:01:29Z"
     },
     {
       "id": "cve:CVE-2026-67136",
@@ -16217,8 +16140,8 @@
     }
   ],
   "counts": {
-    "news": 65,
-    "cve": 631,
+    "news": 66,
+    "cve": 627,
     "osv": 6
   },
   "briefings": []
