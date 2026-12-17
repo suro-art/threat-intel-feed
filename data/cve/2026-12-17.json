@@ -481,5 +481,77 @@
     ],
     "fetched": "2026-12-17T14:01:26Z",
     "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-122903",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-122903",
+    "status": "Analyzed",
+    "published": "2026-12-08T18:19:53.017",
+    "last_modified": "2026-12-17T14:12:35.023",
+    "cvss": 7.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-122"
+    ],
+    "cpes": [
+      "microsoft:windows_10_1607",
+      "microsoft:windows_10_1809",
+      "microsoft:windows_10_21h2",
+      "microsoft:windows_10_22h2",
+      "microsoft:windows_11_24h2",
+      "microsoft:windows_11_25h2",
+      "microsoft:windows_11_26h1",
+      "microsoft:windows_11_26h2",
+      "microsoft:windows_server_2016",
+      "microsoft:windows_server_2019",
+      "microsoft:windows_server_2022",
+      "microsoft:windows_server_2025"
+    ],
+    "description": "Heap-based buffer overflow in Windows EAPHost Service allows an authorized attacker to elevate privileges locally.",
+    "exploited": [],
+    "references": [
+      "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122903"
+    ],
+    "fetched": "2026-12-17T14:15:51Z",
+    "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-122906",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-122906",
+    "status": "Analyzed",
+    "published": "2026-12-08T18:19:53.687",
+    "last_modified": "2026-12-17T14:10:09.443",
+    "cvss": 7.5,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-125"
+    ],
+    "cpes": [
+      "microsoft:windows_10_1607",
+      "microsoft:windows_10_1809",
+      "microsoft:windows_10_21h2",
+      "microsoft:windows_10_22h2",
+      "microsoft:windows_11_24h2",
+      "microsoft:windows_11_25h2",
+      "microsoft:windows_11_26h1",
+      "microsoft:windows_11_26h2",
+      "microsoft:windows_server_2016",
+      "microsoft:windows_server_2019",
+      "microsoft:windows_server_2022",
+      "microsoft:windows_server_2025"
+    ],
+    "description": "Out-of-bounds read in Windows EAP-TTLS allows an unauthorized attacker to elevate privileges over a network.",
+    "exploited": [],
+    "references": [
+      "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122906"
+    ],
+    "fetched": "2026-12-17T14:15:51Z",
+    "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
   }
 ]
