@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T18:45:57Z",
+  "generated": "2026-12-17T19:01:18Z",
   "window_hours": 24,
   "news": [
     {
@@ -612,6 +612,18 @@
         "vulnerability"
       ],
       "fetched": "2026-12-17T18:45:57Z"
+    },
+    {
+      "id": "news:5fabc9d897fc7da3",
+      "type": "news",
+      "source": "Wiz",
+      "title": "Defending Against a New Generation of AI-Powered Attacks",
+      "url": "https://www.wiz.io/blog/defending-against-ai-powered-attacks",
+      "published": "2026-12-17T18:31:22Z",
+      "summary": "AI-powered attacks are moving from initial access to impact in minutes. Learn what this shift changes for defenders and the practical steps teams can take to prevent and respond to these threats with Wiz.",
+      "exploited": [],
+      "tags": [],
+      "fetched": "2026-12-17T19:01:18Z"
     },
     {
       "id": "news:066f79af961a4047",
@@ -5009,6 +5021,42 @@
       "fetched": "2026-12-17T15:31:30Z"
     },
     {
+      "id": "cve:CVE-2026-144371",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-144371",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:23:37.300",
+      "last_modified": "2026-12-17T18:55:32.873",
+      "cvss": 9.0,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-416"
+      ],
+      "cpes": [
+        "microsoft:windows_10_1607",
+        "microsoft:windows_10_1809",
+        "microsoft:windows_10_21h2",
+        "microsoft:windows_10_22h2",
+        "microsoft:windows_11_24h2",
+        "microsoft:windows_11_25h2",
+        "microsoft:windows_11_26h1",
+        "microsoft:windows_11_26h2",
+        "microsoft:windows_server_2016",
+        "microsoft:windows_server_2019",
+        "microsoft:windows_server_2022",
+        "microsoft:windows_server_2025"
+      ],
+      "description": "Use after free in Windows Hyper-V allows an unauthorized attacker to elevate privileges over a network.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-144371"
+      ],
+      "fetched": "2026-12-17T19:01:18Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
       "id": "cve:CVE-2026-150681",
       "type": "cve",
       "source": "NVD",
@@ -5032,6 +5080,32 @@
       ],
       "fetched": "2026-12-16T21:31:12Z",
       "changes": "134c704f-9b21-4f2e-91b3-4a467353bcc0 CVE Modified: added SSVC"
+    },
+    {
+      "id": "cve:CVE-2026-146623",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-146623",
+      "status": "Deferred",
+      "published": "2026-12-08T20:18:20.107",
+      "last_modified": "2026-12-17T18:48:22.823",
+      "cvss": 8.9,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:A/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-283",
+        "CWE-341"
+      ],
+      "cpes": [],
+      "description": "Unverified ownership of the AWS CDK bootstrap asset Amazon S3 bucket in the provisioning component in the AWS Aspire.Hosting.AWS .NET package from 13.3.0 before 13.7.4 might allow a remote unauthenticated actor to read CDK file assets, including AWS Lambda deployment packages and nested AWS CloudFormation templates, and to replace the Lambda code and nested templates that AWS CloudFormation deploys in the customer's account.\n\n\n\nTo remediate this issue, users should upgrade to version 13.7.4 or later of the Aspire.Hosting.AWS package. Users who can't upgrade immediately should confirm that the default CDK bootstrap asset S3 bucket in each account and region they provision to exists and is owned by their own account, for example by calling the Amazon S3 HeadBucket API on that bucket with the expected bucket owner set to their own AWS account ID.",
+      "exploited": [],
+      "references": [
+        "https://aws.amazon.com/security/security-bulletins/2026-210-aws/",
+        "https://github.com/aws/integrations-on-dotnet-aspire-for-aws/releases/tag/release_2026-11-17",
+        "https://github.com/aws/integrations-on-dotnet-aspire-for-aws/security/advisories/GHSA-rg93-cx6x-p7p6",
+        "https://www.nuget.org/packages/Aspire.Hosting.AWS/13.7.4"
+      ],
+      "fetched": "2026-12-17T19:01:18Z"
     },
     {
       "id": "cve:CVE-2026-146806",
@@ -11256,6 +11330,30 @@
       "fetched": "2026-12-17T18:31:12Z"
     },
     {
+      "id": "cve:CVE-2026-142134",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-142134",
+      "status": "Deferred",
+      "published": "2026-12-02T21:18:11.910",
+      "last_modified": "2026-12-17T18:48:22.823",
+      "cvss": 8.4,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:A/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-427"
+      ],
+      "cpes": [],
+      "description": "Uncontrolled search path element in the workflow linting tools in AWS HealthOmics MCP Server (aws-healthomics-mcp-server) before 0.1.10 might allow an actor who supplies a crafted workflow bundle to run arbitrary code.\n\n\n\nTo remediate this issue, users should upgrade to version 0.1.10 or later.",
+      "exploited": [],
+      "references": [
+        "https://aws.amazon.com/security/security-bulletins/2026-208-aws/",
+        "https://github.com/awslabs/mcp/security/advisories/GHSA-4h8f-6284-fpxp",
+        "https://pypi.org/project/awslabs.aws-healthomics-mcp-server/0.1.10/"
+      ],
+      "fetched": "2026-12-17T19:01:18Z"
+    },
+    {
       "id": "cve:CVE-2026-113911",
       "type": "cve",
       "source": "NVD",
@@ -14172,6 +14270,42 @@
         "https://www.autodesk.com/trust/security-advisories/adsk-sa-2026-0027"
       ],
       "fetched": "2026-12-17T18:31:12Z"
+    },
+    {
+      "id": "cve:CVE-2026-144369",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-144369",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:23:36.857",
+      "last_modified": "2026-12-17T18:56:56.727",
+      "cvss": 8.0,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:H/PR:H/UI:N/S:C/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-416"
+      ],
+      "cpes": [
+        "microsoft:windows_10_1607",
+        "microsoft:windows_10_1809",
+        "microsoft:windows_10_21h2",
+        "microsoft:windows_10_22h2",
+        "microsoft:windows_11_24h2",
+        "microsoft:windows_11_25h2",
+        "microsoft:windows_11_26h1",
+        "microsoft:windows_11_26h2",
+        "microsoft:windows_server_2016",
+        "microsoft:windows_server_2019",
+        "microsoft:windows_server_2022",
+        "microsoft:windows_server_2025"
+      ],
+      "description": "Use after free in Windows Hyper-V allows an authorized attacker to elevate privileges over a network.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-144369"
+      ],
+      "fetched": "2026-12-17T19:01:18Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
       "id": "cve:CVE-2026-122908",
@@ -18245,6 +18379,100 @@
       "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
+      "id": "cve:CVE-2026-144370",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-144370",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:23:37.073",
+      "last_modified": "2026-12-17T18:56:18.357",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:C/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-362"
+      ],
+      "cpes": [
+        "microsoft:windows_10_1607",
+        "microsoft:windows_10_1809",
+        "microsoft:windows_10_21h2",
+        "microsoft:windows_10_22h2",
+        "microsoft:windows_11_24h2",
+        "microsoft:windows_11_25h2",
+        "microsoft:windows_11_26h1",
+        "microsoft:windows_11_26h2",
+        "microsoft:windows_server_2016",
+        "microsoft:windows_server_2019",
+        "microsoft:windows_server_2022",
+        "microsoft:windows_server_2025"
+      ],
+      "description": "Concurrent execution using shared resource with improper synchronization ('race condition') in Windows Hyper-V allows an authorized attacker to execute code locally.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-144370"
+      ],
+      "fetched": "2026-12-17T19:01:18Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-144372",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-144372",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:23:37.697",
+      "last_modified": "2026-12-17T18:54:24.710",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:C/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-416"
+      ],
+      "cpes": [
+        "microsoft:windows_11_24h2",
+        "microsoft:windows_11_25h2",
+        "microsoft:windows_11_26h1",
+        "microsoft:windows_11_26h2",
+        "microsoft:windows_server_2025"
+      ],
+      "description": "Use after free in Windows Hyper-V allows an authorized attacker to execute code locally.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-144372"
+      ],
+      "fetched": "2026-12-17T19:01:18Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-145261",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-145261",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:23:44.960",
+      "last_modified": "2026-12-17T18:50:35.260",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-416"
+      ],
+      "cpes": [
+        "microsoft:windows_11_24h2",
+        "microsoft:windows_11_25h2",
+        "microsoft:windows_11_26h1",
+        "microsoft:windows_11_26h2",
+        "microsoft:windows_server_2025"
+      ],
+      "description": "Use after free in Windows Storage Port Driver allows an unauthorized attacker to execute code over a network.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145261"
+      ],
+      "fetched": "2026-12-17T19:01:18Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
       "id": "cve:CVE-2026-130143",
       "type": "cve",
       "source": "NVD",
@@ -20455,6 +20683,31 @@
         "https://jira.atlassian.com/browse/CRUC-8800"
       ],
       "fetched": "2026-12-17T18:31:12Z"
+    },
+    {
+      "id": "cve:CVE-2026-141517",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-141517",
+      "status": "Deferred",
+      "published": "2026-12-02T20:20:39.690",
+      "last_modified": "2026-12-17T18:48:22.823",
+      "cvss": 7.2,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:L/AC:L/AT:P/PR:L/UI:N/VC:L/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-367",
+        "CWE-41"
+      ],
+      "cpes": [],
+      "description": "Improper resolution of path equivalence in the private state protection of Strands Box before 0.2.0 on macOS might allow a local actor who controls a sandboxed workload to run code as the invoking user outside the sandbox via an operator filesystem grant that reaches the box's private state through an alternate path spelling, combined with replacement of the containment helper when a later launch rebuilds it.\n\n\n\nTo remediate this issue, users should upgrade to version 0.2.0 or later.",
+      "exploited": [],
+      "references": [
+        "https://aws.amazon.com/security/security-bulletins/2026-207-aws/",
+        "https://github.com/strands-agents/box/releases/tag/v0.2.0",
+        "https://github.com/strands-agents/box/security/advisories/GHSA-7vx8-qqp9-683g"
+      ],
+      "fetched": "2026-12-17T19:01:18Z"
     },
     {
       "id": "cve:CVE-2026-134079",
@@ -23237,28 +23490,6 @@
   ],
   "osv": [
     {
-      "id": "osv:GHSA-jrxx-w2m8-5hf5",
-      "type": "osv",
-      "source": "OSV.dev",
-      "osv_id": "GHSA-jrxx-w2m8-5hf5",
-      "ecosystem": "Maven",
-      "packages": [
-        "org.http4s:http4s-ember-core_2.12",
-        "org.http4s:http4s-ember-core_2.13",
-        "org.http4s:http4s-ember-core_3"
-      ],
-      "malicious": false,
-      "severity": "HIGH",
-      "aliases": [
-        "CVE-2026-69209"
-      ],
-      "title": "http4s: Unbounded WebSocket message buffering enables denial of service",
-      "description": "Two related WebSocket buffering defects allow a client that completes the handshake to exhaust server memory: - Defragmentation accumulates fragments into an unbounded accumulator. - The frame transcoder accepts any declared length up to `Int.MaxValue` ## Impact Unauthenticated (post-handshake) remote denial of service via memory exhaustion on any server exposing a WebSocket endpoint. The issues are in the core shared websocket model shared by http4s-blaze-server and http4s-ember-server. ## Preconditions - Server exposes a WebSocket endpoint. - A remote client completes the WebSocket handshake. ## Workarounds None ## Patches A default of 64 MiB is applied to the transcoder (for a single frame) and defragmenter (for a stream). Both limits are configurable in ember-server via the new `withMaxWebSocketMessageSize` on `EmberServerBuilder`. ## Related - [RFC6455 §5.4](https://www.rfc-editor.org/info/rfc6455/#section-5.4): Fragmentation",
-      "published": "2026-12-16T18:24:14Z",
-      "url": "https://osv.dev/vulnerability/GHSA-jrxx-w2m8-5hf5",
-      "fetched": "2026-12-16T18:46:02Z"
-    },
-    {
       "id": "osv:MAL-2026-21930",
       "type": "osv",
       "source": "OSV.dev",
@@ -23332,9 +23563,9 @@
     }
   ],
   "counts": {
-    "news": 59,
-    "cve": 926,
-    "osv": 5
+    "news": 60,
+    "cve": 934,
+    "osv": 4
   },
   "briefings": []
 }
