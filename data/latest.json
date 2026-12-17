@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T20:15:56Z",
+  "generated": "2026-12-17T20:31:17Z",
   "window_hours": 24,
   "news": [
     {
@@ -688,6 +688,20 @@
       "fetched": "2026-12-17T20:15:56Z"
     },
     {
+      "id": "news:bcd2b6e5002fddf8",
+      "type": "news",
+      "source": "BleepingComputer",
+      "title": "Booking.com warns of third-party breach exposing ID verification data",
+      "url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+      "published": "2026-12-17T20:19:23Z",
+      "summary": "Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data. [...]",
+      "exploited": [],
+      "tags": [
+        "Security"
+      ],
+      "fetched": "2026-12-17T20:31:17Z"
+    },
+    {
       "id": "news:f01c21f5df2ef604",
       "type": "news",
       "source": "BleepingComputer",
@@ -1319,6 +1333,75 @@
         "https://www.ibm.com/support/pages/node/7298458"
       ],
       "fetched": "2026-12-17T19:31:23Z"
+    },
+    {
+      "id": "cve:CVE-2026-155066",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-155066",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-17T19:18:38.760",
+      "last_modified": "2026-12-17T20:18:33.750",
+      "cvss": 9.9,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-269"
+      ],
+      "cpes": [],
+      "description": "Source review identified potential unauthorized hardware and managed-cluster actions in ORAN O2 IMS. Tenant-created AllocatedNode references can select a BareMetalHost in another namespace, with deletion potentially powering off and wiping the host. A separate NodeAllocationRequest name-based association can attach a tenant resource to another provisioning request and trigger managed-cluster credentials, RBAC or node operations.",
+      "exploited": [],
+      "references": [
+        "https://access.redhat.com/security/cve/CVE-2026-133354",
+        "https://access.redhat.com/security/cve/CVE-2026-155066",
+        "https://access.redhat.com/security/vulnerabilities/RHSB-2026-022",
+        "https://bugzilla.redhat.com/show_bug.cgi?id=2596815"
+      ],
+      "fetched": "2026-12-17T20:31:17Z"
+    },
+    {
+      "id": "cve:CVE-2026-119314",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-119314",
+      "status": "Received",
+      "published": "2026-12-17T20:17:58.130",
+      "last_modified": "2026-12-17T20:17:58.130",
+      "cvss": 9.9,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-78"
+      ],
+      "cpes": [],
+      "description": "A command injection vulnerability exists in the AD Events Listener of Tenable Identity Exposure on-premises versions 3.93.5 and earlier and 3.77.17 and earlier. An authenticated, remote attacker could execute arbitrary commands on the host.",
+      "exploited": [],
+      "references": [
+        "https://www.tenable.com/security/tns-2026-34"
+      ],
+      "fetched": "2026-12-17T20:31:17Z"
+    },
+    {
+      "id": "cve:CVE-2026-131888",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-131888",
+      "status": "Received",
+      "published": "2026-12-17T20:18:05.300",
+      "last_modified": "2026-12-17T20:18:05.300",
+      "cvss": 9.9,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-89"
+      ],
+      "cpes": [],
+      "description": "An SQL injection vulnerability exists in Tenable Security Center versions prior to 6.10.0 in a vulnerability analysis filter. The injected SQL runs with elevated database privileges, so an authenticated, remote user with low privileges could read data belonging to other organizations and read files on the host, and could modify data.",
+      "exploited": [],
+      "references": [
+        "https://www.tenable.com/security/tns-2026-39"
+      ],
+      "fetched": "2026-12-17T20:31:17Z"
     },
     {
       "id": "cve:CVE-2026-130877",
@@ -2451,6 +2534,109 @@
       "fetched": "2026-12-17T19:31:23Z"
     },
     {
+      "id": "cve:CVE-2026-145426",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-145426",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-14T22:18:56.373",
+      "last_modified": "2026-12-17T20:18:11.687",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-787"
+      ],
+      "cpes": [],
+      "description": "An out-of-bounds write issue was addressed with improved input validation. This issue is fixed in HomeView Software Version 27.3, iOS 27.3 and iPadOS 27.3, iPadOS 26.7.4, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, tvOS 27.3, visionOS 27.3. An app may be able to cause unexpected system termination or write kernel memory.",
+      "exploited": [],
+      "references": [
+        "https://support.apple.com/en-us/150141",
+        "https://support.apple.com/en-us/150142",
+        "https://support.apple.com/en-us/150143",
+        "https://support.apple.com/en-us/150144",
+        "https://support.apple.com/en-us/150145",
+        "https://support.apple.com/en-us/150146",
+        "https://support.apple.com/en-us/150148",
+        "https://support.apple.com/en-us/150186"
+      ],
+      "fetched": "2026-12-17T20:31:17Z"
+    },
+    {
+      "id": "cve:CVE-2026-145436",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-145436",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-14T22:18:56.687",
+      "last_modified": "2026-12-17T20:18:11.830",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-863"
+      ],
+      "cpes": [],
+      "description": "An authorization issue was addressed with improved state management. This issue is fixed in HomeView Software Version 27.3, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, tvOS 27.3, visionOS 27.3, watchOS 27.3. An app may be able to capture a user's screen.",
+      "exploited": [],
+      "references": [
+        "https://support.apple.com/en-us/150141",
+        "https://support.apple.com/en-us/150143",
+        "https://support.apple.com/en-us/150146",
+        "https://support.apple.com/en-us/150147",
+        "https://support.apple.com/en-us/150148",
+        "https://support.apple.com/en-us/150186"
+      ],
+      "fetched": "2026-12-17T20:31:17Z"
+    },
+    {
+      "id": "cve:CVE-2026-149857",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-149857",
+      "status": "Received",
+      "published": "2026-12-15T22:19:53.210",
+      "last_modified": "2026-12-17T20:18:13.923",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-78",
+        "CWE-89"
+      ],
+      "cpes": [],
+      "description": "Cookie::Jar versions before 0.5.0 for Perl allow SQL and command injection via cookie values when save_as_mozilla uses the sqlite3 binary.\n\nCookie::Jar is a cookie jar for HTTP servers and clients.\n\nWhen save_as_mozilla writes through the sqlite3 command-line program, it formats each cookie's name, value, host and path into an SQL script without quoting. Cookie values are URI-decoded when received, so a value can close the INSERT statement and add a line with a sqlite3 dot-command such as .shell. This path is used when the sqlite option is given or the DBI path fails. The DBI path binds parameters and is not affected.\n\nA site that sets a cookie in the jar can run arbitrary commands as the user saving it.",
+      "exploited": [],
+      "references": [
+        "https://metacpan.org/release/JDEGUEST/Cookie-v0.5.0/changes"
+      ],
+      "fetched": "2026-12-17T20:31:17Z"
+    },
+    {
+      "id": "cve:CVE-2026-151127",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-151127",
+      "status": "Received",
+      "published": "2026-12-16T03:17:55.440",
+      "last_modified": "2026-12-17T20:18:17.133",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-347"
+      ],
+      "cpes": [],
+      "description": "Net::SAML2 versions from 0.86 before 0.90 for Perl allow SAML authentication bypass via a forged Assertion inside the Signature element of a signed Response.\n\nThe enveloped-signature transform removes the Signature element before the digest is computed, so nothing inside it is signed. new_from_xml takes the first Assertion in document order under the signed Response, including one inside its Signature, such as in a ds:Object.\n\nAn attacker holding one Response signed by the IdP can add an Assertion to its Signature and authenticate as any user.",
+      "exploited": [],
+      "references": [
+        "https://github.com/perl-net-saml2/perl-Net-SAML2/commit/e28e9e588d3e72e5bd627c4f741b0c1ffbab14bc.patch",
+        "https://metacpan.org/release/TIMLEGGE/Net-SAML2-0.90/changes",
+        "http://www.openwall.com/lists/oss-security/2026/12/16/1"
+      ],
+      "fetched": "2026-12-17T20:31:17Z"
+    },
+    {
       "id": "cve:CVE-2026-142383",
       "type": "cve",
       "source": "NVD",
@@ -2946,6 +3132,29 @@
         "https://www.oracle.com/security-alerts/cspunov2026.html"
       ],
       "fetched": "2026-12-17T16:46:00Z"
+    },
+    {
+      "id": "cve:CVE-2026-155242",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-155242",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-17T20:18:34.913",
+      "last_modified": "2026-12-17T20:18:35.067",
+      "cvss": 9.6,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-416"
+      ],
+      "cpes": [],
+      "description": "Use after free in FileAPI in Google Chrome prior to 159.0.8154.112 allowed a remote attacker to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Critical)",
+      "exploited": [],
+      "references": [
+        "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01147941507.html",
+        "https://issues.chromium.org/issues/589815779"
+      ],
+      "fetched": "2026-12-17T20:31:17Z"
     },
     {
       "id": "cve:CVE-2026-141800",
@@ -3861,6 +4070,28 @@
       "fetched": "2026-12-17T19:31:23Z"
     },
     {
+      "id": "cve:CVE-2026-138442",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-138442",
+      "status": "Received",
+      "published": "2026-12-17T20:18:10.357",
+      "last_modified": "2026-12-17T20:18:10.357",
+      "cvss": 9.3,
+      "severity": "CRITICAL",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-470"
+      ],
+      "cpes": [],
+      "description": "ServiceNow has remediated a sandbox escape security issue that was identified in the ServiceNow AI Platform. This issue could enable an unauthenticated user to bypass script sandbox restrictions and execute arbitrary code on the affected instance. \n \nServiceNow deployed an update to hosted instances, and provided the update to our partners and self-hosted customers. ServiceNow detected limited exploitation of this vulnerability prior to remediation, and customers identified as affected were notified directly. We recommend customers promptly apply appropriate updates or upgrade to a patched release if they have not already done so.",
+      "exploited": [],
+      "references": [
+        "https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3241765"
+      ],
+      "fetched": "2026-12-17T20:31:17Z"
+    },
+    {
       "id": "cve:CVE-2026-150649",
       "type": "cve",
       "source": "NVD",
@@ -4308,6 +4539,31 @@
         "https://github.com/openbao/openbao/security/advisories/GHSA-rh46-vc3j-w2w3"
       ],
       "fetched": "2026-12-17T16:46:00Z"
+    },
+    {
+      "id": "cve:CVE-2026-150239",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-150239",
+      "status": "Received",
+      "published": "2026-12-17T20:18:15.223",
+      "last_modified": "2026-12-17T20:18:15.223",
+      "cvss": 9.2,
+      "severity": "CRITICAL",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-78"
+      ],
+      "cpes": [],
+      "description": "rsyncwrapper versions prior to 4.0.0 contain an OS command injection vulnerability in lib/rsyncwrapper.js. The library always assembles the rsync invocation as a single command string and executes it through a shell, using /bin/sh -c on POSIX systems and cmd.exe /s /c on Windows. Its only sanitizer, escapeSpaces(), escapes space characters only and is applied only to the src, dest, include, exclude and excludeFirst options, while the host, port, privateKey and sshCmdArgs options are interpolated without any escaping. Shell metacharacters such as ;, |, &, $(), backticks, redirection operators and newlines therefore pass through unmodified. An attacker who can influence any option value passed to rsyncwrapper by a consuming application, such as a user-supplied file path or host name in a backup, sync or deployment service, can execute arbitrary operating system commands with the privileges of the Node.js process.",
+      "exploited": [],
+      "references": [
+        "https://github.com/jedrichards/rsyncwrapper/commit/526307bb308f49f0ee814575fbbcd6a8f3e122bd",
+        "https://github.com/jedrichards/rsyncwrapper/releases/tag/v4.0.0",
+        "https://www.npmjs.com/package/rsyncwrapper",
+        "https://www.vulncheck.com/advisories/rsyncwrapper-before-4.0.0-os-command-injection-via-shell-interpreted-rsync-options"
+      ],
+      "fetched": "2026-12-17T20:31:17Z"
     },
     {
       "id": "cve:CVE-2026-151155",
@@ -4989,6 +5245,72 @@
       "fetched": "2026-12-17T19:31:23Z"
     },
     {
+      "id": "cve:CVE-2026-149853",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-149853",
+      "status": "Received",
+      "published": "2026-12-15T22:19:52.797",
+      "last_modified": "2026-12-17T20:18:13.363",
+      "cvss": 9.1,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+      "cwe": [
+        "CWE-649"
+      ],
+      "cpes": [],
+      "description": "Cookie versions before 0.5.0 for Perl encrypt cookie values without authentication, allowing a client to alter the decrypted value.\n\nCookie represents an HTTP cookie, with optional signing or encryption of its value.\n\nWith encrypt enabled, as_string emits the CBC ciphertext with no integrity check, and decrypt returns whatever the ciphertext decrypts to. Only a padding error is detected. Flipping bits in one ciphertext block changes the same bits in the next plaintext block.\n\nA client who knows the layout of its own cookie value can change part of it without the key, for example a role or a user ID.",
+      "exploited": [],
+      "references": [
+        "https://metacpan.org/release/JDEGUEST/Cookie-v0.5.0/changes"
+      ],
+      "fetched": "2026-12-17T20:31:17Z"
+    },
+    {
+      "id": "cve:CVE-2026-149858",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-149858",
+      "status": "Received",
+      "published": "2026-12-15T22:19:53.313",
+      "last_modified": "2026-12-17T20:18:14.070",
+      "cvss": 9.1,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+      "cwe": [
+        "CWE-93"
+      ],
+      "cpes": [],
+      "description": "Cookie::Jar versions before 0.5.0 for Perl allow a site to plant cookies for other domains via line breaks in cookie values written by save_as_lwp.\n\nCookie::Jar is a cookie jar for HTTP servers and clients.\n\nextract URI-decodes cookie values, so %0A becomes a line break. save_as_lwp writes the value without escaping it, and load_as_lwp reads every line starting with Set-Cookie3 as a cookie record. A value containing a line break followed by a Set-Cookie3 line adds a record with any domain.\n\nAfter the jar is saved in LWP format and reloaded, it sends the attacker's cookie to the other site.",
+      "exploited": [],
+      "references": [
+        "https://metacpan.org/release/JDEGUEST/Cookie-v0.5.0/changes"
+      ],
+      "fetched": "2026-12-17T20:31:17Z"
+    },
+    {
+      "id": "cve:CVE-2026-131889",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-131889",
+      "status": "Received",
+      "published": "2026-12-17T20:18:05.457",
+      "last_modified": "2026-12-17T20:18:05.457",
+      "cvss": 9.1,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-78"
+      ],
+      "cpes": [],
+      "description": "A command injection vulnerability exists in Tenable Security Center versions prior to 6.10.0 in the handling of uploaded request data used by a background job. An authenticated, remote user with administrative privileges could execute arbitrary operating system commands as the Security Center service account.",
+      "exploited": [],
+      "references": [
+        "https://www.tenable.com/security/tns-2026-39"
+      ],
+      "fetched": "2026-12-17T20:31:17Z"
+    },
+    {
       "id": "cve:CVE-2026-139933",
       "type": "cve",
       "source": "NVD",
@@ -5615,6 +5937,31 @@
         "https://www.nuget.org/packages/Aspire.Hosting.AWS/13.7.4"
       ],
       "fetched": "2026-12-17T19:01:18Z"
+    },
+    {
+      "id": "cve:CVE-2026-149929",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-149929",
+      "status": "Received",
+      "published": "2026-12-17T20:18:14.870",
+      "last_modified": "2026-12-17T20:18:14.870",
+      "cvss": 8.9,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:A/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-283",
+        "CWE-340"
+      ],
+      "cpes": [],
+      "description": "Unverified ownership of the default S3 bucket in the training and AI Registry workflows in AWS SageMaker Python SDK before 3.22.1 might allow a remote unauthenticated actor to receive customer training data and replace model artifacts used by downstream workflows via a pre-created bucket that matches the SDK's predictable default bucket name.\n\n\n\nTo remediate this issue, users should upgrade to version 3.22.1 or later. Users of affected versions should also confirm that their account owns the default SageMaker bucket in each region they use.",
+      "exploited": [],
+      "references": [
+        "https://aws.amazon.com/security/security-bulletins/2026-228-aws/",
+        "https://github.com/aws/sagemaker-python-sdk/releases/tag/v3.22.1",
+        "https://github.com/aws/sagemaker-python-sdk/security/advisories/GHSA-gp7j-g575-f9jr"
+      ],
+      "fetched": "2026-12-17T20:31:17Z"
     },
     {
       "id": "cve:CVE-2026-146806",
@@ -9764,6 +10111,28 @@
       "fetched": "2026-12-17T19:31:23Z"
     },
     {
+      "id": "cve:CVE-2026-129922",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-129922",
+      "status": "Received",
+      "published": "2026-12-17T20:18:02.697",
+      "last_modified": "2026-12-17T20:18:02.697",
+      "cvss": 8.7,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:L/SI:L/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-79"
+      ],
+      "cpes": [],
+      "description": "ServiceNow has addressed a cross-site scripting security issue that was identified in the ServiceNow AI Platform. This issue could enable an unauthenticated user, in certain circumstances, to cause script content to execute in the browser of another user who visits an affected page.  \n\nServiceNow deployed an update to hosted instances and provided the update to our partners and self-hosted customers. Further, the issue is addressed in the listed patches and hot fixes.",
+      "exploited": [],
+      "references": [
+        "https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3241765"
+      ],
+      "fetched": "2026-12-17T20:31:17Z"
+    },
+    {
       "id": "cve:CVE-2026-150653",
       "type": "cve",
       "source": "NVD",
@@ -10577,6 +10946,29 @@
         "https://support.apple.com/en-us/150145"
       ],
       "fetched": "2026-12-17T19:31:23Z"
+    },
+    {
+      "id": "cve:CVE-2026-149856",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-149856",
+      "status": "Received",
+      "published": "2026-12-15T22:19:53.117",
+      "last_modified": "2026-12-17T20:18:13.780",
+      "cvss": 8.6,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:H/A:N",
+      "cwe": [
+        "CWE-201"
+      ],
+      "cpes": [],
+      "description": "Cookie::Jar versions before 0.5.0 for Perl send cookies set without a Domain attribute to every host under the same registrable domain.\n\nCookie::Jar is a cookie jar for HTTP servers and clients.\n\nWhen a Set-Cookie header has no Domain attribute, extract stores the cookie under the registrable domain of the request host. add_request_header then sends it to any host with that registrable domain, and a cookie of the same name from such a host replaces it. RFC 6265 limits such a cookie to the host that set it.\n\nA sibling host receives the cookies of other hosts under the same registrable domain, including Secure and HttpOnly ones, and can overwrite them.",
+      "exploited": [],
+      "references": [
+        "https://datatracker.ietf.org/doc/html/rfc6265#section-5.3",
+        "https://metacpan.org/release/JDEGUEST/Cookie-v0.5.0/changes"
+      ],
+      "fetched": "2026-12-17T20:31:17Z"
     },
     {
       "id": "cve:CVE-2026-148901",
@@ -13199,6 +13591,55 @@
       "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
+      "id": "cve:CVE-2026-149861",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-149861",
+      "status": "Received",
+      "published": "2026-12-15T22:19:53.670",
+      "last_modified": "2026-12-17T20:18:14.357",
+      "cvss": 8.2,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:H/A:N",
+      "cwe": [
+        "CWE-113",
+        "CWE-141"
+      ],
+      "cpes": [],
+      "description": "Cookie versions before 0.5.0 for Perl allow cookie attribute injection via path and domain, and HTTP header injection via same_site.\n\nCookie represents an HTTP cookie, with optional signing or encryption of its value.\n\nas_string writes the domain and path into the Set-Cookie value without validation, so a \";\" in either adds attributes. It accepts a same_site value that only starts with lax, strict or none, so the rest of the value, line breaks included, is written too. The uri method copies a URL's path into path unchanged.\n\nAn attacker who can influence these fields can retarget the cookie, for example by adding a Domain attribute, or add response headers through same_site.",
+      "exploited": [],
+      "references": [
+        "https://metacpan.org/release/JDEGUEST/Cookie-v0.5.0/changes"
+      ],
+      "fetched": "2026-12-17T20:31:17Z"
+    },
+    {
+      "id": "cve:CVE-2026-150241",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-150241",
+      "status": "Received",
+      "published": "2026-12-17T20:18:15.637",
+      "last_modified": "2026-12-17T20:18:15.637",
+      "cvss": 8.2,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-459",
+        "CWE-863"
+      ],
+      "cpes": [],
+      "description": "OpenWebRX+ versions 1.2.125 prior to 1.2.134 contain an incorrect authorization vulnerability in the remote push-to-talk (PTT) feature that allows unauthenticated listeners to key a connected transceiver without the magic key. Only the txcontrol WebSocket message checks the magic key before setting the rig_transmit property, while the dspcontrol and connectionproperties handlers in owrx/connection.py pass client-supplied parameters to DspManager.setProperties(), where rig_transmit is an accepted property wired to the rigctl T 1 command. In addition, RigControl.stop() in owrx/rigcontrol.py terminates rigctl without sending T 0, so a transmitter keyed by a client stays keyed after that client disconnects. On receivers where the administrator has enabled rig control and transmit, an unauthenticated remote attacker can cause the attached radio to transmit and remain transmitting.",
+      "exploited": [],
+      "references": [
+        "https://github.com/luarvique/openwebrx/blob/master/CHANGELOG.md",
+        "https://github.com/luarvique/openwebrx/commit/9f13efac91055514d7d49a85cbaafc53e51e1d77",
+        "https://github.com/luarvique/openwebrx/commit/cc796714a5aa2764c35e274cb3b5d65f82f7dc73",
+        "https://www.vulncheck.com/advisories/openwebrx-prior-to-1.2.134-unauthenticated-transmitter-keying-via-websocket-rig-transmit-property"
+      ],
+      "fetched": "2026-12-17T20:31:17Z"
+    },
+    {
       "id": "cve:CVE-2026-151068",
       "type": "cve",
       "source": "NVD",
@@ -14766,6 +15207,97 @@
       ],
       "fetched": "2026-12-17T19:45:56Z",
       "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-153272",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-153272",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-16T00:23:53.790",
+      "last_modified": "2026-12-17T20:18:31.547",
+      "cvss": 8.1,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:N",
+      "cwe": [
+        "CWE-863"
+      ],
+      "cpes": [],
+      "description": "Incorrect authorization in PDF in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process to bypass system access restrictions via a crafted HTML page. (Chromium security severity: High)",
+      "exploited": [],
+      "references": [
+        "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+        "https://issues.chromium.org/issues/589112215"
+      ],
+      "fetched": "2026-12-17T20:31:17Z"
+    },
+    {
+      "id": "cve:CVE-2026-153304",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-153304",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-16T00:23:57.810",
+      "last_modified": "2026-12-17T20:18:32.490",
+      "cvss": 8.1,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:N",
+      "cwe": [
+        "CWE-20"
+      ],
+      "cpes": [],
+      "description": "Improper input validation in CustomTabs in Google Chrome on on Android prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process to bypass site isolation via a crafted HTML page. (Chromium security severity: High)",
+      "exploited": [],
+      "references": [
+        "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+        "https://issues.chromium.org/issues/587661264"
+      ],
+      "fetched": "2026-12-17T20:31:17Z"
+    },
+    {
+      "id": "cve:CVE-2026-153324",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-153324",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-16T00:24:00.253",
+      "last_modified": "2026-12-17T20:18:33.233",
+      "cvss": 8.1,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:N",
+      "cwe": [
+        "CWE-843"
+      ],
+      "cpes": [],
+      "description": "Type confusion in Tint in Google Chrome on on Android prior to 159.0.8154.107 allowed a remote attacker to read memory outside the sandbox via a crafted HTML page. (Chromium security severity: Critical)",
+      "exploited": [],
+      "references": [
+        "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+        "https://issues.chromium.org/issues/591192563"
+      ],
+      "fetched": "2026-12-17T20:31:17Z"
+    },
+    {
+      "id": "cve:CVE-2026-82831",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-82831",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-17T20:18:40.700",
+      "last_modified": "2026-12-17T20:18:40.890",
+      "cvss": 8.1,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-78"
+      ],
+      "cpes": [],
+      "description": "IBM Guardium Data Protection 12.2 could allow a remote attacker to execute arbitrary commands due to improper neutralization of special elements used in an OS command.",
+      "exploited": [],
+      "references": [
+        "https://www.ibm.com/support/pages/node/7299504"
+      ],
+      "fetched": "2026-12-17T20:31:17Z"
     },
     {
       "id": "cve:CVE-2026-46742",
@@ -17461,6 +17993,51 @@
       "fetched": "2026-12-17T19:31:23Z"
     },
     {
+      "id": "cve:CVE-2026-153277",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-153277",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-16T00:23:54.390",
+      "last_modified": "2026-12-17T20:18:31.853",
+      "cvss": 7.7,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+      "cwe": [
+        "CWE-863"
+      ],
+      "cpes": [],
+      "description": "Incorrect authorization in TrustedWebActivities in Google Chrome on on Android prior to 159.0.8154.107 allowed a local attacker to bypass system access restrictions via a co-installed app. (Chromium security severity: High)",
+      "exploited": [],
+      "references": [
+        "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+        "https://issues.chromium.org/issues/574795685"
+      ],
+      "fetched": "2026-12-17T20:31:17Z"
+    },
+    {
+      "id": "cve:CVE-2026-131878",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-131878",
+      "status": "Received",
+      "published": "2026-12-17T20:18:03.733",
+      "last_modified": "2026-12-17T20:18:03.733",
+      "cvss": 7.7,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:N/A:N",
+      "cwe": [
+        "CWE-89"
+      ],
+      "cpes": [],
+      "description": "An SQL injection vulnerability exists in Tenable Security Center versions prior to 6.10.0 in the handling of credential preferences. An authenticated, remote attacker with low privileges could inject SQL and read data belonging to other organizations.",
+      "exploited": [],
+      "references": [
+        "https://www.tenable.com/security/tns-2026-39"
+      ],
+      "fetched": "2026-12-17T20:31:17Z"
+    },
+    {
       "id": "cve:CVE-2026-150287",
       "type": "cve",
       "source": "NVD",
@@ -19710,6 +20287,661 @@
       "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
+      "id": "cve:CVE-2026-122202",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-122202",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:18:53.947",
+      "last_modified": "2026-12-17T20:21:48.417",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-416"
+      ],
+      "cpes": [
+        "microsoft:windows_10_1607",
+        "microsoft:windows_10_1809",
+        "microsoft:windows_10_21h2",
+        "microsoft:windows_10_22h2",
+        "microsoft:windows_11_24h2",
+        "microsoft:windows_11_25h2",
+        "microsoft:windows_11_26h1",
+        "microsoft:windows_11_26h2",
+        "microsoft:windows_server_2016",
+        "microsoft:windows_server_2019",
+        "microsoft:windows_server_2022",
+        "microsoft:windows_server_2025"
+      ],
+      "description": "Use after free in Windows Local Security Authority (LSA) allows an authorized attacker to execute code over a network.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122202"
+      ],
+      "fetched": "2026-12-17T20:31:17Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-145416",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-145416",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-14T22:18:55.647",
+      "last_modified": "2026-12-17T20:18:11.390",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N",
+      "cwe": [
+        "CWE-362"
+      ],
+      "cpes": [],
+      "description": "A logic issue was addressed with improved state management. This issue is fixed in Safari 27.3, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, visionOS 27.3. Maliciously crafted web content may violate iframe sandboxing policy.",
+      "exploited": [],
+      "references": [
+        "https://support.apple.com/en-us/150141",
+        "https://support.apple.com/en-us/150143",
+        "https://support.apple.com/en-us/150148",
+        "https://support.apple.com/en-us/150149"
+      ],
+      "fetched": "2026-12-17T20:31:17Z"
+    },
+    {
+      "id": "cve:CVE-2026-149852",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-149852",
+      "status": "Received",
+      "published": "2026-12-15T22:19:52.700",
+      "last_modified": "2026-12-17T20:18:13.223",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "cwe": [
+        "CWE-326"
+      ],
+      "cpes": [],
+      "description": "Cookie versions before 0.5.0 for Perl encrypt cookie values with a key and IV reduced to 16 possible values each.\n\nCookie represents an HTTP cookie, with optional signing or encryption of its value.\n\nThe encryption key and IV are built with pack('H' x N, ...), which takes one list item per H. Only four bits derived from the first byte of the key are used and the remaining bytes are zero, and likewise for the IV, so every key becomes one of 16 and every IV one of 16. The same construction keys encrypted jar files in Cookie::Jar.\n\nAn attacker who sees one encrypted cookie can recover its value in at most 256 trial decryptions, and can encrypt chosen values that decrypt returns.",
+      "exploited": [],
+      "references": [
+        "https://metacpan.org/release/JDEGUEST/Cookie-v0.5.0/changes"
+      ],
+      "fetched": "2026-12-17T20:31:17Z"
+    },
+    {
+      "id": "cve:CVE-2026-149854",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-149854",
+      "status": "Received",
+      "published": "2026-12-15T22:19:52.917",
+      "last_modified": "2026-12-17T20:18:13.510",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "cwe": [
+        "CWE-315"
+      ],
+      "cpes": [],
+      "description": "Cookie versions before 0.5.0 for Perl send a cookie value unencrypted when both sign and encrypt are enabled.\n\nCookie represents an HTTP cookie, with optional signing or encryption of its value.\n\nas_string checks the sign option first and the encrypt option only otherwise. With both set, the value is emitted in cleartext with a signature appended, and no warning is given.\n\nA value the application meant to encrypt is readable by the client and by anything that records the Set-Cookie header.",
+      "exploited": [],
+      "references": [
+        "https://metacpan.org/release/JDEGUEST/Cookie-v0.5.0/changes"
+      ],
+      "fetched": "2026-12-17T20:31:17Z"
+    },
+    {
+      "id": "cve:CVE-2026-149862",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-149862",
+      "status": "Received",
+      "published": "2026-12-15T22:19:53.800",
+      "last_modified": "2026-12-17T20:18:14.517",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N",
+      "cwe": [
+        "CWE-754"
+      ],
+      "cpes": [],
+      "description": "Cookie::Jar versions before 0.5.0 for Perl discard every cookie in a request when the Cookie header contains a cookie named 0.\n\nCookie::Jar is a cookie jar for HTTP servers and clients.\n\nfetch creates a cookie for each pair in the Cookie header and returns an error if one cannot be made. A name is rejected when it is false in Perl, so a cookie named 0 fails and fetch returns no cookies.\n\nA site that can set a cookie for the parent domain, such as a sibling subdomain, can make the application see none of a user's cookies until that cookie expires.",
+      "exploited": [],
+      "references": [
+        "https://metacpan.org/release/JDEGUEST/Cookie-v0.5.0/changes"
+      ],
+      "fetched": "2026-12-17T20:31:17Z"
+    },
+    {
+      "id": "cve:CVE-2026-115944",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-115944",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-17T16:18:14.410",
+      "last_modified": "2026-12-17T20:17:55.813",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "cwe": [
+        "CWE-770"
+      ],
+      "cpes": [],
+      "description": "A remote attacker can cause excessive CPU consumption and bypass of spam scoring in SpamAssassin by sending a message with crafted header fields.\n\nThis issue affects Apache SpamAssassin: from 4.0.0 before 4.0.3.\nUsers are recommended to upgrade to version 4.0.3, which fixes the issue.",
+      "exploited": [],
+      "references": [
+        "https://lists.apache.org/thread.html/7o6skkx9zto3jdtofrtns0qkwd8yoq99"
+      ],
+      "fetched": "2026-12-17T20:31:17Z"
+    },
+    {
+      "id": "cve:CVE-2026-118362",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-118362",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-17T16:18:15.360",
+      "last_modified": "2026-12-17T20:17:57.010",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "cwe": [
+        "CWE-1333"
+      ],
+      "cpes": [],
+      "description": "A remote attacker can cause excessive CPU consumption and bypass of spam scoring in SpamAssassin by sending a message with crafted header fields.\nThis issue affects Apache SpamAssassin: from 3.0.0 before 4.0.3.\nUsers are recommended to upgrade to version 4.0.3, which fixes the issue.",
+      "exploited": [],
+      "references": [
+        "https://lists.apache.org/thread.html/7o6skkx9zto3jdtofrtns0qkwd8yoq99"
+      ],
+      "fetched": "2026-12-17T20:31:17Z"
+    },
+    {
+      "id": "cve:CVE-2026-134653",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-134653",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-17T16:18:21.123",
+      "last_modified": "2026-12-17T20:18:07.673",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "cwe": [
+        "CWE-155"
+      ],
+      "cpes": [],
+      "description": "A remote attacker can cause excessive memory and CPU consumption in SpamAssassin, ending scans, stopping spamd and bypassing spam scanning, by sending a message with a To header field that SpamAssassin uses as a regular expression.\n  This issue affects Apache SpamAssassin: from 3.0.0 before 4.0.3.\n  Users are recommended to upgrade to version 4.0.3, which fixes the issue.",
+      "exploited": [],
+      "references": [
+        "https://lists.apache.org/thread.html/7o6skkx9zto3jdtofrtns0qkwd8yoq99"
+      ],
+      "fetched": "2026-12-17T20:31:17Z"
+    },
+    {
+      "id": "cve:CVE-2026-134724",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-134724",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-17T16:18:21.240",
+      "last_modified": "2026-12-17T20:18:07.973",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "cwe": [
+        "CWE-155"
+      ],
+      "cpes": [],
+      "description": "A remote attacker can cause excessive memory and CPU consumption in SpamAssassin's learning and markup removal tools, stopping learning runs, by sending a message with an X-Spam-Prev- header field whose name SpamAssassin uses as a regular expression.\n  This issue affects Apache SpamAssassin: from 3.0.0 before 4.0.3.\n  Users are recommended to upgrade to version 4.0.3, which fixes the issue.",
+      "exploited": [],
+      "references": [
+        "https://lists.apache.org/thread.html/7o6skkx9zto3jdtofrtns0qkwd8yoq99"
+      ],
+      "fetched": "2026-12-17T20:31:17Z"
+    },
+    {
+      "id": "cve:CVE-2026-150048",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-150048",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-17T16:18:31.397",
+      "last_modified": "2026-12-17T20:18:15.083",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "cwe": [
+        "CWE-770"
+      ],
+      "cpes": [],
+      "description": "A remote attacker can cause excessive CPU consumption and bypass of spam scoring in SpamAssassin's spamd by sending a message with crafted Message-ID header fields.\n  This issue affects Apache SpamAssassin: from 3.0.0 before 4.0.3.\n  Users are recommended to upgrade to version 4.0.3, which fixes the issue.",
+      "exploited": [],
+      "references": [
+        "https://lists.apache.org/thread.html/7o6skkx9zto3jdtofrtns0qkwd8yoq99"
+      ],
+      "fetched": "2026-12-17T20:31:17Z"
+    },
+    {
+      "id": "cve:CVE-2026-115939",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-115939",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-17T17:19:16.073",
+      "last_modified": "2026-12-17T20:17:55.670",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "cwe": [
+        "CWE-770"
+      ],
+      "cpes": [],
+      "description": "A remote attacker can cause excessive CPU consumption and bypass of spam scoring in SpamAssassin by sending a message with a crafted body or headers.\nThis issue affects Apache SpamAssassin: from 3.0.0 before 4.0.3.\nUsers are recommended to upgrade to version 4.0.3, which fixes the issue.",
+      "exploited": [],
+      "references": [
+        "https://lists.apache.org/thread.html/7o6skkx9zto3jdtofrtns0qkwd8yoq99"
+      ],
+      "fetched": "2026-12-17T20:31:17Z"
+    },
+    {
+      "id": "cve:CVE-2026-118416",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-118416",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-17T17:19:31.290",
+      "last_modified": "2026-12-17T20:17:57.170",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "cwe": [
+        "CWE-1333"
+      ],
+      "cpes": [],
+      "description": "A remote attacker can cause excessive CPU consumption and bypass of spam scoring in SpamAssassin by sending a message with a crafted Received header field.\nThis issue affects Apache SpamAssassin: from 3.0.2 before 4.0.3.\nUsers are recommended to upgrade to version 4.0.3, which fixes the issue.",
+      "exploited": [],
+      "references": [
+        "https://lists.apache.org/thread.html/7o6skkx9zto3jdtofrtns0qkwd8yoq99"
+      ],
+      "fetched": "2026-12-17T20:31:17Z"
+    },
+    {
+      "id": "cve:CVE-2026-118980",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-118980",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-17T17:19:36.977",
+      "last_modified": "2026-12-17T20:17:57.933",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "cwe": [
+        "CWE-1333"
+      ],
+      "cpes": [],
+      "description": "A remote attacker can cause excessive CPU consumption and bypass of spam scoring in SpamAssassin, when the ExtractText plugin is enabled, by sending a message with a crafted attachment.\nThis issue affects Apache SpamAssassin: from 4.0.0 before 4.0.3.\nUsers are recommended to upgrade to version 4.0.3, which fixes the issue.",
+      "exploited": [],
+      "references": [
+        "https://lists.apache.org/thread.html/7o6skkx9zto3jdtofrtns0qkwd8yoq99"
+      ],
+      "fetched": "2026-12-17T20:31:17Z"
+    },
+    {
+      "id": "cve:CVE-2026-119454",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-119454",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-17T17:19:40.010",
+      "last_modified": "2026-12-17T20:17:59.060",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "cwe": [
+        "CWE-770"
+      ],
+      "cpes": [],
+      "description": "A remote attacker can cause excessive CPU consumption and bypass of spam scoring in SpamAssassin by sending a message with a crafted header field.\nThis issue affects Apache SpamAssassin: from 3.1.2 before 4.0.3.\nUsers are recommended to upgrade to version 4.0.3, which fixes the issue.",
+      "exploited": [],
+      "references": [
+        "https://lists.apache.org/thread.html/7o6skkx9zto3jdtofrtns0qkwd8yoq99"
+      ],
+      "fetched": "2026-12-17T20:31:17Z"
+    },
+    {
+      "id": "cve:CVE-2026-119455",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-119455",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-17T17:19:40.123",
+      "last_modified": "2026-12-17T20:17:59.300",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "cwe": [
+        "CWE-770"
+      ],
+      "cpes": [],
+      "description": "A remote attacker can cause excessive CPU consumption in SpamAssassin by sending a message with crafted header fields.\nThis issue affects Apache SpamAssassin: from 3.1.2 before 4.0.3.\nUsers are recommended to upgrade to version 4.0.3, which fixes the issue.",
+      "exploited": [],
+      "references": [
+        "https://lists.apache.org/thread.html/7o6skkx9zto3jdtofrtns0qkwd8yoq99"
+      ],
+      "fetched": "2026-12-17T20:31:17Z"
+    },
+    {
+      "id": "cve:CVE-2026-119456",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-119456",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-17T17:19:40.233",
+      "last_modified": "2026-12-17T20:17:59.533",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "cwe": [
+        "CWE-770"
+      ],
+      "cpes": [],
+      "description": "A remote attacker can cause excessive CPU consumption and bypass of spam scoring in SpamAssassin by sending a message with a crafted header.\nThis issue affects Apache SpamAssassin: from 3.1.2 before 4.0.3.\nUsers are recommended to upgrade to version 4.0.3, which fixes the issue.",
+      "exploited": [],
+      "references": [
+        "https://lists.apache.org/thread.html/7o6skkx9zto3jdtofrtns0qkwd8yoq99"
+      ],
+      "fetched": "2026-12-17T20:31:17Z"
+    },
+    {
+      "id": "cve:CVE-2026-119464",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-119464",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-17T17:19:40.337",
+      "last_modified": "2026-12-17T20:17:59.830",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "cwe": [
+        "CWE-1333"
+      ],
+      "cpes": [],
+      "description": "A remote attacker can cause excessive CPU consumption and bypass of spam scoring in SpamAssassin by sending a message with a crafted HTML attribute.\nThis issue affects Apache SpamAssassin: from 4.0.0 before 4.0.3.\nUsers are recommended to upgrade to version 4.0.3, which fixes the issue.",
+      "exploited": [],
+      "references": [
+        "https://lists.apache.org/thread.html/7o6skkx9zto3jdtofrtns0qkwd8yoq99"
+      ],
+      "fetched": "2026-12-17T20:31:17Z"
+    },
+    {
+      "id": "cve:CVE-2026-120137",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-120137",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-17T17:20:06.667",
+      "last_modified": "2026-12-17T20:18:01.270",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "cwe": [
+        "CWE-1333"
+      ],
+      "cpes": [],
+      "description": "A remote attacker can cause excessive CPU consumption and bypass of spam scoring in SpamAssassin by sending a message with a crafted HTML style.\nThis issue affects Apache SpamAssassin: from 3.2.0 before 4.0.3.\nUsers are recommended to upgrade to version 4.0.3, which fixes the issue.",
+      "exploited": [],
+      "references": [
+        "https://lists.apache.org/thread.html/7o6skkx9zto3jdtofrtns0qkwd8yoq99"
+      ],
+      "fetched": "2026-12-17T20:31:17Z"
+    },
+    {
+      "id": "cve:CVE-2026-120181",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-120181",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-17T17:20:07.290",
+      "last_modified": "2026-12-17T20:18:01.440",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "cwe": [
+        "CWE-1333"
+      ],
+      "cpes": [],
+      "description": "A remote attacker can cause excessive CPU consumption in SpamAssassin by sending a message with a crafted MIME part header.\nThis issue affects Apache SpamAssassin: from 4.0.2 before 4.0.3.\nUsers are recommended to upgrade to version 4.0.3, which fixes the issue.",
+      "exploited": [],
+      "references": [
+        "https://lists.apache.org/thread.html/7o6skkx9zto3jdtofrtns0qkwd8yoq99"
+      ],
+      "fetched": "2026-12-17T20:31:17Z"
+    },
+    {
+      "id": "cve:CVE-2026-120183",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-120183",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-17T17:20:07.393",
+      "last_modified": "2026-12-17T20:18:01.617",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "cwe": [
+        "CWE-1333"
+      ],
+      "cpes": [],
+      "description": "A remote attacker can cause excessive CPU consumption and bypass of spam scoring in SpamAssassin by sending a message with crafted quoted-printable content.\nThis issue affects Apache SpamAssassin: from 3.0.0 before 4.0.3.\nUsers are recommended to upgrade to version 4.0.3, which fixes the issue.",
+      "exploited": [],
+      "references": [
+        "https://lists.apache.org/thread.html/7o6skkx9zto3jdtofrtns0qkwd8yoq99"
+      ],
+      "fetched": "2026-12-17T20:31:17Z"
+    },
+    {
+      "id": "cve:CVE-2026-134621",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-134621",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-17T17:20:25.047",
+      "last_modified": "2026-12-17T20:18:07.520",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "cwe": [
+        "CWE-1333"
+      ],
+      "cpes": [],
+      "description": "A remote attacker can cause excessive CPU consumption and bypass of spam scoring in SpamAssassin by sending a message with a crafted header field.\n  This issue affects Apache SpamAssassin: from 3.0.0 before 4.0.3.\n  Users are recommended to upgrade to version 4.0.3, which fixes the issue.",
+      "exploited": [],
+      "references": [
+        "https://lists.apache.org/thread.html/7o6skkx9zto3jdtofrtns0qkwd8yoq99"
+      ],
+      "fetched": "2026-12-17T20:31:17Z"
+    },
+    {
+      "id": "cve:CVE-2026-134723",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-134723",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-17T17:20:25.153",
+      "last_modified": "2026-12-17T20:18:07.830",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "cwe": [
+        "CWE-1333"
+      ],
+      "cpes": [],
+      "description": "A remote attacker can cause excessive CPU consumption and bypass of spam scoring in SpamAssassin by sending a message with a crafted header field.\n  This issue affects Apache SpamAssassin: from 3.3.0 before 4.0.3.\n  Users are recommended to upgrade to version 4.0.3, which fixes the issue.",
+      "exploited": [],
+      "references": [
+        "https://lists.apache.org/thread.html/7o6skkx9zto3jdtofrtns0qkwd8yoq99"
+      ],
+      "fetched": "2026-12-17T20:31:17Z"
+    },
+    {
+      "id": "cve:CVE-2026-134737",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-134737",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-17T17:20:25.250",
+      "last_modified": "2026-12-17T20:18:08.120",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "cwe": [
+        "CWE-770"
+      ],
+      "cpes": [],
+      "description": "A remote attacker can cause excessive CPU and memory consumption and bypass of spam scoring in SpamAssassin by sending a message with crafted links.\n  This issue affects Apache SpamAssassin: from 3.0.0 before 4.0.3.\n  Users are recommended to upgrade to version 4.0.3, which fixes the issue.",
+      "exploited": [],
+      "references": [
+        "https://lists.apache.org/thread.html/7o6skkx9zto3jdtofrtns0qkwd8yoq99"
+      ],
+      "fetched": "2026-12-17T20:31:17Z"
+    },
+    {
+      "id": "cve:CVE-2026-137332",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-137332",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-17T17:20:25.457",
+      "last_modified": "2026-12-17T20:18:09.270",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "cwe": [
+        "CWE-770"
+      ],
+      "cpes": [],
+      "description": "A remote attacker can cause excessive CPU consumption and bypass of spam scoring in SpamAssassin by sending a message with a crafted MIME part header.\n  This issue affects Apache SpamAssassin: from 3.1.0 before 4.0.3.\n  Users are recommended to upgrade to version 4.0.3, which fixes the issue.",
+      "exploited": [],
+      "references": [
+        "https://lists.apache.org/thread.html/7o6skkx9zto3jdtofrtns0qkwd8yoq99"
+      ],
+      "fetched": "2026-12-17T20:31:17Z"
+    },
+    {
+      "id": "cve:CVE-2026-137712",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-137712",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-17T17:20:25.553",
+      "last_modified": "2026-12-17T20:18:09.637",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "cwe": [
+        "CWE-407"
+      ],
+      "cpes": [],
+      "description": "A remote attacker can cause excessive CPU consumption and bypass of spam scoring in SpamAssassin by sending a message with crafted header fields.\n  This issue affects Apache SpamAssassin: from 4.0.0 before 4.0.3.\n  Users are recommended to upgrade to version 4.0.3, which fixes the issue.",
+      "exploited": [],
+      "references": [
+        "https://lists.apache.org/thread.html/7o6skkx9zto3jdtofrtns0qkwd8yoq99"
+      ],
+      "fetched": "2026-12-17T20:31:17Z"
+    },
+    {
+      "id": "cve:CVE-2026-138116",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-138116",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-17T17:20:25.750",
+      "last_modified": "2026-12-17T20:18:09.793",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "cwe": [
+        "CWE-770"
+      ],
+      "cpes": [],
+      "description": "A remote attacker can cause excessive CPU consumption and bypass of spam scoring in SpamAssassin by sending a message with crafted header fields.\n  This issue affects Apache SpamAssassin: from 4.0.0 before 4.0.3.\n  Users are recommended to upgrade to version 4.0.3, which fixes the issue.",
+      "exploited": [],
+      "references": [
+        "https://lists.apache.org/thread.html/7o6skkx9zto3jdtofrtns0qkwd8yoq99"
+      ],
+      "fetched": "2026-12-17T20:31:17Z"
+    },
+    {
+      "id": "cve:CVE-2026-138260",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-138260",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-17T17:20:26.163",
+      "last_modified": "2026-12-17T20:18:10.047",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "cwe": [
+        "CWE-770"
+      ],
+      "cpes": [],
+      "description": "A remote attacker can cause excessive CPU and memory consumption in SpamAssassin by sending a message with crafted MIME parts.\n  This issue affects Apache SpamAssassin: from 3.4.3 before 4.0.3.\n  Users are recommended to upgrade to version 4.0.3, which fixes the issue.",
+      "exploited": [],
+      "references": [
+        "https://lists.apache.org/thread.html/7o6skkx9zto3jdtofrtns0qkwd8yoq99"
+      ],
+      "fetched": "2026-12-17T20:31:17Z"
+    },
+    {
+      "id": "cve:CVE-2026-138587",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-138587",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-17T17:20:26.570",
+      "last_modified": "2026-12-17T20:18:10.480",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "cwe": [
+        "CWE-1333"
+      ],
+      "cpes": [],
+      "description": "A remote attacker can cause excessive CPU consumption and bypass of spam scoring in SpamAssassin by sending a message with a crafted HTML meta refresh tag.\n  This issue affects Apache SpamAssassin: from 4.0.0 before 4.0.3.\n  Users are recommended to upgrade to version 4.0.3, which fixes the issue.",
+      "exploited": [],
+      "references": [
+        "https://lists.apache.org/thread.html/7o6skkx9zto3jdtofrtns0qkwd8yoq99"
+      ],
+      "fetched": "2026-12-17T20:31:17Z"
+    },
+    {
+      "id": "cve:CVE-2026-138601",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-138601",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-17T17:20:26.670",
+      "last_modified": "2026-12-17T20:18:10.627",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "cwe": [
+        "CWE-1333"
+      ],
+      "cpes": [],
+      "description": "A remote attacker can cause excessive CPU consumption and bypass of spam scoring in SpamAssassin by sending a message with crafted address headers.\n  This issue affects Apache SpamAssassin: from 4.0.0 before 4.0.3.\n  Users are recommended to upgrade to version 4.0.3, which fixes the issue.",
+      "exploited": [],
+      "references": [
+        "https://lists.apache.org/thread.html/7o6skkx9zto3jdtofrtns0qkwd8yoq99"
+      ],
+      "fetched": "2026-12-17T20:31:17Z"
+    },
+    {
       "id": "cve:CVE-2026-130291",
       "type": "cve",
       "source": "NVD",
@@ -20860,6 +22092,28 @@
         "https://mahara.org/interaction/forum/topic.php?id=10104"
       ],
       "fetched": "2026-12-17T19:31:23Z"
+    },
+    {
+      "id": "cve:CVE-2026-131883",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-131883",
+      "status": "Received",
+      "published": "2026-12-17T20:18:04.423",
+      "last_modified": "2026-12-17T20:18:04.423",
+      "cvss": 7.4,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
+      "cwe": [
+        "CWE-613"
+      ],
+      "cpes": [],
+      "description": "Tenable Security Center versions prior to 6.10.0 do not invalidate login tokens when a user logs out or an account is locked. An attacker who obtained a token could continue to use it to access the application after the session should have ended.",
+      "exploited": [],
+      "references": [
+        "https://www.tenable.com/security/tns-2026-39"
+      ],
+      "fetched": "2026-12-17T20:31:17Z"
     },
     {
       "id": "cve:CVE-2026-146200",
@@ -23454,6 +24708,28 @@
       "fetched": "2026-12-17T19:31:23Z"
     },
     {
+      "id": "cve:CVE-2026-145420",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-145420",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-14T22:18:55.943",
+      "last_modified": "2026-12-17T20:18:11.540",
+      "cvss": 7.1,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:H",
+      "cwe": [
+        "CWE-125"
+      ],
+      "cpes": [],
+      "description": "An out-of-bounds read was addressed with improved bounds checking. This issue is fixed in macOS Golden Gate 27.3. An app may be able to cause unexpected process termination or disclose process memory.",
+      "exploited": [],
+      "references": [
+        "https://support.apple.com/en-us/150143"
+      ],
+      "fetched": "2026-12-17T20:31:17Z"
+    },
+    {
       "id": "cve:CVE-2026-134078",
       "type": "cve",
       "source": "NVD",
@@ -25439,6 +26715,28 @@
       "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
+      "id": "cve:CVE-2026-84227",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-84227",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-17T20:18:42.183",
+      "last_modified": "2026-12-17T20:18:42.340",
+      "cvss": 7.0,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-362"
+      ],
+      "cpes": [],
+      "description": "IBM Guardium Data Protection 12.2 contains a TOCTOU (time-of-check to time-of-use) race condition vulnerability in the patch installation script. A local attacker with write access to this directory can replace the script between creation and root execution, achieving arbitrary command execution as root on the next system reboot.",
+      "exploited": [],
+      "references": [
+        "https://www.ibm.com/support/pages/node/7299504"
+      ],
+      "fetched": "2026-12-17T20:31:17Z"
+    },
+    {
       "id": "cve:CVE-2026-145525",
       "type": "cve",
       "source": "NVD",
@@ -25716,8 +27014,8 @@
     }
   ],
   "counts": {
-    "news": 60,
-    "cve": 1013,
+    "news": 61,
+    "cve": 1069,
     "osv": 4
   },
   "briefings": []
