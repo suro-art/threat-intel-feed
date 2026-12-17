@@ -7796,5 +7796,34 @@
     ],
     "fetched": "2026-12-17T15:46:05Z",
     "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-144378",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-144378",
+    "status": "Analyzed",
+    "published": "2026-12-08T18:23:39.563",
+    "last_modified": "2026-12-17T16:05:18.937",
+    "cvss": 7.3,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-426"
+    ],
+    "cpes": [
+      "microsoft:windows_11_24h2",
+      "microsoft:windows_11_25h2",
+      "microsoft:windows_11_26h1",
+      "microsoft:windows_11_26h2",
+      "microsoft:windows_server_2025"
+    ],
+    "description": "Untrusted search path in Windows PowerShell allows an authorized attacker to elevate privileges locally.",
+    "exploited": [],
+    "references": [
+      "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-144378"
+    ],
+    "fetched": "2026-12-17T16:16:05Z",
+    "changes": "NVD Initial Analysis: added CVSS V3.1 score, affected products (CPE), reference tags"
   }
 ]
