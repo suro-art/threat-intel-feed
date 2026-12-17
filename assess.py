@@ -135,18 +135,23 @@ class Assessor:
 
     def _call(self, system, user: str, schema: dict, max_tokens: int) -> dict | None:
         try:
-            resp = self.client.beta.messages.create(
+            # Streaming: required by the SDK for large max_tokens, and avoids HTTP timeouts.
+            with self.client.beta.messages.stream(
                 model=self.model, max_tokens=max_tokens, system=system,
                 messages=[{"role": "user", "content": user}],
                 output_config={"effort": self.effort, "format": {"type": "json_schema", "schema": schema}},
                 betas=["server-side-fallback-2026-07-01"],
                 fallbacks="default",  # re-runs on a fallback model if a safety classifier declines
-            )
+            ) as stream:
+                resp = stream.get_final_message()
         except anthropic.APIStatusError as e:
             self.errors.append(f"{e.status_code}: {e.message}")
             return None
         except anthropic.APIConnectionError as e:
             self.errors.append(f"connection: {e}")
+            return None
+        except Exception as e:  # one bad batch must not sink the rest
+            self.errors.append(f"{type(e).__name__}: {e}")
             return None
         u = resp.usage
         self.usage["input"] += u.input_tokens
@@ -157,7 +162,11 @@ class Assessor:
         if resp.stop_reason in ("refusal", "max_tokens"):
             self.errors.append(f"stopped: {resp.stop_reason}")
             return None
-        return json.loads(next((b.text for b in resp.content if b.type == "text"), "{}"))
+        try:
+            return json.loads(next((b.text for b in resp.content if b.type == "text"), "{}"))
+        except json.JSONDecodeError as e:
+            self.errors.append(f"bad JSON: {e}")
+            return None
 
     def batch(self, items: list[dict]) -> list[dict]:
         user = (f"Assess each of these {len(items)} items. Return exactly one assessment per id.\n\n"
