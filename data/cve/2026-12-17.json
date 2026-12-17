@@ -21341,5 +21341,333 @@
       "https://www.ibm.com/support/pages/node/7299504"
     ],
     "fetched": "2026-12-17T20:31:17Z"
+  },
+  {
+    "id": "cve:CVE-2026-146633",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-146633",
+    "status": "Analyzed",
+    "published": "2026-12-07T15:22:51.967",
+    "last_modified": "2026-12-17T20:37:18.173",
+    "cvss": 8.6,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-287"
+    ],
+    "cpes": [
+      "supertokens:supertokens"
+    ],
+    "description": "supertokens-golang before 0.26.1 contains an authentication bypass vulnerability in oauth2_GetUserInfo that verifies OIDC id_token signatures without validating the audience claim. Attackers can submit a victim's IdP-signed id_token issued to their own OAuth client to the POST /auth/signinup endpoint to obtain a session as the victim.",
+    "exploited": [],
+    "references": [
+      "https://github.com/supertokens/supertokens-golang/blob/v0.26.0/recipe/thirdparty/providers/oauth2_impl.go",
+      "https://github.com/supertokens/supertokens-golang/commit/7062b6046f38d1a20c77c589d97897580311a8c2",
+      "https://github.com/supertokens/supertokens-golang/releases/tag/v0.26.1",
+      "https://github.com/supertokens/supertokens-golang/security/advisories/GHSA-gqxr-rwq8-hvrq",
+      "https://www.vulncheck.com/advisories/supertokens-golang-before-0.26.1-authentication-bypass-via-missing-id-token-audience-validation"
+    ],
+    "fetched": "2026-12-17T20:45:56Z",
+    "changes": "NVD Initial Analysis: added CVSS V3.1 score, affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-122725",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-122725",
+    "status": "Analyzed",
+    "published": "2026-12-08T18:19:28.220",
+    "last_modified": "2026-12-17T20:43:55.540",
+    "cvss": 7.0,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-362",
+      "CWE-416"
+    ],
+    "cpes": [
+      "microsoft:windows_10_1607",
+      "microsoft:windows_10_1809",
+      "microsoft:windows_10_21h2",
+      "microsoft:windows_10_22h2",
+      "microsoft:windows_11_24h2",
+      "microsoft:windows_11_25h2",
+      "microsoft:windows_11_26h1",
+      "microsoft:windows_11_26h2",
+      "microsoft:windows_server_2016",
+      "microsoft:windows_server_2019",
+      "microsoft:windows_server_2022",
+      "microsoft:windows_server_2025"
+    ],
+    "description": "Use after free in Windows Installer allows an authorized attacker to elevate privileges locally.",
+    "exploited": [],
+    "references": [
+      "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122725"
+    ],
+    "fetched": "2026-12-17T20:45:56Z",
+    "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-122767",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-122767",
+    "status": "Analyzed",
+    "published": "2026-12-08T18:19:33.707",
+    "last_modified": "2026-12-17T20:41:52.543",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-59"
+    ],
+    "cpes": [
+      "microsoft:windows_10_21h2",
+      "microsoft:windows_10_22h2",
+      "microsoft:windows_11_24h2",
+      "microsoft:windows_11_25h2",
+      "microsoft:windows_11_26h1",
+      "microsoft:windows_11_26h2",
+      "microsoft:windows_server_2022",
+      "microsoft:windows_server_2025"
+    ],
+    "description": "Improper link resolution before file access ('link following') in Windows Hyper-V allows an authorized attacker to elevate privileges locally.",
+    "exploited": [],
+    "references": [
+      "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122767"
+    ],
+    "fetched": "2026-12-17T20:45:56Z",
+    "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-122825",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-122825",
+    "status": "Analyzed",
+    "published": "2026-12-08T18:19:41.330",
+    "last_modified": "2026-12-17T20:39:19.293",
+    "cvss": 7.5,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+    "cwe": [
+      "CWE-770"
+    ],
+    "cpes": [
+      "microsoft:windows_10_1607",
+      "microsoft:windows_10_1809",
+      "microsoft:windows_10_21h2",
+      "microsoft:windows_10_22h2",
+      "microsoft:windows_11_24h2",
+      "microsoft:windows_11_25h2",
+      "microsoft:windows_11_26h1",
+      "microsoft:windows_11_26h2",
+      "microsoft:windows_server_2016",
+      "microsoft:windows_server_2019",
+      "microsoft:windows_server_2022",
+      "microsoft:windows_server_2025"
+    ],
+    "description": "Allocation of resources without limits or throttling in Windows HTTP Protocol Stack allows an unauthorized attacker to deny service over a network.",
+    "exploited": [],
+    "references": [
+      "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122825"
+    ],
+    "fetched": "2026-12-17T20:45:56Z",
+    "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-122846",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-122846",
+    "status": "Analyzed",
+    "published": "2026-12-08T18:19:44.077",
+    "last_modified": "2026-12-17T20:38:29.443",
+    "cvss": 7.0,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-362"
+    ],
+    "cpes": [
+      "microsoft:windows_10_1607",
+      "microsoft:windows_10_1809",
+      "microsoft:windows_10_21h2",
+      "microsoft:windows_10_22h2",
+      "microsoft:windows_11_24h2",
+      "microsoft:windows_11_25h2",
+      "microsoft:windows_11_26h1",
+      "microsoft:windows_11_26h2",
+      "microsoft:windows_server_2016",
+      "microsoft:windows_server_2019",
+      "microsoft:windows_server_2022",
+      "microsoft:windows_server_2025"
+    ],
+    "description": "Concurrent execution using shared resource with improper synchronization ('race condition') in Windows User Manager Service allows an authorized attacker to elevate privileges locally.",
+    "exploited": [],
+    "references": [
+      "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122846"
+    ],
+    "fetched": "2026-12-17T20:45:56Z",
+    "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-122857",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-122857",
+    "status": "Analyzed",
+    "published": "2026-12-08T18:19:46.930",
+    "last_modified": "2026-12-17T20:36:57.713",
+    "cvss": 7.5,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [
+      "microsoft:windows_server_2016",
+      "microsoft:windows_server_2019",
+      "microsoft:windows_server_2022",
+      "microsoft:windows_server_2025"
+    ],
+    "description": "Use after free in Windows DHCP Server allows an unauthorized attacker to execute code over a network.",
+    "exploited": [],
+    "references": [
+      "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122857"
+    ],
+    "fetched": "2026-12-17T20:45:56Z",
+    "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-141881",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-141881",
+    "status": "Analyzed",
+    "published": "2026-12-09T07:21:53.670",
+    "last_modified": "2026-12-17T20:33:30.110",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [
+      "google:chrome"
+    ],
+    "description": "Use after free in Animation in Google Chrome prior to 158.0.8127.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+    "exploited": [],
+    "references": [
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html",
+      "https://issues.chromium.org/issues/580851141"
+    ],
+    "fetched": "2026-12-17T20:45:56Z",
+    "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-141882",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-141882",
+    "status": "Analyzed",
+    "published": "2026-12-09T07:21:53.887",
+    "last_modified": "2026-12-17T20:33:02.400",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [
+      "google:chrome"
+    ],
+    "description": "Use after free in Input in Google Chrome prior to 158.0.8127.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+    "exploited": [],
+    "references": [
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html",
+      "https://issues.chromium.org/issues/583473093"
+    ],
+    "fetched": "2026-12-17T20:45:56Z",
+    "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-141883",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-141883",
+    "status": "Analyzed",
+    "published": "2026-12-09T07:21:54.143",
+    "last_modified": "2026-12-17T20:32:40.480",
+    "cvss": 8.3,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [
+      "google:chrome"
+    ],
+    "description": "Use after free in Extensions in Google Chrome prior to 158.0.8127.107 allowed a remote attacker who had compromised the renderer process to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+    "exploited": [],
+    "references": [
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html",
+      "https://issues.chromium.org/issues/575087049"
+    ],
+    "fetched": "2026-12-17T20:45:56Z",
+    "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-141884",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-141884",
+    "status": "Analyzed",
+    "published": "2026-12-09T07:21:54.363",
+    "last_modified": "2026-12-17T20:32:15.890",
+    "cvss": 9.6,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [
+      "google:chrome"
+    ],
+    "description": "Use after free in FedCM in Google Chrome prior to 158.0.8127.107 allowed a remote attacker leveraging social engineering to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+    "exploited": [],
+    "references": [
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html",
+      "https://issues.chromium.org/issues/574609353"
+    ],
+    "fetched": "2026-12-17T20:45:56Z",
+    "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-141885",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-141885",
+    "status": "Analyzed",
+    "published": "2026-12-09T07:21:54.603",
+    "last_modified": "2026-12-17T20:31:44.080",
+    "cvss": 9.6,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-122"
+    ],
+    "cpes": [
+      "google:chrome"
+    ],
+    "description": "Buffer overflow in ANGLE in Google Chrome prior to 158.0.8127.107 allowed a remote attacker to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Critical)",
+    "exploited": [],
+    "references": [
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html",
+      "https://issues.chromium.org/issues/584036299"
+    ],
+    "fetched": "2026-12-17T20:45:56Z",
+    "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
   }
 ]
