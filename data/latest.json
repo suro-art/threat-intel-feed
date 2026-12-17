@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T19:31:23Z",
+  "generated": "2026-12-17T19:45:56Z",
   "window_hours": 24,
   "news": [
     {
@@ -650,6 +650,30 @@
         "Security"
       ],
       "fetched": "2026-12-17T19:31:23Z"
+    },
+    {
+      "id": "news:9c2bd5eab78144cb",
+      "type": "news",
+      "source": "Kevin Beaumont (Mastodon)",
+      "title": "Microsoft: completely flops Cortana, few at home use Copilot, Microsoft Recall a massive embarrassing failure. LG exec: COPY THOSE FAILURES!",
+      "url": "https://cyberplace.social/@GossiTheDog/117803352441283125",
+      "published": "2026-12-17T19:41:45Z",
+      "summary": "Microsoft: completely flops Cortana, few at home use Copilot, Microsoft Recall a massive embarrassing failure. LG exec: COPY THOSE FAILURES!",
+      "exploited": [],
+      "tags": [],
+      "fetched": "2026-12-17T19:45:56Z"
+    },
+    {
+      "id": "news:f8d64b1d00907f66",
+      "type": "news",
+      "source": "Kevin Beaumont (Mastodon)",
+      "title": "RE: https:// mastodon.social/@arstechnica/1 17803262256497025 You know when I’m shopping for a monitor I definitely want a chatbot on the sc…",
+      "url": "https://cyberplace.social/@GossiTheDog/117803326607819925",
+      "published": "2026-12-17T19:35:11Z",
+      "summary": "RE: https:// mastodon.social/@arstechnica/1 17803262256497025 You know when I’m shopping for a monitor I definitely want a chatbot on the screen from the monitor maker at all times, definitely a killer feature. 🤪",
+      "exploited": [],
+      "tags": [],
+      "fetched": "2026-12-17T19:45:56Z"
     },
     {
       "id": "news:9899deee36c60c27",
@@ -15039,6 +15063,34 @@
       "fetched": "2026-12-17T19:31:23Z"
     },
     {
+      "id": "cve:CVE-2026-122917",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-122917",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:19:55.363",
+      "last_modified": "2026-12-17T19:45:24.857",
+      "cvss": 8.1,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-416"
+      ],
+      "cpes": [
+        "microsoft:windows_server_2016",
+        "microsoft:windows_server_2019",
+        "microsoft:windows_server_2022",
+        "microsoft:windows_server_2025"
+      ],
+      "description": "Use after free in Windows DHCP Server allows an unauthorized attacker to execute code over a network.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122917"
+      ],
+      "fetched": "2026-12-17T19:45:56Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
       "id": "cve:CVE-2026-126761",
       "type": "cve",
       "source": "NVD",
@@ -16903,6 +16955,71 @@
         "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124119"
       ],
       "fetched": "2026-12-17T19:31:23Z"
+    },
+    {
+      "id": "cve:CVE-2026-122920",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-122920",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:19:55.600",
+      "last_modified": "2026-12-17T19:44:38.313",
+      "cvss": 7.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:C/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-416"
+      ],
+      "cpes": [
+        "microsoft:windows_11_24h2",
+        "microsoft:windows_11_25h2",
+        "microsoft:windows_11_26h1",
+        "microsoft:windows_11_26h2",
+        "microsoft:windows_server_2025"
+      ],
+      "description": "Use after free in Windows Kernel allows an authorized attacker to elevate privileges locally.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122920"
+      ],
+      "fetched": "2026-12-17T19:45:56Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-122937",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-122937",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:19:56.810",
+      "last_modified": "2026-12-17T19:35:20.513",
+      "cvss": 7.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-23"
+      ],
+      "cpes": [
+        "microsoft:windows_10_1607",
+        "microsoft:windows_10_1809",
+        "microsoft:windows_10_21h2",
+        "microsoft:windows_10_22h2",
+        "microsoft:windows_11_24h2",
+        "microsoft:windows_11_25h2",
+        "microsoft:windows_11_26h1",
+        "microsoft:windows_11_26h2",
+        "microsoft:windows_server_2016",
+        "microsoft:windows_server_2019",
+        "microsoft:windows_server_2022",
+        "microsoft:windows_server_2025"
+      ],
+      "description": "Relative path traversal in Windows Encrypting File System (EFS) allows an authorized attacker to elevate privileges locally.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122937"
+      ],
+      "fetched": "2026-12-17T19:45:56Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
       "id": "cve:CVE-2026-122589",
@@ -21329,6 +21446,42 @@
       "fetched": "2026-12-17T18:31:12Z"
     },
     {
+      "id": "cve:CVE-2026-122929",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-122929",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:19:56.037",
+      "last_modified": "2026-12-17T19:43:08.043",
+      "cvss": 7.3,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-923"
+      ],
+      "cpes": [
+        "microsoft:windows_10_1607",
+        "microsoft:windows_10_1809",
+        "microsoft:windows_10_21h2",
+        "microsoft:windows_10_22h2",
+        "microsoft:windows_11_24h2",
+        "microsoft:windows_11_25h2",
+        "microsoft:windows_11_26h1",
+        "microsoft:windows_11_26h2",
+        "microsoft:windows_server_2016",
+        "microsoft:windows_server_2019",
+        "microsoft:windows_server_2022",
+        "microsoft:windows_server_2025"
+      ],
+      "description": "Improper restriction of communication channel to intended endpoints in Windows Routing and Remote Access Service (RRAS) allows an authorized attacker to elevate privileges locally.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122929"
+      ],
+      "fetched": "2026-12-17T19:45:56Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
       "id": "cve:CVE-2026-149930",
       "type": "cve",
       "source": "NVD",
@@ -25224,6 +25377,78 @@
       "fetched": "2026-12-17T19:31:23Z"
     },
     {
+      "id": "cve:CVE-2026-122926",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-122926",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:19:55.803",
+      "last_modified": "2026-12-17T19:43:45.557",
+      "cvss": 7.0,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-923"
+      ],
+      "cpes": [
+        "microsoft:windows_10_1607",
+        "microsoft:windows_10_1809",
+        "microsoft:windows_10_21h2",
+        "microsoft:windows_10_22h2",
+        "microsoft:windows_11_24h2",
+        "microsoft:windows_11_25h2",
+        "microsoft:windows_11_26h1",
+        "microsoft:windows_11_26h2",
+        "microsoft:windows_server_2016",
+        "microsoft:windows_server_2019",
+        "microsoft:windows_server_2022",
+        "microsoft:windows_server_2025"
+      ],
+      "description": "Improper restriction of communication channel to intended endpoints in Windows Mobile Device Management allows an authorized attacker to elevate privileges locally.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122926"
+      ],
+      "fetched": "2026-12-17T19:45:56Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-122936",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-122936",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:19:56.560",
+      "last_modified": "2026-12-17T19:38:40.207",
+      "cvss": 7.0,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-843"
+      ],
+      "cpes": [
+        "microsoft:windows_10_1607",
+        "microsoft:windows_10_1809",
+        "microsoft:windows_10_21h2",
+        "microsoft:windows_10_22h2",
+        "microsoft:windows_11_24h2",
+        "microsoft:windows_11_25h2",
+        "microsoft:windows_11_26h1",
+        "microsoft:windows_11_26h2",
+        "microsoft:windows_server_2016",
+        "microsoft:windows_server_2019",
+        "microsoft:windows_server_2022",
+        "microsoft:windows_server_2025"
+      ],
+      "description": "Access of resource using incompatible type ('type confusion') in Windows COM+ Event System Service allows an authorized attacker to elevate privileges locally.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122936"
+      ],
+      "fetched": "2026-12-17T19:45:56Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
       "id": "cve:CVE-2026-122585",
       "type": "cve",
       "source": "NVD",
@@ -25559,8 +25784,8 @@
     }
   ],
   "counts": {
-    "news": 60,
-    "cve": 1011,
+    "news": 62,
+    "cve": 1017,
     "osv": 4
   },
   "briefings": []
