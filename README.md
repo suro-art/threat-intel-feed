@@ -90,25 +90,16 @@ Fill in [docs/tech-stack-template.txt](docs/tech-stack-template.txt): keep what 
 Get-Content C:\Users\<you>\tech-stack.txt -Raw | gh secret set TECH_STACK -R suro-art/threat-intel-feed
 ```
 
-With the secret set, the email opens with **Affecting your stack**: full cards for the CVEs, KEV entries, OSV advisories and news that match your list. Everything else is listed under **Other notable** as one-liners. Matching uses NVD's vendor/product data, the KEV vendor and product fields, OSV package names, and keywords in the CVE text. When an AI key is set, Claude also flags related items the fixed rules missed. Match results stay in memory and are never written to the public repo.
-
-## AI assessment
-
-Before each email, [`assess.py`](assess.py) sends the hour's new vulnerabilities to Claude, along with the hour's news headlines for context. The batch includes every KEV entry, every OSV advisory, and the 40 highest-CVSS NVD CVEs. Claude returns:
-
-- **for each vulnerability:** a priority (`P1` act now, `P2` this week, `P3` scheduled patching, `P4` monitor), an exploitation status (`confirmed` / `likely` / `unlikely` / `unknown`), what is affected, a rationale, and a concrete action.
-- **an analyst briefing:** a 3–6 sentence summary plus up to 5 top actions. It appears at the top of the email.
-
-Configure the model, effort, CVE limit and your environment description (`context`) under `ai:` in `sources.yaml`. Filling in `context` makes the priorities fit your stack. This step needs an `ANTHROPIC_API_KEY` repo secret. If the key is missing or the call fails, the email still goes out, just without AI notes.
+With the secret set, the email opens with **Affecting your stack**: full cards for the CVEs, KEV entries, OSV advisories and news that match your list. Everything else is listed under **Other notable** as one-liners. Matching uses NVD's vendor/product data, the KEV vendor and product fields, OSV package names, and keywords in the CVE text. Match results stay in memory and are never written to the public repo.
 
 ## Ingesting into your own AI system
 
-Everything lives as JSON in this public repo. Each vulnerability carries its `ai` assessment once one has been made.
+Everything lives as JSON in this public repo.
 
 | What | URL | Use for |
 |---|---|---|
-| Rolling 24 h snapshot | `https://raw.githubusercontent.com/suro-art/threat-intel-feed/main/data/latest.json` | Hourly polling: `news[]`, `cve[]`, `osv[]`, `briefings[]`, `counts` |
-| Daily files | `.../main/data/{news,cve,osv,briefings}/YYYY-MM-DD.json` | Backfill and history |
+| Rolling 24 h snapshot | `https://raw.githubusercontent.com/suro-art/threat-intel-feed/main/data/latest.json` | Polling: `news[]`, `cve[]`, `osv[]`, `counts` |
+| Daily files | `.../main/data/{news,cve,osv}/YYYY-MM-DD.json` | Backfill and history |
 | Whole history | `git clone https://github.com/suro-art/threat-intel-feed` | Bulk load or building a RAG index |
 
 Every item has a stable `id` (`news:…`, `cve:CVE-…`, `kev:CVE-…`, `osv:…`), so you can upsert by `id` and re-reading is safe. See [docs/INGEST.md](docs/INGEST.md) for the schema and a polling example.

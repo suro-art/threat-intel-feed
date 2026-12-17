@@ -6,7 +6,6 @@
 - If a TECH_STACK secret is set, the email leads with "Affecting your stack" and
   lists everything else as short one-liners. Stack matches are computed in memory
   only and never written to disk.
-- AI notes come from .work/ai.json (written by assess.py) when present.
 
 Config (env vars, from GitHub repo secrets):
   SMTP_HOST, SMTP_PORT (default 587), SMTP_USER, SMTP_PASS
@@ -607,8 +606,8 @@ def build(items: list[dict], ai: dict, stack: stackmod.Stack, late_days: int = 0
                  f'<div style="font-size:17px;font-weight:700;color:#b42318;margin-bottom:2px;">Top priority: act on these first '
                  f'({len(top)} items in {len(techs)} technolog{"y" if len(techs) == 1 else "ies"})</div>'
                  '<div style="font-size:12px;color:#667085;margin-bottom:10px;">'
-                 + ("AI-rated P1, exploited items in your stack, and critical issues in your stack, grouped by technology."
-                    if stack else "AI-rated P1 items and known exploited vulnerabilities.") + '</div>')
+                 + ("Exploited items in your stack and critical issues in your stack, grouped by technology."
+                    if stack else "Known exploited vulnerabilities.") + '</div>')
         h += _groups_html(top, reason=True)
         if top_more:
             h.append(f'<div style="font-size:12px;color:#667085;margin:4px 0 6px;">Plus {top_more} more high-priority '
@@ -754,8 +753,7 @@ def main() -> int:
         print("Outbox empty: nothing new, no email sent.")
         return 0
 
-    ai_file = WORK_FILE.with_name("ai_test.json") if test else WORK_FILE
-    ai = json.loads(ai_file.read_text(encoding="utf-8")) if ai_file.exists() else {}
+    ai: dict = {}  # AI assessment removed; build() still accepts notes if ever re-added
     stack = stackmod.load()
     subject, text, html = build(items, ai, stack, _late_days())
     html = _compact(html)

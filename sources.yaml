@@ -76,19 +76,6 @@ osv:
   min_severity: HIGH          # for normal advisories: LOW | MODERATE | HIGH | CRITICAL
   max_per_run: 300            # safety cap on OSV API lookups per run
 
-ai:
-  # Claude assesses new vulnerabilities before each email (needs ANTHROPIC_API_KEY secret).
-  enabled: true
-  model: claude-sonnet-5-5
-  effort: medium          # low | medium | high - higher = deeper analysis, more tokens
-  # Every new item (CVEs, KEV, OSV, malicious packages, news) is assessed, in batches.
-  batch_size: 40          # items per Claude call
-  parallel: 4             # batches sent at once (after the first, which warms the prompt cache)
-  max_items: 1500         # safety cap per run; lowest-value items (plain news) are dropped first
-  # Your environment comes from the TECH_STACK secret (docs/tech-stack-template.txt).
-  # Do NOT describe your environment here: this file is public.
-  context: ""
-
 settings:
   # News items published longer ago than this are ignored (stops feeds that
   # expose their whole archive, e.g. MSRC/Wiz, from flooding the digest).

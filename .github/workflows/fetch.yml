@@ -66,7 +66,7 @@ jobs:
     needs: gate
     if: needs.gate.outputs.run == 'true'
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v5
         with:
@@ -91,17 +91,6 @@ jobs:
           TECH_STACK: ${{ secrets.TECH_STACK }}
           TECH_INVENTORY_B64: ${{ secrets.TECH_INVENTORY_B64 }}
         run: python -c "import stack; s = stack.load(); print('Tech stack:', s.summary() if s else 'not set')"
-
-      # Claude assesses new vulnerabilities. Never blocks the email: on any failure
-      # the digest just goes out without AI annotations.
-      - name: AI assessment
-        continue-on-error: true
-        timeout-minutes: 25
-        env:
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-          TECH_STACK: ${{ secrets.TECH_STACK }}
-          TECH_INVENTORY_B64: ${{ secrets.TECH_INVENTORY_B64 }}
-        run: python assess.py
 
       # Sends only what's new since the last successful email; skips if nothing new.
       # On failure the outbox is kept (and committed) so the items go out next hour.
@@ -148,21 +137,9 @@ jobs:
           curl -fsS -m 10 --retry 3 --data-raw "job=$JOB email=$EMAIL source_errors=$errs" "$HC_URL$path" > /dev/null || true
           echo "Health check pinged (${path:-/ok})"
 
-      # Manual runs only: a [TEST] email of the last 24h, with its own AI assessment
-      # (written only to .work/ai_test.json). Runs last so an error shows as a failed
-      # run without affecting data or the regular digest.
-      # With "resend" set, both steps use the matching items of the last 14 days instead.
-      - name: Test AI assessment
-        if: inputs.test_email || inputs.resend != ''
-        continue-on-error: true
-        timeout-minutes: 25
-        env:
-          RESEND_QUERY: ${{ inputs.resend }}
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-          TECH_STACK: ${{ secrets.TECH_STACK }}
-          TECH_INVENTORY_B64: ${{ secrets.TECH_INVENTORY_B64 }}
-        run: python assess.py --test
-
+      # Manual runs only: a [TEST] email of the last 24h, or with "resend" set, of every
+      # item from the last 14 days matching that text. Runs last so an error shows as a
+      # failed run without affecting data or the regular digest.
       - name: Test email
         if: inputs.test_email || inputs.resend != ''
         env:
