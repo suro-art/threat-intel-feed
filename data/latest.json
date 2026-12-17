@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T19:01:18Z",
+  "generated": "2026-12-17T19:15:51Z",
   "window_hours": 24,
   "news": [
     {
@@ -626,33 +626,16 @@
       "fetched": "2026-12-17T19:01:18Z"
     },
     {
-      "id": "news:066f79af961a4047",
+      "id": "news:1a4b4bb3f56f203a",
       "type": "news",
-      "source": "BleepingComputer",
-      "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
-      "published": "2026-12-16T19:04:36Z",
-      "summary": "Cisco is warning of a maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software that is being actively exploited and could allow hackers to take complete control of affected devices. [...]",
-      "exploited": [
-        "actively exploited",
-        "exploited"
-      ],
-      "tags": [
-        "Security"
-      ],
-      "fetched": "2026-12-16T19:11:46Z"
-    },
-    {
-      "id": "news:0e90d9c2ffab00bc",
-      "type": "news",
-      "source": "Kevin Beaumont (Mastodon)",
-      "title": "Avengers Doomsday is apparently shite. Can’t wait to see the internet melt downs. https://www. bbc.co.uk/news/articles/cvkg5k 91lj10o",
-      "url": "https://cyberplace.social/@GossiTheDog/117797533966149025",
-      "published": "2026-12-16T19:02:02Z",
-      "summary": "Avengers Doomsday is apparently shite. Can’t wait to see the internet melt downs. https://www. bbc.co.uk/news/articles/cvkg5k 91lj10o",
+      "source": "The Hacker News",
+      "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
+      "url": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
+      "published": "2026-12-17T18:55:47Z",
+      "summary": "How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has become a numbers game. And AI is getting rather good at handling the tedious bits of breaking into things. What's interesting this week is how little some of these attacks depend on new technology. Old bugs are still paying off.",
       "exploited": [],
       "tags": [],
-      "fetched": "2026-12-16T19:11:46Z"
+      "fetched": "2026-12-17T19:15:51Z"
     },
     {
       "id": "news:9899deee36c60c27",
@@ -7354,6 +7337,42 @@
         "https://www.ibm.com/support/pages/node/7300040"
       ],
       "fetched": "2026-12-17T18:31:12Z"
+    },
+    {
+      "id": "cve:CVE-2026-124080",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-124080",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:20:02.707",
+      "last_modified": "2026-12-17T19:14:24.713",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-122"
+      ],
+      "cpes": [
+        "microsoft:windows_10_1607",
+        "microsoft:windows_10_1809",
+        "microsoft:windows_10_21h2",
+        "microsoft:windows_10_22h2",
+        "microsoft:windows_11_24h2",
+        "microsoft:windows_11_25h2",
+        "microsoft:windows_11_26h1",
+        "microsoft:windows_11_26h2",
+        "microsoft:windows_server_2016",
+        "microsoft:windows_server_2019",
+        "microsoft:windows_server_2022",
+        "microsoft:windows_server_2025"
+      ],
+      "description": "Heap-based buffer overflow in Windows SNMP Service allows an authorized attacker to execute code over a network.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124080"
+      ],
+      "fetched": "2026-12-17T19:15:51Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
       "id": "cve:CVE-2026-141682",
@@ -14097,6 +14116,43 @@
       "fetched": "2026-12-17T18:31:12Z"
     },
     {
+      "id": "cve:CVE-2026-125554",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-125554",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:20:34.093",
+      "last_modified": "2026-12-17T19:02:31.993",
+      "cvss": 8.1,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-122",
+        "CWE-190"
+      ],
+      "cpes": [
+        "microsoft:windows_10_1607",
+        "microsoft:windows_10_1809",
+        "microsoft:windows_10_21h2",
+        "microsoft:windows_10_22h2",
+        "microsoft:windows_11_24h2",
+        "microsoft:windows_11_25h2",
+        "microsoft:windows_11_26h1",
+        "microsoft:windows_11_26h2",
+        "microsoft:windows_server_2016",
+        "microsoft:windows_server_2019",
+        "microsoft:windows_server_2022",
+        "microsoft:windows_server_2025"
+      ],
+      "description": "Heap-based buffer overflow in Windows NetBIOS allows an unauthorized attacker to execute code over a network.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125554"
+      ],
+      "fetched": "2026-12-17T19:15:51Z",
+      "changes": "NVD Initial Analysis: added CVSS V3.1 score, affected products (CPE), reference tags"
+    },
+    {
       "id": "cve:CVE-2026-126761",
       "type": "cve",
       "source": "NVD",
@@ -15833,6 +15889,78 @@
         "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145331"
       ],
       "fetched": "2026-12-17T18:45:57Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-122738",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-122738",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:19:29.370",
+      "last_modified": "2026-12-17T19:05:41.360",
+      "cvss": 7.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-122"
+      ],
+      "cpes": [
+        "microsoft:windows_10_1607",
+        "microsoft:windows_10_1809",
+        "microsoft:windows_10_21h2",
+        "microsoft:windows_10_22h2",
+        "microsoft:windows_11_24h2",
+        "microsoft:windows_11_25h2",
+        "microsoft:windows_11_26h1",
+        "microsoft:windows_11_26h2",
+        "microsoft:windows_server_2016",
+        "microsoft:windows_server_2019",
+        "microsoft:windows_server_2022",
+        "microsoft:windows_server_2025"
+      ],
+      "description": "Heap-based buffer overflow in Windows Fast FAT Driver allows an authorized attacker to elevate privileges locally.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122738"
+      ],
+      "fetched": "2026-12-17T19:15:51Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-125492",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-125492",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:20:26.313",
+      "last_modified": "2026-12-17T19:09:27.543",
+      "cvss": 7.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-125"
+      ],
+      "cpes": [
+        "microsoft:windows_10_1607",
+        "microsoft:windows_10_1809",
+        "microsoft:windows_10_21h2",
+        "microsoft:windows_10_22h2",
+        "microsoft:windows_11_24h2",
+        "microsoft:windows_11_25h2",
+        "microsoft:windows_11_26h1",
+        "microsoft:windows_11_26h2",
+        "microsoft:windows_server_2016",
+        "microsoft:windows_server_2019",
+        "microsoft:windows_server_2022",
+        "microsoft:windows_server_2025"
+      ],
+      "description": "Out-of-bounds read in Windows NetBIOS allows an authorized attacker to elevate privileges locally.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125492"
+      ],
+      "fetched": "2026-12-17T19:15:51Z",
       "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
@@ -23157,6 +23285,293 @@
       "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
+      "id": "cve:CVE-2026-122737",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-122737",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:19:29.157",
+      "last_modified": "2026-12-17T19:05:33.230",
+      "cvss": 7.0,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-362",
+        "CWE-416"
+      ],
+      "cpes": [
+        "microsoft:windows_10_21h2",
+        "microsoft:windows_10_22h2",
+        "microsoft:windows_11_24h2",
+        "microsoft:windows_11_25h2",
+        "microsoft:windows_11_26h1",
+        "microsoft:windows_11_26h2",
+        "microsoft:windows_server_2022",
+        "microsoft:windows_server_2025"
+      ],
+      "description": "Concurrent execution using shared resource with improper synchronization ('race condition') in Windows User Manager Service allows an authorized attacker to elevate privileges locally.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122737"
+      ],
+      "fetched": "2026-12-17T19:15:51Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-122739",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-122739",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:19:29.590",
+      "last_modified": "2026-12-17T19:06:15.903",
+      "cvss": 7.0,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-122",
+        "CWE-190"
+      ],
+      "cpes": [
+        "microsoft:windows_10_1607",
+        "microsoft:windows_10_1809",
+        "microsoft:windows_10_21h2",
+        "microsoft:windows_10_22h2",
+        "microsoft:windows_11_24h2",
+        "microsoft:windows_11_25h2",
+        "microsoft:windows_11_26h1",
+        "microsoft:windows_11_26h2",
+        "microsoft:windows_server_2016",
+        "microsoft:windows_server_2019",
+        "microsoft:windows_server_2022",
+        "microsoft:windows_server_2025"
+      ],
+      "description": "Heap-based buffer overflow in Windows Win32K allows an authorized attacker to elevate privileges locally.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122739"
+      ],
+      "fetched": "2026-12-17T19:15:51Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-122762",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-122762",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:19:32.777",
+      "last_modified": "2026-12-17T19:06:30.473",
+      "cvss": 7.0,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-416",
+        "CWE-822"
+      ],
+      "cpes": [
+        "microsoft:windows_10_1607",
+        "microsoft:windows_10_1809",
+        "microsoft:windows_10_21h2",
+        "microsoft:windows_10_22h2",
+        "microsoft:windows_11_24h2",
+        "microsoft:windows_11_25h2",
+        "microsoft:windows_11_26h1",
+        "microsoft:windows_11_26h2",
+        "microsoft:windows_server_2016",
+        "microsoft:windows_server_2019",
+        "microsoft:windows_server_2022",
+        "microsoft:windows_server_2025"
+      ],
+      "description": "Use after free in Windows Registry allows an authorized attacker to elevate privileges locally.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122762"
+      ],
+      "fetched": "2026-12-17T19:15:51Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-122951",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-122951",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:19:58.740",
+      "last_modified": "2026-12-17T19:12:09.177",
+      "cvss": 7.0,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-416"
+      ],
+      "cpes": [
+        "microsoft:windows_10_1607",
+        "microsoft:windows_10_1809",
+        "microsoft:windows_10_21h2",
+        "microsoft:windows_10_22h2",
+        "microsoft:windows_11_24h2",
+        "microsoft:windows_11_25h2",
+        "microsoft:windows_11_26h1",
+        "microsoft:windows_11_26h2",
+        "microsoft:windows_server_2016",
+        "microsoft:windows_server_2019",
+        "microsoft:windows_server_2022",
+        "microsoft:windows_server_2025"
+      ],
+      "description": "Use after free in Windows exFAT File System allows an authorized attacker to elevate privileges locally.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122951"
+      ],
+      "fetched": "2026-12-17T19:15:51Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-123399",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-123399",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:20:02.340",
+      "last_modified": "2026-12-17T19:15:21.963",
+      "cvss": 7.0,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-416"
+      ],
+      "cpes": [
+        "microsoft:windows_10_1607",
+        "microsoft:windows_10_1809",
+        "microsoft:windows_10_21h2",
+        "microsoft:windows_10_22h2",
+        "microsoft:windows_11_24h2",
+        "microsoft:windows_11_25h2",
+        "microsoft:windows_11_26h1",
+        "microsoft:windows_11_26h2",
+        "microsoft:windows_server_2016",
+        "microsoft:windows_server_2019",
+        "microsoft:windows_server_2022",
+        "microsoft:windows_server_2025"
+      ],
+      "description": "Use after free in Windows Diagnostic Policy Service allows an authorized attacker to elevate privileges locally.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-123399"
+      ],
+      "fetched": "2026-12-17T19:15:51Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-125534",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-125534",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:20:31.550",
+      "last_modified": "2026-12-17T19:08:27.870",
+      "cvss": 7.0,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-416"
+      ],
+      "cpes": [
+        "microsoft:windows_10_1607",
+        "microsoft:windows_10_1809",
+        "microsoft:windows_10_21h2",
+        "microsoft:windows_10_22h2",
+        "microsoft:windows_11_24h2",
+        "microsoft:windows_11_25h2",
+        "microsoft:windows_11_26h1",
+        "microsoft:windows_11_26h2",
+        "microsoft:windows_server_2016",
+        "microsoft:windows_server_2019",
+        "microsoft:windows_server_2022",
+        "microsoft:windows_server_2025"
+      ],
+      "description": "Use after free in Windows NetBIOS allows an authorized attacker to elevate privileges locally.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125534"
+      ],
+      "fetched": "2026-12-17T19:15:51Z",
+      "changes": "NVD Initial Analysis: added CVSS V3.1 score, affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-125541",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-125541",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:20:32.473",
+      "last_modified": "2026-12-17T19:07:09.847",
+      "cvss": 7.0,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-416"
+      ],
+      "cpes": [
+        "microsoft:windows_10_1607",
+        "microsoft:windows_10_1809",
+        "microsoft:windows_10_21h2",
+        "microsoft:windows_10_22h2",
+        "microsoft:windows_11_24h2",
+        "microsoft:windows_11_25h2",
+        "microsoft:windows_11_26h1",
+        "microsoft:windows_11_26h2",
+        "microsoft:windows_server_2016",
+        "microsoft:windows_server_2019",
+        "microsoft:windows_server_2022",
+        "microsoft:windows_server_2025"
+      ],
+      "description": "Use after free in Windows NetBIOS allows an authorized attacker to elevate privileges locally.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125541"
+      ],
+      "fetched": "2026-12-17T19:15:51Z",
+      "changes": "NVD Initial Analysis: added CVSS V3.1 score, affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-125550",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-125550",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:20:33.603",
+      "last_modified": "2026-12-17T19:05:34.217",
+      "cvss": 7.0,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-416"
+      ],
+      "cpes": [
+        "microsoft:windows_10_1607",
+        "microsoft:windows_10_1809",
+        "microsoft:windows_10_21h2",
+        "microsoft:windows_10_22h2",
+        "microsoft:windows_11_24h2",
+        "microsoft:windows_11_25h2",
+        "microsoft:windows_11_26h1",
+        "microsoft:windows_11_26h2",
+        "microsoft:windows_server_2016",
+        "microsoft:windows_server_2019",
+        "microsoft:windows_server_2022",
+        "microsoft:windows_server_2025"
+      ],
+      "description": "Use after free in Windows NetBIOS allows an authorized attacker to elevate privileges locally.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125550"
+      ],
+      "fetched": "2026-12-17T19:15:51Z",
+      "changes": "NVD Initial Analysis: added CVSS V3.1 score, affected products (CPE), reference tags"
+    },
+    {
       "id": "cve:CVE-2026-122590",
       "type": "cve",
       "source": "NVD",
@@ -23563,8 +23978,8 @@
     }
   ],
   "counts": {
-    "news": 60,
-    "cve": 934,
+    "news": 59,
+    "cve": 946,
     "osv": 4
   },
   "briefings": []
