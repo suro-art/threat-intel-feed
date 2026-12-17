@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T13:15:59Z",
+  "generated": "2026-12-17T13:31:13Z",
   "window_hours": 24,
   "news": [
     {
@@ -295,6 +295,20 @@
         "Justice Department"
       ],
       "fetched": "2026-12-17T12:45:55Z"
+    },
+    {
+      "id": "news:dacd627925a21f3d",
+      "type": "news",
+      "source": "BleepingComputer",
+      "title": "TikTok fined $2 bilion in Europe over addictive design",
+      "url": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/",
+      "published": "2026-12-17T13:24:48Z",
+      "summary": "The European Commission has fined TikTok a record €1.91 billion (approximately $2 billion) for breaching the EU's Digital Services Act (DSA) by failing to address how its addictive design affects users' well-being. [...]",
+      "exploited": [],
+      "tags": [
+        "Security"
+      ],
+      "fetched": "2026-12-17T13:31:13Z"
     },
     {
       "id": "news:85b9e5dcfc856a95",
@@ -2139,6 +2153,58 @@
       "fetched": "2026-12-16T22:31:09Z"
     },
     {
+      "id": "cve:CVE-2026-141692",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-141692",
+      "status": "Analyzed",
+      "published": "2026-12-09T07:21:18.273",
+      "last_modified": "2026-12-17T13:24:24.977",
+      "cvss": 9.6,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-787"
+      ],
+      "cpes": [
+        "google:chrome"
+      ],
+      "description": "Out of bounds write in ANGLE in Google Chrome prior to 158.0.8127.107 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Critical)",
+      "exploited": [],
+      "references": [
+        "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html",
+        "https://issues.chromium.org/issues/569158181"
+      ],
+      "fetched": "2026-12-17T13:31:13Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-141711",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-141711",
+      "status": "Analyzed",
+      "published": "2026-12-09T07:21:21.793",
+      "last_modified": "2026-12-17T13:22:21.473",
+      "cvss": 9.6,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-416"
+      ],
+      "cpes": [
+        "google:chrome"
+      ],
+      "description": "Use after free in Navigation in Google Chrome prior to 158.0.8127.107 allowed a remote attacker to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Critical)",
+      "exploited": [],
+      "references": [
+        "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html",
+        "https://issues.chromium.org/issues/590077507"
+      ],
+      "fetched": "2026-12-17T13:31:13Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
       "id": "cve:CVE-2026-148106",
       "type": "cve",
       "source": "NVD",
@@ -3766,6 +3832,116 @@
         "https://www.joomunited.com/products/dropfiles"
       ],
       "fetched": "2026-12-16T22:31:09Z"
+    },
+    {
+      "id": "cve:CVE-2026-145323",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-145323",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:23:59.397",
+      "last_modified": "2026-12-17T13:24:12.043",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-416"
+      ],
+      "cpes": [
+        "microsoft:windows_10_21h2",
+        "microsoft:windows_10_22h2",
+        "microsoft:windows_11_24h2",
+        "microsoft:windows_11_25h2",
+        "microsoft:windows_11_26h1",
+        "microsoft:windows_11_26h2",
+        "microsoft:windows_server_2022",
+        "microsoft:windows_server_2025"
+      ],
+      "description": "Use after free in Windows Redirected Drive Buffering allows an unauthorized attacker to execute code over a network.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145323"
+      ],
+      "fetched": "2026-12-17T13:31:13Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-141693",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-141693",
+      "status": "Analyzed",
+      "published": "2026-12-09T07:21:18.430",
+      "last_modified": "2026-12-17T13:24:03.937",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-843"
+      ],
+      "cpes": [
+        "google:chrome"
+      ],
+      "description": "Type confusion in V8 in Google Chrome prior to 158.0.8127.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+      "exploited": [],
+      "references": [
+        "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html",
+        "https://issues.chromium.org/issues/585625640"
+      ],
+      "fetched": "2026-12-17T13:31:13Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-141708",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-141708",
+      "status": "Analyzed",
+      "published": "2026-12-09T07:21:21.163",
+      "last_modified": "2026-12-17T13:22:52.490",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-416"
+      ],
+      "cpes": [
+        "google:chrome"
+      ],
+      "description": "Use after free in Encrypted in Google Chrome prior to 158.0.8127.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+      "exploited": [],
+      "references": [
+        "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html",
+        "https://issues.chromium.org/issues/589800510"
+      ],
+      "fetched": "2026-12-17T13:31:13Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-141709",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-141709",
+      "status": "Analyzed",
+      "published": "2026-12-09T07:21:21.370",
+      "last_modified": "2026-12-17T13:22:35.130",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-416"
+      ],
+      "cpes": [
+        "google:chrome"
+      ],
+      "description": "Use after free in Inline in Google Chrome prior to 158.0.8127.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+      "exploited": [],
+      "references": [
+        "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html",
+        "https://issues.chromium.org/issues/589800513"
+      ],
+      "fetched": "2026-12-17T13:31:13Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
       "id": "cve:CVE-2026-148105",
@@ -13975,8 +14151,8 @@
     }
   ],
   "counts": {
-    "news": 61,
-    "cve": 535,
+    "news": 62,
+    "cve": 541,
     "osv": 6
   },
   "briefings": []
