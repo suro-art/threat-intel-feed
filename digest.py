@@ -39,10 +39,12 @@ WORK_FILE = ROOT / ".work" / "ai.json"
 REPO_URL = "https://github.com/suro-art/threat-intel-feed"
 IST = timezone(timedelta(hours=5, minutes=30))
 
-MAX_CARDS = 50
-MAX_ONELINERS = 40
-MAX_NEWS_PER_SOURCE = 15
-MAX_STACK_NEWS = 20
+# No truncation: every item is listed in the email (UNLIMITED keeps the slicing code simple).
+UNLIMITED = 10**9
+MAX_CARDS = UNLIMITED
+MAX_ONELINERS = UNLIMITED
+MAX_NEWS_PER_SOURCE = 15   # "News & research" keeps a per-source cap (by request)
+MAX_STACK_NEWS = UNLIMITED
 CVE_RE = re.compile(r"CVE-\d{4}-\d{4,}")
 SEV_COLOR = {"CRITICAL": "#b42318", "HIGH": "#c4320a", "MEDIUM": "#b54708", "MODERATE": "#b54708",
              "LOW": "#475467", "MALICIOUS": "#7a2e0e"}
@@ -180,7 +182,7 @@ def _top_reason(i: dict, has_stack: bool, cutoff: datetime | None) -> tuple[str]
 
 # --------------------------------------------------------------------------- technology groups
 
-MAX_PER_GROUP = 8
+MAX_PER_GROUP = UNLIMITED
 _FIX_RE = re.compile(r"\b(?:prior to|before|fixed in|upgrade to|update to)\s+(?:version\s+)?v?(\d+(?:\.\d+){1,3}[a-z0-9-]*)", re.I)
 
 
@@ -252,6 +254,15 @@ def _group_summary(its: list[dict]) -> str:
 SEV_ORDER = {"CRITICAL": 0, "HIGH": 1, "MEDIUM": 2, "LOW": 3}
 
 
+def _ai_html(a: dict | None) -> str:
+    return (f'<div style="font-size:12px;color:#344054;margin-top:2px;"><b>AI:</b> {e(a.get("rationale"))} '
+            f'<b>Action:</b> {e(a.get("action"))}</div>') if a else ""
+
+
+def _ai_text(a: dict | None, indent: str = "     ") -> list[str]:
+    return [f"{indent}AI [{a['priority']}]: {a['rationale']} Action: {a['action']}"] if a else []
+
+
 def _group_line_html(i: dict, reason: bool) -> str:
     rs = _pill(i["_top"][0], "#b42318") if reason and i.get("_top") else ""
     a = i.get("_ai")
@@ -259,12 +270,11 @@ def _group_line_html(i: dict, reason: bool) -> str:
     when = _when(i)
     if i["type"] == "news":
         return (f'<li style="margin-bottom:6px;font-size:13px;">📰 <a href="{e(i["url"])}" style="color:#175cd3;">{e(i["title"])}</a>'
-                f'{_news_cves_html(i)}{rs} <span style="color:#98a2b3;font-size:12px;">· {e(i["source"])}'
-                f'{" · " + e(when) if when else ""}</span></li>')
+                f'{_news_cves_html(i)}{prio}{rs} <span style="color:#98a2b3;font-size:12px;">· {e(i["source"])}'
+                f'{" · " + e(when) if when else ""}</span>{_ai_html(a)}</li>')
     exp = (f' <span style="color:#b42318;font-size:12px;font-weight:600;">Exploitation reported: {e(", ".join(i["exploited"]))}</span>'
            if i.get("exploited") else "")
-    ai = (f'<div style="font-size:12px;color:#344054;margin-top:2px;"><b>AI:</b> {e(a.get("rationale"))} '
-          f'<b>Action:</b> {e(a.get("action"))}</div>') if a else ""
+    ai = _ai_html(a)
     when_html = f' <span style="color:#98a2b3;font-size:12px;">· {e(when)}</span>' if when else ""
     if i.get("_late"):
         when_html = f'<div style="font-size:12px;color:#6941c6;margin-top:2px;">{e(_status_line(i))}</div>'
@@ -273,7 +283,7 @@ def _group_line_html(i: dict, reason: bool) -> str:
             f'<span style="color:#475467;">{e(_desc(i)[:140])}</span>{when_html}{exp}{ai}</li>')
 
 
-def _groups_html(items: list[dict], reason: bool = False, max_groups: int = 25) -> list[str]:
+def _groups_html(items: list[dict], reason: bool = False, max_groups: int = UNLIMITED) -> list[str]:
     h = []
     gs = _groups(items)
     for label, its in gs[:max_groups]:
@@ -291,7 +301,7 @@ def _groups_html(items: list[dict], reason: bool = False, max_groups: int = 25) 
     return h
 
 
-def _groups_text(items: list[dict], reason: bool = False, max_groups: int = 25) -> list[str]:
+def _groups_text(items: list[dict], reason: bool = False, max_groups: int = UNLIMITED) -> list[str]:
     t = []
     for label, its in _groups(items)[:max_groups]:
         t.append(f"[{label}] {_group_summary(its)}")
@@ -300,6 +310,7 @@ def _groups_text(items: list[dict], reason: bool = False, max_groups: int = 25) 
             if i["type"] == "news":
                 t.append(f"   - NEWS: {i['title']}" + (f" [{_news_cves(i)}]" if _news_cves(i) else "")
                          + f"{rs} ({i['source']}; {_when(i)})\n     {i['url']}")
+                t += _ai_text(i.get("_ai"))
             else:
                 a = i.get("_ai")
                 t.append(f"   - {'[' + a['priority'] + '] ' if a else ''}{_label(i)} [{_tag(i)}]{rs} {_desc(i)[:120]}"
@@ -366,7 +377,7 @@ def _oneliner(i: dict) -> str:
     when_html = f' <span style="color:#98a2b3;font-size:12px;">· {e(when)}</span>' if when else ""
     return (f'<li style="margin-bottom:4px;font-size:13px;">{prio}<a href="{e(_link(i))}" style="color:#101828;">'
             f'{e(_label(i))}</a> <span style="color:{_tag_color(i)};">[{e(_tag(i))}]</span> '
-            f'<span style="color:#475467;">{e(_desc(i)[:110])}</span>{when_html}</li>')
+            f'<span style="color:#475467;">{e(_desc(i)[:110])}</span>{when_html}{_ai_html(a)}</li>')
 
 
 def _text_line(i: dict, full: bool) -> list[str]:
@@ -377,7 +388,7 @@ def _text_line(i: dict, full: bool) -> list[str]:
            f"{_desc(i)[:200 if full else 110]}"]
     if full and i.get("_hits"):
         out.append(f"  Matches your stack: {_hits_str(i['_hits'])}")
-    if full and a:
+    if a:
         out.append(f"  AI: {a['rationale']} Action: {a['action']}")
     return out
 
@@ -401,8 +412,10 @@ def _news_html(items: list[dict]) -> list[str]:
             tag = f' <span style="color:#175cd3;font-size:12px;">[{e(_hits_str(n["_hits"]))}]</span>' if n.get("_hits") else ""
             when = _when(n)
             when_html = f'<br><span style="color:#98a2b3;font-size:12px;">{e(when)}</span>' if when else ""
+            a = n.get("_ai")
+            prio = _pill(a["priority"], PRIO_COLOR.get(a["priority"], "#475467")) if a else ""
             h.append(f'<li style="margin-bottom:6px;font-size:14px;"><a href="{e(n["url"])}" style="color:#175cd3;">'
-                     f'{e(n["title"])}</a>{_news_cves_html(n)}{tag}{when_html}</li>')
+                     f'{e(n["title"])}</a>{_news_cves_html(n)}{prio}{tag}{when_html}{_ai_html(a)}</li>')
         h.append("</ul>" + _more(len(its), MAX_NEWS_PER_SOURCE))
     return h
 
@@ -414,9 +427,12 @@ def _news_text(items: list[dict]) -> list[str]:
         by_src.setdefault(n["source"], []).append(n)
     for src, its in by_src.items():
         t.append(f"-- {src} ({len(its)})")
-        t += [f"- {n['title']}" + (f" [{_news_cves(n)}]" if _news_cves(n) else "")
-              + (f" ({_when(n)})" if _when(n) else "") + f"\n  {n['url']}"
-              for n in its[:MAX_NEWS_PER_SOURCE]]
+        for n in its[:MAX_NEWS_PER_SOURCE]:
+            t.append(f"- {n['title']}" + (f" [{_news_cves(n)}]" if _news_cves(n) else "")
+                     + (f" ({_when(n)})" if _when(n) else "") + f"\n  {n['url']}")
+            t += _ai_text(n.get("_ai"), "  ")
+        if len(its) > MAX_NEWS_PER_SOURCE:
+            t.append(f"  (+{len(its) - MAX_NEWS_PER_SOURCE} more from {src} in the repo data)")
     return t
 
 
@@ -432,7 +448,7 @@ def build(items: list[dict], ai: dict, stack: stackmod.Stack, late_days: int = 0
         i["_ai"] = by_id.get(i["id"])
         i["_hits"] = stackmod.match(stack, i)
         rel = (i["_ai"] or {}).get("stack_relevance")
-        if stack and not i["_hits"] and rel in ("affected", "possibly") and i["type"] != "news":
+        if stack and not i["_hits"] and rel in ("affected", "possibly"):
             i["_hits"] = [f"AI: {rel} ({(i['_ai'].get('affected') or '')[:60]})"]
 
     vulns = sorted((i for i in items if i["type"] in ("kev", "cve", "osv")), key=_sort_key)
@@ -554,7 +570,8 @@ def build(items: list[dict], ai: dict, stack: stackmod.Stack, late_days: int = 0
         for i in other[:MAX_ONELINERS]:
             t += _text_line(i, full=False)
         if other_mal:
-            t.append(f"- Plus {len(other_mal)} malicious packages not in your stack (see repo data/osv/)")
+            t.append(f"-- Malicious packages not in your stack: {len(other_mal)}")
+            t += [f"- [{m['ecosystem']}] {', '.join(m['packages'][:3])}  {m['url']}" for m in other_mal]
     else:
         t.append(f"== Vulnerabilities: {len(other)} ==")
         for i in other[:MAX_CARDS]:
@@ -568,6 +585,7 @@ def build(items: list[dict], ai: dict, stack: stackmod.Stack, late_days: int = 0
         t += _groups_text(late_mine)
         for i in late_other[:MAX_ONELINERS]:
             t.append(f"- {i['cve_id']} [{_tag(i)}] {_status_line(i)} {_desc(i)[:90]}")
+            t += _ai_text(i.get("_ai"), "  ")
     t += ["", "== News & research =="] + _news_text(other_news) + ["", f"Full data: {REPO_URL}/tree/main/data"]
     text = "\n".join(t)
 
@@ -621,7 +639,7 @@ def build(items: list[dict], ai: dict, stack: stackmod.Stack, late_days: int = 0
                          f'<a href="{e(n["url"])}" style="color:#101828;font-weight:600;">{e(n["title"])}</a>'
                          f'{_news_cves_html(n)}<br><span style="color:#667085;font-size:12px;">{e(n["source"])}'
                          f'{" · " + e(_when(n)) if _when(n) else ""}'
-                         f'{" · matches " + e(_hits_str(n["_hits"])) if n["_hits"] else ""}</span></li>')
+                         f'{" · matches " + e(_hits_str(n["_hits"])) if n["_hits"] else ""}</span>{_ai_html(n.get("_ai"))}</li>')
             h.append("</ul>" + _more(len(zd_news), MAX_STACK_NEWS))
 
     if stack:
@@ -639,8 +657,8 @@ def build(items: list[dict], ai: dict, stack: stackmod.Stack, late_days: int = 0
             h.append('<ul style="margin:0;padding-left:18px;">' + "".join(_oneliner(i) for i in other[:MAX_ONELINERS]) + "</ul>")
             h.append(_more(len(other), MAX_ONELINERS))
             if other_mal:
-                h.append(f'<div style="font-size:13px;color:#667085;margin-top:8px;">Plus {len(other_mal)} newly reported '
-                         f'malicious packages not in your stack (<a href="{REPO_URL}/tree/main/data/osv" style="color:#667085;">list</a>).</div>')
+                h.append(f'<div style="font-weight:600;font-size:14px;margin:14px 0 6px;">Malicious packages not in your stack ({len(other_mal)})</div>'
+                         '<ul style="margin:0;padding-left:18px;">' + "".join(_oneliner(i) for i in other_mal) + "</ul>")
     else:
         if other:
             h.append(_h2(f"Vulnerabilities ({len(other)})"))
@@ -661,7 +679,7 @@ def build(items: list[dict], ai: dict, stack: stackmod.Stack, late_days: int = 0
             h.append('<ul style="margin:0;padding-left:18px;">' + "".join(
                 f'<li style="margin-bottom:4px;font-size:13px;"><a href="{e(_link(i))}" style="color:#101828;">{e(i["cve_id"])}</a> '
                 f'<span style="color:{_tag_color(i)};">[{e(_tag(i))}]</span> <span style="color:#475467;">{e(_desc(i)[:100])}</span>'
-                f' <span style="color:#98a2b3;font-size:12px;">· {e(_status_line(i))}</span></li>'
+                f' <span style="color:#98a2b3;font-size:12px;">· {e(_status_line(i))}</span>{_ai_html(i.get("_ai"))}</li>'
                 for i in late_other[:MAX_ONELINERS]) + "</ul>")
             h.append(_more(len(late_other), MAX_ONELINERS))
 
@@ -675,6 +693,22 @@ Each item is sent once; you'll only get an email when something new arrives.</di
     return subject, text, "\n".join(h)
 
 
+GMAIL_CLIP = 100 * 1024  # Gmail clips HTML bodies over ~102 KB behind "View entire message"
+
+
+def _compact(html: str) -> str:
+    """Shrink the HTML: repeated inline styles become CSS classes in a <style> block
+    (supported by Gmail and Outlook), and whitespace between tags is removed."""
+    counts: dict[str, int] = {}
+    for s in re.findall(r' style="([^"]*)"', html):
+        counts[s] = counts.get(s, 0) + 1
+    names = {s: f"c{n}" for n, s in enumerate(sorted((s for s, c in counts.items() if c >= 2), key=lambda s: -counts[s]))}
+    html = re.sub(r' style="([^"]*)"', lambda m: f' class="{names[m.group(1)]}"' if m.group(1) in names else m.group(0), html)
+    css = "".join(f".{c}{{{s}}}" for s, c in names.items())
+    html = html.replace("<body", f"<head><meta charset=\"utf-8\"><style>{css}</style></head><body", 1)
+    return re.sub(r">\s+<", "><", html)
+
+
 def _late_days() -> int:
     try:
         import yaml
@@ -684,9 +718,33 @@ def _late_days() -> int:
         return 3
 
 
+def stored_items(query: str, days: int = 14) -> list[dict]:
+    """Items stored in data/ over the last `days` days that mention `query` (a case-insensitive
+    regex) in their title, description, summary, vendor/product or CPEs. Used by --test with
+    RESEND_QUERY to re-send e.g. everything about "Apache Tomcat"."""
+    rx = re.compile(query, re.I)
+    out, seen = [], set()
+    for kind in ("cve", "osv", "news"):
+        for d in range(days):
+            day = (datetime.now(timezone.utc) - timedelta(days=d)).strftime("%Y-%m-%d")
+            path = ROOT / "data" / kind / f"{day}.json"
+            if not path.exists():
+                continue
+            for i in json.loads(path.read_text(encoding="utf-8")):
+                blob = " ".join(str(i.get(k) or "") for k in ("title", "description", "summary", "vendor", "product", "cpes"))
+                if i["id"] not in seen and rx.search(blob):
+                    seen.add(i["id"])
+                    out.append(i)
+    return out
+
+
 def main() -> int:
     test = "--test" in sys.argv
-    if test:
+    query = os.environ.get("RESEND_QUERY", "").strip()
+    if test and query:
+        # Re-send: every stored item (last 14 days) matching the query; outbox untouched.
+        items = stored_items(query)
+    elif test:
         # Test email: last 24h of stored items; the outbox is not read or changed.
         latest = json.loads((ROOT / "data" / "latest.json").read_text(encoding="utf-8"))
         items = latest.get("news", []) + latest.get("cve", []) + latest.get("osv", [])
@@ -700,7 +758,19 @@ def main() -> int:
     ai = json.loads(ai_file.read_text(encoding="utf-8")) if ai_file.exists() else {}
     stack = stackmod.load()
     subject, text, html = build(items, ai, stack, _late_days())
-    if test:
+    html = _compact(html)
+    attach = None
+    if len(html.encode()) > GMAIL_CLIP:
+        # Too big for Gmail to show in full: keep the body as is (Gmail shows the top and a
+        # "View entire message" link) and also attach the complete digest as a file.
+        attach = html
+        note = ('<div style="background:#fffaeb;border:1px solid #fec84b;border-radius:6px;padding:8px 12px;'
+                'margin-bottom:14px;font-size:13px;">This digest is large. If your mail app cuts it off, open the '
+                '<b>attached digest file</b> or click "View entire message" to see every line.</div>')
+        html = html.replace('<table role="presentation"', note + '<table role="presentation"', 1)
+    if test and query:
+        subject = f"[RESEND: {query}] " + subject.replace("[Threat Intel]", "[Threat Intel] last 14 days")
+    elif test:
         subject = "[TEST] " + subject.replace("[Threat Intel]", "[Threat Intel] last 24h")
     matched = sum(1 for i in items if i.get("_hits"))
     print(f"Digest built: {len(items)} items, AI notes: {'yes' if ai else 'no'}, "
@@ -727,6 +797,10 @@ def main() -> int:
         msg["Bcc"] = ", ".join(bcc)  # smtplib delivers to these but strips the header
     msg.set_content(text)
     msg.add_alternative(html, subtype="html")
+    if attach:
+        stamp = datetime.now(IST).strftime("%Y-%m-%d_%H%M")
+        msg.add_attachment(attach.encode("utf-8"), maintype="text", subtype="html",
+                           filename=f"threat-intel-digest_{stamp}_IST.html")
 
     port = int(os.environ.get("SMTP_PORT") or 587)
     if port == 465:

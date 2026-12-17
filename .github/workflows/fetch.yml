@@ -12,9 +12,13 @@ on:
         type: boolean
         default: false
       test_email:
-        description: "Also send a [TEST] email of the last 24h (does not affect the hourly digest)"
+        description: "Also send a [TEST] email of the last 24h (does not affect the regular digest)"
         type: boolean
         default: false
+      resend:
+        description: "Re-send everything from the last 14 days matching this text (e.g. Apache Tomcat)"
+        type: string
+        default: ""
 
 permissions:
   contents: write
@@ -62,7 +66,7 @@ jobs:
     needs: gate
     if: needs.gate.outputs.run == 'true'
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v5
         with:
@@ -92,6 +96,7 @@ jobs:
       # the digest just goes out without AI annotations.
       - name: AI assessment
         continue-on-error: true
+        timeout-minutes: 25
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           TECH_STACK: ${{ secrets.TECH_STACK }}
@@ -146,18 +151,22 @@ jobs:
       # Manual runs only: a [TEST] email of the last 24h, with its own AI assessment
       # (written only to .work/ai_test.json). Runs last so an error shows as a failed
       # run without affecting data or the regular digest.
+      # With "resend" set, both steps use the matching items of the last 14 days instead.
       - name: Test AI assessment
-        if: inputs.test_email
+        if: inputs.test_email || inputs.resend != ''
         continue-on-error: true
+        timeout-minutes: 25
         env:
+          RESEND_QUERY: ${{ inputs.resend }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           TECH_STACK: ${{ secrets.TECH_STACK }}
           TECH_INVENTORY_B64: ${{ secrets.TECH_INVENTORY_B64 }}
         run: python assess.py --test
 
       - name: Test email
-        if: inputs.test_email
+        if: inputs.test_email || inputs.resend != ''
         env:
+          RESEND_QUERY: ${{ inputs.resend }}
           SMTP_HOST: ${{ secrets.SMTP_HOST }}
           SMTP_PORT: ${{ secrets.SMTP_PORT }}
           SMTP_USER: ${{ secrets.SMTP_USER }}
