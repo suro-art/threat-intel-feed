@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T13:45:53Z",
+  "generated": "2026-12-17T14:01:26Z",
   "window_hours": 24,
   "news": [
     {
@@ -3977,6 +3977,188 @@
         "https://issues.chromium.org/issues/589800513"
       ],
       "fetched": "2026-12-17T13:31:13Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-122907",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-122907",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:19:53.950",
+      "last_modified": "2026-12-17T13:56:16.700",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-822"
+      ],
+      "cpes": [
+        "microsoft:windows_10_1607",
+        "microsoft:windows_10_1809",
+        "microsoft:windows_10_21h2",
+        "microsoft:windows_10_22h2",
+        "microsoft:windows_11_24h2",
+        "microsoft:windows_11_25h2",
+        "microsoft:windows_11_26h1",
+        "microsoft:windows_11_26h2",
+        "microsoft:windows_server_2016",
+        "microsoft:windows_server_2019",
+        "microsoft:windows_server_2022",
+        "microsoft:windows_server_2025"
+      ],
+      "description": "Untrusted pointer dereference in Windows Shell allows an unauthorized attacker to execute code over a network.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122907"
+      ],
+      "fetched": "2026-12-17T14:01:26Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-135336",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-135336",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:22:33.003",
+      "last_modified": "2026-12-17T13:51:38.410",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-122"
+      ],
+      "cpes": [
+        "microsoft:365_apps",
+        "microsoft:microsoft_365",
+        "microsoft:office_2021",
+        "microsoft:office_2024",
+        "microsoft:office_online_server"
+      ],
+      "description": "Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135336"
+      ],
+      "fetched": "2026-12-17T14:01:26Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-135344",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-135344",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:22:34.367",
+      "last_modified": "2026-12-17T13:50:53.470",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-122"
+      ],
+      "cpes": [
+        "microsoft:365_apps",
+        "microsoft:microsoft_365",
+        "microsoft:office_2021",
+        "microsoft:office_2024",
+        "microsoft:office_online_server"
+      ],
+      "description": "Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135344"
+      ],
+      "fetched": "2026-12-17T14:01:26Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-141582",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-141582",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:23:14.440",
+      "last_modified": "2026-12-17T13:50:01.133",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-122",
+        "CWE-190"
+      ],
+      "cpes": [
+        "microsoft:365_apps",
+        "microsoft:microsoft_365",
+        "microsoft:office_2021",
+        "microsoft:office_2024",
+        "microsoft:office_online_server"
+      ],
+      "description": "Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141582"
+      ],
+      "fetched": "2026-12-17T14:01:26Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-141586",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-141586",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:23:14.983",
+      "last_modified": "2026-12-17T13:49:14.790",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-415"
+      ],
+      "cpes": [
+        "microsoft:365_apps",
+        "microsoft:microsoft_365",
+        "microsoft:office_2021",
+        "microsoft:office_2024",
+        "microsoft:office_online_server"
+      ],
+      "description": "Double free in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141586"
+      ],
+      "fetched": "2026-12-17T14:01:26Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-141660",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-141660",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:23:17.030",
+      "last_modified": "2026-12-17T13:47:58.220",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-122"
+      ],
+      "cpes": [
+        "microsoft:365_apps",
+        "microsoft:microsoft_365",
+        "microsoft:office_2021",
+        "microsoft:office_2024",
+        "microsoft:office_online_server"
+      ],
+      "description": "Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141660"
+      ],
+      "fetched": "2026-12-17T14:01:26Z",
       "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
@@ -10387,6 +10569,42 @@
       "fetched": "2026-12-16T21:31:12Z"
     },
     {
+      "id": "cve:CVE-2026-122908",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-122908",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:19:54.193",
+      "last_modified": "2026-12-17T13:55:35.647",
+      "cvss": 7.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-122"
+      ],
+      "cpes": [
+        "microsoft:windows_10_1607",
+        "microsoft:windows_10_1809",
+        "microsoft:windows_10_21h2",
+        "microsoft:windows_10_22h2",
+        "microsoft:windows_11_24h2",
+        "microsoft:windows_11_25h2",
+        "microsoft:windows_11_26h1",
+        "microsoft:windows_11_26h2",
+        "microsoft:windows_server_2016",
+        "microsoft:windows_server_2019",
+        "microsoft:windows_server_2022",
+        "microsoft:windows_server_2025"
+      ],
+      "description": "Heap-based buffer overflow in Windows Fast FAT Driver allows an authorized attacker to elevate privileges locally.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122908"
+      ],
+      "fetched": "2026-12-17T14:01:26Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
       "id": "cve:CVE-2026-145320",
       "type": "cve",
       "source": "NVD",
@@ -11330,6 +11548,36 @@
         "https://github.com/openshift/installer/blob/883cadff3d150f00eff8ad4395eee52ed69ceed2/pkg/asset/agent/image/ignition.go#L424"
       ],
       "fetched": "2026-12-16T22:31:09Z"
+    },
+    {
+      "id": "cve:CVE-2026-133386",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-133386",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:22:12.733",
+      "last_modified": "2026-12-17T14:00:07.430",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-122",
+        "CWE-190"
+      ],
+      "cpes": [
+        "microsoft:sql_server_2017",
+        "microsoft:sql_server_2019",
+        "microsoft:sql_server_2022",
+        "microsoft:sql_server_2022_integration_services",
+        "microsoft:sql_server_2025"
+      ],
+      "description": "Heap-based buffer overflow in SQL Server allows an unauthorized attacker to execute code over a network.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-133386"
+      ],
+      "fetched": "2026-12-17T14:01:26Z",
+      "changes": "NVD Initial Analysis: added CVSS V3.1 score, affected products (CPE), reference tags"
     },
     {
       "id": "cve:CVE-2026-4642",
@@ -14188,7 +14436,7 @@
   ],
   "counts": {
     "news": 65,
-    "cve": 541,
+    "cve": 549,
     "osv": 6
   },
   "briefings": []
