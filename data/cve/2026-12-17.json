@@ -22285,5 +22285,1159 @@
     ],
     "fetched": "2026-12-17T21:16:14Z",
     "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-130488",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-130488",
+    "status": "Deferred",
+    "published": "2026-11-29T22:18:15.110",
+    "last_modified": "2026-12-17T21:21:37.450",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-306",
+      "CWE-352"
+    ],
+    "cpes": [],
+    "description": "PAGI::FastAPI versions from 1.0.0 before 1.4.0 for Perl serve requests without registered authentication or CSRF middleware in applications built with to_app.\n\nadd_middleware keeps middleware objects in a separate stack. These include PAGI::Middleware classes such as Auth::Basic, and the CSRF middleware that enable_csrf installs. to_app, the entry point the documentation deploys with, never applies that stack, and nothing warns that the middleware does not run. Middleware registered as a code reference is unaffected.\n\nA remote attacker can call protected routes without credentials and forge cross-site state-changing requests.",
+    "exploited": [],
+    "references": [
+      "https://metacpan.org/release/MANWAR/PAGI-FastAPI-v1.4.0/changes",
+      "http://www.openwall.com/lists/oss-security/2026/11/29/5"
+    ],
+    "fetched": "2026-12-17T21:31:11Z"
+  },
+  {
+    "id": "cve:CVE-2026-120359",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-120359",
+    "status": "Deferred",
+    "published": "2026-11-30T01:17:03.670",
+    "last_modified": "2026-12-17T21:21:37.450",
+    "cvss": 7.3,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:L/I:H/A:H",
+    "cwe": [
+      "CWE-427"
+    ],
+    "cpes": [],
+    "description": "FindBin::libs versions from 4.1.0 before 5.4.0 for Perl add the current directory to LD_LIBRARY_PATH with the ld_lib option.\n\nWhen LD_LIBRARY_PATH is unset, ld_lib sets it to the directories found followed by a trailing colon. The dynamic linker reads the empty element after it as the current directory. The option exists only in the module installed on Perl 5.40 and later.\n\nA local attacker who can write to the working directory of a program the script runs can plant a shared library that runs as the script's user.",
+    "exploited": [],
+    "references": [
+      "https://gitlab.com/lembark/findbin-libs/-/commit/9cf0a05e97f56899f125d53b9a5e87ea265c9179.patch",
+      "https://metacpan.org/release/LEMBARK/FindBin-libs-v5.4.0/changes"
+    ],
+    "fetched": "2026-12-17T21:31:11Z"
+  },
+  {
+    "id": "cve:CVE-2026-120361",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-120361",
+    "status": "Deferred",
+    "published": "2026-11-30T01:17:03.823",
+    "last_modified": "2026-12-17T21:21:37.450",
+    "cvss": 9.8,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-95"
+    ],
+    "cpes": [],
+    "description": "FindBin::Bin versions from 4.0.1 before 5.4.0 for Perl execute code from the script's directory name via a string eval.\n\nThe module defines Bin by interpolating the script's directory, or the current directory for perl -e, into a single-quoted literal inside a string eval, without escaping. A single quote in any directory name ends the literal and the rest of the name is compiled as Perl code. FindBin::Bin is installed only on Perl 5.40 and later, and FindBin::libs loads it.\n\nAn attacker who can name a directory can run code as any user who runs a script inside it.",
+    "exploited": [],
+    "references": [
+      "https://metacpan.org/release/LEMBARK/FindBin-libs-v5.4.0/changes"
+    ],
+    "fetched": "2026-12-17T21:31:11Z"
+  },
+  {
+    "id": "cve:CVE-2026-120362",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-120362",
+    "status": "Awaiting Analysis",
+    "published": "2026-11-30T01:17:04.000",
+    "last_modified": "2026-12-17T21:21:25.837",
+    "cvss": 9.8,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-116"
+    ],
+    "cpes": [],
+    "description": "Email::Address::XS versions before 1.06 for Perl allow injection of extra addresses when formatting a display name that contains \"=?\".\n\nThe formatter treats any display name or group name containing \"=?\" as an RFC 2047 encoded word and writes it without quoting or escaping. A name such as \"=? <admin@example.com>, x\" is emitted as address-list syntax.\n\nAn attacker who controls a display name passed to format_email_addresses or format can add recipients to the formatted address list.",
+    "exploited": [],
+    "references": [
+      "https://metacpan.org/release/PALI/Email-Address-XS-1.06/changes",
+      "https://metacpan.org/release/PALI/Email-Address-XS-1.06/diff/PALI/Email-Address-XS-1.05",
+      "http://www.openwall.com/lists/oss-security/2026/11/30/2"
+    ],
+    "fetched": "2026-12-17T21:31:11Z"
+  },
+  {
+    "id": "cve:CVE-2026-137097",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-137097",
+    "status": "Deferred",
+    "published": "2026-11-30T22:17:27.813",
+    "last_modified": "2026-12-17T21:21:37.450",
+    "cvss": 9.8,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-89"
+    ],
+    "cpes": [],
+    "description": "Net::WoRMS versions before 1.901 for Perl allow SQL injection via SOAP response fields in the SQL output of printRecord.\n\nNet::WoRMS is a tool for querying the World Register of Marine Species (WoRMS).\n\nThe SQL output format writes each record from the WoRMS SOAP service as an INSERT statement. String values escape ' as \\', which standard SQL does not treat as an escape, and backslashes are left as they are. The AphiaID and valid_AphiaID values are written unquoted with no numeric check. The default endpoint uses plain HTTP.\n\nAn attacker who controls the SOAP response, including anyone on the network path to the default endpoint, can run arbitrary SQL when the generated script is loaded into a database.",
+    "exploited": [],
+    "references": [
+      "https://metacpan.org/release/HUCKFINN/Net-WoRMS-1.901/diff/HUCKFINN/Net-WoRMS-1.9",
+      "https://metacpan.org/release/HUCKFINN/Net-WoRMS-1.901/source/CHANGELOG",
+      "http://www.openwall.com/lists/oss-security/2026/11/30/23"
+    ],
+    "fetched": "2026-12-17T21:31:11Z"
+  },
+  {
+    "id": "cve:CVE-2026-129978",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-129978",
+    "status": "Deferred",
+    "published": "2026-12-01T00:17:13.663",
+    "last_modified": "2026-12-17T21:21:37.450",
+    "cvss": 9.1,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+    "cwe": [
+      "CWE-178"
+    ],
+    "cpes": [],
+    "description": "Net::PublicSuffixList versions before 0.99_01 for Perl miss public suffixes in hosts that contain uppercase letters.\n\nNet::PublicSuffixList looks up host name suffixes from the Mozilla Public Suffix List.\n\nsuffix_exists is an exact hash lookup, and neither the host nor the stored rules are folded to lowercase. With the rules \"uk\" and \"co.uk\" loaded, \"example.CO.UK\" has no public suffix and the public suffix of \"sub.example.CO.uk\" is \"uk\".\n\nAn attacker who controls the case of a host name, such as a cookie domain, can have a public suffix like \"CO.UK\" pass a check that rejects \"co.uk\".",
+    "exploited": [],
+    "references": [
+      "https://github.com/briandfoy/net-publicsuffixlist/commit/b64b0034ce1459aae743a15d4edffe5eefd29cd8.patch",
+      "https://metacpan.org/release/BRIANDFOY/Net-PublicSuffixList-1.001/changes"
+    ],
+    "fetched": "2026-12-17T21:31:11Z"
+  },
+  {
+    "id": "cve:CVE-2026-129979",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-129979",
+    "status": "Deferred",
+    "published": "2026-12-01T00:17:13.777",
+    "last_modified": "2026-12-17T21:21:37.450",
+    "cvss": 7.5,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N",
+    "cwe": [
+      "CWE-172"
+    ],
+    "cpes": [],
+    "description": "Net::PublicSuffixList versions before 0.99_01 for Perl miss internationalized public suffixes in hosts given in punycode form.\n\nNet::PublicSuffixList looks up host name suffixes from the Mozilla Public Suffix List.\n\nThe Public Suffix List gives internationalized rules in Unicode form, and the module does no IDNA conversion before its exact-match lookup. For the listed suffix that is \"xn--55qx5d.cn\" in punycode, suffix_exists is false for that spelling and split_host reports the suffix of \"a.xn--55qx5d.cn\" as \"cn\".\n\nAn attacker can have an internationalized public suffix in punycode form, the form used in DNS and HTTP, pass a check that rejects public suffixes, for example as a cookie domain.",
+    "exploited": [],
+    "references": [
+      "https://github.com/briandfoy/net-publicsuffixlist/commit/7b92f6aa0de2fecccdb7c9161c3bdc6cbdc80349.patch",
+      "https://metacpan.org/release/BRIANDFOY/Net-PublicSuffixList-1.001/changes"
+    ],
+    "fetched": "2026-12-17T21:31:11Z"
+  },
+  {
+    "id": "cve:CVE-2026-80325",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-80325",
+    "status": "Modified",
+    "published": "2026-12-02T21:18:17.430",
+    "last_modified": "2026-12-17T21:18:12.670",
+    "cvss": 9.3,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-732"
+    ],
+    "cpes": [
+      "pingidentity:pingidm"
+    ],
+    "description": "Incorrect Permission Assignment for Critical Resource vulnerability in PingIDM allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user to gain unauthorized control over the application. New installations of versions 8.1.2, 8.0.3, and 7.5.4 are unaffected by default, but upgrading to one of these versions requires a configuration update.",
+    "exploited": [],
+    "references": [
+      "https://product-downloads.pingidentity.com/browse/idm/featured",
+      "https://support.pingidentity.com/s/article/PingIDM-SECADV202607"
+    ],
+    "fetched": "2026-12-17T21:31:11Z",
+    "changes": "134c704f-9b21-4f2e-91b3-4a467353bcc0 CVE Modified: removed Reference, reference tags, SSVC; added SSVC"
+  },
+  {
+    "id": "cve:CVE-2026-80326",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-80326",
+    "status": "Modified",
+    "published": "2026-12-02T21:18:17.590",
+    "last_modified": "2026-12-17T21:18:12.810",
+    "cvss": 9.3,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-281"
+    ],
+    "cpes": [
+      "pingidentity:pingidm"
+    ],
+    "description": "Improper Preservation of Permissions vulnerability in PingIDM allows a lower privileged user to bypass field-level access controls through managed object copying. This could allow a user to obtain elevated privileges or gain unauthorized control over the application.",
+    "exploited": [],
+    "references": [
+      "https://product-downloads.pingidentity.com/browse/idm/featured",
+      "https://support.pingidentity.com/s/article/PingIDM-SECADV202607"
+    ],
+    "fetched": "2026-12-17T21:31:11Z",
+    "changes": "134c704f-9b21-4f2e-91b3-4a467353bcc0 CVE Modified: removed Reference, reference tags, SSVC; added SSVC"
+  },
+  {
+    "id": "cve:CVE-2026-107442",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-107442",
+    "status": "Deferred",
+    "published": "2026-12-05T23:18:27.367",
+    "last_modified": "2026-12-17T21:21:37.450",
+    "cvss": 7.5,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+    "cwe": [
+      "CWE-409"
+    ],
+    "cpes": [],
+    "description": "Crypt::OpenPGP versions before 1.22 for Perl allow memory exhaustion via unbounded inflation of compressed data packets in decompress.\n\nA compressed data packet is inflated in a single Compress::Zlib call with no limit on the output size, and the whole output is held in memory before any packet in it is parsed. Both handle and verify inflate a leading compressed packet before any signature is checked. After decryption, decrypt inflates one too, and with public-key encryption anyone holding the recipient's public key can produce a message that decrypts.\n\nA remote attacker who supplies a message to handle, verify or decrypt can exhaust the process's memory with a small packet.",
+    "exploited": [],
+    "references": [
+      "https://github.com/perl-Crypt-OpenPGP/Crypt-OpenPGP/commit/355edb6236096834932462a0c70e18efd7b80d86.patch",
+      "https://metacpan.org/release/TIMLEGGE/Crypt-OpenPGP-1.21/source/lib/Crypt/OpenPGP/Compressed.pm",
+      "https://metacpan.org/release/TIMLEGGE/Crypt-OpenPGP-1.22/changes"
+    ],
+    "fetched": "2026-12-17T21:31:11Z"
+  },
+  {
+    "id": "cve:CVE-2026-125429",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-125429",
+    "status": "Deferred",
+    "published": "2026-12-05T23:18:30.630",
+    "last_modified": "2026-12-17T21:21:37.450",
+    "cvss": 9.1,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+    "cwe": [
+      "CWE-347"
+    ],
+    "cpes": [],
+    "description": "Crypt::OpenPGP versions before 1.22 for Perl accept any signature type as a document signature in verify.\n\nThe signature packet's type is read only to decide whether the data is canonicalised as text and is never checked against the document signature types. The digest covers the supplied data followed by the signature's own trailer, so a user ID certification, subkey binding, direct key or revocation signature verifies over a document consisting of the key and user ID material it covers.\n\nAn attacker holding any signature a key has issued, such as the self-certification on a published key, can pair it with that document, and verify reports a valid signature by the key.",
+    "exploited": [],
+    "references": [
+      "https://github.com/perl-Crypt-OpenPGP/Crypt-OpenPGP/commit/39327341ee14ceaecb976bd2533d4c908d5b6986.patch",
+      "https://metacpan.org/release/TIMLEGGE/Crypt-OpenPGP-1.21/source/lib/Crypt/OpenPGP.pm#L368",
+      "https://metacpan.org/release/TIMLEGGE/Crypt-OpenPGP-1.22/changes",
+      "https://www.rfc-editor.org/rfc/rfc4880#section-5.2.1"
+    ],
+    "fetched": "2026-12-17T21:31:11Z"
+  },
+  {
+    "id": "cve:CVE-2026-134622",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-134622",
+    "status": "Deferred",
+    "published": "2026-12-05T23:18:32.120",
+    "last_modified": "2026-12-17T21:21:37.450",
+    "cvss": 7.5,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+    "cwe": [
+      "CWE-187"
+    ],
+    "cpes": [],
+    "description": "Crypt::OpenPGP versions before 1.22 for Perl let a key with a colliding short key ID stand in for the intended key in encrypt and verify.\n\nfind_keyblock_by_keyid matches a key when the trailing bytes of its key ID equal the ID given, however short. key_by_id falls back to the last 4 bytes when the full 8-byte key ID has no match. The key server lookup cuts the key ID to its last 4 bytes before querying and takes the first key returned. No lookup compares a fingerprint.\n\nencrypt treats a Recipients entry of 8 hex digits as a 4-byte key ID and encrypts to every key in the keyring whose ID ends in those bytes. verify fetches the signer's key from the key server by its last 4 bytes when AutoKeyRetrieve is set and the keyring has no match.\n\nAn attacker who places a key with a colliding 32-bit key ID in the keyring or on the key server in use gets a copy of each message encrypted to the short ID, and has signatures made with that key reported valid under a user ID of their choosing.",
+    "exploited": [],
+    "references": [
+      "https://github.com/perl-Crypt-OpenPGP/Crypt-OpenPGP/commit/baa36d1f8fbc8ce537787c584d3e23f3a09a893d.patch",
+      "https://metacpan.org/release/TIMLEGGE/Crypt-OpenPGP-1.21/source/lib/Crypt/OpenPGP.pm",
+      "https://metacpan.org/release/TIMLEGGE/Crypt-OpenPGP-1.21/source/lib/Crypt/OpenPGP/KeyBlock.pm",
+      "https://metacpan.org/release/TIMLEGGE/Crypt-OpenPGP-1.21/source/lib/Crypt/OpenPGP/KeyRing.pm",
+      "https://metacpan.org/release/TIMLEGGE/Crypt-OpenPGP-1.21/source/lib/Crypt/OpenPGP/KeyServer.pm",
+      "https://metacpan.org/release/TIMLEGGE/Crypt-OpenPGP-1.22/changes"
+    ],
+    "fetched": "2026-12-17T21:31:11Z"
+  },
+  {
+    "id": "cve:CVE-2026-134727",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-134727",
+    "status": "Deferred",
+    "published": "2026-12-05T23:18:32.223",
+    "last_modified": "2026-12-17T21:21:37.450",
+    "cvss": 9.1,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+    "cwe": [
+      "CWE-353"
+    ],
+    "cpes": [],
+    "description": "Crypt::OpenPGP versions before 1.22 for Perl decrypt messages that carry no modification detection code, so changes an attacker makes to the ciphertext alter the plaintext undetected.\n\nWhether the plaintext is checked against a modification detection code is decided by the type of the encrypted data packet in the message. A Symmetrically Encrypted Data packet carries none, and decrypt, and handle which calls it, accept one with no option to require the code. encrypt produces this packet type unless MDC is set.\n\nAn attacker who can alter a message before it is decrypted can flip chosen bits of the plaintext, as the data is encrypted in CFB mode, and the caller gets the changed plaintext with no error.",
+    "exploited": [],
+    "references": [
+      "https://github.com/perl-Crypt-OpenPGP/Crypt-OpenPGP/commit/9051cd1a739253cf5cf1c36cc487af1f5e4e001c.patch",
+      "https://metacpan.org/release/TIMLEGGE/Crypt-OpenPGP-1.21/source/lib/Crypt/OpenPGP/Ciphertext.pm",
+      "https://metacpan.org/release/TIMLEGGE/Crypt-OpenPGP-1.22/changes",
+      "https://www.rfc-editor.org/rfc/rfc9580#section-5.7"
+    ],
+    "fetched": "2026-12-17T21:31:11Z"
+  },
+  {
+    "id": "cve:CVE-2026-134728",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-134728",
+    "status": "Deferred",
+    "published": "2026-12-05T23:18:32.333",
+    "last_modified": "2026-12-17T21:21:37.450",
+    "cvss": 7.5,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N",
+    "cwe": [
+      "CWE-347"
+    ],
+    "cpes": [],
+    "description": "Crypt::OpenPGP versions before 1.22 for Perl use a subkey without checking its binding signature, so a signature by a subkey added to a key block verifies as the key's owner.\n\nA key block takes every subkey packet that follows its primary key as one of its keys. A subkey is tied to the primary key by a binding signature the primary key makes over both, and nothing checks for one. key_by_id, signing_key and encrypting_key return such a subkey, and find_keyblock_by_keyid matches a key block through it.\n\nAn attacker who can change a keyring file or a key server's response can add a subkey of their own to another key block. A message signed with it then verifies as signed by that key's owner, and a message encrypted to the owner can go to the attacker's subkey when the primary key cannot encrypt.",
+    "exploited": [],
+    "references": [
+      "https://github.com/perl-Crypt-OpenPGP/Crypt-OpenPGP/commit/908d64e9ee4173bde391eace78d5a86fbd275091.patch",
+      "https://metacpan.org/release/TIMLEGGE/Crypt-OpenPGP-1.21/source/lib/Crypt/OpenPGP/KeyBlock.pm",
+      "https://metacpan.org/release/TIMLEGGE/Crypt-OpenPGP-1.22/changes",
+      "https://www.rfc-editor.org/rfc/rfc4880#section-11.1"
+    ],
+    "fetched": "2026-12-17T21:31:11Z"
+  },
+  {
+    "id": "cve:CVE-2026-134729",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-134729",
+    "status": "Deferred",
+    "published": "2026-12-06T00:17:24.633",
+    "last_modified": "2026-12-17T21:21:37.450",
+    "cvss": 7.5,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N",
+    "cwe": [
+      "CWE-347"
+    ],
+    "cpes": [],
+    "description": "Crypt::OpenPGP versions before 1.22 for Perl accept a signature over text to which trailing whitespace has been added, as verify tries the hash with and without it.\n\nFor a text signature, verify hashes the data twice, with and without whitespace at the end of each line removed, and accepts the signature if either hash matches. Whether the data is hashed as text follows the mode of the literal data packet, which the signature does not cover, rather than the signature type. A binary signature over data that text canonicalisation leaves unchanged therefore accepts the same addition once the packet is marked as text.\n\nAn attacker who can alter a signed message can add whitespace at the end of any line, and verify still reports the signature valid.",
+    "exploited": [],
+    "references": [
+      "https://github.com/perl-Crypt-OpenPGP/Crypt-OpenPGP/commit/d7ba121dc26101b7786e06b33fa9b751658e23b5.patch",
+      "https://metacpan.org/release/TIMLEGGE/Crypt-OpenPGP-1.21/source/lib/Crypt/OpenPGP.pm",
+      "https://metacpan.org/release/TIMLEGGE/Crypt-OpenPGP-1.22/changes",
+      "https://www.rfc-editor.org/rfc/rfc4880#section-5.2.4"
+    ],
+    "fetched": "2026-12-17T21:31:11Z"
+  },
+  {
+    "id": "cve:CVE-2026-134760",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-134760",
+    "status": "Deferred",
+    "published": "2026-12-06T00:17:24.743",
+    "last_modified": "2026-12-17T21:21:37.450",
+    "cvss": 7.5,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N",
+    "cwe": [
+      "CWE-347"
+    ],
+    "cpes": [],
+    "description": "Crypt::OpenPGP versions before 1.22 for Perl report a valid signature for data the signer did not sign when the input to verify carries a signed message of its own.\n\nverify, and handle which calls it, hash the data carried next to the signature whenever the input has any. Data or Files given with a signature that is not detached are ignored in favour of the data inside the signed message. When the signature block of a clear-signed message holds a whole signed message or a compressed packet, the packets in the block are verified and the displayed text is ignored. Message parsing looks for armour anywhere in the input, including in decompressed data, so armoured text inside a binary packet is parsed and verified in place of the packets around it.\n\nAn attacker who supplies the signature input and holds any signed message from a key the verifier trusts can have an arbitrary file or arbitrary displayed text reported as signed by that key.",
+    "exploited": [],
+    "references": [
+      "https://github.com/perl-Crypt-OpenPGP/Crypt-OpenPGP/commit/bfd1d7dc396e7f32d750bc5d09531d981b7a19e6.patch",
+      "https://metacpan.org/release/TIMLEGGE/Crypt-OpenPGP-1.21/source/lib/Crypt/OpenPGP.pm",
+      "https://metacpan.org/release/TIMLEGGE/Crypt-OpenPGP-1.21/source/lib/Crypt/OpenPGP/Message.pm",
+      "https://metacpan.org/release/TIMLEGGE/Crypt-OpenPGP-1.22/changes"
+    ],
+    "fetched": "2026-12-17T21:31:11Z"
+  },
+  {
+    "id": "cve:CVE-2026-134869",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-134869",
+    "status": "Deferred",
+    "published": "2026-12-06T00:17:24.853",
+    "last_modified": "2026-12-17T21:21:37.450",
+    "cvss": 7.5,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N",
+    "cwe": [
+      "CWE-392",
+      "CWE-393"
+    ],
+    "cpes": [],
+    "description": "Crypt::OpenPGP versions before 1.22 for Perl exit pgplet --decrypt with status 0 and no warning when the signature on a signed and encrypted message cannot be verified.\n\npgplet --decrypt prints the text decrypt returns, which it does whether or not the signature on it is good. The warning for a signature that could not be verified compares errstr, which ends in a newline, against a bare string, so it never fires. A signature that verifies as bad is reported, but with exit status 0, the same as a good one. pgplet run on the file with no command refuses a message whose signature cannot be verified.\n\nAn attacker with the recipient's public key and any signed message from the claimed sender can alter the signed text and encrypt it to the recipient, and pgplet --decrypt prints it with nothing to tell it from text that was never signed.",
+    "exploited": [],
+    "references": [
+      "https://github.com/perl-Crypt-OpenPGP/Crypt-OpenPGP/commit/2560a40d922679b67ec0131e26b57f418377e6ef.patch",
+      "https://metacpan.org/release/TIMLEGGE/Crypt-OpenPGP-1.21/source/bin/pgplet",
+      "https://metacpan.org/release/TIMLEGGE/Crypt-OpenPGP-1.22/changes"
+    ],
+    "fetched": "2026-12-17T21:31:11Z"
+  },
+  {
+    "id": "cve:CVE-2026-137701",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-137701",
+    "status": "Deferred",
+    "published": "2026-12-06T00:17:24.963",
+    "last_modified": "2026-12-17T21:21:37.450",
+    "cvss": 9.1,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+    "cwe": [
+      "CWE-347"
+    ],
+    "cpes": [],
+    "description": "Crypt::OpenPGP versions before 1.22 for Perl report a user ID as the signer without checking its self-certification, so a rewritten user ID names the signer of a genuine signature.\n\nA key block's primary user ID is the first user ID packet in the block, whatever it says. A user ID is tied to the key by a certification signature the primary key makes over both, and nothing checks for one. verify returns the primary user ID as its result for a good signature, and sign, encrypt and decrypt attach it to the key as its owner.\n\nAn attacker who can change a keyring file or supply a key block for import can rewrite a key's user ID without touching key material, and a genuine signature by that key then verifies with the attacker's text returned as the signer.",
+    "exploited": [],
+    "references": [
+      "https://github.com/perl-Crypt-OpenPGP/Crypt-OpenPGP/commit/503ab4d46ac8d6934cbdd074bd9daedebff6fdf0.patch",
+      "https://metacpan.org/release/TIMLEGGE/Crypt-OpenPGP-1.21/source/lib/Crypt/OpenPGP/KeyBlock.pm",
+      "https://metacpan.org/release/TIMLEGGE/Crypt-OpenPGP-1.22/changes",
+      "https://www.rfc-editor.org/rfc/rfc4880#section-5.2.3.3"
+    ],
+    "fetched": "2026-12-17T21:31:11Z"
+  },
+  {
+    "id": "cve:CVE-2026-136756",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-136756",
+    "status": "Deferred",
+    "published": "2026-12-06T12:18:01.053",
+    "last_modified": "2026-12-17T21:21:37.450",
+    "cvss": 9.1,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H",
+    "cwe": [
+      "CWE-122"
+    ],
+    "cpes": [],
+    "description": "Text::Minify::XS versions from 0.3.0 before 0.7.10 for Perl have a heap buffer overflow in minify on malformed UTF-8 when utf8 warnings are disabled.\n\nText::Minify::XS removes indentation and trailing whitespace from multi-line text.\n\nWith utf8 warnings disabled in the calling scope, a malformed byte decodes to a replacement character that takes more bytes to encode than were read, overflowing the output buffer, which is sized to the input. minify_utf8 is an alias for minify.\n\nThe fix for CVE-2026-7040 in version 0.7.8 rejects malformed UTF-8 only when perl reports a decoding error, which it does only when utf8 warnings are enabled.\n\nAn application that minifies untrusted text with utf8 warnings disabled, for example under \"no warnings\", allows heap corruption and a crash.",
+    "exploited": [],
+    "references": [
+      "https://github.com/robrwo/Text-Minify-XS/commit/49b8ace258f2089547e0e3c4ef343477b6a1910a.patch",
+      "https://metacpan.org/release/RRWO/Text-Minify-XS-v0.7.10/changes",
+      "https://www.cve.org/CVERecord?id=CVE-2026-7040"
+    ],
+    "fetched": "2026-12-17T21:31:11Z"
+  },
+  {
+    "id": "cve:CVE-2026-145760",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-145760",
+    "status": "Deferred",
+    "published": "2026-12-06T12:18:02.540",
+    "last_modified": "2026-12-17T21:21:37.450",
+    "cvss": 7.5,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+    "cwe": [
+      "CWE-843"
+    ],
+    "cpes": [],
+    "description": "Text::Minify::XS versions before 0.7.10 for Perl terminate the process when minify is called with a number or a reference.\n\nText::Minify::XS removes indentation and trailing whitespace from multi-line text.\n\nminify and minify_ascii read the argument's string buffer directly, without converting a number or reference first. For such an argument the pointer and length are meaningless, and the call exits with an \"Out of memory\" error, or crashes, which eval cannot catch. minify_utf8 is an alias for minify.\n\nAn attacker who can send a number or a JSON boolean where an application expects a string, for example in a JSON request body passed to minify, can terminate the process.",
+    "exploited": [],
+    "references": [
+      "https://github.com/robrwo/Text-Minify-XS/commit/3459af7081e697cd0149845038be22b3194f674f.patch",
+      "https://metacpan.org/release/RRWO/Text-Minify-XS-v0.7.10/changes"
+    ],
+    "fetched": "2026-12-17T21:31:11Z"
+  },
+  {
+    "id": "cve:CVE-2026-144506",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-144506",
+    "status": "Deferred",
+    "published": "2026-12-08T18:23:41.263",
+    "last_modified": "2026-12-17T21:21:37.450",
+    "cvss": 7.5,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+    "cwe": [
+      "CWE-409"
+    ],
+    "cpes": [],
+    "description": "CPAN::InGit::Server versions from 0.007 before 0.011 for Perl allow unauthenticated clients to exhaust memory by browsing a highly compressed distribution archive.\n\nCPAN::InGit::Server is a Mojolicious controller that serves CPAN trees from a git repository.\n\nBrowsing a distribution on a mirror branch downloads its archive from the upstream and unpacks every member into memory, with no limit on expanded size, member size or member count. An archive that fails to unpack is not remembered, so each repeated request unpacks it again.",
+    "exploited": [],
+    "references": [
+      "https://metacpan.org/release/NERDVANA/CPAN-InGit-0.011/changes"
+    ],
+    "fetched": "2026-12-17T21:31:11Z"
+  },
+  {
+    "id": "cve:CVE-2026-144508",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-144508",
+    "status": "Deferred",
+    "published": "2026-12-08T18:23:41.473",
+    "last_modified": "2026-12-17T21:21:37.450",
+    "cvss": 7.5,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+    "cwe": [
+      "CWE-770"
+    ],
+    "cpes": [],
+    "description": "CPAN::InGit::Server versions from 0.006 before 0.011 for Perl allow unauthenticated clients to exhaust memory via letter-case variants of a commit id in the tree cache.\n\nCPAN::InGit::Server is a Mojolicious controller that serves CPAN trees from a git repository.\n\nThe server caches one tree with its parsed package index per URL. A ~commit URL matches the commit id in any letter case, and the cache is keyed by the URL text, so each casing of one id adds an entry. The cache was meant to be a 20-entry LRU, but the check for Tree::RB::XS always fails, so no entry is ever evicted.",
+    "exploited": [],
+    "references": [
+      "https://metacpan.org/release/NERDVANA/CPAN-InGit-0.011/changes"
+    ],
+    "fetched": "2026-12-17T21:31:11Z"
+  },
+  {
+    "id": "cve:CVE-2026-145335",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-145335",
+    "status": "Analyzed",
+    "published": "2026-12-08T18:24:01.567",
+    "last_modified": "2026-12-17T21:23:41.430",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-190"
+    ],
+    "cpes": [
+      "microsoft:windows_app"
+    ],
+    "description": "Integer overflow or wraparound in Remote Desktop Client allows an unauthorized attacker to execute code over a network.",
+    "exploited": [],
+    "references": [
+      "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145335"
+    ],
+    "fetched": "2026-12-17T21:31:11Z",
+    "changes": "NVD Initial Analysis: added CVSS V3.1 score, affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-147373",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-147373",
+    "status": "Deferred",
+    "published": "2026-12-09T20:24:07.270",
+    "last_modified": "2026-12-17T21:21:37.450",
+    "cvss": 7.5,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+    "cwe": [
+      "CWE-1333"
+    ],
+    "cpes": [],
+    "description": "Uniform::HTMX versions before 0.18 for Perl allow CPU exhaustion via quadratic whitespace trimming of htmx request headers in is_htmx, is_boosted and is_history_restore.\n\nUniform::HTMX is a framework-agnostic base layer for htmx communication.\n\nThe HX-Request, HX-Boosted and HX-History-Restore-Request values are trimmed with s/^\\s+|\\s+$//g before being compared with \"true\". When a value holds a long run of whitespace followed by another character, \\s+$ is retried at every offset of the run, so the trim takes time quadratic in the length of the run.\n\nA remote attacker can send such a header in any request to an application that calls one of these methods. Uniform::HTMX places no limit on the length of the value.",
+    "exploited": [],
+    "references": [
+      "https://github.com/haxmeister/perl-Uniform-HTMX/commit/8a6c279bcd068b33879be2934851ae10016617f7.patch",
+      "https://metacpan.org/release/HAX/Uniform-HTMX-0.18/changes",
+      "http://www.openwall.com/lists/oss-security/2026/12/09/16"
+    ],
+    "fetched": "2026-12-17T21:31:11Z"
+  },
+  {
+    "id": "cve:CVE-2026-147787",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-147787",
+    "status": "Deferred",
+    "published": "2026-12-09T20:24:20.417",
+    "last_modified": "2026-12-17T21:21:37.450",
+    "cvss": 7.5,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+    "cwe": [
+      "CWE-409"
+    ],
+    "cpes": [],
+    "description": "HTTP::Message::Signature versions from 0.1.1 before 0.2.0 for Perl decompress a downloaded signatures directory without a size limit when verify_public_keys is enabled.\n\nHTTP::Message::Signature verifies HTTP Message Signatures (RFC 9421).\n\nThe directory is fetched from the host named in the request's Signature-Agent header. With the non-default verify_public_keys option, the response body is decoded according to its Content-Encoding and passed to the directory's signature check before the max_public_keys_json_size limit is applied.\n\nThis is an incomplete fix for CVE-2026-138259, which added the limit in version 0.1.1.\n\nA remote client can name a server that returns a small compressed response which expands to exhaust the verifier's memory.",
+    "exploited": [],
+    "references": [
+      "https://github.com/robrwo/perl-HTTP-Message-Signature/commit/1b7c6f7ec7b30b1dcc680c89fb7dfa85a3d04e83.patch",
+      "https://metacpan.org/release/RRWO/HTTP-Message-Signature-v0.2.0/changes",
+      "https://www.cve.org/CVERecord?id=CVE-2026-138259"
+    ],
+    "fetched": "2026-12-17T21:31:11Z"
+  },
+  {
+    "id": "cve:CVE-2026-148636",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-148636",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-09T20:24:26.977",
+    "last_modified": "2026-12-17T21:21:25.837",
+    "cvss": 7.5,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+    "cwe": [
+      "CWE-1333"
+    ],
+    "cpes": [],
+    "description": "CPAN::Meta::YAML versions before 0.021 for Perl take quadratic time to load a value containing a long run of whitespace.\n\nCPAN::Meta::YAML reads and writes a subset of YAML for CPAN Meta files.\n\nTrailing whitespace is stripped from each scalar value with s/\\s*\\z//. Because \\s* can match the empty string, the match is attempted at every offset, and inside a run of whitespace followed by another character each attempt scans the rest of the run before failing. The time grows with the square of the run's length.\n\nAn attacker who can supply a YAML document can exhaust CPU with a single long line.",
+    "exploited": [],
+    "references": [
+      "https://metacpan.org/release/ETHER/CPAN-Meta-YAML-0.021/changes",
+      "https://metacpan.org/release/ETHER/CPAN-Meta-YAML-0.021/diff/ETHER/CPAN-Meta-YAML-0.020#lib/CPAN/Meta/YAML.pm",
+      "http://www.openwall.com/lists/oss-security/2026/12/09/15"
+    ],
+    "fetched": "2026-12-17T21:31:11Z"
+  },
+  {
+    "id": "cve:CVE-2026-132463",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-132463",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-14T22:18:32.317",
+    "last_modified": "2026-12-17T21:17:52.303",
+    "cvss": 9.1,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H",
+    "cwe": [
+      "CWE-415"
+    ],
+    "cpes": [],
+    "description": "A double free issue was addressed with improved memory management. This issue is fixed in HomeView Software Version 27.3, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, tvOS 27.3, visionOS 27.3, watchOS 27.3. A remote attacker may be able to cause unexpected system termination or corrupt kernel memory.",
+    "exploited": [],
+    "references": [
+      "https://support.apple.com/en-us/150141",
+      "https://support.apple.com/en-us/150143",
+      "https://support.apple.com/en-us/150146",
+      "https://support.apple.com/en-us/150147",
+      "https://support.apple.com/en-us/150148",
+      "https://support.apple.com/en-us/150186"
+    ],
+    "fetched": "2026-12-17T21:31:11Z"
+  },
+  {
+    "id": "cve:CVE-2026-132466",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-132466",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-14T22:18:32.657",
+    "last_modified": "2026-12-17T21:17:52.607",
+    "cvss": 8.2,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:R/S:C/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-787"
+    ],
+    "cpes": [],
+    "description": "An out-of-bounds write issue was addressed with improved bounds checking. This issue is fixed in iOS 27.3 and iPadOS 27.3, iPadOS 26.7.4, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, visionOS 27.3. A malicious app may be able to break out of its sandbox.",
+    "exploited": [],
+    "references": [
+      "https://support.apple.com/en-us/150141",
+      "https://support.apple.com/en-us/150142",
+      "https://support.apple.com/en-us/150143",
+      "https://support.apple.com/en-us/150144",
+      "https://support.apple.com/en-us/150145",
+      "https://support.apple.com/en-us/150148"
+    ],
+    "fetched": "2026-12-17T21:31:11Z"
+  },
+  {
+    "id": "cve:CVE-2026-132474",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-132474",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-14T22:18:33.350",
+    "last_modified": "2026-12-17T21:17:53.043",
+    "cvss": 9.1,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+    "cwe": [
+      "CWE-346"
+    ],
+    "cpes": [],
+    "description": "A configuration issue was addressed with additional restrictions. This issue is fixed in macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. Authentication credentials may be sent to a server on another origin.",
+    "exploited": [],
+    "references": [
+      "https://support.apple.com/en-us/150143",
+      "https://support.apple.com/en-us/150144",
+      "https://support.apple.com/en-us/150145"
+    ],
+    "fetched": "2026-12-17T21:31:11Z"
+  },
+  {
+    "id": "cve:CVE-2026-132477",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-132477",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-14T22:18:33.457",
+    "last_modified": "2026-12-17T21:17:53.193",
+    "cvss": 9.1,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+    "cwe": [
+      "CWE-287"
+    ],
+    "cpes": [],
+    "description": "An authentication issue was addressed with improved state management. This issue is fixed in macOS Golden Gate 27.3. An attacker on the network may be able to authenticate to Remote Management without valid credentials.",
+    "exploited": [],
+    "references": [
+      "https://support.apple.com/en-us/150143"
+    ],
+    "fetched": "2026-12-17T21:31:11Z"
+  },
+  {
+    "id": "cve:CVE-2026-132480",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-132480",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-14T22:18:33.563",
+    "last_modified": "2026-12-17T21:17:53.357",
+    "cvss": 7.4,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
+    "cwe": [
+      "CWE-295"
+    ],
+    "cpes": [],
+    "description": "A certificate validation issue was addressed with improved certificate validation. This issue is fixed in macOS Golden Gate 27.3. An attacker in a privileged network position may intercept SSL/TLS connections.",
+    "exploited": [],
+    "references": [
+      "https://support.apple.com/en-us/150143"
+    ],
+    "fetched": "2026-12-17T21:31:11Z"
+  },
+  {
+    "id": "cve:CVE-2026-153135",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-153135",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-16T00:23:37.033",
+    "last_modified": "2026-12-17T21:18:04.407",
+    "cvss": 8.1,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:N",
+    "cwe": [
+      "CWE-269"
+    ],
+    "cpes": [],
+    "description": "Improper privilege management in Workers in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to bypass web origin policy via a crafted HTML page. (Chromium security severity: High)",
+    "exploited": [],
+    "references": [
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+      "https://issues.chromium.org/issues/585386594"
+    ],
+    "fetched": "2026-12-17T21:31:11Z"
+  },
+  {
+    "id": "cve:CVE-2026-153155",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-153155",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-16T00:23:39.473",
+    "last_modified": "2026-12-17T21:18:04.563",
+    "cvss": 8.1,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:N",
+    "cwe": [
+      "CWE-862"
+    ],
+    "cpes": [],
+    "description": "Missing authorization in Core in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process to bypass site isolation via a crafted HTML page. (Chromium security severity: High)",
+    "exploited": [],
+    "references": [
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+      "https://issues.chromium.org/issues/586072209"
+    ],
+    "fetched": "2026-12-17T21:31:11Z"
+  },
+  {
+    "id": "cve:CVE-2026-153319",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-153319",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-16T00:23:59.633",
+    "last_modified": "2026-12-17T21:18:05.057",
+    "cvss": 8.1,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:N",
+    "cwe": [
+      "CWE-862"
+    ],
+    "cpes": [],
+    "description": "Missing authorization in Navigation in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process to bypass site isolation via a crafted HTML page. (Chromium security severity: High)",
+    "exploited": [],
+    "references": [
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+      "https://issues.chromium.org/issues/584893933"
+    ],
+    "fetched": "2026-12-17T21:31:11Z"
+  },
+  {
+    "id": "cve:CVE-2026-142565",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-142565",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-16T10:17:49.203",
+    "last_modified": "2026-12-17T21:17:58.803",
+    "cvss": 9.1,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+    "cwe": [
+      "CWE-476"
+    ],
+    "cpes": [],
+    "description": "The shared info page of a domain belongs to Xen, and is only freed on\ndomain destruction.  An HVM or PVH guest can map the page into its physical\naddress space and then release it again using XENMEM_decrease_reservation.\nThis drops the only reference held on the page, while Xen keeps using it.\n\nWhen a soft reset is then performed on the domain, Xen attempts to take\na temporary reference on the shared info page.  It fails to notice that\nno reference could be obtained, and drops one regardless.  The reference\ncount underflows, corrupting the state recorded for the page, and Xen\nhits a BUG() check when the page is freed as part of destroying the\ndomain.",
+    "exploited": [],
+    "references": [
+      "https://xenbits.xenproject.org/xsa/advisory-548.html",
+      "http://www.openwall.com/lists/oss-security/2026/12/09/26",
+      "http://xenbits.xen.org/xsa/advisory-548.html"
+    ],
+    "fetched": "2026-12-17T21:31:11Z"
+  },
+  {
+    "id": "cve:CVE-2026-155243",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-155243",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-17T20:18:35.100",
+    "last_modified": "2026-12-17T21:18:10.283",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [],
+    "description": "Use after free in XML in Google Chrome prior to 159.0.8154.112 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+    "exploited": [],
+    "references": [
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01147941507.html",
+      "https://issues.chromium.org/issues/573566109"
+    ],
+    "fetched": "2026-12-17T21:31:11Z"
+  },
+  {
+    "id": "cve:CVE-2026-155247",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-155247",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-17T20:18:35.647",
+    "last_modified": "2026-12-17T21:18:10.707",
+    "cvss": 8.3,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [],
+    "description": "Use after free in Prerender in Google Chrome prior to 159.0.8154.112 allowed a remote attacker who had compromised the renderer process to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+    "exploited": [],
+    "references": [
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01147941507.html",
+      "https://issues.chromium.org/issues/588924711"
+    ],
+    "fetched": "2026-12-17T21:31:11Z"
+  },
+  {
+    "id": "cve:CVE-2026-155248",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-155248",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-17T20:18:35.787",
+    "last_modified": "2026-12-17T21:18:10.880",
+    "cvss": 8.3,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [],
+    "description": "Use after free in FileSystem in Google Chrome prior to 159.0.8154.112 allowed a remote attacker who had compromised the renderer process to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+    "exploited": [],
+    "references": [
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01147941507.html",
+      "https://issues.chromium.org/issues/589455408"
+    ],
+    "fetched": "2026-12-17T21:31:11Z"
+  },
+  {
+    "id": "cve:CVE-2026-155249",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-155249",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-17T20:18:35.907",
+    "last_modified": "2026-12-17T21:18:11.053",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-122"
+    ],
+    "cpes": [],
+    "description": "Buffer overflow in Media in Google Chrome prior to 159.0.8154.112 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+    "exploited": [],
+    "references": [
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01147941507.html",
+      "https://issues.chromium.org/issues/589800522"
+    ],
+    "fetched": "2026-12-17T21:31:11Z"
+  },
+  {
+    "id": "cve:CVE-2026-155253",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-155253",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-17T20:18:36.523",
+    "last_modified": "2026-12-17T21:18:11.503",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [],
+    "description": "Use after free in Browser in Google Chrome prior to 159.0.8154.112 allowed a remote attacker leveraging social engineering to execute arbitrary code outside the sandbox via a crafted Chrome extension. (Chromium security severity: High)",
+    "exploited": [],
+    "references": [
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01147941507.html",
+      "https://issues.chromium.org/issues/591440936"
+    ],
+    "fetched": "2026-12-17T21:31:11Z"
+  },
+  {
+    "id": "cve:CVE-2026-155254",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-155254",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-17T20:18:36.653",
+    "last_modified": "2026-12-17T21:18:11.650",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [],
+    "description": "Use after free in Layout in Google Chrome prior to 159.0.8154.112 allowed a remote attacker to potentially execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+    "exploited": [],
+    "references": [
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01147941507.html",
+      "https://issues.chromium.org/issues/591885428"
+    ],
+    "fetched": "2026-12-17T21:31:11Z"
+  },
+  {
+    "id": "cve:CVE-2026-155255",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-155255",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-17T20:18:36.773",
+    "last_modified": "2026-12-17T21:18:11.800",
+    "cvss": 7.4,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [],
+    "cpes": [],
+    "description": "Non-equivalent data transformation in TrustedWebActivities in Google Chrome on on Android prior to 159.0.8154.112 allowed a local attacker to potentially execute arbitrary code outside the sandbox via a co-installed app. (Chromium security severity: High)",
+    "exploited": [],
+    "references": [
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01147941507.html",
+      "https://issues.chromium.org/issues/595879738"
+    ],
+    "fetched": "2026-12-17T21:31:11Z"
+  },
+  {
+    "id": "cve:CVE-2026-152674",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-152674",
+    "status": "Received",
+    "published": "2026-12-17T21:18:03.350",
+    "last_modified": "2026-12-17T21:18:03.350",
+    "cvss": 8.6,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-863"
+    ],
+    "cpes": [],
+    "description": "Incorrect authorization in the identity provider group mapping feature of Loom for AWS before version 1.8.2 might allow an authenticated user with security administrator permissions to gain super administrator permissions for the deployment by creating or updating an identity provider configuration.\n\n\n\nTo remediate this issue, users should upgrade to version 1.8.2 or later.",
+    "exploited": [],
+    "references": [
+      "https://aws.amazon.com/security/security-bulletins/2026-230-aws/",
+      "https://github.com/awslabs/loom/releases/tag/v1.7.1",
+      "https://github.com/awslabs/loom/releases/tag/v1.8.2",
+      "https://github.com/awslabs/loom/security/advisories/GHSA-m95c-7h8f-xc59"
+    ],
+    "fetched": "2026-12-17T21:31:11Z"
+  },
+  {
+    "id": "cve:CVE-2026-152992",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-152992",
+    "status": "Received",
+    "published": "2026-12-17T21:18:03.570",
+    "last_modified": "2026-12-17T21:18:03.570",
+    "cvss": 8.6,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-639"
+    ],
+    "cpes": [],
+    "description": "Authorization bypass through a user-controlled key in the resource group isolation feature of Loom for AWS before version 1.8.5 might allow an authenticated user to access resources that belong to other resource groups. Routes for group-scoped resources did not check whether the caller belonged to the resource's group. As a result, the user could read, modify and delete another resource group's agents, memories, tool servers, remote agents and security resources. The user could also read that group's cost data and overwrite its credential providers.\n\n\n\nTo remediate this issue, users should upgrade to version 1.8.5 or later. Users who ran an earlier version with more than one resource group should also review other groups' agents, tool servers, remote agents, authorizers, security roles and credential providers for changes they did not make, especially endpoint and discovery URLs. They should also rotate tool server administrator API keys and the OAuth client secrets of tool servers, remote agents and authorizers.",
+    "exploited": [],
+    "references": [
+      "https://aws.amazon.com/security/security-bulletins/2026-230-aws/",
+      "https://github.com/awslabs/loom/releases/tag/v1.7.1",
+      "https://github.com/awslabs/loom/releases/tag/v1.7.2",
+      "https://github.com/awslabs/loom/releases/tag/v1.8.5",
+      "https://github.com/awslabs/loom/security/advisories/GHSA-7gv4-fpg3-36p2"
+    ],
+    "fetched": "2026-12-17T21:31:11Z"
+  },
+  {
+    "id": "cve:CVE-2026-152993",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-152993",
+    "status": "Received",
+    "published": "2026-12-17T21:18:03.773",
+    "last_modified": "2026-12-17T21:18:03.773",
+    "cvss": 8.3,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:L/VA:N/SC:H/SI:L/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-639"
+    ],
+    "cpes": [],
+    "description": "Authorization bypass through a user-controlled key in the tool server credential storage feature of Loom for AWS before version 1.10.5 might allow an authenticated user with tool server write permissions to obtain, overwrite or delete the administrator API key of a tool server in another resource group. This could occur when the user creates or renames a tool server.\n\n\n\nTo remediate this issue, users should upgrade to version 1.10.5 or later and rotate tool server administrator API keys.",
+    "exploited": [],
+    "references": [
+      "https://aws.amazon.com/security/security-bulletins/2026-230-aws/",
+      "https://github.com/awslabs/loom/releases/tag/v1.10.5",
+      "https://github.com/awslabs/loom/releases/tag/v1.8.6",
+      "https://github.com/awslabs/loom/security/advisories/GHSA-rfg2-c28j-j46j"
+    ],
+    "fetched": "2026-12-17T21:31:11Z"
+  },
+  {
+    "id": "cve:CVE-2026-152994",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-152994",
+    "status": "Received",
+    "published": "2026-12-17T21:18:03.980",
+    "last_modified": "2026-12-17T21:18:03.980",
+    "cvss": 8.3,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:P/VC:H/VI:N/VA:N/SC:H/SI:H/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-863"
+    ],
+    "cpes": [],
+    "description": "Incorrect authorization in multiple features of Loom for AWS before version 1.10.6 might allow an authenticated user to exceed their intended permissions. The affected features are identity providers, authorizers, tool server credentials, session logs, the skill registry, tool-call approvals and code interpreters. The user could gain super administrator permissions or access to other resource groups through identity provider configuration. They could also send stored credentials and linked tokens to a host of their choice, read other users' conversations in their group, and run tools without required approval. In other resource groups, they could change agent instructions and delete code interpreters.\n\n\n\nTo remediate this issue, users should upgrade to version 1.10.6 or later, including the backend CloudFormation stack, and redeploy agents that use approval policies. Users should also rotate identity provider, authorizer and tool server client secrets and per-user tool server keys, and revoke linked users' refresh tokens.",
+    "exploited": [],
+    "references": [
+      "https://aws.amazon.com/security/security-bulletins/2026-230-aws/",
+      "https://github.com/awslabs/loom/releases/tag/v1.10.4",
+      "https://github.com/awslabs/loom/releases/tag/v1.10.5",
+      "https://github.com/awslabs/loom/releases/tag/v1.10.6",
+      "https://github.com/awslabs/loom/security/advisories/GHSA-4ffg-rjg4-5gp8"
+    ],
+    "fetched": "2026-12-17T21:31:11Z"
+  },
+  {
+    "id": "cve:CVE-2026-152996",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-152996",
+    "status": "Received",
+    "published": "2026-12-17T21:18:04.210",
+    "last_modified": "2026-12-17T21:18:04.210",
+    "cvss": 8.3,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:A/VC:H/VI:H/VA:N/SC:L/SI:L/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-79"
+    ],
+    "cpes": [],
+    "description": "Cross-site scripting in the OAuth authorization endpoint handling of Loom for AWS before version 1.9.0 might allow a third party to run script in another user's browser session and obtain that user's Loom session tokens. This could occur if the third party controls the discovery document of a registered authorizer or identity provider and sets the authorization endpoint to a javascript: URL.\n\n\n\nTo remediate this issue, users should upgrade to version 1.9.0 or later.",
+    "exploited": [],
+    "references": [
+      "https://aws.amazon.com/security/security-bulletins/2026-230-aws/",
+      "https://github.com/awslabs/loom/releases/tag/v1.9.0",
+      "https://github.com/awslabs/loom/security/advisories/GHSA-jqp9-hhv5-hv34"
+    ],
+    "fetched": "2026-12-17T21:31:11Z"
+  },
+  {
+    "id": "cve:CVE-2026-154223",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-154223",
+    "status": "Received",
+    "published": "2026-12-17T21:18:06.237",
+    "last_modified": "2026-12-17T21:18:06.237",
+    "cvss": 8.2,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-125",
+      "CWE-843"
+    ],
+    "cpes": [],
+    "description": "Access of resource using incompatible type in the MQTT5 client in AWS aws-c-mqtt before 1.1.2 might allow a remote actor controlling an MQTT broker to crash the client application via a crafted acknowledgement packet.\n\n\n\nTo remediate this issue, users should upgrade to aws-c-mqtt 1.1.2 or later, or to an AWS Common Runtime or AWS IoT Device SDK release that bundles it.",
+    "exploited": [],
+    "references": [
+      "https://aws.amazon.com/security/security-bulletins/2026-231-aws/",
+      "https://github.com/awslabs/aws-c-mqtt/releases/tag/v1.1.2",
+      "https://github.com/awslabs/aws-c-mqtt/security/advisories/GHSA-m727-92vg-vj4c"
+    ],
+    "fetched": "2026-12-17T21:31:11Z"
   }
 ]
