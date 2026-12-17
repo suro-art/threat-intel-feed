@@ -7825,5 +7825,568 @@
     ],
     "fetched": "2026-12-17T16:16:05Z",
     "changes": "NVD Initial Analysis: added CVSS V3.1 score, affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-114938",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-114938",
+    "status": "Modified",
+    "published": "2026-11-17T22:18:23.777",
+    "last_modified": "2026-12-17T16:18:13.143",
+    "cvss": 8.1,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-122"
+    ],
+    "cpes": [
+      "amazon:corretto",
+      "chainguard:cg-skills",
+      "oracle:graalvm",
+      "oracle:graalvm_for_jdk",
+      "oracle:jdk",
+      "oracle:jre",
+      "oracle:openjdk",
+      "redhat:amq_broker",
+      "redhat:build_of_apicurio_registry",
+      "redhat:build_of_cryostat",
+      "redhat:build_of_keycloak",
+      "redhat:build_of_openjdk",
+      "redhat:build_of_quarkus",
+      "redhat:data_grid",
+      "redhat:enterprise_linux",
+      "redhat:hardened_images",
+      "redhat:jboss_enterprise_application_platform",
+      "redhat:jboss_web_server",
+      "redhat:openshift_pipelines",
+      "redhat:streams_for_apache_kafka",
+      "siemens:industrial_edge_management_pro",
+      "siemens:siveillance_control",
+      "siemens:siveillance_control_pro"
+    ],
+    "description": "Vulnerability in the Oracle Java SE, Oracle GraalVM for JDK, Oracle GraalVM Enterprise Edition product of Oracle Java SE (component: Compiler).  Supported versions that are affected are Oracle Java SE: 8u511b33-perf, 17.0.21.0.3, 21.0.13.0.3, 25.0.5.0.3, 27.0.1.0.3; Oracle GraalVM for JDK: 17.0.21.0.3 and  21.0.13.0.3; Oracle GraalVM Enterprise Edition: 21.3.20.0.3. Difficult to exploit vulnerability allows unauthenticated attacker with network access via multiple protocols to compromise Oracle Java SE, Oracle GraalVM for JDK, Oracle GraalVM Enterprise Edition.  Successful attacks of this vulnerability can result in takeover of Oracle Java SE, Oracle GraalVM for JDK, Oracle GraalVM Enterprise Edition. Note: This vulnerability can only be exploited by supplying data to APIs in the specified Component without using Untrusted Java Web Start applications or Untrusted Java applets, such as through a web service. CVSS 3.1 Base Score 8.1 (Confidentiality, Integrity and Availability impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H).",
+    "exploited": [],
+    "references": [
+      "https://www.oracle.com/security-alerts/cspunov2026.html",
+      "http://www.openwall.com/lists/oss-security/2026/11/17/31",
+      "http://www.openwall.com/lists/oss-security/2026/11/19/5",
+      "https://access.redhat.com/security/cve/cve-2026-114938",
+      "https://calif.io/java4shell",
+      "https://github.com/Azure/azure-functions-java-worker/issues/909",
+      "https://github.com/chainguard-dev/cg-skills/pull/17",
+      "https://github.com/corretto/corretto-27/blob/27.0.1.1.4/CHANGELOG.md",
+      "https://news.ycombinator.com/item?id=50538240",
+      "https://shiro.apache.org/blog/2026/11/apache-shiro-java4shell.html"
+    ],
+    "fetched": "2026-12-17T16:31:10Z",
+    "changes": "0b142b55-0307-4c5a-b3c9-f314f3fb7c5e CVE Modified: added Affected"
+  },
+  {
+    "id": "cve:CVE-2026-144377",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-144377",
+    "status": "Analyzed",
+    "published": "2026-12-08T18:23:39.360",
+    "last_modified": "2026-12-17T16:21:17.177",
+    "cvss": 7.0,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-122"
+    ],
+    "cpes": [
+      "microsoft:windows_10_1607",
+      "microsoft:windows_10_1809",
+      "microsoft:windows_10_21h2",
+      "microsoft:windows_10_22h2",
+      "microsoft:windows_11_24h2",
+      "microsoft:windows_11_25h2",
+      "microsoft:windows_11_26h1",
+      "microsoft:windows_11_26h2",
+      "microsoft:windows_server_2016",
+      "microsoft:windows_server_2019",
+      "microsoft:windows_server_2022",
+      "microsoft:windows_server_2025"
+    ],
+    "description": "Heap-based buffer overflow in Microsoft UxTheme Library (uxtheme.dll) allows an authorized attacker to elevate privileges locally.",
+    "exploited": [],
+    "references": [
+      "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-144377"
+    ],
+    "fetched": "2026-12-17T16:31:10Z",
+    "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-145698",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-145698",
+    "status": "Analyzed",
+    "published": "2026-12-08T18:24:04.520",
+    "last_modified": "2026-12-17T16:21:44.963",
+    "cvss": 7.0,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [
+      "microsoft:windows_10_1607",
+      "microsoft:windows_10_1809",
+      "microsoft:windows_10_21h2",
+      "microsoft:windows_10_22h2",
+      "microsoft:windows_11_24h2",
+      "microsoft:windows_11_25h2",
+      "microsoft:windows_11_26h1",
+      "microsoft:windows_11_26h2",
+      "microsoft:windows_server_2016",
+      "microsoft:windows_server_2019",
+      "microsoft:windows_server_2022",
+      "microsoft:windows_server_2025"
+    ],
+    "description": "Use after free in Windows Update Stack allows an authorized attacker to elevate privileges locally.",
+    "exploited": [],
+    "references": [
+      "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145698"
+    ],
+    "fetched": "2026-12-17T16:31:10Z",
+    "changes": "NVD Initial Analysis: added CVSS V3.1 score, affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-145701",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-145701",
+    "status": "Analyzed",
+    "published": "2026-12-08T18:24:04.950",
+    "last_modified": "2026-12-17T16:20:33.667",
+    "cvss": 7.0,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-415"
+    ],
+    "cpes": [
+      "microsoft:windows_10_1607",
+      "microsoft:windows_10_1809",
+      "microsoft:windows_10_21h2",
+      "microsoft:windows_10_22h2",
+      "microsoft:windows_11_24h2",
+      "microsoft:windows_11_25h2",
+      "microsoft:windows_11_26h1",
+      "microsoft:windows_11_26h2",
+      "microsoft:windows_server_2016",
+      "microsoft:windows_server_2019",
+      "microsoft:windows_server_2022",
+      "microsoft:windows_server_2025"
+    ],
+    "description": "Double free in Windows Network Connectivity Assistant Service allows an authorized attacker to elevate privileges locally.",
+    "exploited": [],
+    "references": [
+      "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145701"
+    ],
+    "fetched": "2026-12-17T16:31:10Z",
+    "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-151104",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-151104",
+    "status": "Deferred",
+    "published": "2026-12-14T11:19:37.933",
+    "last_modified": "2026-12-17T16:18:35.247",
+    "cvss": 9.3,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-77",
+      "CWE-78"
+    ],
+    "cpes": [],
+    "description": "A security vulnerability has been detected in Fanvil i16S up to 2.12.19. This affects an unknown part of the file /customer/bin/I10V of the component Diagnostic Endpoint. Such manipulation leads to os command injection. It is possible to launch the attack remotely. The exploit has been disclosed publicly and may be used. The vendor was contacted early about this disclosure but did not respond in any way.",
+    "exploited": [],
+    "references": [
+      "https://github.com/Zimo-666/cves/tree/main/fanvil-i16s/01-websocket-diagnostic-command-injection",
+      "https://vuldb.com/cve/CVE-2026-151104",
+      "https://vuldb.com/submit/1096302",
+      "https://vuldb.com/vuln/457251",
+      "https://vuldb.com/vuln/457251/cti"
+    ],
+    "fetched": "2026-12-17T16:31:10Z",
+    "changes": "134c704f-9b21-4f2e-91b3-4a467353bcc0 CVE Modified: added SSVC"
+  },
+  {
+    "id": "cve:CVE-2026-151108",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-151108",
+    "status": "Deferred",
+    "published": "2026-12-14T12:17:46.383",
+    "last_modified": "2026-12-17T16:18:35.583",
+    "cvss": 9.3,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-266"
+    ],
+    "cpes": [],
+    "description": "A vulnerability was found in MSI Gaming App 6.2.0.98. The affected element is an unknown function in the library WinRing0x64.sys of the component WinRing0 Kernel Driver. The manipulation results in incorrect privilege assignment. The attack must be initiated from a local position. The vendor was contacted early about this disclosure but did not respond in any way.",
+    "exploited": [],
+    "references": [
+      "https://vuldb.com/cve/CVE-2026-151108",
+      "https://vuldb.com/submit/1096785",
+      "https://vuldb.com/vuln/457255",
+      "https://vuldb.com/vuln/457255/cti"
+    ],
+    "fetched": "2026-12-17T16:31:10Z",
+    "changes": "134c704f-9b21-4f2e-91b3-4a467353bcc0 CVE Modified: added SSVC"
+  },
+  {
+    "id": "cve:CVE-2026-116373",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-116373",
+    "status": "Received",
+    "published": "2026-12-17T16:18:14.670",
+    "last_modified": "2026-12-17T16:18:14.670",
+    "cvss": 10.0,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-770"
+    ],
+    "cpes": [],
+    "description": "A remote attacker who can connect to spamd can cause a denial of service in SpamAssassin's spamd daemon, when it runs with SSL enabled, by opening SSL connections to it.\nThis issue affects Apache SpamAssassin: before 4.0.3.\nUsers are recommended to upgrade to version 4.0.3, which fixes the issue.\n\n\n\nUntil they can upgrade, users can use a firewall to allow connections to the spamd SSL port only from trusted IP addresses, which limits possible attackers to those addresses. spamd's own  --allowed-ips option does not provide this protection.",
+    "exploited": [],
+    "references": [
+      "https://lists.apache.org/thread.html/7o6skkx9zto3jdtofrtns0qkwd8yoq99"
+    ],
+    "fetched": "2026-12-17T16:31:10Z"
+  },
+  {
+    "id": "cve:CVE-2026-120510",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-120510",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-17T16:18:16.563",
+    "last_modified": "2026-12-17T16:18:16.737",
+    "cvss": 8.1,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-787"
+    ],
+    "cpes": [],
+    "description": "IBM SDK, Java Technology Edition 7.1.5.33 and 8.0.8.75 on Power hardware contains a flaw in the hardware accelerated AES implementation that may lead to out of bounds reads and writes.",
+    "exploited": [],
+    "references": [
+      "https://www.ibm.com/support/pages/node/7300500"
+    ],
+    "fetched": "2026-12-17T16:31:10Z"
+  },
+  {
+    "id": "cve:CVE-2026-122089",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-122089",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-17T16:18:16.780",
+    "last_modified": "2026-12-17T16:18:16.933",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-787"
+    ],
+    "cpes": [],
+    "description": "IBM SDK, Java Technology Edition 7.1.5.33 and 8.0.8.75 may allow an attacker to induce out of bounds reads and writes due to a flaw in the hardware accelerated encryption/decryption implementation.",
+    "exploited": [],
+    "references": [
+      "https://www.ibm.com/support/pages/node/7300500"
+    ],
+    "fetched": "2026-12-17T16:31:10Z"
+  },
+  {
+    "id": "cve:CVE-2026-123825",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-123825",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-17T16:18:17.680",
+    "last_modified": "2026-12-17T16:18:17.833",
+    "cvss": 8.1,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-787"
+    ],
+    "cpes": [],
+    "description": "IBM SDK, Java Technology Edition 7.1.5.33 and 8.0.8.75 may allow an attacker to induce out of bounds reads and writes due to a flaw in the hardware accelerated encryption/decryption implementation.",
+    "exploited": [],
+    "references": [
+      "https://www.ibm.com/support/pages/node/7300500"
+    ],
+    "fetched": "2026-12-17T16:31:10Z"
+  },
+  {
+    "id": "cve:CVE-2026-125899",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-125899",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-17T16:18:18.037",
+    "last_modified": "2026-12-17T16:18:18.183",
+    "cvss": 7.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-787"
+    ],
+    "cpes": [],
+    "description": "IBM SDK, Java Technology Edition 7.1.5.33 and 8.0.8.75 may allow an attacker to induce out of bounds reads and writes due to a flaw in the hardware accelerated random number generator implementation.",
+    "exploited": [],
+    "references": [
+      "https://www.ibm.com/support/pages/node/7300500"
+    ],
+    "fetched": "2026-12-17T16:31:10Z"
+  },
+  {
+    "id": "cve:CVE-2026-125919",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-125919",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-17T16:18:18.223",
+    "last_modified": "2026-12-17T16:18:18.377",
+    "cvss": 8.1,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-125"
+    ],
+    "cpes": [],
+    "description": "IBM SDK, Java Technology Edition 7.1.5.33 and 8.0.8.75 may allow an attacker to induce out of bounds reads and writes due to a flaw in the hardware accelerated encryption/decryption implementation.",
+    "exploited": [],
+    "references": [
+      "https://www.ibm.com/support/pages/node/7300500"
+    ],
+    "fetched": "2026-12-17T16:31:10Z"
+  },
+  {
+    "id": "cve:CVE-2026-127175",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-127175",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-17T16:18:18.417",
+    "last_modified": "2026-12-17T16:18:18.570",
+    "cvss": 8.1,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
+    "cwe": [
+      "CWE-787"
+    ],
+    "cpes": [],
+    "description": "IBM SDK, Java Technology Edition 7.1.5.33 and 8.0.8.75 may allow an attacker to induce out of bounds reads and writes due to flaw in the hardware accelerated encryption/decryption implementation.",
+    "exploited": [],
+    "references": [
+      "https://www.ibm.com/support/pages/node/7300500"
+    ],
+    "fetched": "2026-12-17T16:31:10Z"
+  },
+  {
+    "id": "cve:CVE-2026-127225",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-127225",
+    "status": "Received",
+    "published": "2026-12-17T16:18:18.610",
+    "last_modified": "2026-12-17T16:18:18.610",
+    "cvss": 9.3,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-321",
+      "CWE-798"
+    ],
+    "cpes": [],
+    "description": "The Govee Home Android application (com.govee.home) through 7.6.21 embeds the HS256 secret used to sign session tokens accepted by the app2.govee.com cloud API, allowing unauthenticated remote attackers to forge valid sessions for any account. An attacker who extracts the secret from the published app package can sign a token for an arbitrary accountId, and because account IDs are small sequential integers, the forged tokens can be used to take over accounts and enumerate account email addresses, device inventories including WiFi SSIDs, and home GPS coordinates stored in automations across the user base. A forged token could also be exchanged at the token refresh endpoint for a genuine 60-day session and used to share a victim's devices. Govee deployed a server-side fix on November 5, 2026, after which forged tokens are rejected.",
+    "exploited": [],
+    "references": [
+      "https://play.google.com/store/apps/details?id=com.govee.home",
+      "https://us.govee.com/",
+      "https://www.vulncheck.com/advisories/govee-home-android-app-through-7.6.21-hard-coded-jwt-secret-account-takeover"
+    ],
+    "fetched": "2026-12-17T16:31:10Z"
+  },
+  {
+    "id": "cve:CVE-2026-127226",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-127226",
+    "status": "Received",
+    "published": "2026-12-17T16:18:18.810",
+    "last_modified": "2026-12-17T16:18:18.810",
+    "cvss": 9.3,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-307",
+      "CWE-640"
+    ],
+    "cpes": [],
+    "description": "The Govee Home cloud API (app2.govee.com) before November 16, 2026 contains an improper restriction of excessive authentication attempts vulnerability in password-reset code verification that allows unauthenticated remote attackers to take over any account whose email address is known. The verification step accepts a 4-digit code and applies no rate limiting or lockout to failed attempts, so all 10,000 codes can be tried until the reset succeeds, giving the attacker control of the account and its linked devices with no interaction from the owner. Govee fixed the issue on November 16, 2026, and the endpoint now rejects further attempts after repeated wrong codes.",
+    "exploited": [],
+    "references": [
+      "https://play.google.com/store/apps/details?id=com.govee.home",
+      "https://us.govee.com/",
+      "https://www.vulncheck.com/advisories/govee-home-cloud-api-missing-rate-limiting-on-password-reset-code-verification-allows-account-takeover"
+    ],
+    "fetched": "2026-12-17T16:31:10Z"
+  },
+  {
+    "id": "cve:CVE-2026-133146",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-133146",
+    "status": "Received",
+    "published": "2026-12-17T16:18:20.400",
+    "last_modified": "2026-12-17T16:18:20.400",
+    "cvss": 9.5,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:L/E:A/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-184"
+    ],
+    "cpes": [],
+    "description": "An improper validation vulnerability exists in default, unhardened self-hosted deployments of PingAM (including standalone PingAM with PingIDM and ForgeOps deployments) when self-service registration journeys are exposed in the top-level realm. Under these conditions, an attacker can register a username that collides with a reserved identity to gain temporary, unintended elevated access.",
+    "exploited": [],
+    "references": [
+      "https://product-downloads.pingidentity.com/browse/am/all/productId:am",
+      "https://support.pingidentity.com/s/article/SECADV202609-Privilege-Escalation-through-Self-Service-Registration-in-PingAM-and-ForgeOps-Platform-deployments"
+    ],
+    "fetched": "2026-12-17T16:31:10Z"
+  },
+  {
+    "id": "cve:CVE-2026-147813",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-147813",
+    "status": "Received",
+    "published": "2026-12-17T16:18:25.537",
+    "last_modified": "2026-12-17T16:18:25.537",
+    "cvss": 7.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:A/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-321",
+      "CWE-78"
+    ],
+    "cpes": [],
+    "description": "Cudy TR3000 before 2.5.42 contains an OS command injection vulnerability in the mesh agent's router/batchcmd handler that allows unauthenticated adjacent attackers to run arbitrary commands as root by impersonating the mesh MQTT broker with the TLS certificate and private key shared by every unit. The firmware ships one encrypted broker certificate (CN=Server), its RSA private key, and the CA certificate, which /etc/init.d/mosquitto decrypts at startup; the key pair can be recovered from the public firmware image using the factory secret disclosed in CVE-2026-71960. The mesh agent /usr/sbin/cmagent accepts any broker presenting a certificate issued by that CA and calls mosquitto_tls_insecure_set, so the broker host name is not checked. An attacker on the local network who advertises a rogue controller on port 8883 over mDNS completes a TLS handshake with the agent and publishes a JSON command whose cmd strings the batchcmd handler passes to os.execute as root. Firmware 2.5.42 restricts batchcmd to a whitelist of commands, but still ships the same broker key, certificate, and CA.",
+    "exploited": [],
+    "references": [
+      "https://d1jvyy13vm72kv.cloudfront.net/device/upgrade/m_upgrade_TR3000_256MB_Flash-R103-2.5.42-20261103-160202-sysupgrade_82672.zip",
+      "https://www.cudy.com/en-us/pages/download-center/tr3000-1-0",
+      "https://www.vulncheck.com/advisories/cudy-tr3000-before-2.5.42-os-command-injection-via-mesh-mqtt-broker"
+    ],
+    "fetched": "2026-12-17T16:31:10Z"
+  },
+  {
+    "id": "cve:CVE-2026-150091",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-150091",
+    "status": "Received",
+    "published": "2026-12-17T16:18:31.657",
+    "last_modified": "2026-12-17T16:18:31.657",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-22",
+      "CWE-647",
+      "CWE-863"
+    ],
+    "cpes": [],
+    "description": "In Eclipse Vert.x versions [4.0.0, 4.5.37] or [5.0.0, 5.2.4], Vert.x Web applies URL decoding inconsistently between route matching and the handlers mapping the request path to a resource. Encoded path separators remain encoded during route matching but are decoded by `StaticHandler`, `TemplateHandler` and `HealthCheckHandler`, which also treat `` as `/`. An attacker can bypass route-based access\\\n\n\n\ncontrol (authentication or authorization handlers, deny routes, sub-router guards, checks based on\\\n\n\n\n`RoutingContext#normalizedPath()`) and read resources under protected paths.",
+    "exploited": [],
+    "references": [
+      "https://github.com/vert-x3/vertx-web/security/advisories/GHSA-hjx5-m97q-8jmf",
+      "https://gitlab.eclipse.org/security/cve-assignment/-/work_items/760"
+    ],
+    "fetched": "2026-12-17T16:31:10Z"
+  },
+  {
+    "id": "cve:CVE-2026-155000",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-155000",
+    "status": "Received",
+    "published": "2026-12-17T16:18:59.323",
+    "last_modified": "2026-12-17T16:18:59.323",
+    "cvss": 8.6,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:A/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-94"
+    ],
+    "cpes": [],
+    "description": "A failure to neutralize special characters in externally supplied text allows a remote endpoint that a user connects to from the database integration for the code editor to control the content of an editor notification, including embedding an actionable link. No credentials are required of the remote endpoint. If the user activates that link, arbitrary code may run on the user's workstation with that user's privileges, which may result in unintended disclosure or modification of data and loss of availability of local resources.",
+    "exploited": [],
+    "references": [
+      "https://jira.mongodb.org/browse/VSCODE-883"
+    ],
+    "fetched": "2026-12-17T16:31:10Z"
+  },
+  {
+    "id": "cve:CVE-2026-155113",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-155113",
+    "status": "Received",
+    "published": "2026-12-17T16:19:01.777",
+    "last_modified": "2026-12-17T16:19:01.777",
+    "cvss": 9.3,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-798"
+    ],
+    "cpes": [],
+    "description": "AnthonyGress lab-dash before version 2.0.0 contains a hard-coded JWT signing secret embedded across multiple backend source files that allows unauthenticated attackers to forge valid admin JSON Web Tokens when the SECRET environment variable is not configured. Attackers can use the publicly known hardcoded secret to sign admin-role JWTs and access the /api/config endpoint to steal stored service credentials, or invoke /api/system/update-container to trigger server-side docker exec() calls, resulting in full admin access, credential theft, and remote code execution in Docker deployments.",
+    "exploited": [],
+    "references": [
+      "https://github.com/AnthonyGress/lab-dash/commit/d0697d1947664bce3e668eb0423ae35c3bb7e723",
+      "https://github.com/AnthonyGress/lab-dash/releases#release-v2.0.0",
+      "https://www.vulncheck.com/advisories/lab-dash-before-2.0.0-hard-coded-jwt-secret-admin-token-forgery"
+    ],
+    "fetched": "2026-12-17T16:31:10Z"
+  },
+  {
+    "id": "cve:CVE-2026-92866",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-92866",
+    "status": "Received",
+    "published": "2026-12-17T16:19:06.290",
+    "last_modified": "2026-12-17T16:19:06.290",
+    "cvss": 8.4,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:U/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:Amber",
+    "cwe": [
+      "CWE-184"
+    ],
+    "cpes": [],
+    "description": "`sa-update` is supposed to neutralize directives in downloaded rulesets \nthat can load code or run commands unless `--allowplugins` is given, it's possible to evade the checks and execute code as root user.\n\nThis issue affects Apache SpamAssassin: from 4.0.0 before 4.0.3.\n\n\n\nUsers are recommended to upgrade to version 4.0.3, which fixes the issue.",
+    "exploited": [],
+    "references": [
+      "https://lists.apache.org/thread.html/7o6skkx9zto3jdtofrtns0qkwd8yoq99"
+    ],
+    "fetched": "2026-12-17T16:31:10Z"
   }
 ]
