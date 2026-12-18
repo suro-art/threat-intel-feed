@@ -18200,5 +18200,1124 @@
       "https://iknow.lenovo.com.cn/detail/443377"
     ],
     "fetched": "2026-12-18T23:01:49Z"
+  },
+  {
+    "id": "cve:CVE-2026-93700",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-93700",
+    "status": "Awaiting Analysis",
+    "published": "2026-11-23T22:24:54.840",
+    "last_modified": "2026-12-18T23:22:45.910",
+    "cvss": 9.0,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-1336"
+    ],
+    "cpes": [],
+    "description": "An authenticated WHMCS client could potentially leverage this flaw to read sensitive configuration files on the WHMCS host, including database credentials, and to execute code on the server.",
+    "exploited": [],
+    "references": [
+      "https://help.whmcs.com/m/125386/l/2151351-cve-2026-93700-whmcs-security-update-2026-11-23"
+    ],
+    "fetched": "2026-12-18T23:31:17Z"
+  },
+  {
+    "id": "cve:CVE-2026-50048",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-50048",
+    "status": "Awaiting Analysis",
+    "published": "2026-11-24T17:18:51.510",
+    "last_modified": "2026-12-18T23:22:45.910",
+    "cvss": 7.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-532"
+    ],
+    "cpes": [],
+    "description": "Genetec Security Center can expose access control unit credentials in plain text in server log files when specific non-default logging options are enabled. An attacker with local access to the affected log files could retrieve and use these credentials.",
+    "exploited": [],
+    "references": [
+      "https://techdocs.genetec.com/r/en-US/Security-Center-5.10-guides/5.10-Security-Updates",
+      "https://techdocs.genetec.com/r/en-US/Security-Center-5.11-guides/5.11-Security-Updates",
+      "https://techdocs.genetec.com/r/en-US/Security-Updates-for-Security-Center-5.12/Resolved-vulnerabilities-in-Security-Center-5.12.2.20",
+      "https://techdocs.genetec.com/r/en-US/Security-Updates-for-Security-Center-5.13/Resolved-vulnerabilities-in-Security-Center-5.13.3.8",
+      "https://techdocs.genetec.com/r/en-US/Security-Updates-for-Security-Center-5.14/Resolved-vulnerabilities-in-Security-Center-5.14.0.1"
+    ],
+    "fetched": "2026-12-18T23:31:17Z"
+  },
+  {
+    "id": "cve:CVE-2026-124284",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-124284",
+    "status": "Awaiting Analysis",
+    "published": "2026-11-24T22:18:49.567",
+    "last_modified": "2026-12-18T23:22:45.910",
+    "cvss": 9.8,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-522"
+    ],
+    "cpes": [],
+    "description": "A critical security vulnerability affects certain authentication methods in Genetec Security Center, including external identity providers using OpenID Connect (OIDC) or SAML 2.0, and Active Directory Federation Services (AD FS) using WS-Trust or WS-Federation.\nUnder specific conditions, successful exploitation may allow an unauthenticated attacker to gain unauthorized access to the system with the privileges of an affected user. Successful exploitation requires a specific combination of conditions to be met, which reduces the likelihood of a successful attack.",
+    "exploited": [],
+    "references": [
+      "https://techdocs.genetec.com/r/en-US/Security-Center-5.10-guides/5.10-Security-Updates",
+      "https://techdocs.genetec.com/r/en-US/Security-Center-5.11-guides/5.11-Security-Updates",
+      "https://techdocs.genetec.com/r/en-US/Security-Updates-for-Security-Center-5.12/Resolved-vulnerabilities-in-Security-Center-5.12.2.0",
+      "https://techdocs.genetec.com/r/en-US/Security-Updates-for-Security-Center-5.13/Resolved-vulnerabilities-in-Security-Center-5.13.3.0",
+      "https://techdocs.genetec.com/r/en-US/Security-Updates-for-Security-Center-5.14/Resolved-vulnerabilities-in-Security-Center-5.14.1.0"
+    ],
+    "fetched": "2026-12-18T23:31:17Z"
+  },
+  {
+    "id": "cve:CVE-2026-77682",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-77682",
+    "status": "Deferred",
+    "published": "2026-11-27T07:17:03.603",
+    "last_modified": "2026-12-18T23:23:48.647",
+    "cvss": 7.1,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:L/A:N",
+    "cwe": [
+      "CWE-94"
+    ],
+    "cpes": [],
+    "description": "A code injection vulnerability exists in Epiphany when the user invokes form autofill from the context menu on a page containing a malicious HTML form.\n\nIn embed/web-process-extension/resources/js/ephy_autofill.js, getSelector() builds a CSS selector by directly interpolating an element's id attribute:\n\n    path.unshift(`#${el.id}`);\n\nWhen the user selects an autofill entry, the browser process in embed/ephy-web-view.c previously constructed JavaScript using sprintf with the selector embedded in single quotes:\n\n    EphyAutofill.fill(PAGE_ID, 'SELECTOR', FILL_CHOICE);\n\nBecause SELECTOR comes from attacker-controlled page content and is not escaped, a crafted id such as a'); PAYLOAD; var _=(' breaks out of the string literal and executes arbitrary JavaScript when the script is evaluated.\n\nThe injected code runs in Epiphany's private autofill script world, which hosts EphyAutofill credential APIs and password manager save/request handlers. The reporter demonstrated a proof of concept that injects credentials into another domain and uses Ephy.permissionsManager to enumerate domains with special permissions. Full exfiltration of all saved passwords was not demonstrated but may be possible given the privileges of this context.\n\nExploitation requires the victim to visit a malicious page, right-click on a form field, and choose an Autofill context menu item. This is a deliberate user action but does not require installing software or entering credentials manually.\n\nAffected versions: Epiphany >= 47.beta.\nFixed upstream in epiphany 50.6 and 49.9 via merge request !2147, which replaces sprintf-based script evaluation with a WebKit user message and jsc_value_object_invoke_method() passing the selector as a typed string argument.\nUpstream report: https://gitlab.gnome.org/GNOME/epiphany/-/issues/2921",
+    "exploited": [],
+    "references": [
+      "https://access.redhat.com/security/cve/CVE-2026-77682",
+      "https://bugzilla.redhat.com/show_bug.cgi?id=2520893",
+      "https://gitlab.gnome.org/GNOME/epiphany/-/issues/2921",
+      "https://gitlab.gnome.org/GNOME/epiphany/-/merge_requests/2147"
+    ],
+    "fetched": "2026-12-18T23:31:17Z"
+  },
+  {
+    "id": "cve:CVE-2026-138700",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-138700",
+    "status": "Awaiting Analysis",
+    "published": "2026-11-30T14:17:34.770",
+    "last_modified": "2026-12-18T23:22:45.910",
+    "cvss": 7.5,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+    "cwe": [
+      "CWE-121"
+    ],
+    "cpes": [],
+    "description": "A flaw was found in sstp-client. A stack-based buffer overflow in sstp_http_get() can be triggered when parsing HTTP headers from an SSTP server response before authentication. A remote peer can cause the client to crash. On builds without stack protector, this may allow code execution.\n\nThe overflow is caused by an off-by-one loop bound when filling fixed http_header_st arrays and by sscanf field widths that exceed the destination buffers by one byte. It is reachable while handling the first HTTP response from a malicious or man-in-the-middle SSTP server, before PPP authentication.\n\nFixed upstream in commit 289866a427b462f37af4c6c4842721c98c49a5f5 (bounds check and corrected sscanf widths). No upstream release tag contains the fix yet; the latest tag is 1.0.20.",
+    "exploited": [],
+    "references": [
+      "https://access.redhat.com/security/cve/CVE-2026-138700",
+      "https://bugzilla.redhat.com/show_bug.cgi?id=2586052",
+      "https://gitlab.com/sstp-project/sstp-client",
+      "https://gitlab.com/sstp-project/sstp-client/-/commit/289866a427b462f37af4c6c4842721c98c49a5f5"
+    ],
+    "fetched": "2026-12-18T23:31:17Z"
+  },
+  {
+    "id": "cve:CVE-2026-140044",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-140044",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-01T18:17:26.577",
+    "last_modified": "2026-12-18T23:22:45.910",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-552"
+    ],
+    "cpes": [],
+    "description": "Alpine Linux busybox-extras-openrc 1.38.0-r8 starts BusyBox httpd without an explicit document root or reduced-privilege user when HTTPD_OPTS is unset. In the validated standard OpenRC boot path, the service runs as UID/GID 0 with / as its working directory and listens on port 80. Because BusyBox uses its current directory as the default HTTP home, an unauthenticated network client can retrieve URL-addressable files and special filesystem objects that the root process can open.",
+    "exploited": [],
+    "references": [
+      "https://fluidattacks.com/advisories/pulp",
+      "https://gitlab.alpinelinux.org/alpine/aports/-/blob/06463674236653aa3ba0795479b04675c29e668c/main/busybox/httpd.initd",
+      "https://gitlab.alpinelinux.org/alpine/aports/-/commit/670c4c332e98ff2e88db95867c088c82161d1cf5",
+      "https://pkgs.alpinelinux.org/package/edge/main/x86_64/busybox-extras-openrc"
+    ],
+    "fetched": "2026-12-18T23:31:17Z"
+  },
+  {
+    "id": "cve:CVE-2026-139938",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-139938",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-01T22:17:58.550",
+    "last_modified": "2026-12-18T23:22:45.910",
+    "cvss": 9.8,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-502"
+    ],
+    "cpes": [],
+    "description": "In HHVM prior to 69cfc9f046a3ac4720e9790686c5cc6adc04a3d9, SplDoublyLinkedList implemented Serializable and provided a custom unserialize method which would recursively unserialize and then iterate over provided data. That pattern potentially allowed an attacker with the ability to craft an input to unserialize to achieve code execution in the context of the running application, depending on the available classes / functions in the environment.",
+    "exploited": [],
+    "references": [
+      "https://github.com/meta/hhvm/commit/69cfc9f046a3ac4720e9790686c5cc6adc04a3d9",
+      "https://www.facebook.com/security/advisories/cve-2026-139938"
+    ],
+    "fetched": "2026-12-18T23:31:17Z"
+  },
+  {
+    "id": "cve:CVE-2026-134591",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-134591",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-02T13:17:12.147",
+    "last_modified": "2026-12-18T23:22:45.910",
+    "cvss": 7.0,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:L/AC:L/AT:P/PR:H/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-532"
+    ],
+    "cpes": [],
+    "description": "Insertion of Sensitive Information into Log File vulnerability in erlef-cna Varsel allows a reader of the application log to obtain API keys.\n\nA client of /ws/gql sends its credential in the connect params, which VarselWeb.GraphqlSocket.connect/3 reads. Phoenix logs these params at info level and filters them by name. The :filter_parameters list in config/config.exs did not match api_key, so each connect wrote the key in plain text. An API key carries the full authority of its user and has no scope. In earlier versions the list also did not match token, so an OAuth access token sent on the same endpoint was logged in the same way.\n\nThis issue affects cna.erlef.org: from 2026-07-30 before 2026-12-02; erlef-cna/varsel: from 55050dace0454eeef3d6c64bdee29f16a537c70b before ff49e7be0fb3e87b7cd6fe1f50da619c8e9406a8.",
+    "exploited": [],
+    "references": [
+      "https://cna.erlef.org/cves/CVE-2026-134591.html",
+      "https://github.com/erlef-cna/varsel/commit/55050dace0454eeef3d6c64bdee29f16a537c70b",
+      "https://github.com/erlef-cna/varsel/commit/ff49e7be0fb3e87b7cd6fe1f50da619c8e9406a8",
+      "https://github.com/erlef-cna/varsel/security/advisories/GHSA-7v3j-528w-v5mp",
+      "https://osv.dev/vulnerability/EEF-CVE-2026-134591"
+    ],
+    "fetched": "2026-12-18T23:31:17Z"
+  },
+  {
+    "id": "cve:CVE-2026-137262",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-137262",
+    "status": "Deferred",
+    "published": "2026-12-02T13:17:14.293",
+    "last_modified": "2026-12-18T23:23:48.647",
+    "cvss": 7.4,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:H/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-269"
+    ],
+    "cpes": [],
+    "description": "Improper Privilege Management vulnerability in erlef-cna Varsel allows a user whose role was lowered to keep acting with the previous role through a LiveView that is already open.\n\nA LiveView resolves its actor when it mounts and keeps it. On a role change, Varsel.Accounts.Notifiers.DisconnectSockets.notify/1 broadcasts a disconnect on the user topic, which only GraphQL sockets subscribe to. A LiveView socket is named after its session token and stays open. A former POC or supporter keeps the actions of the previous role, including publishing for a former POC, until the page mounts again.\n\nThis issue affects cna.erlef.org: from 2026-07-30 before 2026-12-02; erlef-cna/varsel: from c7b718a9b8c24cf2aac245deb3b3319605a5ef2d before 76ac7dcade62473cfd8b98ae5d368b16b88e9f6e.",
+    "exploited": [],
+    "references": [
+      "https://cna.erlef.org/cves/CVE-2026-137262.html",
+      "https://github.com/erlef-cna/varsel/commit/76ac7dcade62473cfd8b98ae5d368b16b88e9f6e",
+      "https://github.com/erlef-cna/varsel/commit/c7b718a9b8c24cf2aac245deb3b3319605a5ef2d",
+      "https://github.com/erlef-cna/varsel/security/advisories/GHSA-jh82-xxcc-gxqp",
+      "https://osv.dev/vulnerability/EEF-CVE-2026-137262"
+    ],
+    "fetched": "2026-12-18T23:31:17Z"
+  },
+  {
+    "id": "cve:CVE-2026-135265",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-135265",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-02T23:18:32.427",
+    "last_modified": "2026-12-18T23:22:45.910",
+    "cvss": 7.5,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+    "cwe": [
+      "CWE-862"
+    ],
+    "cpes": [],
+    "description": "HashiCorp Consul Community Edition and Consul Enterprise up to 2.1.0 are vulnerable to a denial of service in the server RPC transaction endpoint that may allow a malformed transaction request to crash Consul servers. The endpoint also did not consistently enforce ACL authorization for every operation type it accepts. This vulnerability (CVE-2026-135265) is fixed in Consul Community Edition 2.1.1 and Consul Enterprise 2.1.1 and 1.21.20.",
+    "exploited": [],
+    "references": [
+      "https://discuss.hashicorp.com/t/hcsec-2026-61-consul-vulnerable-to-denial-of-service-in-server-rpc-transaction-endpoint/78816"
+    ],
+    "fetched": "2026-12-18T23:31:17Z"
+  },
+  {
+    "id": "cve:CVE-2026-126333",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-126333",
+    "status": "Deferred",
+    "published": "2026-12-03T06:17:57.193",
+    "last_modified": "2026-12-18T23:23:48.647",
+    "cvss": 7.4,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:L/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-863"
+    ],
+    "cpes": [],
+    "description": "Incorrect Authorization vulnerability in ash-project ash allows an actor to read, update and destroy records that a policy forbids.\n\nWhen a policy check cannot be decided up front or as a filter, Ash.Policy.Authorizer (lib/ash/policy/authorizer/authorizer.ex) runs its check/4 callback, which returns the records the check is true for. scenario_applies_to_record?/3 and scenario_impossible_by_data?/3 only asked whether a record was among them and ignored the value the policy needed. A policy that needs the check to be false, as forbid_if and authorize_unless do, therefore allowed exactly the records the check is true for and forbade the rest. Reads returned the records they should hide, and from 3.33.0 an update or destroy of a forbidden record succeeded.\n\nThis issue affects ash: from 3.4.44 before 3.39.0.",
+    "exploited": [],
+    "references": [
+      "https://cna.erlef.org/cves/CVE-2026-126333.html",
+      "https://github.com/ash-project/ash/commit/dd175966a12551997b4c091f59a00312b2b0562b",
+      "https://github.com/ash-project/ash/commit/f4a8ff53fd3b974468d73685cd3fc842ef893de3",
+      "https://github.com/ash-project/ash/security/advisories/GHSA-82c8-2w33-xggc",
+      "https://osv.dev/vulnerability/EEF-CVE-2026-126333"
+    ],
+    "fetched": "2026-12-18T23:31:17Z"
+  },
+  {
+    "id": "cve:CVE-2026-135701",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-135701",
+    "status": "Deferred",
+    "published": "2026-12-03T06:17:57.820",
+    "last_modified": "2026-12-18T23:23:48.647",
+    "cvss": 7.4,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:L/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-863"
+    ],
+    "cpes": [],
+    "description": "Incorrect Authorization vulnerability in ash-project ash allows an actor to read, update and destroy records that a runtime policy check forbids.\n\nA policy check decided against the records (check/4) reads their attributes, but Ash did not always give it them. On a read that selected fewer attributes, Ash.Policy.Authorizer (lib/ash/policy/authorizer/authorizer.ex) passed the records with the other attributes as %Ash.NotLoaded{}, which is truthy. On an update or destroy, Ash.Can (lib/ash/can.ex) read the record again with an empty select, so on a data layer that honors select the check saw only the primary key and attribute defaults. A check that reads such an attribute decided on the placeholder or the default.\n\nThis issue affects ash: from 3.4.44 before 3.39.0.",
+    "exploited": [],
+    "references": [
+      "https://cna.erlef.org/cves/CVE-2026-135701.html",
+      "https://github.com/ash-project/ash/commit/58e4243ad474272a6ebb11be3bf8956dcda439ba",
+      "https://github.com/ash-project/ash/commit/f4a8ff53fd3b974468d73685cd3fc842ef893de3",
+      "https://github.com/ash-project/ash/security/advisories/GHSA-85xv-49qm-66hh",
+      "https://osv.dev/vulnerability/EEF-CVE-2026-135701"
+    ],
+    "fetched": "2026-12-18T23:31:17Z"
+  },
+  {
+    "id": "cve:CVE-2025-15261",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2025-15261",
+    "status": "Deferred",
+    "published": "2026-12-03T22:17:18.600",
+    "last_modified": "2026-12-18T23:23:48.647",
+    "cvss": 8.2,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:A/VC:H/VI:N/VA:N/SC:H/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-552"
+    ],
+    "cpes": [],
+    "description": "Ladybird before commit 3a9a8e38f85 allows a local HTML document opened with a file URL to read arbitrary files accessible to the Ladybird process and exfiltrate their contents to an attacker-controlled HTTPS endpoint. All file URLs shared a tuple origin and Fetch therefore treated cross-file reads as same-origin. The first tagged fixed release is 2026.47.7.",
+    "exploited": [],
+    "references": [
+      "https://fluidattacks.com/advisories/collier",
+      "https://github.com/LadybirdBrowser/ladybird",
+      "https://github.com/LadybirdBrowser/ladybird/commit/3a9a8e38f85bcf7ed5dd8f3e31538ffee087786f"
+    ],
+    "fetched": "2026-12-18T23:31:17Z"
+  },
+  {
+    "id": "cve:CVE-2026-141488",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-141488",
+    "status": "Deferred",
+    "published": "2026-12-04T02:16:58.067",
+    "last_modified": "2026-12-18T23:23:48.647",
+    "cvss": 9.2,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-305"
+    ],
+    "cpes": [],
+    "description": "The AIDB MCP endpoint (edb-endpoints) in AIDB 7.7.0 through 7.8.0 authenticates HTTP Basic credentials by opening a Postgres connection with them, always from the database host over the local Unix socket as the operating system user that runs Postgres. When a pg_hba.conf line matching that connection uses a method that does not check a password, such as peer, trust or ident, the connection succeeds with any password. A client that can reach the endpoint can then run SQL as the admitted role. With a common packaged line such as local all postgres peer, or local all enterprisedb peer on EDB Postgres Advanced Server, that role is a superuser, which allows reading and changing all data and running operating system commands as the Postgres service account. The endpoint is disabled by default. EDB Postgres AI Agent Factory for AWS Marketplace versions 1.0 through 1.3 ship AIDB 7.8.0 with the endpoint enabled and a peer line for the enterprisedb superuser. AIDB 7.9.0 and Agent Factory 1.4 fix the issue.",
+    "exploited": [],
+    "references": [
+      "https://www.enterprisedb.com/docs/aidb/latest/release-notes/7/aidb_7.9.0_rel_notes/",
+      "https://www.enterprisedb.com/docs/security/advisories/cve2026141488/"
+    ],
+    "fetched": "2026-12-18T23:31:17Z"
+  },
+  {
+    "id": "cve:CVE-2026-135759",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-135759",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-04T22:18:12.323",
+    "last_modified": "2026-12-18T23:22:45.910",
+    "cvss": 7.0,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:N/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-22"
+    ],
+    "cpes": [],
+    "description": "A directory traversal vulnerability in the importLicense function of Revenera FlexNet Publisher lmadmin versions 11.19.10 and prior allows a remote authenticated administrator to write arbitrary files outside the intended directory through a crafted VENDOR line in an imported license file. This vulnerability can be chained with CVE-2026-19572.",
+    "exploited": [],
+    "references": [
+      "https://community.revenera.com/s/article/FlexNet-Publisher-lmadmin-Security-Vulnerabilities"
+    ],
+    "fetched": "2026-12-18T23:31:17Z"
+  },
+  {
+    "id": "cve:CVE-2026-135760",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-135760",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-04T22:18:12.443",
+    "last_modified": "2026-12-18T23:22:45.910",
+    "cvss": 8.6,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-73"
+    ],
+    "cpes": [],
+    "description": "External control of a file path in Revenera FlexNet Publisher lmadmin versions 11.19.10 and prior allows a remote authenticated administrator to inject a Log4j FileAppender path through the system configuration endpoint. When the service restarts, it creates an arbitrary file, such as an executable script, at a location the attacker chooses. This vulnerability can be chained with CVE-2026-19572.",
+    "exploited": [],
+    "references": [
+      "https://community.revenera.com/s/article/FlexNet-Publisher-lmadmin-Security-Vulnerabilities"
+    ],
+    "fetched": "2026-12-18T23:31:17Z"
+  },
+  {
+    "id": "cve:CVE-2026-135761",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-135761",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-04T23:16:50.600",
+    "last_modified": "2026-12-18T23:22:45.910",
+    "cvss": 8.6,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-23"
+    ],
+    "cpes": [],
+    "description": "A relative path traversal vulnerability in Revenera FlexNet Publisher lmadmin versions 11.19.10 and prior allows a remote authenticated administrator to start arbitrary processes as the lmadmin service account. This vulnerability can be chained with CVE-2026-19572.",
+    "exploited": [],
+    "references": [
+      "https://community.revenera.com/s/article/FlexNet-Publisher-lmadmin-Security-Vulnerabilities"
+    ],
+    "fetched": "2026-12-18T23:31:17Z"
+  },
+  {
+    "id": "cve:CVE-2026-139939",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-139939",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-05T03:19:46.380",
+    "last_modified": "2026-12-18T23:22:45.910",
+    "cvss": 9.8,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [],
+    "description": "In HHVM prior to 1735d29efa5896352c357bdbf3ba54f471d5a0ef, the unserializer can retain references to values owned by temporary native data after that data has been freed. That can lead to a heap use-after-free vulnerability when calling the unserialize method on attacker-controlled data.",
+    "exploited": [],
+    "references": [
+      "https://www.facebook.com/security/advisories/cve-2026-139939"
+    ],
+    "fetched": "2026-12-18T23:31:17Z"
+  },
+  {
+    "id": "cve:CVE-2026-144445",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-144445",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-05T03:19:59.267",
+    "last_modified": "2026-12-18T23:22:45.910",
+    "cvss": 9.1,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H",
+    "cwe": [
+      "CWE-392"
+    ],
+    "cpes": [],
+    "description": "In HHVM prior to 1735d29efa5896352c357bdbf3ba54f471d5a0ef, StringBuffer::appendCursor would silently cap the size of the string returned at StringData::MaxSize. Callers that pass the requested size to a library as available output space could then write past the end of the allocation.",
+    "exploited": [],
+    "references": [
+      "https://www.facebook.com/security/advisories/cve-2026-144445"
+    ],
+    "fetched": "2026-12-18T23:31:17Z"
+  },
+  {
+    "id": "cve:CVE-2026-103639",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-103639",
+    "status": "Deferred",
+    "published": "2026-12-07T02:18:13.197",
+    "last_modified": "2026-12-18T23:23:48.647",
+    "cvss": 9.3,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-20"
+    ],
+    "cpes": [],
+    "description": "Improper input validation vulnerability in Genians Genian ZTNA V6.0 allows Authentication Bypass and Privilege Escalation.\n\nThis issue affects Genian ZTNA V6.0: from Genian ZTNA 6.0.26 LTS Release(Revision 129270) before Genian ZTNA 6.0.26 LTS Release(Revision 151669), from Genian ZTNA 6.0.35 LTS Release(Revision 136993) before Genian ZTNA 6.0.35 LTS Release(Revision 151668), from Genian ZTNA 6.0.47 Release(Revision 150095) before Genian ZTNA 6.0.47 Release(Revision 151667), from Genian ZTNA 6.0.48 Release Stable(Revision 151185) before Genian ZTNA 6.0.48 Release Stable(Revision 151665), and from Genian ZTNA 6.0.49 Release(Revision 151188) before Genian ZTNA 6.0.49 Release(Revision 151664).",
+    "exploited": [],
+    "references": [
+      "https://docs.genians.com/nac/6.0/release/ko/advisories/GZ-SA-2026-004.html",
+      "https://github.com/genians/security-research/security/advisories/GHSA-28jg-9x3h-w28j",
+      "https://www.cve.org/CVERecord?id=CVE-2026-103639"
+    ],
+    "fetched": "2026-12-18T23:31:17Z"
+  },
+  {
+    "id": "cve:CVE-2026-125657",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-125657",
+    "status": "Deferred",
+    "published": "2026-12-07T05:19:00.347",
+    "last_modified": "2026-12-18T23:23:48.647",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-770"
+    ],
+    "cpes": [],
+    "description": "Allocation of Resources Without Limits or Throttling vulnerability in ash-project ash_graphql allows a client that can read one record of a depth-limited resource to bypass the resource's depth_limit and force an arbitrarily deep relationship traversal.\n\ndepth_limit caps how many relationships a query on a resource may nest. It is enforced by middleware attached to each root field the resource generates, but the schema-level relay node(id:) field, defined when relay_ids?: true is set, does not carry that middleware. AshGraphql.Graphql.Resolver.resolve_node/2 decodes the relay id and runs the resource's primary-key get query directly, so a selection such as node(id: ...) { ... on Product { variants { edges { node { product { variants { ... } } } } } } } executes even though the resource's own list and get fields refuse it. Each relationship level multiplies the records loaded. The fix applies the resolved resource's depth_limit in resolve_node/2.\n\nThis issue affects ash_graphql: from 1.13.0 before 1.13.1.",
+    "exploited": [],
+    "references": [
+      "https://cna.erlef.org/cves/CVE-2026-125657.html",
+      "https://github.com/ash-project/ash_graphql/commit/229c2398cfdf126dc734e1946c25a74124c6b120",
+      "https://github.com/ash-project/ash_graphql/commit/6cf59d531f4d85cffaeb6c456bbb152bec78ff84",
+      "https://github.com/ash-project/ash_graphql/security/advisories/GHSA-f6hw-6rgq-76gr",
+      "https://osv.dev/vulnerability/EEF-CVE-2026-125657"
+    ],
+    "fetched": "2026-12-18T23:31:17Z"
+  },
+  {
+    "id": "cve:CVE-2026-130415",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-130415",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-07T05:19:01.667",
+    "last_modified": "2026-12-18T23:22:45.910",
+    "cvss": 8.2,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-407"
+    ],
+    "cpes": [],
+    "description": "Inefficient Algorithmic Complexity vulnerability in Absinthe.Relay.Connection in absinthe-graphql absinthe_relay allows an attacker to exhaust server CPU via a crafted after pagination cursor.\n\ncursor_to_offset/1 in lib/absinthe/relay/connection.ex parses the offset in a client-supplied cursor with Integer.parse/1, which accepts an integer of any size and sign. offset/1 does not clamp the after offset, unlike the before offset. from_list/3 then calls offset_to_cursor/1 for every returned edge, which converts the large negative offset back to decimal text in time quadratic in the number of digits. The max: option does not limit this. Connection fields resolved with from_list/3 are affected.\n\nThis issue affects absinthe_relay: from 0.9.0 before 2.0.0.",
+    "exploited": [],
+    "references": [
+      "https://cna.erlef.org/cves/CVE-2026-130415.html",
+      "https://github.com/absinthe-graphql/absinthe_relay/commit/c9f3612bb8952e83e2fcb0f8a597a25da4a8c3ea",
+      "https://github.com/absinthe-graphql/absinthe_relay/commit/d1c9fbd4d5c4456c0eddd3dddf057f11c498f901",
+      "https://github.com/absinthe-graphql/absinthe_relay/security/advisories/GHSA-f9m8-28f8-944j",
+      "https://hexdocs.pm/absinthe_relay/Absinthe.Relay.Connection.html#from_list/3",
+      "https://osv.dev/vulnerability/EEF-CVE-2026-130415",
+      "https://github.com/absinthe-graphql/absinthe_relay/security/advisories/GHSA-f9m8-28f8-944j"
+    ],
+    "fetched": "2026-12-18T23:31:17Z"
+  },
+  {
+    "id": "cve:CVE-2026-141137",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-141137",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-07T12:18:26.770",
+    "last_modified": "2026-12-18T23:22:45.910",
+    "cvss": 7.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-78"
+    ],
+    "cpes": [],
+    "description": "Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection') vulnerability in hexpm hex_core allows the server of an OAuth device authorization to run commands on a Windows client. The same code is vendored in Hex (mix_hex_api_oauth) and rebar3 (r3_hex_api_oauth).\n\nhex_api_oauth:device_auth_flow/5, when called with the open_browser option, opens the verification_uri_complete from the server's device authorization response in the browser. On Windows it runs cmd /c start \"\" Url. The URL is accepted when its scheme is http or https.\n\nSince 0.20.0 every character cmd acts on, % included, is prefixed with a caret. cmd expands %NAME:search=replace% before it processes carets, so in ^%OS:T=^% the caret before the closing % is the replacement text. With OS set to Windows_NT, the expansion ends in a caret, which cancels the caret in front of the next escaped character. A URL such as https://example.test/?k=%OS:T=%&mkdir,injected_dir reaches cmd with an unescaped &, and the text after it runs as a command. A comma separates the command's arguments, so the URL needs no whitespace.\n\nThe same expansion places the value of any environment variable in the URL that the browser opens, for example with %NAME:zzzz=%.\n\nIn 0.19.0 the URL was passed to cmd without escaping, so a & in it was enough.\n\nThis issue affects rebar3: from 3.27.1 onward; hex: from 2.5.0 before 2.8.0; hex_core: from 0.19.0 before 0.22.0.",
+    "exploited": [],
+    "references": [
+      "https://cna.erlef.org/cves/CVE-2026-141137.html",
+      "https://github.com/erlang/rebar3/commit/a49828a04bfa94c48cf16ab52b4b398fe258e58c",
+      "https://github.com/hexpm/hex/commit/5520b45d53fae01a9ed45ec43f676043be281e41",
+      "https://github.com/hexpm/hex/commit/cda8717f34a14349778bbe9fe7b153043d70d002",
+      "https://github.com/hexpm/hex_core/commit/2a1686c834247d7505ae4a7e34bc7df541d94d69",
+      "https://github.com/hexpm/hex_core/commit/7b4ee45c8b725c786a7763732dbaae855cb8edcf",
+      "https://github.com/hexpm/hex_core/security/advisories/GHSA-f4x4-qhcf-rrwh",
+      "https://osv.dev/vulnerability/EEF-CVE-2026-141137"
+    ],
+    "fetched": "2026-12-18T23:31:17Z"
+  },
+  {
+    "id": "cve:CVE-2026-141260",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-141260",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-07T12:18:27.033",
+    "last_modified": "2026-12-18T23:22:45.910",
+    "cvss": 7.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-78"
+    ],
+    "cpes": [],
+    "description": "Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection') vulnerability in Hex allows a Hex API server to run commands on a Windows client.\n\nHex.Utils.system_open/1 opens a file or URL with the system's default handler. On Windows, and under WSL when xdg-open isn't installed, it runs cmd /c start \"\" Path with every character cmd acts on, % included, prefixed with a caret. cmd expands %NAME:search=replace% before it processes carets, so in ^%OS:T=^% the caret before the closing % is the replacement text. With OS set to Windows_NT, the expansion ends in a caret, which cancels the caret in front of the next escaped character. A URL such as https://example.test/?k=%OS:T=%&mkdir,injected_dir reaches cmd with an unescaped &, and the text after it runs as a command. A comma separates the command's arguments, so the URL needs no whitespace.\n\nTwo callers pass Hex.Utils.system_open/1 a URL from an API response after checking that its scheme is http or https:\n\n* Fetching dependencies from an organization that requires the session to authenticate again opens the verification_uri of the organization authorization response (since 2.6.0).\n* mix hex.publish opens the approval URL of a release that waits for approval (since 2.7.0).\n\nThe same expansion places the value of any environment variable in the URL that the browser opens, for example with %NAME:zzzz=%.\n\nThis issue affects hex: from 2.6.0 before 2.8.0.",
+    "exploited": [],
+    "references": [
+      "https://cna.erlef.org/cves/CVE-2026-141260.html",
+      "https://github.com/hexpm/hex/commit/495910d9b1552d191690d0e603756e1a26f09687",
+      "https://github.com/hexpm/hex/commit/5478328a7615462e60860d8c718a101a08fac22c",
+      "https://github.com/hexpm/hex/security/advisories/GHSA-32v6-xv6r-7w2f",
+      "https://osv.dev/vulnerability/EEF-CVE-2026-141260"
+    ],
+    "fetched": "2026-12-18T23:31:17Z"
+  },
+  {
+    "id": "cve:CVE-2026-141265",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-141265",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-07T12:18:27.223",
+    "last_modified": "2026-12-18T23:22:45.910",
+    "cvss": 7.1,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:H/VI:N/VA:N/SC:H/SI:H/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-201"
+    ],
+    "cpes": [],
+    "description": "Insertion of Sensitive Information Into Sent Data vulnerability in hexpm hex_core allows the API of a configured repository to receive the user's Hex.pm OAuth credentials. The same code is vendored in rebar3 (r3_hex_cli_auth).\n\nhex_cli_auth:with_api/3,4 sends the stored global OAuth token, which is the user's Hex.pm login, to the API of any configured repository that has no API key of its own. hex_cli_auth:workload_identity_auth/2 does the same with a CI job's OIDC token for the hexpm audience.\n\nThis issue affects rebar3: from 3.27.1 onward; hex_core: from 0.19.0 before 0.22.0.",
+    "exploited": [],
+    "references": [
+      "https://cna.erlef.org/cves/CVE-2026-141265.html",
+      "https://github.com/erlang/rebar3/commit/86b940665fe1edaa46bf129c7ca300b4df586d98",
+      "https://github.com/hexpm/hex_core/commit/17d769cbaf4941d65271dc74b88e4a92409faf15",
+      "https://github.com/hexpm/hex_core/commit/7b4ee45c8b725c786a7763732dbaae855cb8edcf",
+      "https://github.com/hexpm/hex_core/security/advisories/GHSA-jpr7-62cv-j99c",
+      "https://osv.dev/vulnerability/EEF-CVE-2026-141265"
+    ],
+    "fetched": "2026-12-18T23:31:17Z"
+  },
+  {
+    "id": "cve:CVE-2025-59173",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2025-59173",
+    "status": "Deferred",
+    "published": "2026-12-07T15:22:03.443",
+    "last_modified": "2026-12-18T23:23:48.647",
+    "cvss": 8.6,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:L/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-73",
+      "CWE-77"
+    ],
+    "cpes": [],
+    "description": "Ericsson Core Network Operations Manager (CNOM) versions prior to 2.7 contain an External Control of File Name or Path (CWE-73) and Improper Neutralization of Special Elements used in a Command (CWE-77) vulnerability where an authenticated attacker with administrative privileges can achieve remote code execution, potentially impacting the confidentiality, integrity and availability of the system.",
+    "exploited": [],
+    "references": [
+      "https://ericsson.com/en/about-us/security/psirt/cve-2025-59173"
+    ],
+    "fetched": "2026-12-18T23:31:17Z"
+  },
+  {
+    "id": "cve:CVE-2026-110740",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-110740",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-08T09:17:56.727",
+    "last_modified": "2026-12-18T23:22:45.910",
+    "cvss": 8.5,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:H/VA:H/SC:N/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:Clear",
+    "cwe": [
+      "CWE-22"
+    ],
+    "cpes": [],
+    "description": "A Path Traversal vulnerability in the workspaces.deleteBranch API method in Google Cloud Dataform versions prior to 2026-10-01 on Google Cloud Platform allows an authenticated attacker to delete arbitrary Git reference files in other customers' repositories using crafted relative path segments.\n\n\nThis vulnerability was patched on 1 October 2026, and no customer action is needed.",
+    "exploited": [],
+    "references": [
+      "https://docs.cloud.google.com/bigquery/docs/security-bulletins#gcp-2026-092",
+      "https://docs.cloud.google.com/dataform/docs/security-bulletins#gcp-2026-092",
+      "https://docs.cloud.google.com/support/bulletins#gcp-2026-092"
+    ],
+    "fetched": "2026-12-18T23:31:17Z"
+  },
+  {
+    "id": "cve:CVE-2026-136270",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-136270",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-08T18:22:36.737",
+    "last_modified": "2026-12-18T23:22:45.910",
+    "cvss": 7.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-184",
+      "CWE-270"
+    ],
+    "cpes": [],
+    "description": "The OUTPUT_CHARSET environment variable is not sanitized and is passed to AT_SECURE programs in the GNU C Library versions from 2.2 to 2.44, which may allow an attacker to pass a crafted value for the environment variable, resulting in a privilege escalation.\n\nThe attacker must have access to influence the environment on the target system to exploit this, and must also have access to execute standard setuid programs on that system.",
+    "exploited": [],
+    "references": [
+      "https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0033;hb=HEAD",
+      "https://sourceware.org/git/?p=glibc.git;a=commitdiff;h=360590d3b2339f1418e82806c334a3dffc7313e7"
+    ],
+    "fetched": "2026-12-18T23:31:17Z"
+  },
+  {
+    "id": "cve:CVE-2026-146837",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-146837",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-08T22:19:36.537",
+    "last_modified": "2026-12-18T23:22:45.910",
+    "cvss": 7.0,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-23"
+    ],
+    "cpes": [],
+    "description": "The catopen function in the GNU C Library version 2.0 and later accept LANG environment variable entries that contain '/' or that are equal to \"..\", unless the program is setuid or setgid (AT_SECURE).  An attacker who can set LANG in the environment of a program that uses catopen can make it load a message catalog (.mo file) from an arbitrary location in the file system. A crafted .mo file can crash the program through out-of-range offsets, or supply translations whose format directives do not match the arguments passed by the program.  That causes undefined behaviour in the printf family of functions and may allow arbitrary code execution with the privileges of the program.  The safety of message catalogs relies on them being installed in trusted, read-only locations, and the directory traversal bypasses this.  This is similar in impact as CVE-2026-84243.",
+    "exploited": [],
+    "references": [
+      "https://sourceware.org/bugzilla/show_bug.cgi?id=35137",
+      "https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0035;hb=HEAD"
+    ],
+    "fetched": "2026-12-18T23:31:17Z"
+  },
+  {
+    "id": "cve:CVE-2026-138263",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-138263",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-08T23:18:23.670",
+    "last_modified": "2026-12-18T23:22:45.910",
+    "cvss": 9.0,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-502"
+    ],
+    "cpes": [],
+    "description": "Plesk for Windows up to 18.0.82.5 allows an authenticated hosting user to gain elevated privileges on the server.",
+    "exploited": [],
+    "references": [
+      "https://support.plesk.com/hc/en-us/articles/45460954430999-Vulnerability-CVE-2026-138263-Privilege-escalation-in-Plesk-for-Windows"
+    ],
+    "fetched": "2026-12-18T23:31:17Z"
+  },
+  {
+    "id": "cve:CVE-2026-146838",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-146838",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-08T23:18:29.590",
+    "last_modified": "2026-12-18T23:22:45.910",
+    "cvss": 7.4,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-122"
+    ],
+    "cpes": [],
+    "description": "MB_CUR_MAX is incorrectly set to 1 for the CP1255 character set, due to which calling wcrtomb or wcsrtombs with an input encoded this charset in the GNU C Library version 2.0 to 2.44 may result in a buffer overflow when the output buffer is calculated using MB_CUR_MAX.\n\nThis character set is only used by the yi_US locale.  The CP1258 character set also has the same issue, but is not supported by any locale.",
+    "exploited": [],
+    "references": [
+      "https://sourceware.org/bugzilla/show_bug.cgi?id=35092",
+      "https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0036;hb=HEAD"
+    ],
+    "fetched": "2026-12-18T23:31:17Z"
+  },
+  {
+    "id": "cve:CVE-2026-141258",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-141258",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-09T07:21:13.247",
+    "last_modified": "2026-12-18T23:22:45.910",
+    "cvss": 8.9,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:A/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-434",
+      "CWE-79"
+    ],
+    "cpes": [],
+    "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in livebook-dev livebook allows an attacker to run code on the Livebook host via an HTML attachment in a notebook the victim imports from a URL.\n\nA notebook can declare an attachment file entry with any name, such as report.html. Importing it from a URL downloads that file from the notebook's files/ directory, and SessionController.show_file/2 serves it inline at /sessions/:id/files/:name on the Livebook origin with a content type taken from the extension and no script-src restriction. When the signed-in user follows a link to the file from the notebook's markdown, the attacker's script runs with the user's session and can queue evaluation of the notebook's cells without the user evaluating any. The attacker needs no Livebook account, only a web server hosting the notebook.\n\nThis issue affects livebook: from 0.11.0 before 0.18.8 and from 0.19.0 before 0.19.12.",
+    "exploited": [],
+    "references": [
+      "https://cna.erlef.org/cves/CVE-2026-141258.html",
+      "https://github.com/livebook-dev/livebook/commit/09a3a964168c8d21788d9a8812df624184196312",
+      "https://github.com/livebook-dev/livebook/commit/2a053a19f9756285974f965e0cdebb55c6c1d531",
+      "https://github.com/livebook-dev/livebook/commit/63f8bc8179a1af4089d4f58041e6d6ebadc31107",
+      "https://github.com/livebook-dev/livebook/commit/ede80fc074480a1320c769cc97f3e9200bf0838f",
+      "https://github.com/livebook-dev/livebook/security/advisories/GHSA-wf7x-6vrg-w474",
+      "https://osv.dev/vulnerability/EEF-CVE-2026-141258"
+    ],
+    "fetched": "2026-12-18T23:31:17Z"
+  },
+  {
+    "id": "cve:CVE-2026-144747",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-144747",
+    "status": "Deferred",
+    "published": "2026-12-09T07:22:03.930",
+    "last_modified": "2026-12-18T23:23:48.647",
+    "cvss": 9.1,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-697"
+    ],
+    "cpes": [],
+    "description": "Incorrect Comparison vulnerability in elixir-mongo mongodb_ecto allows an unauthenticated remote attacker to reach records whose field is null or missing by omitting a value, or sending null, where the application compares that field with a request-derived parameter. mongodb_ecto translates an Ecto == comparison into the MongoDB filter {field: value} and in into {field: {\"$in\": values}} without handling nil, and MongoDB matches documents where the field is null or does not exist for both. The same Ecto query on the SQL adapters compares with NULL and matches no rows.\n\nEcto rejects nil for == with a bare ^value, but not when the value is wrapped in type/2, inside an in ^list or in a fragment, so these reach the adapter. A password reset handler that looks up a user with where: u.reset_token == type(^token, :string) matches every user without a reset token when the request omits the token, which allows account takeover.\n\nThis issue affects mongodb_ecto: from 0.1.0 onward.",
+    "exploited": [],
+    "references": [
+      "https://cna.erlef.org/cves/CVE-2026-144747.html",
+      "https://github.com/advisories/GHSA-2xxx-fhc8-9qvq",
+      "https://github.com/elixir-ecto/ecto/commit/5222d528879c2671daa7230f275bed3818a51278",
+      "https://github.com/elixir-mongo/mongodb_ecto/blob/6e114c064bd39b5acd5c17f92979ba9313257cf2/lib/mongo_ecto/normalized_query.ex#L1022-L1037",
+      "https://github.com/elixir-mongo/mongodb_ecto/commit/920ea41cf4b7d3c7f32a6619a3407ff208e005ac",
+      "https://osv.dev/vulnerability/EEF-CVE-2026-144747",
+      "https://www.mongodb.com/docs/manual/tutorial/query-for-null-fields/"
+    ],
+    "fetched": "2026-12-18T23:31:17Z"
+  },
+  {
+    "id": "cve:CVE-2026-123639",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-123639",
+    "status": "Deferred",
+    "published": "2026-12-09T15:18:08.540",
+    "last_modified": "2026-12-18T23:23:48.647",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-407"
+    ],
+    "cpes": [],
+    "description": "When a TLS or DTLS peer sends a certificate chain that is not ordered from the end-entity certificate towards the root, or that contains extra certificates, the ssl application builds candidate certification paths from the certificates the peer sent. The number of signature verifications done during this step grows with the square of the number of certificates in the chain. The key type of the peer's certificates, and so the cost of each verification, is chosen by the peer.\n\nA single chain within the default handshake size limit can keep one scheduler busy for minutes before the handshake fails. The work is done before any trust, validity or revocation decision, so it happens regardless of the verify option, and it needs no valid certificate and no authentication. An attacker can therefore exhaust CPU on a node by opening repeated connections. This affects TLS clients connecting to a server the attacker controls or can intercept, and servers that request client certificates, over TLS 1.0 to TLS 1.3 and DTLS.\n\nChains that are already ordered, which is the normal case, don't reach this code and are unaffected in behavior.\n\nThis issue affects OTP from OTP 27.3.4.15 before OTP 27.3.4.21, from OTP 28.5.0.4 before OTP 28.5.0.10, and from OTP 29.0.4 before OTP 29.2, corresponding to ssl from 11.2.12.11 before 11.2.12.16, from 11.6.0.4 before 11.6.0.9, and from 11.7.4 before 11.8.",
+    "exploited": [],
+    "references": [
+      "https://cna.erlef.org/cves/CVE-2026-123639.html",
+      "https://github.com/erlang/otp/commit/0307bff2c72b685c6bd952daaac6bd661c247d62",
+      "https://github.com/erlang/otp/commit/0f320fc8663f8c630779a04fa96321d9def83812",
+      "https://github.com/erlang/otp/commit/241d43703989fec4b6bf637beaeb366d92dcc4c2",
+      "https://github.com/erlang/otp/commit/7db64720177961e04545681480d691c4be81c54d",
+      "https://github.com/erlang/otp/commit/b6b3a919045e9191be32a0744826fbb1848e8134",
+      "https://github.com/erlang/otp/commit/cef52142ed0e3860d5a4eff64373501a356e99ba",
+      "https://github.com/erlang/otp/security/advisories/GHSA-2h93-86rm-vw2c",
+      "https://osv.dev/vulnerability/EEF-CVE-2026-123639",
+      "https://www.erlang.org/doc/system/versions.html#order-of-versions"
+    ],
+    "fetched": "2026-12-18T23:31:17Z"
+  },
+  {
+    "id": "cve:CVE-2026-128875",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-128875",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-09T15:18:10.097",
+    "last_modified": "2026-12-18T23:22:45.910",
+    "cvss": 9.2,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-122"
+    ],
+    "cpes": [],
+    "description": "Heap-based Buffer Overflow vulnerability in Erlang OTP erts (inet_drv) allows an unauthenticated remote attacker to crash the BEAM VM via a crafted byte stream sent to a TCP socket that uses {read_ahead, false}. With the packet type asn1, line, or an http variant, tcp_remain in erts/emulator/drivers/common/inet_drv.c returns the next read size from packet_header_length while the packet length is unknown, and does not check the space left in the receive buffer. A peer that never completes the packet header makes tcp_recv write attacker-chosen bytes past the end of the buffer. With any packet type and a buffer option smaller than the packet header, tcp_recv reads the header without expanding the buffer and writes the header bytes past its end.\n\nIn the first case, when the packet length becomes known after the overflow, the driver reallocates the buffer and delivers a packet that contains a gap of stale heap data. If the application sends received data back to the peer, the peer learns heap and code addresses and can use the overflow to execute arbitrary code. Code execution is also possible if the emulator is a non-position-independent executable and runs with ASLR disabled. Without one of these conditions, the demonstrated effect is the out-of-bounds write and a VM crash.\n\nThis issue affects OTP from OTP 26.2.5.3 before OTP 27.0, from OTP 27.1 before OTP 27.3.4.21, from OTP 28.0 before OTP 28.5.0.10, and from OTP 29.0 before OTP 29.2, corresponding to erts from 14.2.5.3 before 15.0, from 15.1 before 15.2.7.16, from 16.0 before 16.4.0.9, and from 17.0 before 17.1.3.",
+    "exploited": [],
+    "references": [
+      "https://cna.erlef.org/cves/CVE-2026-128875.html",
+      "https://github.com/erlang/otp/commit/5f2dcae2841dd5d8baac8e5e2ace6f5d9f7ec83a",
+      "https://github.com/erlang/otp/commit/7cb3eb7b74738071a86b1ab7f96ad29a932c7344",
+      "https://github.com/erlang/otp/security/advisories/GHSA-2vvw-vjfq-f59r",
+      "https://osv.dev/vulnerability/EEF-CVE-2026-128875",
+      "https://www.erlang.org/doc/system/versions.html#order-of-versions"
+    ],
+    "fetched": "2026-12-18T23:31:17Z"
+  },
+  {
+    "id": "cve:CVE-2026-129343",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-129343",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-09T15:18:10.383",
+    "last_modified": "2026-12-18T23:22:45.910",
+    "cvss": 9.1,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-296"
+    ],
+    "cpes": [],
+    "description": "Improper Following of a Certificate's Chain of Trust vulnerability in Erlang OTP public_key (pubkey_cert module) allows a subordinate CA to issue certificates for names outside its nameConstraints, which path validation accepts.\n\npubkey_cert:add_name_constraints/3 in lib/public_key/src/pubkey_cert.erl keeps one accumulated list of permitted subtrees for the chain. pubkey_cert:is_in_intersection/2 compares each permitted subtree of a subordinate CA only with the first accumulated subtree of the same name type. Later subtrees of that type stay permitted. When a CA permits several subtrees of one name type and a CA below it permits a subset, public_key:pkix_path_validation/3 can accept a leaf certificate for a name in one of the later subtrees, which the subordinate CA does not permit. This affects dNSName, uniformResourceIdentifier and rfc822Name constraints. The ssl application uses this function to verify TLS and DTLS peers. A TLS client also checks the hostname, so the attacker additionally needs a man-in-the-middle position. A server that verifies client certificates has no such check.\n\nThis issue affects OTP from OTP 17.0 before OTP 27.3.4.21, OTP 28.5.0.10, and OTP 29.2, corresponding to public_key from 0.22 before 1.17.1.8, 1.20.3.8, and 1.21.10. Whether OTP before OTP 17.0, corresponding to public_key before 0.22, is affected is unknown.",
+    "exploited": [],
+    "references": [
+      "https://cna.erlef.org/cves/CVE-2026-129343.html",
+      "https://github.com/erlang/otp/commit/00d673e98aff6077ddb545ba0b0ba4cdd69f53a7",
+      "https://github.com/erlang/otp/commit/07cea24f008464394e6761746d98a235c03f0990",
+      "https://github.com/erlang/otp/commit/93ee4a3e0cb32d65e8369f3a57edd1edd79b2d07",
+      "https://github.com/erlang/otp/security/advisories/GHSA-c27v-55x7-wfvf",
+      "https://osv.dev/vulnerability/EEF-CVE-2026-129343",
+      "https://www.erlang.org/doc/system/versions.html#order-of-versions"
+    ],
+    "fetched": "2026-12-18T23:31:17Z"
+  },
+  {
+    "id": "cve:CVE-2026-133565",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-133565",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-09T15:18:11.447",
+    "last_modified": "2026-12-18T23:22:45.910",
+    "cvss": 8.3,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:L/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-190",
+      "CWE-788"
+    ],
+    "cpes": [],
+    "description": "Integer Overflow or Wraparound vulnerability in the packet parser in Erlang OTP erts allows a remote unauthenticated peer to read VM memory beyond a received binary or to crash the VM via a crafted 4-byte packet length header.\n\npacket_get_length in erts/emulator/beam/packet_parser.c adds the header length to the declared body length in an unsigned 32-bit sum. With packet type 4 and a packet_size limit of 16#fffffffd or higher, a declared length of 16#fffffffd to 16#ffffffff passes the limit check and the sum wraps to 1, 2 or 3. erlang:decode_packet/3 then returns a binary with a negative size. gen_tcp sockets with {inet_backend, socket} and ssl sockets call erlang:decode_packet/3 and deliver that binary to the application. A slice of it that the application sends back contains VM memory from outside the received data. Most other operations on the binary request an allocation of about 2^61 bytes, and the VM aborts. With the default inet backend, the driver requests that allocation itself and the VM aborts. The default packet_size is not affected.\n\nThis issue affects OTP from OTP 27.3.4.17 before OTP 28.0, from OTP 28.5.0.6 before OTP 29.0, and from OTP 29.0.6 onward, corresponding to erts from 15.2.7.13 before 16.0, from 16.4.0.6 before 17.0, and from 17.0.6 onward.",
+    "exploited": [],
+    "references": [
+      "https://cna.erlef.org/cves/CVE-2026-133565.html",
+      "https://github.com/erlang/otp/commit/08e8efdba8500d2d6f54c6b1de1492b228017c9b",
+      "https://github.com/erlang/otp/commit/5857c1940fe5db0521d8b938acd1813c89c1f0d2",
+      "https://github.com/erlang/otp/security/advisories/GHSA-jg9p-6p65-g6mj",
+      "https://osv.dev/vulnerability/EEF-CVE-2026-133565",
+      "https://www.erlang.org/doc/system/versions.html#order-of-versions"
+    ],
+    "fetched": "2026-12-18T23:31:17Z"
+  },
+  {
+    "id": "cve:CVE-2026-86402",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-86402",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-09T20:31:38.223",
+    "last_modified": "2026-12-18T23:22:45.910",
+    "cvss": 9.1,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:U/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-787"
+    ],
+    "cpes": [],
+    "description": "An out-of-bounds write vulnerability in Forcepoint NGFW Security Engine allows an unauthenticated remote attacker to cause a denial of service or potentially execute arbitrary code by sending crafted network traffic through the engine.\n\n\nThis issue affects Forcepoint NGFW Security Engine 6.10.0 before 6.10.22, 7.1.0 before 7.1.15, 7.3.0 before 7.3.5, 7.4.0 before 7.4.2, and 7.5.0 before 7.5.1.\n\n\n\nNot affected:\n\n\n\n\n\n\n  *  Engines running in Layer 2/IPS mode are not affected.\n  *  Security Management Center (SMC) is not affected.",
+    "exploited": [],
+    "references": [
+      "https://support.forcepoint.com/s/article/Memory-Corruption-in-Security-Engine-CVE-2026-86402",
+      "https://support.forcepoint.com/s/article/Security-Advisory-Out-of-bounds-write-vulnerability-in-Forcepoint-NGFW-Security-Engine"
+    ],
+    "fetched": "2026-12-18T23:31:17Z"
+  },
+  {
+    "id": "cve:CVE-2026-142369",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-142369",
+    "status": "Deferred",
+    "published": "2026-12-10T01:17:37.053",
+    "last_modified": "2026-12-18T23:23:48.647",
+    "cvss": 9.2,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-502"
+    ],
+    "cpes": [],
+    "description": "Deserialization of Untrusted Data vulnerability in ChromicPDF.Plug in bitcrowd chromic_pdf allows an unauthenticated remote attacker to execute code on the server via a crafted chromic_pdf_cookie request cookie.\n\nChromicPDF.Plug.call/2 in lib/chromic_pdf/plug.ex decodes the cookie with Plug.Crypto.non_executable_binary_to_term/2 and only then verifies the signature of the token inside the decoded term. The decode step accepts maps that have a __struct__ key, so the client selects the struct that reaches Plug.Crypto.verify/4. With plug_crypto before 2.2.1, a struct in that position raises a FunctionClauseError, and the web server inspects the struct when it formats the error. A chain through Ecto.Query.DynamicExpr and DBConnection.Stream structs then calls a module, function and arguments taken from the cookie.\n\nThis issue affects chromic_pdf: from 1.15.0 before 1.18.0.",
+    "exploited": [],
+    "references": [
+      "https://cna.erlef.org/cves/CVE-2026-142369.html",
+      "https://github.com/bitcrowd/chromic_pdf/commit/72b4b98e447e8d4e54e73caee401627dcb192483",
+      "https://github.com/bitcrowd/chromic_pdf/commit/dd73dfd747be837366343f6839db234f8044529a",
+      "https://github.com/bitcrowd/chromic_pdf/security/advisories/GHSA-h7pp-632v-pgqg",
+      "https://osv.dev/vulnerability/EEF-CVE-2026-142369"
+    ],
+    "fetched": "2026-12-18T23:31:17Z"
+  },
+  {
+    "id": "cve:CVE-2026-147166",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-147166",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-10T11:17:57.783",
+    "last_modified": "2026-12-18T23:22:45.910",
+    "cvss": 7.5,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+    "cwe": [
+      "CWE-191"
+    ],
+    "cpes": [],
+    "description": "In lwIP, tcp_receive() (src/core/tcp_in.c) queues an out-of-order TCP segment on the ooseq queue without trimming it to the right edge of the receive window when TCP_QUEUE_OOSEQ is enabled (the default). A remote, unauthenticated attacker on an established connection can send one out-of-order segment whose payload ends one byte past the window edge, followed by in-order data. When the queued segment is merged, the code subtracts more than the remaining rcv_wnd. Builds with asserts abort ('tcp_receive: ooseq tcplen > rcv_wnd'); release builds wrap rcv_wnd to about 65535 and advertise that window, so the attacker can push data past the real receive window and exhaust packet buffers. On a Raspberry Pi Pico 2 W running stock MicroPython 1.29 (lwIP 2.2.1, default TCP settings) with a listening socket that reads slowly or does not read, this took the whole network stack down until a hardware reset: no ICMP replies and no SYN-ACK to new connections.",
+    "exploited": [],
+    "references": [
+      "https://github.com/lwip-tcpip/lwip/commit/3b94c1abb752ae416be47452b9c8c4a62a7eba22",
+      "https://savannah.nongnu.org/bugs/?68900",
+      "https://savannah.nongnu.org/projects/lwip"
+    ],
+    "fetched": "2026-12-18T23:31:17Z"
+  },
+  {
+    "id": "cve:CVE-2026-121807",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-121807",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-10T12:18:27.270",
+    "last_modified": "2026-12-18T23:22:45.910",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-770"
+    ],
+    "cpes": [],
+    "description": "Allocation of Resources Without Limits or Throttling vulnerability in the socket transports of phoenixframework phoenix allows an unauthenticated remote attacker to exhaust memory via a single large long-poll request body or WebSocket text frame. Phoenix.Transports.LongPoll.publish/4 in lib/phoenix/transports/long_poll.ex reads the body at Plug's default limit of 8,000,000 bytes, and the transport has no option to lower it. The WebSocket transport accepts frames of up to 10,000,000 bytes unless the application sets :max_frame_size. Both transports pass the whole message to the socket serializer, and the decoded JSON term is 8 to 11 times the wire size.\n\nOne message of about 7.9 MB raises the memory of a default application by about 300 MB. The request needs no credentials: a long-poll session token is issued on a GET request without a session, and a request without an Origin header passes the origin check.\n\nThis issue affects phoenix: from 0.11.0 before 1.5.17, from 1.6.0-rc.0 before 1.6.19, from 1.7.0-rc.0 before 1.7.26, and from 1.8.0-rc.0 before 1.8.18.",
+    "exploited": [],
+    "references": [
+      "https://cna.erlef.org/cves/CVE-2026-121807.html",
+      "https://github.com/phoenixframework/phoenix/commit/073d1f83d0ae9abefe607ba64510c5cd5aeed48a",
+      "https://github.com/phoenixframework/phoenix/commit/41bfcf314ae3dd6a9fb7e1231ac0db7ba1def5e1",
+      "https://github.com/phoenixframework/phoenix/commit/7a8de73093e99383b9585fb6a194206c1b8acea0",
+      "https://github.com/phoenixframework/phoenix/commit/b535989e602cceb987d2fbe0fed1aa463678334f",
+      "https://github.com/phoenixframework/phoenix/commit/e92cd8565973e99983a84f38e7bc4ca71bd388cb",
+      "https://github.com/phoenixframework/phoenix/security/advisories/GHSA-mp48-9ff3-7rrv",
+      "https://osv.dev/vulnerability/EEF-CVE-2026-121807"
+    ],
+    "fetched": "2026-12-18T23:31:17Z"
+  },
+  {
+    "id": "cve:CVE-2026-25666",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-25666",
+    "status": "Deferred",
+    "published": "2026-12-10T13:17:56.397",
+    "last_modified": "2026-12-18T23:23:48.647",
+    "cvss": 7.0,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:A/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-121"
+    ],
+    "cpes": [],
+    "description": "Ericsson PCG (versions prior to 1.33) and PCC (versions prior to 1.42) contains a vulnerability in the Timer Wheel component, where a stack-based buffer overflow could allow an attacker to cause denial of service.",
+    "exploited": [],
+    "references": [
+      "https://www.ericsson.com/en/about-us/security/psirt/CVE-2026-25666"
+    ],
+    "fetched": "2026-12-18T23:31:17Z"
+  },
+  {
+    "id": "cve:CVE-2026-143855",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-143855",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-10T14:18:21.407",
+    "last_modified": "2026-12-18T23:22:45.910",
+    "cvss": 8.2,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-407"
+    ],
+    "cpes": [],
+    "description": "Inefficient Algorithmic Complexity vulnerability in dashbitco nimble_csv allows an attacker to exhaust CPU via a CSV row with many quoted fields.\n\nThe row parser that NimbleCSV.define/2 generates in lib/nimble_csv.ex appends each quoted field to the row under construction with ++, which copies the whole row every time. A row with K quoted fields therefore takes O(K²) time: a 240 KB row of 80,000 empty quoted fields takes about 15 seconds to parse, while the same number of unquoted fields takes milliseconds. parse_string/2, parse_stream/2 and parse_enumerable/2 share the row builder, and no option limits the number of fields per row or the line length.\n\nThis issue affects nimble_csv: from 0.1.0 before 1.3.1.",
+    "exploited": [],
+    "references": [
+      "https://cna.erlef.org/cves/CVE-2026-143855.html",
+      "https://github.com/dashbitco/nimble_csv/commit/57f9346baa056dd43921c74eda23411d7068ab87",
+      "https://github.com/dashbitco/nimble_csv/commit/ab0392469a7018e02a8fd9284e3402b6f8269659",
+      "https://github.com/dashbitco/nimble_csv/security/advisories/GHSA-3v8g-8x3q-x59m",
+      "https://osv.dev/vulnerability/EEF-CVE-2026-143855"
+    ],
+    "fetched": "2026-12-18T23:31:17Z"
+  },
+  {
+    "id": "cve:CVE-2026-138265",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-138265",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-10T19:20:51.117",
+    "last_modified": "2026-12-18T23:22:45.910",
+    "cvss": 7.2,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
+    "cwe": [
+      "CWE-79"
+    ],
+    "cpes": [],
+    "description": "Impact\nFor sites that allow users to supply untrusted user input, malicious use of an internal function (not part of the public API) could be used to run unintentional javascript (XSS).\n\nPatches\nFixed in vega-functions 6.2.1",
+    "exploited": [],
+    "references": [
+      "https://github.com/vega/vega/security/advisories/GHSA-4cvm-vq37-cqp3"
+    ],
+    "fetched": "2026-12-18T23:31:17Z"
+  },
+  {
+    "id": "cve:CVE-2026-138267",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-138267",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-10T19:20:52.147",
+    "last_modified": "2026-12-18T23:22:45.910",
+    "cvss": 7.2,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
+    "cwe": [
+      "CWE-79"
+    ],
+    "cpes": [],
+    "description": "vega-embed is used by host applications to draws graphs defined by end users in Vega/Vega-Lite JSON \"specifications\"\n\nSome spec settings (as editorUrl, sourceHeader, and sourceFooter options in vega-embed can be used in unsafe sinks without input validation.\n\nImpact\nA Vega or Vega-lite specification from an untrusted source could override settings usermeta.embedOptions . Some of these settings allow injecting HTML or loading iscripts into the DOM, which can be used to achieve arbitrary JavaScript execution when a user interacts, and others that could run as soon as the graph is drawn.\n\nPatches\nFixed in vega-embed 7.5.0",
+    "exploited": [],
+    "references": [
+      "https://github.com/vega/vega-embed/security/advisories/GHSA-fhjj-hhxx-xwpp"
+    ],
+    "fetched": "2026-12-18T23:31:17Z"
   }
 ]
