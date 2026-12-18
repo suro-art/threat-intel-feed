@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T14:16:01Z",
+  "generated": "2026-12-18T14:31:12Z",
   "window_hours": 24,
   "news": [
     {
@@ -1004,6 +1004,50 @@
       "fetched": "2026-12-18T08:31:15Z"
     },
     {
+      "id": "cve:CVE-2026-128897",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-128897",
+      "status": "Received",
+      "published": "2026-12-18T14:18:01.980",
+      "last_modified": "2026-12-18T14:18:01.980",
+      "cvss": 10.0,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-918"
+      ],
+      "cpes": [],
+      "description": "Server-Side request forgery (SSRF) vulnerability in Secomea GateManager allows Server Side Request Forgery.\n\nThis issue affects GateManager: 11.9.626463021;0.",
+      "exploited": [],
+      "references": [
+        "https://www.secomea.com/support/cybersecurity-advisory/"
+      ],
+      "fetched": "2026-12-18T14:31:12Z"
+    },
+    {
+      "id": "cve:CVE-2026-128899",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-128899",
+      "status": "Received",
+      "published": "2026-12-18T14:18:02.317",
+      "last_modified": "2026-12-18T14:18:02.317",
+      "cvss": 10.0,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:H/A:H",
+      "cwe": [
+        "CWE-73"
+      ],
+      "cpes": [],
+      "description": "External control of file name or path vulnerability in Secomea GateManager allows File Manipulation.\n\nThis issue affects GateManager: 11.9.626463021;0.",
+      "exploited": [],
+      "references": [
+        "https://www.secomea.com/support/cybersecurity-advisory/"
+      ],
+      "fetched": "2026-12-18T14:31:12Z"
+    },
+    {
       "id": "cve:CVE-2026-116373",
       "type": "cve",
       "source": "NVD",
@@ -1256,6 +1300,28 @@
         "https://bugzilla.redhat.com/show_bug.cgi?id=2596786"
       ],
       "fetched": "2026-12-18T10:31:24Z"
+    },
+    {
+      "id": "cve:CVE-2026-110515",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-110515",
+      "status": "Received",
+      "published": "2026-12-18T14:17:59.057",
+      "last_modified": "2026-12-18T14:17:59.057",
+      "cvss": 9.9,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-639"
+      ],
+      "cpes": [],
+      "description": "Authorization bypass through User-Controlled key vulnerability in Secomea GateManager allows Accessing Functionality Not Properly Constrained by ACLs and Exploiting Incorrectly Configured Access Control Security Levels.\n\nThis issue affects GateManager: 11.9.626364010;0.",
+      "exploited": [],
+      "references": [
+        "https://www.secomea.com/support/cybersecurity-advisory/"
+      ],
+      "fetched": "2026-12-18T14:31:12Z"
     },
     {
       "id": "cve:CVE-2026-152219",
@@ -1712,6 +1778,78 @@
         "https://patchstack.com/database/wordpress/plugin/wpo365-login/vulnerability/wordpress-wpo365-plugin-45-5-privilege-escalation-vulnerability?_s_id=cve"
       ],
       "fetched": "2026-12-18T13:31:23Z"
+    },
+    {
+      "id": "cve:CVE-2026-119786",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-119786",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-16T10:17:47.780",
+      "last_modified": "2026-12-18T14:18:01.297",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-284"
+      ],
+      "cpes": [],
+      "description": "For HVM and PVH guests, Xen defers the IOMMU TLB flush done in\nxenmem_add_to_physmap_one() to its caller xenmem_add_to_physmap() which is\nused to implement XENMEM_add_to_physmap and XEN_DMOP_relocate_memory\nhypercalls.  However the IOMMU flush done in xenmem_add_to_physmap() might\nnot be wide enough.\n\nThis may leave stale IOMMU TLB entries, allowing the guest access to memory\nno longer assigned to it.",
+      "exploited": [],
+      "references": [
+        "https://xenbits.xenproject.org/xsa/advisory-537.html",
+        "http://www.openwall.com/lists/oss-security/2026/12/15/10",
+        "http://xenbits.xen.org/xsa/advisory-537.html"
+      ],
+      "fetched": "2026-12-18T14:31:12Z"
+    },
+    {
+      "id": "cve:CVE-2026-119787",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-119787",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-16T10:17:47.883",
+      "last_modified": "2026-12-18T14:18:01.560",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-193"
+      ],
+      "cpes": [],
+      "description": "When descending NPT page tables, truncation of the incoming GFN can\noccur, as it is expected that the upper bits are all zero.  Due to a\nmissing bounds check they may not be, resulting in P2M and IOMMU\nmappings to potentially go out of sync: An entry may thus later be\nremoved from the P2M (as the authoritative source) wihtout also being\nremoved from the IOMMU page tables.",
+      "exploited": [],
+      "references": [
+        "https://xenbits.xenproject.org/xsa/advisory-538.html",
+        "http://www.openwall.com/lists/oss-security/2026/12/15/11",
+        "http://xenbits.xen.org/xsa/advisory-538.html"
+      ],
+      "fetched": "2026-12-18T14:31:12Z"
+    },
+    {
+      "id": "cve:CVE-2026-142562",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-142562",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-16T10:17:49.100",
+      "last_modified": "2026-12-18T14:18:02.863",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-672"
+      ],
+      "cpes": [],
+      "description": "On Arm, Xen does not check that the address given to\nGNTTABOP_unmap_grant_ref is where the grant is mapped.  This allows a\ndomain to keep a granted page mapped in its second stage translation\nafter the grant has been released.\n\nNo reference to the page is held for such a left-over mapping, so the\npage can be freed and re-used while the domain still has access to it.",
+      "exploited": [],
+      "references": [
+        "https://xenbits.xenproject.org/xsa/advisory-541.html",
+        "http://www.openwall.com/lists/oss-security/2026/12/15/14",
+        "http://xenbits.xen.org/xsa/advisory-541.html"
+      ],
+      "fetched": "2026-12-18T14:31:12Z"
     },
     {
       "id": "cve:CVE-2026-122851",
@@ -3717,6 +3855,30 @@
       "fetched": "2026-12-18T13:31:23Z"
     },
     {
+      "id": "cve:CVE-2026-155698",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-155698",
+      "status": "Received",
+      "published": "2026-12-18T14:18:16.090",
+      "last_modified": "2026-12-18T14:18:16.090",
+      "cvss": 9.3,
+      "severity": "CRITICAL",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-95"
+      ],
+      "cpes": [],
+      "description": "The Blog Application lets XWiki users create and manage blog posts. It is not bundled with XWiki Standard by default and must be installed manually, so only instances where it is installed are affected.\n\n\n\nStarting in version 9.4, an attacker with view right can execute arbitrary code with elevated rights by injecting specially crafted code in the reference property of several blog macros: blogPostLayoutCards, blogPostLayoutCompact, blogPostLayoutFull, blogPostLayoutImage, blogPostLayoutLink and blogpostlist.\n\n\n\nThe vulnerability has been patched in Blog Application 9.15.10.\n\n\n\nThe patch from commit  5c5c473fc721d16ba3fa5f440f58f4207543946a https://github.com/xwiki-contrib/application-blog/commit/5c5c473fc721d16ba3fa5f440f58f4207543946a  can be applied manually as a workaround.",
+      "exploited": [],
+      "references": [
+        "https://github.com/xwiki-contrib/application-blog/commit/5c5c473fc721d16ba3fa5f440f58f4207543946a",
+        "https://github.com/xwiki-contrib/application-blog/security/advisories/GHSA-4pqv-xrv8-ccpf",
+        "https://jira.xwiki.org/browse/BLOG-255"
+      ],
+      "fetched": "2026-12-18T14:31:12Z"
+    },
+    {
       "id": "cve:CVE-2026-145923",
       "type": "cve",
       "source": "NVD",
@@ -4541,6 +4703,33 @@
         "https://joomla.digital-peak.com/products/dpmedia"
       ],
       "fetched": "2026-12-18T12:31:16Z"
+    },
+    {
+      "id": "cve:CVE-2026-155645",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-155645",
+      "status": "Received",
+      "published": "2026-12-18T14:18:13.127",
+      "last_modified": "2026-12-18T14:18:13.127",
+      "cvss": 9.2,
+      "severity": "CRITICAL",
+      "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-94"
+      ],
+      "cpes": [],
+      "description": "phpxmlrpc before 4.11.7 contains a PHP code injection vulnerability in Wrapper::buildWrapMethodSource that allows malicious XML-RPC servers to execute code by supplying unescaped method names. Attackers controlling or intercepting a server can return a system.listMethods name containing a single quote and PHP code, which executes via eval() when the client wraps that server.",
+      "exploited": [],
+      "references": [
+        "https://github.com/gggeek/phpxmlrpc/blob/4.11.6/src/Wrapper.php#L1023",
+        "https://github.com/gggeek/phpxmlrpc/blob/4.11.6/src/Wrapper.php#L1145-L1218",
+        "https://github.com/gggeek/phpxmlrpc/commit/3c45d8932bdd9d89ba0e4ec81dd7a6838628825c",
+        "https://github.com/gggeek/phpxmlrpc/releases/tag/4.11.7",
+        "https://github.com/gggeek/phpxmlrpc/security/advisories/GHSA-6mvh-rhx6-3rpp",
+        "https://www.vulncheck.com/advisories/phpxmlrpc-before-4.11.7-php-code-injection-via-wrapper-buildwrapmethodsource"
+      ],
+      "fetched": "2026-12-18T14:31:12Z"
     },
     {
       "id": "cve:CVE-2026-65320",
@@ -6422,6 +6611,529 @@
         "https://www.vulncheck.com/advisories/astronrpa-through-1.1.7-missing-authentication-via-scheduler-terminal-and-executor-endpoints"
       ],
       "fetched": "2026-12-18T13:31:23Z"
+    },
+    {
+      "id": "cve:CVE-2026-125488",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-125488",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:20:25.813",
+      "last_modified": "2026-12-18T14:27:54.727",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-122"
+      ],
+      "cpes": [
+        "microsoft:windows_10_1607",
+        "microsoft:windows_10_1809",
+        "microsoft:windows_10_21h2",
+        "microsoft:windows_10_22h2",
+        "microsoft:windows_11_24h2",
+        "microsoft:windows_11_25h2",
+        "microsoft:windows_11_26h1",
+        "microsoft:windows_11_26h2",
+        "microsoft:windows_server_2016",
+        "microsoft:windows_server_2019",
+        "microsoft:windows_server_2022",
+        "microsoft:windows_server_2025"
+      ],
+      "description": "Heap-based buffer overflow in Microsoft Windows Media Foundation allows an unauthorized attacker to execute code over a network.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125488"
+      ],
+      "fetched": "2026-12-18T14:31:12Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-130239",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-130239",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:21:46.500",
+      "last_modified": "2026-12-18T14:30:24.293",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-416"
+      ],
+      "cpes": [
+        "microsoft:365_apps",
+        "microsoft:microsoft_365",
+        "microsoft:office_2021",
+        "microsoft:office_2024",
+        "microsoft:office_online_server"
+      ],
+      "description": "Use after free in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130239"
+      ],
+      "fetched": "2026-12-18T14:31:12Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-130255",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-130255",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:21:49.250",
+      "last_modified": "2026-12-18T14:30:17.700",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-122"
+      ],
+      "cpes": [
+        "microsoft:365_apps",
+        "microsoft:microsoft_365",
+        "microsoft:office_2021",
+        "microsoft:office_2024",
+        "microsoft:office_online_server"
+      ],
+      "description": "Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130255"
+      ],
+      "fetched": "2026-12-18T14:31:12Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-130256",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-130256",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:21:49.447",
+      "last_modified": "2026-12-18T14:30:14.273",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-122"
+      ],
+      "cpes": [
+        "microsoft:365_apps",
+        "microsoft:microsoft_365",
+        "microsoft:office_2021",
+        "microsoft:office_2024",
+        "microsoft:office_online_server"
+      ],
+      "description": "Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130256"
+      ],
+      "fetched": "2026-12-18T14:31:12Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-130272",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-130272",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:21:52.200",
+      "last_modified": "2026-12-18T14:30:11.320",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-122"
+      ],
+      "cpes": [
+        "microsoft:365_apps",
+        "microsoft:microsoft_365",
+        "microsoft:office_2021",
+        "microsoft:office_2024",
+        "microsoft:office_online_server"
+      ],
+      "description": "Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130272"
+      ],
+      "fetched": "2026-12-18T14:31:12Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-130275",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-130275",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:21:52.703",
+      "last_modified": "2026-12-18T14:30:07.767",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-121"
+      ],
+      "cpes": [
+        "microsoft:365_apps",
+        "microsoft:microsoft_365",
+        "microsoft:office_2021",
+        "microsoft:office_2024",
+        "microsoft:office_online_server"
+      ],
+      "description": "Stack-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130275"
+      ],
+      "fetched": "2026-12-18T14:31:12Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-130277",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-130277",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:21:53.067",
+      "last_modified": "2026-12-18T14:30:03.200",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-122"
+      ],
+      "cpes": [
+        "microsoft:365_apps",
+        "microsoft:microsoft_365",
+        "microsoft:office_2021",
+        "microsoft:office_2024",
+        "microsoft:office_online_server"
+      ],
+      "description": "Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130277"
+      ],
+      "fetched": "2026-12-18T14:31:12Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-130278",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-130278",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:21:53.243",
+      "last_modified": "2026-12-18T14:30:00.160",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-122"
+      ],
+      "cpes": [
+        "microsoft:365_apps",
+        "microsoft:microsoft_365",
+        "microsoft:office_2021",
+        "microsoft:office_2024",
+        "microsoft:office_online_server"
+      ],
+      "description": "Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130278"
+      ],
+      "fetched": "2026-12-18T14:31:12Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-130288",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-130288",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:21:55.940",
+      "last_modified": "2026-12-18T14:29:51.110",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-122"
+      ],
+      "cpes": [
+        "microsoft:365_apps",
+        "microsoft:office_2021",
+        "microsoft:office_2024"
+      ],
+      "description": "Heap-based buffer overflow in Microsoft Office allows an unauthorized attacker to execute code over a network.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130288"
+      ],
+      "fetched": "2026-12-18T14:31:12Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-130293",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-130293",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:21:56.850",
+      "last_modified": "2026-12-18T14:29:48.753",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-122"
+      ],
+      "cpes": [
+        "microsoft:365_apps",
+        "microsoft:microsoft_365",
+        "microsoft:office_2021",
+        "microsoft:office_2024"
+      ],
+      "description": "Heap-based buffer overflow in Microsoft Office allows an unauthorized attacker to execute code over a network.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130293"
+      ],
+      "fetched": "2026-12-18T14:31:12Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-133373",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-133373",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:22:10.573",
+      "last_modified": "2026-12-18T14:29:32.373",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-416"
+      ],
+      "cpes": [
+        "microsoft:365_apps",
+        "microsoft:office_2021",
+        "microsoft:office_2024"
+      ],
+      "description": "Use after free in Microsoft Office allows an unauthorized attacker to execute code over a network.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-133373"
+      ],
+      "fetched": "2026-12-18T14:31:12Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-141661",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-141661",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:23:17.203",
+      "last_modified": "2026-12-18T14:27:17.297",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-787"
+      ],
+      "cpes": [
+        "microsoft:365_apps",
+        "microsoft:office_2021",
+        "microsoft:office_2024"
+      ],
+      "description": "Out-of-bounds write in Microsoft Office Visio allows an authorized attacker to execute code over a network.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141661"
+      ],
+      "fetched": "2026-12-18T14:31:12Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-141672",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-141672",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:23:18.850",
+      "last_modified": "2026-12-18T14:29:23.493",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-122"
+      ],
+      "cpes": [
+        "microsoft:365_apps",
+        "microsoft:microsoft_365",
+        "microsoft:office_2021",
+        "microsoft:office_2024"
+      ],
+      "description": "Heap-based buffer overflow in Microsoft Office allows an unauthorized attacker to execute code over a network.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141672"
+      ],
+      "fetched": "2026-12-18T14:31:12Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-150850",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-150850",
+      "status": "Deferred",
+      "published": "2026-12-18T14:18:03.833",
+      "last_modified": "2026-12-18T14:18:03.997",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-352"
+      ],
+      "cpes": [],
+      "description": "Cross-Site Request Forgery (CSRF) vulnerability in DevItems HashBar – WordPress Notification Bar hashbar-wp-notification-bar allows Cross Site Request Forgery.This issue affects HashBar – WordPress Notification Bar: from n/a before 2.0.9.",
+      "exploited": [],
+      "references": [
+        "https://patchstack.com/database/wordpress/plugin/hashbar-wp-notification-bar/vulnerability/wordpress-hashbar-wordpress-notification-bar-plugin-2-0-9-cross-site-request-forgery-csrf-vulnerability?_s_id=cve"
+      ],
+      "fetched": "2026-12-18T14:31:12Z"
+    },
+    {
+      "id": "cve:CVE-2026-152326",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-152326",
+      "status": "Deferred",
+      "published": "2026-12-18T14:18:04.823",
+      "last_modified": "2026-12-18T14:18:04.990",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-352"
+      ],
+      "cpes": [],
+      "description": "Cross-Site Request Forgery (CSRF) vulnerability in Syed Balkhi WPChat – Live Chat &amp; Messaging Widget for Customer Support smashballoon-wpchat-livechat-customer-support allows Cross Site Request Forgery.This issue affects WPChat – Live Chat &amp; Messaging Widget for Customer Support: from n/a before 1.4.8.",
+      "exploited": [],
+      "references": [
+        "https://patchstack.com/database/wordpress/plugin/smashballoon-wpchat-livechat-customer-support/vulnerability/wordpress-wpchat-live-chat-messaging-widget-for-customer-support-plugin-1-4-8-cross-site-request-forgery-csrf-vulnerability?_s_id=cve"
+      ],
+      "fetched": "2026-12-18T14:31:12Z"
+    },
+    {
+      "id": "cve:CVE-2026-155632",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-155632",
+      "status": "Received",
+      "published": "2026-12-18T14:18:09.757",
+      "last_modified": "2026-12-18T14:18:09.757",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-787"
+      ],
+      "cpes": [],
+      "description": "GuruxDLMS.c before 9.0.2608.1701 contains an out-of-bounds write vulnerability in cosem_setPushSetup() that allows remote unauthenticated attackers to corrupt heap memory via unchecked system title lengths. Attackers can supply a crafted DLMS value for Push Setup attribute 10, such as a malicious meter on an unciphered connection, to overflow 8-byte system title fields and crash the application.",
+      "exploited": [],
+      "references": [
+        "https://github.com/CaffinatedSquirrel-OG/advisories/blob/main/2026-11-gurux-dlms-c.md",
+        "https://github.com/Gurux/GuruxDLMS.c/blob/b14e6e0b5505d90a78d059f3bafd70c91b08f564/development/src/gxsetmalloc.c#L5690-L5701",
+        "https://github.com/Gurux/GuruxDLMS.c/commit/4046d8bfc70807992b6d310db24b8be2b307312f",
+        "https://www.gurux.fi/release/guruxdlmsc-9026081701",
+        "https://www.vulncheck.com/advisories/guruxdlms-c-before-9.0.2608.1701-out-of-bounds-write-via-cosem-setpushsetup"
+      ],
+      "fetched": "2026-12-18T14:31:12Z"
+    },
+    {
+      "id": "cve:CVE-2026-155634",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-155634",
+      "status": "Received",
+      "published": "2026-12-18T14:18:10.297",
+      "last_modified": "2026-12-18T14:18:10.297",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-787"
+      ],
+      "cpes": [],
+      "description": "GuruxDLMS.c before 9.0.2608.1701 contains a heap-based buffer overflow vulnerability in cosem_copyIP6Address() that allows remote unauthenticated attackers to corrupt memory by sending oversized IPv6 addresses. Attackers can supply crafted DLMS values for IPv6 Setup attributes, copied unbounded into 16-byte IN6_ADDR buffers, to corrupt heap memory and crash the application.",
+      "exploited": [],
+      "references": [
+        "https://github.com/CaffinatedSquirrel-OG/advisories/blob/main/2026-11-gurux-dlms-c.md",
+        "https://github.com/Gurux/GuruxDLMS.c/blob/b14e6e0b5505d90a78d059f3bafd70c91b08f564/development/src/gxsetmalloc.c#L2655-L2667",
+        "https://github.com/Gurux/GuruxDLMS.c/blob/b14e6e0b5505d90a78d059f3bafd70c91b08f564/development/src/gxsetmalloc.c#L2690-L2705",
+        "https://github.com/Gurux/GuruxDLMS.c/commit/4046d8bfc70807992b6d310db24b8be2b307312f",
+        "https://www.gurux.fi/release/guruxdlmsc-9026081701",
+        "https://www.vulncheck.com/advisories/guruxdlms-c-before-9.0.2608.1701-heap-buffer-overflow-via-cosem-copyip6address"
+      ],
+      "fetched": "2026-12-18T14:31:12Z"
+    },
+    {
+      "id": "cve:CVE-2026-155680",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-155680",
+      "status": "Received",
+      "published": "2026-12-18T14:18:14.940",
+      "last_modified": "2026-12-18T14:18:14.940",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-787"
+      ],
+      "cpes": [],
+      "description": "GuruxDLMS.c before 9.0.2608.1701 contains an out-of-bounds write vulnerability in apdu_parsePDU() that allows remote unauthenticated attackers to overflow the 8-byte sourceSystemTitle field via unciphered AARQ requests. Attackers can send a crafted AARQ with an oversized calling-AP-title before association to overwrite invokeID, addresses, authentication level, and password descriptor, corrupting security state or crashing the server.",
+      "exploited": [],
+      "references": [
+        "https://github.com/CaffinatedSquirrel-OG/advisories/blob/main/2026-11-gurux-dlms-c.md",
+        "https://github.com/Gurux/GuruxDLMS.c/blob/b14e6e0b5505d90a78d059f3bafd70c91b08f564/development/src/apdu.c#L1710-L1743",
+        "https://github.com/Gurux/GuruxDLMS.c/commit/4046d8bfc70807992b6d310db24b8be2b307312f",
+        "https://www.gurux.fi/release/guruxdlmsc-9026081701",
+        "https://www.vulncheck.com/advisories/guruxdlms-c-before-9.0.2608.1701-out-of-bounds-write-via-aarq-calling-ap-title"
+      ],
+      "fetched": "2026-12-18T14:31:12Z"
+    },
+    {
+      "id": "cve:CVE-2026-59108",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-59108",
+      "status": "Received",
+      "published": "2026-12-18T14:18:16.267",
+      "last_modified": "2026-12-18T14:18:16.267",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:L/VA:L/SC:L/SI:N/SA:L/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-306",
+        "CWE-647"
+      ],
+      "cpes": [],
+      "description": "An unauthenticated remote attacker who knows a person's personal \nidentification code can send a specially crafted request path that \nbypasses the configured access restrictions and reaches the internal \nadmin API. Because the token-refresh hook takes the granted scopes from \nthe request body, such a caller can also request data for scopes that \nthe person's session was never granted. As a result, the attacker can \nread the person's session information and personal data and end the \nperson's sessions; the details are under Impact. \n\n\n\nThis issue affects GovSSO-Session: from 1.1.0 through 1.9.1; TARA-GovSSO-InProxy: from 0.2.0 through 1.4.2.",
+      "exploited": [],
+      "references": [
+        "https://github.com/e-gov/GovSSO-Session/security/advisories/GHSA-ccfm-cxx2-2jmv",
+        "https://github.com/e-gov/TARA-GovSSO-InProxy/security/advisories/GHSA-5436-3pxc-cmvq"
+      ],
+      "fetched": "2026-12-18T14:31:12Z"
     },
     {
       "id": "cve:CVE-2026-133384",
@@ -9618,6 +10330,37 @@
       "fetched": "2026-12-18T13:31:23Z"
     },
     {
+      "id": "cve:CVE-2026-155679",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-155679",
+      "status": "Received",
+      "published": "2026-12-18T14:18:14.697",
+      "last_modified": "2026-12-18T14:18:14.697",
+      "cvss": 8.7,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-121"
+      ],
+      "cpes": [],
+      "description": "Kamailio before 6.0.9 and 6.1.0 before 6.1.6 contains a stack-based buffer overflow in the lcr module that allows remote unauthenticated attackers to overflow matched_gws without bounds checking. Attackers can send a SIP request whose Request-URI user part matches rules yielding over 129 gateway targets, crashing the Kamailio worker process.",
+      "exploited": [],
+      "references": [
+        "https://github.com/CaffinatedSquirrel-OG/advisories/blob/main/2026-12-kamailio-lcr.md",
+        "https://github.com/kamailio/kamailio/blob/6.1.5/src/modules/lcr/lcr_mod.c#L2341-L2350",
+        "https://github.com/kamailio/kamailio/blob/6.1.5/src/modules/lcr/lcr_mod.c#L2480-L2498",
+        "https://github.com/kamailio/kamailio/commit/2035c1586c956cee382591ffe4a80ae27dc5daf7",
+        "https://github.com/kamailio/kamailio/commit/294f25a0f9d78d38765a9782bf410604ab6b393b",
+        "https://github.com/kamailio/kamailio/commit/5b354d61de2c34680f5cee97574f906065f61cad",
+        "https://github.com/kamailio/kamailio/pull/5076",
+        "https://github.com/kamailio/kamailio/releases/tag/6.0.9",
+        "https://github.com/kamailio/kamailio/releases/tag/6.1.6",
+        "https://www.vulncheck.com/advisories/kamailio-before-6.0.9-and-6.1.6-stack-buffer-overflow-via-lcr-load-gws"
+      ],
+      "fetched": "2026-12-18T14:31:12Z"
+    },
+    {
       "id": "cve:CVE-2026-151180",
       "type": "cve",
       "source": "NVD",
@@ -11262,6 +12005,61 @@
       "fetched": "2026-12-18T13:31:23Z"
     },
     {
+      "id": "cve:CVE-2026-155638",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-155638",
+      "status": "Received",
+      "published": "2026-12-18T14:18:11.443",
+      "last_modified": "2026-12-18T14:18:11.443",
+      "cvss": 8.6,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-601"
+      ],
+      "cpes": [],
+      "description": "Coral Talk before 10.0.2 contains an open redirect vulnerability in OAuth2 state handling that allows unauthenticated attackers to bypass redirectTo validation, which only rejects values containing '//'. Attackers can send victims crafted /api/auth/<provider>?redirectTo= links so that after Google, Facebook, or OIDC login the victim's access token is sent to an attacker host, enabling account takeover.",
+      "exploited": [],
+      "references": [
+        "https://github.com/coralproject/talk/blob/v9.11.9/server/src/core/server/app/authenticators/oauth2/oauth2.ts#L199-L226",
+        "https://github.com/coralproject/talk/blob/v9.11.9/server/src/core/server/app/authenticators/oauth2/state.ts#L31-L39",
+        "https://github.com/coralproject/talk/commit/69b47115fafde6909d71c9defc39c2832c610563",
+        "https://github.com/coralproject/talk/pull/4919",
+        "https://github.com/coralproject/talk/releases/tag/v10.0.2",
+        "https://www.vulncheck.com/advisories/coral-talk-before-10.0.2-open-redirect-via-oauth2-redirectto-parameter"
+      ],
+      "fetched": "2026-12-18T14:31:12Z"
+    },
+    {
+      "id": "cve:CVE-2026-155682",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-155682",
+      "status": "Received",
+      "published": "2026-12-18T14:18:15.590",
+      "last_modified": "2026-12-18T14:18:15.590",
+      "cvss": 8.6,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-158"
+      ],
+      "cpes": [],
+      "description": "Nextcloud Server before 33.0.11, 34.0.6 and 35.0.3 contains a two-factor authentication bypass vulnerability that allows attackers with a known password to skip the second factor by appending a NUL byte to the login name. On databases comparing NUL bytes literally such as SQLite, attackers can send crafted HTTP Basic credentials to WebDAV or OCS endpoints to access files and mint permanent app passwords.",
+      "exploited": [],
+      "references": [
+        "https://github.com/nextcloud/server/blob/v35.0.2/lib/private/User/Manager.php#L248-L250",
+        "https://github.com/nextcloud/server/blob/v35.0.2/lib/private/User/Session.php#L421-L424",
+        "https://github.com/nextcloud/server/commit/f3ce964228e31e54b402d2da3ec2eb61bcc19e63",
+        "https://github.com/nextcloud/server/releases/tag/v33.0.11",
+        "https://github.com/nextcloud/server/releases/tag/v34.0.6",
+        "https://github.com/nextcloud/server/releases/tag/v35.0.3",
+        "https://www.vulncheck.com/advisories/nextcloud-server-before-33.0.11-34.0.6-and-35.0.3-two-factor-authentication-bypass-via-nul-byte"
+      ],
+      "fetched": "2026-12-18T14:31:12Z"
+    },
+    {
       "id": "cve:CVE-2026-126666",
       "type": "cve",
       "source": "NVD",
@@ -12369,6 +13167,31 @@
         "https://www.vulncheck.com/advisories/zitadel-4.0.0-before-4.20.8-account-takeover-via-password-reset-code"
       ],
       "fetched": "2026-12-18T13:31:23Z"
+    },
+    {
+      "id": "cve:CVE-2026-155240",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-155240",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-18T11:17:56.947",
+      "last_modified": "2026-12-18T14:18:07.890",
+      "cvss": 8.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:N/I:L/A:H",
+      "cwe": [
+        "CWE-269"
+      ],
+      "cpes": [],
+      "description": "Source review identified potential unauthorized node-label changes through Node Feature Discovery Operator's NodeFeatureRule conversion controller. Tenant-created namespaced rules can be copied into the API consumed by a cluster-wide node-labeling operand without checking the requester's node authority. This may influence node labels and, when enabled, taints used by scheduling or policy decisions.",
+      "exploited": [],
+      "references": [
+        "https://access.redhat.com/security/cve/CVE-2026-133354",
+        "https://access.redhat.com/security/cve/CVE-2026-155240",
+        "https://access.redhat.com/security/vulnerabilities/RHSB-2026-022",
+        "https://bugzilla.redhat.com/show_bug.cgi?id=2596832"
+      ],
+      "fetched": "2026-12-18T14:31:12Z"
     },
     {
       "id": "cve:CVE-2023-54428",
@@ -14158,6 +14981,33 @@
         "https://www.vulncheck.com/advisories/pdfmake-0.3.8-through-0.3.16-credential-header-disclosure-via-cross-origin-redirect"
       ],
       "fetched": "2026-12-18T13:31:23Z"
+    },
+    {
+      "id": "cve:CVE-2026-155635",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-155635",
+      "status": "Received",
+      "published": "2026-12-18T14:18:10.513",
+      "last_modified": "2026-12-18T14:18:10.513",
+      "cvss": 8.2,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-121"
+      ],
+      "cpes": [],
+      "description": "Osmocom osmo-sgsn before 1.13.2 built with Iu support contains a stack-based buffer overflow in iu_rab_act_ps() when copying the GTP-C user-plane GSN Address. Attackers acting as or spoofing the GGSN can return an over-long GSN Address in a Create PDP Context Response to overwrite stack memory and crash the SGSN.",
+      "exploited": [],
+      "references": [
+        "https://gitea.osmocom.org/cellular-infrastructure/osmo-sgsn/commit/0d2470dd80b26b7bf5ebb5c1c0c5db6f5901cbf0",
+        "https://gitea.osmocom.org/cellular-infrastructure/osmo-sgsn/commit/6fd7c8b7fb0be7f96de7e7c5b4d22c54642f383a",
+        "https://gitea.osmocom.org/cellular-infrastructure/osmo-sgsn/releases/tag/1.13.2",
+        "https://github.com/osmocom/osmo-sgsn/blob/1.13.1/src/sgsn/gprs_ranap.c#L227-L245",
+        "https://osmocom.org/issues/7060",
+        "https://www.vulncheck.com/advisories/osmocom-osmo-sgsn-before-1.13.2-stack-buffer-overflow-via-iu-rab-act-ps"
+      ],
+      "fetched": "2026-12-18T14:31:12Z"
     },
     {
       "id": "cve:CVE-2026-146010",
@@ -17122,6 +17972,314 @@
         "https://cwe.mitre.org/data/definitions/427.html"
       ],
       "fetched": "2026-12-18T12:31:16Z"
+    },
+    {
+      "id": "cve:CVE-2026-125486",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-125486",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:20:25.557",
+      "last_modified": "2026-12-18T14:27:51.973",
+      "cvss": 7.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-122"
+      ],
+      "cpes": [
+        "microsoft:windows_10_1607",
+        "microsoft:windows_10_1809",
+        "microsoft:windows_10_21h2",
+        "microsoft:windows_10_22h2",
+        "microsoft:windows_11_24h2",
+        "microsoft:windows_11_25h2",
+        "microsoft:windows_11_26h1",
+        "microsoft:windows_11_26h2",
+        "microsoft:windows_server_2016",
+        "microsoft:windows_server_2019",
+        "microsoft:windows_server_2022",
+        "microsoft:windows_server_2025"
+      ],
+      "description": "Heap-based buffer overflow in Microsoft Internet Messaging API allows an authorized attacker to execute code locally.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125486"
+      ],
+      "fetched": "2026-12-18T14:31:12Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-125494",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-125494",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:20:26.560",
+      "last_modified": "2026-12-18T14:28:00.547",
+      "cvss": 7.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-787"
+      ],
+      "cpes": [
+        "microsoft:windows_11_24h2",
+        "microsoft:windows_11_25h2",
+        "microsoft:windows_11_26h1",
+        "microsoft:windows_11_26h2",
+        "microsoft:windows_server_2025"
+      ],
+      "description": "Out-of-bounds write in Windows AppX Deployment Service allows an authorized attacker to elevate privileges locally.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125494"
+      ],
+      "fetched": "2026-12-18T14:31:12Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-125497",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-125497",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:20:26.970",
+      "last_modified": "2026-12-18T14:28:05.507",
+      "cvss": 7.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-416"
+      ],
+      "cpes": [
+        "microsoft:windows_10_1607",
+        "microsoft:windows_10_1809",
+        "microsoft:windows_10_21h2",
+        "microsoft:windows_10_22h2",
+        "microsoft:windows_11_24h2",
+        "microsoft:windows_11_25h2",
+        "microsoft:windows_11_26h1",
+        "microsoft:windows_11_26h2",
+        "microsoft:windows_server_2016",
+        "microsoft:windows_server_2019",
+        "microsoft:windows_server_2022",
+        "microsoft:windows_server_2025"
+      ],
+      "description": "Use after free in Microsoft Windows Codecs Library allows an unauthorized attacker to execute code locally.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125497"
+      ],
+      "fetched": "2026-12-18T14:31:12Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-125499",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-125499",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:20:27.430",
+      "last_modified": "2026-12-18T14:28:15.477",
+      "cvss": 7.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-122",
+        "CWE-197"
+      ],
+      "cpes": [
+        "microsoft:windows_10_1607",
+        "microsoft:windows_10_1809",
+        "microsoft:windows_10_21h2",
+        "microsoft:windows_10_22h2",
+        "microsoft:windows_11_24h2",
+        "microsoft:windows_11_25h2",
+        "microsoft:windows_11_26h1",
+        "microsoft:windows_11_26h2",
+        "microsoft:windows_server_2016",
+        "microsoft:windows_server_2019",
+        "microsoft:windows_server_2022",
+        "microsoft:windows_server_2025"
+      ],
+      "description": "Numeric truncation error in Windows Imaging Component allows an authorized attacker to execute code locally.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125499"
+      ],
+      "fetched": "2026-12-18T14:31:12Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-125502",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-125502",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:20:27.903",
+      "last_modified": "2026-12-18T14:26:33.280",
+      "cvss": 7.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-415"
+      ],
+      "cpes": [
+        "microsoft:windows_10_1607",
+        "microsoft:windows_10_1809",
+        "microsoft:windows_10_21h2",
+        "microsoft:windows_10_22h2",
+        "microsoft:windows_11_24h2",
+        "microsoft:windows_11_25h2",
+        "microsoft:windows_11_26h1",
+        "microsoft:windows_11_26h2",
+        "microsoft:windows_server_2016",
+        "microsoft:windows_server_2019",
+        "microsoft:windows_server_2022",
+        "microsoft:windows_server_2025"
+      ],
+      "description": "Double free in Application Information Services allows an authorized attacker to elevate privileges locally.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125502"
+      ],
+      "fetched": "2026-12-18T14:31:12Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-131660",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-131660",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:21:59.160",
+      "last_modified": "2026-12-18T14:29:35.017",
+      "cvss": 7.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-122"
+      ],
+      "cpes": [
+        "microsoft:365_apps",
+        "microsoft:microsoft_365",
+        "microsoft:office_2021",
+        "microsoft:office_2024"
+      ],
+      "description": "Heap-based buffer overflow in Microsoft Office Publisher allows an unauthorized attacker to execute code locally.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-131660"
+      ],
+      "fetched": "2026-12-18T14:31:12Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-134098",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-134098",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:22:18.917",
+      "last_modified": "2026-12-18T14:29:29.653",
+      "cvss": 7.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:C/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-416"
+      ],
+      "cpes": [
+        "microsoft:365_apps",
+        "microsoft:office_2021",
+        "microsoft:office_2024"
+      ],
+      "description": "Use after free in Microsoft Office Click-To-Run allows an authorized attacker to elevate privileges locally.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134098"
+      ],
+      "fetched": "2026-12-18T14:31:12Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-141570",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-141570",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:23:12.430",
+      "last_modified": "2026-12-18T14:29:27.410",
+      "cvss": 7.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:C/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-416"
+      ],
+      "cpes": [
+        "microsoft:365_apps",
+        "microsoft:office_2021",
+        "microsoft:office_2024"
+      ],
+      "description": "Use after free in Microsoft Office allows an authorized attacker to elevate privileges locally.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141570"
+      ],
+      "fetched": "2026-12-18T14:31:12Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-141574",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-141574",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:23:13.117",
+      "last_modified": "2026-12-18T14:27:11.163",
+      "cvss": 7.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:C/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-416"
+      ],
+      "cpes": [
+        "microsoft:365_apps"
+      ],
+      "description": "Use after free in Microsoft Office allows an authorized attacker to elevate privileges locally.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141574"
+      ],
+      "fetched": "2026-12-18T14:31:12Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-141651",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-141651",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:23:15.480",
+      "last_modified": "2026-12-18T14:27:14.777",
+      "cvss": 7.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-862"
+      ],
+      "cpes": [
+        "microsoft:365_apps",
+        "microsoft:office_2021",
+        "microsoft:office_2024"
+      ],
+      "description": "Missing authorization in Microsoft Office allows an authorized attacker to elevate privileges locally.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141651"
+      ],
+      "fetched": "2026-12-18T14:31:12Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
       "id": "cve:CVE-2026-122849",
@@ -20377,32 +21535,108 @@
       "fetched": "2026-12-18T11:31:08Z"
     },
     {
-      "id": "cve:CVE-2026-122883",
+      "id": "cve:CVE-2026-130254",
       "type": "cve",
       "source": "NVD",
-      "cve_id": "CVE-2026-122883",
+      "cve_id": "CVE-2026-130254",
       "status": "Analyzed",
-      "published": "2026-12-08T18:19:49.257",
-      "last_modified": "2026-12-17T14:27:51.890",
+      "published": "2026-12-08T18:21:49.080",
+      "last_modified": "2026-12-18T14:30:20.130",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-122"
+      ],
+      "cpes": [
+        "microsoft:365_apps",
+        "microsoft:microsoft_365",
+        "microsoft:office_2021",
+        "microsoft:office_2024",
+        "microsoft:office_online_server"
+      ],
+      "description": "Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130254"
+      ],
+      "fetched": "2026-12-18T14:31:12Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-130280",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-130280",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:21:53.587",
+      "last_modified": "2026-12-18T14:29:57.310",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-190"
+      ],
+      "cpes": [
+        "microsoft:365_apps",
+        "microsoft:microsoft_365",
+        "microsoft:office_2021",
+        "microsoft:office_2024",
+        "microsoft:office_online_server"
+      ],
+      "description": "Integer overflow or wraparound in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130280"
+      ],
+      "fetched": "2026-12-18T14:31:12Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-142560",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-142560",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-16T10:17:48.890",
+      "last_modified": "2026-12-18T14:18:02.677",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N",
+      "cwe": [
+        "CWE-416"
+      ],
+      "cpes": [],
+      "description": "Grant tables come in two versions, and domains are permitted to freely\nchange between them (subject to certain constraints).  For domains to use\nthe facility, both the \"normal\" shared pages (applicable to v1 and v2) and\nthe \"status\" pages (applicable to v2 only) need to be mapped by the domain\ninto its address space.\n\nWhen transitioning from v2 to v1, it's possible for domains to keep access\nto the status pages after those are freed.  HVM/PVH domains can keep the\npages mapped in the p2m, while PV domains can keep stale TLB entries\npointing to them.\n\nAdditionally, HVM/PVH domains can trigger a BUG_ON() during the transition\nfrom v2 -> v1.",
+      "exploited": [],
+      "references": [
+        "https://xenbits.xenproject.org/xsa/advisory-540.html",
+        "http://www.openwall.com/lists/oss-security/2026/12/15/13",
+        "http://xenbits.xen.org/xsa/advisory-540.html"
+      ],
+      "fetched": "2026-12-18T14:31:12Z"
+    },
+    {
+      "id": "cve:CVE-2026-128898",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-128898",
+      "status": "Received",
+      "published": "2026-12-18T14:18:02.150",
+      "last_modified": "2026-12-18T14:18:02.150",
       "cvss": 7.5,
       "severity": "HIGH",
       "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
       "cwe": [
-        "CWE-125"
+        "CWE-306"
       ],
-      "cpes": [
-        "microsoft:windows_server_2016",
-        "microsoft:windows_server_2019",
-        "microsoft:windows_server_2022",
-        "microsoft:windows_server_2025"
-      ],
-      "description": "Out-of-bounds read in Windows DNS allows an unauthorized attacker to disclose information over a network.",
+      "cpes": [],
+      "description": "Missing authentication for critical function vulnerability in Secomea GateManager allows Authentication Bypass.\n\nThis issue affects GateManager: 11.9.626463021;0.",
       "exploited": [],
       "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122883"
+        "https://www.secomea.com/support/cybersecurity-advisory/"
       ],
-      "fetched": "2026-12-17T14:31:10Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+      "fetched": "2026-12-18T14:31:12Z"
     },
     {
       "id": "cve:CVE-2026-122772",
@@ -24315,6 +25549,30 @@
       "fetched": "2026-12-18T13:31:23Z"
     },
     {
+      "id": "cve:CVE-2026-119788",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-119788",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-16T10:17:47.987",
+      "last_modified": "2026-12-18T14:18:01.790",
+      "cvss": 7.3,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:N",
+      "cwe": [
+        "CWE-787"
+      ],
+      "cpes": [],
+      "description": "The VM Generation ID lives at a fixed position in guest memory chosen by\nhvmloader, but the HVM_PARAM which hvmloader uses to communicates the\nlocation to the toolstack is generally writable by the guest kernel.\n\nWhen libxl comes to update the Generation ID, it maps only a single page\nof guest RAM, without checking whether the ID crosses a page boundary.",
+      "exploited": [],
+      "references": [
+        "https://xenbits.xenproject.org/xsa/advisory-539.html",
+        "http://www.openwall.com/lists/oss-security/2026/12/15/12",
+        "http://xenbits.xen.org/xsa/advisory-539.html"
+      ],
+      "fetched": "2026-12-18T14:31:12Z"
+    },
+    {
       "id": "cve:CVE-2026-146200",
       "type": "cve",
       "source": "NVD",
@@ -26358,6 +27616,56 @@
       "fetched": "2026-12-18T13:31:23Z"
     },
     {
+      "id": "cve:CVE-2026-119784",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-119784",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-16T10:17:47.560",
+      "last_modified": "2026-12-18T14:18:01.017",
+      "cvss": 7.1,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
+      "cwe": [
+        "CWE-732"
+      ],
+      "cpes": [],
+      "description": "The init-dom0less helper is used to write Xenstore entries related to\ndomUs which have been started via the dom0less feature at system boot\ndirectly by the hypervisor.\n\nThe Xenstore entries beneath the /local/domain path are all written\nwith the respective domain as the owner, resulting in those entries\nbeing writable by the domUs owning them.  When a domain is created via\nXen tools, those entries will partially be owned by dom0, in order to\navoid the domUs being able to modify them.\n\nThe wrong permissions enable the domUs to modify entries which the Xen\ntools rely on to be correct, e.g. the /local/domain/<domid>/name entry,\nwhich is used by Xen tools to translate a domain name into a domid.",
+      "exploited": [],
+      "references": [
+        "https://xenbits.xenproject.org/xsa/advisory-536.html",
+        "http://www.openwall.com/lists/oss-security/2026/12/15/9",
+        "http://xenbits.xen.org/xsa/advisory-536.html"
+      ],
+      "fetched": "2026-12-18T14:31:12Z"
+    },
+    {
+      "id": "cve:CVE-2026-155631",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-155631",
+      "status": "Received",
+      "published": "2026-12-18T14:18:09.540",
+      "last_modified": "2026-12-18T14:18:09.540",
+      "cvss": 7.1,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:A/AC:L/AT:N/PR:N/UI:N/VC:N/VI:L/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-787"
+      ],
+      "cpes": [],
+      "description": "olsrd 0.5.6 through 0.9.8 contains an out-of-bounds write vulnerability in olsr_calculate_tc_border() that uses unchecked TC message border flags as byte indexes. Unauthenticated adjacent attackers acting as symmetric neighbours can send crafted TC messages with invalid border flags to corrupt stack memory and crash the routing daemon.",
+      "exploited": [],
+      "references": [
+        "https://github.com/OLSR/olsrd/blob/v0.9.8/src/tc_set.c#L728-L762",
+        "https://github.com/OLSR/olsrd/commit/14480d50385a1f3b1b9eec1624dd965efbd07796",
+        "https://github.com/OLSR/olsrd/commit/2ea08e998338a272e24ec5d79c74f8b18c871979",
+        "https://github.com/OLSR/olsrd/pull/142",
+        "https://www.vulncheck.com/advisories/olsrd-0.5.6-through-0.9.8-out-of-bounds-write-via-olsr-calculate-tc-border"
+      ],
+      "fetched": "2026-12-18T14:31:12Z"
+    },
+    {
       "id": "cve:CVE-2026-145983",
       "type": "cve",
       "source": "NVD",
@@ -28000,18 +29308,18 @@
       "fetched": "2026-12-18T09:31:10Z"
     },
     {
-      "id": "cve:CVE-2026-122891",
+      "id": "cve:CVE-2026-125458",
       "type": "cve",
       "source": "NVD",
-      "cve_id": "CVE-2026-122891",
+      "cve_id": "CVE-2026-125458",
       "status": "Analyzed",
-      "published": "2026-12-08T18:19:49.700",
-      "last_modified": "2026-12-17T14:27:04.010",
+      "published": "2026-12-08T18:20:22.370",
+      "last_modified": "2026-12-18T14:20:53.700",
       "cvss": 7.0,
       "severity": "HIGH",
       "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
       "cwe": [
-        "CWE-362"
+        "CWE-416"
       ],
       "cpes": [
         "microsoft:windows_10_1607",
@@ -28027,12 +29335,48 @@
         "microsoft:windows_server_2022",
         "microsoft:windows_server_2025"
       ],
-      "description": "Concurrent execution using shared resource with improper synchronization ('race condition') in Windows Update Stack allows an authorized attacker to elevate privileges locally.",
+      "description": "Use after free in Windows NetBIOS allows an authorized attacker to elevate privileges locally.",
       "exploited": [],
       "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122891"
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125458"
       ],
-      "fetched": "2026-12-17T14:31:10Z",
+      "fetched": "2026-12-18T14:31:12Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-125495",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-125495",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:20:26.750",
+      "last_modified": "2026-12-18T14:28:03.087",
+      "cvss": 7.0,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-121"
+      ],
+      "cpes": [
+        "microsoft:windows_10_1607",
+        "microsoft:windows_10_1809",
+        "microsoft:windows_10_21h2",
+        "microsoft:windows_10_22h2",
+        "microsoft:windows_11_24h2",
+        "microsoft:windows_11_25h2",
+        "microsoft:windows_11_26h1",
+        "microsoft:windows_11_26h2",
+        "microsoft:windows_server_2016",
+        "microsoft:windows_server_2019",
+        "microsoft:windows_server_2022",
+        "microsoft:windows_server_2025"
+      ],
+      "description": "Stack-based buffer overflow in Windows Group Policy Preference Client allows an authorized attacker to elevate privileges locally.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125495"
+      ],
+      "fetched": "2026-12-18T14:31:12Z",
       "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
@@ -29974,7 +31318,7 @@
   ],
   "counts": {
     "news": 67,
-    "cve": 1197,
+    "cve": 1246,
     "osv": 4
   },
   "briefings": []
