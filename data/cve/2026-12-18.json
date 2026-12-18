@@ -6028,5 +6028,70 @@
       "https://www.xwiki.org/xwiki/bin/view/SecurityAdvisoryApplication/DisclosedEntries/GHSA-7gjr-m25f-xqg2"
     ],
     "fetched": "2026-12-18T15:31:15Z"
+  },
+  {
+    "id": "cve:CVE-2026-125141",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-125141",
+    "status": "Analyzed",
+    "published": "2026-12-08T18:20:20.750",
+    "last_modified": "2026-12-18T15:44:22.723",
+    "cvss": 7.0,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-367"
+    ],
+    "cpes": [
+      "microsoft:windows_11_24h2",
+      "microsoft:windows_11_25h2",
+      "microsoft:windows_11_26h1",
+      "microsoft:windows_11_26h2",
+      "microsoft:windows_server_2025"
+    ],
+    "description": "Time-of-check time-of-use (toctou) race condition in Windows Graphics Kernel allows an authorized attacker to elevate privileges locally.",
+    "exploited": [],
+    "references": [
+      "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125141"
+    ],
+    "fetched": "2026-12-18T15:46:03Z",
+    "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-125145",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-125145",
+    "status": "Analyzed",
+    "published": "2026-12-08T18:20:20.940",
+    "last_modified": "2026-12-18T15:42:04.057",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-122"
+    ],
+    "cpes": [
+      "microsoft:windows_10_1607",
+      "microsoft:windows_10_1809",
+      "microsoft:windows_10_21h2",
+      "microsoft:windows_10_22h2",
+      "microsoft:windows_11_24h2",
+      "microsoft:windows_11_25h2",
+      "microsoft:windows_11_26h1",
+      "microsoft:windows_11_26h2",
+      "microsoft:windows_server_2016",
+      "microsoft:windows_server_2019",
+      "microsoft:windows_server_2022",
+      "microsoft:windows_server_2025"
+    ],
+    "description": "Heap-based buffer overflow in Microsoft Windows Media Foundation allows an unauthorized attacker to execute code over a network.",
+    "exploited": [],
+    "references": [
+      "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125145"
+    ],
+    "fetched": "2026-12-18T15:46:03Z",
+    "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
   }
 ]

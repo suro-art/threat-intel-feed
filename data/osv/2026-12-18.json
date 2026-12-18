@@ -54,5 +54,25 @@
     "published": "2026-12-18T13:46:44Z",
     "url": "https://osv.dev/vulnerability/MAL-2026-22040",
     "fetched": "2026-12-18T14:16:01Z"
+  },
+  {
+    "id": "osv:MAL-2026-22042",
+    "type": "osv",
+    "source": "OSV.dev",
+    "osv_id": "MAL-2026-22042",
+    "ecosystem": "npm",
+    "packages": [
+      "obscura-core"
+    ],
+    "malicious": true,
+    "severity": "MALICIOUS",
+    "aliases": [
+      "GHSA-pwx2-79c7-4ggr"
+    ],
+    "title": "Malicious code in obscura-core (npm)",
+    "description": "--- _-= Per source details. Do not edit below this line.=-_ ## Source: ghsa-malware (b5f0c2dc47fae1d7954719a603eac9f566d05d7f20e8875efdb49bb571bd5a92) Any computer that has this package installed or running should be considered fully compromised. All secrets and keys stored on that computer should be rotated immediately from a different computer. The package should be removed, but as full control of the computer may have been given to an outside entity, there is no guarantee that removing the package will remove all malicious software resulting from installing it.",
+    "published": "2026-12-18T15:16:28Z",
+    "url": "https://osv.dev/vulnerability/MAL-2026-22042",
+    "fetched": "2026-12-18T15:46:03Z"
   }
 ]
