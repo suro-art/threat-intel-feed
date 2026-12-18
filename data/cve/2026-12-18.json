@@ -10308,5 +10308,296 @@
       "https://www.asus.com/security-advisory"
     ],
     "fetched": "2026-12-18T21:01:24Z"
+  },
+  {
+    "id": "cve:CVE-2026-144457",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-144457",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-04T00:19:13.790",
+    "last_modified": "2026-12-18T21:12:02.397",
+    "cvss": 7.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-121"
+    ],
+    "cpes": [],
+    "description": "CERN ROOT before 6.40.00 contains a stack-based buffer overflow vulnerability in TAuthenticate::SecureRecv() in net/auth/src/TAuthenticate.cxx, which reads a length string from the peer and receives that many bytes into a fixed 4096-byte stack buffer without checking the length against the buffer size. Attackers who control, or can intercept the connection to, a server that a ROOT client authenticates to with the legacy ROOT socket authentication, such as TSocket::CreateAuthSocket() or rootd:// connections using password (UsrPwd) authentication, can send an oversized length while the client receives the password salt, random tag or session token, overflowing the client's stack and crashing it or possibly executing code.",
+    "exploited": [],
+    "references": [
+      "https://github.com/root-project/root",
+      "https://github.com/root-project/root/commit/c031659626af57d1b9cdd7d9aebc1814d5ef365f",
+      "https://github.com/root-project/root/issues/20948",
+      "https://github.com/root-project/root/pull/20949",
+      "https://github.com/root-project/root/releases/tag/v6-40-00",
+      "https://root.cern/doc/v640/release-notes.html"
+    ],
+    "fetched": "2026-12-18T21:15:57Z"
+  },
+  {
+    "id": "cve:CVE-2026-144458",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-144458",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-04T00:19:13.977",
+    "last_modified": "2026-12-18T21:12:02.397",
+    "cvss": 8.5,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-122"
+    ],
+    "cpes": [],
+    "description": "CERN ROOT before 6.40.00 contains a heap-based buffer overflow vulnerability in the loops that decompress multi-block payloads, including TBasket::ReadBasketBuffers(), TKey::ReadObj(), TKey::ReadObjWithBuffer(), TKey::ReadObjectAny(), TKey::Read(), TTreeCacheUnzip::UnzipBuffer(), TMessage::Uncompress() and RNTupleDecompressor::Unzip(), which pass the compressed and uncompressed sizes from each block header to R__unzip() without checking them against the bytes remaining in the input and output buffers. Attackers who supply a crafted ROOT file can make R__unzip() read past the input and write decompressed data past the end of the heap buffer, crashing the application or possibly executing code.",
+    "exploited": [],
+    "references": [
+      "https://github.com/root-project/root",
+      "https://github.com/root-project/root/commit/62d7fc5c1e3b0e3cb655e08ecc6e7b956c67b38c",
+      "https://github.com/root-project/root/commit/657616fed91e2bfe1ba3672032536949379a5ded",
+      "https://github.com/root-project/root/commit/a2afbd618ca69fd616c1d5397fc70f4d4c7db23e",
+      "https://github.com/root-project/root/commit/b7ce888f12c907b4d85fe1bc81fc58a58dd43de8",
+      "https://github.com/root-project/root/commit/f16116544a8e2cf39ef94b65ae486b6302199d22",
+      "https://github.com/root-project/root/issues/20750",
+      "https://github.com/root-project/root/pull/20751",
+      "https://github.com/root-project/root/releases/tag/v6-40-00",
+      "https://root.cern/doc/v640/release-notes.html"
+    ],
+    "fetched": "2026-12-18T21:15:57Z"
+  },
+  {
+    "id": "cve:CVE-2026-144474",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-144474",
+    "status": "Deferred",
+    "published": "2026-12-04T00:19:15.687",
+    "last_modified": "2026-12-18T21:11:46.963",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-835"
+    ],
+    "cpes": [],
+    "description": "Knot Resolver 6.0.9 before 6.5.1 contains a loop with unreachable exit condition in validate_keyset() in lib/layer/validate.c, where the loop that classifies a failed DNSKEY validation for extended DNS errors iterates over the zone cut's DNSKEY RRset with an 8-bit counter although the record count is 16-bit. Remote attackers who control the authoritative server of a signed delegation and can cause the resolver to look up a name in it can return more than 255 DNSKEY records with a bogus signature, so that the counter wraps and the loop walks past the end of the RRset, crashing or hanging the kresd worker.",
+    "exploited": [],
+    "references": [
+      "https://gitlab.nic.cz/knot/knot-resolver",
+      "https://gitlab.nic.cz/knot/knot-resolver/-/commit/edf0468b2866376ebb1b847efe2c23d9edd313bc",
+      "https://gitlab.nic.cz/knot/knot-resolver/-/releases/v6.5.1",
+      "https://www.knot-resolver.cz/2026-10-22-knot-resolver-6.5.1.html"
+    ],
+    "fetched": "2026-12-18T21:15:57Z"
+  },
+  {
+    "id": "cve:CVE-2026-144475",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-144475",
+    "status": "Deferred",
+    "published": "2026-12-04T00:19:15.863",
+    "last_modified": "2026-12-18T21:11:46.963",
+    "cvss": 8.2,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-476"
+    ],
+    "cpes": [],
+    "description": "readsb before 3.16.8 contains a NULL pointer dereference vulnerability in readProxy() in net_io.c that searches a PROXY protocol v1 header for three successive spaces with memchr() without checking whether each search found one. Remote unauthenticated attackers who can connect to a network input of a readsb instance that parses PROXY headers, enabled with --net-ingest or, since 3.14.1646, --devel=readProxy, can send a PROXY line with fewer than three spaces to crash the process.",
+    "exploited": [],
+    "references": [
+      "https://github.com/wiedehopf/readsb",
+      "https://github.com/wiedehopf/readsb/commit/130c1439cb3081be1fe220370221726013a73234",
+      "https://github.com/wiedehopf/readsb/releases/tag/v3.16.8"
+    ],
+    "fetched": "2026-12-18T21:15:57Z"
+  },
+  {
+    "id": "cve:CVE-2026-144476",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-144476",
+    "status": "Deferred",
+    "published": "2026-12-04T00:19:16.043",
+    "last_modified": "2026-12-18T21:11:46.963",
+    "cvss": 8.2,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-130"
+    ],
+    "cpes": [],
+    "description": "readsb 3.14.1607 before 3.16.8 contains an improper length validation vulnerability in readAsterix() in net_io.c that trusts the length field of each ASTERIX data block without checking that it covers at least the 3-byte block header or that the block fits within the received data. Remote unauthenticated attackers who can send data to an ASTERIX input, enabled with --net-asterix-in-port or an asterix_in net-connector, can send a block with a length of zero to make readsb loop forever on the same input, causing a denial of service, or a length larger than the received data to make it decode bytes past the end of the received data.",
+    "exploited": [],
+    "references": [
+      "https://github.com/wiedehopf/readsb",
+      "https://github.com/wiedehopf/readsb/commit/91346cb5aa27e06b396134722b52a92c55140720",
+      "https://github.com/wiedehopf/readsb/releases/tag/v3.16.8"
+    ],
+    "fetched": "2026-12-18T21:15:57Z"
+  },
+  {
+    "id": "cve:CVE-2026-144477",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-144477",
+    "status": "Deferred",
+    "published": "2026-12-04T00:19:16.213",
+    "last_modified": "2026-12-18T21:11:46.963",
+    "cvss": 8.3,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:L/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-122"
+    ],
+    "cpes": [],
+    "description": "readsb 3.14.1607 before 3.16.8 contains a heap-based buffer overflow vulnerability in readFspec() in net_io.c that copies ASTERIX FSPEC and variable-length item bytes into a fixed-size heap buffer for as long as each byte has its extension (FX) bit set, without a length limit or a check against the end of the received data. Remote unauthenticated attackers who can send data to an ASTERIX input, enabled with --net-asterix-in-port or an asterix_in net-connector, can send a record with a long FX chain to write attacker-controlled bytes past the end of the buffer, crashing readsb or corrupting heap memory.",
+    "exploited": [],
+    "references": [
+      "https://github.com/wiedehopf/readsb",
+      "https://github.com/wiedehopf/readsb/commit/5141685f5ccb6d5402204608bacb6060cac849d7",
+      "https://github.com/wiedehopf/readsb/releases/tag/v3.16.8"
+    ],
+    "fetched": "2026-12-18T21:15:57Z"
+  },
+  {
+    "id": "cve:CVE-2026-144463",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-144463",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-04T17:19:14.430",
+    "last_modified": "2026-12-18T21:12:02.397",
+    "cvss": 8.6,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-269"
+    ],
+    "cpes": [],
+    "description": "Graylog before 7.0.13 and 7.1.x before 7.1.9 contains an improper privilege management vulnerability in UsersResource (graylog2-server/src/main/java/org/graylog2/rest/resources/users/UsersResource.java), which does not verify that a user managing other accounts holds the permissions being granted. The create endpoint (POST /users) applies the permissions in the request after checking only users:create, the update endpoints (PUT /users/{userId} and PUT /users/{username}/permissions) apply them after checking only users:edit and users:permissionsedit, and role assignment checks only roles:assign for each role, not the permissions the role grants. Authenticated users who hold a delegated user-management permission can create or modify an account with the wildcard permission '*' or an administrative role and gain full administrative access.",
+    "exploited": [],
+    "references": [
+      "https://github.com/Graylog2/graylog2-server",
+      "https://github.com/Graylog2/graylog2-server/commit/12bbfc0d12e99a1baab1af4b635f095967c781cf",
+      "https://github.com/Graylog2/graylog2-server/commit/95c359a0ff152c7e5b012f22721fe14efab57967",
+      "https://github.com/Graylog2/graylog2-server/commit/b9b394eadbac786e35fa29547df7c59b5005de1b",
+      "https://github.com/Graylog2/graylog2-server/pull/26883",
+      "https://github.com/Graylog2/graylog2-server/security/advisories/GHSA-w9wq-g358-3x8g"
+    ],
+    "fetched": "2026-12-18T21:15:57Z"
+  },
+  {
+    "id": "cve:CVE-2026-130230",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-130230",
+    "status": "Analyzed",
+    "published": "2026-12-08T18:21:45.653",
+    "last_modified": "2026-12-18T21:14:59.880",
+    "cvss": 7.5,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [
+      "microsoft:365_apps",
+      "microsoft:microsoft_365",
+      "microsoft:office_2021",
+      "microsoft:office_2024",
+      "microsoft:office_online_server"
+    ],
+    "description": "Use after free in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
+    "exploited": [],
+    "references": [
+      "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130230"
+    ],
+    "fetched": "2026-12-18T21:15:57Z",
+    "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-130231",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-130231",
+    "status": "Analyzed",
+    "published": "2026-12-08T18:21:45.820",
+    "last_modified": "2026-12-18T21:13:10.230",
+    "cvss": 7.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [
+      "microsoft:365_apps",
+      "microsoft:microsoft_365",
+      "microsoft:office_2021",
+      "microsoft:office_2024",
+      "microsoft:office_online_server"
+    ],
+    "description": "Use after free in Microsoft Office Excel allows an unauthorized attacker to execute code locally.",
+    "exploited": [],
+    "references": [
+      "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130231"
+    ],
+    "fetched": "2026-12-18T21:15:57Z",
+    "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-130241",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-130241",
+    "status": "Analyzed",
+    "published": "2026-12-08T18:21:46.837",
+    "last_modified": "2026-12-18T21:12:38.050",
+    "cvss": 7.0,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [
+      "microsoft:365_apps",
+      "microsoft:microsoft_365",
+      "microsoft:office_2021",
+      "microsoft:office_2024",
+      "microsoft:office_online_server"
+    ],
+    "description": "Use after free in Microsoft Office Excel allows an unauthorized attacker to execute code locally.",
+    "exploited": [],
+    "references": [
+      "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130241"
+    ],
+    "fetched": "2026-12-18T21:15:57Z",
+    "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-137719",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-137719",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-09T07:20:40.127",
+    "last_modified": "2026-12-18T21:12:02.397",
+    "cvss": 7.3,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:L/AC:L/AT:P/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-427"
+    ],
+    "cpes": [],
+    "description": "**unsupported-when-assigned** An uncontrolled Search Path Element in ASUS Touchpad driver package, allows a local, low-privileged user to execute arbitrary code with SYSTEM privileges via a crafted library placed in a user-writable installation staging directory. (This issue affects the following ASUS laptop models: X751MA/X751MD, T200TA, T300FA, X205TA/X205TAW, X453MA, T100TAF, UX303LAB/UX303LNB, T300CHI/T300CHIA, UX305FA, X553MA, T100TAL, X455LAB/X455LDB/X455LNB, TP550LAB/TP550LJ, TP300LA/TP300LD, Q502LAB, X751LAB/X751LDB/X751LNB, X751SA/X751SJ/X751SV, X555LAB/X555LDB/X555LNB, TP300LAB/TP300LDB/TP300LJ, Q302LAB, N551ZU, T100CHI, GL552JX, TP500LAB/TP500LB, N751JX/N751JW, UX301LAB, X555LJ/X555LB/X555LF, X302LA/X302LJ, X550MJ, X751MJ, X455LJ/X455LF/X455LB, N501JW, G501JW, X751LJ/X751LB/X751LX, X450MJ, N551JX/N551JW, T100TAN, G771JW, K401LB, K501LB/K501LX, X550JF/X550JX, UX305LA, E402MA/E502MA, T100HAF, UX303LB, G551JX/G551JW, N551JB, X555LI, Q551LB, X450JB, Z450LA, X555DA/X555DG, X555YA/X555YI, P552SJ/P452SJ/P452SA/P552SA, T100HA, Z550MA, E403SA, E202SA, UX303UA/UX303UB, T100HAN, GX700VO, E205SA, X751LJC, X751YI, X455YI/X455YA, X456UA/X456UJ/X456UF/X456UB, X556UA/X556UB/X556UJ/X556UF, GL552VW, N552VX, T301CA, X555UA/X555UJ/X555UB/X555UF, K501UB/K501UX, G752VL/G752VY/G752VT, UX305CA, X453SA/X553SA, N551VW, G551VW, Q503UA, E402SA/E502SA, X555SJ, Q552UB, TP300UA/Q302UA, GL752VW, X756UA/X756UB/X756UJ/X756UX, UX305UA, TP501UA/TP501UB, TP301UA/TP301UJ/Q303UA, N552VW, P453UA/P453UJ, K401UB, X302UA/X302UJ, P553UA/P553UJ, E200HA, N501VW, G501VW, N752VX, X550WA/X550WE/X550WAK/X550WEK, X540LA/X540LJ, X540SA/X540SAA, X540SC/X540SCA, PU403UA/PU403UF, X550ZE/X550ZA, P452LA/P452LJ, P552LA/P552LJ, X302UV, X456UAM/X456UV/X456UR/X456UQ, X556UAM/X556UQ/X556UR/X556UV, K501UQ/K501UXM/K501UW, X756UAM/X756UV, K401UQ, X756UQ/X756UXM/X756UW, T100CHIN, TP501UAM/TP501UQ, X540YA, X555QG/X555QA/X555BP/X555BA, X540UP, X550IU, X556UQK/X556UAK, K401UQK, X756UAK/X756UVK, X756UQK/X756UXK/X756UWK, TP501UAK/TP501UQK, P2540UA/P2540UV, P4540UQ, X556URK, E402BA/E402BP, B9440UA/B9440UAV, X550VQ, X751NA/X751NV, P2440UA/P2440UQ, X751BP, X550VXK, P5440UA/P5340UA/P5340UF/P5240UA/P5240UF/P5440UF, T103HAF, X550IK, E402WA, X411UF, W700G3P.)\n\nRefer to the 'End-of-Life Notice for ASUS Touchpad Driver' section on the ASUS Security Advisory for more information.",
+    "exploited": [],
+    "references": [
+      "https://www.asus.com/security-advisory"
+    ],
+    "fetched": "2026-12-18T21:15:57Z"
   }
 ]
