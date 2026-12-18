@@ -1945,5 +1945,419 @@
       "https://patchstack.com/database/wordpress/plugin/zephyr-project-manager/vulnerability/wordpress-zephyr-project-manager-plugin-3-3-207-php-object-injection-vulnerability?_s_id=cve"
     ],
     "fetched": "2026-12-18T08:31:15Z"
+  },
+  {
+    "id": "cve:CVE-2026-104756",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-104756",
+    "status": "Received",
+    "published": "2026-12-18T09:18:13.000",
+    "last_modified": "2026-12-18T09:18:13.000",
+    "cvss": 7.1,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
+    "cwe": [
+      "CWE-798"
+    ],
+    "cpes": [],
+    "description": "Use of Hard-coded Credentials vulnerability in Monofor Yazılım A.Ş. Monofor Identity Client allows Authentication Abuse.\n\nThis issue affects Monofor Identity Client: before 2.4.29.",
+    "exploited": [],
+    "references": [
+      "https://siberguvenlik.gov.tr/guvenlik-bildirimleri/detay/tr-26-1780"
+    ],
+    "fetched": "2026-12-18T09:31:10Z"
+  },
+  {
+    "id": "cve:CVE-2026-122033",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-122033",
+    "status": "Received",
+    "published": "2026-12-18T09:18:14.313",
+    "last_modified": "2026-12-18T09:18:14.313",
+    "cvss": 7.0,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:A/VC:N/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-125",
+      "CWE-787"
+    ],
+    "cpes": [],
+    "description": "In Eclipse OpenJ9 versions up to 0.63.1, the class-file verifier accepts the constant-pool index size as a valid index although it is one entry past the end of the constant pool.",
+    "exploited": [],
+    "references": [
+      "https://github.com/eclipse-openj9/openj9/pull/25371",
+      "https://gitlab.eclipse.org/security/cve-assignment/-/work_items/545",
+      "https://gitlab.eclipse.org/security/vulnerability-reports/-/work_items/1330"
+    ],
+    "fetched": "2026-12-18T09:31:10Z"
+  },
+  {
+    "id": "cve:CVE-2026-140858",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-140858",
+    "status": "Received",
+    "published": "2026-12-18T09:18:14.610",
+    "last_modified": "2026-12-18T09:18:14.610",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-93"
+    ],
+    "cpes": [],
+    "description": "In Eclipse Vert.x versions [4.0.0, 4.5.37] or [5.0.0, 5.2.4], a bare line feed (LF) character in the display name of an address header (`From`, `To`, `Cc`) is written verbatim into the SMTP `DATA`stream by `vertx-mail-client`, because the address setters do not validate for CR/LF characters. An unauthenticated remote attacker who controls the display name portion of an email address — for example through a contact form or registration endpoint — can forge arbitrary headers, inject a blank line to smuggle body content, or inject a line containing only `.` to terminate the DATA section early and issue arbitrary SMTP commands to the receiving server.",
+    "exploited": [],
+    "references": [
+      "https://github.com/vert-x3/vertx-mail-client/security/advisories/GHSA-hcg4-59wg-g7rw",
+      "https://gitlab.eclipse.org/security/cve-assignment/-/work_items/763"
+    ],
+    "fetched": "2026-12-18T09:31:10Z"
+  },
+  {
+    "id": "cve:CVE-2026-144443",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-144443",
+    "status": "Received",
+    "published": "2026-12-18T09:18:15.123",
+    "last_modified": "2026-12-18T09:18:15.123",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-1333",
+      "CWE-400"
+    ],
+    "cpes": [],
+    "description": "In Eclipse Vert.x versions [4.0.0, 4.5.37] or [5.0.0, 5.2.4], \n\n\n\nVert.x-Web turns a route path declaring parameters, and a virtual host declaring wildcards, into a regular expression\\\n\n\n\nthat is matched against the path and the `Host` header of every request. When a path segment declares several\\\n\n\n\nparameters that can match the same characters (e.g. `/:name.:ext`), or a virtual host declares several wildcards\\\n\n\n\n(e.g. `*.*.example.com`), the generated expression backtracks: the time needed to reject a request that almost\\\n\n\n\nmatches is polynomial in the length of the request instead of linear.\n\n\n\nThe match runs on the event loop. A remote unauthenticated client can block an event loop for seconds with a single\\\n\n\n\nrequest of a few kilobytes, delaying or preventing every other request served by that event loop.",
+    "exploited": [],
+    "references": [
+      "https://github.com/vert-x3/vertx-web/security/advisories/GHSA-473h-46xq-76wx",
+      "https://gitlab.eclipse.org/security/cve-assignment/-/work_items/759"
+    ],
+    "fetched": "2026-12-18T09:31:10Z"
+  },
+  {
+    "id": "cve:CVE-2026-144764",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-144764",
+    "status": "Received",
+    "published": "2026-12-18T09:18:15.270",
+    "last_modified": "2026-12-18T09:18:15.270",
+    "cvss": 8.6,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:A/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-20"
+    ],
+    "cpes": [],
+    "description": "Improper input validation in the Cryptshare for Outlook (Classic) add-in prior to v3.0.5 allows a remote attacker to execute arbitrary code on a user's system.",
+    "exploited": [],
+    "references": [
+      "https://docs.pointsharp.com/psa/advisories/psa-2026-013.html"
+    ],
+    "fetched": "2026-12-18T09:31:10Z"
+  },
+  {
+    "id": "cve:CVE-2026-147782",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-147782",
+    "status": "Received",
+    "published": "2026-12-18T09:18:15.387",
+    "last_modified": "2026-12-18T09:18:15.387",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-400",
+      "CWE-770"
+    ],
+    "cpes": [],
+    "description": "In Eclipse Vert.x versions [4.0.0, 4.5.37] or [5.0.0, 5.2.4], a Vert.x HTTP server accepting clear text connections lets a client upgrade an HTTP/1.1 request to HTTP/2 (`Upgrade: h2c`), which is enabled by default. The body of that first request still arrives as HTTP/1.1 and is handed to HTTP/2 stream 1 without flow control. When the application pauses the request, the server keeps reading the body and buffers it in memory without limit.\n\n\n\nAn unauthenticated client sends one upgrade request with an endless chunked body. Every byte it sends is held by the server until the request is resumed or the connection is closed.",
+    "exploited": [],
+    "references": [
+      "https://github.com/eclipse-vertx/vert.x/security/advisories/GHSA-4566-rmj6-vx36",
+      "https://gitlab.eclipse.org/security/cve-assignment/-/work_items/761"
+    ],
+    "fetched": "2026-12-18T09:31:10Z"
+  },
+  {
+    "id": "cve:CVE-2026-149239",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-149239",
+    "status": "Received",
+    "published": "2026-12-18T09:18:15.517",
+    "last_modified": "2026-12-18T09:18:15.517",
+    "cvss": 8.2,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-319"
+    ],
+    "cpes": [],
+    "description": "In Eclipse Vert.x versions [4.0.0, 4.5.37] or [5.0.0, 5.2.4], `SqlConnection.changeUser` in `vertx-mysql-client` sends the new user's password in clear text in the `COM_CHANGE_USER`packet. The password is written as plain UTF-8 in the authentication-response field, where the server expects the scrambled value for `mysql_native_password`. The server then asks for an authentication switch, which the client answers correctly, so `changeUser` succeeds and nothing looks wrong to the application. The password has already been sent by then.\n\n\n\nOn a connection without TLS, an attacker who can observe the traffic between the application and the MySQL server can read the password. Before 5.1, the default `sslMode` is `DISABLED`, so the password is exposed unless TLS is enabled explicitly. From 5.1 on, the default is `PREFERRED`, so the password is exposed only against a server that does not advertise TLS, or when `sslMode` is set to `DISABLED`.\n\n\n\nThe initial connection is not affected, because it sends a scramble computed from the handshake nonce.",
+    "exploited": [],
+    "references": [
+      "https://github.com/eclipse-vertx/vertx-sql-client/security/advisories/GHSA-836j-7v3j-hgq8",
+      "https://gitlab.eclipse.org/security/cve-assignment/-/work_items/765"
+    ],
+    "fetched": "2026-12-18T09:31:10Z"
+  },
+  {
+    "id": "cve:CVE-2026-150089",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-150089",
+    "status": "Received",
+    "published": "2026-12-18T09:18:15.647",
+    "last_modified": "2026-12-18T09:18:15.647",
+    "cvss": 8.2,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-200"
+    ],
+    "cpes": [],
+    "description": "In Eclipse Vert.x versions [4.0.0, 4.5.37] or [5.0.0, 5.2.4], `vertx-mysql-client` always advertises `CLIENT_LOCAL_FILES` in the handshake. It also treats a `0xFB` (LOCAL INFILE request) reply to any `COM_QUERY` as a valid request, not only a reply to a `LOAD DATA LOCAL` statement sent by the application. The client reads the file name chosen by the server and streams the whole file back, with no option to disable it and no allow-list or directory restriction. An ordinary `SELECT` is enough to trigger it.\n\n\n\nA malicious or compromised MySQL server can use this to read any file the client process can read, such as private keys, credentials and configuration. A man in the middle can do the same on a connection without TLS. Before 5.1, the default `sslMode`is `DISABLED`, so connections are exposed unless TLS is enabled explicitly. From 5.1 on, the default is `PREFERRED`, so a connection is exposed when the server does not advertise TLS (or an attacker strips it), when the TLS handshake fails and the client falls back to plain text, or when `sslMode` is set to `DISABLED`. With `VERIFY_CA` or `VERIFY_IDENTITY`, a man in the middle cannot impersonate the server, but a malicious or compromised server can still exploit the issue.",
+    "exploited": [],
+    "references": [
+      "https://github.com/eclipse-vertx/vertx-sql-client/security/advisories/GHSA-m744-98c5-mq76",
+      "https://gitlab.eclipse.org/security/cve-assignment/-/work_items/764"
+    ],
+    "fetched": "2026-12-18T09:31:10Z"
+  },
+  {
+    "id": "cve:CVE-2026-150158",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-150158",
+    "status": "Deferred",
+    "published": "2026-12-18T09:18:15.780",
+    "last_modified": "2026-12-18T09:18:15.933",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-352"
+    ],
+    "cpes": [],
+    "description": "Cross-Site Request Forgery (CSRF) vulnerability in Blair Williams Shortlinks by Pretty Links pretty-link allows Cross Site Request Forgery.This issue affects Shortlinks by Pretty Links: from n/a before 4.0.19.",
+    "exploited": [],
+    "references": [
+      "https://patchstack.com/database/wordpress/plugin/pretty-link/vulnerability/wordpress-shortlinks-by-pretty-links-plugin-4-0-19-cross-site-request-forgery-csrf-vulnerability?_s_id=cve"
+    ],
+    "fetched": "2026-12-18T09:31:10Z"
+  },
+  {
+    "id": "cve:CVE-2026-150818",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-150818",
+    "status": "Deferred",
+    "published": "2026-12-18T09:18:16.277",
+    "last_modified": "2026-12-18T09:18:16.490",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-352"
+    ],
+    "cpes": [],
+    "description": "Cross-Site Request Forgery (CSRF) vulnerability in Acowebs Dynamic Pricing With Discount Rules for WooCommerce aco-woo-dynamic-pricing allows Cross Site Request Forgery.This issue affects Dynamic Pricing With Discount Rules for WooCommerce: from n/a before 5.1.4.",
+    "exploited": [],
+    "references": [
+      "https://patchstack.com/database/wordpress/plugin/aco-woo-dynamic-pricing/vulnerability/wordpress-dynamic-pricing-with-discount-rules-for-woocommerce-plugin-5-1-4-cross-site-request-forgery-csrf-vulnerability?_s_id=cve"
+    ],
+    "fetched": "2026-12-18T09:31:10Z"
+  },
+  {
+    "id": "cve:CVE-2026-150845",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-150845",
+    "status": "Deferred",
+    "published": "2026-12-18T09:18:16.740",
+    "last_modified": "2026-12-18T09:18:16.943",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-352"
+    ],
+    "cpes": [],
+    "description": "Cross-Site Request Forgery (CSRF) vulnerability in Mohamed Magdy Quill Forms quillforms allows Cross Site Request Forgery.This issue affects Quill Forms: from n/a before 5.7.8.",
+    "exploited": [],
+    "references": [
+      "https://patchstack.com/database/wordpress/plugin/quillforms/vulnerability/wordpress-quill-forms-plugin-5-7-8-cross-site-request-forgery-csrf-vulnerability?_s_id=cve"
+    ],
+    "fetched": "2026-12-18T09:31:10Z"
+  },
+  {
+    "id": "cve:CVE-2026-150847",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-150847",
+    "status": "Deferred",
+    "published": "2026-12-18T09:18:16.980",
+    "last_modified": "2026-12-18T09:18:17.147",
+    "cvss": 7.1,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:L",
+    "cwe": [
+      "CWE-79"
+    ],
+    "cpes": [],
+    "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in WP Swings Ultimate Gift Cards For WooCommerce woo-gift-cards-lite allows Stored XSS.This issue affects Ultimate Gift Cards For WooCommerce: from n/a before 3.2.15.",
+    "exploited": [],
+    "references": [
+      "https://patchstack.com/database/wordpress/plugin/woo-gift-cards-lite/vulnerability/wordpress-ultimate-gift-cards-for-woocommerce-plugin-3-2-15-cross-site-scripting-xss-vulnerability?_s_id=cve"
+    ],
+    "fetched": "2026-12-18T09:31:10Z"
+  },
+  {
+    "id": "cve:CVE-2026-150886",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-150886",
+    "status": "Deferred",
+    "published": "2026-12-18T09:18:17.183",
+    "last_modified": "2026-12-18T09:18:17.357",
+    "cvss": 7.1,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:L",
+    "cwe": [
+      "CWE-79"
+    ],
+    "cpes": [],
+    "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in ACF Extended ACF Extended acf-extended allows Reflected XSS.This issue affects ACF Extended: from n/a before 0.9.3.",
+    "exploited": [],
+    "references": [
+      "https://patchstack.com/database/wordpress/plugin/acf-extended/vulnerability/wordpress-acf-extended-plugin-0-9-3-cross-site-scripting-xss-vulnerability-2?_s_id=cve"
+    ],
+    "fetched": "2026-12-18T09:31:10Z"
+  },
+  {
+    "id": "cve:CVE-2026-150961",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-150961",
+    "status": "Deferred",
+    "published": "2026-12-18T09:18:17.397",
+    "last_modified": "2026-12-18T09:18:17.560",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-352"
+    ],
+    "cpes": [],
+    "description": "Cross-Site Request Forgery (CSRF) vulnerability in weDevs WP ERP erp allows Cross Site Request Forgery.This issue affects WP ERP: from n/a before 2.0.1.",
+    "exploited": [],
+    "references": [
+      "https://patchstack.com/database/wordpress/plugin/erp/vulnerability/wordpress-wp-erp-plugin-2-0-1-cross-site-request-forgery-csrf-vulnerability?_s_id=cve"
+    ],
+    "fetched": "2026-12-18T09:31:10Z"
+  },
+  {
+    "id": "cve:CVE-2026-150988",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-150988",
+    "status": "Deferred",
+    "published": "2026-12-18T09:18:18.260",
+    "last_modified": "2026-12-18T09:18:18.463",
+    "cvss": 7.1,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:L",
+    "cwe": [
+      "CWE-79"
+    ],
+    "cpes": [],
+    "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in impleCode eCommerce Product Catalog ecommerce-product-catalog allows Reflected XSS.This issue affects eCommerce Product Catalog: from n/a before 3.7.0.",
+    "exploited": [],
+    "references": [
+      "https://patchstack.com/database/wordpress/plugin/ecommerce-product-catalog/vulnerability/wordpress-ecommerce-product-catalog-plugin-3-7-0-cross-site-scripting-xss-vulnerability?_s_id=cve"
+    ],
+    "fetched": "2026-12-18T09:31:10Z"
+  },
+  {
+    "id": "cve:CVE-2026-151678",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-151678",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-18T09:18:18.500",
+    "last_modified": "2026-12-18T09:18:18.620",
+    "cvss": 7.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-943"
+    ],
+    "cpes": [],
+    "description": "Improper neutralization of special elements in data query logic (Cypher injection) in the anyOf / allOf placeholder handling for custom queries in Neo4j Spring Data Neo4j versions 7.1.0 through 8.0.9, 8.1.0 through 8.1.3, and 8.2.0 allows a remote attacker to execute arbitrary Cypher, if the underlying repository method accepts a scalar String value instead of a collection/list. Exploitation requires an application that passes unvalidated user input to such a repository method.",
+    "exploited": [],
+    "references": [
+      "https://neo4j.com/security/CVE-2026-151678"
+    ],
+    "fetched": "2026-12-18T09:31:10Z"
+  },
+  {
+    "id": "cve:CVE-2026-153831",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-153831",
+    "status": "Received",
+    "published": "2026-12-18T09:18:22.500",
+    "last_modified": "2026-12-18T09:18:22.500",
+    "cvss": 8.3,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC:H/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-444"
+    ],
+    "cpes": [],
+    "description": "In Eclipse Vert.x versions [4.0.0,4.5.37] or [5.0.0,5.2.4], the Vert.x HTTP client handles the `100 (Continue)` and `103 (Early Hints)` interim responses, but treats any other `1xx` response (other than `101`), for instance `102 (Processing)`, as the final response of the request.\n\n\n\nWith HTTP/1.1 the request then ends and its connection is returned to the pool while the actual response is still expected. The actual response is delivered to the next request using that connection, and every following response on the connection is delivered to the wrong request.",
+    "exploited": [],
+    "references": [
+      "https://github.com/eclipse-vertx/vert.x/security/advisories/GHSA-qrvc-vq54-xxg3",
+      "https://gitlab.eclipse.org/security/cve-assignment/-/work_items/838"
+    ],
+    "fetched": "2026-12-18T09:31:10Z"
+  },
+  {
+    "id": "cve:CVE-2026-154219",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-154219",
+    "status": "Received",
+    "published": "2026-12-18T09:18:22.637",
+    "last_modified": "2026-12-18T09:18:22.637",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-400",
+      "CWE-770"
+    ],
+    "cpes": [],
+    "description": "In Eclipse Grizzly versions before 5.0.4, the HTTP/2 server does not limit the rate at which a client resets streams. A stream that the client resets with RST_STREAM frees its slot of the maximum concurrent streams at once, although its request has already been dispatched, so a remote, unauthenticated client can open and reset streams in a loop on a single connection and make the server start an unbounded number of requests (the HTTP/2 Rapid Reset pattern, CVE-2023-44487), exhausting worker threads, the task queue and heap memory.",
+    "exploited": [],
+    "references": [
+      "https://github.com/eclipse-ee4j/glassfish-grizzly/commit/a072585e22f3316d2ae399563c70ad9dd9e28cc2",
+      "https://github.com/eclipse-ee4j/glassfish-grizzly/pull/2416",
+      "https://github.com/eclipse-ee4j/glassfish-grizzly/releases/tag/5.0.4",
+      "https://gitlab.eclipse.org/security/cve-assignment/-/work_items/847",
+      "https://gitlab.eclipse.org/security/vulnerability-reports/-/work_items/1428",
+      "https://gitlab.eclipse.org/security/vulnerability-reports/-/work_items/1446",
+      "https://gitlab.eclipse.org/security/vulnerability-reports/-/work_items/866"
+    ],
+    "fetched": "2026-12-18T09:31:10Z"
   }
 ]
