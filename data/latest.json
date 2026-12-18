@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T07:15:59Z",
+  "generated": "2026-12-18T07:31:40Z",
   "window_hours": 24,
   "news": [
     {
@@ -3324,6 +3324,34 @@
         "https://www.tyconsystems.com/tpdin-sc48-20-v3-firmware"
       ],
       "fetched": "2026-12-18T02:31:29Z"
+    },
+    {
+      "id": "cve:CVE-2026-155217",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-155217",
+      "status": "Deferred",
+      "published": "2026-12-18T07:17:49.213",
+      "last_modified": "2026-12-18T07:17:49.627",
+      "cvss": 9.3,
+      "severity": "CRITICAL",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-77",
+        "CWE-78"
+      ],
+      "cpes": [],
+      "description": "A security vulnerability has been detected in Tenda HG9 and HG10 3.3.0-250113. This affects the function generic_ate of the file /bin/ate of the component ATE Factory Service. The manipulation leads to os command injection. The attack is possible to be carried out remotely. The exploit has been disclosed publicly and may be used.",
+      "exploited": [],
+      "references": [
+        "https://github.com/vuln-1/vuln/blob/main/Tenda/HG10_HG9_V3.3.0-250113/report-1.md",
+        "https://vuldb.com/cve/CVE-2026-155217",
+        "https://vuldb.com/submit/1135693",
+        "https://vuldb.com/vuln/460788",
+        "https://vuldb.com/vuln/460788/cti",
+        "https://www.tenda.com.cn/"
+      ],
+      "fetched": "2026-12-18T07:31:40Z"
     },
     {
       "id": "cve:CVE-2026-145923",
@@ -11152,6 +11180,28 @@
       "fetched": "2026-12-18T02:31:29Z"
     },
     {
+      "id": "cve:CVE-2026-105075",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-105075",
+      "status": "Deferred",
+      "published": "2026-12-18T07:17:45.433",
+      "last_modified": "2026-12-18T07:17:47.563",
+      "cvss": 8.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:N/A:L",
+      "cwe": [
+        "CWE-89"
+      ],
+      "cpes": [],
+      "description": "Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in Webnus Inc. Modern Events Calendar modern-events-calendar allows Blind SQL Injection.This issue affects Modern Events Calendar: from n/a before 7.37.0.",
+      "exploited": [],
+      "references": [
+        "https://patchstack.com/database/wordpress/plugin/modern-events-calendar/vulnerability/wordpress-modern-events-calendar-plugin-7-37-0-sql-injection-vulnerability?_s_id=cve"
+      ],
+      "fetched": "2026-12-18T07:31:40Z"
+    },
+    {
       "id": "cve:CVE-2023-54428",
       "type": "cve",
       "source": "NVD",
@@ -13674,6 +13724,50 @@
         "https://www.samba.org/samba/security/CVE-2026-151236.html"
       ],
       "fetched": "2026-12-18T06:31:14Z"
+    },
+    {
+      "id": "cve:CVE-2026-95802",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-95802",
+      "status": "Received",
+      "published": "2026-12-18T07:17:49.717",
+      "last_modified": "2026-12-18T07:17:49.717",
+      "cvss": 8.1,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-122"
+      ],
+      "cpes": [],
+      "description": "A buffer overflow vulnerability in HPE NonStop SQL/MP Comp Agent T0246 could cause a man-in-the-middle attack.",
+      "exploited": [],
+      "references": [
+        "https://support.hpe.com/hpesc/public/docDisplay?docId=hpesbns05148en_us&docLocale=en_US"
+      ],
+      "fetched": "2026-12-18T07:31:40Z"
+    },
+    {
+      "id": "cve:CVE-2026-95803",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-95803",
+      "status": "Received",
+      "published": "2026-12-18T07:17:50.020",
+      "last_modified": "2026-12-18T07:17:50.020",
+      "cvss": 8.1,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-122"
+      ],
+      "cpes": [],
+      "description": "A heap-based buffer overflow vulnerability in HPE NonStop SQL Compiler Agent on Windows may cause a man-in-the-middle attack.",
+      "exploited": [],
+      "references": [
+        "https://support.hpe.com/hpesc/public/docDisplay?docId=hpesbns05148en_us&docLocale=en_US"
+      ],
+      "fetched": "2026-12-18T07:31:40Z"
     },
     {
       "id": "cve:CVE-2026-122879",
@@ -27504,7 +27598,7 @@
   ],
   "counts": {
     "news": 67,
-    "cve": 1087,
+    "cve": 1091,
     "osv": 2
   },
   "briefings": []
