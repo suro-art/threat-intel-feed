@@ -1,1 +1,292 @@
-[]
+[
+  {
+    "id": "cve:CVE-2026-130130",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-130130",
+    "status": "Analyzed",
+    "published": "2026-12-08T18:21:22.220",
+    "last_modified": "2026-12-18T18:25:36.700",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-121"
+    ],
+    "cpes": [
+      "microsoft:365_apps",
+      "microsoft:office_2021",
+      "microsoft:office_2024"
+    ],
+    "description": "Stack-based buffer overflow in Microsoft Office Access allows an unauthorized attacker to execute code over a network.",
+    "exploited": [],
+    "references": [
+      "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130130"
+    ],
+    "fetched": "2026-12-18T18:31:19Z",
+    "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-151077",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-151077",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-16T23:17:47.960",
+    "last_modified": "2026-12-18T18:19:04.627",
+    "cvss": 9.4,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:L/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [],
+    "description": "Clone versions before 0.53 for Perl leave data held in threads::shared arrays shared with the clone, so writes to the clone change the original.\n\nClone recursively copies Perl data structures.\n\nAn element of a threads::shared array, or a shared element passed to clone directly, is read through a proxy. clone does not copy the hash, array or object such an element refers to, so the clone refers to the shared original. Past the recursion limit, an element of a shared array is kept in the clone as the proxy itself, which does not keep the array alive.\n\nWrites through the clone change the shared original in every thread. Once the shared array is freed, the clone reads and writes freed memory.",
+    "exploited": [],
+    "references": [
+      "https://github.com/cpan-authors/Clone/commit/adf1763e7e0489d89b94447846dcba46f7199af9.patch",
+      "https://metacpan.org/release/ATOOMIC/Clone-0.53/changes"
+    ],
+    "fetched": "2026-12-18T18:31:19Z"
+  },
+  {
+    "id": "cve:CVE-2026-151078",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-151078",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-16T23:17:48.070",
+    "last_modified": "2026-12-18T18:19:04.803",
+    "cvss": 9.1,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H",
+    "cwe": [
+      "CWE-416",
+      "CWE-843"
+    ],
+    "cpes": [],
+    "description": "Clone versions before 0.53 for Perl give new data a stale clone when a tied FETCH frees data already cloned and the new data reuses its address.\n\nClone recursively copies Perl data structures.\n\nclone records each copied source by its address and holds a reference to the copy but not to the source. If perl code run during the clone, such as a tied FETCH, frees a recorded source, data allocated later at the same address is given the earlier clone.\n\nThe clone can hold another record's data, or a value of another type where the source has a hash or scalar. A FETCH that frees a container clone is still walking may also cause reads of freed memory.",
+    "exploited": [],
+    "references": [
+      "https://github.com/cpan-authors/Clone/commit/6c161f28dc6042f53ca70f51c9322e19d2c94bf9.patch",
+      "https://github.com/cpan-authors/Clone/commit/ed7b74102f606615c73b88f53c90f466caa839d0.patch",
+      "https://metacpan.org/release/ATOOMIC/Clone-0.53/changes"
+    ],
+    "fetched": "2026-12-18T18:31:19Z"
+  },
+  {
+    "id": "cve:CVE-2026-151079",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-151079",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-16T23:17:48.180",
+    "last_modified": "2026-12-18T18:19:04.947",
+    "cvss": 7.5,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [],
+    "description": "Clone versions from 0.48_07 before 0.53 for Perl read freed memory when a tied FETCH changes the hash being cloned.\n\nClone recursively copies Perl data structures.\n\nclone copies a hash by walking its entries and cloning each value before it reads the entry's key. Cloning the value can run a tied FETCH. A FETCH that clears or rebuilds the source hash frees the entry and its key before they are read. From version 0.50, past the recursion limit, a FETCH that lists the hash restarts the walk, which then never ends.\n\nThe copy can get a key read from freed memory or a value stored under the wrong key, or the process can crash.",
+    "exploited": [],
+    "references": [
+      "https://github.com/cpan-authors/Clone/commit/45908c94f2a2ac419b6641316024954ae1c3230d.patch",
+      "https://github.com/cpan-authors/Clone/commit/ad0e419e2115349566671f9bbb12a252f91feeb4.patch",
+      "https://metacpan.org/release/ATOOMIC/Clone-0.53/changes"
+    ],
+    "fetched": "2026-12-18T18:31:19Z"
+  },
+  {
+    "id": "cve:CVE-2026-151080",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-151080",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-16T23:17:48.287",
+    "last_modified": "2026-12-18T18:19:05.097",
+    "cvss": 7.5,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+    "cwe": [
+      "CWE-770"
+    ],
+    "cpes": [],
+    "description": "Clone versions from 0.50_01 before 0.53 for Perl allow memory exhaustion by copying a scalar held in many slots once per slot past the recursion limit.\n\nClone recursively copies Perl data structures.\n\nPast the recursion limit, clone copies each plain scalar without checking whether it has already copied it. A scalar held in N slots becomes N separate scalars, and the clone no longer shares it the way the source does.\n\nA structure holding one large string in many slots makes a clone many times its size, which can exhaust memory.",
+    "exploited": [],
+    "references": [
+      "https://github.com/cpan-authors/Clone/commit/aec34eb53035bb530cde1878ffca38cc913c3f03.patch",
+      "https://metacpan.org/release/ATOOMIC/Clone-0.53/changes"
+    ],
+    "fetched": "2026-12-18T18:31:19Z"
+  },
+  {
+    "id": "cve:CVE-2026-151081",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-151081",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-16T23:17:48.393",
+    "last_modified": "2026-12-18T18:19:05.237",
+    "cvss": 7.5,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+    "cwe": [
+      "CWE-835"
+    ],
+    "cpes": [],
+    "description": "Clone versions from 0.48_02 before 0.53 for Perl loop until memory is exhausted when cloning a threads::shared hash that refers to itself.\n\nClone recursively copies Perl data structures.\n\nclone reads threads::shared data through its tie, and each read of a shared reference returns a new proxy. Copied data is recorded by address, so a shared hash met again is never recognised and a cycle through shared data is followed without end.",
+    "exploited": [],
+    "references": [
+      "https://github.com/cpan-authors/Clone/commit/4098992e7899418318bc654b0f1ba618f54b3784.patch",
+      "https://github.com/cpan-authors/Clone/commit/8eb659c4a14d43fdf2bb8242c85e01094f9b255f.patch",
+      "https://metacpan.org/release/ATOOMIC/Clone-0.53/changes"
+    ],
+    "fetched": "2026-12-18T18:31:19Z"
+  },
+  {
+    "id": "cve:CVE-2026-151082",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-151082",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-16T23:17:48.497",
+    "last_modified": "2026-12-18T18:19:05.380",
+    "cvss": 7.5,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+    "cwe": [
+      "CWE-401"
+    ],
+    "cpes": [],
+    "description": "Clone versions from 0.48_02 before 0.53 for Perl leak memory when cloning data with weak reference cycles dies part way.\n\nClone recursively copies Perl data structures.\n\nclone makes each weak reference in the copy strong and weakens them all once the copy is complete. If the clone dies part way, for example in a tied FETCH, that step never runs, so a cycle that is weak in the source is strong in the partial copy and is never freed.\n\nEach failed clone leaks its partial copy, so repeated failures can grow memory without bound.",
+    "exploited": [],
+    "references": [
+      "https://github.com/cpan-authors/Clone/commit/60221640fcd0379ec1fbf79b6bdd4134324b2713.patch",
+      "https://metacpan.org/release/ATOOMIC/Clone-0.53/changes"
+    ],
+    "fetched": "2026-12-18T18:31:19Z"
+  },
+  {
+    "id": "cve:CVE-2026-102526",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-102526",
+    "status": "Received",
+    "published": "2026-12-18T18:18:45.297",
+    "last_modified": "2026-12-18T18:18:45.297",
+    "cvss": 8.1,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
+    "cwe": [
+      "CWE-95"
+    ],
+    "cpes": [],
+    "description": "Application ActivityPub is an implementation of the ActivityPub protocol for XWiki. Starting in version 1.5 and prior to version 1.7.5, it is possible to create a user with a crafter username, leading to a script injection in the Activity Pub dashboard. Version 1.7.5 contains a patch. As a workaround, apply the patch manually.",
+    "exploited": [],
+    "references": [
+      "https://github.com/xwiki-contrib/application-activitypub/commit/5bbc03913e178dd898ac573721d4deffbe974e5a",
+      "https://github.com/xwiki-contrib/application-activitypub/security/advisories/GHSA-5446-j3r6-h5xp",
+      "https://jira.xwiki.org/browse/XAP-106"
+    ],
+    "fetched": "2026-12-18T18:31:19Z"
+  },
+  {
+    "id": "cve:CVE-2026-137003",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-137003",
+    "status": "Received",
+    "published": "2026-12-18T18:18:51.233",
+    "last_modified": "2026-12-18T18:18:51.233",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:A/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-306"
+    ],
+    "cpes": [],
+    "description": "Temporal Server does not apply its internode TLS settings to the HTTP API port of the internal frontend service, which allows a caller with network access to that port to bypass a configured client-certificate requirement and act as a system administrator. The internal frontend authorizes every request as a system administrator without requiring authentication information, and relies on the transport to authenticate its callers: its gRPC port uses the internode TLS settings, so when internode TLS sets requireClientAuth, only callers presenting a certificate from the internode CA can connect. Since release 1.29.0, the internal frontend also serves the HTTP API when its rpc.httpPort is non-zero, but that listener uses the public frontend's TLS settings instead of the internode settings. As a result, the HTTP port accepts a caller with no client certificate when the public frontend TLS settings do not require client authentication, accepts plaintext HTTP when no public frontend TLS settings are configured, and accepts a certificate issued by the public frontend's CA when that CA differs from the internode CA. In each case the gRPC port of the same service refuses the same caller during the TLS handshake. An accepted caller can list and register namespaces and perform any other operation the HTTP API exposes, in any namespace. The public frontend's HTTP API port is not affected, and deployments that do not run the internal frontend, or that leave its HTTP port at zero, are not exposed.",
+    "exploited": [],
+    "references": [
+      "https://github.com/temporalio/temporal/blob/v1.29.0/service/frontend/fx.go#L824-L831",
+      "https://github.com/temporalio/temporal/commit/20a637ed2e0974926d54e8b04b29fbfa615fe443",
+      "https://github.com/temporalio/temporal/pull/13567",
+      "https://github.com/temporalio/temporal/pull/13642",
+      "https://github.com/temporalio/temporal/pull/13643",
+      "https://github.com/temporalio/temporal/releases/tag/v1.31.7",
+      "https://github.com/temporalio/temporal/releases/tag/v1.32.4",
+      "https://github.com/temporalio/temporal/releases/tag/v1.33.0"
+    ],
+    "fetched": "2026-12-18T18:31:19Z"
+  },
+  {
+    "id": "cve:CVE-2026-152331",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-152331",
+    "status": "Deferred",
+    "published": "2026-12-18T18:19:07.620",
+    "last_modified": "2026-12-18T18:19:07.760",
+    "cvss": 7.1,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:L",
+    "cwe": [
+      "CWE-79"
+    ],
+    "cpes": [],
+    "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Pepro Dev. Group PeproDev Ultimate Invoice pepro-ultimate-invoice allows Stored XSS.This issue affects PeproDev Ultimate Invoice: from n/a before 3.2.53.",
+    "exploited": [],
+    "references": [
+      "https://patchstack.com/database/wordpress/plugin/pepro-ultimate-invoice/vulnerability/wordpress-peprodev-ultimate-invoice-plugin-3-2-53-cross-site-scripting-xss-vulnerability?_s_id=cve"
+    ],
+    "fetched": "2026-12-18T18:31:19Z"
+  },
+  {
+    "id": "cve:CVE-2026-152337",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-152337",
+    "status": "Deferred",
+    "published": "2026-12-18T18:19:07.963",
+    "last_modified": "2026-12-18T18:19:08.140",
+    "cvss": 7.1,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:L",
+    "cwe": [
+      "CWE-79"
+    ],
+    "cpes": [],
+    "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Booknetic Booknetic booknetic allows Reflected XSS.This issue affects Booknetic: from n/a before 6.4.0.",
+    "exploited": [],
+    "references": [
+      "https://patchstack.com/database/wordpress/plugin/booknetic/vulnerability/wordpress-booknetic-plugin-6-4-0-cross-site-scripting-xss-vulnerability?_s_id=cve"
+    ],
+    "fetched": "2026-12-18T18:31:19Z"
+  },
+  {
+    "id": "cve:CVE-2026-155266",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-155266",
+    "status": "Received",
+    "published": "2026-12-18T18:19:17.773",
+    "last_modified": "2026-12-18T18:19:17.773",
+    "cvss": 8.5,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-502"
+    ],
+    "cpes": [],
+    "description": "hiyouga/llamafactory deserializes pickle objects insecurely, which can invoke any arbitrary Python callables named in the serialized object's reduce method. Loading a crafted pickle payload could result in arbitrary code execution with the privileges of the LlamaFactory process.",
+    "exploited": [],
+    "references": [
+      "https://github.com/hiyouga/LlamaFactory/",
+      "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/IT/white/2026/va-26-352-01.json",
+      "https://www.cve.org/CVERecord?id=CVE-2026-155266"
+    ],
+    "fetched": "2026-12-18T18:31:19Z"
+  }
+]
