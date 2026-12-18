@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T22:31:44Z",
+  "generated": "2026-12-18T23:01:49Z",
   "window_hours": 24,
   "news": [
     {
@@ -653,16 +653,19 @@
       "fetched": "2026-12-18T22:16:15Z"
     },
     {
-      "id": "news:e255cd01f4983fe7",
+      "id": "news:d457d4f47937b0f7",
       "type": "news",
-      "source": "Kevin Beaumont (Mastodon)",
-      "title": "Sorted it with copilot",
-      "url": "https://cyberplace.social/@GossiTheDog/117804090856343920",
-      "published": "2026-12-17T22:49:33Z",
-      "summary": "Sorted it with copilot",
+      "source": "BleepingComputer",
+      "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+      "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+      "published": "2026-12-18T22:41:27Z",
+      "summary": "Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million individuals. [...]",
       "exploited": [],
-      "tags": [],
-      "fetched": "2026-12-17T23:01:28Z"
+      "tags": [
+        "Security",
+        "Healthcare"
+      ],
+      "fetched": "2026-12-18T23:01:49Z"
     },
     {
       "id": "news:16cdc58bc4b4c0e4",
@@ -3572,6 +3575,55 @@
         "https://www.certvde.com/en/advisories/VDE-2026-115/"
       ],
       "fetched": "2026-12-18T22:31:44Z"
+    },
+    {
+      "id": "cve:CVE-2026-118323",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-118323",
+      "status": "Deferred",
+      "published": "2026-12-04T23:16:49.740",
+      "last_modified": "2026-12-18T22:57:24.813",
+      "cvss": 9.3,
+      "severity": "CRITICAL",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-78"
+      ],
+      "cpes": [],
+      "description": "Improper neutralization of special elements used in an OS command in language-management endpoint in ZKTeco BioTime Pro versions before 2.0.2 allows remote unauthenticated attackers to execute arbitrary code via OS command injection",
+      "exploited": [],
+      "references": [
+        "https://github.com/mandiant/Vulnerability-Disclosures/blob/master/2026/MNDT-2026-0053.md",
+        "https://www.zkteco.com/en/announcement/28",
+        "https://zktecolatinoamerica.com/software/biotime-pro-2/"
+      ],
+      "fetched": "2026-12-18T23:01:49Z"
+    },
+    {
+      "id": "cve:CVE-2026-118325",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-118325",
+      "status": "Deferred",
+      "published": "2026-12-04T23:16:49.997",
+      "last_modified": "2026-12-18T22:57:24.813",
+      "cvss": 9.3,
+      "severity": "CRITICAL",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-321",
+        "CWE-329"
+      ],
+      "cpes": [],
+      "description": "Hard-coded cryptographic key and initialization vector in password reset token validation in ZKTeco BioTime Pro versions before 2.0.2 allows attackers to obtain BioTime Pro administrative access via reading sensitive constants within an executable followed by authentication bypass",
+      "exploited": [],
+      "references": [
+        "https://github.com/mandiant/Vulnerability-Disclosures/blob/master/2026/MNDT-2026-0055.md",
+        "https://www.zkteco.com/en/announcement/28",
+        "https://zktecolatinoamerica.com/software/biotime-pro-2/"
+      ],
+      "fetched": "2026-12-18T23:01:49Z"
     },
     {
       "id": "cve:CVE-2026-122186",
@@ -6846,6 +6898,62 @@
       "fetched": "2026-12-18T22:31:44Z"
     },
     {
+      "id": "cve:CVE-2026-133476",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-133476",
+      "status": "Deferred",
+      "published": "2026-11-19T22:18:04.370",
+      "last_modified": "2026-12-18T22:32:08.437",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-424"
+      ],
+      "cpes": [],
+      "description": "In Dolibarr before 24.0.3, dolForgeSQLCriteriaCallback() in htdocs/core/lib/functions.lib.php allows account takeover because it strips only a single table-name prefix from a Universal Search Filter (sqlfilters) operand before checking it against the forbidden-field denylist (pass, pass_crypted, api_key). MariaDB and MySQL accept a two-level qualification such as schema.alias.column, so an operand of the form dolibarr.u.pass_crypted survives the check and is emitted into the WHERE clause. A remote authenticated user holding only the holiday read and readall permissions, which confer no user-management or administrative access, can use the resulting boolean oracle at GET /api/index.php/holidays to recover any user's bcrypt password hash and api_key one character at a time, including an administrator's. Because api_key is accepted directly by the REST API as a bearer credential, this yields full administrative control of the application. This bypasses the fix for CVE-2026-89012, which added only a strtolower() call and did not address prefix depth. The same denylist also omits pass_temp, which stores a password in cleartext, as well as national_registration_number, salary, birth, address, personal_mobile and note_private.",
+      "exploited": [],
+      "references": [
+        "https://github.com/Dolibarr/dolibarr/blob/24.0.3/ChangeLog",
+        "https://github.com/Dolibarr/dolibarr/commit/725d20884d93b46f07b66a93071d3229b870865f",
+        "https://github.com/Dolibarr/dolibarr/commit/7a04d9c970e45e15d29c91e6f5a34a262c6c51c8",
+        "https://github.com/Dolibarr/dolibarr/releases/tag/24.0.3",
+        "https://tajapps.com/advisories/TAJ-2026-002/",
+        "https://tajapps.com/advisories/TAJ-2026-002/"
+      ],
+      "fetched": "2026-12-18T23:01:49Z"
+    },
+    {
+      "id": "cve:CVE-2026-126533",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-126533",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-09T07:20:26.420",
+      "last_modified": "2026-12-18T22:56:15.897",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-918"
+      ],
+      "cpes": [],
+      "description": "A security issue was discovered in Kubernetes where an authenticated user who can create resources and control Services, Pods, or Nodes may be able to obtain the kube-controller-manager garbage collector's service account token. The garbage collector can get, list, watch, update, patch, and delete any resource in the cluster, including Secrets in every namespace. The issue is triggered by a crafted owner reference on an object the user creates; setting owner references requires no permission beyond creating the object. The garbage collector looks up the owner named in that reference through the k8s.io/client-go metadata client, and a crafted name can redirect the lookup to the pods, services, or nodes proxy subresource. Clusters are not affected if the garbage collector is disabled, if kube-controller-manager runs with --use-service-account-credentials=false and authenticates to the API server with a client certificate, or if kube-controller-manager cannot open network connections to anything other than the API server. Other components that pass user-controlled names or namespaces to the k8s.io/client-go metadata client may also be affected. This issue affects kube-controller-manager versions 1.37.0 through 1.37.3, 1.36.0 through 1.36.7, and 1.35.11 and earlier, back to at least 1.12.0, and k8s.io/client-go versions 0.37.0 through 0.37.3, 0.36.0 through 0.36.7, and 0.35.11 and earlier, back to at least 0.16.0.",
+      "exploited": [],
+      "references": [
+        "https://github.com/kubernetes/kubernetes/issues/144790",
+        "https://github.com/kubernetes/kubernetes/pull/144791",
+        "https://github.com/kubernetes/kubernetes/pull/144793",
+        "https://github.com/kubernetes/kubernetes/pull/144794",
+        "https://github.com/kubernetes/kubernetes/pull/144795",
+        "https://groups.google.com/g/kubernetes-security-announce/c/i2_GDfSIzrw",
+        "https://www.openwall.com/lists/oss-security/2026/12/08/18",
+        "http://www.openwall.com/lists/oss-security/2026/12/08/18"
+      ],
+      "fetched": "2026-12-18T23:01:49Z"
+    },
+    {
       "id": "cve:CVE-2026-142705",
       "type": "cve",
       "source": "NVD",
@@ -8582,6 +8690,140 @@
         "https://lists.debian.org/debian-lts-announce/2026/12/msg00028.html"
       ],
       "fetched": "2026-12-18T22:31:44Z"
+    },
+    {
+      "id": "cve:CVE-2026-138346",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-138346",
+      "status": "Deferred",
+      "published": "2026-11-29T07:18:00.653",
+      "last_modified": "2026-12-18T22:32:08.437",
+      "cvss": 8.7,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:N",
+      "cwe": [
+        "CWE-639"
+      ],
+      "cpes": [],
+      "description": "In Y Soft SAFEQ Cloud PC Client for Windows and macOS before 2026.09.03.4, under specific conditions, an attacker who already has access to a workstation running the PC Client, and who has specific knowledge of the customer's environment and the targeted workstation, could access files on another workstation running the PC Client within the same organization, including locally stored print jobs (local storage or hybrid mode). Access from outside the customer's organization is not possible.",
+      "exploited": [],
+      "references": [
+        "https://docs.ysoft.cloud/docs/latest/safeq-cloud/security-advisory-safeq-cloud-client-update-for-y-soft-safeq-cloud-october-2026"
+      ],
+      "fetched": "2026-12-18T23:01:49Z"
+    },
+    {
+      "id": "cve:CVE-2026-118324",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-118324",
+      "status": "Deferred",
+      "published": "2026-12-04T23:16:49.873",
+      "last_modified": "2026-12-18T22:57:24.813",
+      "cvss": 8.7,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-340"
+      ],
+      "cpes": [],
+      "description": "Generation of predictable numbers or identifiers in Django secret key generation in ZKTeco BioTime versions before 2.0.2 allows remote attackers to gain BioTime Pro administrative access via session credential falsification through forging",
+      "exploited": [],
+      "references": [
+        "https://github.com/mandiant/Vulnerability-Disclosures/blob/master/2026/MNDT-2026-0054.md",
+        "https://www.zkteco.com/en/announcement/28",
+        "https://zktecolatinoamerica.com/software/biotime-pro-2/"
+      ],
+      "fetched": "2026-12-18T23:01:49Z"
+    },
+    {
+      "id": "cve:CVE-2026-130895",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-130895",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-10T16:17:31.550",
+      "last_modified": "2026-12-18T22:56:15.897",
+      "cvss": 8.7,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:A/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-306"
+      ],
+      "cpes": [],
+      "description": "A vulnerability was reported in Lenovo Smartdeu PC application, distributed exclusively in the Chinese market, where an improperly protected WebSocket service could allow an attacker on the local network to execute arbitrary code.",
+      "exploited": [],
+      "references": [
+        "https://iknow.lenovo.com.cn/detail/443374"
+      ],
+      "fetched": "2026-12-18T23:01:49Z"
+    },
+    {
+      "id": "cve:CVE-2026-130897",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-130897",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-10T16:17:31.923",
+      "last_modified": "2026-12-18T22:56:15.897",
+      "cvss": 8.7,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:A/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-306"
+      ],
+      "cpes": [],
+      "description": "A vulnerability was reported in Lenovo Smartdeu PC application, distributed exclusively in the Chinese market, where insufficient authorization controls could allow an attacker on the local network to execute arbitrary code.",
+      "exploited": [],
+      "references": [
+        "https://iknow.lenovo.com.cn/detail/443374"
+      ],
+      "fetched": "2026-12-18T23:01:49Z"
+    },
+    {
+      "id": "cve:CVE-2026-130898",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-130898",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-10T16:17:32.110",
+      "last_modified": "2026-12-18T22:56:15.897",
+      "cvss": 8.7,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:A/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-306"
+      ],
+      "cpes": [],
+      "description": "A vulnerability was reported in Lenovo Smartedu PC application, distributed exclusively in the Chinese market, where an improperly protected WebSocket service could allow an attacker on the local network to execute arbitrary code.",
+      "exploited": [],
+      "references": [
+        "https://iknow.lenovo.com.cn/detail/443374"
+      ],
+      "fetched": "2026-12-18T23:01:49Z"
+    },
+    {
+      "id": "cve:CVE-2026-130900",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-130900",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-10T16:17:32.297",
+      "last_modified": "2026-12-18T22:56:15.897",
+      "cvss": 8.7,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:A/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-1327"
+      ],
+      "cpes": [],
+      "description": "A vulnerability was reported in Lenovo Emulator Application, distributed exclusively in the Chinese market, where an insecure configuration could allow an unauthenticated attacker on the local network to connect to emulated Android devices via Android Debug Bridge (adb).",
+      "exploited": [],
+      "references": [
+        "https://iknow.lenovo.com.cn/detail/443377"
+      ],
+      "fetched": "2026-12-18T23:01:49Z"
     },
     {
       "id": "cve:CVE-2026-155359",
@@ -10793,6 +11035,30 @@
       "fetched": "2026-12-18T22:01:21Z"
     },
     {
+      "id": "cve:CVE-2026-118326",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-118326",
+      "status": "Deferred",
+      "published": "2026-12-04T23:16:50.127",
+      "last_modified": "2026-12-18T22:57:24.813",
+      "cvss": 8.3,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-22"
+      ],
+      "cpes": [],
+      "description": "Improper limitation of a pathname to a restricted directory in attendance photo upload workflow in ZKTeco BioTime Pro versions before 2.0.2 allows remote attackers to execute arbitrary code as NT AUTHORITY\\SYSTEM via path traversal to overwrite arbitrary executables or configuration files",
+      "exploited": [],
+      "references": [
+        "https://github.com/mandiant/Vulnerability-Disclosures/blob/master/2026/MNDT-2026-0056.md",
+        "https://www.zkteco.com/en/announcement/28",
+        "https://zktecolatinoamerica.com/software/biotime-pro-2/"
+      ],
+      "fetched": "2026-12-18T23:01:49Z"
+    },
+    {
       "id": "cve:CVE-2026-142765",
       "type": "cve",
       "source": "NVD",
@@ -11844,6 +12110,30 @@
       "fetched": "2026-12-18T22:01:21Z"
     },
     {
+      "id": "cve:CVE-2026-138600",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-138600",
+      "status": "Deferred",
+      "published": "2026-11-30T04:17:16.453",
+      "last_modified": "2026-12-18T22:32:08.437",
+      "cvss": 8.1,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
+      "cwe": [
+        "CWE-862"
+      ],
+      "cpes": [],
+      "description": "PteroCA pterodactyl-addon (aka the pteroca-com/pterodactyl-addon Composer package) before 0.1.4 allows a non-admin user to mint an API key for any account.",
+      "exploited": [],
+      "references": [
+        "https://github.com/PteroCA-Org/pterodactyl-addon/commit/f60dfd089732b8b208b26e310fd5e4dd5fca0c4c",
+        "https://github.com/PteroCA-Org/pterodactyl-addon/security/advisories/GHSA-77vh-c4jh-rv29",
+        "https://packagist.org/packages/pteroca-com/pterodactyl-addon"
+      ],
+      "fetched": "2026-12-18T23:01:49Z"
+    },
+    {
       "id": "cve:CVE-2026-109489",
       "type": "cve",
       "source": "NVD",
@@ -11962,6 +12252,35 @@
         "https://github.com/ray-project/ray/security/advisories/GHSA-3pfc-79r8-p8r7"
       ],
       "fetched": "2026-12-18T22:01:21Z"
+    },
+    {
+      "id": "cve:CVE-2026-124275",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-124275",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-09T07:20:22.740",
+      "last_modified": "2026-12-18T22:56:15.897",
+      "cvss": 8.0,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:H/PR:H/UI:N/S:C/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-362"
+      ],
+      "cpes": [],
+      "description": "A security issue was discovered in Kubernetes where an authenticated user who can create or update a CustomResourceDefinition, and read its custom resources, may be able to execute arbitrary code as the kube-apiserver process. The vulnerable code path is reached only through a CustomResourceDefinition whose additionalPrinterColumns[].jsonPath uses the JSONPath range keyword, where concurrent Table-format reads of its custom resources cause a data race in the k8s.io/client-go JSONPath evaluator. Exploitation to code execution depends on the exact kube-apiserver binary and CPU architecture; the same issue may also crash kube-apiserver, causing a denial of service, on any build. Other components that use k8s.io/client-go/util/jsonpath and share a parsed JSONPath across goroutines may also be affected. This issue affects kube-apiserver versions 1.37.0 through 1.37.3, 1.36.0 through 1.36.7, and 1.35.11 and earlier, back to 1.11, and k8s.io/client-go versions 0.37.0 through 0.37.3, 0.36.0 through 0.36.7, and 0.35.11 and earlier.",
+      "exploited": [],
+      "references": [
+        "https://github.com/kubernetes/kubernetes/issues/144789",
+        "https://github.com/kubernetes/kubernetes/pull/144792",
+        "https://github.com/kubernetes/kubernetes/pull/144796",
+        "https://github.com/kubernetes/kubernetes/pull/144797",
+        "https://github.com/kubernetes/kubernetes/pull/144798",
+        "https://groups.google.com/g/kubernetes-security-announce/c/h0JlheCtCpk",
+        "https://www.openwall.com/lists/oss-security/2026/12/08/19",
+        "http://www.openwall.com/lists/oss-security/2026/12/08/19"
+      ],
+      "fetched": "2026-12-18T23:01:49Z"
     },
     {
       "id": "cve:CVE-2026-97389",
@@ -12799,42 +13118,6 @@
         "https://github.com/voidzero-dev/vite-plus/security/advisories/GHSA-5qr3-w62x-jmwx"
       ],
       "fetched": "2026-12-18T22:01:21Z"
-    },
-    {
-      "id": "cve:CVE-2026-125478",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-125478",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:20:24.410",
-      "last_modified": "2026-12-17T22:43:45.537",
-      "cvss": 7.8,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-122"
-      ],
-      "cpes": [
-        "microsoft:windows_10_1607",
-        "microsoft:windows_10_1809",
-        "microsoft:windows_10_21h2",
-        "microsoft:windows_10_22h2",
-        "microsoft:windows_11_24h2",
-        "microsoft:windows_11_25h2",
-        "microsoft:windows_11_26h1",
-        "microsoft:windows_11_26h2",
-        "microsoft:windows_server_2016",
-        "microsoft:windows_server_2019",
-        "microsoft:windows_server_2022",
-        "microsoft:windows_server_2025"
-      ],
-      "description": "Heap-based buffer overflow in Microsoft Color Management allows an unauthorized attacker to execute code locally.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125478"
-      ],
-      "fetched": "2026-12-17T22:45:56Z",
-      "changes": "NVD Initial Analysis: added CVSS V3.1 score, affected products (CPE), reference tags"
     },
     {
       "id": "cve:CVE-2026-147838",
@@ -16377,6 +16660,29 @@
       "fetched": "2026-12-18T22:01:21Z"
     },
     {
+      "id": "cve:CVE-2026-120652",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-120652",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-10T16:17:31.140",
+      "last_modified": "2026-12-18T22:56:15.897",
+      "cvss": 7.3,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:L/AC:H/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-290"
+      ],
+      "cpes": [],
+      "description": "An authentication bypass vulnerability was discovered in Lenovo Vantage, Lenovo Commercial Vantage, and Lenovo Baiying that could allow a local authenticated user to execute code with elevated privileges.",
+      "exploited": [],
+      "references": [
+        "https://iknow.lenovo.com.cn/detail/443375",
+        "https://support.lenovo.com/us/en/product_security/LEN-226775"
+      ],
+      "fetched": "2026-12-18T23:01:49Z"
+    },
+    {
       "id": "cve:CVE-2026-149223",
       "type": "cve",
       "source": "NVD",
@@ -18419,6 +18725,50 @@
       "fetched": "2026-12-18T22:31:44Z"
     },
     {
+      "id": "cve:CVE-2026-138345",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-138345",
+      "status": "Deferred",
+      "published": "2026-11-29T06:17:52.567",
+      "last_modified": "2026-12-18T22:32:08.437",
+      "cvss": 7.1,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
+      "cwe": [
+        "CWE-276"
+      ],
+      "cpes": [],
+      "description": "Y Soft SAFEQ Cloud PC Client for Windows before 2026.09.03.4, when installed or reinstalled with the /USESERVICEACCOUNT or /RESETCONFIG option, assigns overly permissive permissions to its local data folder under C:\\ProgramData, granting all local users read and write access. On multi-user systems such as Remote Desktop Session Host servers or shared workstations, a local low-privileged user can read or modify data stored by the PC Client for other users, including print jobs, client configuration, and downloaded update files.",
+      "exploited": [],
+      "references": [
+        "https://docs.ysoft.cloud/docs/latest/safeq-cloud/security-advisory-safeq-cloud-client-update-for-y-soft-safeq-cloud-october-2026"
+      ],
+      "fetched": "2026-12-18T23:01:49Z"
+    },
+    {
+      "id": "cve:CVE-2026-130896",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-130896",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-10T16:17:31.750",
+      "last_modified": "2026-12-18T22:56:15.897",
+      "cvss": 7.1,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:A/AC:L/AT:N/PR:N/UI:N/VC:H/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-200"
+      ],
+      "cpes": [],
+      "description": "A vulnerability was reported in Lenovo Smartdeu PC application, distributed exclusively in the Chinese market, where an improperly protected WebSocket service could allow an attacker on the local network to obtain sensitive authentication information.",
+      "exploited": [],
+      "references": [
+        "https://iknow.lenovo.com.cn/detail/443374"
+      ],
+      "fetched": "2026-12-18T23:01:49Z"
+    },
+    {
       "id": "cve:CVE-2026-138269",
       "type": "cve",
       "source": "NVD",
@@ -19151,32 +19501,51 @@
       "fetched": "2026-12-18T22:31:44Z"
     },
     {
-      "id": "cve:CVE-2026-125480",
+      "id": "cve:CVE-2026-134935",
       "type": "cve",
       "source": "NVD",
-      "cve_id": "CVE-2026-125480",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:20:24.650",
-      "last_modified": "2026-12-17T22:34:57.913",
+      "cve_id": "CVE-2026-134935",
+      "status": "Deferred",
+      "published": "2026-11-23T08:17:14.790",
+      "last_modified": "2026-12-18T22:32:08.437",
       "cvss": 7.0,
       "severity": "HIGH",
       "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
       "cwe": [
-        "CWE-416"
+        "CWE-59"
       ],
-      "cpes": [
-        "microsoft:windows_11_24h2",
-        "microsoft:windows_11_25h2",
-        "microsoft:windows_11_26h1",
-        "microsoft:windows_11_26h2"
-      ],
-      "description": "Use after free in Windows Isolation Session Service allows an authorized attacker to elevate privileges locally.",
+      "cpes": [],
+      "description": "The dell-xps-touchpad-haptics package before 1.0.0-4 for Omarchy allows local users to change ownership of a root-owned file by making their own .config/omarchy/dell-haptic.conf file a symlink to that target file.",
       "exploited": [],
       "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125480"
+        "https://github.com/omacom/omarchy-pkgs/pull/497",
+        "https://www.piratemoo.com/haptics-havoc-an-omarchy-lpe/"
       ],
-      "fetched": "2026-12-17T22:45:56Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+      "fetched": "2026-12-18T23:01:49Z"
+    },
+    {
+      "id": "cve:CVE-2026-138341",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-138341",
+      "status": "Deferred",
+      "published": "2026-11-29T05:18:12.593",
+      "last_modified": "2026-12-18T22:32:08.437",
+      "cvss": 7.0,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-424"
+      ],
+      "cpes": [],
+      "description": "In KDE Smb4K before 4.0.7, the mount helper allows mounting shares with an SMB protocol version before 2.1 (e.g., version 1). NOTE: this issue exists because of an incomplete fix for CVE-2025-66003.",
+      "exploited": [],
+      "references": [
+        "https://invent.kde.org/network/smb4k/",
+        "https://invent.kde.org/network/smb4k/-/commit/9cf2419fa44821143783daac846e616d88063864",
+        "https://wiki.samba.org/index.php/UNIX_Extensions"
+      ],
+      "fetched": "2026-12-18T23:01:49Z"
     },
     {
       "id": "cve:CVE-2026-155370",
@@ -19445,32 +19814,12 @@
       "published": "2026-12-18T19:51:41Z",
       "url": "https://osv.dev/vulnerability/MAL-2026-22060",
       "fetched": "2026-12-18T20:15:59Z"
-    },
-    {
-      "id": "osv:GHSA-w8m6-r35w-9xrq",
-      "type": "osv",
-      "source": "OSV.dev",
-      "osv_id": "GHSA-w8m6-r35w-9xrq",
-      "ecosystem": "Packagist",
-      "packages": [
-        "baserproject/basercms"
-      ],
-      "malicious": false,
-      "severity": "HIGH",
-      "aliases": [
-        "CVE-2026-59872"
-      ],
-      "title": "baserCMS Admin API SQL injection via unvalidated query conditions",
-      "description": "## Affected versions - baserCMS 5.2.x (confirmed on latest 5.2.x branch as of 2026-05) - Likely affects all 5.x versions ## Vulnerability Description `UploaderFilesService::createAdminIndexConditions()` accepts a raw `conditions` array from user-supplied query parameters and passes it directly to CakePHP's `Query::where()` without any allowlist validation or escaping. **Endpoint:** `GET /baser/api/admin/bc-uploader/uploader_files/index.json` ### Vulnerable code path **File:** `plugins/bc-uploader/src/Service/UploaderFilesService.php` ```php // Line 100–103: user-controlled conditions extracted from request params $conditionsTmp = []; if(!empty($params['conditions'])) { $conditionsTmp = $params['conditions']; // ← raw array from query string unset($params['conditions']); } // Line 135: merged with system conditions (no sanitization) return array_merge_recursive($conditionsTmp, $conditions); // Line 78–81: merged result passed directly to ORM $conditions = $this->createAdminIndexConditions($params); $query = $this->UploaderFiles->find() ->order(['created DESC']) ->where($conditions); // ← raw SQL injected here ``` **Controller** (`plugins/bc-uploader/src/Controller/Api/Admin/UploaderFilesController.php`, line 44): ```php 'uploaderFiles' => $this->paginate($service->getIndex($this->request->getQueryParams())) ``` `getQueryParams()` is passed to the service without any sanitization. When an attacker supplies `conditions[]= `, CakePHP ORM treats the array element as a raw SQL expr",
-      "published": "2026-12-17T22:23:37Z",
-      "url": "https://osv.dev/vulnerability/GHSA-w8m6-r35w-9xrq",
-      "fetched": "2026-12-17T22:45:56Z"
     }
   ],
   "counts": {
     "news": 48,
-    "cve": 745,
-    "osv": 14
+    "cve": 761,
+    "osv": 13
   },
   "briefings": []
 }
