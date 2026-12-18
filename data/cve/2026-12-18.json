@@ -7448,5 +7448,348 @@
     ],
     "fetched": "2026-12-18T17:01:31Z",
     "changes": "NVD Initial Analysis: added CVSS V3.1 score, affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-118977",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-118977",
+    "status": "Awaiting Analysis",
+    "published": "2026-11-19T20:17:20.080",
+    "last_modified": "2026-12-18T17:10:54.110",
+    "cvss": 7.3,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:N/VI:H/VA:N/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-639",
+      "CWE-863"
+    ],
+    "cpes": [],
+    "description": "Authorization bypass through a user-controlled key in the PuppetDB facts terminus used by Puppet Server allows a client holding any valid agent certificate to overwrite the facts, including trusted facts, that PuppetDB stores for a different node. In Puppet Enterprise deployments where task permissions are scoped to node groups defined by facts or trusted facts, this can allow a user to run tasks on nodes outside their permitted scope.",
+    "exploited": [],
+    "references": [
+      "https://portal.perforce.com/s/cve/a91Qi000003KDx3IAG/crossnode-trusted-facts-overwrite-in-puppetdb-facts-terminus"
+    ],
+    "fetched": "2026-12-18T17:16:20Z"
+  },
+  {
+    "id": "cve:CVE-2026-135888",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-135888",
+    "status": "Awaiting Analysis",
+    "published": "2026-11-25T13:17:28.230",
+    "last_modified": "2026-12-18T17:10:54.110",
+    "cvss": 9.2,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:H/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-22",
+      "CWE-306"
+    ],
+    "cpes": [],
+    "description": "Directory traversal vulnerability in the custom-homepage asset endpoint (/__api__/custom/home/) \nallows remote attackers to read arbitrary files readable by the Package Manager service account via a filesystem path appended to the request URI in Posit Software, PBC Posit Package Manager: \n\n\n\n\n\n  *  before 2025.09.6,\n  *  2025.12.x before 2025.12.4\n  *  2026.04.x before 2026.04.4\n  *  2026.05.x before 2026.05.2\n  *  2026.06.x before 2026.06.2\n  *  2026.08.x before 2026.08.2\n  *  2026.09.x before 2026.09.2\n  *  2026.10.x before 2026.10.2\n  *  2026.11.x before 2026.11.2\n\n\n\n\n\n\n\n\nNOTE: In the default configuration, where Server.LandingPage is unset, request paths are resolved from the filesystem root, so no directory-traversal sequences are required and exploitation is not detected by scanners that test only for ../ sequences.",
+    "exploited": [],
+    "references": [
+      "https://docs.posit.co/announcements/posts/PSA-2026-0004.html",
+      "https://docs.posit.co/rspm/news/package-manager/#posit-package-manager-2026.11.2",
+      "https://trust.posit.co/updates"
+    ],
+    "fetched": "2026-12-18T17:16:20Z"
+  },
+  {
+    "id": "cve:CVE-2026-85253",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-85253",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-02T15:17:29.983",
+    "last_modified": "2026-12-18T17:10:54.110",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-23"
+    ],
+    "cpes": [],
+    "description": "This vulnerability impacts all versions of IdentityIQ and allows an unauthenticated attacker to access protected application resources and pages.",
+    "exploited": [],
+    "references": [
+      "https://www.sailpoint.com/security-advisories/sailpoint-identityiq-authorization-bypass-and-path-traversal-vulnerability-cve-2026-85253"
+    ],
+    "fetched": "2026-12-18T17:16:20Z"
+  },
+  {
+    "id": "cve:CVE-2026-130140",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-130140",
+    "status": "Analyzed",
+    "published": "2026-12-08T18:21:23.960",
+    "last_modified": "2026-12-18T17:14:00.997",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [
+      "microsoft:365_apps",
+      "microsoft:office_2021",
+      "microsoft:office_2024"
+    ],
+    "description": "Use after free in Microsoft Office allows an unauthorized attacker to execute code over a network.",
+    "exploited": [],
+    "references": [
+      "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130140"
+    ],
+    "fetched": "2026-12-18T17:16:20Z",
+    "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-127315",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-127315",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-08T23:18:19.743",
+    "last_modified": "2026-12-18T17:10:54.110",
+    "cvss": 8.5,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-915"
+    ],
+    "cpes": [],
+    "description": "An improper authorization (mass assignment) flaw in the hosted PX-Central service could allow an authenticated user with administrator privileges to elevate their role to a platform-level administrator. The issue has been fixed in the hosted service; no customer action is required.",
+    "exploited": [],
+    "references": [
+      "https://support.everpuredata.com/r/security-bulletins/security-bulletins"
+    ],
+    "fetched": "2026-12-18T17:16:20Z"
+  },
+  {
+    "id": "cve:CVE-2026-136220",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-136220",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-09T15:18:13.127",
+    "last_modified": "2026-12-18T17:10:54.110",
+    "cvss": 8.1,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
+    "cwe": [
+      "CWE-89"
+    ],
+    "cpes": [],
+    "description": "Pentaho Data Integration and Analytics versions before 10.2.0.10 and 11.0.0.3 Chart endpoint execute unfiltered, attacker-supplied SQL strings directly against arbitrary configured data warehouse data sources. An attacker can manipulate SQL queries to gain unauthorized access to, extract, modify, or delete sensitive database data. We recommend you upgrade to the latest Pentaho Data Integration and Analytics release or Service Pack where this vulnerability is addressed.",
+    "exploited": [],
+    "references": [
+      "https://support.pentaho.com/hc/en-us/articles/50674184880525--Resolved-Pentaho-Data-Integration-and-Analytics-Improper-Neutralization-of-Special-Elements-used-in-an-SQL-Command-Versions-before-10-2-0-10-and-11-0-0-3-Impacted-CVE-2026-136220"
+    ],
+    "fetched": "2026-12-18T17:16:20Z"
+  },
+  {
+    "id": "cve:CVE-2026-101119",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-101119",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-10T05:19:21.183",
+    "last_modified": "2026-12-18T17:10:54.110",
+    "cvss": 7.5,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-470"
+    ],
+    "cpes": [],
+    "description": "A code execution vulnerability exists in PaperCut NG/MF. This vulnerability requires an attacker to have administrator access and a maliciously prepared class file, already written to disk. A successful exploitation of this vulnerability will result in the execution of code found in the class file.",
+    "exploited": [],
+    "references": [
+      "https://www.papercut.com/kb/Main/security-bulletin-dec-2026/"
+    ],
+    "fetched": "2026-12-18T17:16:20Z"
+  },
+  {
+    "id": "cve:CVE-2026-11955",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-11955",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-10T05:19:29.063",
+    "last_modified": "2026-12-18T17:10:54.110",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-78"
+    ],
+    "cpes": [],
+    "description": "A command injection vulnerability exists in the Print Provider's handling of user-supplied print job parameters. When specific, customized print command templates are configured by an administrator, the application's input sanitization mechanism may fail to properly neutralize malicious input. An attacker capable of submitting a crafted print job could exploit this flaw to bypass the sanitization filters, resulting in the execution of arbitrary OS commands with the privileges of the application process.\n\n\n\nA successful exploitation allows an attacker to execute arbitrary OS commands on the host system, potentially leading to unauthorized access, a privilege escalation, or a full system compromise.",
+    "exploited": [],
+    "references": [
+      "https://www.papercut.com/kb/Main/security-bulletin-dec-2026/"
+    ],
+    "fetched": "2026-12-18T17:16:20Z"
+  },
+  {
+    "id": "cve:CVE-2026-12368",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-12368",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-10T05:19:34.643",
+    "last_modified": "2026-12-18T17:10:54.110",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-78"
+    ],
+    "cpes": [],
+    "description": "A command injection vulnerability exists in the Print Provider component due to improper neutralization of special characters when constructing shell commands. Specifically, when handling file copying operations, the application improperly sanitizes file paths before passing them to the system() function. An attacker who can influence the filenames processed by the system can bypass the inadequate escaping mechanism to execute arbitrary operating system commands.\nA successful exploitation could allow an attacker to execute arbitrary commands with the privileges of the application process, potentially leading to unauthorized access, data compromise, or system instability.",
+    "exploited": [],
+    "references": [
+      "https://www.papercut.com/kb/Main/security-bulletin-dec-2026/"
+    ],
+    "fetched": "2026-12-18T17:16:20Z"
+  },
+  {
+    "id": "cve:CVE-2026-12369",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-12369",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-10T05:19:34.773",
+    "last_modified": "2026-12-18T17:10:54.110",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-78"
+    ],
+    "cpes": [],
+    "description": "A command injection vulnerability exists in the Print Provider component due to a logic error in how shell commands are constructed for job deletion operations. The application attempts to sanitize user provided job attributes by creating clean copies of these variables. However, when formatting the final shell command, the system erroneously utilizes the original, unsanitized inputs rather than the cleaned copies. As a result, an attacker who can control these job attributes can bypass the intended sanitization and inject arbitrary shell commands, which are subsequently executed by the system() function.\n\n\n\nA successful exploitation could allow an attacker to execute arbitrary commands with the privileges of the application process, potentially leading to unauthorized access, data compromise, or system instability.",
+    "exploited": [],
+    "references": [
+      "https://www.papercut.com/kb/Main/security-bulletin-dec-2026/"
+    ],
+    "fetched": "2026-12-18T17:16:20Z"
+  },
+  {
+    "id": "cve:CVE-2026-6894",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-6894",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-10T05:20:10.690",
+    "last_modified": "2026-12-18T17:10:54.110",
+    "cvss": 9.0,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:A/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-494"
+    ],
+    "cpes": [],
+    "description": "An issue was identified in the update synchronization mechanism of the Print Deploy component of PaperCut NG/MF. The application’s update service automatically retrieves and processes update manifests from the management server to maintain software currency. The vulnerability exists because the service does not perform cryptographic signature verification on the update manifests or the resulting software packages. Although the service performs a basic integrity check via a checksum, it lacks a mechanism to verify the authenticity of the source.\n\n\nAn attacker with the ability to intercept or redirect network traffic between the client and the server could provide a modified update manifest. This could allow the attacker to force the client to download and execute arbitrary code with elevated privileges.\n\n\n\n\nThis issue affects Print Deploy installations on Windows, macOS, and Linux where the update component is active. It should be noted that the vulnerability mostly affects those who did not configure strict certificate validation as per the recommended configuration in the documentation.",
+    "exploited": [],
+    "references": [
+      "https://www.papercut.com/kb/Main/security-bulletin-dec-2026/"
+    ],
+    "fetched": "2026-12-18T17:16:20Z"
+  },
+  {
+    "id": "cve:CVE-2026-85099",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-85099",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-10T05:20:11.437",
+    "last_modified": "2026-12-18T17:10:54.110",
+    "cvss": 9.2,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:H/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-209",
+      "CWE-290",
+      "CWE-306"
+    ],
+    "cpes": [],
+    "description": "An authentication bypass vulnerability exists in PaperCut NG/MF multi-server synchronization components. Under specific multi-server configurations, an unauthenticated remote attacker with network access to both a Site Server and an Application Server can obtain internal server identifiers and impersonate a Site Server, leading to unauthorized access to database synchronization data.",
+    "exploited": [],
+    "references": [
+      "https://www.papercut.com/kb/Main/security-bulletin-dec-2026/"
+    ],
+    "fetched": "2026-12-18T17:16:20Z"
+  },
+  {
+    "id": "cve:CVE-2026-94182",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-94182",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-10T05:20:13.563",
+    "last_modified": "2026-12-18T17:10:54.110",
+    "cvss": 9.3,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:L/SC:L/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-1390"
+    ],
+    "cpes": [],
+    "description": "A weak authentication vulnerability exists in PaperCut NG/MF’s XML-RPC system. Under some circumstances an attacker can obtain a valid token which may then be used to abuse restricted functionality.",
+    "exploited": [],
+    "references": [
+      "https://www.papercut.com/kb/Main/security-bulletin-dec-2026/"
+    ],
+    "fetched": "2026-12-18T17:16:20Z"
+  },
+  {
+    "id": "cve:CVE-2026-137807",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-137807",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-10T15:17:45.577",
+    "last_modified": "2026-12-18T17:10:54.110",
+    "cvss": 7.1,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:L/VA:N/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-1289",
+      "CWE-290"
+    ],
+    "cpes": [],
+    "description": "Improper validation of name in the Puppet Server certificate authority allows a remote attacker to obtain a second certificate for an existing name by adding a trailing dot, which Puppet agents accept as the original name, allowing the attacker to impersonate Puppet Server to agents.",
+    "exploited": [],
+    "references": [
+      "https://portal.perforce.com/s/cve/a91Qi000003M2cXIAS/trailingdot-certificate-name-accepted-as-a-distinct-name-by-puppet-server-ca"
+    ],
+    "fetched": "2026-12-18T17:16:20Z"
+  },
+  {
+    "id": "cve:CVE-2026-127238",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-127238",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-10T19:20:10.243",
+    "last_modified": "2026-12-18T17:10:54.110",
+    "cvss": 9.8,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-269"
+    ],
+    "cpes": [],
+    "description": "SolarWinds Web Help Desk was found to be affected by a broken access control vulnerability that may allow an authenticated user to escalate privileges to that of an administrator.",
+    "exploited": [],
+    "references": [
+      "https://documentation.solarwinds.com/en/success_center/whd/content/release_notes/whd_2026-4_release_notes.htm",
+      "https://www.solarwinds.com/trust-center/security-advisories/CVE-2026-127238"
+    ],
+    "fetched": "2026-12-18T17:16:20Z"
   }
 ]

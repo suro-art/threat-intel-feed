@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T17:01:31Z",
+  "generated": "2026-12-18T17:16:20Z",
   "window_hours": 24,
   "news": [
     {
@@ -1726,48 +1726,27 @@
       "fetched": "2026-12-18T15:31:15Z"
     },
     {
-      "id": "cve:CVE-2026-130807",
+      "id": "cve:CVE-2026-127238",
       "type": "cve",
       "source": "NVD",
-      "cve_id": "CVE-2026-130807",
+      "cve_id": "CVE-2026-127238",
       "status": "Awaiting Analysis",
-      "published": "2026-12-10T13:17:44.637",
-      "last_modified": "2026-12-17T17:12:20.267",
+      "published": "2026-12-10T19:20:10.243",
+      "last_modified": "2026-12-18T17:10:54.110",
       "cvss": 9.8,
       "severity": "CRITICAL",
       "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
       "cwe": [
-        "CWE-416"
+        "CWE-269"
       ],
       "cpes": [],
-      "description": "Use after free in mod_ssl in Apache Software Foundation Apache HTTP Server 2.4.17 through 2.4.71 on all platforms allows an unauthenticated client to crash a child process or possibly execute arbitrary code via a TLS protocol error sent on an HTTP/2 connection while requests are in progress.",
+      "description": "SolarWinds Web Help Desk was found to be affected by a broken access control vulnerability that may allow an authenticated user to escalate privileges to that of an administrator.",
       "exploited": [],
       "references": [
-        "https://httpd.apache.org/security/vulnerabilities_24.html"
+        "https://documentation.solarwinds.com/en/success_center/whd/content/release_notes/whd_2026-4_release_notes.htm",
+        "https://www.solarwinds.com/trust-center/security-advisories/CVE-2026-127238"
       ],
-      "fetched": "2026-12-17T17:15:57Z"
-    },
-    {
-      "id": "cve:CVE-2026-137827",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-137827",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-10T13:17:46.313",
-      "last_modified": "2026-12-17T17:12:20.267",
-      "cvss": 9.8,
-      "severity": "CRITICAL",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-820"
-      ],
-      "cpes": [],
-      "description": "Missing synchronization in mod_http2 in Apache HTTP Server 2.4.17 through 2.4.71 allows a remote attacker to corrupt heap memory and crash a child process, possibly leading to remote code execution, via concurrent HTTP/2 requests to a resource that requires a reverse DNS lookup of the client address. Only servers with HTTP/2 enabled in a configuration which performs reverse DNS lookups of the client address (such as \"Require host\" or \"HostnameLookups On\") are affected. All releases of mod_http2 from GitHub are affected by this issue.\nUsers are recommended to upgrade to version 2.4.72, which fixes this issue.",
-      "exploited": [],
-      "references": [
-        "https://httpd.apache.org/security/vulnerabilities_24.html"
-      ],
-      "fetched": "2026-12-17T17:15:57Z"
+      "fetched": "2026-12-18T17:16:20Z"
     },
     {
       "id": "cve:CVE-2026-138352",
@@ -2979,6 +2958,28 @@
       "fetched": "2026-12-18T14:31:12Z"
     },
     {
+      "id": "cve:CVE-2026-94182",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-94182",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-10T05:20:13.563",
+      "last_modified": "2026-12-18T17:10:54.110",
+      "cvss": 9.3,
+      "severity": "CRITICAL",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:L/SC:L/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-1390"
+      ],
+      "cpes": [],
+      "description": "A weak authentication vulnerability exists in PaperCut NG/MF’s XML-RPC system. Under some circumstances an attacker can obtain a valid token which may then be used to abuse restricted functionality.",
+      "exploited": [],
+      "references": [
+        "https://www.papercut.com/kb/Main/security-bulletin-dec-2026/"
+      ],
+      "fetched": "2026-12-18T17:16:20Z"
+    },
+    {
       "id": "cve:CVE-2026-149556",
       "type": "cve",
       "source": "NVD",
@@ -3281,6 +3282,55 @@
         "https://www.vulncheck.com/advisories/phpxmlrpc-before-4.11.7-php-code-injection-via-wrapper-buildwrapmethodsource"
       ],
       "fetched": "2026-12-18T14:31:12Z"
+    },
+    {
+      "id": "cve:CVE-2026-135888",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-135888",
+      "status": "Awaiting Analysis",
+      "published": "2026-11-25T13:17:28.230",
+      "last_modified": "2026-12-18T17:10:54.110",
+      "cvss": 9.2,
+      "severity": "CRITICAL",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:H/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-22",
+        "CWE-306"
+      ],
+      "cpes": [],
+      "description": "Directory traversal vulnerability in the custom-homepage asset endpoint (/__api__/custom/home/) \nallows remote attackers to read arbitrary files readable by the Package Manager service account via a filesystem path appended to the request URI in Posit Software, PBC Posit Package Manager: \n\n\n\n\n\n  *  before 2025.09.6,\n  *  2025.12.x before 2025.12.4\n  *  2026.04.x before 2026.04.4\n  *  2026.05.x before 2026.05.2\n  *  2026.06.x before 2026.06.2\n  *  2026.08.x before 2026.08.2\n  *  2026.09.x before 2026.09.2\n  *  2026.10.x before 2026.10.2\n  *  2026.11.x before 2026.11.2\n\n\n\n\n\n\n\n\nNOTE: In the default configuration, where Server.LandingPage is unset, request paths are resolved from the filesystem root, so no directory-traversal sequences are required and exploitation is not detected by scanners that test only for ../ sequences.",
+      "exploited": [],
+      "references": [
+        "https://docs.posit.co/announcements/posts/PSA-2026-0004.html",
+        "https://docs.posit.co/rspm/news/package-manager/#posit-package-manager-2026.11.2",
+        "https://trust.posit.co/updates"
+      ],
+      "fetched": "2026-12-18T17:16:20Z"
+    },
+    {
+      "id": "cve:CVE-2026-85099",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-85099",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-10T05:20:11.437",
+      "last_modified": "2026-12-18T17:10:54.110",
+      "cvss": 9.2,
+      "severity": "CRITICAL",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:H/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-209",
+        "CWE-290",
+        "CWE-306"
+      ],
+      "cpes": [],
+      "description": "An authentication bypass vulnerability exists in PaperCut NG/MF multi-server synchronization components. Under specific multi-server configurations, an unauthenticated remote attacker with network access to both a Site Server and an Application Server can obtain internal server identifiers and impersonate a Site Server, leading to unauthorized access to database synchronization data.",
+      "exploited": [],
+      "references": [
+        "https://www.papercut.com/kb/Main/security-bulletin-dec-2026/"
+      ],
+      "fetched": "2026-12-18T17:16:20Z"
     },
     {
       "id": "cve:CVE-2026-150239",
@@ -3947,6 +3997,28 @@
         "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015"
       ],
       "fetched": "2026-12-18T16:31:12Z"
+    },
+    {
+      "id": "cve:CVE-2026-6894",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-6894",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-10T05:20:10.690",
+      "last_modified": "2026-12-18T17:10:54.110",
+      "cvss": 9.0,
+      "severity": "CRITICAL",
+      "vector": "CVSS:4.0/AV:A/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-494"
+      ],
+      "cpes": [],
+      "description": "An issue was identified in the update synchronization mechanism of the Print Deploy component of PaperCut NG/MF. The application’s update service automatically retrieves and processes update manifests from the management server to maintain software currency. The vulnerability exists because the service does not perform cryptographic signature verification on the update manifests or the resulting software packages. Although the service performs a basic integrity check via a checksum, it lacks a mechanism to verify the authenticity of the source.\n\n\nAn attacker with the ability to intercept or redirect network traffic between the client and the server could provide a modified update manifest. This could allow the attacker to force the client to download and execute arbitrary code with elevated privileges.\n\n\n\n\nThis issue affects Print Deploy installations on Windows, macOS, and Linux where the update component is active. It should be noted that the vulnerability mostly affects those who did not configure strict certificate validation as per the recommended configuration in the documentation.",
+      "exploited": [],
+      "references": [
+        "https://www.papercut.com/kb/Main/security-bulletin-dec-2026/"
+      ],
+      "fetched": "2026-12-18T17:16:20Z"
     },
     {
       "id": "cve:CVE-2026-144371",
@@ -5424,54 +5496,53 @@
       "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
-      "id": "cve:CVE-2026-134071",
+      "id": "cve:CVE-2026-85253",
       "type": "cve",
       "source": "NVD",
-      "cve_id": "CVE-2026-134071",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:22:14.573",
-      "last_modified": "2026-12-17T16:51:28.940",
-      "cvss": 8.8,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-89"
-      ],
-      "cpes": [
-        "microsoft:sql_server_2017",
-        "microsoft:sql_server_2019",
-        "microsoft:sql_server_2022"
-      ],
-      "description": "Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an authorized attacker to elevate privileges over a network.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134071"
-      ],
-      "fetched": "2026-12-17T17:01:32Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
-    },
-    {
-      "id": "cve:CVE-2026-55109",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-55109",
+      "cve_id": "CVE-2026-85253",
       "status": "Awaiting Analysis",
-      "published": "2026-12-04T21:17:58.900",
-      "last_modified": "2026-12-17T17:12:20.267",
+      "published": "2026-12-02T15:17:29.983",
+      "last_modified": "2026-12-18T17:10:54.110",
       "cvss": 8.8,
       "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
       "cwe": [
-        "CWE-862"
+        "CWE-23"
       ],
       "cpes": [],
-      "description": "Missing Authorization vulnerability in Apache Ozone Recon.\n\nRecon exposes a state-changing administrative endpoint, PUT /api/v1/datanodes/remove, to any authenticated but non-administrative user.\n\n\nThis issue affects Apache Ozone: 2.0.0, from 2.1.0 through 2.1.1.\n\n\n\nUsers are recommended to upgrade to version 2.1.2, 2.2.0 or later, which fix the issue.",
+      "description": "This vulnerability impacts all versions of IdentityIQ and allows an unauthenticated attacker to access protected application resources and pages.",
       "exploited": [],
       "references": [
-        "https://lists.apache.org/thread.html/1l0vnp86zq8p84w6oby5rgb61jynjpbc",
-        "http://www.openwall.com/lists/oss-security/2026/12/04/2"
+        "https://www.sailpoint.com/security-advisories/sailpoint-identityiq-authorization-bypass-and-path-traversal-vulnerability-cve-2026-85253"
       ],
-      "fetched": "2026-12-17T17:15:57Z"
+      "fetched": "2026-12-18T17:16:20Z"
+    },
+    {
+      "id": "cve:CVE-2026-130140",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-130140",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:21:23.960",
+      "last_modified": "2026-12-18T17:14:00.997",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-416"
+      ],
+      "cpes": [
+        "microsoft:365_apps",
+        "microsoft:office_2021",
+        "microsoft:office_2024"
+      ],
+      "description": "Use after free in Microsoft Office allows an unauthorized attacker to execute code over a network.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130140"
+      ],
+      "fetched": "2026-12-18T17:16:20Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
       "id": "cve:CVE-2026-138348",
@@ -7262,30 +7333,70 @@
       "fetched": "2026-12-18T16:31:12Z"
     },
     {
-      "id": "cve:CVE-2026-130019",
+      "id": "cve:CVE-2026-11955",
       "type": "cve",
       "source": "NVD",
-      "cve_id": "CVE-2026-130019",
+      "cve_id": "CVE-2026-11955",
       "status": "Awaiting Analysis",
-      "published": "2026-12-04T21:17:51.130",
-      "last_modified": "2026-12-17T17:12:20.267",
+      "published": "2026-12-10T05:19:29.063",
+      "last_modified": "2026-12-18T17:10:54.110",
       "cvss": 8.7,
       "severity": "HIGH",
       "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
       "cwe": [
-        "CWE-345",
-        "CWE-863"
+        "CWE-78"
       ],
       "cpes": [],
-      "description": "When a table is loaded or committed, Polaris read the table metadata file from the table's own storage and used the location and the write.data.path / write.metadata.path values it contained, without comparing them to the locations recorded for the table in Polaris. A commit then persisted these values as the table's stored locations, and storage credentials vended for the table were scoped to them. A principal with write access to the storage of one table could therefore modify that table's metadata file so that it named the location of another table, and then obtain vended storage credentials covering the other table's data. These credentials allow reading, writing and deleting that data, and are issued even when per-table credential scoping (for example STS) is in use and with default settings.\n\n\n\nExploitation requires an authenticated principal that can write to a table's storage (for example with the credentials vended for its own table) and commit to that table. The data that can be reached is bounded by the storage role the catalog is configured with.\n\n\n\nThis issue affects Apache Polaris: from 0.9.0 before 1.9.0.\n\n\n\nUsers are recommended to upgrade to version 1.9.0, which fixes the issue. In 1.9.0, loading a table whose metadata location or write paths differ from those recorded in Polaris is refused. Tables last committed by Polaris before 1.3.0 do not have these values recorded and are not protected until their next commit, which then validates and records all their locations.",
+      "description": "A command injection vulnerability exists in the Print Provider's handling of user-supplied print job parameters. When specific, customized print command templates are configured by an administrator, the application's input sanitization mechanism may fail to properly neutralize malicious input. An attacker capable of submitting a crafted print job could exploit this flaw to bypass the sanitization filters, resulting in the execution of arbitrary OS commands with the privileges of the application process.\n\n\n\nA successful exploitation allows an attacker to execute arbitrary OS commands on the host system, potentially leading to unauthorized access, a privilege escalation, or a full system compromise.",
       "exploited": [],
       "references": [
-        "https://github.com/apache/polaris/pull/5911",
-        "https://github.com/apache/polaris/releases/tag/apache-polaris-1.9.0",
-        "https://lists.apache.org/thread.html/3z1wlrfd6lrrrk73w36xp3x2d7hq7z5q",
-        "http://www.openwall.com/lists/oss-security/2026/12/04/11"
+        "https://www.papercut.com/kb/Main/security-bulletin-dec-2026/"
       ],
-      "fetched": "2026-12-17T17:15:57Z"
+      "fetched": "2026-12-18T17:16:20Z"
+    },
+    {
+      "id": "cve:CVE-2026-12368",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-12368",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-10T05:19:34.643",
+      "last_modified": "2026-12-18T17:10:54.110",
+      "cvss": 8.7,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-78"
+      ],
+      "cpes": [],
+      "description": "A command injection vulnerability exists in the Print Provider component due to improper neutralization of special characters when constructing shell commands. Specifically, when handling file copying operations, the application improperly sanitizes file paths before passing them to the system() function. An attacker who can influence the filenames processed by the system can bypass the inadequate escaping mechanism to execute arbitrary operating system commands.\nA successful exploitation could allow an attacker to execute arbitrary commands with the privileges of the application process, potentially leading to unauthorized access, data compromise, or system instability.",
+      "exploited": [],
+      "references": [
+        "https://www.papercut.com/kb/Main/security-bulletin-dec-2026/"
+      ],
+      "fetched": "2026-12-18T17:16:20Z"
+    },
+    {
+      "id": "cve:CVE-2026-12369",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-12369",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-10T05:19:34.773",
+      "last_modified": "2026-12-18T17:10:54.110",
+      "cvss": 8.7,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-78"
+      ],
+      "cpes": [],
+      "description": "A command injection vulnerability exists in the Print Provider component due to a logic error in how shell commands are constructed for job deletion operations. The application attempts to sanitize user provided job attributes by creating clean copies of these variables. However, when formatting the final shell command, the system erroneously utilizes the original, unsanitized inputs rather than the cleaned copies. As a result, an attacker who can control these job attributes can bypass the intended sanitization and inject arbitrary shell commands, which are subsequently executed by the system() function.\n\n\n\nA successful exploitation could allow an attacker to execute arbitrary commands with the privileges of the application process, potentially leading to unauthorized access, data compromise, or system instability.",
+      "exploited": [],
+      "references": [
+        "https://www.papercut.com/kb/Main/security-bulletin-dec-2026/"
+      ],
+      "fetched": "2026-12-18T17:16:20Z"
     },
     {
       "id": "cve:CVE-2026-152764",
@@ -8957,6 +9068,28 @@
       "changes": "disclosure CVE Modified: changed description; added Affected"
     },
     {
+      "id": "cve:CVE-2026-127315",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-127315",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-08T23:18:19.743",
+      "last_modified": "2026-12-18T17:10:54.110",
+      "cvss": 8.5,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-915"
+      ],
+      "cpes": [],
+      "description": "An improper authorization (mass assignment) flaw in the hosted PX-Central service could allow an authenticated user with administrator privileges to elevate their role to a platform-level administrator. The issue has been fixed in the hosted service; no customer action is required.",
+      "exploited": [],
+      "references": [
+        "https://support.everpuredata.com/r/security-bulletins/security-bulletins"
+      ],
+      "fetched": "2026-12-18T17:16:20Z"
+    },
+    {
       "id": "cve:CVE-2026-132163",
       "type": "cve",
       "source": "NVD",
@@ -9494,40 +9627,6 @@
         "https://github.com/canonical/lxd/security/advisories/GHSA-6mv9-287p-w8fc"
       ],
       "fetched": "2026-12-18T16:31:12Z"
-    },
-    {
-      "id": "cve:CVE-2026-148066",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-148066",
-      "status": "Analyzed",
-      "published": "2026-12-09T07:23:29.663",
-      "last_modified": "2026-12-17T16:51:32.717",
-      "cvss": 8.3,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-122"
-      ],
-      "cpes": [
-        "google:chrome"
-      ],
-      "description": "Buffer overflow in ANGLE in Google Chrome on on Android prior to 159.0.8154.58 allowed a remote attacker who had compromised the renderer process to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
-      "exploited": [],
-      "references": [
-        "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01009249016.html",
-        "https://issues.chromium.org/issues/574209703",
-        "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01009249016.html",
-        "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01009249016.html",
-        "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01009249016.html",
-        "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01009249016.html",
-        "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01009249016.html",
-        "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01009249016.html",
-        "https://issues.chromium.org/issues/574209703",
-        "https://issues.chromium.org/issues/574209703"
-      ],
-      "fetched": "2026-12-17T17:01:32Z",
-      "changes": "NVD Reanalysis: added affected products (CPE)"
     },
     {
       "id": "cve:CVE-2026-128873",
@@ -10306,6 +10405,28 @@
         "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015"
       ],
       "fetched": "2026-12-18T16:31:12Z"
+    },
+    {
+      "id": "cve:CVE-2026-136220",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-136220",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-09T15:18:13.127",
+      "last_modified": "2026-12-18T17:10:54.110",
+      "cvss": 8.1,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
+      "cwe": [
+        "CWE-89"
+      ],
+      "cpes": [],
+      "description": "Pentaho Data Integration and Analytics versions before 10.2.0.10 and 11.0.0.3 Chart endpoint execute unfiltered, attacker-supplied SQL strings directly against arbitrary configured data warehouse data sources. An attacker can manipulate SQL queries to gain unauthorized access to, extract, modify, or delete sensitive database data. We recommend you upgrade to the latest Pentaho Data Integration and Analytics release or Service Pack where this vulnerability is addressed.",
+      "exploited": [],
+      "references": [
+        "https://support.pentaho.com/hc/en-us/articles/50674184880525--Resolved-Pentaho-Data-Integration-and-Analytics-Improper-Neutralization-of-Special-Elements-used-in-an-SQL-Command-Versions-before-10-2-0-10-and-11-0-0-3-Impacted-CVE-2026-136220"
+      ],
+      "fetched": "2026-12-18T17:16:20Z"
     },
     {
       "id": "cve:CVE-2026-149559",
@@ -12159,31 +12280,6 @@
       "fetched": "2026-12-18T16:31:12Z"
     },
     {
-      "id": "cve:CVE-2026-129974",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-129974",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-04T21:17:49.763",
-      "last_modified": "2026-12-17T17:12:20.267",
-      "cvss": 7.7,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-863"
-      ],
-      "cpes": [],
-      "description": "When a table was renamed into a different namespace, Polaris did not validate the table's stored locations against the destination namespace, as it does when a table is created: neither the catalog's allowed locations, nor the namespace boundary (unless ALLOW_UNSTRUCTURED_TABLE_LOCATION is enabled), nor overlap with the destination's sibling tables was checked, and the renamed table kept its old location. In addition, the location checks applied to existing tables when committing and when vending storage credentials did not compare the table's location with its parent namespace's location. A principal able to create and drop tables in one namespace and create tables in another could therefore cause a table to point outside the boundaries of its namespace, including at the location of tables that are created later by other principals. Storage credentials vended for the renamed table then covered that data and remained valid for access after the principal's privileges on the original namespace were revoked, allowing the data to be read, overwritten or deleted. Views are affected by the same rename gap, but Polaris does not vend credentials for views.\n\n\n\nExploitation requires an authenticated principal with permission to create and drop tables in the source namespace, to create tables in the destination namespace, and to read and write data on the renamed table, plus another principal that later creates tables under the location the attacker has claimed. The optimized sibling check (OPTIMIZED_SIBLING_CHECK), when enabled, prevents the overlap part of the issue but not the missing namespace-boundary validation.\n\n\n\nThis issue affects Apache Polaris: from 0.9.0 before 1.9.0.\n\n\n\nUsers are recommended to upgrade to version 1.9.0, which fixes the issue. In 1.9.0, a table or view rename validates locations as if the entity were created in the destination namespace, and existing tables are validated against their parent namespace's location on commit and credential vending. Note that this is a behavior change: with ALLOW_UNSTRUCTURED_TABLE_LOCATION=false (the default), renaming a table into another namespace is only possible if its location lies within the destination namespace's location, and existing tables whose location lies outside their namespace's location are refused at commit and credential vending with HTTP 403.",
-      "exploited": [],
-      "references": [
-        "https://github.com/apache/polaris/pull/5856",
-        "https://github.com/apache/polaris/releases/tag/apache-polaris-1.9.0",
-        "https://lists.apache.org/thread.html/hzp2jppq41jhc6hb0lco2srtzvlhx5s7",
-        "http://www.openwall.com/lists/oss-security/2026/12/04/8"
-      ],
-      "fetched": "2026-12-17T17:15:57Z"
-    },
-    {
       "id": "cve:CVE-2026-117483",
       "type": "cve",
       "source": "NVD",
@@ -13313,48 +13409,26 @@
       "changes": "NVD Initial Analysis: added CVSS V3.1 score, affected products (CPE), reference tags"
     },
     {
-      "id": "cve:CVE-2026-138782",
+      "id": "cve:CVE-2026-101119",
       "type": "cve",
       "source": "NVD",
-      "cve_id": "CVE-2026-138782",
+      "cve_id": "CVE-2026-101119",
       "status": "Awaiting Analysis",
-      "published": "2026-12-10T13:17:47.267",
-      "last_modified": "2026-12-17T17:12:20.267",
+      "published": "2026-12-10T05:19:21.183",
+      "last_modified": "2026-12-18T17:10:54.110",
       "cvss": 7.5,
       "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
       "cwe": [
-        "CWE-476"
+        "CWE-470"
       ],
       "cpes": [],
-      "description": "NULL pointer dereference in mod_http2 in Apache HTTP Server 2.4.47 through 2.4.71 allows an unauthenticated client to cause a denial of service (child process crash) via an HTTP/2 request whose :method pseudo-header field exceeds LimitRequestLine and is not the first field of the header block. GitHub releases of mod_http2 from v1.15.17 through v2.0.42 are vulnerable to this issue.\n\n\n\n\nUsers are recommended to upgrade to version 2.4.72, which fixes this issue.",
+      "description": "A code execution vulnerability exists in PaperCut NG/MF. This vulnerability requires an attacker to have administrator access and a maliciously prepared class file, already written to disk. A successful exploitation of this vulnerability will result in the execution of code found in the class file.",
       "exploited": [],
       "references": [
-        "https://httpd.apache.org/security/vulnerabilities_24.html"
+        "https://www.papercut.com/kb/Main/security-bulletin-dec-2026/"
       ],
-      "fetched": "2026-12-17T17:15:57Z"
-    },
-    {
-      "id": "cve:CVE-2026-141404",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-141404",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-10T13:17:48.360",
-      "last_modified": "2026-12-17T17:12:20.267",
-      "cvss": 7.5,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
-      "cwe": [
-        "CWE-617"
-      ],
-      "cpes": [],
-      "description": "Reachable assertion in mod_http2 in Apache HTTP Server 2.4.55 through 2.4.71 allows an unauthenticated client to cause a denial of service (child process abort, dropping concurrent connections) via a crafted HTTP/2 connection that sends DATA for a stream reset after the client's own GOAWAY. GitHub releases of mod_http2 from v2.0.8 through v2.0.42 are vulnerable to this issue.\n\n\nUsers are recommended to upgrade to version 2.4.72, which fixes this issue.",
-      "exploited": [],
-      "references": [
-        "https://httpd.apache.org/security/vulnerabilities_24.html"
-      ],
-      "fetched": "2026-12-17T17:15:57Z"
+      "fetched": "2026-12-18T17:16:20Z"
     },
     {
       "id": "cve:CVE-2026-21613",
@@ -15303,31 +15377,6 @@
       "fetched": "2026-12-17T23:31:07Z"
     },
     {
-      "id": "cve:CVE-2026-132172",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-132172",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-10T19:20:28.567",
-      "last_modified": "2026-12-17T17:12:20.267",
-      "cvss": 7.4,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
-      "cwe": [
-        "CWE-295"
-      ],
-      "cpes": [],
-      "description": "In Apache Camel Kamelets, the spring-rabbitmq-source and spring-rabbitmq-sink Kamelets support TLS through the protocol option (amqp or amqps). Both build a Spring CachingConnectionFactory from the URI {{protocol}}://{{host}}:{{port}}, and for an amqps:// URI the RabbitMQ client enables TLS with a configuration that does not validate the broker certificate against any trust store and does not verify the broker host name. The Kamelets also expose no option to supply a trust store. A user who selects amqps therefore obtains an encrypted connection with no server authentication, which an attacker on the network path between the integration and the broker can man-in-the-middle to read and modify messages and to capture the broker credentials sent at connection time.\n\n\n\n\nThe vulnerable template has been present since the spring-rabbitmq Kamelets were introduced in 4.4.0 and affects all releases before 4.24.0, as well as the 4.22.x and 4.18.x maintenance lines.\n\n\n\n\nThe issue is fixed in Apache Camel Kamelets 4.24.0 only. The 4.22.x and 4.18.x maintenance lines are not fixed; on those lines, use the camel-spring-rabbitmq component directly with an explicit trust store (SSLContextParameters) instead of the spring-rabbitmq Kamelets with amqps.",
-      "exploited": [],
-      "references": [
-        "https://camel.apache.org/security/CVE-2026-132172.html",
-        "https://github.com/apache/camel-kamelets/issues/3210",
-        "https://github.com/apache/camel-kamelets/pull/3211",
-        "http://www.openwall.com/lists/oss-security/2026/12/10/4"
-      ],
-      "fetched": "2026-12-17T17:15:57Z"
-    },
-    {
       "id": "cve:CVE-2026-135900",
       "type": "cve",
       "source": "NVD",
@@ -15598,6 +15647,29 @@
         "https://gitlab.freedesktop.org/accountsservice/accountsservice/-/work_items/148"
       ],
       "fetched": "2026-12-18T15:31:15Z"
+    },
+    {
+      "id": "cve:CVE-2026-118977",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-118977",
+      "status": "Awaiting Analysis",
+      "published": "2026-11-19T20:17:20.080",
+      "last_modified": "2026-12-18T17:10:54.110",
+      "cvss": 7.3,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:N/VI:H/VA:N/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-639",
+        "CWE-863"
+      ],
+      "cpes": [],
+      "description": "Authorization bypass through a user-controlled key in the PuppetDB facts terminus used by Puppet Server allows a client holding any valid agent certificate to overwrite the facts, including trusted facts, that PuppetDB stores for a different node. In Puppet Enterprise deployments where task permissions are scoped to node groups defined by facts or trusted facts, this can allow a user to run tasks on nodes outside their permitted scope.",
+      "exploited": [],
+      "references": [
+        "https://portal.perforce.com/s/cve/a91Qi000003KDx3IAG/crossnode-trusted-facts-overwrite-in-puppetdb-facts-terminus"
+      ],
+      "fetched": "2026-12-18T17:16:20Z"
     },
     {
       "id": "cve:CVE-2026-149562",
@@ -17153,6 +17225,29 @@
         "https://github.com/e621ng/glutamate/security/advisories/GHSA-6q8f-rqv8-2hrg"
       ],
       "fetched": "2026-12-18T16:31:12Z"
+    },
+    {
+      "id": "cve:CVE-2026-137807",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-137807",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-10T15:17:45.577",
+      "last_modified": "2026-12-18T17:10:54.110",
+      "cvss": 7.1,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:L/VA:N/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-1289",
+        "CWE-290"
+      ],
+      "cpes": [],
+      "description": "Improper validation of name in the Puppet Server certificate authority allows a remote attacker to obtain a second certificate for an existing name by adding a trailing dot, which Puppet agents accept as the original name, allowing the attacker to impersonate Puppet Server to agents.",
+      "exploited": [],
+      "references": [
+        "https://portal.perforce.com/s/cve/a91Qi000003M2cXIAS/trailingdot-certificate-name-accepted-as-a-distinct-name-by-puppet-server-ca"
+      ],
+      "fetched": "2026-12-18T17:16:20Z"
     },
     {
       "id": "cve:CVE-2026-21608",
@@ -19211,7 +19306,7 @@
   ],
   "counts": {
     "news": 56,
-    "cve": 739,
+    "cve": 744,
     "osv": 5
   },
   "briefings": []
