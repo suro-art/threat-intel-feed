@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T09:01:21Z",
+  "generated": "2026-12-18T09:15:58Z",
   "window_hours": 24,
   "news": [
     {
@@ -103,6 +103,38 @@
         "Security"
       ],
       "fetched": "2026-12-18T08:15:55Z"
+    },
+    {
+      "id": "news:a7f4d78e53b2dc5d",
+      "type": "news",
+      "source": "The Hacker News",
+      "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+      "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
+      "published": "2026-12-18T08:56:08Z",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping Identity PingAM, Barracuda Email Security Gateway (ESG), and Drupal Core to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The first vulnerability is CVE-2026-133146 (CVSS score: 9.5), an incomplete list of disallowed inputs vulnerability in",
+      "exploited": [
+        "actively exploited"
+      ],
+      "tags": [],
+      "fetched": "2026-12-18T09:15:58Z"
+    },
+    {
+      "id": "news:d62132067daa9ad3",
+      "type": "news",
+      "source": "SecurityWeek",
+      "title": "SonicWall Fixes SMA 1000 Flaw After Suspected Attacks",
+      "url": "https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/",
+      "published": "2026-12-18T09:06:31Z",
+      "summary": "An authentication bypass could allow unauthenticated attackers to read the SMA 1000 appliance’s configuration and take over the operating system. The post SonicWall Fixes SMA 1000 Flaw After Suspected Attacks appeared first on SecurityWeek .",
+      "exploited": [],
+      "tags": [
+        "Vulnerabilities",
+        "exploited",
+        "SonicWall",
+        "vulnerability",
+        "Zero-Day"
+      ],
+      "fetched": "2026-12-18T09:15:58Z"
     },
     {
       "id": "news:13ec58c57b993e67",
@@ -28193,7 +28225,7 @@
     }
   ],
   "counts": {
-    "news": 66,
+    "news": 68,
     "cve": 1118,
     "osv": 2
   },
