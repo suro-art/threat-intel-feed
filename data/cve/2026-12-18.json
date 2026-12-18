@@ -5567,5 +5567,30 @@
       "https://github.com/e-gov/TARA-GovSSO-InProxy/security/advisories/GHSA-5436-3pxc-cmvq"
     ],
     "fetched": "2026-12-18T14:31:12Z"
+  },
+  {
+    "id": "cve:CVE-2026-130223",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-130223",
+    "status": "Analyzed",
+    "published": "2026-12-08T18:21:44.453",
+    "last_modified": "2026-12-18T14:45:51.647",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-266"
+    ],
+    "cpes": [
+      "microsoft:azure_devops"
+    ],
+    "description": "Incorrect privilege assignment in Azure DevOps Server allows an authorized attacker to elevate privileges over a network.",
+    "exploited": [],
+    "references": [
+      "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130223"
+    ],
+    "fetched": "2026-12-18T14:46:14Z",
+    "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
   }
 ]
