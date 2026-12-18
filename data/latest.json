@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T18:01:24Z",
+  "generated": "2026-12-18T18:16:02Z",
   "window_hours": 24,
   "news": [
     {
@@ -501,21 +501,6 @@
       "exploited": [],
       "tags": [],
       "fetched": "2026-12-18T18:01:24Z"
-    },
-    {
-      "id": "bcm:VCDSA40167",
-      "type": "news",
-      "source": "Broadcom VMware Cloud Foundation Advisories",
-      "title": "VMSA-2026-0013 : Kubernetes' server side request forgery (SSRF) vulnerability (CVE-2026-126533)",
-      "url": "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/40167",
-      "published": "2026-12-17T00:00:00Z",
-      "summary": "Severity CRITICAL · CVEs: CVE-2026-126533 · Products: VMware Cloud Foundation,V... · Workaround: n/a",
-      "exploited": [],
-      "tags": [
-        "Broadcom",
-        "VMware"
-      ],
-      "fetched": "2026-12-17T18:01:53Z"
     },
     {
       "id": "news:5889a62302e2baa3",
@@ -5558,6 +5543,34 @@
         "https://www.jetbrains.com/privacy-security/issues-fixed/"
       ],
       "fetched": "2026-12-18T17:31:15Z"
+    },
+    {
+      "id": "cve:CVE-2026-130135",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-130135",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:21:23.067",
+      "last_modified": "2026-12-18T18:11:57.837",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-122"
+      ],
+      "cpes": [
+        "microsoft:365_apps",
+        "microsoft:microsoft_365",
+        "microsoft:office_2021",
+        "microsoft:office_2024"
+      ],
+      "description": "Heap-based buffer overflow in Microsoft Office allows an unauthorized attacker to execute code over a network.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130135"
+      ],
+      "fetched": "2026-12-18T18:16:02Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
       "id": "cve:CVE-2026-128863",
@@ -19595,8 +19608,8 @@
     }
   ],
   "counts": {
-    "news": 59,
-    "cve": 754,
+    "news": 58,
+    "cve": 755,
     "osv": 6
   },
   "briefings": []

@@ -8538,5 +8538,33 @@
       "https://github.com/neo4j-contrib/neo4j-apoc-procedures/security/advisories/GHSA-wv85-f25f-3xjh"
     ],
     "fetched": "2026-12-18T18:01:24Z"
+  },
+  {
+    "id": "cve:CVE-2026-130135",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-130135",
+    "status": "Analyzed",
+    "published": "2026-12-08T18:21:23.067",
+    "last_modified": "2026-12-18T18:11:57.837",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-122"
+    ],
+    "cpes": [
+      "microsoft:365_apps",
+      "microsoft:microsoft_365",
+      "microsoft:office_2021",
+      "microsoft:office_2024"
+    ],
+    "description": "Heap-based buffer overflow in Microsoft Office allows an unauthorized attacker to execute code over a network.",
+    "exploited": [],
+    "references": [
+      "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130135"
+    ],
+    "fetched": "2026-12-18T18:16:02Z",
+    "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
   }
 ]
