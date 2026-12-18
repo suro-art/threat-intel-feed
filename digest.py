@@ -708,13 +708,17 @@ def _compact(html: str) -> str:
     return re.sub(r">\s+<", "><", html)
 
 
-def _late_days() -> int:
+def _setting(key: str, default: int) -> int:
     try:
         import yaml
         cfg = yaml.safe_load((ROOT / "sources.yaml").read_text(encoding="utf-8")) or {}
-        return int((cfg.get("settings") or {}).get("email_late_cve_days", 3))
+        return int((cfg.get("settings") or {}).get(key, default))
     except Exception:
-        return 3
+        return default
+
+
+def _late_days() -> int:
+    return _setting("email_late_cve_days", 3)
 
 
 def stored_items(query: str, days: int = 14) -> list[dict]:
@@ -756,6 +760,23 @@ def main() -> int:
     ai: dict = {}  # AI assessment removed; build() still accepts notes if ever re-added
     stack = stackmod.load()
     subject, text, html = build(items, ai, stack, _late_days())
+
+    # News-only batch (no CVEs/advisories, nothing exploited, nothing in your stack): don't
+    # send; keep it queued so it goes out with the next email that has something else.
+    # Safety net: send anyway once the oldest queued story has waited news_hold_max_hours.
+    if not test and all(i["type"] == "news" and not i.get("_hits") and not i.get("exploited") for i in items):
+        oldest = min((i.get("fetched") or "" for i in items), default="")
+        hold_h = _setting("news_hold_max_hours", 24)
+        try:
+            waited_h = (datetime.now(timezone.utc) - datetime.fromisoformat(oldest.replace("Z", "+00:00"))).total_seconds() / 3600
+        except ValueError:
+            waited_h = 0
+        if hold_h <= 0 or waited_h < hold_h:
+            print(f"Only {len(items)} plain news item(s), nothing else new: holding them for the next email "
+                  f"(oldest waiting {waited_h:.1f} h of max {hold_h} h).")
+            return 0
+        print(f"News held for {waited_h:.1f} h (max {hold_h} h): sending it now.")
+
     html = _compact(html)
     attach = None
     if len(html.encode()) > GMAIL_CLIP:

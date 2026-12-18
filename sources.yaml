@@ -84,6 +84,10 @@ settings:
   # more than this many days ago go to a separate "Older CVEs with a status change" section
   # (your stack first; exploited ones stay in the zero-day section). 0 = no separate section.
   email_late_cve_days: 3
+  # When a batch is only plain news (no CVEs/advisories, nothing exploited, nothing in
+  # your stack) no email is sent; the news waits and goes out with the next email.
+  # Safety net: it is sent anyway once the oldest held story has waited this long (0 = never hold).
+  news_hold_max_hours: 24
   # Window used for data/latest.json (for the AI tool).
   latest_window_hours: 24
   # How long to remember seen news IDs (CVE/KEV/OSV IDs are remembered forever).

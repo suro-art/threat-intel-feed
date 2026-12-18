@@ -65,6 +65,7 @@ Without a key, NVD allows 5 requests per 30 s, which is enough for an hourly del
 - `fetch.py` adds newly seen items to `state/outbox.json`. An item's ID is recorded the first time it is seen, so the item is never queued again, even if its source updates it later.
 - `digest.py` emails the outbox and **empties it only after a successful send**. If a send fails, the items go out with the next run.
 - If the outbox is empty, **no email is sent**.
+- If it holds only plain news (no CVEs or advisories, nothing exploited, nothing in your stack), **no email is sent** either. The news waits and goes out with the next email, or after `news_hold_max_hours` (default 24) at the latest.
 
 The email has these sections: newly exploited (CISA KEV), high and critical CVEs, malicious packages and package advisories from OSV, then news and research grouped by source.
 
