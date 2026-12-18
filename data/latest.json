@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T15:01:28Z",
+  "generated": "2026-12-18T15:15:56Z",
   "window_hours": 24,
   "news": [
     {
@@ -396,66 +396,42 @@
       "fetched": "2026-12-18T14:46:14Z"
     },
     {
-      "id": "news:ca265c59c926456f",
+      "id": "news:7ee42d518a191b45",
       "type": "news",
       "source": "BleepingComputer",
-      "title": "NemesIIS exploitation: From reconnaissance to ransomware",
-      "url": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
-      "published": "2026-12-17T15:01:11Z",
-      "summary": "NemesIIS attacks have escalated from reconnaissance to ransomware deployment, highlighting the risks of returning compromised IIS servers to service. ThreatLocker examines how organizations can investigate potential compromises, verify patches, and limit the impact of exploitation. [...]",
+      "title": "Chatbots Are Your Frontline and Your Biggest Risk",
+      "url": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
+      "published": "2026-12-18T15:00:10Z",
+      "summary": "AI chatbots can violate company policies, disclose sensitive information, and create regulatory risks even when interacting with well-intentioned users. Anaconda explains why organizations need automated security testing and continuously updated guardrails to govern chatbot behavior. [...]",
       "exploited": [],
       "tags": [
         "Security"
       ],
-      "fetched": "2026-12-17T15:15:53Z"
+      "fetched": "2026-12-18T15:15:56Z"
     },
     {
-      "id": "news:c833047ec9875b47",
+      "id": "news:5782907ef6bbf832",
       "type": "news",
-      "source": "The Hacker News",
-      "title": "PHP Patches Five Critical Flaws, Including Two Decades-Old Apache Command Execution Bugs",
-      "url": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
-      "published": "2026-12-17T14:55:00Z",
-      "summary": "The PHP development team has fixed 15 security flaws across all supported versions of the language, five of them rated critical. Two of the five have been part of PHP's Apache module since 2003 and 2005, according to the advisories published today. Where a server's setup allows it, each of the two lets an attacker without an account crash a worker process, and command execution has been",
+      "source": "Palo Alto Unit 42",
+      "title": "The Com’s Identity-Centric Extortion Operations Are Using Cloud-Enabled Lateral Movement",
+      "url": "https://unit42.paloaltonetworks.com/identity-extortion-cloud-lateral-movement/",
+      "published": "2026-12-18T15:00:21Z",
+      "summary": "Explore how Com-affiliated attackers hijack enterprise identities for cloud lateral movement and extortion, and learn how defenders detect them. The post The Com’s Identity-Centric Extortion Operations Are Using Cloud-Enabled Lateral Movement appeared first on Unit 42 .",
       "exploited": [],
-      "tags": [],
-      "fetched": "2026-12-17T15:15:53Z"
-    },
-    {
-      "id": "news:63680ff5e096b169",
-      "type": "news",
-      "source": "The Hacker News",
-      "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
-      "url": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
-      "published": "2026-12-17T14:49:19Z",
-      "summary": "Cybersecurity researchers have disclosed details of a new software supply chain attack vector that enables attackers to potentially deliver malicious code into Fortune 500 companies through their artificial intelligence (AI) agents without the need for compromising a single repository, modifying agent instructions, or requiring human interaction. At the heart of the attack lie AI agent skills,",
-      "exploited": [],
-      "tags": [],
-      "fetched": "2026-12-17T15:15:53Z"
-    },
-    {
-      "id": "news:4c187f11e1840e05",
-      "type": "news",
-      "source": "The Hacker News",
-      "title": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
-      "url": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
-      "published": "2026-12-17T14:24:20Z",
-      "summary": "A new algorithm for breaking elliptic curve cryptography, the signature math that secures Bitcoin, Ethereum, and much else online, went public this week. Its author says it is mostly the work of an AI, and that no human has fully checked it. By his own rough estimate, it also cannot crack a real key faster than existing attacks, which are themselves far out of reach. Ethereum's developers are",
-      "exploited": [],
-      "tags": [],
-      "fetched": "2026-12-17T15:15:53Z"
-    },
-    {
-      "id": "news:68173a704666bd3a",
-      "type": "news",
-      "source": "The Hacker News",
-      "title": "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests",
-      "url": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html",
-      "published": "2026-12-17T13:51:19Z",
-      "summary": "A friend request that the recipient never accepted was enough to allow an attacker to run code inside WeChat for Android once the target later opened or switched back to the app. Researchers at the University of Toronto's Citizen Lab reconstructed the attack, linked it to the spyware maker Candiru, and say Tencent fixed the underlying flaws in October. Candiru is an Israeli company that sells",
-      "exploited": [],
-      "tags": [],
-      "fetched": "2026-12-17T15:15:53Z"
+      "tags": [
+        "Cybercrime",
+        "Threat Research",
+        "Bling Libra",
+        "browser extension",
+        "data exfiltration",
+        "identity theft",
+        "Lateral Movement",
+        "MFA",
+        "phishing",
+        "privilege escalation",
+        "social engineering"
+      ],
+      "fetched": "2026-12-18T15:15:56Z"
     },
     {
       "id": "news:fa2520f70da19539",
@@ -1854,34 +1830,6 @@
         "http://xenbits.xen.org/xsa/advisory-541.html"
       ],
       "fetched": "2026-12-18T14:31:12Z"
-    },
-    {
-      "id": "cve:CVE-2026-122851",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-122851",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:19:45.430",
-      "last_modified": "2026-12-17T14:53:50.993",
-      "cvss": 9.8,
-      "severity": "CRITICAL",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-122"
-      ],
-      "cpes": [
-        "microsoft:windows_server_2016",
-        "microsoft:windows_server_2019",
-        "microsoft:windows_server_2022",
-        "microsoft:windows_server_2025"
-      ],
-      "description": "Heap-based buffer overflow in Windows DNS allows an unauthorized attacker to elevate privileges over a network.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122851"
-      ],
-      "fetched": "2026-12-17T15:01:29Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
       "id": "cve:CVE-2026-146045",
@@ -7162,33 +7110,6 @@
         "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130223"
       ],
       "fetched": "2026-12-18T14:46:14Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
-    },
-    {
-      "id": "cve:CVE-2026-133380",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-133380",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:22:11.693",
-      "last_modified": "2026-12-17T14:58:41.673",
-      "cvss": 8.8,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-269"
-      ],
-      "cpes": [
-        "microsoft:sql_server_2017",
-        "microsoft:sql_server_2019",
-        "microsoft:sql_server_2022"
-      ],
-      "description": "Improper privilege management in SQL Server allows an authorized attacker to elevate privileges over a network.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-133380"
-      ],
-      "fetched": "2026-12-17T15:01:29Z",
       "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
@@ -15983,34 +15904,6 @@
       "fetched": "2026-12-18T07:31:40Z"
     },
     {
-      "id": "cve:CVE-2026-122879",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-122879",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:19:48.830",
-      "last_modified": "2026-12-17T14:47:37.643",
-      "cvss": 8.1,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-125"
-      ],
-      "cpes": [
-        "microsoft:windows_server_2016",
-        "microsoft:windows_server_2019",
-        "microsoft:windows_server_2022",
-        "microsoft:windows_server_2025"
-      ],
-      "description": "Out-of-bounds read in Windows DNS allows an unauthorized attacker to execute code over a network.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122879"
-      ],
-      "fetched": "2026-12-17T15:01:29Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
-    },
-    {
       "id": "cve:CVE-2026-105519",
       "type": "cve",
       "source": "NVD",
@@ -17711,32 +17604,6 @@
       "fetched": "2026-12-17T23:31:07Z"
     },
     {
-      "id": "cve:CVE-2026-133382",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-133382",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:22:12.043",
-      "last_modified": "2026-12-17T14:48:49.087",
-      "cvss": 8.0,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:H/PR:H/UI:N/S:C/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-122"
-      ],
-      "cpes": [
-        "microsoft:sql_server_2022",
-        "microsoft:sql_server_2025"
-      ],
-      "description": "Heap-based buffer overflow in SQL Server allows an authorized attacker to execute code over a network.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-133382"
-      ],
-      "fetched": "2026-12-17T15:01:29Z",
-      "changes": "NVD Initial Analysis: added CVSS V3.1 score, affected products (CPE), reference tags"
-    },
-    {
       "id": "cve:CVE-2026-146140",
       "type": "cve",
       "source": "NVD",
@@ -18286,143 +18153,6 @@
         "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125152"
       ],
       "fetched": "2026-12-18T15:01:28Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
-    },
-    {
-      "id": "cve:CVE-2026-122849",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-122849",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:19:45.083",
-      "last_modified": "2026-12-17T14:55:02.053",
-      "cvss": 7.8,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-416"
-      ],
-      "cpes": [
-        "microsoft:windows_10_1607",
-        "microsoft:windows_10_1809",
-        "microsoft:windows_10_21h2",
-        "microsoft:windows_10_22h2",
-        "microsoft:windows_11_24h2",
-        "microsoft:windows_11_25h2",
-        "microsoft:windows_11_26h1",
-        "microsoft:windows_11_26h2",
-        "microsoft:windows_server_2016",
-        "microsoft:windows_server_2019",
-        "microsoft:windows_server_2022",
-        "microsoft:windows_server_2025"
-      ],
-      "description": "Use after free in Windows Kernel allows an authorized attacker to elevate privileges locally.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122849"
-      ],
-      "fetched": "2026-12-17T15:01:29Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
-    },
-    {
-      "id": "cve:CVE-2026-122853",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-122853",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:19:45.977",
-      "last_modified": "2026-12-17T14:52:06.333",
-      "cvss": 7.8,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-822"
-      ],
-      "cpes": [
-        "microsoft:windows_10_1607",
-        "microsoft:windows_10_1809",
-        "microsoft:windows_10_21h2",
-        "microsoft:windows_10_22h2",
-        "microsoft:windows_11_24h2",
-        "microsoft:windows_11_25h2",
-        "microsoft:windows_11_26h1",
-        "microsoft:windows_11_26h2",
-        "microsoft:windows_server_2016",
-        "microsoft:windows_server_2019",
-        "microsoft:windows_server_2022",
-        "microsoft:windows_server_2025"
-      ],
-      "description": "Untrusted pointer dereference in Windows exFAT File System allows an authorized attacker to elevate privileges locally.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122853"
-      ],
-      "fetched": "2026-12-17T15:01:29Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
-    },
-    {
-      "id": "cve:CVE-2026-122842",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-122842",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:19:43.417",
-      "last_modified": "2026-12-17T15:09:27.353",
-      "cvss": 7.8,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-822"
-      ],
-      "cpes": [
-        "microsoft:windows_11_24h2",
-        "microsoft:windows_11_25h2",
-        "microsoft:windows_11_26h1",
-        "microsoft:windows_11_26h2",
-        "microsoft:windows_server_2025"
-      ],
-      "description": "Untrusted pointer dereference in Windows Autopilot allows an authorized attacker to elevate privileges locally.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122842"
-      ],
-      "fetched": "2026-12-17T15:15:53Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
-    },
-    {
-      "id": "cve:CVE-2026-122843",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-122843",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:19:43.617",
-      "last_modified": "2026-12-17T15:08:26.360",
-      "cvss": 7.8,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-122"
-      ],
-      "cpes": [
-        "microsoft:windows_10_1607",
-        "microsoft:windows_10_1809",
-        "microsoft:windows_10_21h2",
-        "microsoft:windows_10_22h2",
-        "microsoft:windows_11_24h2",
-        "microsoft:windows_11_25h2",
-        "microsoft:windows_11_26h1",
-        "microsoft:windows_11_26h2",
-        "microsoft:windows_server_2016",
-        "microsoft:windows_server_2019",
-        "microsoft:windows_server_2022",
-        "microsoft:windows_server_2025"
-      ],
-      "description": "Heap-based buffer overflow in Windows Remote Procedure Call allows an authorized attacker to elevate privileges locally.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122843"
-      ],
-      "fetched": "2026-12-17T15:15:53Z",
       "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
@@ -29387,181 +29117,6 @@
       "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
-      "id": "cve:CVE-2026-122854",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-122854",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:19:46.203",
-      "last_modified": "2026-12-17T14:50:31.057",
-      "cvss": 7.0,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-416",
-        "CWE-822"
-      ],
-      "cpes": [
-        "microsoft:windows_11_24h2",
-        "microsoft:windows_11_25h2",
-        "microsoft:windows_11_26h1",
-        "microsoft:windows_11_26h2",
-        "microsoft:windows_server_2025"
-      ],
-      "description": "Use after free in Windows Autopilot allows an authorized attacker to elevate privileges locally.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122854"
-      ],
-      "fetched": "2026-12-17T15:01:29Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
-    },
-    {
-      "id": "cve:CVE-2026-122855",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-122855",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:19:46.420",
-      "last_modified": "2026-12-17T14:49:36.113",
-      "cvss": 7.0,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-122"
-      ],
-      "cpes": [
-        "microsoft:windows_10_1607",
-        "microsoft:windows_10_1809",
-        "microsoft:windows_10_21h2",
-        "microsoft:windows_10_22h2",
-        "microsoft:windows_11_24h2",
-        "microsoft:windows_11_25h2",
-        "microsoft:windows_11_26h1",
-        "microsoft:windows_11_26h2",
-        "microsoft:windows_server_2016",
-        "microsoft:windows_server_2019",
-        "microsoft:windows_server_2022",
-        "microsoft:windows_server_2025"
-      ],
-      "description": "Heap-based buffer overflow in Microsoft Bluetooth Driver allows an authorized attacker to elevate privileges locally.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122855"
-      ],
-      "fetched": "2026-12-17T15:01:29Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
-    },
-    {
-      "id": "cve:CVE-2026-122839",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-122839",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:19:42.730",
-      "last_modified": "2026-12-17T15:12:48.297",
-      "cvss": 7.0,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-122"
-      ],
-      "cpes": [
-        "microsoft:windows_10_1607",
-        "microsoft:windows_10_1809",
-        "microsoft:windows_10_21h2",
-        "microsoft:windows_10_22h2",
-        "microsoft:windows_11_24h2",
-        "microsoft:windows_11_25h2",
-        "microsoft:windows_11_26h1",
-        "microsoft:windows_11_26h2",
-        "microsoft:windows_server_2016",
-        "microsoft:windows_server_2019",
-        "microsoft:windows_server_2022",
-        "microsoft:windows_server_2025"
-      ],
-      "description": "Heap-based buffer overflow in Microsoft Graphics Component allows an authorized attacker to elevate privileges locally.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122839"
-      ],
-      "fetched": "2026-12-17T15:15:53Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
-    },
-    {
-      "id": "cve:CVE-2026-122840",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-122840",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:19:42.970",
-      "last_modified": "2026-12-17T15:11:41.967",
-      "cvss": 7.0,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-362",
-        "CWE-416"
-      ],
-      "cpes": [
-        "microsoft:windows_10_1607",
-        "microsoft:windows_10_1809",
-        "microsoft:windows_10_21h2",
-        "microsoft:windows_10_22h2",
-        "microsoft:windows_11_24h2",
-        "microsoft:windows_11_25h2",
-        "microsoft:windows_11_26h1",
-        "microsoft:windows_11_26h2",
-        "microsoft:windows_server_2016",
-        "microsoft:windows_server_2019",
-        "microsoft:windows_server_2022",
-        "microsoft:windows_server_2025"
-      ],
-      "description": "Use after free in Windows Win32K allows an authorized attacker to elevate privileges locally.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122840"
-      ],
-      "fetched": "2026-12-17T15:15:53Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
-    },
-    {
-      "id": "cve:CVE-2026-122845",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-122845",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:19:43.843",
-      "last_modified": "2026-12-17T15:07:06.127",
-      "cvss": 7.0,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-367"
-      ],
-      "cpes": [
-        "microsoft:windows_10_1607",
-        "microsoft:windows_10_1809",
-        "microsoft:windows_10_21h2",
-        "microsoft:windows_10_22h2",
-        "microsoft:windows_11_24h2",
-        "microsoft:windows_11_25h2",
-        "microsoft:windows_11_26h1",
-        "microsoft:windows_11_26h2",
-        "microsoft:windows_server_2016",
-        "microsoft:windows_server_2019",
-        "microsoft:windows_server_2022",
-        "microsoft:windows_server_2025"
-      ],
-      "description": "Time-of-check time-of-use (toctou) race condition in Servicing Stack Updates allows an authorized attacker to elevate privileges locally.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122845"
-      ],
-      "fetched": "2026-12-17T15:15:53Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
-    },
-    {
       "id": "cve:CVE-2026-122770",
       "type": "cve",
       "source": "NVD",
@@ -31324,8 +30879,8 @@
     }
   ],
   "counts": {
-    "news": 67,
-    "cve": 1246,
+    "news": 64,
+    "cve": 1233,
     "osv": 4
   },
   "briefings": []
