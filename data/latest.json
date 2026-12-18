@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T16:15:57Z",
+  "generated": "2026-12-18T16:31:12Z",
   "window_hours": 24,
   "news": [
     {
@@ -446,35 +446,6 @@
         "Security News"
       ],
       "fetched": "2026-12-18T16:01:45Z"
-    },
-    {
-      "id": "news:f8414b2441da6746",
-      "type": "news",
-      "source": "ReversingLabs",
-      "title": "Spectra Analyze in Action: Decomposing BubbleLoader",
-      "url": "https://www.reversinglabs.com/blog/spectra-analyze-in-action-decomposing-bubbleloader",
-      "published": "2026-12-31T18:00:00Z",
-      "summary": "",
-      "exploited": [],
-      "tags": [
-        "Threat Research"
-      ],
-      "fetched": "2026-12-17T16:16:05Z"
-    },
-    {
-      "id": "bcm:VCDSA39937",
-      "type": "news",
-      "source": "Broadcom VMware Cloud Foundation Advisories",
-      "title": "VMSA-2026-0012: VMware ESX, vCenter, Workstation, Fusion, and Remote Console updates address multiple vulnerabilities (CVE-2026-149556, CVE-2026-149557, CVE-2026-149558, CVE-2026-149559, CVE-2026-149560, CVE-2026-149561, CVE-2026-149562, CVE-2026-149563, CVE-2026-149564, CVE-2026-149565, CVE-2026-149566, CVE-2026-149567, CVE-2026-149568)",
-      "url": "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39937",
-      "published": "2026-12-17T00:00:00Z",
-      "summary": "Severity CRITICAL · CVEs: CVE-2026-149556, CVE-2026-149557, CVE-2026-149558, CVE-2026-149559, CVE-2026-149560, CVE-2026-149561, CVE-2026-149562, CVE-2026-149563, CVE-2026-149564, CVE-2026-149565, CVE-2026-149566, CVE-2026-149567, CVE-2026-149568 · Products: Remote Console,VMware Clo... · Workaround: None",
-      "exploited": [],
-      "tags": [
-        "Broadcom",
-        "VMware"
-      ],
-      "fetched": "2026-12-17T16:16:12Z"
     },
     {
       "id": "news:53ccede5130ce8b5",
@@ -1094,28 +1065,6 @@
       "fetched": "2026-12-18T15:31:15Z"
     },
     {
-      "id": "cve:CVE-2026-116373",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-116373",
-      "status": "Received",
-      "published": "2026-12-17T16:18:14.670",
-      "last_modified": "2026-12-17T16:18:14.670",
-      "cvss": 10.0,
-      "severity": "CRITICAL",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-770"
-      ],
-      "cpes": [],
-      "description": "A remote attacker who can connect to spamd can cause a denial of service in SpamAssassin's spamd daemon, when it runs with SSL enabled, by opening SSL connections to it.\nThis issue affects Apache SpamAssassin: before 4.0.3.\nUsers are recommended to upgrade to version 4.0.3, which fixes the issue.\n\n\n\nUntil they can upgrade, users can use a firewall to allow connections to the spamd SSL port only from trusted IP addresses, which limits possible attackers to those addresses. spamd's own  --allowed-ips option does not provide this protection.",
-      "exploited": [],
-      "references": [
-        "https://lists.apache.org/thread.html/7o6skkx9zto3jdtofrtns0qkwd8yoq99"
-      ],
-      "fetched": "2026-12-17T16:31:10Z"
-    },
-    {
       "id": "cve:CVE-2026-114784",
       "type": "cve",
       "source": "NVD",
@@ -1392,6 +1341,213 @@
         "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015"
       ],
       "fetched": "2026-12-18T15:31:15Z"
+    },
+    {
+      "id": "cve:CVE-2026-127164",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-127164",
+      "status": "Deferred",
+      "published": "2026-12-18T16:17:55.893",
+      "last_modified": "2026-12-18T16:17:56.063",
+      "cvss": 9.9,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-862"
+      ],
+      "cpes": [],
+      "description": "In LXD, a missing authorization vulnerability allows an authenticated attacker with edit permission on a profile in an unrestricted project to execute commands as root on the host of a multi-tenant LXD server.\n\n Profile updates propagate the merged configuration to every instance that uses the profile, including instances in restricted projects, without running the restriction checks that direct instance edits enforce, as only the profile's own project is checked. This allows an attacker to add security.privileged=true or a raw.lxc pre-start hook to a profile inherited by an instance inside a project whose restricted.containers.privilege setting forbids it, launch the resulting privileged container, and execute arbitrary commands as root on the host.",
+      "exploited": [],
+      "references": [
+        "https://github.com/canonical/lxd/security/advisories/GHSA-rc2q-6638-4368"
+      ],
+      "fetched": "2026-12-18T16:31:12Z"
+    },
+    {
+      "id": "cve:CVE-2026-153033",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-153033",
+      "status": "Deferred",
+      "published": "2026-12-18T16:18:11.247",
+      "last_modified": "2026-12-18T16:18:11.390",
+      "cvss": 9.9,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-269",
+        "CWE-732"
+      ],
+      "cpes": [],
+      "description": "Incorrect permission assignment for critical resource in the migration rsync receiver in LXD allows an authenticated user with container creation permissions to access host block devices via transferring device nodes during instance migration.",
+      "exploited": [],
+      "references": [
+        "https://github.com/canonical/lxd/security/advisories/GHSA-vgqq-8mqx-j7j3"
+      ],
+      "fetched": "2026-12-18T16:31:12Z"
+    },
+    {
+      "id": "cve:CVE-2026-153034",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-153034",
+      "status": "Deferred",
+      "published": "2026-12-18T16:18:11.427",
+      "last_modified": "2026-12-18T16:18:11.580",
+      "cvss": 9.9,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-78",
+        "CWE-88"
+      ],
+      "cpes": [],
+      "description": "OS command injection in xtables firewall rule teardown in LXD allows an authenticated user with container creation permissions to execute arbitrary commands as root on the host via shell metacharacters in an instance interface host name.",
+      "exploited": [],
+      "references": [
+        "https://github.com/canonical/lxd/security/advisories/GHSA-9423-rjr5-j2vw"
+      ],
+      "fetched": "2026-12-18T16:31:12Z"
+    },
+    {
+      "id": "cve:CVE-2026-153047",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-153047",
+      "status": "Deferred",
+      "published": "2026-12-18T16:18:12.183",
+      "last_modified": "2026-12-18T16:18:12.330",
+      "cvss": 9.9,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:L/I:H/A:H",
+      "cwe": [
+        "CWE-863"
+      ],
+      "cpes": [],
+      "description": "Improper authorization in OVN network configuration in LXD allows an authenticated user in a restricted project to hijack external or cross-project IP addresses, intercept traffic, announce arbitrary BGP prefixes, and modify or view other projects' network resources via unauthorized addresses, routes, NAT entries, or peerings.",
+      "exploited": [],
+      "references": [
+        "https://github.com/canonical/lxd/security/advisories/GHSA-5xhv-jp7g-fwpq"
+      ],
+      "fetched": "2026-12-18T16:31:12Z"
+    },
+    {
+      "id": "cve:CVE-2026-153050",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-153050",
+      "status": "Deferred",
+      "published": "2026-12-18T16:18:12.733",
+      "last_modified": "2026-12-18T16:18:12.880",
+      "cvss": 9.9,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:L/I:H/A:H",
+      "cwe": [
+        "CWE-863"
+      ],
+      "cpes": [],
+      "description": "Improper authorization in network device (NIC) handling in LXD allows an authenticated user in a restricted project to attach instances to disallowed host interfaces or networks, hijack IP addresses or network forwards, signal host processes, and disrupt host interfaces via crafted NIC configurations.",
+      "exploited": [],
+      "references": [
+        "https://github.com/canonical/lxd/security/advisories/GHSA-pvgj-qmxc-244m"
+      ],
+      "fetched": "2026-12-18T16:31:12Z"
+    },
+    {
+      "id": "cve:CVE-2026-153051",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-153051",
+      "status": "Deferred",
+      "published": "2026-12-18T16:18:12.910",
+      "last_modified": "2026-12-18T16:18:13.060",
+      "cvss": 9.9,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-269",
+        "CWE-59",
+        "CWE-668"
+      ],
+      "cpes": [],
+      "description": "Improper privilege management and link following in disk devices and user namespace ID mapping in LXD allow an authenticated user in a restricted project (or a local host user) to read or write host files and block devices or map containers to host UID 0 via crafted disk or ID map configurations, resulting in host root privilege escalation.",
+      "exploited": [],
+      "references": [
+        "https://github.com/canonical/lxd/security/advisories/GHSA-cjjm-89w7-h7hc"
+      ],
+      "fetched": "2026-12-18T16:31:12Z"
+    },
+    {
+      "id": "cve:CVE-2026-153053",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-153053",
+      "status": "Deferred",
+      "published": "2026-12-18T16:18:13.087",
+      "last_modified": "2026-12-18T16:18:13.237",
+      "cvss": 9.9,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-287",
+        "CWE-295",
+        "CWE-863"
+      ],
+      "cpes": [],
+      "description": "Improper authentication, authorization, and certificate validation in LXD allow a restricted client to bypass project isolation, obtain unrestricted access or cluster secrets, and access cross-project volumes via crafted requests or certificates.",
+      "exploited": [],
+      "references": [
+        "https://github.com/canonical/lxd/security/advisories/GHSA-wv58-grgp-4xjh"
+      ],
+      "fetched": "2026-12-18T16:31:12Z"
+    },
+    {
+      "id": "cve:CVE-2026-153054",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-153054",
+      "status": "Deferred",
+      "published": "2026-12-18T16:18:13.270",
+      "last_modified": "2026-12-18T16:18:13.420",
+      "cvss": 9.9,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-22",
+        "CWE-362",
+        "CWE-59"
+      ],
+      "cpes": [],
+      "description": "Path traversal, symlink following, and race conditions in instance and volume imports, migrations, and refreshes in LXD allow an authenticated user in a restricted project to read, overwrite, or delete arbitrary host files and other projects' volumes via untrusted resource names, crafted symlinks, or concurrent operations, resulting in host root privilege escalation.",
+      "exploited": [],
+      "references": [
+        "https://github.com/canonical/lxd/security/advisories/GHSA-wg3h-2cvm-6756"
+      ],
+      "fetched": "2026-12-18T16:31:12Z"
+    },
+    {
+      "id": "cve:CVE-2026-153056",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-153056",
+      "status": "Deferred",
+      "published": "2026-12-18T16:18:13.643",
+      "last_modified": "2026-12-18T16:18:13.787",
+      "cvss": 9.9,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-362",
+        "CWE-863"
+      ],
+      "cpes": [],
+      "description": "Improper authorization and race conditions in restricted project validation in LXD allow an authenticated user in a restricted project to set disallowed configuration options (such as raw.lxc), attach unauthorized host devices, and access or overwrite cross-project storage resources via concurrent instance or profile updates and unvalidated device or storage operations, resulting in host root privilege escalation.",
+      "exploited": [],
+      "references": [
+        "https://github.com/canonical/lxd/security/advisories/GHSA-6vv6-2xcf-pj85"
+      ],
+      "fetched": "2026-12-18T16:31:12Z"
     },
     {
       "id": "cve:CVE-2026-114819",
@@ -3251,29 +3407,6 @@
       "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
-      "id": "cve:CVE-2026-133146",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-133146",
-      "status": "Received",
-      "published": "2026-12-17T16:18:20.400",
-      "last_modified": "2026-12-17T16:18:20.400",
-      "cvss": 9.5,
-      "severity": "CRITICAL",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:L/E:A/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-184"
-      ],
-      "cpes": [],
-      "description": "An improper validation vulnerability exists in default, unhardened self-hosted deployments of PingAM (including standalone PingAM with PingIDM and ForgeOps deployments) when self-service registration journeys are exposed in the top-level realm. Under these conditions, an attacker can register a username that collides with a reserved identity to gain temporary, unintended elevated access.",
-      "exploited": [],
-      "references": [
-        "https://product-downloads.pingidentity.com/browse/am/all/productId:am",
-        "https://support.pingidentity.com/s/article/SECADV202609-Privilege-Escalation-through-Self-Service-Registration-in-PingAM-and-ForgeOps-Platform-deployments"
-      ],
-      "fetched": "2026-12-17T16:31:10Z"
-    },
-    {
       "id": "cve:CVE-2026-97392",
       "type": "cve",
       "source": "NVD",
@@ -3744,134 +3877,6 @@
         "https://jira.xwiki.org/browse/BLOG-255"
       ],
       "fetched": "2026-12-18T14:31:12Z"
-    },
-    {
-      "id": "cve:CVE-2026-151104",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-151104",
-      "status": "Deferred",
-      "published": "2026-12-14T11:19:37.933",
-      "last_modified": "2026-12-17T16:18:35.247",
-      "cvss": 9.3,
-      "severity": "CRITICAL",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-77",
-        "CWE-78"
-      ],
-      "cpes": [],
-      "description": "A security vulnerability has been detected in Fanvil i16S up to 2.12.19. This affects an unknown part of the file /customer/bin/I10V of the component Diagnostic Endpoint. Such manipulation leads to os command injection. It is possible to launch the attack remotely. The exploit has been disclosed publicly and may be used. The vendor was contacted early about this disclosure but did not respond in any way.",
-      "exploited": [],
-      "references": [
-        "https://github.com/Zimo-666/cves/tree/main/fanvil-i16s/01-websocket-diagnostic-command-injection",
-        "https://vuldb.com/cve/CVE-2026-151104",
-        "https://vuldb.com/submit/1096302",
-        "https://vuldb.com/vuln/457251",
-        "https://vuldb.com/vuln/457251/cti"
-      ],
-      "fetched": "2026-12-17T16:31:10Z",
-      "changes": "134c704f-9b21-4f2e-91b3-4a467353bcc0 CVE Modified: added SSVC"
-    },
-    {
-      "id": "cve:CVE-2026-151108",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-151108",
-      "status": "Deferred",
-      "published": "2026-12-14T12:17:46.383",
-      "last_modified": "2026-12-17T16:18:35.583",
-      "cvss": 9.3,
-      "severity": "CRITICAL",
-      "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-266"
-      ],
-      "cpes": [],
-      "description": "A vulnerability was found in MSI Gaming App 6.2.0.98. The affected element is an unknown function in the library WinRing0x64.sys of the component WinRing0 Kernel Driver. The manipulation results in incorrect privilege assignment. The attack must be initiated from a local position. The vendor was contacted early about this disclosure but did not respond in any way.",
-      "exploited": [],
-      "references": [
-        "https://vuldb.com/cve/CVE-2026-151108",
-        "https://vuldb.com/submit/1096785",
-        "https://vuldb.com/vuln/457255",
-        "https://vuldb.com/vuln/457255/cti"
-      ],
-      "fetched": "2026-12-17T16:31:10Z",
-      "changes": "134c704f-9b21-4f2e-91b3-4a467353bcc0 CVE Modified: added SSVC"
-    },
-    {
-      "id": "cve:CVE-2026-127225",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-127225",
-      "status": "Received",
-      "published": "2026-12-17T16:18:18.610",
-      "last_modified": "2026-12-17T16:18:18.610",
-      "cvss": 9.3,
-      "severity": "CRITICAL",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-321",
-        "CWE-798"
-      ],
-      "cpes": [],
-      "description": "The Govee Home Android application (com.govee.home) through 7.6.21 embeds the HS256 secret used to sign session tokens accepted by the app2.govee.com cloud API, allowing unauthenticated remote attackers to forge valid sessions for any account. An attacker who extracts the secret from the published app package can sign a token for an arbitrary accountId, and because account IDs are small sequential integers, the forged tokens can be used to take over accounts and enumerate account email addresses, device inventories including WiFi SSIDs, and home GPS coordinates stored in automations across the user base. A forged token could also be exchanged at the token refresh endpoint for a genuine 60-day session and used to share a victim's devices. Govee deployed a server-side fix on November 5, 2026, after which forged tokens are rejected.",
-      "exploited": [],
-      "references": [
-        "https://play.google.com/store/apps/details?id=com.govee.home",
-        "https://us.govee.com/",
-        "https://www.vulncheck.com/advisories/govee-home-android-app-through-7.6.21-hard-coded-jwt-secret-account-takeover"
-      ],
-      "fetched": "2026-12-17T16:31:10Z"
-    },
-    {
-      "id": "cve:CVE-2026-127226",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-127226",
-      "status": "Received",
-      "published": "2026-12-17T16:18:18.810",
-      "last_modified": "2026-12-17T16:18:18.810",
-      "cvss": 9.3,
-      "severity": "CRITICAL",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-307",
-        "CWE-640"
-      ],
-      "cpes": [],
-      "description": "The Govee Home cloud API (app2.govee.com) before November 16, 2026 contains an improper restriction of excessive authentication attempts vulnerability in password-reset code verification that allows unauthenticated remote attackers to take over any account whose email address is known. The verification step accepts a 4-digit code and applies no rate limiting or lockout to failed attempts, so all 10,000 codes can be tried until the reset succeeds, giving the attacker control of the account and its linked devices with no interaction from the owner. Govee fixed the issue on November 16, 2026, and the endpoint now rejects further attempts after repeated wrong codes.",
-      "exploited": [],
-      "references": [
-        "https://play.google.com/store/apps/details?id=com.govee.home",
-        "https://us.govee.com/",
-        "https://www.vulncheck.com/advisories/govee-home-cloud-api-missing-rate-limiting-on-password-reset-code-verification-allows-account-takeover"
-      ],
-      "fetched": "2026-12-17T16:31:10Z"
-    },
-    {
-      "id": "cve:CVE-2026-155113",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-155113",
-      "status": "Received",
-      "published": "2026-12-17T16:19:01.777",
-      "last_modified": "2026-12-17T16:19:01.777",
-      "cvss": 9.3,
-      "severity": "CRITICAL",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-798"
-      ],
-      "cpes": [],
-      "description": "AnthonyGress lab-dash before version 2.0.0 contains a hard-coded JWT signing secret embedded across multiple backend source files that allows unauthenticated attackers to forge valid admin JSON Web Tokens when the SECRET environment variable is not configured. Attackers can use the publicly known hardcoded secret to sign admin-role JWTs and access the /api/config endpoint to steal stored service credentials, or invoke /api/system/update-container to trigger server-side docker exec() calls, resulting in full admin access, credential theft, and remote code execution in Docker deployments.",
-      "exploited": [],
-      "references": [
-        "https://github.com/AnthonyGress/lab-dash/commit/d0697d1947664bce3e668eb0423ae35c3bb7e723",
-        "https://github.com/AnthonyGress/lab-dash/releases#release-v2.0.0",
-        "https://www.vulncheck.com/advisories/lab-dash-before-2.0.0-hard-coded-jwt-secret-admin-token-forgery"
-      ],
-      "fetched": "2026-12-17T16:31:10Z"
     },
     {
       "id": "cve:CVE-2026-101691",
@@ -4387,6 +4392,28 @@
         "https://www.vulncheck.com/advisories/voidauth-through-1.19.4-totp-mfa-bypass-via-password-reset-passkey-enrollment"
       ],
       "fetched": "2026-12-18T13:31:23Z"
+    },
+    {
+      "id": "cve:CVE-2026-155114",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-155114",
+      "status": "Received",
+      "published": "2026-12-18T16:18:15.920",
+      "last_modified": "2026-12-18T16:18:15.920",
+      "cvss": 9.1,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-78"
+      ],
+      "cpes": [],
+      "description": "A command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an authenticated attacker with administrative privileges to execute arbitrary commands within the context of the system due to improper parameter sanitization. A successful exploit could allow the attacker to achieve remote code execution, with impacts to the confidentiality, integrity, and availability of the system.",
+      "exploited": [],
+      "references": [
+        "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015"
+      ],
+      "fetched": "2026-12-18T16:31:12Z"
     },
     {
       "id": "cve:CVE-2026-114847",
@@ -5110,6 +5137,30 @@
       ],
       "fetched": "2026-12-17T22:31:25Z",
       "changes": "134c704f-9b21-4f2e-91b3-4a467353bcc0 CVE Modified: added CVSS V3.1 score, weakness (CWE), SSVC"
+    },
+    {
+      "id": "cve:CVE-2026-146888",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-146888",
+      "status": "Received",
+      "published": "2026-12-18T16:18:01.110",
+      "last_modified": "2026-12-18T16:18:01.110",
+      "cvss": 9.0,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-78"
+      ],
+      "cpes": [],
+      "description": "A command injection vulnerability in the Audio, Web, and Video (AWV) conferencing component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated remote attacker with prior knowledge of an active conference call identifier to execute arbitrary commands within the context of the system due to insufficient parameter sanitization. A successful exploit could allow the attacker to achieve remote code execution, with impacts to the confidentiality, integrity, and availability of the system. It was exploited in the wild in December 2026.",
+      "exploited": [
+        "exploited in the wild"
+      ],
+      "references": [
+        "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015"
+      ],
+      "fetched": "2026-12-18T16:31:12Z"
     },
     {
       "id": "cve:CVE-2026-144371",
@@ -6401,26 +6452,103 @@
       "fetched": "2026-12-18T16:15:57Z"
     },
     {
-      "id": "cve:CVE-2026-122089",
+      "id": "cve:CVE-2026-130261",
       "type": "cve",
       "source": "NVD",
-      "cve_id": "CVE-2026-122089",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-17T16:18:16.780",
-      "last_modified": "2026-12-17T16:18:16.933",
+      "cve_id": "CVE-2026-130261",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:21:50.353",
+      "last_modified": "2026-12-18T16:29:24.103",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-122"
+      ],
+      "cpes": [
+        "microsoft:365_apps",
+        "microsoft:microsoft_365",
+        "microsoft:office_2021",
+        "microsoft:office_2024",
+        "microsoft:office_online_server"
+      ],
+      "description": "Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130261"
+      ],
+      "fetched": "2026-12-18T16:31:12Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-153038",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-153038",
+      "status": "Deferred",
+      "published": "2026-12-18T16:18:11.623",
+      "last_modified": "2026-12-18T16:18:11.790",
       "cvss": 8.8,
       "severity": "HIGH",
       "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
       "cwe": [
-        "CWE-787"
+        "CWE-295",
+        "CWE-299"
       ],
       "cpes": [],
-      "description": "IBM SDK, Java Technology Edition 7.1.5.33 and 8.0.8.75 may allow an attacker to induce out of bounds reads and writes due to a flaw in the hardware accelerated encryption/decryption implementation.",
+      "description": "Improper certificate validation in PKI client certificate verification in LXD allows a remote client with a revoked certificate to authenticate as an administrator via presenting the revoked certificate while an expired Certificate Revocation List is configured.",
       "exploited": [],
       "references": [
-        "https://www.ibm.com/support/pages/node/7300500"
+        "https://github.com/canonical/lxd/security/advisories/GHSA-cwgv-qhvr-87w4"
       ],
-      "fetched": "2026-12-17T16:31:10Z"
+      "fetched": "2026-12-18T16:31:12Z"
+    },
+    {
+      "id": "cve:CVE-2026-153048",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-153048",
+      "status": "Deferred",
+      "published": "2026-12-18T16:18:12.373",
+      "last_modified": "2026-12-18T16:18:12.527",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-269",
+        "CWE-367"
+      ],
+      "cpes": [],
+      "description": "Improper privilege management and time-of-check time-of-use (TOCTOU) race conditions in root-privileged helper processes and system call interception in LXD allow a local user or container root to gain host root access, read host files or memory, bypass file permissions, or signal host processes via untrusted paths, process names, or PIDs.",
+      "exploited": [],
+      "references": [
+        "https://github.com/canonical/lxd/security/advisories/GHSA-5h9g-7j79-82q4"
+      ],
+      "fetched": "2026-12-18T16:31:12Z"
+    },
+    {
+      "id": "cve:CVE-2026-155112",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-155112",
+      "status": "Received",
+      "published": "2026-12-18T16:18:15.750",
+      "last_modified": "2026-12-18T16:18:15.750",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-78"
+      ],
+      "cpes": [],
+      "description": "A command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an authenticated attacker to execute arbitrary commands within the context of the system due to insufficient parameter sanitization. A successful exploit could allow the attacker to achieve remote code execution, with impacts to the confidentiality, integrity, and availability of the system. It was exploited in the wild in December 2026.",
+      "exploited": [
+        "exploited in the wild"
+      ],
+      "references": [
+        "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015"
+      ],
+      "fetched": "2026-12-18T16:31:12Z"
     },
     {
       "id": "cve:CVE-2026-101657",
@@ -8993,29 +9121,77 @@
       "fetched": "2026-12-18T14:31:12Z"
     },
     {
-      "id": "cve:CVE-2026-150091",
+      "id": "cve:CVE-2026-141342",
       "type": "cve",
       "source": "NVD",
-      "cve_id": "CVE-2026-150091",
-      "status": "Received",
-      "published": "2026-12-17T16:18:31.657",
-      "last_modified": "2026-12-17T16:18:31.657",
+      "cve_id": "CVE-2026-141342",
+      "status": "Deferred",
+      "published": "2026-12-01T16:18:27.820",
+      "last_modified": "2026-12-18T16:17:59.420",
       "cvss": 8.7,
       "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
       "cwe": [
-        "CWE-22",
-        "CWE-647",
-        "CWE-863"
+        "CWE-502"
       ],
       "cpes": [],
-      "description": "In Eclipse Vert.x versions [4.0.0, 4.5.37] or [5.0.0, 5.2.4], Vert.x Web applies URL decoding inconsistently between route matching and the handlers mapping the request path to a resource. Encoded path separators remain encoded during route matching but are decoded by `StaticHandler`, `TemplateHandler` and `HealthCheckHandler`, which also treat `` as `/`. An attacker can bypass route-based access\\\n\n\n\ncontrol (authentication or authorization handlers, deny routes, sub-router guards, checks based on\\\n\n\n\n`RoutingContext#normalizedPath()`) and read resources under protected paths.",
+      "description": "HoloViz Lumen before 1.4.1 contains a remote code execution vulnerability that allows dashboard viewers or Lumen AI chat users to run Python code by submitting YAML parsed with yaml.Loader in lumen.config.load_yaml. Attackers can submit python/object/apply tags through the YAML editor on config.editable dashboards, view spec edits, or prompt-injected LLM output to execute code as the server process and steal data source credentials and LLM API keys.",
       "exploited": [],
       "references": [
-        "https://github.com/vert-x3/vertx-web/security/advisories/GHSA-hjx5-m97q-8jmf",
-        "https://gitlab.eclipse.org/security/cve-assignment/-/work_items/760"
+        "https://github.com/holoviz/lumen/blob/v1.4.0/lumen/config.py#L232-L234",
+        "https://github.com/holoviz/lumen/commit/b08420a8741fb5524f5135a19a7e07b615898a10",
+        "https://github.com/holoviz/lumen/security/advisories/GHSA-w949-xvvf-fg5p",
+        "https://www.vulncheck.com/advisories/holoviz-lumen-through-1.4.0-rce-via-pyyaml-full-loader-in-load-yaml"
       ],
-      "fetched": "2026-12-17T16:31:10Z"
+      "fetched": "2026-12-18T16:31:12Z",
+      "changes": "disclosure CVE Modified: changed description; added Affected"
+    },
+    {
+      "id": "cve:CVE-2026-127165",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-127165",
+      "status": "Deferred",
+      "published": "2026-12-18T16:17:56.110",
+      "last_modified": "2026-12-18T16:17:56.223",
+      "cvss": 8.7,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-88"
+      ],
+      "cpes": [],
+      "description": "In LXD, an argument injection vulnerability allows an authenticated attacker with backup or image creation permission to execute commands as root on the host on deployments where AppArmor confinement is unavailable, and to cause denial of service on any deployment.\n\n The compression algorithm validation added to restrict which compression tools can be invoked checks only the command's name and passes all remaining user-supplied arguments to the compression tool, so options such as an output file or resource-exhaustion flags can be injected. This allows an attacker to write an attacker-controlled file to an arbitrary host path, leading to command execution as root on systems without AppArmor confinement, and to exhaust host memory and CPU, denying service to all instances on the host.",
+      "exploited": [],
+      "references": [
+        "https://github.com/canonical/lxd/security/advisories/GHSA-r2g4-9gv4-w6cx"
+      ],
+      "fetched": "2026-12-18T16:31:12Z"
+    },
+    {
+      "id": "cve:CVE-2026-155732",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-155732",
+      "status": "Deferred",
+      "published": "2026-12-18T16:18:24.117",
+      "last_modified": "2026-12-18T16:18:24.230",
+      "cvss": 8.7,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:L/SI:L/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-80"
+      ],
+      "cpes": [],
+      "description": "XWiki Platform is a generic wiki platform. The User Mentions Application is bundled with XWiki Standard, so every XWiki Standard instance is affected.\n\n\n\nA cross-site scripting (XSS) vulnerability in the notifications received from a mention allows executing arbitrary JavaScript code in the user's browser. An attacker only requires comment rights to mention any existing user on the wiki instance. If the mentioned user is an admin, this can affect the confidentiality, integrity and availability of the whole XWiki instance.\n\n\n\nThe vulnerability has been patched in XWiki 16.10.18, 17.10.9 and 18.4.0-rc-1 by properly escaping the mention summary.\n\n\n\nThe package xwiki-platform-mentions-notifications needs to be patched and updated. In the meantime, administrators can temporarily disable the option \"Activate the quotes\" in Global Administration > Social > Mentions.",
+      "exploited": [],
+      "references": [
+        "https://github.com/xwiki/xwiki-platform/commit/1a5e1645933fabf26ce5fd205de553139b3621c7",
+        "https://github.com/xwiki/xwiki-platform/security/advisories/GHSA-q42w-vr2m-pm82",
+        "https://jira.xwiki.org/browse/XWIKI-24234",
+        "https://www.xwiki.org/xwiki/bin/view/SecurityAdvisoryApplication/DisclosedEntries/bd7c8a7c-9a82-4334-9195-7939ef808c89"
+      ],
+      "fetched": "2026-12-18T16:31:12Z"
     },
     {
       "id": "cve:CVE-2026-114860",
@@ -10139,26 +10315,29 @@
       "fetched": "2026-12-18T15:31:15Z"
     },
     {
-      "id": "cve:CVE-2026-155000",
+      "id": "cve:CVE-2026-155726",
       "type": "cve",
       "source": "NVD",
-      "cve_id": "CVE-2026-155000",
-      "status": "Received",
-      "published": "2026-12-17T16:18:59.323",
-      "last_modified": "2026-12-17T16:18:59.323",
+      "cve_id": "CVE-2026-155726",
+      "status": "Deferred",
+      "published": "2026-12-18T16:18:23.960",
+      "last_modified": "2026-12-18T16:18:24.070",
       "cvss": 8.6,
       "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:A/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:P/VC:H/VI:H/VA:H/SC:L/SI:L/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
       "cwe": [
-        "CWE-94"
+        "CWE-79"
       ],
       "cpes": [],
-      "description": "A failure to neutralize special characters in externally supplied text allows a remote endpoint that a user connects to from the database integration for the code editor to control the content of an editor notification, including embedding an actionable link. No credentials are required of the remote endpoint. If the user activates that link, arbitrary code may run on the user's workstation with that user's privileges, which may result in unintended disclosure or modification of data and loss of availability of local resources.",
+      "description": "XWiki Platform is a generic wiki platform. The Icon Theme Application is bundled with XWiki Standard and installed by default. Any user with edit rights can add a page with a malicious IconThemesCode.IconPicker XObject to introduce a stored XSS.\n\n\n\nThe vulnerability has been patched in XWiki 16.10.18, 17.10.9, 18.4.0 and 18.5.0-rc-1.\n\n\n\nThe patch from commit 5b83424dfea644f3f0bae3e482df54c246834817 can be applied manually on the page IconThemesCode.IconPicker.",
       "exploited": [],
       "references": [
-        "https://jira.mongodb.org/browse/VSCODE-883"
+        "https://github.com/xwiki/xwiki-platform/commit/5b83424dfea644f3f0bae3e482df54c246834817",
+        "https://github.com/xwiki/xwiki-platform/security/advisories/GHSA-gvvv-2gjm-2497",
+        "https://jira.xwiki.org/browse/XWIKI-24232",
+        "https://www.xwiki.org/xwiki/bin/view/SecurityAdvisoryApplication/DisclosedEntries/fab4d6e9-ac0e-406b-adab-f8fc28d346dd"
       ],
-      "fetched": "2026-12-17T16:31:10Z"
+      "fetched": "2026-12-18T16:31:12Z"
     },
     {
       "id": "cve:CVE-2026-114783",
@@ -11113,6 +11292,33 @@
       "fetched": "2026-12-18T14:31:12Z"
     },
     {
+      "id": "cve:CVE-2026-141341",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-141341",
+      "status": "Deferred",
+      "published": "2026-12-01T16:18:27.650",
+      "last_modified": "2026-12-18T16:17:59.227",
+      "cvss": 8.5,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-427"
+      ],
+      "cpes": [],
+      "description": "Coconut before 3.3.1 contains an untrusted search path vulnerability in its Jupyter kernelspec that allows attackers to execute code by placing a malicious coconut package beside a notebook. Because python -m coconut.icoconut puts the notebook's directory first on sys.path, a planted coconut/__init__.py runs as the user when the notebook opens and the kernel auto-starts.",
+      "exploited": [],
+      "references": [
+        "https://github.com/evhub/coconut/blob/v3.3.0/coconut/icoconut/coconut_py3/kernel.json",
+        "https://github.com/evhub/coconut/commit/8a26f0db5c86f35abc8c9f452d02448d505c59ae",
+        "https://github.com/evhub/coconut/security/advisories/GHSA-85q3-whq8-63qq",
+        "https://www.vulncheck.com/advisories/coconut-through-3.3.0-code-execution-via-jupyter-kernel-module-hijacking",
+        "https://github.com/evhub/coconut/security/advisories/GHSA-85q3-whq8-63qq"
+      ],
+      "fetched": "2026-12-18T16:31:12Z",
+      "changes": "disclosure CVE Modified: changed description; added Affected"
+    },
+    {
       "id": "cve:CVE-2026-115173",
       "type": "cve",
       "source": "NVD",
@@ -11458,26 +11664,29 @@
       "fetched": "2026-12-18T13:31:23Z"
     },
     {
-      "id": "cve:CVE-2026-92866",
+      "id": "cve:CVE-2026-132421",
       "type": "cve",
       "source": "NVD",
-      "cve_id": "CVE-2026-92866",
-      "status": "Received",
-      "published": "2026-12-17T16:19:06.290",
-      "last_modified": "2026-12-17T16:19:06.290",
+      "cve_id": "CVE-2026-132421",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-14T22:18:28.930",
+      "last_modified": "2026-12-18T16:17:56.960",
       "cvss": 8.4,
       "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:U/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:Amber",
+      "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
       "cwe": [
-        "CWE-184"
+        "CWE-787"
       ],
       "cpes": [],
-      "description": "`sa-update` is supposed to neutralize directives in downloaded rulesets \nthat can load code or run commands unless `--allowplugins` is given, it's possible to evade the checks and execute code as root user.\n\nThis issue affects Apache SpamAssassin: from 4.0.0 before 4.0.3.\n\n\n\nUsers are recommended to upgrade to version 4.0.3, which fixes the issue.",
+      "description": "An out-of-bounds write was addressed with improved input validation. This issue is fixed in macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. An app may be able to cause unexpected system termination or corrupt process memory.",
       "exploited": [],
       "references": [
-        "https://lists.apache.org/thread.html/7o6skkx9zto3jdtofrtns0qkwd8yoq99"
+        "https://support.apple.com/en-us/150143",
+        "https://support.apple.com/en-us/150144",
+        "https://support.apple.com/en-us/150145"
       ],
-      "fetched": "2026-12-17T16:31:10Z"
+      "fetched": "2026-12-18T16:31:12Z",
+      "changes": "134c704f-9b21-4f2e-91b3-4a467353bcc0 CVE Modified: added CVSS V3.1 score, weakness (CWE), SSVC"
     },
     {
       "id": "cve:CVE-2026-115179",
@@ -11647,6 +11856,72 @@
         "https://gitlab.eclipse.org/security/cve-assignment/-/work_items/838"
       ],
       "fetched": "2026-12-18T09:31:10Z"
+    },
+    {
+      "id": "cve:CVE-2026-135364",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-135364",
+      "status": "Deferred",
+      "published": "2026-12-18T16:17:58.547",
+      "last_modified": "2026-12-18T16:17:58.700",
+      "cvss": 8.3,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-295"
+      ],
+      "cpes": [],
+      "description": "Improper certificate validation in the LXC client in LXD allows a remote attacker to capture an active certificate-add token and register an attacker-controlled client certificate as trusted on the victim's LXD daemon via an attacker-controlled endpoint that presents a different certificate already accepted by the victim's certificate authorities.",
+      "exploited": [],
+      "references": [
+        "https://github.com/canonical/lxd/security/advisories/GHSA-9gmg-gmgj-437v"
+      ],
+      "fetched": "2026-12-18T16:31:12Z"
+    },
+    {
+      "id": "cve:CVE-2026-135371",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-135371",
+      "status": "Deferred",
+      "published": "2026-12-18T16:17:58.867",
+      "last_modified": "2026-12-18T16:17:59.020",
+      "cvss": 8.3,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-295"
+      ],
+      "cpes": [],
+      "description": "Improper certificate validation in the lxd-convert import tool in LXD allows an unauthenticated on-path attacker to capture an active certificate-add trust token and register an attacker-controlled client certificate as a trusted and by default unrestricted identity on the target LXD server via an attacker-controlled endpoint that serves one server certificate for the operator's fingerprint approval and a different one on the later connection that carries the token.",
+      "exploited": [],
+      "references": [
+        "https://github.com/canonical/lxd/security/advisories/GHSA-56hv-f7cx-cvpm"
+      ],
+      "fetched": "2026-12-18T16:31:12Z"
+    },
+    {
+      "id": "cve:CVE-2026-153040",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-153040",
+      "status": "Deferred",
+      "published": "2026-12-18T16:18:12.003",
+      "last_modified": "2026-12-18T16:18:12.150",
+      "cvss": 8.3,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-352"
+      ],
+      "cpes": [],
+      "description": "Cross-site request forgery (CSRF) in API Sec-Fetch-Site header validation in LXD allows an unauthenticated remote attacker to execute arbitrary commands as host root or add an attacker-controlled certificate to the trust store via a malicious web page opened in an administrator's browser holding a trusted TLS client certificate.",
+      "exploited": [],
+      "references": [
+        "https://github.com/canonical/lxd/security/advisories/GHSA-6mv9-287p-w8fc"
+      ],
+      "fetched": "2026-12-18T16:31:12Z"
     },
     {
       "id": "cve:CVE-2026-127357",
@@ -12728,148 +13003,51 @@
       "fetched": "2026-12-18T07:31:40Z"
     },
     {
-      "id": "cve:CVE-2026-114938",
+      "id": "cve:CVE-2026-153039",
       "type": "cve",
       "source": "NVD",
-      "cve_id": "CVE-2026-114938",
-      "status": "Modified",
-      "published": "2026-11-17T22:18:23.777",
-      "last_modified": "2026-12-17T16:18:13.143",
+      "cve_id": "CVE-2026-153039",
+      "status": "Deferred",
+      "published": "2026-12-18T16:18:11.823",
+      "last_modified": "2026-12-18T16:18:11.977",
+      "cvss": 8.1,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:A/AC:L/PR:H/UI:N/S:C/C:H/I:N/A:H",
+      "cwe": [
+        "CWE-290",
+        "CWE-693"
+      ],
+      "cpes": [],
+      "description": "Authentication bypass by spoofing in bridge MAC filtering in LXD allows an instance on a shared bridge with `security.mac_filtering` enabled to intercept and disrupt a neighbor's inbound traffic via sending spoofed link-local LLDP or STP frames.",
+      "exploited": [],
+      "references": [
+        "https://github.com/canonical/lxd/security/advisories/GHSA-gwfc-v34g-cgvr"
+      ],
+      "fetched": "2026-12-18T16:31:12Z"
+    },
+    {
+      "id": "cve:CVE-2026-155111",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-155111",
+      "status": "Received",
+      "published": "2026-12-18T16:18:15.587",
+      "last_modified": "2026-12-18T16:18:15.587",
       "cvss": 8.1,
       "severity": "HIGH",
       "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
       "cwe": [
-        "CWE-122"
-      ],
-      "cpes": [
-        "amazon:corretto",
-        "chainguard:cg-skills",
-        "oracle:graalvm",
-        "oracle:graalvm_for_jdk",
-        "oracle:jdk",
-        "oracle:jre",
-        "oracle:openjdk",
-        "redhat:amq_broker",
-        "redhat:build_of_apicurio_registry",
-        "redhat:build_of_cryostat",
-        "redhat:build_of_keycloak",
-        "redhat:build_of_openjdk",
-        "redhat:build_of_quarkus",
-        "redhat:data_grid",
-        "redhat:enterprise_linux",
-        "redhat:hardened_images",
-        "redhat:jboss_enterprise_application_platform",
-        "redhat:jboss_web_server",
-        "redhat:openshift_pipelines",
-        "redhat:streams_for_apache_kafka",
-        "siemens:industrial_edge_management_pro",
-        "siemens:siveillance_control",
-        "siemens:siveillance_control_pro"
-      ],
-      "description": "Vulnerability in the Oracle Java SE, Oracle GraalVM for JDK, Oracle GraalVM Enterprise Edition product of Oracle Java SE (component: Compiler).  Supported versions that are affected are Oracle Java SE: 8u511b33-perf, 17.0.21.0.3, 21.0.13.0.3, 25.0.5.0.3, 27.0.1.0.3; Oracle GraalVM for JDK: 17.0.21.0.3 and  21.0.13.0.3; Oracle GraalVM Enterprise Edition: 21.3.20.0.3. Difficult to exploit vulnerability allows unauthenticated attacker with network access via multiple protocols to compromise Oracle Java SE, Oracle GraalVM for JDK, Oracle GraalVM Enterprise Edition.  Successful attacks of this vulnerability can result in takeover of Oracle Java SE, Oracle GraalVM for JDK, Oracle GraalVM Enterprise Edition. Note: This vulnerability can only be exploited by supplying data to APIs in the specified Component without using Untrusted Java Web Start applications or Untrusted Java applets, such as through a web service. CVSS 3.1 Base Score 8.1 (Confidentiality, Integrity and Availability impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H).",
-      "exploited": [],
-      "references": [
-        "https://www.oracle.com/security-alerts/cspunov2026.html",
-        "http://www.openwall.com/lists/oss-security/2026/11/17/31",
-        "http://www.openwall.com/lists/oss-security/2026/11/19/5",
-        "https://access.redhat.com/security/cve/cve-2026-114938",
-        "https://calif.io/java4shell",
-        "https://github.com/Azure/azure-functions-java-worker/issues/909",
-        "https://github.com/chainguard-dev/cg-skills/pull/17",
-        "https://github.com/corretto/corretto-27/blob/27.0.1.1.4/CHANGELOG.md",
-        "https://news.ycombinator.com/item?id=50538240",
-        "https://shiro.apache.org/blog/2026/11/apache-shiro-java4shell.html"
-      ],
-      "fetched": "2026-12-17T16:31:10Z",
-      "changes": "0b142b55-0307-4c5a-b3c9-f314f3fb7c5e CVE Modified: added Affected"
-    },
-    {
-      "id": "cve:CVE-2026-120510",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-120510",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-17T16:18:16.563",
-      "last_modified": "2026-12-17T16:18:16.737",
-      "cvss": 8.1,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-787"
+        "CWE-1188"
       ],
       "cpes": [],
-      "description": "IBM SDK, Java Technology Edition 7.1.5.33 and 8.0.8.75 on Power hardware contains a flaw in the hardware accelerated AES implementation that may lead to out of bounds reads and writes.",
-      "exploited": [],
+      "description": "A vulnerability in the Audio, Web and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated attacker to execute pre-staged malicious content due to an insecure web server configuration. A successful exploit could allow the attacker to execute arbitrary code within the context of the web server, potentially allowing access to sensitive information, modification of system configuration and application data, and disruption of services, with potential impacts on the confidentiality, integrity and availability of the system. It was exploited in the wild in December 2026.",
+      "exploited": [
+        "exploited in the wild"
+      ],
       "references": [
-        "https://www.ibm.com/support/pages/node/7300500"
+        "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015"
       ],
-      "fetched": "2026-12-17T16:31:10Z"
-    },
-    {
-      "id": "cve:CVE-2026-123825",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-123825",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-17T16:18:17.680",
-      "last_modified": "2026-12-17T16:18:17.833",
-      "cvss": 8.1,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-787"
-      ],
-      "cpes": [],
-      "description": "IBM SDK, Java Technology Edition 7.1.5.33 and 8.0.8.75 may allow an attacker to induce out of bounds reads and writes due to a flaw in the hardware accelerated encryption/decryption implementation.",
-      "exploited": [],
-      "references": [
-        "https://www.ibm.com/support/pages/node/7300500"
-      ],
-      "fetched": "2026-12-17T16:31:10Z"
-    },
-    {
-      "id": "cve:CVE-2026-125919",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-125919",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-17T16:18:18.223",
-      "last_modified": "2026-12-17T16:18:18.377",
-      "cvss": 8.1,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-125"
-      ],
-      "cpes": [],
-      "description": "IBM SDK, Java Technology Edition 7.1.5.33 and 8.0.8.75 may allow an attacker to induce out of bounds reads and writes due to a flaw in the hardware accelerated encryption/decryption implementation.",
-      "exploited": [],
-      "references": [
-        "https://www.ibm.com/support/pages/node/7300500"
-      ],
-      "fetched": "2026-12-17T16:31:10Z"
-    },
-    {
-      "id": "cve:CVE-2026-127175",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-127175",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-17T16:18:18.417",
-      "last_modified": "2026-12-17T16:18:18.570",
-      "cvss": 8.1,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
-      "cwe": [
-        "CWE-787"
-      ],
-      "cpes": [],
-      "description": "IBM SDK, Java Technology Edition 7.1.5.33 and 8.0.8.75 may allow an attacker to induce out of bounds reads and writes due to flaw in the hardware accelerated encryption/decryption implementation.",
-      "exploited": [],
-      "references": [
-        "https://www.ibm.com/support/pages/node/7300500"
-      ],
-      "fetched": "2026-12-17T16:31:10Z"
+      "fetched": "2026-12-18T16:31:12Z"
     },
     {
       "id": "cve:CVE-2026-101652",
@@ -14694,28 +14872,6 @@
       "fetched": "2026-12-18T15:31:15Z"
     },
     {
-      "id": "cve:CVE-2026-125899",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-125899",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-17T16:18:18.037",
-      "last_modified": "2026-12-17T16:18:18.183",
-      "cvss": 7.8,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-787"
-      ],
-      "cpes": [],
-      "description": "IBM SDK, Java Technology Edition 7.1.5.33 and 8.0.8.75 may allow an attacker to induce out of bounds reads and writes due to a flaw in the hardware accelerated random number generator implementation.",
-      "exploited": [],
-      "references": [
-        "https://www.ibm.com/support/pages/node/7300500"
-      ],
-      "fetched": "2026-12-17T16:31:10Z"
-    },
-    {
       "id": "cve:CVE-2026-114792",
       "type": "cve",
       "source": "NVD",
@@ -15627,29 +15783,94 @@
       "fetched": "2026-12-18T12:31:16Z"
     },
     {
-      "id": "cve:CVE-2026-147813",
+      "id": "cve:CVE-2026-153049",
       "type": "cve",
       "source": "NVD",
-      "cve_id": "CVE-2026-147813",
-      "status": "Received",
-      "published": "2026-12-17T16:18:25.537",
-      "last_modified": "2026-12-17T16:18:25.537",
+      "cve_id": "CVE-2026-153049",
+      "status": "Deferred",
+      "published": "2026-12-18T16:18:12.557",
+      "last_modified": "2026-12-18T16:18:12.700",
       "cvss": 7.7,
       "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:A/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:N/I:N/A:H",
       "cwe": [
-        "CWE-321",
-        "CWE-78"
+        "CWE-770"
       ],
       "cpes": [],
-      "description": "Cudy TR3000 before 2.5.42 contains an OS command injection vulnerability in the mesh agent's router/batchcmd handler that allows unauthenticated adjacent attackers to run arbitrary commands as root by impersonating the mesh MQTT broker with the TLS certificate and private key shared by every unit. The firmware ships one encrypted broker certificate (CN=Server), its RSA private key, and the CA certificate, which /etc/init.d/mosquitto decrypts at startup; the key pair can be recovered from the public firmware image using the factory secret disclosed in CVE-2026-71960. The mesh agent /usr/sbin/cmagent accepts any broker presenting a certificate issued by that CA and calls mosquitto_tls_insecure_set, so the broker host name is not checked. An attacker on the local network who advertises a rogue controller on port 8883 over mDNS completes a TLS handshake with the agent and publishes a JSON command whose cmd strings the batchcmd handler passes to os.execute as root. Firmware 2.5.42 restricts batchcmd to a whitelist of commands, but still ships the same broker key, certificate, and CA.",
+      "description": "Allocation of resources without limits or throttling in project limit enforcement in LXD allows an authenticated user in a restricted project to exceed configured quotas and exhaust host or storage pool resources via failed updates, hotplugging, volume operations, or host-side processing.",
       "exploited": [],
       "references": [
-        "https://d1jvyy13vm72kv.cloudfront.net/device/upgrade/m_upgrade_TR3000_256MB_Flash-R103-2.5.42-20261103-160202-sysupgrade_82672.zip",
-        "https://www.cudy.com/en-us/pages/download-center/tr3000-1-0",
-        "https://www.vulncheck.com/advisories/cudy-tr3000-before-2.5.42-os-command-injection-via-mesh-mqtt-broker"
+        "https://github.com/canonical/lxd/security/advisories/GHSA-3c2x-m6h4-vw6w"
       ],
-      "fetched": "2026-12-17T16:31:10Z"
+      "fetched": "2026-12-18T16:31:12Z"
+    },
+    {
+      "id": "cve:CVE-2026-153055",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-153055",
+      "status": "Deferred",
+      "published": "2026-12-18T16:18:13.453",
+      "last_modified": "2026-12-18T16:18:13.603",
+      "cvss": 7.7,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:N/I:N/A:H",
+      "cwe": [
+        "CWE-248",
+        "CWE-476"
+      ],
+      "cpes": [],
+      "description": "Uncaught exception in request and instance configuration handling in LXD allows a user with access to a restricted project to cause a denial of service by crashing the daemon, in some cases persistently on startup until the configuration is removed from the database, via crafted requests or instance configurations.",
+      "exploited": [],
+      "references": [
+        "https://github.com/canonical/lxd/security/advisories/GHSA-pv89-jf8c-f8gw"
+      ],
+      "fetched": "2026-12-18T16:31:12Z"
+    },
+    {
+      "id": "cve:CVE-2026-153057",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-153057",
+      "status": "Deferred",
+      "published": "2026-12-18T16:18:13.827",
+      "last_modified": "2026-12-18T16:18:13.970",
+      "cvss": 7.7,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:N/I:N/A:H",
+      "cwe": [
+        "CWE-400",
+        "CWE-770"
+      ],
+      "cpes": [],
+      "description": "Uncontrolled resource consumption in request, image, and guest data handling in LXD allows a restricted-project user, local user, or malicious image server to exhaust host resources or disrupt other projects via unbounded inputs or long-held locks.",
+      "exploited": [],
+      "references": [
+        "https://github.com/canonical/lxd/security/advisories/GHSA-ffpr-72fp-7qmj"
+      ],
+      "fetched": "2026-12-18T16:31:12Z"
+    },
+    {
+      "id": "cve:CVE-2026-155116",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-155116",
+      "status": "Received",
+      "published": "2026-12-18T16:18:16.250",
+      "last_modified": "2026-12-18T16:18:16.250",
+      "cvss": 7.7,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:L",
+      "cwe": [
+        "CWE-1390"
+      ],
+      "cpes": [],
+      "description": "An improper authentication vulnerability in the NuPoint Unified Messaging (NPM) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated attacker with prior knowledge of specific system information to gain unauthorized access to subscriber voicemail mailboxes due to improper validation of authentication credentials. A successful exploit could allow an attacker to access and manage subscriber voicemail content, potentially exposing sensitive information.",
+      "exploited": [],
+      "references": [
+        "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015"
+      ],
+      "fetched": "2026-12-18T16:31:12Z"
     },
     {
       "id": "cve:CVE-2026-114809",
@@ -16903,6 +17124,150 @@
         "https://github.com/canonical/lxd/security/advisories/GHSA-vqjf-3g4w-qff3"
       ],
       "fetched": "2026-12-18T15:31:15Z"
+    },
+    {
+      "id": "cve:CVE-2026-130262",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-130262",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:21:50.530",
+      "last_modified": "2026-12-18T16:26:36.573",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-122"
+      ],
+      "cpes": [
+        "microsoft:365_apps",
+        "microsoft:microsoft_365",
+        "microsoft:office_2021",
+        "microsoft:office_2024",
+        "microsoft:office_online_server"
+      ],
+      "description": "Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130262"
+      ],
+      "fetched": "2026-12-18T16:31:12Z",
+      "changes": "NVD Initial Analysis: added CVSS V3.1 score, affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-135362",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-135362",
+      "status": "Deferred",
+      "published": "2026-12-18T16:17:58.407",
+      "last_modified": "2026-12-18T16:17:58.513",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:A/VC:H/VI:H/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-78"
+      ],
+      "cpes": [],
+      "description": "OS command injection in the Fish shell completion of the LXC command-line client in LXD allows an attacker operating a public image server that the user has configured as a remote to execute arbitrary commands with the privileges of the user's account via a crafted image alias suggested during command completion.",
+      "exploited": [],
+      "references": [
+        "https://github.com/canonical/lxd/security/advisories/GHSA-g3v3-3jg9-gxh7"
+      ],
+      "fetched": "2026-12-18T16:31:12Z"
+    },
+    {
+      "id": "cve:CVE-2026-135366",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-135366",
+      "status": "Deferred",
+      "published": "2026-12-18T16:17:58.733",
+      "last_modified": "2026-12-18T16:17:58.830",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:A/VC:H/VI:H/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-78"
+      ],
+      "cpes": [],
+      "description": "OS command injection in the PowerShell completion of the LXC command-line client in LXD allows an attacker operating a public image server that the user has configured as a remote to execute arbitrary commands with the privileges of the user's account via crafted image aliases suggested during command completion.",
+      "exploited": [],
+      "references": [
+        "https://github.com/canonical/lxd/security/advisories/GHSA-294g-rpgw-rff8"
+      ],
+      "fetched": "2026-12-18T16:31:12Z"
+    },
+    {
+      "id": "cve:CVE-2026-155725",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-155725",
+      "status": "Received",
+      "published": "2026-12-18T16:18:23.753",
+      "last_modified": "2026-12-18T16:18:23.753",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "cwe": [
+        "CWE-400",
+        "CWE-407"
+      ],
+      "cpes": [],
+      "description": "### Summary\n\n`MultiPartParser` read the `charset` parameter from a `multipart/form-data` request's `Content-Type` header and passed it to Python's `codecs` registry to decode field names, filenames, and text field values. Because any registered Python codec was accepted - including `punycode`, whose decoder runs in quadratic time (`O(n^2)`) - a single unauthenticated multipart request well within default limits could block the worker's event loop for seconds to minutes.\n\n### Details\n\nIn `starlette/formparsers.py`, `MultiPartParser.parse()` extracted `charset` from `Content-Type: multipart/form-data; ...` and decoded every field name, filename, and text field synchronously inside the parser callbacks using that client-supplied codec:\n\n1. **Quadratic CPU blocking:** Selecting `charset=punycode` with a single text field (such as repeated `9` bytes) triggers quadratic big-integer work in CPython's `encodings.punycode` decoder synchronously on the ASGI event loop. A ~200 KB field takes several seconds (compared to ~1 ms with `utf-8`), and a field near the default 1 MiB `max_part_size` can stall the worker for minutes.\n2. **Unbounded codec-cache growth:** Calling `codecs.lookup()` on unique unknown `charset` values permanently adds negative entries to CPython's `encodings._cache`, bypassing body and form limits.\n\nUnder [RFC 7578](https://www.rfc-editor.org/rfc/rfc7578), `Content-Type: multipart/form-data` defines only the `boundary` parameter and does not define a top-level `charset` parameter.\n\n### Impact\n\nDenial of service ([CWE-407](https://cwe.mitre.org/data/definitions/407.html), [CWE-400](https://cwe.mitre.org/data/definitions/400.html)). Any application calling `request.form()` - including frameworks built on Starlette, such as FastAPI (`Form`, `File`, `UploadFile`) - is affected in its default configuration, even when `RequestBodyLimitMiddleware` or reverse-proxy body limits (e.g. 1 MiB) are configured. Because `request.form()` dispatches on the client's `Content-Type`, endpoints written for `application/x-www-form-urlencoded` forms are also reachable by sending `multipart/form-data`.\n\nApplications that do not call `request.form()` (such as JSON-only APIs) are not affected.\n\n### Mitigation\n\nUpgrade to Starlette `1.11.0` or later, which ignores the top-level `Content-Type` `charset` parameter on `multipart/form-data` requests and decodes field names, filenames, and text fields as UTF-8 (with `latin-1` fallback for non-UTF-8 bytes), matching RFC 7578 and other web frameworks.\n\nIf upgrading is not immediately possible, reject `multipart/form-data` requests whose `Content-Type` header includes a `charset` parameter in middleware or at your reverse proxy.",
+      "exploited": [],
+      "references": [
+        "https://cwe.mitre.org/data/definitions/400.html",
+        "https://cwe.mitre.org/data/definitions/407.html",
+        "https://github.com/Kludex/starlette/security/advisories/GHSA-g2cf-gvmv-xqv6",
+        "https://www.rfc-editor.org/rfc/rfc7578"
+      ],
+      "fetched": "2026-12-18T16:31:12Z"
+    },
+    {
+      "id": "cve:CVE-2026-94554",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-94554",
+      "status": "Received",
+      "published": "2026-12-18T16:18:42.330",
+      "last_modified": "2026-12-18T16:18:42.330",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "cwe": [
+        "CWE-835"
+      ],
+      "cpes": [],
+      "description": "nfdump is a suite of tools for collecting, processing, and analyzing NetFlow, IPFIX, and sFlow data from network devices. In versions on the 1.7.x branch prior to 1.7.9, nfdump's nfcapd collector accepts a zero-size entry in an IPFIX subTemplateMultiList without checking that the parsing loop advances. An unauthenticated exporter whose traffic the listener accepts can leave the collector spinning indefinitely and exhaust a CPU core while the process remains alive. Version 1.7.9 is listed as patched.",
+      "exploited": [],
+      "references": [
+        "https://github.com/phaag/nfdump/security/advisories/GHSA-4x68-h7hg-9gh4"
+      ],
+      "fetched": "2026-12-18T16:31:12Z"
+    },
+    {
+      "id": "cve:CVE-2026-96621",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-96621",
+      "status": "Received",
+      "published": "2026-12-18T16:18:42.523",
+      "last_modified": "2026-12-18T16:18:42.523",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "cwe": [
+        "CWE-1333",
+        "CWE-400"
+      ],
+      "cpes": [],
+      "description": "Haraka is a Node.js mail server. Prior to version 1.4.2, Haraka's inbound email header parser uses an unanchored regular expression whose worst-case processing time grows quadratically with header length. An unauthenticated sender can cause a worker's event loop to stall while it parses an email, interrupting service for the entire server in a single-worker deployment. Version 1.4.2 is listed as patched.",
+      "exploited": [],
+      "references": [
+        "https://github.com/haraka/Haraka/security/advisories/GHSA-6f4j-gpc2-6p2g"
+      ],
+      "fetched": "2026-12-18T16:31:12Z"
     },
     {
       "id": "cve:CVE-2026-101693",
@@ -20331,35 +20696,6 @@
       "fetched": "2026-12-18T15:31:15Z"
     },
     {
-      "id": "cve:CVE-2026-144378",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-144378",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:23:39.563",
-      "last_modified": "2026-12-17T16:05:18.937",
-      "cvss": 7.3,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-426"
-      ],
-      "cpes": [
-        "microsoft:windows_11_24h2",
-        "microsoft:windows_11_25h2",
-        "microsoft:windows_11_26h1",
-        "microsoft:windows_11_26h2",
-        "microsoft:windows_server_2025"
-      ],
-      "description": "Untrusted search path in Windows PowerShell allows an authorized attacker to elevate privileges locally.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-144378"
-      ],
-      "fetched": "2026-12-17T16:16:05Z",
-      "changes": "NVD Initial Analysis: added CVSS V3.1 score, affected products (CPE), reference tags"
-    },
-    {
       "id": "cve:CVE-2026-114869",
       "type": "cve",
       "source": "NVD",
@@ -20646,6 +20982,77 @@
         "https://www.secomea.com/support/cybersecurity-advisory/"
       ],
       "fetched": "2026-12-18T13:31:23Z"
+    },
+    {
+      "id": "cve:CVE-2026-146857",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-146857",
+      "status": "Received",
+      "published": "2026-12-18T16:18:00.427",
+      "last_modified": "2026-12-18T16:18:00.427",
+      "cvss": 7.2,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-89"
+      ],
+      "cpes": [],
+      "description": "A vulnerability in the Audio, Web and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an authenticated attacker with administrative privileges to conduct a SQL injection attack due to insufficient input validation. A successful exploit could let the attacker run arbitrary operating system commands with potential impacts to the confidentiality, integrity, and availability of the system. It was exploited in the wild in December 2026.",
+      "exploited": [
+        "exploited in the wild"
+      ],
+      "references": [
+        "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015"
+      ],
+      "fetched": "2026-12-18T16:31:12Z"
+    },
+    {
+      "id": "cve:CVE-2026-146859",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-146859",
+      "status": "Received",
+      "published": "2026-12-18T16:18:00.620",
+      "last_modified": "2026-12-18T16:18:00.620",
+      "cvss": 7.2,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-78"
+      ],
+      "cpes": [],
+      "description": "A command injection vulnerability in the Audio, Web, and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an authenticated attacker with administrative privileges to execute arbitrary commands within the context of the system due to improper handling of user-controlled input. A successful exploit could allow the attacker to achieve remote code execution, with impacts to the confidentiality, integrity and availability of the system. It was exploited in the wild in December 2026.",
+      "exploited": [
+        "exploited in the wild"
+      ],
+      "references": [
+        "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015"
+      ],
+      "fetched": "2026-12-18T16:31:12Z"
+    },
+    {
+      "id": "cve:CVE-2026-153031",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-153031",
+      "status": "Deferred",
+      "published": "2026-12-18T16:18:11.107",
+      "last_modified": "2026-12-18T16:18:11.210",
+      "cvss": 7.2,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-639",
+        "CWE-862"
+      ],
+      "cpes": [],
+      "description": "Authorization bypass through user-controlled key in instance snapshot deletion in LXD allows an authenticated user with instance edit and snapshot management permissions to delete arbitrary custom volume snapshots in the same project via spoofing volatile.attached_volumes in the instance configuration.",
+      "exploited": [],
+      "references": [
+        "https://github.com/canonical/lxd/security/advisories/GHSA-38x5-q5r6-cc48"
+      ],
+      "fetched": "2026-12-18T16:31:12Z"
     },
     {
       "id": "cve:CVE-2026-101838",
@@ -22105,6 +22512,125 @@
       "fetched": "2026-12-18T15:31:15Z"
     },
     {
+      "id": "cve:CVE-2026-150355",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-150355",
+      "status": "Deferred",
+      "published": "2026-12-11T20:18:37.293",
+      "last_modified": "2026-12-18T16:18:02.007",
+      "cvss": 7.1,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-93"
+      ],
+      "cpes": [],
+      "description": "pyLoad before 0.5.0b3.dev103 contains a newline injection vulnerability in /json/save_config that allows non-admin users with SETTINGS permission to overwrite admin-only configuration options. Attackers can embed newlines and forged section headers in the webui.theme value so pyload.cfg reloads attacker-chosen storage_folder or reconnect.script values after restart.",
+      "exploited": [],
+      "references": [
+        "https://github.com/pyload/pyload/security/advisories/GHSA-jchh-84j5-v5gh",
+        "https://www.vulncheck.com/advisories/pyload-before-0.5-0b3-dev103-newline-injection-via-json-save-config",
+        "https://github.com/pyload/pyload/security/advisories/GHSA-jchh-84j5-v5gh"
+      ],
+      "fetched": "2026-12-18T16:31:12Z",
+      "changes": "disclosure CVE Modified: added Affected"
+    },
+    {
+      "id": "cve:CVE-2026-154404",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-154404",
+      "status": "Received",
+      "published": "2026-12-18T16:18:14.760",
+      "last_modified": "2026-12-18T16:18:14.760",
+      "cvss": 7.1,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-863"
+      ],
+      "cpes": [],
+      "description": "WarehousePG (WHPG) 7.2.1 through 7.6.2 are affected by an incorrect authorization vulnerability (CWE-863) in gp_exttable_fdw, the foreign-data wrapper that implements external tables. When a non-superuser creates or alters an external table, the option validator checks only the first URI in the location_uris list, so a role that may create http or gpfdist external tables can add a file:// URI after an allowed one. When the table is queried, each segment opens every URI with the privileges of the database server's operating system account and returns the contents as query results. An authenticated user with the CREATEEXTTABLE privilege for the http or gpfdist protocol can therefore read any file that account can read on every segment host, including configuration files, TLS private keys and the data files of other tables. Upgrading does not disable external tables created before the fix, so administrators should audit existing external tables after upgrading. WarehousePG 6 is not affected. The issue is fixed in WarehousePG 7.7.0.",
+      "exploited": [],
+      "references": [
+        "https://github.com/warehouse-pg/warehouse-pg/pull/540",
+        "https://warehouse-pg.io/docs/7x/release_notes/7.7.0_rel_notes.html",
+        "https://www.enterprisedb.com/docs/security/advisories/cve2026154404/"
+      ],
+      "fetched": "2026-12-18T16:31:12Z"
+    },
+    {
+      "id": "cve:CVE-2026-154405",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-154405",
+      "status": "Received",
+      "published": "2026-12-18T16:18:14.897",
+      "last_modified": "2026-12-18T16:18:14.897",
+      "cvss": 7.1,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-476"
+      ],
+      "cpes": [],
+      "description": "WarehousePG (WHPG) 7.2.1 through 7.6.2 are affected by a NULL pointer dereference (CWE-476) in gp_exttable_fdw, the foreign-data wrapper that implements external tables. When a non-superuser creates or alters an external table, foreign server or user mapping, the option validator reads the first entry of the location_uris list without checking that the list is non-empty. An authenticated user with the CREATEEXTTABLE privilege can crash the coordinator backend by setting the location_uris option of an external table they own to an empty string; a role with USAGE on the gp_exttable_server foreign server or the gp_exttable_fdw foreign-data wrapper can do the same with a single CREATE USER MAPPING or CREATE SERVER statement. The postmaster then restarts all server processes, ending every session and aborting every in-flight transaction in the cluster, and the statement can be repeated to keep the cluster unavailable. WarehousePG 6 is not affected. The issue is fixed in WarehousePG 7.7.0.",
+      "exploited": [],
+      "references": [
+        "https://github.com/warehouse-pg/warehouse-pg/pull/539",
+        "https://warehouse-pg.io/docs/7x/release_notes/7.7.0_rel_notes.html",
+        "https://www.enterprisedb.com/docs/security/advisories/cve2026154405/"
+      ],
+      "fetched": "2026-12-18T16:31:12Z"
+    },
+    {
+      "id": "cve:CVE-2026-155722",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-155722",
+      "status": "Received",
+      "published": "2026-12-18T16:18:23.620",
+      "last_modified": "2026-12-18T16:18:23.620",
+      "cvss": 7.1,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-863"
+      ],
+      "cpes": [],
+      "description": "WarehousePG (WHPG) 7.2.1 through 7.6.2 are affected by an incorrect authorization vulnerability (CWE-863) in gp_exttable_fdw, the foreign-data wrapper that implements external tables. The option validator runs its external table privilege checks only in dispatch mode, so they are skipped in a utility-mode session, which any role that can log in may request when it connects to the coordinator. An authenticated user with the CREATEEXTTABLE privilege for the http protocol can create an external web table normally, then connect to the coordinator in utility mode and change the table's location to a file:// URI. Later queries on the table in a normal session make the segments read that file with the privileges of the database server's operating system account and return its contents as query results. The user can therefore read any file that account can read on the segment hosts, including configuration files, TLS private keys and the data files of other tables. As with CVE-2026-154404, upgrading does not disable external tables changed before the fix, so administrators should audit existing external tables after upgrading. This vulnerability is in gp_exttable_fdw, which WarehousePG 6 does not include. The issue is fixed in WarehousePG 7.7.0.",
+      "exploited": [],
+      "references": [
+        "https://github.com/warehouse-pg/warehouse-pg/pull/542",
+        "https://warehouse-pg.io/docs/7x/release_notes/7.7.0_rel_notes.html",
+        "https://www.enterprisedb.com/docs/security/advisories/cve2026155722/"
+      ],
+      "fetched": "2026-12-18T16:31:12Z"
+    },
+    {
+      "id": "cve:CVE-2026-63629",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-63629",
+      "status": "Received",
+      "published": "2026-12-18T16:18:25.797",
+      "last_modified": "2026-12-18T16:18:25.797",
+      "cvss": 7.1,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-79"
+      ],
+      "cpes": [],
+      "description": "Glutamate is the source code that powers the imageboard e621.net. Versions prior to 26.07.01-fix.1 accept API credentials in cross-site form submissions that bypass CSRF checks and renders attacker-controlled artist creation errors without HTML escaping. An attacker using their own API credentials can lure a signed-in user to a page that triggers the reflected response, where a permissive content security policy allows script to read authenticated pages and act as the victim. Version 26.07.01-fix.1 is listed as patched.",
+      "exploited": [],
+      "references": [
+        "https://github.com/e621ng/glutamate/security/advisories/GHSA-6q8f-rqv8-2hrg"
+      ],
+      "fetched": "2026-12-18T16:31:12Z"
+    },
+    {
       "id": "cve:CVE-2026-114867",
       "type": "cve",
       "source": "NVD",
@@ -23441,114 +23967,6 @@
       "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
-      "id": "cve:CVE-2026-144377",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-144377",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:23:39.360",
-      "last_modified": "2026-12-17T16:21:17.177",
-      "cvss": 7.0,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-122"
-      ],
-      "cpes": [
-        "microsoft:windows_10_1607",
-        "microsoft:windows_10_1809",
-        "microsoft:windows_10_21h2",
-        "microsoft:windows_10_22h2",
-        "microsoft:windows_11_24h2",
-        "microsoft:windows_11_25h2",
-        "microsoft:windows_11_26h1",
-        "microsoft:windows_11_26h2",
-        "microsoft:windows_server_2016",
-        "microsoft:windows_server_2019",
-        "microsoft:windows_server_2022",
-        "microsoft:windows_server_2025"
-      ],
-      "description": "Heap-based buffer overflow in Microsoft UxTheme Library (uxtheme.dll) allows an authorized attacker to elevate privileges locally.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-144377"
-      ],
-      "fetched": "2026-12-17T16:31:10Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
-    },
-    {
-      "id": "cve:CVE-2026-145698",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-145698",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:24:04.520",
-      "last_modified": "2026-12-17T16:21:44.963",
-      "cvss": 7.0,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-416"
-      ],
-      "cpes": [
-        "microsoft:windows_10_1607",
-        "microsoft:windows_10_1809",
-        "microsoft:windows_10_21h2",
-        "microsoft:windows_10_22h2",
-        "microsoft:windows_11_24h2",
-        "microsoft:windows_11_25h2",
-        "microsoft:windows_11_26h1",
-        "microsoft:windows_11_26h2",
-        "microsoft:windows_server_2016",
-        "microsoft:windows_server_2019",
-        "microsoft:windows_server_2022",
-        "microsoft:windows_server_2025"
-      ],
-      "description": "Use after free in Windows Update Stack allows an authorized attacker to elevate privileges locally.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145698"
-      ],
-      "fetched": "2026-12-17T16:31:10Z",
-      "changes": "NVD Initial Analysis: added CVSS V3.1 score, affected products (CPE), reference tags"
-    },
-    {
-      "id": "cve:CVE-2026-145701",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-145701",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:24:04.950",
-      "last_modified": "2026-12-17T16:20:33.667",
-      "cvss": 7.0,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-415"
-      ],
-      "cpes": [
-        "microsoft:windows_10_1607",
-        "microsoft:windows_10_1809",
-        "microsoft:windows_10_21h2",
-        "microsoft:windows_10_22h2",
-        "microsoft:windows_11_24h2",
-        "microsoft:windows_11_25h2",
-        "microsoft:windows_11_26h1",
-        "microsoft:windows_11_26h2",
-        "microsoft:windows_server_2016",
-        "microsoft:windows_server_2019",
-        "microsoft:windows_server_2022",
-        "microsoft:windows_server_2025"
-      ],
-      "description": "Double free in Windows Network Connectivity Assistant Service allows an authorized attacker to elevate privileges locally.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145701"
-      ],
-      "fetched": "2026-12-17T16:31:10Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
-    },
-    {
       "id": "cve:CVE-2026-114941",
       "type": "cve",
       "source": "NVD",
@@ -24804,8 +25222,8 @@
     }
   ],
   "counts": {
-    "news": 64,
-    "cve": 985,
+    "news": 62,
+    "cve": 1007,
     "osv": 5
   },
   "briefings": []
