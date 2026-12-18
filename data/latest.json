@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T12:15:58Z",
+  "generated": "2026-12-18T12:31:16Z",
   "window_hours": 24,
   "news": [
     {
@@ -278,18 +278,21 @@
       "fetched": "2026-12-18T12:01:23Z"
     },
     {
-      "id": "news:717eb19818164105",
+      "id": "news:038dd1994736ea17",
       "type": "news",
-      "source": "BleepingComputer",
-      "title": "Microsoft: Users may need to reinstall Windows to fix update failures",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/",
-      "published": "2026-12-17T12:21:42Z",
-      "summary": "Microsoft says users may need to reinstall Windows to resolve a known issue that causes failures when installing the December 2026 security update. [...]",
+      "source": "SecurityWeek",
+      "title": "Palo Alto Networks Confirms Clutch Security Deal Following Reported $500M Talks",
+      "url": "https://www.securityweek.com/palo-alto-networks-confirms-clutch-security-deal-following-reported-500m-talks/",
+      "published": "2026-12-18T12:20:42Z",
+      "summary": "Clutch Security’s AI agent discovery and identity protection capabilities will be integrated into Palo Alto Networks’ Prisma AIRS and Idira platforms. The post Palo Alto Networks Confirms Clutch Security Deal Following Reported $500M Talks appeared first on SecurityWeek .",
       "exploited": [],
       "tags": [
-        "Microsoft"
+        "M&A Tracker",
+        "Acquisition",
+        "M&A",
+        "Palo Alto Networks"
       ],
-      "fetched": "2026-12-17T12:31:12Z"
+      "fetched": "2026-12-18T12:31:16Z"
     },
     {
       "id": "news:6cca1163f5649186",
@@ -1667,6 +1670,28 @@
         "https://patchstack.com/database/wordpress/plugin/church-admin/vulnerability/wordpress-church-admin-plugin-5-1-16-php-object-injection-vulnerability?_s_id=cve"
       ],
       "fetched": "2026-12-18T11:31:08Z"
+    },
+    {
+      "id": "cve:CVE-2026-138673",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-138673",
+      "status": "Received",
+      "published": "2026-12-18T12:18:43.007",
+      "last_modified": "2026-12-18T12:18:43.007",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-306"
+      ],
+      "cpes": [],
+      "description": "Missing authentication for critical function vulnerability in EticSoft Bilgi Teknolojileri Anonim Şirketi SanalPosPRO PrestaShop Payment Module allows Authentication Bypass.\n\nThis issue affects SanalPosPRO PrestaShop Payment Module: from 10.1.0 before 10.1.1.",
+      "exploited": [],
+      "references": [
+        "https://siberguvenlik.gov.tr/guvenlik-bildirimleri/detay/tr-26-1782"
+      ],
+      "fetched": "2026-12-18T12:31:16Z"
     },
     {
       "id": "cve:CVE-2026-122851",
@@ -3273,6 +3298,29 @@
       "fetched": "2026-12-18T01:31:04Z"
     },
     {
+      "id": "cve:CVE-2026-137925",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-137925",
+      "status": "Received",
+      "published": "2026-12-18T12:18:42.210",
+      "last_modified": "2026-12-18T12:18:42.210",
+      "cvss": 9.4,
+      "severity": "CRITICAL",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:Clear",
+      "cwe": [
+        "CWE-250"
+      ],
+      "cpes": [],
+      "description": "An Execution with Unnecessary Privileges vulnerability in custom training jobs in Google Cloud Vertex AI prior to 2026-11-09 on Google Cloud allows an authenticated attacker permitted to create custom jobs to obtain the project's Vertex AI Service Agent credentials and act with elevated service agent permissions using misconfigured Google-provided training container images.\n\n\nThis vulnerability was patched on 09 November 2026, and no customer action is needed.",
+      "exploited": [],
+      "references": [
+        "https://docs.cloud.google.com/gemini/platform/machine-learning/security-bulletins#gcp-2026-099",
+        "https://docs.cloud.google.com/support/bulletins#gcp-2026-099"
+      ],
+      "fetched": "2026-12-18T12:31:16Z"
+    },
+    {
       "id": "cve:CVE-2026-146174",
       "type": "cve",
       "source": "NVD",
@@ -4409,6 +4457,29 @@
         "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122186"
       ],
       "fetched": "2026-12-17T23:31:07Z"
+    },
+    {
+      "id": "cve:CVE-2026-149350",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-149350",
+      "status": "Received",
+      "published": "2026-12-18T12:18:47.063",
+      "last_modified": "2026-12-18T12:18:47.063",
+      "cvss": 9.2,
+      "severity": "CRITICAL",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-434"
+      ],
+      "cpes": [],
+      "description": "Joomla Extension - digital-peak.com - Remote files stored in the web root with arbitrary extension, leading to code execution in DPMedia extension 1.0.0-1.22.0 - With the local media option enabled, files of remote filesystem adapters were copied into a public folder of the site without checking the file extension, allowing anyone with write access to the connected remote storage to place executable or active files such as PHP, HTML or SVG on the site. Fixed in 1.22.1.",
+      "exploited": [],
+      "references": [
+        "https://joomla.digital-peak.com/download/dpmedia/dpmedia-1.22.1",
+        "https://joomla.digital-peak.com/products/dpmedia"
+      ],
+      "fetched": "2026-12-18T12:31:16Z"
     },
     {
       "id": "cve:CVE-2026-65320",
@@ -9476,6 +9547,30 @@
       "fetched": "2026-12-18T10:31:24Z"
     },
     {
+      "id": "cve:CVE-2026-154210",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-154210",
+      "status": "Received",
+      "published": "2026-12-18T12:18:48.330",
+      "last_modified": "2026-12-18T12:18:48.330",
+      "cvss": 8.7,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-321"
+      ],
+      "cpes": [],
+      "description": "SIBIONICS GS3 Android application stores a Hard-coded cryptographic key in its native library libdata-handle-lib2.so. The app embeds a static RC4 key used to encrypt and decrypt Bluetooth Low Energy glucose data. This key can later be used by a nearby attacker who intercepts BLE traffic to decrypt glucose measurements, exposing patient data. Critically, this key is the same on all devices.\n\n\nThis vulnerability was confirmed to affect versions up to 01.13.01.00 but may affect other versions, the vendor is actively working on the fix.",
+      "exploited": [],
+      "references": [
+        "https://cert.pl/en/posts/2026/12/CVE-2026-154209/",
+        "https://play.google.com/store/apps/details?id=com.sisensing.gs3&pcampaignid=web_share",
+        "https://sibionicscgm.com.pl/sibionics-gs3-cgm/"
+      ],
+      "fetched": "2026-12-18T12:31:16Z"
+    },
+    {
       "id": "cve:CVE-2026-151180",
       "type": "cve",
       "source": "NVD",
@@ -10996,6 +11091,29 @@
         "https://docs.pointsharp.com/psa/advisories/psa-2026-013.html"
       ],
       "fetched": "2026-12-18T09:31:10Z"
+    },
+    {
+      "id": "cve:CVE-2026-149366",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-149366",
+      "status": "Received",
+      "published": "2026-12-18T12:18:47.303",
+      "last_modified": "2026-12-18T12:18:47.303",
+      "cvss": 8.6,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:A/VC:H/VI:H/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-79"
+      ],
+      "cpes": [],
+      "description": "Joomla Extension - digital-peak.com - Reflected XSS and parameter injection in the Microsoft OAuth endpoint in DPMedia extension 1.0.0-1.22.0 - The public OAuth redirect endpoint of the Microsoft filesystem plugin printed a request parameter without escaping and built the redirect to the administrator from unencoded request values and the Host header. Fixed in 1.22.1.",
+      "exploited": [],
+      "references": [
+        "https://joomla.digital-peak.com/download/dpmedia/dpmedia-1.22.1",
+        "https://joomla.digital-peak.com/products/dpmedia"
+      ],
+      "fetched": "2026-12-18T12:31:16Z"
     },
     {
       "id": "cve:CVE-2026-126666",
@@ -12968,6 +13086,29 @@
         "https://www.vulncheck.com/advisories/eleutherai-lm-evaluation-harness-0.4.7-through-0.4.13-code-injection-via-score-math-grader"
       ],
       "fetched": "2026-12-17T23:31:07Z"
+    },
+    {
+      "id": "cve:CVE-2026-151477",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-151477",
+      "status": "Received",
+      "published": "2026-12-18T12:18:47.583",
+      "last_modified": "2026-12-18T12:18:47.583",
+      "cvss": 8.4,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:P/VC:H/VI:H/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-79"
+      ],
+      "cpes": [],
+      "description": "Joomla Extension - digital-peak.com - Stored XSS in media manager modals in DPMedia extension 1.0.0-1.22.0 - Dialogs of the media manager built HTML from file and folder names, user group names, titles of referencing content items and server messages without escaping. Fixed in 1.22.1.",
+      "exploited": [],
+      "references": [
+        "https://joomla.digital-peak.com/download/dpmedia/dpmedia-1.22.1",
+        "https://joomla.digital-peak.com/products/dpmedia"
+      ],
+      "fetched": "2026-12-18T12:31:16Z"
     },
     {
       "id": "cve:CVE-2026-145924",
@@ -16715,6 +16856,28 @@
       "fetched": "2026-12-18T11:31:08Z"
     },
     {
+      "id": "cve:CVE-2026-150112",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-150112",
+      "status": "Received",
+      "published": "2026-12-18T12:18:47.420",
+      "last_modified": "2026-12-18T12:18:47.420",
+      "cvss": 7.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-427"
+      ],
+      "cpes": [],
+      "description": "Rapid7 Insight Agent is vulnerable to an uncontrolled search path element vulnerability (CWE-427). To detect the installed version of the axios npm package, the Agent runs npm list -g as NT AUTHORITY\\SYSTEM. It finds npm.cmd through machine-level PATH resolution and does not validate the resolved file's location, ownership, or signature before executing it. A local, low-privileged user can place a malicious npm.cmd in a user-writable directory that PATH resolves first. The Agent then executes that file as SYSTEM, which gives the user arbitrary code execution with SYSTEM privileges on the host.\n\nThe version range above refers to InsightVM assessment content versions, not Insight Agent versions. All Insight Agent versions were affected while running assessment content below 0.0.313.0. Assessment content is delivered to all Insight Agents via the Rapid7 Insight Platform independently of the Insight Agent version and is not customer-managed.\n\nThis issue was resolved in assessment content version 0.0.313.0, which was made generally available on December 16, 2026. Remediation was deployed automatically and no customer action is required.",
+      "exploited": [],
+      "references": [
+        "https://cwe.mitre.org/data/definitions/427.html"
+      ],
+      "fetched": "2026-12-18T12:31:16Z"
+    },
+    {
       "id": "cve:CVE-2026-122908",
       "type": "cve",
       "source": "NVD",
@@ -18812,6 +18975,29 @@
       "fetched": "2026-12-18T10:31:24Z"
     },
     {
+      "id": "cve:CVE-2026-149365",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-149365",
+      "status": "Received",
+      "published": "2026-12-18T12:18:47.187",
+      "last_modified": "2026-12-18T12:18:47.187",
+      "cvss": 7.7,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-538"
+      ],
+      "cpes": [],
+      "description": "Joomla Extension - digital-peak.com - Session id exposed in temporary folder names of the Restricted filesystem plugin in DPMedia extension 1.0.0-1.22.0 - The Restricted filesystem plugin used the session id of the user as the name of the temporary media folder of unsaved items, exposing it in form markup, request URLs and file paths and allowing the takeover of that session. Fixed in 1.22.1.",
+      "exploited": [],
+      "references": [
+        "https://joomla.digital-peak.com/download/dpmedia/dpmedia-1.22.1",
+        "https://joomla.digital-peak.com/products/dpmedia"
+      ],
+      "fetched": "2026-12-18T12:31:16Z"
+    },
+    {
       "id": "cve:CVE-2026-146206",
       "type": "cve",
       "source": "NVD",
@@ -19584,6 +19770,52 @@
         "https://github.com/vitorfhc/videt/issues/200"
       ],
       "fetched": "2026-12-18T05:31:21Z"
+    },
+    {
+      "id": "cve:CVE-2026-154209",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-154209",
+      "status": "Received",
+      "published": "2026-12-18T12:18:48.197",
+      "last_modified": "2026-12-18T12:18:48.197",
+      "cvss": 7.6,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:A/AC:H/AT:N/PR:N/UI:N/VC:H/VI:H/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-305"
+      ],
+      "cpes": [],
+      "description": "Sibionics GS3 CGM is vulnerable to Authentication Bypass in its Bluetooth Low Energy pairing path. The pairing handshake uses static, extractable keys, so an attacker can complete it without the official Sibionics app. An unauthenticated attacker within Bluetooth range who knows the sensor MAC address and obtains the user ID can force pairing or impersonate the sensor to read or alter glucose data and cause denial of service.\n\n\nThis vulnerability affects all versions up to the date of publication, the patch is unavailable but the vendor is actively working on it.",
+      "exploited": [],
+      "references": [
+        "https://cert.pl/en/posts/2026/12/CVE-2026-154209/",
+        "https://sibionicscgm.com.pl/sibionics-gs3-cgm/"
+      ],
+      "fetched": "2026-12-18T12:31:16Z"
+    },
+    {
+      "id": "cve:CVE-2026-154244",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-154244",
+      "status": "Received",
+      "published": "2026-12-18T12:18:48.710",
+      "last_modified": "2026-12-18T12:18:48.710",
+      "cvss": 7.6,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:A/AC:H/AT:N/PR:N/UI:N/VC:H/VI:H/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-294"
+      ],
+      "cpes": [],
+      "description": "Sinocare iCan i3 CGM sensor stores Hard-coded AES keys used for encrypting the Bluetooth LE communication. These keys are static across all devices. An unauthenticated attacker within BLE range who obtains the User ID (CVE-2026-154243) can decrypt it and then replay the authentication handshake against the CGM service to impersonate the application and pair with the sensor. This allows for reading real-time and historical glucose data, injecting calibration commands that alter stored readings as well as modifying device's firmware.\n\n\nThe vendor contact attempts were unsuccessful, the vulnerability is presumed to affect all versions up to the date of publication.",
+      "exploited": [],
+      "references": [
+        "https://cert.pl/en/posts/2026/12/CVE-2026-154243/",
+        "https://www.sinocare.com/en/proinfo_70.html"
+      ],
+      "fetched": "2026-12-18T12:31:16Z"
     },
     {
       "id": "cve:CVE-2026-150551",
@@ -29347,7 +29579,7 @@
   ],
   "counts": {
     "news": 67,
-    "cve": 1168,
+    "cve": 1178,
     "osv": 2
   },
   "briefings": []
