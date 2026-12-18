@@ -3318,5 +3318,846 @@
       "https://www.sinocare.com/en/proinfo_70.html"
     ],
     "fetched": "2026-12-18T12:31:16Z"
+  },
+  {
+    "id": "cve:CVE-2026-101931",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-101931",
+    "status": "Deferred",
+    "published": "2026-12-18T13:17:47.687",
+    "last_modified": "2026-12-18T13:17:47.807",
+    "cvss": 7.3,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:L/AC:L/AT:P/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-347"
+    ],
+    "cpes": [],
+    "description": "LibreOffice can verify the digital signatures of documents and macros, and shows who signed them. Macros signed by an author the user has chosen to trust can run without asking. The certificate shown as the signer was not checked to be the one that made the signature, so a document could be shown as signed by someone who did not sign it, and its macros could be treated as coming from a trusted author. In fixed versions the signer shown is the one whose certificate made the signature.",
+    "exploited": [],
+    "references": [
+      "https://www.libreoffice.org/about-us/security/advisories/cve-2026-101931"
+    ],
+    "fetched": "2026-12-18T13:31:23Z"
+  },
+  {
+    "id": "cve:CVE-2026-128971",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-128971",
+    "status": "Received",
+    "published": "2026-12-18T13:17:48.740",
+    "last_modified": "2026-12-18T13:17:48.740",
+    "cvss": 9.3,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-22",
+      "CWE-306"
+    ],
+    "cpes": [],
+    "description": "The archive-file-system microservice of TrustLynx SignBox (DMSS) (Java package ee.digitalmind.dmssarchivefilesystem, artifact dmss-archive-file-system-services, default port 8096) exposes file upload (POST /api), download (GET /api/download), delete (DELETE /api) and lookup (GET /api/find) endpoints that do not require authentication. The service is an internal component intended to be reachable only by other SignBox services; in standard deployments it runs within the customer's internal network and is not exposed to untrusted networks. The service builds file paths by concatenating the storage base directory with client-supplied directory, path and filename values without rejecting '..' segments (including backslash and double URL-encoded forms) or verifying that the resolved path remains inside the storage directory. An unauthenticated remote attacker with network access to the service can read, write and delete any file accessible to the service account. Because the application files were writable by the service account, arbitrary file write can lead to code execution with the privileges of the service. This issue affects SignBox archive-file-system versions before 26.4.0.3.",
+    "exploited": [],
+    "references": [
+      "https://offseq.com/en/research/trustlynx-signbox-path-traversal-rce/",
+      "https://trustlynx.com/blog/post/archive-service-security-advisory-2026-12"
+    ],
+    "fetched": "2026-12-18T13:31:23Z"
+  },
+  {
+    "id": "cve:CVE-2026-144039",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-144039",
+    "status": "Deferred",
+    "published": "2026-12-18T13:17:49.407",
+    "last_modified": "2026-12-18T13:17:49.553",
+    "cvss": 9.8,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-266"
+    ],
+    "cpes": [],
+    "description": "Incorrect Privilege Assignment vulnerability in Marco van Wieren WPO365 wpo365-login allows Privilege Escalation.This issue affects WPO365: from n/a through 45.5.",
+    "exploited": [],
+    "references": [
+      "https://patchstack.com/database/wordpress/plugin/wpo365-login/vulnerability/wordpress-wpo365-plugin-45-5-privilege-escalation-vulnerability?_s_id=cve"
+    ],
+    "fetched": "2026-12-18T13:31:23Z"
+  },
+  {
+    "id": "cve:CVE-2026-149418",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-149418",
+    "status": "Received",
+    "published": "2026-12-18T13:17:50.497",
+    "last_modified": "2026-12-18T13:17:50.497",
+    "cvss": 8.4,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-697",
+      "CWE-863"
+    ],
+    "cpes": [],
+    "description": "In Eclipse Ankaios version 1.0.0 to 1.1.0, the Control Interface\n\n\n\nauthorizer's path pattern comparison treats a wildcard (\"*\") in an\n\n\n\nallow/deny rule as matching any value, but does not apply the same\n\n\n\ntreatment when the wildcard appears in the request's own field or\n\n\n\nupdate mask. This allows a workload to bypass a more specific\n\n\n\ndenyRules entry using a wildcarded request mask, granting it\n\n\n\nunauthorized read or write access to cluster state it should have been\n\n\n\ndenied.",
+    "exploited": [],
+    "references": [
+      "https://github.com/eclipse-ankaios/ankaios/pull/853",
+      "https://github.com/eclipse-ankaios/ankaios/releases/tag/v1.1.1",
+      "https://gitlab.eclipse.org/security/cve-assignment/-/work_items/749",
+      "https://gitlab.eclipse.org/security/vulnerability-reports/-/work_items/1583"
+    ],
+    "fetched": "2026-12-18T13:31:23Z"
+  },
+  {
+    "id": "cve:CVE-2026-150890",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-150890",
+    "status": "Deferred",
+    "published": "2026-12-18T13:17:51.967",
+    "last_modified": "2026-12-18T13:17:52.123",
+    "cvss": 7.1,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:L",
+    "cwe": [
+      "CWE-79"
+    ],
+    "cpes": [],
+    "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in CRM Perks Contact Form Entries contact-form-entries allows Stored XSS.This issue affects Contact Form Entries: from n/a before 1.6.1.",
+    "exploited": [],
+    "references": [
+      "https://patchstack.com/database/wordpress/plugin/contact-form-entries/vulnerability/wordpress-contact-form-entries-plugin-1-6-1-cross-site-scripting-xss-vulnerability?_s_id=cve"
+    ],
+    "fetched": "2026-12-18T13:31:23Z"
+  },
+  {
+    "id": "cve:CVE-2026-150930",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-150930",
+    "status": "Deferred",
+    "published": "2026-12-18T13:17:52.303",
+    "last_modified": "2026-12-18T13:17:52.493",
+    "cvss": 7.1,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:L",
+    "cwe": [
+      "CWE-79"
+    ],
+    "cpes": [],
+    "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in WPDeveloper EmbedPress embedpress allows Reflected XSS.This issue affects EmbedPress: from n/a through 4.8.0.",
+    "exploited": [],
+    "references": [
+      "https://patchstack.com/database/wordpress/plugin/embedpress/vulnerability/wordpress-embedpress-plugin-4-8-0-cross-site-scripting-xss-vulnerability?_s_id=cve"
+    ],
+    "fetched": "2026-12-18T13:31:23Z"
+  },
+  {
+    "id": "cve:CVE-2026-150967",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-150967",
+    "status": "Deferred",
+    "published": "2026-12-18T13:17:52.833",
+    "last_modified": "2026-12-18T13:17:52.983",
+    "cvss": 7.1,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:L",
+    "cwe": [
+      "CWE-79"
+    ],
+    "cpes": [],
+    "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Wp Directory Kit WP Directory Kit wpdirectorykit allows Reflected XSS.This issue affects WP Directory Kit: from n/a before 1.6.8.",
+    "exploited": [],
+    "references": [
+      "https://patchstack.com/database/wordpress/plugin/wpdirectorykit/vulnerability/wordpress-wp-directory-kit-plugin-1-6-8-cross-site-scripting-xss-vulnerability?_s_id=cve"
+    ],
+    "fetched": "2026-12-18T13:31:23Z"
+  },
+  {
+    "id": "cve:CVE-2026-150998",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-150998",
+    "status": "Deferred",
+    "published": "2026-12-18T13:17:53.470",
+    "last_modified": "2026-12-18T13:17:53.627",
+    "cvss": 7.1,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:L",
+    "cwe": [
+      "CWE-79"
+    ],
+    "cpes": [],
+    "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in AsanaPlugins Product Badge, Label, Countdown Timer for WooCommerce easy-sale-badges-for-woocommerce allows Stored XSS.This issue affects Product Badge, Label, Countdown Timer for WooCommerce: from n/a before 7.8.0.",
+    "exploited": [],
+    "references": [
+      "https://patchstack.com/database/wordpress/plugin/easy-sale-badges-for-woocommerce/vulnerability/wordpress-product-badge-label-countdown-timer-for-woocommerce-plugin-7-8-0-cross-site-scripting-xss-vulnerability?_s_id=cve"
+    ],
+    "fetched": "2026-12-18T13:31:23Z"
+  },
+  {
+    "id": "cve:CVE-2026-150999",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-150999",
+    "status": "Deferred",
+    "published": "2026-12-18T13:17:53.657",
+    "last_modified": "2026-12-18T13:17:53.810",
+    "cvss": 7.1,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:L",
+    "cwe": [
+      "CWE-79"
+    ],
+    "cpes": [],
+    "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Syed Balkhi Universally – AI Translation &amp; Multilingual SEO: Translate Your Site into 110+ Languages universally-language-translation-multilingual-tool allows Reflected XSS.This issue affects Universally – AI Translation &amp; Multilingual SEO: Translate Your Site into 110+ Languages: from n/a before 1.0.12.",
+    "exploited": [],
+    "references": [
+      "https://patchstack.com/database/wordpress/plugin/universally-language-translation-multilingual-tool/vulnerability/wordpress-universally-ai-translation-multilingual-seo-translate-your-site-into-110-languages-plugin-1-0-12-cross-site-scripting-xss-vulnerability?_s_id=cve"
+    ],
+    "fetched": "2026-12-18T13:31:23Z"
+  },
+  {
+    "id": "cve:CVE-2026-152365",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-152365",
+    "status": "Deferred",
+    "published": "2026-12-18T13:17:54.670",
+    "last_modified": "2026-12-18T13:17:54.837",
+    "cvss": 7.1,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:L",
+    "cwe": [
+      "CWE-79"
+    ],
+    "cpes": [],
+    "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Ashok Dudhat WP Event Manager wp-event-manager allows Stored XSS.This issue affects WP Event Manager: from n/a through 3.4.2.",
+    "exploited": [],
+    "references": [
+      "https://patchstack.com/database/wordpress/plugin/wp-event-manager/vulnerability/wordpress-wp-event-manager-plugin-3-4-2-cross-site-scripting-xss-vulnerability-2?_s_id=cve"
+    ],
+    "fetched": "2026-12-18T13:31:23Z"
+  },
+  {
+    "id": "cve:CVE-2026-152387",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-152387",
+    "status": "Deferred",
+    "published": "2026-12-18T13:17:54.870",
+    "last_modified": "2026-12-18T13:17:55.020",
+    "cvss": 7.1,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:L",
+    "cwe": [
+      "CWE-79"
+    ],
+    "cpes": [],
+    "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Ashok Dudhat WP Event Manager wp-event-manager allows Stored XSS.This issue affects WP Event Manager: from n/a through 3.4.2.",
+    "exploited": [],
+    "references": [
+      "https://patchstack.com/database/wordpress/plugin/wp-event-manager/vulnerability/wordpress-wp-event-manager-plugin-3-4-2-cross-site-scripting-xss-vulnerability-3?_s_id=cve"
+    ],
+    "fetched": "2026-12-18T13:31:23Z"
+  },
+  {
+    "id": "cve:CVE-2026-155592",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-155592",
+    "status": "Deferred",
+    "published": "2026-12-18T13:17:59.207",
+    "last_modified": "2026-12-18T13:17:59.357",
+    "cvss": 9.4,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-639"
+    ],
+    "cpes": [],
+    "description": "ZITADEL from 4.15.2 before 4.22.1 contains an authorization bypass vulnerability that allows organization administrators to take over other organizations' projects by creating a project with an existing project ID. Attackers can supply a known project ID through the Project API v2 or v2beta to modify OIDC application redirect URIs, grant roles to their users, or delete the project.",
+    "exploited": [],
+    "references": [
+      "https://github.com/zitadel/zitadel/security/advisories/GHSA-5gr8-8wfj-3rhc",
+      "https://www.vulncheck.com/advisories/zitadel-4.15.2-before-4.22.1-cross-organization-project-takeover-via-project-api"
+    ],
+    "fetched": "2026-12-18T13:31:23Z"
+  },
+  {
+    "id": "cve:CVE-2026-155593",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-155593",
+    "status": "Deferred",
+    "published": "2026-12-18T13:17:59.390",
+    "last_modified": "2026-12-18T13:17:59.547",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-306"
+    ],
+    "cpes": [],
+    "description": "ZITADEL from 4.0.0 before 4.20.8 contains an unauthenticated information disclosure vulnerability in the /saml/v2/attribute endpoint that answers SAML attribute queries without checking the requester. Attackers knowing a login name and any SAML application identifier can read user profiles, enumerate administrator accounts, and obtain signed user statements across organizations.",
+    "exploited": [],
+    "references": [
+      "https://codeant.ai/security-research/ghsa-g8gm-547r-665m",
+      "https://github.com/zitadel/zitadel/security/advisories/GHSA-g8gm-547r-665m",
+      "https://www.vulncheck.com/advisories/zitadel-4.0.0-before-4.20.8-unauthenticated-user-disclosure-via-saml-attributequery"
+    ],
+    "fetched": "2026-12-18T13:31:23Z"
+  },
+  {
+    "id": "cve:CVE-2026-155594",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-155594",
+    "status": "Deferred",
+    "published": "2026-12-18T13:17:59.580",
+    "last_modified": "2026-12-18T13:17:59.743",
+    "cvss": 9.4,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-269"
+    ],
+    "cpes": [],
+    "description": "ZITADEL 4.2.0 before 4.20.8 does not validate that admins[].roles values supplied to the Management API V1 project-creation endpoint (POST /management/v1/projects) are project-scoped roles. An authenticated user holding the ORG_PROJECT_CREATOR or organization owner role can assign themselves IAM_OWNER or SYSTEM_OWNER, gaining control of all organizations and the instance, including deleting it.",
+    "exploited": [],
+    "references": [
+      "https://github.com/zitadel/zitadel/security/advisories/GHSA-qx3g-qf45-rmvq",
+      "https://www.vulncheck.com/advisories/zitadel-4.2.0-before-4.20.8-privilege-escalation-via-project-creation"
+    ],
+    "fetched": "2026-12-18T13:31:23Z"
+  },
+  {
+    "id": "cve:CVE-2026-155595",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-155595",
+    "status": "Deferred",
+    "published": "2026-12-18T13:17:59.780",
+    "last_modified": "2026-12-18T13:17:59.960",
+    "cvss": 8.5,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:P/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-863"
+    ],
+    "cpes": [],
+    "description": "ZITADEL 4.0.0 before 4.20.8 contains an authorization bypass vulnerability in the User Service v2 password_reset endpoint that returns reset codes without the user.write permission. Malicious application operators holding a victim token with the ZITADEL API audience can request the code via returnCode and set a new password for persistent account access.",
+    "exploited": [],
+    "references": [
+      "https://github.com/zitadel/zitadel/security/advisories/GHSA-6hq4-74jm-4hj4",
+      "https://www.vulncheck.com/advisories/zitadel-4.0.0-before-4.20.8-account-takeover-via-password-reset-code"
+    ],
+    "fetched": "2026-12-18T13:31:23Z"
+  },
+  {
+    "id": "cve:CVE-2026-155596",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-155596",
+    "status": "Deferred",
+    "published": "2026-12-18T13:17:59.997",
+    "last_modified": "2026-12-18T13:18:00.157",
+    "cvss": 7.1,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:H/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-639"
+    ],
+    "cpes": [],
+    "description": "ZITADEL 4.0.0 before 4.20.8 contains an authorization bypass in the Management API UpdateUserGrant endpoint, which checks user.grant.write in the caller's organization but locates the target user grant by ID alone. Attackers holding user.grant.write in any organization can change or strip roles on other organizations' grants within the instance, escalate their own delegated roles, and, with IMPROVED_PERFORMANCE_USER_GRANT enabled, create grants on undelegated projects via AddUserGrant or CreateAuthorization.",
+    "exploited": [],
+    "references": [
+      "https://github.com/zitadel/zitadel/security/advisories/GHSA-j24h-w6rf-r4c6",
+      "https://www.vulncheck.com/advisories/zitadel-4.0.0-before-4.20.8-cross-organization-authorization-bypass-via-updateusergrant"
+    ],
+    "fetched": "2026-12-18T13:31:23Z"
+  },
+  {
+    "id": "cve:CVE-2026-155597",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-155597",
+    "status": "Deferred",
+    "published": "2026-12-18T13:18:00.193",
+    "last_modified": "2026-12-18T13:18:00.343",
+    "cvss": 9.3,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:N/SC:H/SI:H/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-287"
+    ],
+    "cpes": [],
+    "description": "ZITADEL from 4.15.2 before 4.20.8 contains a privilege escalation vulnerability that allows organization administrators to impersonate users in other organizations by creating service users with a chosen existing user ID. Attackers can supply a victim's userId via the Management API or User API v2, then issue personal access tokens, keys, or IdP links to gain the victim's roles, including IAM_OWNER.",
+    "exploited": [],
+    "references": [
+      "https://github.com/zitadel/zitadel/security/advisories/GHSA-68mv-8rxc-2rrr",
+      "https://www.vulncheck.com/advisories/zitadel-4.15.2-before-4.20.8-privilege-escalation-via-service-user-id-collision"
+    ],
+    "fetched": "2026-12-18T13:31:23Z"
+  },
+  {
+    "id": "cve:CVE-2026-155598",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-155598",
+    "status": "Received",
+    "published": "2026-12-18T13:18:00.383",
+    "last_modified": "2026-12-18T13:18:00.383",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-409"
+    ],
+    "cpes": [],
+    "description": "Dropwizard through 5.0.2 contains an uncontrolled resource consumption vulnerability that allows unauthenticated remote attackers to exhaust memory because GzipHandlerFactory enables unbounded request inflation by default. Attackers can send small gzip-compressed request bodies with Content-Encoding: gzip that expand to gigabytes, exhausting heap and CPU to cause OutOfMemoryError and denial of service.",
+    "exploited": [],
+    "references": [
+      "https://github.com/dropwizard/dropwizard/blob/v5.0.2/dropwizard-jetty/src/main/java/io/dropwizard/jetty/GzipHandlerFactory.java#L243-L249",
+      "https://github.com/dropwizard/dropwizard/blob/v5.0.2/dropwizard-jetty/src/main/java/io/dropwizard/jetty/GzipHandlerFactory.java#L89-L97",
+      "https://www.vulncheck.com/advisories/dropwizard-through-5.0.2-denial-of-service-via-gzip-request-decompression-bomb"
+    ],
+    "fetched": "2026-12-18T13:31:23Z"
+  },
+  {
+    "id": "cve:CVE-2026-155599",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-155599",
+    "status": "Deferred",
+    "published": "2026-12-18T13:18:00.597",
+    "last_modified": "2026-12-18T13:18:00.777",
+    "cvss": 9.1,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-288"
+    ],
+    "cpes": [],
+    "description": "VoidAuth through 1.19.4 contains an authentication bypass vulnerability that allows attackers to skip TOTP multi-factor authentication by enrolling passkeys through password-reset endpoints. Attackers holding a victim's password-reset link can call /api/public/reset_password/passkey/start and /end to register a passkey and log in without the TOTP code.",
+    "exploited": [],
+    "references": [
+      "https://github.com/voidauth/voidauth/blob/v1.19.4/server/routes/public.ts#L116-L167",
+      "https://github.com/voidauth/voidauth/blob/v1.19.4/server/util/auth.ts#L92-L105",
+      "https://github.com/voidauth/voidauth/blob/v1.19.4/shared/user.ts#L11-L35",
+      "https://www.vulncheck.com/advisories/voidauth-through-1.19.4-totp-mfa-bypass-via-password-reset-passkey-enrollment"
+    ],
+    "fetched": "2026-12-18T13:31:23Z"
+  },
+  {
+    "id": "cve:CVE-2026-155626",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-155626",
+    "status": "Received",
+    "published": "2026-12-18T13:18:01.027",
+    "last_modified": "2026-12-18T13:18:01.027",
+    "cvss": 8.6,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-287"
+    ],
+    "cpes": [],
+    "description": "GoTrue through 1.0.1 contains an account pre-hijacking vulnerability in internalExternalProviderCallback that confirms unconfirmed accounts on external provider login without clearing the existing encrypted_password. Unauthenticated attackers can register a victim's email via POST /signup with their own password, then log in with grant_type=password after the victim signs in through OAuth or SAML to obtain the victim's tokens.",
+    "exploited": [],
+    "references": [
+      "https://github.com/netlify/gotrue/blob/v1.0.1/api/external.go#L166-L187",
+      "https://www.vulncheck.com/advisories/gotrue-through-1.0.1-account-pre-hijacking-via-external-provider-login"
+    ],
+    "fetched": "2026-12-18T13:31:23Z"
+  },
+  {
+    "id": "cve:CVE-2026-155627",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-155627",
+    "status": "Received",
+    "published": "2026-12-18T13:18:01.210",
+    "last_modified": "2026-12-18T13:18:01.210",
+    "cvss": 8.6,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-863"
+    ],
+    "cpes": [],
+    "description": "GoTrue through 1.0.1 contains an authorization bypass vulnerability that allows role-based admins of one audience to manage users of another audience because loadUser never checks the target's audience. Attackers can send GET, PUT or DELETE requests to /admin/users/{user_id} to read, delete, or change another audience user's password, email, or role and log in as them.",
+    "exploited": [],
+    "references": [
+      "https://github.com/netlify/gotrue/blob/v1.0.1/api/admin.go#L24-L42",
+      "https://github.com/netlify/gotrue/blob/v1.0.1/api/helpers.go#L74-L80",
+      "https://www.vulncheck.com/advisories/gotrue-through-1.0.1-cross-audience-authorization-bypass-via-admin-users-user-id"
+    ],
+    "fetched": "2026-12-18T13:31:23Z"
+  },
+  {
+    "id": "cve:CVE-2026-155648",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-155648",
+    "status": "Received",
+    "published": "2026-12-18T13:18:02.017",
+    "last_modified": "2026-12-18T13:18:02.017",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-502"
+    ],
+    "cpes": [],
+    "description": "large_image through 1.37.0 contains an insecure deserialization vulnerability in the girder-large-image plugin that allows authenticated users with item write access to execute code via pickle.loads. Attackers can attach a crafted pickle as a data record under the histogram cache key through POST /item/{itemId}/tiles/thumbnails, then request GET /item/{itemId}/tiles/histogram to run code in the Girder server process.",
+    "exploited": [],
+    "references": [
+      "https://github.com/girder/large_image/blob/v1.37.0/girder/girder_large_image/models/image_item.py#L443-L458",
+      "https://github.com/girder/large_image/blob/v1.37.0/girder/girder_large_image/rest/tiles.py#L1536-L1579",
+      "https://github.com/girder/large_image/commit/ffe12876e5a58be12272e4fec60dc0641f6e70a0",
+      "https://www.vulncheck.com/advisories/large-image-through-1.37.0-rce-via-unpickling-of-cached-data-records"
+    ],
+    "fetched": "2026-12-18T13:31:23Z"
+  },
+  {
+    "id": "cve:CVE-2026-155649",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-155649",
+    "status": "Received",
+    "published": "2026-12-18T13:18:02.267",
+    "last_modified": "2026-12-18T13:18:02.267",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-835"
+    ],
+    "cpes": [],
+    "description": "pdf-reader through 2.16.0 contains a denial of service vulnerability in XRef#load_xref_stream in lib/pdf/reader/xref.rb that loops over every object ID claimed by /Size or /Index. Attackers can supply a tiny PDF whose xref stream claims a huge /Size or /Index count to hang PDF::Reader.new at full CPU.",
+    "exploited": [],
+    "references": [
+      "https://github.com/yob/pdf-reader/blob/v2.16.0/lib/pdf/reader/xref.rb#L191-L228",
+      "https://github.com/yob/pdf-reader/commit/9c41eba9467d62ca48b71c69e619c4f3ce18be01",
+      "https://github.com/yob/pdf-reader/pull/628",
+      "https://www.vulncheck.com/advisories/pdf-reader-through-2.16.0-denial-of-service-via-xref-stream-size-and-index"
+    ],
+    "fetched": "2026-12-18T13:31:23Z"
+  },
+  {
+    "id": "cve:CVE-2026-155650",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-155650",
+    "status": "Received",
+    "published": "2026-12-18T13:18:02.497",
+    "last_modified": "2026-12-18T13:18:02.497",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-835"
+    ],
+    "cpes": [],
+    "description": "pdf-reader through 2.16.0 contains an infinite loop vulnerability in ObjectStream#offsets that allows attackers to hang processing by declaring a huge /N count in an object stream. Attackers can supply a small crafted PDF that pins the CPU during the first object lookup, such as page_count, denying service to applications parsing untrusted PDFs.",
+    "exploited": [],
+    "references": [
+      "https://github.com/yob/pdf-reader/blob/v2.16.0/lib/pdf/reader/object_stream.rb#L47-L55",
+      "https://github.com/yob/pdf-reader/commit/81583af3b4ae71cc21b3109a410e52fa23bb7aef",
+      "https://github.com/yob/pdf-reader/pull/626",
+      "https://www.vulncheck.com/advisories/pdf-reader-through-2.16.0-denial-of-service-via-object-stream-n-count"
+    ],
+    "fetched": "2026-12-18T13:31:23Z"
+  },
+  {
+    "id": "cve:CVE-2026-155651",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-155651",
+    "status": "Received",
+    "published": "2026-12-18T13:18:02.733",
+    "last_modified": "2026-12-18T13:18:02.733",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-835"
+    ],
+    "cpes": [],
+    "description": "pdf-reader through 2.16.0 contains an infinite loop vulnerability in PDF::Reader::Filter::Depredict#tiff_depredict that allows attackers to hang parsing by supplying non-positive /Columns or /Colors values. Attackers can craft a small PDF whose xref stream uses /Predictor 2 with /Columns 0 or /Colors 0, hanging PDF::Reader.new and causing denial of service.",
+    "exploited": [],
+    "references": [
+      "https://github.com/yob/pdf-reader/blob/v2.16.0/lib/pdf/reader/filter/depredict.rb#L40-L64",
+      "https://github.com/yob/pdf-reader/commit/f67a848ece523585dc898cd86a3d67553f5c84f2",
+      "https://github.com/yob/pdf-reader/pull/627",
+      "https://www.vulncheck.com/advisories/pdf-reader-through-2.16.0-denial-of-service-via-zero-tiff-predictor-columns"
+    ],
+    "fetched": "2026-12-18T13:31:23Z"
+  },
+  {
+    "id": "cve:CVE-2026-155652",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-155652",
+    "status": "Received",
+    "published": "2026-12-18T13:18:02.983",
+    "last_modified": "2026-12-18T13:18:02.983",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-770"
+    ],
+    "cpes": [],
+    "description": "pdf-reader through 2.16.0 contains a memory allocation without limits vulnerability in PDF::Reader::CidWidths#parse_second_form that expands CID font /W ranges without bounds. Attackers can supply a tiny PDF declaring a huge /W first-final-width range to exhaust memory during text extraction, causing denial of service.",
+    "exploited": [],
+    "references": [
+      "https://github.com/yob/pdf-reader/blob/v2.16.0/lib/pdf/reader/cid_widths.rb#L60-L69",
+      "https://github.com/yob/pdf-reader/commit/3140bb75d279e60daa8b88a09dacc33a6291ba22",
+      "https://github.com/yob/pdf-reader/pull/623",
+      "https://www.vulncheck.com/advisories/pdf-reader-through-2.16.0-denial-of-service-via-cid-font-w-range-expansion"
+    ],
+    "fetched": "2026-12-18T13:31:23Z"
+  },
+  {
+    "id": "cve:CVE-2026-155655",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-155655",
+    "status": "Received",
+    "published": "2026-12-18T13:18:03.673",
+    "last_modified": "2026-12-18T13:18:03.673",
+    "cvss": 8.6,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-78"
+    ],
+    "cpes": [],
+    "description": "RaspAP raspap-webgui through 3.6.0 contains an OS command injection vulnerability in saveDHCPConfig that allows authenticated administrators to execute commands via the interface POST parameter. Attackers can save a DHCP configuration for an interface name containing shell metacharacters, then disable DHCP so DnsmasqManager::remove runs injected commands as the web server user.",
+    "exploited": [],
+    "references": [
+      "https://github.com/RaspAP/raspap-webgui/blob/3.6.0/includes/dhcp.php#L135-L155",
+      "https://github.com/RaspAP/raspap-webgui/blob/3.6.0/src/RaspAP/Networking/Hotspot/DnsmasqManager.php#L354-L363",
+      "https://github.com/RaspAP/raspap-webgui/commit/a50627a35337de6b45f447a766a32bff810e0573",
+      "https://github.com/RaspAP/raspap-webgui/pull/2283",
+      "https://www.vulncheck.com/advisories/raspap-raspap-webgui-through-3.6.0-os-command-injection-via-dhcp-interface-name"
+    ],
+    "fetched": "2026-12-18T13:31:23Z"
+  },
+  {
+    "id": "cve:CVE-2026-155660",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-155660",
+    "status": "Received",
+    "published": "2026-12-18T13:18:04.970",
+    "last_modified": "2026-12-18T13:18:04.970",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:A/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-306"
+    ],
+    "cpes": [],
+    "description": "Robusta before 0.55.0 contains a missing authentication vulnerability that allows network-adjacent attackers to invoke playbook actions via the runner's POST /api/trigger endpoint. Attackers with network access, such as a compromised pod, can supply action_name and action_params to drain nodes or restart workloads using the runner's Kubernetes service account.",
+    "exploited": [],
+    "references": [
+      "https://github.com/robusta-dev/robusta/blob/0.54.0/src/robusta/core/model/env_vars.py#L104",
+      "https://github.com/robusta-dev/robusta/blob/0.54.0/src/robusta/runner/web.py#L142-L159",
+      "https://github.com/robusta-dev/robusta/commit/c9faa52d8e4eb35f531d712e0956f966dcce1467",
+      "https://github.com/robusta-dev/robusta/issues/2174",
+      "https://github.com/robusta-dev/robusta/releases/tag/0.55.0",
+      "https://github.com/robusta-dev/robusta/security/advisories/GHSA-69rv-pvw8-m2q8",
+      "https://www.vulncheck.com/advisories/robusta-before-0.55.0-missing-authentication-via-runner-api-trigger-endpoint"
+    ],
+    "fetched": "2026-12-18T13:31:23Z"
+  },
+  {
+    "id": "cve:CVE-2026-155664",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-155664",
+    "status": "Received",
+    "published": "2026-12-18T13:18:05.897",
+    "last_modified": "2026-12-18T13:18:05.897",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:L/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-306"
+    ],
+    "cpes": [],
+    "description": "AstronRPA through 1.1.7 contains a missing authentication vulnerability in the astronverse-scheduler service, which binds to 0.0.0.0 and exempts /terminal/ and /executor/ routes from local-only checks. Unauthenticated remote attackers reaching the scheduler port can call GET /terminal/ping to capture desktop screenshots, toggle terminal mode, and run or stop automation projects.",
+    "exploited": [],
+    "references": [
+      "https://github.com/iflytek/astron-rpa/blob/v1.1.7/engine/servers/astronverse-scheduler/src/astronverse/scheduler/apis/access_control.py#L9-L41",
+      "https://github.com/iflytek/astron-rpa/blob/v1.1.7/engine/servers/astronverse-scheduler/src/astronverse/scheduler/apis/connector/terminal.py#L43-L90",
+      "https://github.com/iflytek/astron-rpa/blob/v1.1.7/engine/servers/astronverse-scheduler/src/astronverse/scheduler/start.py#L74",
+      "https://github.com/iflytek/astron-rpa/commit/b9b0925d6d54d8528d59216d89f0712c0575f552",
+      "https://github.com/iflytek/astron-rpa/issues/888",
+      "https://www.vulncheck.com/advisories/astronrpa-through-1.1.7-missing-authentication-via-scheduler-terminal-and-executor-endpoints"
+    ],
+    "fetched": "2026-12-18T13:31:23Z"
+  },
+  {
+    "id": "cve:CVE-2026-155665",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-155665",
+    "status": "Deferred",
+    "published": "2026-12-18T13:18:06.120",
+    "last_modified": "2026-12-18T13:18:06.287",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-59"
+    ],
+    "cpes": [],
+    "description": "DeepWiki-Open through commit 327da97 contains an improper link resolution vulnerability in the repository indexer that allows unauthenticated attackers to read files outside the checkout via symlinks. Attackers can submit a repository with symlinks followed by iterate_files and read_all_documents to embed files like API key configurations into wiki and chat output.",
+    "exploited": [],
+    "references": [
+      "https://github.com/AsyncFuncAI/deepwiki-open/blob/d92819a9c9f3b99416e3580ff235fc9d3adf8b89/api/config.py#L468-L517",
+      "https://github.com/AsyncFuncAI/deepwiki-open/blob/d92819a9c9f3b99416e3580ff235fc9d3adf8b89/api/rag/pipeline.py#L112-L123",
+      "https://github.com/AsyncFuncAI/deepwiki-open/issues/602",
+      "https://www.vulncheck.com/advisories/deepwiki-open-through-commit-327da97-arbitrary-file-read-via-repository-symlink-following"
+    ],
+    "fetched": "2026-12-18T13:31:23Z"
+  },
+  {
+    "id": "cve:CVE-2026-155668",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-155668",
+    "status": "Deferred",
+    "published": "2026-12-18T13:18:06.923",
+    "last_modified": "2026-12-18T13:18:07.310",
+    "cvss": 8.4,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:L/VA:H/SC:N/SI:L/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-863"
+    ],
+    "cpes": [],
+    "description": "Pangolin 1.25.0-rc.0 before 1.27.2 contains an incorrect authorization vulnerability in createRedirect and updateRedirect that allows organization admins to claim hostnames belonging to other organizations or the dashboard. Attackers administering any organization can create a redirect on the shared wildcard domain, which is evaluated before resource authentication, to send victims' visitors to attacker-controlled URLs.",
+    "exploited": [],
+    "references": [
+      "https://github.com/fosrl/pangolin/blob/1.27.1/server/routers/badger/verifySession.ts#L218-L236",
+      "https://github.com/fosrl/pangolin/blob/1.27.1/server/routers/redirect/createRedirect.ts#L165-L191",
+      "https://github.com/fosrl/pangolin/commit/6497e6d8cf2ce456dde2486ceb1d26c704b423b6",
+      "https://github.com/fosrl/pangolin/releases/tag/1.27.2",
+      "https://github.com/fosrl/pangolin/security/advisories/GHSA-8545-x36p-gq22",
+      "https://www.vulncheck.com/advisories/pangolin-1.25.0-rc.0-before-1.27.2-incorrect-authorization-via-redirect-hostname"
+    ],
+    "fetched": "2026-12-18T13:31:23Z"
+  },
+  {
+    "id": "cve:CVE-2026-155669",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-155669",
+    "status": "Deferred",
+    "published": "2026-12-18T13:18:07.347",
+    "last_modified": "2026-12-18T13:18:07.530",
+    "cvss": 7.6,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:L/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-200"
+    ],
+    "cpes": [],
+    "description": "Plane before 1.5.2 contains an information exposure vulnerability in WorkspaceInvitationsViewset that allows workspace members to read raw tokens and invite links of pending invitations. Attackers can take the token of a pending Admin invitation to an unregistered address, register that address, and redeem it at WorkspaceJoinEndpoint to become workspace administrator.",
+    "exploited": [],
+    "references": [
+      "https://github.com/makeplane/plane/blob/v1.5.1/apps/api/plane/app/permissions/workspace.py#L61-L71",
+      "https://github.com/makeplane/plane/blob/v1.5.1/apps/api/plane/app/serializers/workspace.py#L126-L135",
+      "https://github.com/makeplane/plane/blob/v1.5.1/apps/api/plane/app/views/workspace/invite.py#L37-L50",
+      "https://github.com/makeplane/plane/commit/6d08dc10df688a3d0602f3759f1f8bcd780e912e",
+      "https://github.com/makeplane/plane/pull/10497",
+      "https://github.com/makeplane/plane/releases/tag/v1.5.2",
+      "https://www.vulncheck.com/advisories/plane-before-1.5.2-privilege-escalation-via-workspace-invitation-token-exposure"
+    ],
+    "fetched": "2026-12-18T13:31:23Z"
+  },
+  {
+    "id": "cve:CVE-2026-155670",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-155670",
+    "status": "Received",
+    "published": "2026-12-18T13:18:07.570",
+    "last_modified": "2026-12-18T13:18:07.570",
+    "cvss": 8.6,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-863"
+    ],
+    "cpes": [],
+    "description": "Sharkey through 2025.4.8 contains an incorrect authorization vulnerability in the admin/reset-password endpoint that allows moderators to reset passwords of non-root administrator accounts. Attackers with the moderator role can reset an administrator's password, receive the plaintext password in the response, and log in to take over that administrator account.",
+    "exploited": [],
+    "references": [
+      "https://activitypub.software/TransFem-org/Sharkey/-/blob/2025.4.8/packages/backend/src/server/api/endpoints/admin/reset-password.ts#L59-L92",
+      "https://activitypub.software/TransFem-org/Sharkey/-/commit/180248354603b4c71b979b142e418aca6b33f9db",
+      "https://activitypub.software/TransFem-org/Sharkey/-/commit/83a6afd037ec30b10c95be49436a7839b30e2868",
+      "https://activitypub.software/TransFem-org/Sharkey/-/merge_requests/1347",
+      "https://www.vulncheck.com/advisories/sharkey-through-2025.4.8-privilege-escalation-via-admin-reset-password-endpoint"
+    ],
+    "fetched": "2026-12-18T13:31:23Z"
+  },
+  {
+    "id": "cve:CVE-2026-155673",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-155673",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-18T13:18:08.190",
+    "last_modified": "2026-12-18T13:18:08.347",
+    "cvss": 8.2,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-200"
+    ],
+    "cpes": [],
+    "description": "pdfmake 0.3.8 through 0.3.16 contains an information disclosure vulnerability in fetchUrl() in src/URLResolver.js that resends caller-supplied headers to cross-origin redirect targets. Attackers who control or induce a redirect from a credential-bearing resource can capture Authorization or Cookie headers intended for the original origin.",
+    "exploited": [],
+    "references": [
+      "https://github.com/bpampuch/pdfmake/blob/0.3.16/src/URLResolver.js#L10-L25",
+      "https://github.com/bpampuch/pdfmake/commit/e328d69e23fc1dd5d3722fac603bcacbd2c0b9fe",
+      "https://www.vulncheck.com/advisories/pdfmake-0.3.8-through-0.3.16-credential-header-disclosure-via-cross-origin-redirect"
+    ],
+    "fetched": "2026-12-18T13:31:23Z"
+  },
+  {
+    "id": "cve:CVE-2026-78297",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-78297",
+    "status": "Received",
+    "published": "2026-12-18T13:18:09.640",
+    "last_modified": "2026-12-18T13:18:09.640",
+    "cvss": 7.2,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-639"
+    ],
+    "cpes": [],
+    "description": "Authorization bypass through User-Controlled key vulnerability in Secomea GateManager allows Privilege Abuse.\n\nThis issue affects GateManager: 11.8;0.",
+    "exploited": [],
+    "references": [
+      "https://www.secomea.com/support/cybersecurity-advisory/"
+    ],
+    "fetched": "2026-12-18T13:31:23Z"
   }
 ]
