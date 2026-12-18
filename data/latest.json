@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T14:46:14Z",
+  "generated": "2026-12-18T15:01:28Z",
   "window_hours": 24,
   "news": [
     {
@@ -18259,6 +18259,36 @@
       "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
+      "id": "cve:CVE-2026-125152",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-125152",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:20:21.563",
+      "last_modified": "2026-12-18T14:47:53.537",
+      "cvss": 7.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-416"
+      ],
+      "cpes": [
+        "microsoft:windows_11_24h2",
+        "microsoft:windows_11_25h2",
+        "microsoft:windows_11_26h1",
+        "microsoft:windows_11_26h2",
+        "microsoft:windows_server_2022",
+        "microsoft:windows_server_2025"
+      ],
+      "description": "Use after free in Windows CoreShell allows an authorized attacker to elevate privileges locally.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125152"
+      ],
+      "fetched": "2026-12-18T15:01:28Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
       "id": "cve:CVE-2026-122849",
       "type": "cve",
       "source": "NVD",
@@ -31295,7 +31325,7 @@
   ],
   "counts": {
     "news": 67,
-    "cve": 1245,
+    "cve": 1246,
     "osv": 4
   },
   "briefings": []
