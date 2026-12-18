@@ -17141,5 +17141,634 @@
     ],
     "fetched": "2026-12-18T22:16:15Z",
     "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-132825",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-132825",
+    "status": "Awaiting Analysis",
+    "published": "2026-11-19T07:17:11.740",
+    "last_modified": "2026-12-18T22:31:43.000",
+    "cvss": 7.4,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-122"
+    ],
+    "cpes": [],
+    "description": "Ruby before 3.3.14, 3.4.13, and 4.0.10 has a heap-based buffer overflow during case conversion. One byte can be written outside a buffer for, for example, ISO-8859-1 or Windows-1252.",
+    "exploited": [],
+    "references": [
+      "https://github.com/ruby/ruby/security/advisories/GHSA-34m4-m9fh-gqp5",
+      "https://news.ycombinator.com/item?id=50554038",
+      "https://www.ruby-lang.org/en/news/2026/11/18/multiple-vulnerabilities-in-regexp-and-string/",
+      "http://www.openwall.com/lists/oss-security/2026/11/20/5",
+      "https://bugzilla.suse.com/show_bug.cgi?id=1290919",
+      "https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-6-1-released/",
+      "https://github.com/evenomn/CVE-2026-132825",
+      "https://github.com/semgrep/detection-scripts/pull/16",
+      "https://gitlab.com/gitlab-org/omnibus-gitlab/-/commit/8fcf9d6372da3fe553bd21c3beae70634d6ba936",
+      "https://lists.debian.org/debian-lts-announce/2026/11/msg00052.html"
+    ],
+    "fetched": "2026-12-18T22:31:44Z"
+  },
+  {
+    "id": "cve:CVE-2026-137721",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-137721",
+    "status": "Awaiting Analysis",
+    "published": "2026-11-27T06:17:09.443",
+    "last_modified": "2026-12-18T22:31:43.000",
+    "cvss": 10.0,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-78"
+    ],
+    "cpes": [],
+    "description": "A vulnerability in the Platform component of Mitel OpenScape 4000 and OpenScape 4000 Manager could allow an attacker to conduct a command injection attack due to insufficient parameter sanitization. A successful exploit could allow an attacker to execute arbitrary commands within the context of the system. This vulnerability affects OpenScape 4000, versions V11 R0.22 through V11 R2.11 and V10 R1.68 and earlier, and OpenScape 4000 Manager, versions V11 R0.22 through V11 R2.11 and V10 R1.34 through V10 R1.68. This is MTLVULN-1786.",
+    "exploited": [],
+    "references": [
+      "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0013"
+    ],
+    "fetched": "2026-12-18T22:31:44Z"
+  },
+  {
+    "id": "cve:CVE-2026-137723",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-137723",
+    "status": "Awaiting Analysis",
+    "published": "2026-11-27T06:17:09.587",
+    "last_modified": "2026-12-18T22:31:43.000",
+    "cvss": 9.6,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-78"
+    ],
+    "cpes": [],
+    "description": "A vulnerability in the Platform component of Mitel OpenScape 4000 and OpenScape 4000 Manager could allow an attacker to conduct a command injection attack due to insufficient parameter sanitization. A successful exploit could allow an attacker to execute arbitrary commands within the context of the system. This vulnerability affects OpenScape 4000, versions V11 R0.22 through V11 R2.11 and V10 R1.68 and earlier, and OpenScape 4000 Manager, versions V11 R0.22 through V11 R2.11 and V10 R1.34 through V10 R1.68. This is MTLVULN-1793.",
+    "exploited": [],
+    "references": [
+      "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0013"
+    ],
+    "fetched": "2026-12-18T22:31:44Z"
+  },
+  {
+    "id": "cve:CVE-2026-137724",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-137724",
+    "status": "Awaiting Analysis",
+    "published": "2026-11-27T06:17:09.727",
+    "last_modified": "2026-12-18T22:31:43.000",
+    "cvss": 10.0,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-306"
+    ],
+    "cpes": [],
+    "description": "A vulnerability in the Platform component of Mitel OpenScape 4000, and OpenScape 4000 Manager could allow an unauthenticated attacker to conduct an unauthorized access attack due to improper authentication mechanisms. A successful exploit could allow an attacker to obtain sensitive information and gain unauthorized access to system. This vulnerability affects OpenScape 4000, versions V11 R0.22 through V11 R2.11 and V10 R1.68 and earlier, and OpenScape 4000 Manager, versions V11 R0.22 through V11 R2.11 and V10 R1.34 through V10 R1.68. This is MTLVULN-1785.",
+    "exploited": [],
+    "references": [
+      "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0013"
+    ],
+    "fetched": "2026-12-18T22:31:44Z"
+  },
+  {
+    "id": "cve:CVE-2026-137738",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-137738",
+    "status": "Awaiting Analysis",
+    "published": "2026-11-27T06:17:09.867",
+    "last_modified": "2026-12-18T22:31:43.000",
+    "cvss": 9.8,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-787"
+    ],
+    "cpes": [],
+    "description": "In RealVNC Server before 7.19.1, UDP-based connections could potentially be exploited without authentication to execute code remotely or cause the software to crash. This could allow an attacker to remotely execute code as root on certain platforms or perform a denial of service attack. This issue affects RealVNC Viewer: from 8.4.0 through 8.6.1; RealVNC Classic Viewer: from 6.4.0 through 7.18.2; RealVNC Server: from 6.4.0 through 7.19.0; RealVNC Connect App: through 8.6.1; RealVNC iOS Viewer: from 3.7.0 through 4.9.5; RealVNC Android Viewer: from 3.5.0 through 4.9.5; RealVNC iOS Server: through 2.8.1; RealVNC Android Server: through 2.8.3; On-Demand Assist: through 3.4.1.",
+    "exploited": [],
+    "references": [
+      "https://help.realvnc.com/hc/en-us/articles/40824627217949-Security-Advisory-UDP-based-connection-vulnerability",
+      "https://wakefield.co/research"
+    ],
+    "fetched": "2026-12-18T22:31:44Z"
+  },
+  {
+    "id": "cve:CVE-2026-138546",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-138546",
+    "status": "Awaiting Analysis",
+    "published": "2026-11-30T00:18:00.600",
+    "last_modified": "2026-12-18T22:31:43.000",
+    "cvss": 7.0,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:N/VC:L/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-126"
+    ],
+    "cpes": [],
+    "description": "In NTFS-3G before 2026.11.23, a heap-based buffer over-read exists in ntfs_ea_check_wsldev() in libntfs-3g/ea.c. A crafted $EA attribute could make the functionality of looking for a $LXDEV record mishandle a memcpy and make 8 out-of-bounds bytes readable in user space.",
+    "exploited": [],
+    "references": [
+      "https://github.com/tuxera/ntfs-3g/commit/215f90547bc7cabb1e5af93c11a3c643c73d5fcc",
+      "https://github.com/tuxera/ntfs-3g/security/advisories/GHSA-4h27-wqgh-vc5m",
+      "https://www.openwall.com/lists/oss-security/2026/11/27/12"
+    ],
+    "fetched": "2026-12-18T22:31:44Z"
+  },
+  {
+    "id": "cve:CVE-2026-60047",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-60047",
+    "status": "Deferred",
+    "published": "2026-12-03T08:17:40.127",
+    "last_modified": "2026-12-18T22:19:14.143",
+    "cvss": 8.6,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-78"
+    ],
+    "cpes": [],
+    "description": "A high privileged remote attacker can perform a code injection in the devices backend CTM proxy parameter leading to code execution. This can result in a total loss of confidentiality, integrity and availability.",
+    "exploited": [],
+    "references": [
+      "https://www.certvde.com/en/advisories/VDE-2026-080/",
+      "https://www.certvde.com/en/advisories/VDE-2026-142/"
+    ],
+    "fetched": "2026-12-18T22:31:44Z"
+  },
+  {
+    "id": "cve:CVE-2026-60048",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-60048",
+    "status": "Deferred",
+    "published": "2026-12-03T08:17:40.277",
+    "last_modified": "2026-12-18T22:19:14.143",
+    "cvss": 8.6,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-78"
+    ],
+    "cpes": [],
+    "description": "A high privileged remote attacker, that got a shell on the mbCONNECT24/mymbCONNECT24 instance the device is connected to, can perform a code injection in the usboverip share functionality leading to code execution. This can result in a total loss of confidentiality, integrity and availability.",
+    "exploited": [],
+    "references": [
+      "https://www.certvde.com/en/advisories/VDE-2026-080/",
+      "https://www.certvde.com/en/advisories/VDE-2026-142/"
+    ],
+    "fetched": "2026-12-18T22:31:44Z"
+  },
+  {
+    "id": "cve:CVE-2026-60049",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-60049",
+    "status": "Deferred",
+    "published": "2026-12-03T08:17:40.410",
+    "last_modified": "2026-12-18T22:19:14.143",
+    "cvss": 7.0,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:N/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-22"
+    ],
+    "cpes": [],
+    "description": "A high privileged remote attacker can perform path traversal attack on the devices backend OpenVPN key upload functionality leading to arbitrary file write. This can result in a total loss of integrity and availability.",
+    "exploited": [],
+    "references": [
+      "https://www.certvde.com/en/advisories/VDE-2026-080/",
+      "https://www.certvde.com/en/advisories/VDE-2026-142/"
+    ],
+    "fetched": "2026-12-18T22:31:44Z"
+  },
+  {
+    "id": "cve:CVE-2026-60051",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-60051",
+    "status": "Deferred",
+    "published": "2026-12-03T08:17:40.670",
+    "last_modified": "2026-12-18T22:19:14.143",
+    "cvss": 9.3,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-1391"
+    ],
+    "cpes": [],
+    "description": "An unauthenticated remote attacker can use static login data for the devices MQTT service allowing changing arbitrary device configs. This can result in a total loss of confidentiality, integrity and availability.",
+    "exploited": [],
+    "references": [
+      "https://www.certvde.com/en/advisories/VDE-2026-080/",
+      "https://www.certvde.com/en/advisories/VDE-2026-142/"
+    ],
+    "fetched": "2026-12-18T22:31:44Z"
+  },
+  {
+    "id": "cve:CVE-2026-60052",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-60052",
+    "status": "Deferred",
+    "published": "2026-12-03T08:17:40.810",
+    "last_modified": "2026-12-18T22:19:14.143",
+    "cvss": 7.1,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-352"
+    ],
+    "cpes": [],
+    "description": "An unauthenticated remote attacker can perform a CSRF attack on a logged in user allowing them to reboot the device at will. This can result in a total loss of availability.",
+    "exploited": [],
+    "references": [
+      "https://www.certvde.com/en/advisories/VDE-2026-080/",
+      "https://www.certvde.com/en/advisories/VDE-2026-142/"
+    ],
+    "fetched": "2026-12-18T22:31:44Z"
+  },
+  {
+    "id": "cve:CVE-2026-145737",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-145737",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-08T04:17:44.727",
+    "last_modified": "2026-12-18T22:31:43.000",
+    "cvss": 9.9,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:Y/R:U/V:C/RE:M/U:Red",
+    "cwe": [
+      "CWE-121"
+    ],
+    "cpes": [],
+    "description": "In Solace Event Brokers before 10.26.11.15216, a stack-based buffer overflow in the SMF XA transaction control request parser in the message engine allows remote attackers to execute arbitrary code within the message engine or cause a denial of service (broker shutdown) because of mishandling of a signed length value. This affects Solace Event Broker (software broker, appliance, and Solace Cloud) before 10.8.1.638, 10.25.0.435, 10.26.0.9280, and 10.26.11.15216.",
+    "exploited": [],
+    "references": [
+      "https://solace.com/support/cve-2026-145737-smf-xa-transaction-buffer-overflow/"
+    ],
+    "fetched": "2026-12-18T22:31:44Z"
+  },
+  {
+    "id": "cve:CVE-2026-113473",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-113473",
+    "status": "Deferred",
+    "published": "2026-12-08T11:17:32.597",
+    "last_modified": "2026-12-18T22:19:14.143",
+    "cvss": 9.3,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-89"
+    ],
+    "cpes": [],
+    "description": "An SQL injection in the session-token validation of the websocket control back ends allows an unauthenticated remote attacker to bypass the session check with a crafted session token and inject authorization data. This results in unauthorized access to the control interfaces of the device and a total loss of confidentiality, integrity and availability.",
+    "exploited": [],
+    "references": [
+      "https://www.certvde.com/en/advisories/VDE-2026-115/"
+    ],
+    "fetched": "2026-12-18T22:31:44Z"
+  },
+  {
+    "id": "cve:CVE-2026-113476",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-113476",
+    "status": "Deferred",
+    "published": "2026-12-08T11:17:33.310",
+    "last_modified": "2026-12-18T22:19:14.143",
+    "cvss": 9.1,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-319"
+    ],
+    "cpes": [],
+    "description": "The API accepts unencrypted HTTP connections and does not enforce HTTPS by default. An unauthenticated remote attacker in a man-in-the-middle position, e.g. via a mirror port of a network switch, can read and modify API traffic including authentication credentials, resulting in a high loss of confidentiality and integrity.",
+    "exploited": [],
+    "references": [
+      "https://www.certvde.com/en/advisories/VDE-2026-115/"
+    ],
+    "fetched": "2026-12-18T22:31:44Z"
+  },
+  {
+    "id": "cve:CVE-2026-113477",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-113477",
+    "status": "Deferred",
+    "published": "2026-12-08T11:17:33.487",
+    "last_modified": "2026-12-18T22:19:14.143",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-257"
+    ],
+    "cpes": [],
+    "description": "The device database stores user passwords in a recoverable format encrypted with AES-128-ECB in addition to an unsalted single-round SHA-256 hash. A remote attacker with low privileges who obtains the database, e.g. via the database export or a device backup, can recover the plaintext passwords of all users. Unless changed manually, the same password is also set for the Linux root account, resulting in full system compromise.",
+    "exploited": [],
+    "references": [
+      "https://www.certvde.com/en/advisories/VDE-2026-115/"
+    ],
+    "fetched": "2026-12-18T22:31:44Z"
+  },
+  {
+    "id": "cve:CVE-2026-113479",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-113479",
+    "status": "Deferred",
+    "published": "2026-12-08T11:17:33.863",
+    "last_modified": "2026-12-18T22:19:14.143",
+    "cvss": 9.2,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-597"
+    ],
+    "cpes": [],
+    "description": "The API compares an authentication hash using the loose equality operator instead of a strict, constant-time comparison. If the computed hash takes a specially formatted numeric-string form, which is not under the attacker's control, an unauthenticated remote attacker can bypass authentication, resulting in a total loss of confidentiality, integrity and availability.",
+    "exploited": [],
+    "references": [
+      "https://www.certvde.com/en/advisories/VDE-2026-115/"
+    ],
+    "fetched": "2026-12-18T22:31:44Z"
+  },
+  {
+    "id": "cve:CVE-2026-141248",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-141248",
+    "status": "Deferred",
+    "published": "2026-12-08T14:18:57.860",
+    "last_modified": "2026-12-18T22:19:14.143",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:A/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-1390"
+    ],
+    "cpes": [],
+    "description": "SDMC NME5410_MESH router is vulnerable to an authentication bypass in the management access control. The device accepts a null session identifier as a valid unauthenticated session with extensive permissions. An attacker on the local network can access both the management API and the web UI without providing any credentials, gaining unauthenticated access to privileged management functionality on the device.\n\n\n\nThis issue was fixed in version S09.44.03.105.",
+    "exploited": [],
+    "references": [
+      "https://cert.pl/en/posts/2026/12/CVE-2026-141248"
+    ],
+    "fetched": "2026-12-18T22:31:44Z"
+  },
+  {
+    "id": "cve:CVE-2026-141250",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-141250",
+    "status": "Deferred",
+    "published": "2026-12-08T14:18:58.103",
+    "last_modified": "2026-12-18T22:19:14.143",
+    "cvss": 8.5,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:A/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-78"
+    ],
+    "cpes": [],
+    "description": "SDMC NME5410_MESH router is vulnerable to unauthenticated OS command injection in the diagnostic ping functionality. The user-controlled address value is passed to the system shell without proper sanitization. An attacker with admin privileges on the same local network can send a JSON-RPC request with a crafted address value containing shell metacharacters to inject arbitrary OS commands, which are executed as root. This allows the attacker to read sensitive files and fully compromise the device.\n\n\nCritically, because the device accepts a null ubus session identifier as a valid session (CVE-2026-141248), no authentication is required.\n\n\n\nThis issue was fixed in version S09.44.03.105.",
+    "exploited": [],
+    "references": [
+      "https://cert.pl/en/posts/2026/12/CVE-2026-141248"
+    ],
+    "fetched": "2026-12-18T22:31:44Z"
+  },
+  {
+    "id": "cve:CVE-2026-71412",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-71412",
+    "status": "Deferred",
+    "published": "2026-12-08T15:18:08.213",
+    "last_modified": "2026-12-18T22:19:14.143",
+    "cvss": 8.6,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:A/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:L/SI:L/SA:L/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-319"
+    ],
+    "cpes": [],
+    "description": "The proprietary 2.4G radio protocol used by the Natec Octopus 2 wireless keyboard and mouse set lacks encryption and authentication for communication between the keyboard and the USB receiver. An unauthenticated attacker within radio range (a few meters) can intercept keystrokes transmitted in cleartext, including sensitive data such as passwords, and, after obtaining the device identifier from the intercepted transmission, inject arbitrary keystrokes, which can lead to execution of arbitrary commands with the privileges of the logged-in user.\n\n\nThis product is no longer available for sale and it is impossible to update it.",
+    "exploited": [],
+    "references": [
+      "https://cert.pl/en/posts/2026/12/CVE-2026-71412",
+      "https://pl.natec-zone.com/produkt/octopus-2"
+    ],
+    "fetched": "2026-12-18T22:31:44Z"
+  },
+  {
+    "id": "cve:CVE-2026-141710",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-141710",
+    "status": "Analyzed",
+    "published": "2026-12-09T07:21:21.587",
+    "last_modified": "2026-12-18T22:21:30.357",
+    "cvss": 9.6,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [
+      "google:chrome"
+    ],
+    "description": "Use after free in SurfaceCapture in Google Chrome on on Windows prior to 158.0.8127.107 allowed a remote attacker leveraging social engineering to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+    "exploited": [],
+    "references": [
+      "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html",
+      "https://issues.chromium.org/issues/586611778"
+    ],
+    "fetched": "2026-12-18T22:31:44Z",
+    "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-148488",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-148488",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-09T09:18:18.817",
+    "last_modified": "2026-12-18T22:31:43.000",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-522"
+    ],
+    "cpes": [],
+    "description": "In OpenStack Ironic before 39.0.0, an unprivileged local Linux user on a conductor host may be able to access quadlet definition files, potentially containing host credentials, when a graphical console session has been enabled.",
+    "exploited": [],
+    "references": [
+      "https://bugs.launchpad.net/ironic/+bug/2173159",
+      "https://launchpadlibrarian.net/883729339/F-135-repro.sh"
+    ],
+    "fetched": "2026-12-18T22:31:44Z"
+  },
+  {
+    "id": "cve:CVE-2026-77039",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-77039",
+    "status": "Deferred",
+    "published": "2026-12-09T12:17:24.843",
+    "last_modified": "2026-12-18T22:19:14.143",
+    "cvss": 9.2,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-319"
+    ],
+    "cpes": [],
+    "description": "Because the web management interface sets session cookies without the Secure attribute, an unauthenticated remote attacker in a man-in-the-middle position can capture a session cookie from an unencrypted HTTP request and reuse it to hijack the authenticated session, resulting in full system compromise if the session belongs to an administrator.",
+    "exploited": [],
+    "references": [
+      "https://www.certvde.com/en/advisories/VDE-2026-095/"
+    ],
+    "fetched": "2026-12-18T22:31:44Z"
+  },
+  {
+    "id": "cve:CVE-2026-146431",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-146431",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-09T20:24:04.690",
+    "last_modified": "2026-12-18T22:31:43.000",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:N",
+    "cwe": [
+      "CWE-208"
+    ],
+    "cpes": [],
+    "description": "Dropbear SSH before 2026.95 allows rapid extraction of private keys over a network, in part because ECDSA signing in libtomcrypt leaks information through timing. This can allow extracting host private keys or user authentication keys, by making a number of connections and observing timing differences. On 32-bit systems about 1500 connections are required, and on 64-bit systems about 1.5 million, for nistp256. The timing difference is feasible to observe over a network. (If Dropbear SSH is linked against libtomcrypt from an OS, then a patched libtomcrypt is required to address this issue.)",
+    "exploited": [],
+    "references": [
+      "https://github.com/libtom/libtomcrypt/blob/a87561c91a029158b6c45d5c372677229a59b803/src/pk/ecc/ltc_ecc_mulmod_timing.c#L95",
+      "https://github.com/mkj/dropbear/commit/0a33465c653e7829c390c3d650925649b500b45b",
+      "https://github.com/mkj/dropbear/commit/851c0bd19f2bf57c9983c1a0b2a7da9939cbdb87",
+      "https://matt.ucc.asn.au/dropbear/CHANGES",
+      "http://www.openwall.com/lists/oss-security/2026/12/11/4",
+      "http://www.openwall.com/lists/oss-security/2026/12/13/2",
+      "https://github.com/libtom/libtomcrypt/issues/837",
+      "https://github.com/libtom/libtomcrypt/pull/836",
+      "https://github.com/openwrt/openwrt/pull/27374",
+      "https://lists.debian.org/debian-lts-announce/2026/12/msg00028.html"
+    ],
+    "fetched": "2026-12-18T22:31:44Z"
+  },
+  {
+    "id": "cve:CVE-2026-94302",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-94302",
+    "status": "Deferred",
+    "published": "2026-12-10T10:17:33.997",
+    "last_modified": "2026-12-18T22:19:14.143",
+    "cvss": 9.8,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-306"
+    ],
+    "cpes": [],
+    "description": "The device processes HTTP query parameters that write configuration variables before performing authentication and request routing. Unauthenticated clients can also write configuration through Modbus/TCP and RTU-over-TCP. An unauthenticated remote attacker can alter device and network settings, initiate firmware updates or trigger a device reset.",
+    "exploited": [],
+    "references": [
+      "https://www.certvde.com/en/advisories/VDE-2026-106/"
+    ],
+    "fetched": "2026-12-18T22:31:44Z"
+  },
+  {
+    "id": "cve:CVE-2026-94303",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-94303",
+    "status": "Deferred",
+    "published": "2026-12-10T10:17:34.187",
+    "last_modified": "2026-12-18T22:19:14.143",
+    "cvss": 9.8,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-347"
+    ],
+    "cpes": [],
+    "description": "The firmware update process checks a device-model identifier and an unkeyed MD5 checksum but does not verify a vendor signature. An unauthenticated  remote attacker who can deliver an image through the update paths can modify the image and its checksum, causing the device to install and execute attacker-controlled firmware. The reported FTP and HTTP upload paths accept factory-default administrative credentials. In combination with CVE-2026-94302, unauthenticated configuration writes may permit firmware staging and installation without those credentials.",
+    "exploited": [],
+    "references": [
+      "https://www.certvde.com/en/advisories/VDE-2026-106/"
+    ],
+    "fetched": "2026-12-18T22:31:44Z"
+  },
+  {
+    "id": "cve:CVE-2026-137800",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-137800",
+    "status": "Deferred",
+    "published": "2026-12-10T11:17:52.120",
+    "last_modified": "2026-12-18T22:19:14.143",
+    "cvss": 9.2,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-319"
+    ],
+    "cpes": [],
+    "description": "An unauthenticated remote attacker in a man-in-the-middle position is able to read and modify OPC UA PubSub communication between the affected devices.",
+    "exploited": [],
+    "references": [
+      "https://www.certvde.com/en/advisories/VDE-2026-193/"
+    ],
+    "fetched": "2026-12-18T22:31:44Z"
+  },
+  {
+    "id": "cve:CVE-2026-144709",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-144709",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-10T19:21:05.993",
+    "last_modified": "2026-12-18T22:31:43.000",
+    "cvss": 8.6,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:N/SC:L/SI:L/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-863"
+    ],
+    "cpes": [],
+    "description": "OpenStack Mistral before 23.0.1 mishandles request context. When a request carries an X-Target-Auth-Uri header, Mistral builds the authorization context from the client-supplied X-Target-Project-Id header without validating the accompanying X-Target-Auth-Token, letting those headers override the Keystone-validated identity. By sending such headers, any authenticated user may act as a member of an arbitrary project and read, create, modify, or delete that project's workflows, executions (whose inputs and outputs frequently hold secrets), action executions, cron triggers, and environments. By impersonating the admin project and editing a workflow run by an administrator's cron trigger, the attacker may also achieve execution with administrative trust on the next run. Only deployments running Mistral with [pecan] auth_enable=True and no edge proxy stripping X-Target-* headers from untrusted clients are affected; this has been the case since Mistral 3.0.0 (Newton, 2016). (Deployments must also apply the companion mistral-extra fix, because Mistral OpenStack actions read the token from the request context that this fix changes.)",
+    "exploited": [],
+    "references": [
+      "https://launchpad.net/bugs/2168954",
+      "https://security.openstack.org/ossa/OSSA-2026-058.html",
+      "https://www.openwall.com/lists/oss-security/2026/12/10/7/",
+      "http://www.openwall.com/lists/oss-security/2026/12/10/7"
+    ],
+    "fetched": "2026-12-18T22:31:44Z"
   }
 ]
