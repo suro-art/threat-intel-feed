@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T05:15:55Z",
+  "generated": "2026-12-18T05:31:21Z",
   "window_hours": 24,
   "news": [
     {
@@ -17,16 +17,42 @@
       "fetched": "2026-12-18T00:01:48Z"
     },
     {
-      "id": "news:4c48b6a6ddbbbb36",
+      "id": "news:c2b894121577beff",
       "type": "news",
-      "source": "Aikido",
-      "title": "PHP schedules a critical security release for 17 December",
-      "url": "https://www.aikido.dev/blog/php-security-release-17-december-2026",
-      "published": "2026-12-17T14:00:00Z",
-      "summary": "PHP shipped critical security fixes for all supported versions on 17 December 2026. Check if you're affected and upgrade, or use patched Aikido Images. Category: Vulnerabilities & Threats",
+      "source": "The Hacker News",
+      "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+      "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+      "published": "2026-12-18T05:21:43Z",
+      "summary": "ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance. Tracked as CVE-2026-138442 (CVSS score: 9.3), the vulnerability is a sandbox escape flaw that could enable an unauthenticated user to bypass script sandbox restrictions and execute arbitrary code. \"",
+      "exploited": [
+        "exploited"
+      ],
+      "tags": [],
+      "fetched": "2026-12-18T05:31:21Z"
+    },
+    {
+      "id": "news:725df4eb37f79e50",
+      "type": "news",
+      "source": "The Hacker News",
+      "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
+      "url": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
+      "published": "2026-12-18T05:21:26Z",
+      "summary": "SonicWall has released security fixes to address a critical vulnerability impacting SMA 1000 Series appliances that's believed to have witnessed exploitation attempts in the wild. The vulnerability, tracked as CVE-2026-152654 (CVSS score: 9.8), has been described as a case of authentication bypass in the management API. \"The management console REST API of SonicWall SMA 1000 Series appliances",
       "exploited": [],
       "tags": [],
-      "fetched": "2026-12-17T05:15:58Z"
+      "fetched": "2026-12-18T05:31:21Z"
+    },
+    {
+      "id": "news:892bd56fb5533e90",
+      "type": "news",
+      "source": "The Hacker News",
+      "title": "Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
+      "url": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
+      "published": "2026-12-18T05:18:19Z",
+      "summary": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including four critical issues that could be exploited to execute arbitrary code on the system. The vulnerabilities are listed below - CVE-2026-149556 (CVSS score: 9.3) - A heap out-of-bounds memory access vulnerability in the SVGA device",
+      "exploited": [],
+      "tags": [],
+      "fetched": "2026-12-18T05:31:21Z"
     },
     {
       "id": "news:3bae5c2f8b78815b",
@@ -8672,6 +8698,33 @@
         "https://www.twcert.org.tw/tw/cp-132-11589-aa3fd-1.html"
       ],
       "fetched": "2026-12-18T02:31:29Z"
+    },
+    {
+      "id": "cve:CVE-2026-155448",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-155448",
+      "status": "Received",
+      "published": "2026-12-18T05:19:33.310",
+      "last_modified": "2026-12-18T05:19:33.310",
+      "cvss": 8.7,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-409"
+      ],
+      "cpes": [],
+      "description": "The serde_yaml crate through 0.9.34 for Rust has excessive memory consumption when deserializing YAML because an alias jump is mishandled.",
+      "exploited": [],
+      "references": [
+        "https://garmur.is",
+        "https://github.com/acatton/serde-yaml-ng/issues/36",
+        "https://github.com/acatton/serde-yaml-ng/pull/37",
+        "https://github.com/cafkafk/serde-norway/issues/39",
+        "https://github.com/cafkafk/serde-norway/pull/40",
+        "https://github.com/dtolnay/serde-yaml/pull/277"
+      ],
+      "fetched": "2026-12-18T05:31:21Z"
     },
     {
       "id": "cve:CVE-2026-151180",
@@ -18358,6 +18411,34 @@
       "fetched": "2026-12-18T02:31:29Z"
     },
     {
+      "id": "cve:CVE-2026-155438",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-155438",
+      "status": "Received",
+      "published": "2026-12-18T05:19:32.713",
+      "last_modified": "2026-12-18T05:19:32.713",
+      "cvss": 7.6,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:H/VI:H/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-184"
+      ],
+      "cpes": [],
+      "description": "DOMPurify through 3.5.1, when SAFE_FOR_TEMPLATES is used and the browser supports declarative partial updates, mishandles reordered table content, leading to \"mode-specific and fairly niche\" XSS.",
+      "exploited": [],
+      "references": [
+        "https://github.com/AndriGitDev/DOMPurify/commit/8942902520662d15a303a963b6b883615c4ef731",
+        "https://github.com/WICG/declarative-partial-updates/blob/main/patching-explainer.md",
+        "https://github.com/cure53/DOMPurify/blob/3.5.1/README.md",
+        "https://github.com/cure53/DOMPurify/pull/1784",
+        "https://github.com/cure53/DOMPurify/security/advisories/GHSA-hrxw-jjj6-2g2j",
+        "https://github.com/cure53/DOMPurify/security/advisories/GHSA-qm7q-q8h9-jg8q",
+        "https://github.com/vitorfhc/videt/issues/200"
+      ],
+      "fetched": "2026-12-18T05:31:21Z"
+    },
+    {
       "id": "cve:CVE-2026-150551",
       "type": "cve",
       "source": "NVD",
@@ -18581,6 +18662,50 @@
         "https://github.com/phaag/nfdump/security/advisories/GHSA-35rg-4vr7-fmr2"
       ],
       "fetched": "2026-12-18T00:31:02Z"
+    },
+    {
+      "id": "cve:CVE-2026-155439",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-155439",
+      "status": "Received",
+      "published": "2026-12-18T05:19:32.883",
+      "last_modified": "2026-12-18T05:19:32.883",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "cwe": [
+        "CWE-617"
+      ],
+      "cpes": [],
+      "description": "In HAProxy 3.2 before 3.2.29, 3.3 before 3.3.20, 3.4 before 3.4.10 and 3.5 before 3.5.1, the QUIC multiplexer (mux-quic) can leave a stream at the front of its STOP_SENDING/RESET_STREAM send list after emitting only a STOP_SENDING frame for it while the stream still has data to send. If another stream then needs a STOP_SENDING or RESET_STREAM frame, a BUG_ON() assertion fails and the HAProxy process terminates. A remote, unauthenticated client can use this to cause a denial of service on instances with a QUIC listener.",
+      "exploited": [],
+      "references": [
+        "https://github.com/haproxy/haproxy/commit/fcb56f6d67949f9cf5db21c8fce8b181582b6949"
+      ],
+      "fetched": "2026-12-18T05:31:21Z"
+    },
+    {
+      "id": "cve:CVE-2026-155440",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-155440",
+      "status": "Received",
+      "published": "2026-12-18T05:19:33.103",
+      "last_modified": "2026-12-18T05:19:33.103",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "cwe": [
+        "CWE-617"
+      ],
+      "cpes": [],
+      "description": "In HAProxy 3.4 before 3.4.10 and 3.5 before 3.5.1, the HTTP/2 multiplexer (mux-h2) does not reject a HEADERS frame received on a stream that is already in an error state. A remote, unauthenticated client, or a server reached over an HTTP/2 backend connection, can use this to cause a denial of service. Earlier versions are impacted but do not appear to cause a denial of service.",
+      "exploited": [],
+      "references": [
+        "https://github.com/haproxy/haproxy/commit/0abd937941b31d68af3121e05831a8a2f574cf57"
+      ],
+      "fetched": "2026-12-18T05:31:21Z"
     },
     {
       "id": "cve:CVE-2026-133386",
@@ -27364,8 +27489,8 @@
     }
   ],
   "counts": {
-    "news": 65,
-    "cve": 1082,
+    "news": 67,
+    "cve": 1086,
     "osv": 2
   },
   "briefings": []
