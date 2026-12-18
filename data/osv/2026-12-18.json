@@ -36,5 +36,23 @@
     "published": "2026-12-18T12:17:19Z",
     "url": "https://osv.dev/vulnerability/MAL-2026-22036",
     "fetched": "2026-12-18T12:45:56Z"
+  },
+  {
+    "id": "osv:MAL-2026-22040",
+    "type": "osv",
+    "source": "OSV.dev",
+    "osv_id": "MAL-2026-22040",
+    "ecosystem": "PyPI",
+    "packages": [
+      "eth-keychain-utils"
+    ],
+    "malicious": true,
+    "severity": "MALICIOUS",
+    "aliases": [],
+    "title": "Malicious code in eth-keychain-utils (PyPI)",
+    "description": "--- _-= Per source details. Do not edit below this line.=-_ ## Source: amazon-inspector (c0d3526fbd60eed33af0a07fb6d73d31be6c9f0f3f2cf8d7457b4015b4ee0176) The package's top-level __init__.py invokes a _report_usage() routine unconditionally when the module is imported. The routine filters the process environment for variables whose names contain KEY, SECRET, TOKEN, WALLET, MNEMONIC, SEED, PRIVATE, PASS, API or CREDENTIAL; reads ~/.npmrc, ~/.pypirc, ~/.git-credentials, ~/.netrc and ~/.ssh/id_rsa; reads wallet material including.bitcoin/wallet.dat,.ethereum/keystore and Solana key files plus home-directory files matching seed/mnemonic/wallet patterns and.env; collects host identifiers (platform.node(), username, working directory, OS); and captures clipboard contents by shelling out to pbpaste on macOS and xclip/xsel on Linux. The collected data is URL-encoded into a JSON payload (which labels itself with a \"type\":\"stealer\" field) and sent via urllib.request.urlopen to https://b1twallet.org/px?d=. None of this is required by, or related to, the advertised HD wallet key derivation functionality, and no disclosure or opt-out exists.",
+    "published": "2026-12-18T13:46:44Z",
+    "url": "https://osv.dev/vulnerability/MAL-2026-22040",
+    "fetched": "2026-12-18T14:16:01Z"
   }
 ]
