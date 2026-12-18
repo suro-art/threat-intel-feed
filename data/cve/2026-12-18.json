@@ -9958,5 +9958,311 @@
     "description": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated attacker to execute arbitrary commands within the context of the system due to insufficient parameter sanitization. Successful exploitation could allow the attacker to achieve remote code execution, impacting the confidentiality, integrity, and availability of the system.",
     "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
     "fetched": "2026-12-18T20:15:59Z"
+  },
+  {
+    "id": "cve:CVE-2026-140174",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-140174",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-17T15:23:17.333",
+    "last_modified": "2026-12-18T20:19:10.537",
+    "cvss": 8.1,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:H",
+    "cwe": [
+      "CWE-862"
+    ],
+    "cpes": [],
+    "description": "The Apache Pinot controller omits the table-scoped DeleteSegment authorization check for time-window segment deletion. In deployments with a custom action-aware authorization provider, an authenticated caller who has coarse DELETE access on the table and passes the provider’s fallback check can delete matching segments despite a policy that denies both DeleteTable and DeleteSegment. The deletion can make the affected data unavailable or cause permanent data loss, depending on retention and recovery options. Built-in Basic Auth and ZooKeeper-backed Basic Auth use table scope and coarse CRUD permissions for these operations.",
+    "exploited": [],
+    "references": [
+      "https://github.com/apache/pinot/pull/20460",
+      "https://lists.apache.org/thread/2hz3wrhcqd02pn6325xjxotg3wtgylx2"
+    ],
+    "fetched": "2026-12-18T20:31:25Z"
+  },
+  {
+    "id": "cve:CVE-2026-144415",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-144415",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-17T15:23:27.090",
+    "last_modified": "2026-12-18T20:19:11.910",
+    "cvss": 9.1,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+    "cwe": [
+      "CWE-862"
+    ],
+    "cpes": [],
+    "description": "Apache Pinot Controller validates submitted schemas against stored table configuration before enforcing controller authorization. Validation errors can disclose limited table metadata, including table names and types and, in later affected versions, schema compatibility details. This affects deployments that rely on controller access controls and allow untrusted callers to reach the schema validation endpoint.\n\n\n\nApache Pinot pull request #19235 (e191209e31) moved controller authorization ahead of schema validation. Apache Pinot 1.6.1, released December 16, 2026, includes the controller backport (ab8435a9a0) and is the first fixed release. Users should upgrade to Apache Pinot 1.6.1 or later.",
+    "exploited": [],
+    "references": [
+      "https://github.com/apache/pinot/pull/19235",
+      "https://lists.apache.org/thread/gs75jpm58q2yvxsmo1b5qcq05rnwz0c8",
+      "https://github.com/apache/pinot/pull/19235"
+    ],
+    "fetched": "2026-12-18T20:31:25Z"
+  },
+  {
+    "id": "cve:CVE-2026-148701",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-148701",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-17T15:23:53.850",
+    "last_modified": "2026-12-18T20:19:13.207",
+    "cvss": 9.1,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H",
+    "cwe": [
+      "CWE-693"
+    ],
+    "cpes": [],
+    "description": "Apache Pinot 0.10.0 through 1.6.0 allows some direct single-stage server gRPC queries to invoke Groovy even when the broker or table query policy disables it. This affects deployments where a client can reach the server query listener and satisfy any applicable transport and table access controls. Supplied Groovy can execute in the server process. The upstream fix enforces the policy at the server listener and rejects these queries at gRPC brokers before dispatch. Users should upgrade to Apache Pinot 1.6.1, the first release containing the fix.",
+    "exploited": [],
+    "references": [
+      "https://github.com/apache/pinot/pull/20481",
+      "https://lists.apache.org/thread/cm3lz411gf61p085w68fgthf6grwldzh"
+    ],
+    "fetched": "2026-12-18T20:31:25Z"
+  },
+  {
+    "id": "cve:CVE-2026-144838",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-144838",
+    "status": "Received",
+    "published": "2026-12-18T20:19:13.010",
+    "last_modified": "2026-12-18T20:19:13.010",
+    "cvss": 8.3,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:L/A:H",
+    "cwe": [
+      "CWE-639"
+    ],
+    "cpes": [],
+    "description": "In SUSE Rancher Fleet, in versions 0.13 before 0.13.19, 0.14 before 0.14.14, 0.15 before 0.15.10, 0.16 before 0.16.5 and 0.17 before 0.17.1 a local cluster could adjust its own namespace to point to other clusters, effectively allowing the attacker controlling one cluster to take control of all clusters.",
+    "exploited": [],
+    "references": [
+      "https://github.com/rancher/fleet/security/advisories/GHSA-4f2x-g5vm-q6x9"
+    ],
+    "fetched": "2026-12-18T20:31:25Z"
+  },
+  {
+    "id": "cve:CVE-2026-155221",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-155221",
+    "status": "Received",
+    "published": "2026-12-18T20:19:14.430",
+    "last_modified": "2026-12-18T20:19:14.430",
+    "cvss": 9.3,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-829"
+    ],
+    "cpes": [],
+    "description": "Inclusion of functionality from an untrusted source exists in model loading in Amazon Deep Java Library before 0.37.0. This might allow an actor who controls a model package to run arbitrary code in the process that loads the model via Java source files bundled in the package.\n\n\n\nTo remediate this issue, users should upgrade Amazon Deep Java Library to version 0.37.0 or later, where compilation of bundled Java sources is disabled by default and must be explicitly enabled.",
+    "exploited": [],
+    "references": [
+      "https://aws.amazon.com/security/security-bulletins/2026-233-aws/",
+      "https://github.com/deepjavalibrary/djl-serving/security/advisories/GHSA-jr59-fgr8-6cw6",
+      "https://github.com/deepjavalibrary/djl/releases/tag/v0.37.0"
+    ],
+    "fetched": "2026-12-18T20:31:25Z"
+  },
+  {
+    "id": "cve:CVE-2026-155794",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-155794",
+    "status": "Received",
+    "published": "2026-12-18T20:19:16.070",
+    "last_modified": "2026-12-18T20:19:16.070",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-400"
+    ],
+    "cpes": [],
+    "description": "svglib before 2.6.0 contains an uncontrolled resource consumption vulnerability in svg2rlg() because the use clone budget in _UseExpansionCounter.allow_clone ignores element size. Attackers can supply a small SVG where many use elements reference one element with a huge d or points attribute, exhausting CPU and memory of the converting process.",
+    "exploited": [],
+    "references": [
+      "https://github.com/deeplook/svglib/blob/v2.5.0/src/svglib/svglib.py#L1207-L1232",
+      "https://github.com/deeplook/svglib/commit/b924cd31f056ce196fdd501d488de41247c1f4dd",
+      "https://github.com/deeplook/svglib/pull/625",
+      "https://github.com/deeplook/svglib/releases/tag/v2.6.0",
+      "https://github.com/deeplook/svglib/security/advisories/GHSA-66fq-8vj6-gw99",
+      "https://www.vulncheck.com/advisories/svglib-before-2.6.0-denial-of-service-via-use-clone-budget"
+    ],
+    "fetched": "2026-12-18T20:31:25Z"
+  },
+  {
+    "id": "cve:CVE-2026-155795",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-155795",
+    "status": "Received",
+    "published": "2026-12-18T20:19:16.257",
+    "last_modified": "2026-12-18T20:19:16.257",
+    "cvss": 7.1,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-862"
+    ],
+    "cpes": [],
+    "description": "MoonShine 3.0.0 through 3.18.1, 4.0.0 before 4.21.1, and 5.0.0 before 5.1.0 contains a missing authorization vulnerability in PageController that lets authenticated admin users bypass resource policies. Attackers can send requests with the X-MS-Structure header and a JSON Accept header to read denied resources' records and component state from serialized page structures.",
+    "exploited": [],
+    "references": [
+      "https://github.com/moonshine-software/moonshine/blob/5.0.0/src/Laravel/src/Http/Controllers/PageController.php#L16-L33",
+      "https://github.com/moonshine-software/moonshine/commit/426fda69402130f1eab8843aa5d72ea14e06ac39",
+      "https://github.com/moonshine-software/moonshine/commit/9975dc9b3fca19b7e17d646965c90be2713c6740",
+      "https://github.com/moonshine-software/moonshine/pull/2119",
+      "https://github.com/moonshine-software/moonshine/pull/2120",
+      "https://github.com/moonshine-software/moonshine/releases/tag/4.21.1",
+      "https://github.com/moonshine-software/moonshine/releases/tag/5.1.0",
+      "https://www.vulncheck.com/advisories/moonshine-through-3.18.1-before-4.21.1-and-before-5.1.0-missing-authorization-via-x-ms-structure-header"
+    ],
+    "fetched": "2026-12-18T20:31:25Z"
+  },
+  {
+    "id": "cve:CVE-2026-155808",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-155808",
+    "status": "Received",
+    "published": "2026-12-18T20:19:16.890",
+    "last_modified": "2026-12-18T20:19:16.890",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-862"
+    ],
+    "cpes": [],
+    "description": "qcadoo MES before 3.2.3 contains a missing authorization vulnerability in the report development console of the qcadoo framework, where ReportDevelopmentController checks only the showReportDevelopment setting, which the package, tomcat and partner distribution profiles ship as true, and performs no role check. A signed-in user without an administrative role can send a POST request to /developReport/generate.html with a JasperReports template whose expressions the server compiles and runs, resulting in arbitrary code execution in the application server, or send an HQL query to /developReport/hql.html to read the user table including password hashes.",
+    "exploited": [],
+    "references": [
+      "https://github.com/qcadoo/mes/commit/c79f947a496c0e7e7b392b14d38748860f64646a",
+      "https://github.com/qcadoo/mes/releases/tag/3.2.3",
+      "https://github.com/qcadoo/qcadoo/blob/3.2.1/qcadoo-report/src/main/java/com/qcadoo/report/internal/controller/ReportDevelopmentController.java#L83-L260",
+      "https://github.com/qcadoo/qcadoo/commit/a54557b24f697819b2e3faea3af7e635acf58c45",
+      "https://www.vulncheck.com/advisories/qcadoo-mes-before-3.2.3-missing-authorization-via-report-development-console"
+    ],
+    "fetched": "2026-12-18T20:31:25Z"
+  },
+  {
+    "id": "cve:CVE-2026-155809",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-155809",
+    "status": "Received",
+    "published": "2026-12-18T20:19:17.067",
+    "last_modified": "2026-12-18T20:19:17.067",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-862"
+    ],
+    "cpes": [],
+    "description": "qcadoo MES before 3.2.3 contains a missing authorization vulnerability in the plugin installer of the qcadoo framework, where the performDownload.html action of PluginManagmentUrlController has no role check and the security configuration requires only an authenticated session. A signed-in user without an administrative role can upload a file containing JSP code and a plugin descriptor, which is kept under the web root in webapps/ROOT/tmp, then request it with a path parameter such as /tmp/name.jsp;a.html that ResourceFilter treats as an html resource, causing Tomcat to execute it as a JSP that also answers unauthenticated clients. This results in arbitrary code execution with the privileges of the application server process. The restart, enable, disable and uninstall plugin actions of the same controller also lack a role check and accept GET requests.",
+    "exploited": [],
+    "references": [
+      "https://github.com/qcadoo/mes/releases/tag/3.2.3",
+      "https://github.com/qcadoo/qcadoo/blob/3.2.1/qcadoo-plugin/src/main/java/com/qcadoo/plugin/internal/filemanager/DefaultPluginFileManager.java#L78-L80",
+      "https://github.com/qcadoo/qcadoo/blob/3.2.1/qcadoo-plugins-plugin-management/src/main/java/com/qcadoo/plugins/plugins/internal/PluginManagmentUrlController.java#L80-L89",
+      "https://github.com/qcadoo/qcadoo/blob/3.2.1/qcadoo-view/src/main/java/com/qcadoo/view/internal/resource/ResourceFilter.java#L59-L66",
+      "https://github.com/qcadoo/qcadoo/commit/7560ab3a013521d32888bd6e16eac9ec6dadd418",
+      "https://www.vulncheck.com/advisories/qcadoo-mes-before-3.2.3-missing-authorization-via-plugin-installer"
+    ],
+    "fetched": "2026-12-18T20:31:25Z"
+  },
+  {
+    "id": "cve:CVE-2026-29019",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-29019",
+    "status": "Deferred",
+    "published": "2026-12-18T20:19:17.257",
+    "last_modified": "2026-12-18T20:19:17.427",
+    "cvss": 8.3,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:H/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-918"
+    ],
+    "cpes": [],
+    "description": "ScreenTinker before 2.6.2 contains a server-side request forgery vulnerability in the AI routes, where endpointAllowed() in server/routes/ai.js checks only the hostname string of a workspace admin supplied endpoint URL and never resolves it, and requests are made with a plain fetch that follows redirects. In hosted mode, an authenticated workspace admin can configure an endpoint whose hostname resolves to an internal address (such as localtest.me), an IPv4-mapped or loopback IPv6 literal (such as [::ffff:7f00:1] or [::1]), or a URL that redirects inward, and then call POST /api/ai/models or /api/ai/generate-design to make the server reach loopback, private network or cloud metadata services and return the response content.",
+    "exploited": [],
+    "references": [
+      "https://github.com/screentinker/screentinker/blob/6cd697c3fcc769afca3642c622bdb66066ad6deb/server/routes/ai.js#L21-L32",
+      "https://github.com/screentinker/screentinker/blob/6cd697c3fcc769afca3642c622bdb66066ad6deb/server/routes/ai.js#L214-L219",
+      "https://github.com/screentinker/screentinker/commit/4250d759f2e32f297fb839dacbb9436eac1f0201",
+      "https://github.com/screentinker/screentinker/pull/597",
+      "https://github.com/screentinker/screentinker/releases/tag/v2.6.2",
+      "https://github.com/screentinker/screentinker/security/advisories/GHSA-p76c-wc5c-r8v9",
+      "https://www.vulncheck.com/advisories/screentinker-before-2.6.2-server-side-request-forgery-via-ai-endpoint-configuration"
+    ],
+    "fetched": "2026-12-18T20:31:25Z"
+  },
+  {
+    "id": "cve:CVE-2026-32855",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-32855",
+    "status": "Received",
+    "published": "2026-12-18T20:19:17.470",
+    "last_modified": "2026-12-18T20:19:17.470",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:L/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-918"
+    ],
+    "cpes": [],
+    "description": "IFM (Improved File Manager) before 4.2.0 contains a server-side request forgery vulnerability in the remoteUpload function in src/main.php, where checkUrlSsrf() validates the host returned by parse_url() on the raw URL but the cURL request is made to urldecode() of that URL. An attacker can submit a URL such as http://127.0.0.1:8099%2f@1.1.1.1/ that passes the check as a public host but connects to a loopback or internal address after decoding, causing the server to fetch internal resources and save the full response into the file manager root, where it can be downloaded. The check is also exposed to DNS rebinding because the hostname is resolved separately from the request. In the default configuration, which has authentication disabled and remote upload enabled, the issue is exploitable without authentication.",
+    "exploited": [],
+    "references": [
+      "https://github.com/misterunknown/ifm/blob/v4.1.2/src/main.php#L1377-L1415",
+      "https://github.com/misterunknown/ifm/blob/v4.1.2/src/main.php#L856-L885",
+      "https://github.com/misterunknown/ifm/commit/8d2e023a509b63ae3dc619d02caa461a18d5706c",
+      "https://github.com/misterunknown/ifm/releases/tag/v4.2.0",
+      "https://github.com/misterunknown/ifm/security/advisories/GHSA-w5rm-rmhw-g8x2",
+      "https://www.vulncheck.com/advisories/ifm-before-4.2.0-server-side-request-forgery-via-remoteupload-url-parsing-mismatch"
+    ],
+    "fetched": "2026-12-18T20:31:25Z"
+  },
+  {
+    "id": "cve:CVE-2026-32858",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-32858",
+    "status": "Received",
+    "published": "2026-12-18T20:19:17.663",
+    "last_modified": "2026-12-18T20:19:17.663",
+    "cvss": 7.1,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-862"
+    ],
+    "cpes": [],
+    "description": "ServerKit before 1.7.114 contains a missing authorization vulnerability in the workspace creation endpoint, where create_workspace() in backend/app/api/workspaces.py is protected only by @jwt_required() and performs no role check. An authenticated user with the read-only viewer role can send a POST request to /api/v1/workspaces/ to create a workspace and become its owner, then add arbitrary users, including administrators, as members and mint workspace API keys with arbitrary scopes such as * and admin, escalating beyond the permissions the viewer role grants.",
+    "exploited": [],
+    "references": [
+      "https://github.com/jhd3197/ServerKit/blob/v1.7.113/backend/app/api/workspaces.py#L51-L73",
+      "https://github.com/jhd3197/ServerKit/commit/a92d40a042af282bb646315c1b68bf6591531b4e",
+      "https://github.com/jhd3197/ServerKit/releases/tag/v1.7.116",
+      "https://github.com/jhd3197/ServerKit/security/advisories/GHSA-r4q7-x795-vr4j",
+      "https://www.vulncheck.com/advisories/serverkit-before-1.7.114-missing-authorization-via-workspace-creation-endpoint"
+    ],
+    "fetched": "2026-12-18T20:31:25Z"
   }
 ]
