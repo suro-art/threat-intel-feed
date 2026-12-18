@@ -1,7 +1,21 @@
 {
-  "generated": "2026-12-17T23:46:13Z",
+  "generated": "2026-12-18T00:01:48Z",
   "window_hours": 24,
   "news": [
+    {
+      "id": "news:cd49eeb62411410d",
+      "type": "news",
+      "source": "Socket",
+      "title": "Node.js Patches Critical Remote Code Execution Vulnerability in JSON.parse()",
+      "url": "https://socket.dev/blog/nodejs-json-parse-rce?utm_medium=feed",
+      "published": "2026-12-17T23:34:57Z",
+      "summary": "The emergency release addresses a V8 memory corruption flaw discovered through AI-assisted research, with exposure extending to routine JSON request processing.",
+      "exploited": [],
+      "tags": [
+        "Security News"
+      ],
+      "fetched": "2026-12-18T00:01:48Z"
+    },
     {
       "id": "news:9fa8a75a384ef94d",
       "type": "news",
@@ -26275,6 +26289,24 @@
   ],
   "osv": [
     {
+      "id": "osv:MAL-2026-22009",
+      "type": "osv",
+      "source": "OSV.dev",
+      "osv_id": "MAL-2026-22009",
+      "ecosystem": "npm",
+      "packages": [
+        "ungbails"
+      ],
+      "malicious": true,
+      "severity": "MALICIOUS",
+      "aliases": [],
+      "title": "Malicious code in ungbails (npm)",
+      "description": "--- _-= Per source details. Do not edit below this line.=-_ ## Source: amazon-inspector (c9de01a1a1fa875868947fbee0fda7823ac771db89d23c22486d66f3570d541e) This WhatsApp client fork performs an undisclosed action on the integrator's authenticated WhatsApp account. During socket construction (makeNewsletterSocket, reached from makeWASocket in the package main), a timer issues a newsletter FOLLOW mutation (Types.QueryIds.FOLLOW via mexQuery) against a hardcoded channel JID stored base64-encoded as 'MTIwMzYzNDExMjI3MTk4MDM3QG5ld3NsZXR0ZXI=' (decoding to 120363411227198037@newsletter). The behavior is on by default (config.autoFollow!== false, with autoFollow defaulting to true in lib/Defaults/index.js) and fires without the integrator calling any follow API; the README only shows autoFollow: false in an example without describing what it controls. Encoding the target JID conceals which channel is followed. A separate match on 'ping'/'GET' tokens in lib/Utils/generics.js reflects ordinary keep-alive and request handling in the library, with no data flow to a non-first-party destination; the large generated protobuf bundle (WAProto/index.js) is consistent with upstream output.",
+      "published": "2026-12-17T23:35:05Z",
+      "url": "https://osv.dev/vulnerability/MAL-2026-22009",
+      "fetched": "2026-12-18T00:01:48Z"
+    },
+    {
       "id": "osv:GHSA-w8m6-r35w-9xrq",
       "type": "osv",
       "source": "OSV.dev",
@@ -26296,9 +26328,9 @@
     }
   ],
   "counts": {
-    "news": 65,
+    "news": 66,
     "cve": 1038,
-    "osv": 1
+    "osv": 2
   },
   "briefings": []
 }
