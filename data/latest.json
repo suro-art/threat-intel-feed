@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T17:16:20Z",
+  "generated": "2026-12-18T17:31:15Z",
   "window_hours": 24,
   "news": [
     {
@@ -446,6 +446,25 @@
         "Security News"
       ],
       "fetched": "2026-12-18T16:01:45Z"
+    },
+    {
+      "id": "news:1afaa5f070ef643b",
+      "type": "news",
+      "source": "Ars Technica Security",
+      "title": "Credit card skimmer attacks on e-commerce sites are back in a big way",
+      "url": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
+      "published": "2026-12-18T17:23:52Z",
+      "summary": "A raft of reports document that more than 100 sites have been infected in recent weeks.",
+      "exploited": [],
+      "tags": [
+        "Biz & IT",
+        "Security",
+        "eCommerce",
+        "fraud",
+        "payment cards",
+        "skimmers"
+      ],
+      "fetched": "2026-12-18T17:31:15Z"
     },
     {
       "id": "news:3ca778241461d5be",
@@ -1334,6 +1353,29 @@
       "fetched": "2026-12-18T16:31:12Z"
     },
     {
+      "id": "cve:CVE-2026-18530",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-18530",
+      "status": "Deferred",
+      "published": "2026-11-24T02:17:47.313",
+      "last_modified": "2026-12-18T17:20:46.730",
+      "cvss": 9.9,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-78"
+      ],
+      "cpes": [],
+      "description": "OS command injection in the a3cli restricted shell in Lantronix S2220 Series 2 allows an authenticated attacker to bypass shell restrictions and execute arbitrary operating system commands via unsanitized command substitution metacharacters, including backticks and $(), in parameters of permitted commands over SSH. This vulnerability is fixed in firmware version 1.3.37.",
+      "exploited": [],
+      "references": [
+        "https://ts.lantronix.com/ftp/TNI/Media-converters/C2220-series/v1.3.37/Release_Notes_ION_x222x%20and%20x322x%201.3.36_37.pdf",
+        "https://www.lantronix.com/security-advisories/CVE-2026-18530/"
+      ],
+      "fetched": "2026-12-18T17:31:15Z"
+    },
+    {
       "id": "cve:CVE-2026-155139",
       "type": "cve",
       "source": "NVD",
@@ -1747,29 +1789,6 @@
         "https://www.solarwinds.com/trust-center/security-advisories/CVE-2026-127238"
       ],
       "fetched": "2026-12-18T17:16:20Z"
-    },
-    {
-      "id": "cve:CVE-2026-138352",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-138352",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-17T15:23:14.507",
-      "last_modified": "2026-12-17T17:20:26.417",
-      "cvss": 9.8,
-      "severity": "CRITICAL",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-829"
-      ],
-      "cpes": [],
-      "description": "In Apache Pinot versions 1.2.0 through 1.6.0 inclusive, the Protobuf codegen decoder allowed a realtime table configuration to select a Java JAR from a location writable by an untrusted party. A caller able to configure such a table and supply the JAR could execute arbitrary code with the operating-system privileges of the Pinot Server when it initialized the decoder. In deployments where the Controller management API was reachable and permitted anonymous table and segment writes, a remote caller could exercise those privileges without credentials.\n\nThe reporter demonstrated the issue on 1.6.0. The affected range is based on release source. On December 1, 2026, the reporter verified that the fix merged into master (commit c3cf244) prevented code execution in the reported deployment. Apache Pinot 1.6.1, released December 16, 2026, is the first Apache Pinot release containing this fix.\n\nOn affected releases, restrict Controller access to trusted operator and service networks, enforce Controller authentication, and limit table configuration and segment writes to trusted identities. Review realtime tables using ProtoBufCodeGenMessageDecoder. Where compatible, use ProtoBufMessageDecoder with an operator-controlled descriptor.\n\nUpgrade to Apache Pinot 1.6.1. If you use the Protobuf codegen decoder, configure the Server JVM property pinot.protobuf.codegen.decoder.allowed.jar.locations on each consuming Server before rolling out the upgrade. Allow only directories or storage prefixes writable by trusted administrators. Exclude segment storage and tenant-writable locations. The property has no effect on 1.6.0.",
-      "exploited": [],
-      "references": [
-        "https://github.com/apache/pinot/commit/c3cf244dd6553e8badde16558ee34688509d7c8c",
-        "https://lists.apache.org/thread/72zkz4xl0lq01wsjvocrvbhto9yfdght"
-      ],
-      "fetched": "2026-12-17T17:31:12Z"
     },
     {
       "id": "cve:CVE-2026-132526",
@@ -2433,6 +2452,32 @@
       "fetched": "2026-12-17T23:31:07Z"
     },
     {
+      "id": "cve:CVE-2026-144879",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-144879",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-10T13:17:52.513",
+      "last_modified": "2026-12-18T17:24:55.850",
+      "cvss": 9.6,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-917"
+      ],
+      "cpes": [],
+      "description": "A critical Remote Code Execution (RCE) vulnerability was identified in the server-side template rendering mechanism used by the gadget handler. The application processes .xml files and evaluates user-supplied values within a context where Expression Language (EL) “expressions” are processed without proper sanitization or escaping. By injecting expressions such as #{7*7}, the server returns 49, confirming server-side EL evaluation. This issue allows a remote attacker to fully compromise the underlying host, enabling capabilities as reading/modifying data, executing arbitrary commands, persistence, and lateral movement.",
+      "exploited": [],
+      "references": [
+        "https://docs.azul.com/payara-community/security/security-fix-list.html",
+        "https://docs.azul.com/payara/release-notes/release-notes-7.5.0.html",
+        "https://docs.azul.com/payara/version/4/release-notes/release-notes-4.1.2.191.60.html",
+        "https://docs.azul.com/payara/version/5/release-notes/release-notes-5.92.0.html",
+        "https://docs.azul.com/payara/version/6/release-notes/release-notes-6.43.0.html"
+      ],
+      "fetched": "2026-12-18T17:31:15Z"
+    },
+    {
       "id": "cve:CVE-2026-155242",
       "type": "cve",
       "source": "NVD",
@@ -2980,72 +3025,6 @@
       "fetched": "2026-12-18T17:16:20Z"
     },
     {
-      "id": "cve:CVE-2026-149556",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-149556",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-17T17:20:27.840",
-      "last_modified": "2026-12-17T17:20:27.987",
-      "cvss": 9.3,
-      "severity": "CRITICAL",
-      "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-119"
-      ],
-      "cpes": [],
-      "description": "VMware ESX, Workstation, and Fusion contain a heap out-of-bounds memory access vulnerability in the SVGA device. A malicious actor with administrative privileges on a virtual machine with 3D acceleration enabled may be able to exploit this issue to execute code on the host.\nVMware ESX 9.1.x.x: fixed in ESXi-9.1.2.0-25946735\nVMware ESX 9.0.x.x: fixed in ESXi-9.0.2.0200-25953133\nVMware ESX 8.0: fixed in ESXi80U3m-25926933\nVMware Workstation 26H1: fixed in 26H2\nVMware Fusion 26H1: fixed in 26H2\nVMware Cloud Foundation (ESX) 5.x: fixed in 5.2.5\nVMware Telco Cloud Platform (ESX) 5.0.x: affected (see advisory for remediation)\nVMware Telco Cloud Platform (ESX) 5.1.x: affected (see advisory for remediation)",
-      "exploited": [],
-      "references": [
-        "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39937"
-      ],
-      "fetched": "2026-12-17T17:31:12Z"
-    },
-    {
-      "id": "cve:CVE-2026-149557",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-149557",
-      "status": "Received",
-      "published": "2026-12-17T17:20:28.017",
-      "last_modified": "2026-12-17T17:20:28.017",
-      "cvss": 9.3,
-      "severity": "CRITICAL",
-      "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-122"
-      ],
-      "cpes": [],
-      "description": "VMware Workstation and Fusion contain a heap-overflow vulnerability in the 9PFS shared folders feature. A malicious actor with administrative privileges on a guest virtual machine with shared folders enabled may be able to exploit this issue to execute code on the host. 9PFS is disabled by default.\nVMware Workstation 26H1: fixed in 26H2\nVMware Fusion 26H1: fixed in 26H2",
-      "exploited": [],
-      "references": [
-        "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39937"
-      ],
-      "fetched": "2026-12-17T17:31:12Z"
-    },
-    {
-      "id": "cve:CVE-2026-149558",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-149558",
-      "status": "Received",
-      "published": "2026-12-17T17:20:28.200",
-      "last_modified": "2026-12-17T17:20:28.200",
-      "cvss": 9.3,
-      "severity": "CRITICAL",
-      "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-787"
-      ],
-      "cpes": [],
-      "description": "VMware Workstation and Fusion contain an out-of-bounds write vulnerability in the VMXNET3 virtual network adapter. A malicious actor with administrative privileges on a virtual machine with a VMXNET3 adapter may be able to exploit this issue to execute code on the host. Virtual machines using other network adapter types are not affected.\nVMware Workstation 26H1: fixed in 26H2\nVMware Fusion 26H1: fixed in 26H2",
-      "exploited": [],
-      "references": [
-        "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39937"
-      ],
-      "fetched": "2026-12-17T17:31:12Z"
-    },
-    {
       "id": "cve:CVE-2026-136774",
       "type": "cve",
       "source": "NVD",
@@ -3427,29 +3406,6 @@
         "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015"
       ],
       "fetched": "2026-12-18T16:31:12Z"
-    },
-    {
-      "id": "cve:CVE-2026-153824",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-153824",
-      "status": "Received",
-      "published": "2026-12-17T17:20:31.723",
-      "last_modified": "2026-12-17T17:20:31.723",
-      "cvss": 9.1,
-      "severity": "CRITICAL",
-      "vector": "CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-757"
-      ],
-      "cpes": [],
-      "description": "In Eclipse Vert.x versions [5.2.0,5.2.4], \n\n\n\nIn the Vert.x PostgreSQL client, the `ChannelBinding.REQUIRE` option is not enforced outside the SCRAM authentication path.\\\n\n\n\nThe setting is only passed to the SCRAM session, so connections are completed when the server replies with `AuthenticationOk`, `AuthenticationCleartextPassword` or `AuthenticationMD5Password`. An attacker in a man-in-the-middle position who terminates TLS with a certificate the client accepts (for example, when the client is configured with trust-all or without hostname verification) can exploit this to impersonate the PostgreSQL server. The client completes the connection without any channel-bound exchange and, in the cleartext and MD5 cases, discloses its password or an offline-crackable MD5 response to the attacker.\n\n\n\nVersions before 5.2.0 are not affected: the `ChannelBinding` connect option was introduced in 5.2.0. Earlier versions only use channel binding opportunistically and provide no way to require it.",
-      "exploited": [],
-      "references": [
-        "https://github.com/eclipse-vertx/vertx-sql-client/security/advisories/GHSA-2h7m-j69c-62vc",
-        "https://gitlab.eclipse.org/security/cve-assignment/-/work_items/840"
-      ],
-      "fetched": "2026-12-17T17:31:12Z"
     },
     {
       "id": "cve:CVE-2026-136805",
@@ -5545,118 +5501,49 @@
       "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
-      "id": "cve:CVE-2026-138348",
+      "id": "cve:CVE-2026-19496",
       "type": "cve",
       "source": "NVD",
-      "cve_id": "CVE-2026-138348",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-17T15:23:13.947",
-      "last_modified": "2026-12-17T17:20:26.267",
+      "cve_id": "CVE-2026-19496",
+      "status": "Deferred",
+      "published": "2026-12-09T20:25:06.187",
+      "last_modified": "2026-12-18T17:20:46.730",
       "cvss": 8.8,
       "severity": "HIGH",
       "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
       "cwe": [
-        "CWE-502",
-        "CWE-95"
+        "CWE-89"
       ],
       "cpes": [],
-      "description": "Apache Pinot 1.3.0 through 1.6.0 accepts unregistered plan-node types during time-series worker plan deserialization and allows Groovy script functions in time-series leaf expressions. A caller who can submit plans to a worker configured to execute those expressions could run code with the privileges of the Pinot server process. Code execution was reported on version 1.6.0.\nRestrict inbound access to each server’s query-worker port to trusted Pinot workloads. Where both multi-stage SQL and time-series execution can be disabled, set pinot.multistage.engine.enabled=false on every server and restart the servers. Disabling time-series queries on the broker alone leaves the worker decoder reachable.\nApache Pinot 1.6.1, released on December 16, 2026, is the first release containing the fix. Users running Apache Pinot 1.3.0 through 1.6.0 should upgrade to 1.6.1.",
+      "description": "A flaw was found in sources-api-go. An authenticated remote user can exploit a SQL injection vulnerability by injecting arbitrary SQL expressions through query parameter filtering. This can lead to unauthorized information disclosure of internal database fields, arbitrary PostgreSQL function execution, and denial of service.",
       "exploited": [],
       "references": [
-        "https://github.com/apache/pinot/commit/c52014a721e778773661f559be16b1cfc201d26d",
-        "https://lists.apache.org/thread/d9mz03wlh1by1hkx490wm7q0r1foggho"
+        "https://access.redhat.com/security/cve/CVE-2026-19496",
+        "https://bugzilla.redhat.com/show_bug.cgi?id=2513586"
       ],
-      "fetched": "2026-12-17T17:31:12Z"
+      "fetched": "2026-12-18T17:31:15Z"
     },
     {
-      "id": "cve:CVE-2026-149565",
+      "id": "cve:CVE-2026-152748",
       "type": "cve",
       "source": "NVD",
-      "cve_id": "CVE-2026-149565",
+      "cve_id": "CVE-2026-152748",
       "status": "Received",
-      "published": "2026-12-17T17:20:29.287",
-      "last_modified": "2026-12-17T17:20:29.287",
+      "published": "2026-12-18T17:18:12.390",
+      "last_modified": "2026-12-18T17:18:12.390",
       "cvss": 8.8,
       "severity": "HIGH",
       "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
       "cwe": [
-        "CWE-78"
+        "CWE-15"
       ],
       "cpes": [],
-      "description": "VMware vCenter contains a command-injection vulnerability in the SMB workflow. A malicious actor with write access to the file-based backup repository may be able to tamper with backup data to run arbitrary commands on vCenter.\nVMware vCenter 9.1.x.x: fixed in 9.1.2.0100\nVMware vCenter 9.0.x.x: affected (see advisory for remediation)\nVMware vCenter 8.0: fixed in 8.0 U3n\nVMware Cloud Foundation (vCenter) 5.x: affected (see advisory for remediation)\nVMware Telco Cloud Platform (vCenter) 3.0: affected (see advisory for remediation)\nVMware Telco Cloud Platform (vCenter) 4.x: affected (see advisory for remediation)\nVMware Telco Cloud Platform (vCenter) 5.0.x: affected (see advisory for remediation)\nVMware Telco Cloud Platform (vCenter) 5.1.x: affected (see advisory for remediation)\nVMware Telco Cloud Platform (vCenter) 5.2: affected (see advisory for remediation)\nVMware Telco Cloud Infrastructure (vCenter) 3.0: affected (see advisory for remediation)",
+      "description": "In JetBrains IntelliJ Platform before 2026.2.7, 2026.3.2 unauthorized plugin repository configuration was possible from a Remote Development backend",
       "exploited": [],
       "references": [
-        "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39937"
+        "https://www.jetbrains.com/privacy-security/issues-fixed/"
       ],
-      "fetched": "2026-12-17T17:31:12Z"
-    },
-    {
-      "id": "cve:CVE-2026-149568",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-149568",
-      "status": "Received",
-      "published": "2026-12-17T17:20:29.787",
-      "last_modified": "2026-12-17T17:20:29.787",
-      "cvss": 8.8,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-787"
-      ],
-      "cpes": [],
-      "description": "VMware Workstation, Fusion, and Remote Console contain an out-of-bounds write vulnerability. A malicious actor who convinces a user to open a crafted link may be able to execute code on the host.\nVMware Workstation 26H1: fixed in 26H2\nVMware Fusion 26H1: fixed in 26H2\nVMware Remote Console 13.x: fixed in 13.1.2",
-      "exploited": [],
-      "references": [
-        "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39937"
-      ],
-      "fetched": "2026-12-17T17:31:12Z"
-    },
-    {
-      "id": "cve:CVE-2026-155134",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-155134",
-      "status": "Received",
-      "published": "2026-12-17T17:20:44.060",
-      "last_modified": "2026-12-17T17:20:44.060",
-      "cvss": 8.8,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-15",
-        "CWE-78"
-      ],
-      "cpes": [],
-      "description": "BBOT's `gitdumper` module could be made to run arbitrary commands on the scanning host by a web server exposing a crafted `.git` directory. The fix for CVE-2025-10283 replaces the downloaded `.git/config` before checkout, but `gitdumper` ran `git cat-file` on the repository before that point, and a downloaded `.git/commondir` file made git read its config from another directory instead. A config declaring a partial-clone remote with a custom `uploadpack` command makes git run that command through the shell when it looks for a missing object.\n\nScans that enable `gitdumper` together with `git`, as the `code-enum` preset and flag (and `kitchen-sink`) do, are affected when they reach such a server. Commands run as the user running BBOT, which is root in the official Docker images.",
-      "exploited": [],
-      "references": [
-        "https://github.com/blacklanternsecurity/bbot/commit/f5d2cf26739f5940ef1d53da33b3f96fcbc7324a",
-        "https://github.com/blacklanternsecurity/bbot/security/advisories/GHSA-25x8-f4w5-j53v"
-      ],
-      "fetched": "2026-12-17T17:31:12Z"
-    },
-    {
-      "id": "cve:CVE-2026-92685",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-92685",
-      "status": "Received",
-      "published": "2026-12-17T17:20:55.530",
-      "last_modified": "2026-12-17T17:20:55.530",
-      "cvss": 8.8,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-306"
-      ],
-      "cpes": [],
-      "description": "Missing authentication for critical function in the handling of the @authentication directive for user-resolved (custom resolver) root Query and Mutation fields in Neo4j @neo4j/graphql 5.2.0 before 5.12.18, 6.0.0 before 6.6.5 and 7.0.0 before 7.6.9, when authorization is configured, allows remote unauthenticated attackers to invoke those resolvers and access their results or effects via GraphQL requests that do not carry a valid token.",
-      "exploited": [],
-      "references": [
-        "https://github.com/neo4j/graphql/security/advisories/GHSA-hj6j-4w33-cwmh"
-      ],
-      "fetched": "2026-12-17T17:31:12Z"
+      "fetched": "2026-12-18T17:31:15Z"
     },
     {
       "id": "cve:CVE-2026-128863",
@@ -7399,30 +7286,99 @@
       "fetched": "2026-12-18T17:16:20Z"
     },
     {
-      "id": "cve:CVE-2026-152764",
+      "id": "cve:CVE-2026-132157",
       "type": "cve",
       "source": "NVD",
-      "cve_id": "CVE-2026-152764",
-      "status": "Received",
-      "published": "2026-12-17T17:20:31.260",
-      "last_modified": "2026-12-17T17:20:31.260",
+      "cve_id": "CVE-2026-132157",
+      "status": "Deferred",
+      "published": "2026-11-24T16:17:54.920",
+      "last_modified": "2026-12-18T17:20:46.730",
       "cvss": 8.7,
       "severity": "HIGH",
       "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
       "cwe": [
-        "CWE-770"
+        "CWE-843"
       ],
       "cpes": [],
-      "description": "Allocation of resources without limits in the request handling of Amazon aws-smithy-http-server before 0.69.0 and aws-smithy-legacy-http-server before 0.68.0 might allow a remote unauthenticated actor to exhaust server connections and tasks via requests with crafted timing. This issue affects customers who build and run their own servers with the smithy-rs server code generator. It does not affect the AWS SDK for Rust or other clients generated with smithy-rs.\n\n\n\nTo remediate this issue, users should regenerate their server SDK with the smithy-rs server code generator version 0.1.35 or later. Users who enable the http-1x code generation setting, which uses aws-smithy-http-server, should start the server with the generated serve() function, which applies a 1-minute request header read deadline and a 16,384 concurrent-connection limit by default (adjustable with header_read_timeout and max_connections). Servers that use their own accept loop instead of serve() must configure both themselves. Servers generated with the default settings use aws-smithy-legacy-http-server, which does not accept connections itself, so users should configure a request header read timeout and a concurrent-connection limit on the server that accepts connections, or enable the http-1x setting and use the generated serve(). Services with event-stream operations should also configure event-stream timeouts, which are disabled by default, using the eventStreamTimeouts code generation setting. Request body read deadlines do not apply to operations with streaming blob inputs, so services that expose these operations to untrusted clients should enforce a total request read deadline in the operation handler or at a proxy.",
+      "description": "The OSI Presentation Protocol analyzer in DINA-community's icsnpp-pres 1.0.0 plugin for Zeek uses an incompatible ASN.1 descriptor when decoding resynchronization acknowledgments. An unauthenticated attacker who can send crafted traffic observed by the analyzer can cause a type confusion that crashes the Zeek worker, resulting in a denial of service for traffic monitoring on that worker.",
       "exploited": [],
       "references": [
-        "https://aws.amazon.com/security/security-bulletins/2026-227-aws/",
-        "https://crates.io/crates/aws-smithy-http-server/0.69.0",
-        "https://crates.io/crates/aws-smithy-legacy-http-server/0.68.0",
-        "https://github.com/smithy-lang/smithy-rs/security/advisories/GHSA-rmcw-95qv-79wh",
-        "https://repo1.maven.org/maven2/software/amazon/smithy/rust/codegen-server/0.1.35/"
+        "https://github.com/DINA-community/icsnpp-pres",
+        "https://os-s.net/publications/advisories/CVE-2026-132157.pdf"
       ],
-      "fetched": "2026-12-17T17:31:12Z"
+      "fetched": "2026-12-18T17:31:15Z"
+    },
+    {
+      "id": "cve:CVE-2026-132887",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-132887",
+      "status": "Deferred",
+      "published": "2026-11-24T16:17:55.317",
+      "last_modified": "2026-12-18T17:20:46.730",
+      "cvss": 8.7,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-401"
+      ],
+      "cpes": [],
+      "description": "The DINA-community icsnpp-acse 1.0.0 plugin for Zeek does not release partially decoded ACSE protocol data units when ASN.1 Basic Encoding Rules (BER) decoding fails. An unauthenticated attacker who can send traffic observed by a Zeek worker with the ACSE analyzer enabled can cause memory exhaustion by repeatedly sending malformed ACSE traffic. This can terminate the worker and interrupt network monitoring.",
+      "exploited": [],
+      "references": [
+        "https://github.com/DINA-community/icsnpp-acse",
+        "https://os-s.net/publications/advisories/CVE-2026-132887.pdf"
+      ],
+      "fetched": "2026-12-18T17:31:15Z"
+    },
+    {
+      "id": "cve:CVE-2026-133002",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-133002",
+      "status": "Deferred",
+      "published": "2026-11-24T16:17:55.497",
+      "last_modified": "2026-12-18T17:20:46.730",
+      "cvss": 8.7,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-401"
+      ],
+      "cpes": [],
+      "description": "The DINA-community icsnpp-mms 1.0.0 plugin for Zeek does not release partially decoded Manufacturing Message Specification (MMS) protocol data units when ASN.1 Basic Encoding Rules (BER) decoding fails. An unauthenticated attacker who can send traffic observed by a Zeek worker with the MMS analyzer enabled can cause memory exhaustion by repeatedly sending malformed MMS traffic. This can terminate the worker and interrupt network monitoring.",
+      "exploited": [],
+      "references": [
+        "https://github.com/DINA-community/icsnpp-mms",
+        "https://os-s.net/publications/advisories/CVE-2026-133002.pdf"
+      ],
+      "fetched": "2026-12-18T17:31:15Z"
+    },
+    {
+      "id": "cve:CVE-2026-155749",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-155749",
+      "status": "Deferred",
+      "published": "2026-12-18T17:18:23.217",
+      "last_modified": "2026-12-18T17:18:23.330",
+      "cvss": 8.7,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-269",
+        "CWE-94"
+      ],
+      "cpes": [],
+      "description": "XWiki Platform is a generic wiki platform.\n\n\n\nThe LESS CSS module is bundled with XWiki Standard, so every XWiki Standard instance is affected.\n\n\n\nUsers with edit rights are able to execute scripts by creating XWiki.StyleSheetExtension.\n\n\n\nA patch has been provided in XWiki 16.10.18, 17.10.9 and 18.4.0-rc-1.\n\n\n\nThere's no direct workaround in XWiki Standard itself except upgrading.",
+      "exploited": [],
+      "references": [
+        "https://github.com/xwiki/xwiki-platform/commit/f56ce2fd255e2aa97895839857f16079bf282ce5",
+        "https://github.com/xwiki/xwiki-platform/security/advisories/GHSA-fr9x-wfq9-386g",
+        "https://jira.xwiki.org/browse/XWIKI-24217",
+        "https://www.xwiki.org/xwiki/bin/view/SecurityAdvisoryApplication/DisclosedEntries/42824cc9-dadc-4b8c-9319-4225920c9b48"
+      ],
+      "fetched": "2026-12-18T17:31:15Z"
     },
     {
       "id": "cve:CVE-2026-136811",
@@ -8265,6 +8221,75 @@
         "https://www.xwiki.org/xwiki/bin/view/SecurityAdvisoryApplication/DisclosedEntries/fab4d6e9-ac0e-406b-adab-f8fc28d346dd"
       ],
       "fetched": "2026-12-18T16:31:12Z"
+    },
+    {
+      "id": "cve:CVE-2026-131163",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-131163",
+      "status": "Deferred",
+      "published": "2026-11-20T12:18:21.923",
+      "last_modified": "2026-12-18T17:20:46.730",
+      "cvss": 8.6,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-79"
+      ],
+      "cpes": [],
+      "description": "A stored XSS in pretix-adyen has been discovered where an attacker could configure his own ticket shop in a way that API calls are not made to Adyen, but an attacker-controlled server. Results of these API calls would then be embedded in a part of the shop without proper escaping, leading to full XSS including potential session takeover.",
+      "exploited": [],
+      "references": [
+        "https://pretix.eu/about/en/blog/20261120-release-2026-9-3-adyen/"
+      ],
+      "fetched": "2026-12-18T17:31:15Z"
+    },
+    {
+      "id": "cve:CVE-2026-152705",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-152705",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-18T17:18:12.227",
+      "last_modified": "2026-12-18T17:18:12.363",
+      "cvss": 8.6,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-829"
+      ],
+      "cpes": [],
+      "description": "In JetBrains PyCharm before 2026.3.2 code execution was possible in Safe Mode via a project virtual environment",
+      "exploited": [],
+      "references": [
+        "https://www.jetbrains.com/privacy-security/issues-fixed/"
+      ],
+      "fetched": "2026-12-18T17:31:15Z"
+    },
+    {
+      "id": "cve:CVE-2026-155760",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-155760",
+      "status": "Deferred",
+      "published": "2026-12-18T17:18:23.367",
+      "last_modified": "2026-12-18T17:18:23.477",
+      "cvss": 8.6,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-270"
+      ],
+      "cpes": [],
+      "description": "XWiki Platform is a generic wiki platform. The BlockNote integration is not bundled with XWiki Standard by default and must be installed manually; only instances where it is installed are affected.\n\n\n\nAn attacker who has edit right on an XWiki instance with the BlockNote integration (currently still experimental) installed can create a malicious page that contains dangerous script macros that are executed when an admin views a crafted URL. It is sufficient if the URL is loaded via an image that is embedded in a page or a comment, making the admin interaction very likely. With this attack, the attacker can obtain full remote code execution, compromising the confidentiality, integrity and availability of the whole XWiki instance.\n\n\n\nThe vulnerability has been patched in XWiki 18.4.3 and 18.6.0 by executing the content of the editor on first load with the author's rights instead of the current user's rights.\n\n\n\nWe're not aware of any workarounds.",
+      "exploited": [],
+      "references": [
+        "https://github.com/xwiki/xwiki-platform/commit/95ac373573e8fd4342d3b0721ca2c78be1f00906",
+        "https://github.com/xwiki/xwiki-platform/security/advisories/GHSA-x5rf-qwq8-vm6c",
+        "https://jira.xwiki.org/browse/XWIKI-24558",
+        "https://www.xwiki.org/xwiki/bin/view/SecurityAdvisoryApplication/DisclosedEntries/GHSA-x5rf-qwq8-vm6c"
+      ],
+      "fetched": "2026-12-18T17:31:15Z"
     },
     {
       "id": "cve:CVE-2026-144223",
@@ -9629,6 +9654,50 @@
       "fetched": "2026-12-18T16:31:12Z"
     },
     {
+      "id": "cve:CVE-2026-152680",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-152680",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-18T17:18:10.287",
+      "last_modified": "2026-12-18T17:18:10.420",
+      "cvss": 8.3,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-829"
+      ],
+      "cpes": [],
+      "description": "In JetBrains IntelliJ IDEA before 2025.2.6.6, 2025.3.6.4, 2026.1.5.3, 2026.2.7, 2026.3.2 code execution was possible in Safe Mode via Gradle JVM configuration",
+      "exploited": [],
+      "references": [
+        "https://www.jetbrains.com/privacy-security/issues-fixed/"
+      ],
+      "fetched": "2026-12-18T17:31:15Z"
+    },
+    {
+      "id": "cve:CVE-2026-152683",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-152683",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-18T17:18:10.450",
+      "last_modified": "2026-12-18T17:18:10.583",
+      "cvss": 8.3,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-829"
+      ],
+      "cpes": [],
+      "description": "In JetBrains IntelliJ IDEA before 2026.2.7, 2026.3.2 code execution was possible in Safe Mode via Maven toolchains configuration",
+      "exploited": [],
+      "references": [
+        "https://www.jetbrains.com/privacy-security/issues-fixed/"
+      ],
+      "fetched": "2026-12-18T17:31:15Z"
+    },
+    {
       "id": "cve:CVE-2026-128873",
       "type": "cve",
       "source": "NVD",
@@ -10043,6 +10112,28 @@
       "fetched": "2026-12-18T14:31:12Z"
     },
     {
+      "id": "cve:CVE-2026-123761",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-123761",
+      "status": "Awaiting Analysis",
+      "published": "2026-11-27T14:17:01.687",
+      "last_modified": "2026-12-18T17:23:52.963",
+      "cvss": 8.2,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:L",
+      "cwe": [
+        "CWE-349"
+      ],
+      "cpes": [],
+      "description": "Various logic errors in view processing can cause incorrect cached results to be returned.",
+      "exploited": [],
+      "references": [
+        "https://docs.powerdns.com/authoritative/security-advisories/powerdns-advisory-powerdns-2026-14.html"
+      ],
+      "fetched": "2026-12-18T17:31:15Z"
+    },
+    {
       "id": "cve:CVE-2026-140345",
       "type": "cve",
       "source": "NVD",
@@ -10429,26 +10520,27 @@
       "fetched": "2026-12-18T17:16:20Z"
     },
     {
-      "id": "cve:CVE-2026-149559",
+      "id": "cve:CVE-2026-76594",
       "type": "cve",
       "source": "NVD",
-      "cve_id": "CVE-2026-149559",
-      "status": "Received",
-      "published": "2026-12-17T17:20:28.353",
-      "last_modified": "2026-12-17T17:20:28.353",
+      "cve_id": "CVE-2026-76594",
+      "status": "Deferred",
+      "published": "2026-12-09T20:29:07.960",
+      "last_modified": "2026-12-18T17:20:46.730",
       "cvss": 8.1,
       "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:L/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:H",
+      "vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H",
       "cwe": [
-        "CWE-59"
+        "CWE-306"
       ],
       "cpes": [],
-      "description": "VMware Workstation for Windows contains a reparse point abuse vulnerability in the HGFS shared folders feature. A malicious actor with non-administrative access to a virtual machine with a writable shared folder may be able to read, write, create or delete files on the host outside the shared folder.\nVMware Workstation 26H1: fixed in 26H2",
+      "description": "A flaw was found in advisor-backend. A network-adjacent unauthenticated attacker could exploit a vulnerability in the `/private/import_content/` endpoint, which lacks proper authentication and permission checks. This allows the attacker to overwrite the global Advisor rule, resolution, and playbook catalogue. When combined with another vulnerability involving unsafe YAML deserialization, this could lead to arbitrary code execution on affected systems.",
       "exploited": [],
       "references": [
-        "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39937"
+        "https://access.redhat.com/security/cve/CVE-2026-76594",
+        "https://bugzilla.redhat.com/show_bug.cgi?id=2519645"
       ],
-      "fetched": "2026-12-17T17:31:12Z"
+      "fetched": "2026-12-18T17:31:15Z"
     },
     {
       "id": "cve:CVE-2026-144222",
@@ -11481,48 +11573,136 @@
       "fetched": "2026-12-18T15:31:15Z"
     },
     {
-      "id": "cve:CVE-2026-149560",
+      "id": "cve:CVE-2026-152686",
       "type": "cve",
       "source": "NVD",
-      "cve_id": "CVE-2026-149560",
-      "status": "Received",
-      "published": "2026-12-17T17:20:28.500",
-      "last_modified": "2026-12-17T17:20:28.500",
+      "cve_id": "CVE-2026-152686",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-18T17:18:10.613",
+      "last_modified": "2026-12-18T17:18:10.743",
       "cvss": 7.8,
       "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
       "cwe": [
-        "CWE-269"
+        "CWE-59"
       ],
       "cpes": [],
-      "description": "VMware Workstation for Windows contains a local privilege escalation vulnerability in the VMware Authorization Service. A malicious actor with non-administrative local access to a Windows host may be able to escalate privileges to SYSTEM.\nVMware Workstation 26H1: fixed in 26H2",
+      "description": "In JetBrains PyCharm before 2026.3.2 code execution was possible via a crafted settings archive during settings import",
       "exploited": [],
       "references": [
-        "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39937"
+        "https://www.jetbrains.com/privacy-security/issues-fixed/"
       ],
-      "fetched": "2026-12-17T17:31:12Z"
+      "fetched": "2026-12-18T17:31:15Z"
     },
     {
-      "id": "cve:CVE-2026-149561",
+      "id": "cve:CVE-2026-152687",
       "type": "cve",
       "source": "NVD",
-      "cve_id": "CVE-2026-149561",
+      "cve_id": "CVE-2026-152687",
       "status": "Received",
-      "published": "2026-12-17T17:20:28.663",
-      "last_modified": "2026-12-17T17:20:28.663",
+      "published": "2026-12-18T17:18:10.773",
+      "last_modified": "2026-12-18T17:18:10.773",
       "cvss": 7.8,
       "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
       "cwe": [
-        "CWE-426"
+        "CWE-23"
       ],
       "cpes": [],
-      "description": "VMware Workstation for Windows contains a local privilege escalation vulnerability in the VMware Authorization Service caused by the use of untrusted environment variables. A malicious actor with non-administrative local access to a Windows host may be able to escalate privileges to SYSTEM.\nVMware Workstation 26H1: fixed in 26H2",
+      "description": "In JetBrains DataGrip before 2026.1.4.3, 2026.2.9, 2026.3.2 code execution was possible in untrusted projects via SQL data source settings",
       "exploited": [],
       "references": [
-        "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39937"
+        "https://www.jetbrains.com/privacy-security/issues-fixed/"
       ],
-      "fetched": "2026-12-17T17:31:12Z"
+      "fetched": "2026-12-18T17:31:15Z"
+    },
+    {
+      "id": "cve:CVE-2026-152688",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-152688",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-18T17:18:10.927",
+      "last_modified": "2026-12-18T17:18:11.060",
+      "cvss": 7.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-829"
+      ],
+      "cpes": [],
+      "description": "In JetBrains PyCharm before 2026.3.2 code execution was possible in Safe Mode via the project interpreter during PEP 8 checks and Quick Documentation",
+      "exploited": [],
+      "references": [
+        "https://www.jetbrains.com/privacy-security/issues-fixed/"
+      ],
+      "fetched": "2026-12-18T17:31:15Z"
+    },
+    {
+      "id": "cve:CVE-2026-152690",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-152690",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-18T17:18:11.093",
+      "last_modified": "2026-12-18T17:18:11.263",
+      "cvss": 7.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-829"
+      ],
+      "cpes": [],
+      "description": "In JetBrains Rider before 2026.3.2 code execution was possible in untrusted projects via Claude Code hook migration",
+      "exploited": [],
+      "references": [
+        "https://www.jetbrains.com/privacy-security/issues-fixed/"
+      ],
+      "fetched": "2026-12-18T17:31:15Z"
+    },
+    {
+      "id": "cve:CVE-2026-152692",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-152692",
+      "status": "Received",
+      "published": "2026-12-18T17:18:11.293",
+      "last_modified": "2026-12-18T17:18:11.293",
+      "cvss": 7.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-749"
+      ],
+      "cpes": [],
+      "description": "In JetBrains IntelliJ Platform before 2026.1.5.3, 2026.2.7, 2026.3.2 code execution was possible in untrusted projects via MCP server debugger tools",
+      "exploited": [],
+      "references": [
+        "https://www.jetbrains.com/privacy-security/issues-fixed/"
+      ],
+      "fetched": "2026-12-18T17:31:15Z"
+    },
+    {
+      "id": "cve:CVE-2026-152702",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-152702",
+      "status": "Received",
+      "published": "2026-12-18T17:18:11.700",
+      "last_modified": "2026-12-18T17:18:11.700",
+      "cvss": 7.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-59"
+      ],
+      "cpes": [],
+      "description": "In JetBrains DataGrip before 2026.3.2 code execution was possible in Safe Mode via data source history",
+      "exploited": [],
+      "references": [
+        "https://www.jetbrains.com/privacy-security/issues-fixed/"
+      ],
+      "fetched": "2026-12-18T17:31:15Z"
     },
     {
       "id": "cve:CVE-2026-13160",
@@ -12280,58 +12460,6 @@
       "fetched": "2026-12-18T16:31:12Z"
     },
     {
-      "id": "cve:CVE-2026-117483",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-117483",
-      "status": "Received",
-      "published": "2026-12-17T17:19:20.593",
-      "last_modified": "2026-12-17T17:19:20.593",
-      "cvss": 7.7,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:H/E:U/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-409"
-      ],
-      "cpes": [],
-      "description": "Improper handling of highly compressed data ('Data Amplification') vulnerability in the Apache SpamAssassin OLEVBMacro plugin.\nA crafted email attachment can cause excessive cpu consumption during scanning.\n\n\n\n\n\n\n\n\n\nThis issue affects Apache SpamAssassin: from 3.4.3 before 4.0.3.\n\n\n\nUsers are recommended to upgrade to version 4.0.3, which fixes the issue.",
-      "exploited": [],
-      "references": [
-        "https://lists.apache.org/thread.html/7o6skkx9zto3jdtofrtns0qkwd8yoq99"
-      ],
-      "fetched": "2026-12-17T17:31:12Z"
-    },
-    {
-      "id": "cve:CVE-2026-154878",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-154878",
-      "status": "Deferred",
-      "published": "2026-12-17T17:20:42.790",
-      "last_modified": "2026-12-17T17:20:43.013",
-      "cvss": 7.7,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-119",
-        "CWE-787"
-      ],
-      "cpes": [],
-      "description": "A weakness has been identified in Dennis Bush UFTP up to 4.10.2/5.0.4. Affected by this issue is the function get_naks of the file client_transfer.c. Executing a manipulation of the argument section can lead to out-of-bounds write. The attack may be performed from remote. The exploit has been made available to the public and could be used for attacks. Upgrading to version 4.10.3 and 5.0.5 can resolve this issue. Upgrading the affected component is recommended. The vendor was contacted early, responded in a very professional manner and quickly released a fixed version of the affected product.",
-      "exploited": [],
-      "references": [
-        "http://sourceforge.net/projects/uftp-multicast/files/source-tar/uftp-5.0.5.tar.gz",
-        "https://github.com/fuckth3w0r1d/utfp-poc",
-        "https://github.com/fuckth3w0r1d/utfp-poc/blob/main/docs/report-en.md",
-        "https://uftp-multicast.sourceforge.net/Changes.txt",
-        "https://vuldb.com/cve/CVE-2026-154878",
-        "https://vuldb.com/submit/1097643",
-        "https://vuldb.com/vuln/460319",
-        "https://vuldb.com/vuln/460319/cti"
-      ],
-      "fetched": "2026-12-17T17:31:12Z"
-    },
-    {
       "id": "cve:CVE-2026-136773",
       "type": "cve",
       "source": "NVD",
@@ -12767,6 +12895,28 @@
         "https://www.vulncheck.com/advisories/plane-before-1.5.2-privilege-escalation-via-workspace-invitation-token-exposure"
       ],
       "fetched": "2026-12-18T13:31:23Z"
+    },
+    {
+      "id": "cve:CVE-2026-123762",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-123762",
+      "status": "Awaiting Analysis",
+      "published": "2026-11-27T14:17:01.813",
+      "last_modified": "2026-12-18T17:23:52.963",
+      "cvss": 7.6,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:N/I:H/A:L",
+      "cwe": [
+        "CWE-284"
+      ],
+      "cpes": [],
+      "description": "A catalog zone update introducing a new zone which already exists, but in a different backend than the one storing the catalog zone, will cause a duplicate zone to be created in that backend, and (depending on the backend load order) may completely hide the existing zone.",
+      "exploited": [],
+      "references": [
+        "https://docs.powerdns.com/authoritative/security-advisories/powerdns-advisory-powerdns-2026-14.html"
+      ],
+      "fetched": "2026-12-18T17:31:15Z"
     },
     {
       "id": "cve:CVE-2026-137306",
@@ -13429,6 +13579,119 @@
         "https://www.papercut.com/kb/Main/security-bulletin-dec-2026/"
       ],
       "fetched": "2026-12-18T17:16:20Z"
+    },
+    {
+      "id": "cve:CVE-2026-123764",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-123764",
+      "status": "Awaiting Analysis",
+      "published": "2026-11-27T14:17:01.937",
+      "last_modified": "2026-12-18T17:23:52.963",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:L/A:N",
+      "cwe": [
+        "CWE-93"
+      ],
+      "cpes": [],
+      "description": "Incorrect sanitization of received data during zone AXFR to Bind backend can cause wrong or invalid data to be serialized.",
+      "exploited": [],
+      "references": [
+        "https://docs.powerdns.com/authoritative/security-advisories/powerdns-advisory-powerdns-2026-14.html"
+      ],
+      "fetched": "2026-12-18T17:31:15Z"
+    },
+    {
+      "id": "cve:CVE-2026-124728",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-124728",
+      "status": "Awaiting Analysis",
+      "published": "2026-11-27T14:17:02.180",
+      "last_modified": "2026-12-18T17:23:52.963",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "cwe": [
+        "CWE-400"
+      ],
+      "cpes": [],
+      "description": "Incomplete GSS negotiation, as well as TKEY context deletion while a pending operation will need to be signed with that key, can lead to a crash.",
+      "exploited": [],
+      "references": [
+        "https://docs.powerdns.com/authoritative/security-advisories/powerdns-advisory-powerdns-2026-14.html"
+      ],
+      "fetched": "2026-12-18T17:31:15Z"
+    },
+    {
+      "id": "cve:CVE-2026-154239",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-154239",
+      "status": "Deferred",
+      "published": "2026-12-16T23:17:49.263",
+      "last_modified": "2026-12-18T17:18:18.743",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N",
+      "cwe": [
+        "CWE-488"
+      ],
+      "cpes": [],
+      "description": "HTTP::Message::Signature versions from 0.1.0 before 0.2.4 for Perl let one request choose the signature label verified for later requests that share an options hash.\n\nHTTP::Message::Signature verifies HTTP Message Signatures (RFC 9421).\n\nWhen the options hash passed to verify or check_signature has no label, the first label in the request's Signature-Input header is written into it. An application that reuses one hash across requests checks every later request against the stored label.\n\nA remote client without a valid signature can set the stored label so that validly signed requests from other clients are refused.",
+      "exploited": [],
+      "references": [
+        "https://github.com/robrwo/perl-HTTP-Message-Signature/commit/3a267d3b600806010f2f55eced9c3456afd412e3.patch",
+        "https://metacpan.org/release/RRWO/HTTP-Message-Signature-v0.2.4/changes"
+      ],
+      "fetched": "2026-12-18T17:31:15Z"
+    },
+    {
+      "id": "cve:CVE-2026-154241",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-154241",
+      "status": "Deferred",
+      "published": "2026-12-16T23:17:49.520",
+      "last_modified": "2026-12-18T17:18:19.043",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N",
+      "cwe": [
+        "CWE-294"
+      ],
+      "cpes": [],
+      "description": "HTTP::Message::Signature versions from 0.2.1 before 0.2.4 for Perl accept an expired signature when its label is not the first in the Signature-Input header.\n\nHTTP::Message::Signature verifies HTTP Message Signatures (RFC 9421).\n\ncheck_signature reads the expires parameter from the first Signature-Input member, not from the member for the label being verified. A client can place a member without an expires parameter in front of an expired signature, and the expiry test passes.\n\nAn attacker holding a captured signed request can replay it after its signature has expired.",
+      "exploited": [],
+      "references": [
+        "https://github.com/robrwo/perl-HTTP-Message-Signature/commit/7724cc1d4c250224cd8083b0afa8ad2d2ca1a277.patch",
+        "https://metacpan.org/release/RRWO/HTTP-Message-Signature-v0.2.4/changes"
+      ],
+      "fetched": "2026-12-18T17:31:15Z"
+    },
+    {
+      "id": "cve:CVE-2026-94555",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-94555",
+      "status": "Received",
+      "published": "2026-12-18T17:18:25.373",
+      "last_modified": "2026-12-18T17:18:25.373",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "cwe": [
+        "CWE-835"
+      ],
+      "cpes": [],
+      "description": "nfdump is a suite of tools for collecting, processing, and analyzing NetFlow, IPFIX, and sFlow data from network devices. nfdump's nfcapd collector accepts an IPFIX template with a zero-length fixed field that can leave the data record parser unable to advance. An unauthenticated exporter whose traffic the listener accepts can cause the loop to consume CPU and repeatedly emit records, growing the collector's output file until a size limit or disk capacity is reached. Version 1.7.9 is listed as patched.",
+      "exploited": [],
+      "references": [
+        "https://github.com/phaag/nfdump/releases/tag/v1.7.9",
+        "https://github.com/phaag/nfdump/security/advisories/GHSA-7rq7-vj35-pw96"
+      ],
+      "fetched": "2026-12-18T17:31:15Z"
     },
     {
       "id": "cve:CVE-2026-21613",
@@ -15377,6 +15640,28 @@
       "fetched": "2026-12-17T23:31:07Z"
     },
     {
+      "id": "cve:CVE-2026-123757",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-123757",
+      "status": "Awaiting Analysis",
+      "published": "2026-11-27T14:17:01.193",
+      "last_modified": "2026-12-18T17:23:52.963",
+      "cvss": 7.4,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:H/A:H",
+      "cwe": [
+        "CWE-94"
+      ],
+      "cpes": [],
+      "description": "An attacker can send a notify request that causes the root zone to be added as a secondary domain to be added to the bind backend, but causes said backend to update its configuration to an invalid one, leading to the backend no longer able to run on the next restart, requiring manual operation to fix it. The general case of this problem was addressed by SA-2026-05, but the root zone was not handled correctly. This is now fixed.",
+      "exploited": [],
+      "references": [
+        "https://docs.powerdns.com/authoritative/security-advisories/powerdns-advisory-powerdns-2026-14.html"
+      ],
+      "fetched": "2026-12-18T17:31:15Z"
+    },
+    {
       "id": "cve:CVE-2026-135900",
       "type": "cve",
       "source": "NVD",
@@ -15672,28 +15957,6 @@
       "fetched": "2026-12-18T17:16:20Z"
     },
     {
-      "id": "cve:CVE-2026-149562",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-149562",
-      "status": "Received",
-      "published": "2026-12-17T17:20:28.830",
-      "last_modified": "2026-12-17T17:20:28.830",
-      "cvss": 7.3,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:L",
-      "cwe": [
-        "CWE-22"
-      ],
-      "cpes": [],
-      "description": "VMware Workstation contains a directory-traversal vulnerability in the handling of the log file path in VMX configuration files. A malicious actor who convinces a local user to open and power on a crafted VMX file may be able to write arbitrary files outside the virtual machine directory on the host with that user's privileges.\nVMware Workstation 26H1: fixed in 26H2",
-      "exploited": [],
-      "references": [
-        "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39937"
-      ],
-      "fetched": "2026-12-17T17:31:12Z"
-    },
-    {
       "id": "cve:CVE-2026-155156",
       "type": "cve",
       "source": "NVD",
@@ -15962,50 +16225,6 @@
         "https://github.com/canonical/lxd/security/advisories/GHSA-38x5-q5r6-cc48"
       ],
       "fetched": "2026-12-18T16:31:12Z"
-    },
-    {
-      "id": "cve:CVE-2026-149566",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-149566",
-      "status": "Received",
-      "published": "2026-12-17T17:20:29.443",
-      "last_modified": "2026-12-17T17:20:29.443",
-      "cvss": 7.2,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-78"
-      ],
-      "cpes": [],
-      "description": "VMware vCenter contains an authenticated command-injection vulnerability in the sendmail workflow. A malicious actor with network access to vCenter and administrative privileges may be able to run arbitrary commands on vCenter.\nVMware vCenter 9.1.x.x: fixed in 9.1.2.0100\nVMware vCenter 9.0.x.x: affected (see advisory for remediation)\nVMware vCenter 8.0: fixed in 8.0 U3n\nVMware Cloud Foundation (vCenter) 5.x: affected (see advisory for remediation)\nVMware Telco Cloud Platform (vCenter) 3.0: affected (see advisory for remediation)\nVMware Telco Cloud Platform (vCenter) 4.x: affected (see advisory for remediation)\nVMware Telco Cloud Platform (vCenter) 5.0.x: affected (see advisory for remediation)\nVMware Telco Cloud Platform (vCenter) 5.1.x: affected (see advisory for remediation)\nVMware Telco Cloud Platform (vCenter) 5.2: affected (see advisory for remediation)\nVMware Telco Cloud Infrastructure (vCenter) 3.0: affected (see advisory for remediation)",
-      "exploited": [],
-      "references": [
-        "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39937"
-      ],
-      "fetched": "2026-12-17T17:31:12Z"
-    },
-    {
-      "id": "cve:CVE-2026-149567",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-149567",
-      "status": "Received",
-      "published": "2026-12-17T17:20:29.617",
-      "last_modified": "2026-12-17T17:20:29.617",
-      "cvss": 7.2,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
-      "cwe": [
-        "CWE-918"
-      ],
-      "cpes": [],
-      "description": "VMware vCenter contains a server-side request forgery (SSRF) vulnerability in the API Gateway. A malicious actor with network access to vCenter may be able to reach certain internal services without authentication.\nVMware vCenter 9.1.x.x: fixed in 9.1.2.0100\nVMware vCenter 9.0.x.x: affected (see advisory for remediation)\nVMware vCenter 8.0: fixed in 8.0 U3n\nVMware Cloud Foundation (vCenter) 5.x: affected (see advisory for remediation)\nVMware Telco Cloud Platform (vCenter) 3.0: affected (see advisory for remediation)\nVMware Telco Cloud Platform (vCenter) 4.x: affected (see advisory for remediation)\nVMware Telco Cloud Platform (vCenter) 5.0.x: affected (see advisory for remediation)\nVMware Telco Cloud Platform (vCenter) 5.1.x: affected (see advisory for remediation)\nVMware Telco Cloud Platform (vCenter) 5.2: affected (see advisory for remediation)\nVMware Telco Cloud Infrastructure (vCenter) 3.0: affected (see advisory for remediation)",
-      "exploited": [],
-      "references": [
-        "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39937"
-      ],
-      "fetched": "2026-12-17T17:31:12Z"
     },
     {
       "id": "cve:CVE-2026-136807",
@@ -17250,6 +17469,28 @@
       "fetched": "2026-12-18T17:16:20Z"
     },
     {
+      "id": "cve:CVE-2026-152703",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-152703",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-18T17:18:11.860",
+      "last_modified": "2026-12-18T17:18:12.003",
+      "cvss": 7.1,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:C/C:H/I:L/A:N",
+      "cwe": [
+        "CWE-829"
+      ],
+      "cpes": [],
+      "description": "In JetBrains PyCharm before 2026.3.2, 2026.2.7, 2026.1.5.3, 2025.3.6.4, 2025.2.6.5 arbitrary file read was possible via untrusted Jupyter notebooks",
+      "exploited": [],
+      "references": [
+        "https://www.jetbrains.com/privacy-security/issues-fixed/"
+      ],
+      "fetched": "2026-12-18T17:31:15Z"
+    },
+    {
       "id": "cve:CVE-2026-21608",
       "type": "cve",
       "source": "NVD",
@@ -18167,54 +18408,48 @@
       "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
-      "id": "cve:CVE-2026-151627",
+      "id": "cve:CVE-2026-93583",
       "type": "cve",
       "source": "NVD",
-      "cve_id": "CVE-2026-151627",
-      "status": "Received",
-      "published": "2026-12-17T17:20:30.420",
-      "last_modified": "2026-12-17T17:20:30.420",
+      "cve_id": "CVE-2026-93583",
+      "status": "Deferred",
+      "published": "2026-11-30T09:17:24.050",
+      "last_modified": "2026-12-18T17:20:46.730",
       "cvss": 7.0,
       "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:A/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:P/VC:L/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:M/U:Red",
       "cwe": [
-        "CWE-78"
+        "CWE-79"
       ],
       "cpes": [],
-      "description": "OS command injection in the GoFunction bundling in the Amazon Web Services (AWS) Cloud Development Kit (CDK) @aws-cdk/aws-lambda-go-alpha module before 2.269.0 allows arbitrary code execution via crafted inputs to the construct function calls.\n\n\n\nTo remediate this issue, users should upgrade to version 2.269.0-alpha.0 or later. Users who suspect their build output was tampered with should also delete the cdk.out directory, re-synthesize, and redeploy.",
+      "description": "A stored Cross-Site Scripting (XSS) vulnerability has been identified in EV Observe before 2026.2. An authenticated user with low privileges can inject malicious JavaScript code into a user profile field. The injected code is stored persistently in the application's database and executed when an administrator accesses the affected application configuration page. \n\nSuccessful exploitation allows an attacker to execute arbitrary JavaScript in the security context of the administrator's browser session. This may enable the attacker to access sensitive information, manipulate application data, and perform unauthorized administrative actions using the privileges of the affected administrator. As a result, the vulnerability may lead to privilege escalation, compromise of application integrity, and unauthorized changes to security-relevant configurations.\n\nExploitation requires an authenticated user account with permission to modify the affected profile field. The malicious payload is triggered when an administrator visits the affected configuration page.\n\nSuccessful exploitation may result in:\n\n  *  Execution of unauthorized administrative actions\n\n\n  *  Unauthorized modification of application settings and security-relevant configurations.\n\n\n  *  Access to sensitive information available within the administrator's session.\n\n\n  *  Manipulation of application data using the administrator's privileges.\n\n\n  *  Potential compromise of the affected application.",
       "exploited": [],
       "references": [
-        "https://aws.amazon.com/security/security-bulletins/2026-226-aws/",
-        "https://github.com/aws/aws-cdk/releases/tag/v2.269.0",
-        "https://github.com/aws/aws-cdk/security/advisories/GHSA-94jc-gjj8-gr7r"
+        "https://otrs.com/release-notes/easyvista-advisory-2026-02/"
       ],
-      "fetched": "2026-12-17T17:31:12Z"
+      "fetched": "2026-12-18T17:31:15Z"
     },
     {
-      "id": "cve:CVE-2026-154875",
+      "id": "cve:CVE-2026-152693",
       "type": "cve",
       "source": "NVD",
-      "cve_id": "CVE-2026-154875",
-      "status": "Deferred",
-      "published": "2026-12-17T17:20:42.043",
-      "last_modified": "2026-12-17T17:20:42.250",
+      "cve_id": "CVE-2026-152693",
+      "status": "Received",
+      "published": "2026-12-18T17:18:11.493",
+      "last_modified": "2026-12-18T17:18:11.493",
       "cvss": 7.0,
       "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "vector": "CVSS:3.1/AV:L/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H",
       "cwe": [
-        "CWE-693"
+        "CWE-59"
       ],
       "cpes": [],
-      "description": "A vulnerability was determined in Malwarebytes 5.7.3.376 on Windows. This impacts an unknown function of the component MBAMService. This manipulation causes protection mechanism failure. The attack needs to be launched locally. The exploit has been publicly disclosed and may be utilized. The vendor was contacted early about this disclosure but did not respond in any way.",
+      "description": "In JetBrains IntelliJ Platform before 2026.3.2 arbitrary file write was possible via backend IDE archive installation",
       "exploited": [],
       "references": [
-        "https://gist.github.com/JerryLinLinLin/813f9f04b11d0a1afcf1bb6621c9e4ee",
-        "https://vuldb.com/cve/CVE-2026-154875",
-        "https://vuldb.com/submit/1097543",
-        "https://vuldb.com/vuln/460316",
-        "https://vuldb.com/vuln/460316/cti"
+        "https://www.jetbrains.com/privacy-security/issues-fixed/"
       ],
-      "fetched": "2026-12-17T17:31:12Z"
+      "fetched": "2026-12-18T17:31:15Z"
     },
     {
       "id": "cve:CVE-2026-136814",
@@ -19305,8 +19540,8 @@
     }
   ],
   "counts": {
-    "news": 56,
-    "cve": 744,
+    "news": 57,
+    "cve": 754,
     "osv": 5
   },
   "briefings": []
