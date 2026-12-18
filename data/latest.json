@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T16:46:17Z",
+  "generated": "2026-12-18T17:01:31Z",
   "window_hours": 24,
   "news": [
     {
@@ -5392,6 +5392,35 @@
         "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130260"
       ],
       "fetched": "2026-12-18T16:46:17Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-130193",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-130193",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:21:39.320",
+      "last_modified": "2026-12-18T16:57:28.677",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-122"
+      ],
+      "cpes": [
+        "microsoft:365_apps",
+        "microsoft:microsoft_365",
+        "microsoft:office_2021",
+        "microsoft:office_2024",
+        "microsoft:office_online_server"
+      ],
+      "description": "Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130193"
+      ],
+      "fetched": "2026-12-18T17:01:31Z",
       "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
@@ -13255,6 +13284,35 @@
       "changes": "NVD Initial Analysis: added CVSS V3.1 score, affected products (CPE), reference tags"
     },
     {
+      "id": "cve:CVE-2026-130194",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-130194",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:21:39.590",
+      "last_modified": "2026-12-18T16:56:41.600",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-416"
+      ],
+      "cpes": [
+        "microsoft:365_apps",
+        "microsoft:microsoft_365",
+        "microsoft:office_2021",
+        "microsoft:office_2024",
+        "microsoft:office_online_server"
+      ],
+      "description": "Use after free in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130194"
+      ],
+      "fetched": "2026-12-18T17:01:31Z",
+      "changes": "NVD Initial Analysis: added CVSS V3.1 score, affected products (CPE), reference tags"
+    },
+    {
       "id": "cve:CVE-2026-138782",
       "type": "cve",
       "source": "NVD",
@@ -19153,7 +19211,7 @@
   ],
   "counts": {
     "news": 56,
-    "cve": 737,
+    "cve": 739,
     "osv": 5
   },
   "briefings": []
