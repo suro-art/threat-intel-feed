@@ -1,0 +1,198 @@
+[
+  {
+    "id": "cve:CVE-2026-134905",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-134905",
+    "status": "Received",
+    "published": "2026-12-18T00:17:46.133",
+    "last_modified": "2026-12-18T00:17:46.133",
+    "cvss": 9.3,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-798"
+    ],
+    "cpes": [],
+    "description": "Tenda HG15 AX1500 Wi-Fi VoIP XPON ONT\nships with hard-coded credentials for the administrative interface, including the super-user credential and the administrator credential. An attacker who knows or guesses these credentials can authenticate to the web management interface, or use the default super-user credential with an exposed Telnet service, to gain full administrative or root access to the device.",
+    "exploited": [],
+    "references": [
+      "https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-351-07.json",
+      "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-07",
+      "https://www.tendacn.com/support/office"
+    ],
+    "fetched": "2026-12-18T00:31:02Z"
+  },
+  {
+    "id": "cve:CVE-2026-142705",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-142705",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-18T00:17:46.687",
+    "last_modified": "2026-12-18T00:17:46.867",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:N",
+    "cwe": [
+      "CWE-269",
+      "CWE-863"
+    ],
+    "cpes": [],
+    "description": "Release 0.77.4 added two gRPC methods for the remote filestore, FSWriteBuffer and FSDelete. Their permission check lists READ_RESULTS next to DATASTORE_ACCESS, and checkToken treats the listed permissions as alternatives. A principal that only has READ_RESULTS, such as an API client certificate with the reader role, can therefore write, overwrite and delete files in the server's filestore.",
+    "exploited": [],
+    "references": [
+      "http://docs.velociraptor.app/announcements/advisories/cve-2026-142705",
+      "https://github.com/Velocidex/velociraptor/commit/fafeadfa6af530eb9d009d8a9e8198fcdf2383a2"
+    ],
+    "fetched": "2026-12-18T00:31:02Z"
+  },
+  {
+    "id": "cve:CVE-2026-142765",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-142765",
+    "status": "Received",
+    "published": "2026-12-18T00:17:46.900",
+    "last_modified": "2026-12-18T00:17:46.900",
+    "cvss": 8.2,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-306"
+    ],
+    "cpes": [],
+    "description": "Hinemos provided by NTT DATA INTELLILINK Corporation contains an improper authentication vulnerability, which may allow repository registration information for the managed node to be obtained by a remote unauthenticated attacker who can connect via network to the server where the product is running.",
+    "exploited": [],
+    "references": [
+      "https://jvn.jp/en/jp/JVN11272932/",
+      "https://www.hinemos.info/hinemos-vulnerability-20261216"
+    ],
+    "fetched": "2026-12-18T00:31:02Z"
+  },
+  {
+    "id": "cve:CVE-2026-144285",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-144285",
+    "status": "Received",
+    "published": "2026-12-18T00:17:47.107",
+    "last_modified": "2026-12-18T00:17:47.107",
+    "cvss": 9.3,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-912"
+    ],
+    "cpes": [],
+    "description": "Netis Systems MW5360 Router\n contains a hidden, undocumented function in its web management interface, which could allow an unauthenticated remote attacker to gain full administrative control of the device, execute arbitrary commands, and disrupt network connectivity.",
+    "exploited": [],
+    "references": [
+      "https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-351-06.json",
+      "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06",
+      "https://www.netis-systems.com/about/contact.html"
+    ],
+    "fetched": "2026-12-18T00:31:02Z"
+  },
+  {
+    "id": "cve:CVE-2026-146410",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-146410",
+    "status": "Received",
+    "published": "2026-12-18T00:17:47.313",
+    "last_modified": "2026-12-18T00:17:47.313",
+    "cvss": 7.1,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:A/AC:L/AT:N/PR:N/UI:N/VC:L/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-912"
+    ],
+    "cpes": [],
+    "description": "Tenda HG15 AX1500 Wi-Fi VoIP XPON ONT \n\ncontains an undocumented pre-authentication backdoor that allows an unauthenticated attacker on the local network to modify firewall rules and expose a root-owned telnet service. The telnet service still requires valid credentials for login. On devices retaining the factory-default super-user credential, it can be used to complete login and obtain a root shell.",
+    "exploited": [],
+    "references": [
+      "https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-351-07.json",
+      "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-07",
+      "https://www.tendacn.com/support/office"
+    ],
+    "fetched": "2026-12-18T00:31:02Z"
+  },
+  {
+    "id": "cve:CVE-2026-149223",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-149223",
+    "status": "Received",
+    "published": "2026-12-18T00:17:47.493",
+    "last_modified": "2026-12-18T00:17:47.493",
+    "cvss": 7.2,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:L/AC:L/AT:P/PR:N/UI:N/VC:H/VI:N/VA:N/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-200"
+    ],
+    "cpes": [],
+    "description": "Exposure of Sensitive Information to an Unauthorized Actor (CWE-200) in QCOW2 cluster offset validation (QcowState::is_refcount_addressable_cluster_offset in block/src/formats/qcow/metadata.rs) in Cloud Hypervisor versions before 54.2 allows a guest to corrupt the metadata of a writable QCOW2 disk image and read arbitrary host files accessible to the Cloud Hypervisor process when the disk is configured with backing_files=on.\n\n\n\nBecause is_refcount_addressable_cluster_offset() only verified that an L2 cluster offset was cluster-aligned and within the refcount bound without rejecting host cluster offset 0, a crafted L2 entry with only the copied flag set mapped a guest cluster onto host cluster 0 (the QCOW2 image header). Guest writes through that cluster could overwrite the QCOW2 header's backing file offset and path, causing a subsequent open with backing_files=on (off by default in v50.0 and later; always enabled prior to v50.0) to read arbitrary host files constrained only by the Cloud Hypervisor process privileges.\n\n\n\nThis issue is fixed in Cloud Hypervisor v54.2 (commit 5b8ecd4eeb30369015955604fbf2f1959b83a2d0) and v55.0 (commit 6223afe445165fe7b7b3dd9add84c0a75783b65c) by rejecting cluster offset 0 in is_refcount_addressable_cluster_offset().",
+    "exploited": [],
+    "references": [
+      "https://github.com/cloud-hypervisor/cloud-hypervisor/commit/5b8ecd4eeb30369015955604fbf2f1959b83a2d0",
+      "https://github.com/cloud-hypervisor/cloud-hypervisor/commit/6223afe445165fe7b7b3dd9add84c0a75783b65c",
+      "https://github.com/cloud-hypervisor/cloud-hypervisor/releases/tag/v54.2",
+      "https://github.com/cloud-hypervisor/cloud-hypervisor/releases/tag/v55.0",
+      "https://github.com/cloud-hypervisor/cloud-hypervisor/security/advisories/GHSA-v7p5-939x-236r"
+    ],
+    "fetched": "2026-12-18T00:31:02Z"
+  },
+  {
+    "id": "cve:CVE-2026-155178",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-155178",
+    "status": "Deferred",
+    "published": "2026-12-18T00:17:47.677",
+    "last_modified": "2026-12-18T00:17:47.900",
+    "cvss": 8.6,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-119",
+      "CWE-122"
+    ],
+    "cpes": [],
+    "description": "A vulnerability was found in DrayTek Vigor2960 1.5.1.6. This vulnerability affects the function app_guest_export of the file /cgi-bin/mainfunction.cgi. Performing a manipulation of the argument filename results in heap-based buffer overflow. The attack may be initiated remotely. The exploit has been made public and could be used. Upgrading to version 1.5.1.7 is able to resolve this issue. It is recommended to upgrade the affected component. The vendor explains: \"1.5.1.6 isn't the latest version of 2960, the latest version fixes many security issues.\"",
+    "exploited": [],
+    "references": [
+      "https://fw.draytek.com.tw/Vigor2960/Firmware/v1.5.1.7/",
+      "https://github.com/yikesoftware/DrayTek_Vigor2960_Security_Analysis/tree/main/cases/DRV2960-0026-authenticated-app-guest-export-heap-overflow",
+      "https://vuldb.com/cve/CVE-2026-155178",
+      "https://vuldb.com/submit/1097906",
+      "https://vuldb.com/vuln/460684",
+      "https://vuldb.com/vuln/460684/cti"
+    ],
+    "fetched": "2026-12-18T00:31:02Z"
+  },
+  {
+    "id": "cve:CVE-2026-94551",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-94551",
+    "status": "Received",
+    "published": "2026-12-18T00:17:49.240",
+    "last_modified": "2026-12-18T00:17:49.240",
+    "cvss": 7.5,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [],
+    "description": "nfdump is a suite of tools for collecting, processing, and analyzing NetFlow, IPFIX, and sFlow data from network devices. In versions 1.7.0.1 through 1.7.8, nfdump's nfcapd collector can free an IPFIX data-template sequencer during Options Template replacement without updating links in the sequencer ring. An unauthenticated sender who can reach the collector can induce a stale-pointer access during subsequent sub-template processing and crash the collector. Version 1.7.9 contains a patch.",
+    "exploited": [],
+    "references": [
+      "https://github.com/phaag/nfdump/releases/tag/v1.7.9",
+      "https://github.com/phaag/nfdump/security/advisories/GHSA-35rg-4vr7-fmr2"
+    ],
+    "fetched": "2026-12-18T00:31:02Z"
+  }
+]
