@@ -761,21 +761,26 @@ def main() -> int:
     stack = stackmod.load()
     subject, text, html = build(items, ai, stack, _late_days())
 
-    # News-only batch (no CVEs/advisories, nothing exploited, nothing in your stack): don't
-    # send; keep it queued so it goes out with the next email that has something else.
-    # Safety net: send anyway once the oldest queued story has waited news_hold_max_hours.
-    if not test and all(i["type"] == "news" and not i.get("_hits") and not i.get("exploited") for i in items):
+    # Send only when something needs attention: a zero-day / exploited item (KEV or
+    # exploitation reported), anything matching your stack, or a malicious package.
+    # Otherwise (plain news, CVEs outside your stack, advisories, older-CVE updates) keep
+    # everything queued; it goes out with the next email that has one of those.
+    # Safety net: send anyway once the oldest queued item has waited hold_max_hours.
+    urgent = sum(1 for i in items if i["type"] == "kev" or i.get("exploited") or i.get("_hits") or i.get("malicious"))
+    if not test and not urgent:
         oldest = min((i.get("fetched") or "" for i in items), default="")
-        hold_h = _setting("news_hold_max_hours", 24)
+        hold_h = _setting("hold_max_hours", _setting("news_hold_max_hours", 24))
         try:
             waited_h = (datetime.now(timezone.utc) - datetime.fromisoformat(oldest.replace("Z", "+00:00"))).total_seconds() / 3600
         except ValueError:
             waited_h = 0
         if hold_h <= 0 or waited_h < hold_h:
-            print(f"Only {len(items)} plain news item(s), nothing else new: holding them for the next email "
+            kinds = ", ".join(f"{n} {k}" for k, n in sorted({i["type"]: sum(1 for j in items if j["type"] == i["type"])
+                                                              for i in items}.items()))
+            print(f"Nothing zero-day/exploited, in your stack or malicious ({kinds}): holding for the next email "
                   f"(oldest waiting {waited_h:.1f} h of max {hold_h} h).")
             return 0
-        print(f"News held for {waited_h:.1f} h (max {hold_h} h): sending it now.")
+        print(f"Items held for {waited_h:.1f} h (max {hold_h} h): sending now.")
 
     html = _compact(html)
     attach = None
