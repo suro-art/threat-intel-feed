@@ -13410,5 +13410,1644 @@
       "https://www.vulncheck.com/advisories/llama-cpp-b12658-through-b13467-out-of-bounds-read-write-via-ggml-rpc-zero-stride-tensor"
     ],
     "fetched": "2026-12-18T21:31:25Z"
+  },
+  {
+    "id": "cve:CVE-2026-59961",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-59961",
+    "status": "Deferred",
+    "published": "2026-11-18T22:17:22.240",
+    "last_modified": "2026-12-18T21:39:00.563",
+    "cvss": 8.2,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:H",
+    "cwe": [
+      "CWE-125"
+    ],
+    "cpes": [],
+    "description": "mini-snmpd is a minimal SNMP agent implementation. Prior to 1.7, the ASN.1 BER parser in protocol.c does not verify that an attacker-controlled field length is no greater than the remaining packet size before decode_str(), decode_oid(), and decode_ptr() evaluate size - len + 1. When len exceeds size, unsigned size_t arithmetic wraps and bypasses the bounds check, allowing the decoder to read beyond the 2048-byte packet buffer. Parsing occurs before the SNMP community string is checked, so a remote unauthenticated attacker can send one crafted request to UDP port 161 to crash the process and potentially disclose adjacent heap memory. This issue is fixed in version 1.7.",
+    "exploited": [],
+    "references": [
+      "https://github.com/troglobit/mini-snmpd/commit/5419bc3816a09b7a2ca38c47f0888ad01c8fe897",
+      "https://github.com/troglobit/mini-snmpd/releases/tag/v1.7",
+      "https://github.com/troglobit/mini-snmpd/security/advisories/GHSA-c9g2-5ghh-8g8c",
+      "https://github.com/troglobit/mini-snmpd/security/advisories/GHSA-c9g2-5ghh-8g8c"
+    ],
+    "fetched": "2026-12-18T21:45:59Z"
+  },
+  {
+    "id": "cve:CVE-2026-62964",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-62964",
+    "status": "Deferred",
+    "published": "2026-11-18T22:17:22.390",
+    "last_modified": "2026-12-18T21:39:00.563",
+    "cvss": 7.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-22",
+      "CWE-73"
+    ],
+    "cpes": [],
+    "description": "Gortex is a high-performance code-intelligence engine for AI agents and integrated development environments. Prior to 0.55.0, resolveFilePath in internal/mcp/tools_fileops.go accepts absolute paths without checking indexed repository roots, while write_file, edit_file, and move_inline in internal/mcp/tools_move_inline.go omit guardSymlinkWithinRepo before reaching AtomicWriteFile and related write sinks. A caller that can influence MCP tool arguments can therefore create or overwrite files anywhere the daemon user can access, including startup or hook files that execute code on a later trigger. The flaw violates Gortex's repository-confinement invariant and can lead to arbitrary host code execution. This issue is fixed in version 0.55.0.",
+    "exploited": [],
+    "references": [
+      "https://github.com/zzet/gortex/commit/5ba2f066dd6dcd726c4e61b74851862dc596d994",
+      "https://github.com/zzet/gortex/releases/tag/v0.55.0",
+      "https://github.com/zzet/gortex/security/advisories/GHSA-w42c-h7hr-f67p"
+    ],
+    "fetched": "2026-12-18T21:45:59Z"
+  },
+  {
+    "id": "cve:CVE-2026-63411",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-63411",
+    "status": "Deferred",
+    "published": "2026-11-18T22:17:22.550",
+    "last_modified": "2026-12-18T21:39:00.563",
+    "cvss": 9.3,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-116",
+      "CWE-94",
+      "CWE-95"
+    ],
+    "cpes": [],
+    "description": "Jane is a set of PHP libraries that generates models and API clients from JSON Schema and OpenAPI specifications. Prior to 7.12.0, the Jane open-api-3 generator emits an OpenAPI parameter description verbatim in generated Client/Endpoint method docblocks. A parameter description containing a PHPDoc closing delimiter can terminate the comment early and place attacker-controlled PHP in class-body position, including an __construct method that runs when the generated Client is instantiated. Exploitation requires generating a client from an attacker-influenced OpenAPI document and then using the generated SDK, and can execute arbitrary PHP with the consuming application's privileges. This issue is fixed in version 7.12.0.",
+    "exploited": [],
+    "references": [
+      "https://github.com/janephp/janephp/commit/0ea379deab5689475d62653b408de62ad3611c7a",
+      "https://github.com/janephp/janephp/pull/960",
+      "https://github.com/janephp/janephp/releases/tag/v7.12.0",
+      "https://github.com/janephp/janephp/security/advisories/GHSA-xwcw-j52r-34x4",
+      "https://github.com/janephp/janephp/security/advisories/GHSA-xwcw-j52r-34x4"
+    ],
+    "fetched": "2026-12-18T21:45:59Z"
+  },
+  {
+    "id": "cve:CVE-2026-63412",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-63412",
+    "status": "Deferred",
+    "published": "2026-11-18T22:17:22.710",
+    "last_modified": "2026-12-18T21:39:00.563",
+    "cvss": 9.3,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-116",
+      "CWE-94",
+      "CWE-95"
+    ],
+    "cpes": [],
+    "description": "Jane is a set of PHP libraries that generates models and API clients from JSON Schema and OpenAPI specifications. Prior to 7.12.0, the Jane open-api-3 generator emits an OpenAPI query parameter name verbatim as an array key in generated Client/Endpoint method docblocks. A query parameter name containing a PHPDoc closing delimiter can terminate the comment early and place attacker-controlled PHP in class-body position, including an __construct method that runs when the generated Client is instantiated. Exploitation requires generating a client from an attacker-influenced OpenAPI document and then using the generated SDK, and can execute arbitrary PHP with the consuming application's privileges. This issue is fixed in version 7.12.0.",
+    "exploited": [],
+    "references": [
+      "https://github.com/janephp/janephp/commit/0ea379deab5689475d62653b408de62ad3611c7a",
+      "https://github.com/janephp/janephp/pull/960",
+      "https://github.com/janephp/janephp/releases/tag/v7.12.0",
+      "https://github.com/janephp/janephp/security/advisories/GHSA-q8v2-3j4h-xg2p"
+    ],
+    "fetched": "2026-12-18T21:45:59Z"
+  },
+  {
+    "id": "cve:CVE-2026-63413",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-63413",
+    "status": "Deferred",
+    "published": "2026-11-18T22:17:22.850",
+    "last_modified": "2026-12-18T21:39:00.563",
+    "cvss": 9.3,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-94"
+    ],
+    "cpes": [],
+    "description": "Jane is a set of PHP libraries that generates models and API clients from JSON Schema and OpenAPI specifications. Prior to 7.12.0, the Jane open-api-3 generator emits an OpenAPI header parameter name verbatim as an array key in generated Client/Endpoint method docblocks. A header parameter name containing a PHPDoc closing delimiter can terminate the comment early and place attacker-controlled PHP in class-body position, including an __construct method that runs when the generated Client is instantiated. Exploitation requires generating a client from an attacker-influenced OpenAPI document and then using the generated SDK, and can execute arbitrary PHP with the consuming application's privileges. This issue is fixed in version 7.12.0.",
+    "exploited": [],
+    "references": [
+      "https://github.com/janephp/janephp/commit/0ea379deab5689475d62653b408de62ad3611c7a",
+      "https://github.com/janephp/janephp/pull/960",
+      "https://github.com/janephp/janephp/releases/tag/v7.12.0",
+      "https://github.com/janephp/janephp/security/advisories/GHSA-x9xr-53qx-9qcf"
+    ],
+    "fetched": "2026-12-18T21:45:59Z"
+  },
+  {
+    "id": "cve:CVE-2026-63415",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-63415",
+    "status": "Deferred",
+    "published": "2026-11-18T22:17:22.987",
+    "last_modified": "2026-12-18T21:39:00.563",
+    "cvss": 7.0,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:A/VC:H/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-22",
+      "CWE-611",
+      "CWE-918",
+      "CWE-98"
+    ],
+    "cpes": [],
+    "description": "Jane is a set of PHP libraries that generates models and API clients from JSON Schema and OpenAPI specifications. Prior to 7.12.0, Jane's Reference.php::doResolve passes an attacker-controlled OpenAPI $ref target to file_get_contents without restricting its scheme or resolved local path. When a victim generates code from an attacker-influenced document, an HTTP or HTTPS reference can cause requests to attacker-chosen or internal services, while an absolute or parent-relative path can read local JSON or YAML files and inline the retrieved content into generated output. Exploitation occurs during generation or CI processing and can disclose local files and internal-service responses. This issue is fixed in version 7.12.0.",
+    "exploited": [],
+    "references": [
+      "https://github.com/janephp/janephp/commit/75f2bbf79ca2f2eeb13080a2cebded1263396b49",
+      "https://github.com/janephp/janephp/pull/961",
+      "https://github.com/janephp/janephp/releases/tag/v7.12.0",
+      "https://github.com/janephp/janephp/security/advisories/GHSA-c3cj-3p6p-j822",
+      "https://github.com/janephp/janephp/security/advisories/GHSA-c3cj-3p6p-j822"
+    ],
+    "fetched": "2026-12-18T21:45:59Z"
+  },
+  {
+    "id": "cve:CVE-2026-73971",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-73971",
+    "status": "Deferred",
+    "published": "2026-11-18T22:17:23.990",
+    "last_modified": "2026-12-18T21:39:00.563",
+    "cvss": 8.0,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:A/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-95"
+    ],
+    "cpes": [],
+    "description": "Music Assistant is an open-source media library manager that integrates streaming services with connected speakers. Prior to 2.8.0, parse_arguments() passes the caller-controlled return_type parameter for config/core/get_value, config/providers/get_value, and config/players/get_value to parse_value() and Python eval() when resolving type parameters in music_assistant/helpers/api.py. Any authenticated user, regardless of role, can reach these commands through the WebSocket /ws endpoint or the REST JSON-RPC /api endpoint, causing arbitrary Python code to run with the Music Assistant server process privileges before command-handler validation, even if the request later fails. A default installation requires no special configuration, and compromise can expose secrets and configuration, alter library data, and control the application container. This issue is fixed in version 2.8.0.",
+    "exploited": [],
+    "references": [
+      "https://github.com/music-assistant/server/commit/c7408625bdaa08bdd4419255fccb1c7f82828d26",
+      "https://github.com/music-assistant/server/commit/d79ffd1e393eacc9d9402eaa26ff50d9618b247b",
+      "https://github.com/music-assistant/server/pull/3271",
+      "https://github.com/music-assistant/server/releases/tag/2.8.0",
+      "https://github.com/music-assistant/server/security/advisories/GHSA-cjp7-8r57-vc8f",
+      "https://github.com/music-assistant/server/security/advisories/GHSA-cjp7-8r57-vc8f"
+    ],
+    "fetched": "2026-12-18T21:45:59Z"
+  },
+  {
+    "id": "cve:CVE-2026-75612",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-75612",
+    "status": "Deferred",
+    "published": "2026-11-18T22:17:24.293",
+    "last_modified": "2026-12-18T21:39:00.563",
+    "cvss": 7.5,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+    "cwe": [
+      "CWE-22",
+      "CWE-73"
+    ],
+    "cpes": [],
+    "description": "yt-mcp is a YouTrack MCP server for Claude Code. Prior to 1.18.1, add_attachment in src/yt_mcp/tools/attachments.py accepts a caller-controlled file_path, checks only that the file exists, reads it without directory confinement, and uploads the bytes to a YouTrack issue. A compromised MCP client or an LLM steered by indirect prompt injection can read any file accessible to the server process and exfiltrate secrets through an issue the caller can access. The same release also permits get_project_health to interpolate a caller-controlled project value into snapshot filenames, allowing parent-directory traversal to write JSON files outside the snapshots directory. This issue is fixed in version 1.18.1.",
+    "exploited": [],
+    "references": [
+      "https://github.com/velesnitski/yt-mcp/commit/b70054b180e6ec7a03f70ee4744518d96d2fba8a",
+      "https://github.com/velesnitski/yt-mcp/releases/tag/v1.18.1",
+      "https://github.com/velesnitski/yt-mcp/security/advisories/GHSA-99mq-fjjc-6v9j"
+    ],
+    "fetched": "2026-12-18T21:45:59Z"
+  },
+  {
+    "id": "cve:CVE-2026-76101",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-76101",
+    "status": "Deferred",
+    "published": "2026-11-18T22:17:24.567",
+    "last_modified": "2026-12-18T21:39:00.563",
+    "cvss": 7.1,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
+    "cwe": [
+      "CWE-252",
+      "CWE-347",
+      "CWE-354"
+    ],
+    "cpes": [],
+    "description": "keystore-go is a Go implementation of the Java KeyStore encoder and decoder. In 2.1.0 and earlier, keystore.Decode in decoder.go does not check the error returned when reading the trailing SHA-1 integrity digest and bounds its comparison by the length of the digest actually read. If an attacker with write access removes the final 20-byte digest from a modified JKS file, the empty actual digest causes the comparison loop to execute zero times and Decode returns the parsed keystore without an error. For certificate-only stores using TrustedCertificateEntry values, this bypasses both tamper detection and password verification, allowing trusted CA certificates to be added or replaced without knowing the keystore password and potentially enabling interception or modification of TLS connections that trust the forged CA. This issue is fixed in version 3.0.0.",
+    "exploited": [],
+    "references": [
+      "https://github.com/pavlo-v-chernykh/keystore-go/commit/af93effd832cf1aef7794e69c31e1b668e17b851",
+      "https://github.com/pavlo-v-chernykh/keystore-go/releases/tag/v3.0.0",
+      "https://github.com/pavlo-v-chernykh/keystore-go/security/advisories/GHSA-j282-pjg5-j643",
+      "https://github.com/pavlo-v-chernykh/keystore-go/security/advisories/GHSA-j282-pjg5-j643"
+    ],
+    "fetched": "2026-12-18T21:45:59Z"
+  },
+  {
+    "id": "cve:CVE-2026-76818",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-76818",
+    "status": "Deferred",
+    "published": "2026-11-18T22:17:24.720",
+    "last_modified": "2026-12-18T21:39:00.563",
+    "cvss": 7.5,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-494"
+    ],
+    "cpes": [],
+    "description": "Axon is an agent-agnostic context engine that gives AI coding agents continuous memory across sessions, tools, and machines. Prior to 0.1.1, rtk-install in src/axon/context/rtk_bootstrap.py uses _http_download() to fetch a prebuilt rtkx release archive and _extract_binary() to mark it executable, after which compress_text_with_rtk() invokes it without verifying a checksum, signature, or build attestation. If the sammyjdev/rtkx release pipeline or maintainer release credentials are compromised, an attacker can supply a modified binary that executes with the Axon process privileges when a user installs or automatically bootstraps rtkx. This issue is fixed in version 0.1.1.",
+    "exploited": [],
+    "references": [
+      "https://github.com/sammyjdev/axon/commit/398e47d5d2b1e1ba88c8d2bac90ac30811a9152b",
+      "https://github.com/sammyjdev/axon/commit/c5863e616688c6c60b2716db9ce4b1b522213b8c",
+      "https://github.com/sammyjdev/axon/commit/d2cc7bccd99c76ec06ac7f7f04d3b2f765c9e741",
+      "https://github.com/sammyjdev/axon/security/advisories/GHSA-r7wg-f7r2-8wf7",
+      "https://github.com/sammyjdev/rtkx/pull/2",
+      "https://github.com/sammyjdev/rtkx/pull/3",
+      "https://github.com/sammyjdev/axon/security/advisories/GHSA-r7wg-f7r2-8wf7"
+    ],
+    "fetched": "2026-12-18T21:45:59Z"
+  },
+  {
+    "id": "cve:CVE-2026-77283",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-77283",
+    "status": "Deferred",
+    "published": "2026-11-18T23:17:21.930",
+    "last_modified": "2026-12-18T21:39:00.563",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:H/VI:H/VA:N/SC:H/SI:H/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-350"
+    ],
+    "cpes": [],
+    "description": "obsidian-sync-mcp is an MCP server that gives AI agents access to Obsidian vaults. Prior to 0.5.7, deployments running without MCP_AUTH_TOKEN install no serverOptions.authenticate check for the HTTP /mcp endpoint, so requests are dispatched without validating the Host or Origin headers. A malicious website visited by the operator can use DNS rebinding to reach loopback, LAN, VPN, or container-published addresses, or directly issue a cross-origin request to loopback, and invoke the MCP tool surface to read, create, overwrite, delete, or move vault notes. Deployments using MCP_AUTH_TOKEN are not affected because browsers do not attach the bearer token. This issue is fixed in version 0.5.7.",
+    "exploited": [],
+    "references": [
+      "https://github.com/es617/obsidian-sync-mcp/commit/d4d2cbbb02ffadaecf1d6252902b8d08610c7018",
+      "https://github.com/es617/obsidian-sync-mcp/releases/tag/v0.5.7",
+      "https://github.com/es617/obsidian-sync-mcp/security/advisories/GHSA-mx6p-3fg7-v6pj",
+      "https://github.com/es617/obsidian-sync-mcp/security/advisories/GHSA-mx6p-3fg7-v6pj"
+    ],
+    "fetched": "2026-12-18T21:45:59Z"
+  },
+  {
+    "id": "cve:CVE-2026-59988",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-59988",
+    "status": "Deferred",
+    "published": "2026-11-19T17:18:58.550",
+    "last_modified": "2026-12-18T21:39:00.563",
+    "cvss": 8.2,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:L/A:N",
+    "cwe": [
+      "CWE-200",
+      "CWE-22",
+      "CWE-79",
+      "CWE-918"
+    ],
+    "cpes": [],
+    "description": "django-docutils provides reStructuredText support for Django. Prior to 0.30.0, public rendering paths including publish_doctree, publish_html_from_source, publish_html_from_doctree, publish_parts_from_doctree, the {% rst %} template tag, the rst template filter, DocutilsTemplates, and DocutilsView pass lower-trust reStructuredText to Docutils without disabling file_insertion_enabled, raw_enabled, ambient docutils.conf processing, or unsafe URI schemes and without consistently sanitizing doctrees. An attacker who can influence rendered reStructuredText can use include or csv-table directives to read local files or cause server-side URL requests, or use raw HTML and unsafe URI output to inject stored script-capable content. Applications that render only trusted static reStructuredText are not affected unless attackers can influence it. This issue is fixed in version 0.30.0.",
+    "exploited": [],
+    "references": [
+      "https://github.com/tony/django-docutils/blob/v0.30.0/CHANGES",
+      "https://github.com/tony/django-docutils/commit/274caaf14c2368fafeb45f178094a34ba538f067",
+      "https://github.com/tony/django-docutils/commit/57fd751a10ce2969e4ca2bde6a9094fa2e2ba0dd",
+      "https://github.com/tony/django-docutils/pull/457",
+      "https://github.com/tony/django-docutils/security/advisories/GHSA-86mf-q4h5-69gp",
+      "https://github.com/tony/django-docutils/security/advisories/GHSA-86mf-q4h5-69gp"
+    ],
+    "fetched": "2026-12-18T21:45:59Z"
+  },
+  {
+    "id": "cve:CVE-2026-69260",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-69260",
+    "status": "Awaiting Analysis",
+    "published": "2026-11-19T17:18:58.713",
+    "last_modified": "2026-12-18T21:37:56.610",
+    "cvss": 7.6,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-78"
+    ],
+    "cpes": [],
+    "description": "Git LFS is a Git extension for versioning large files. From 0.5.0 until 3.8.1, Git LFS does not format the SSH URL path component as a single argument when constructing remote object-transfer or authentication commands. Shell metacharacters in the SSH URL can therefore escape the intended path argument and cause arbitrary command execution when the remote Git LFS service passes received commands to a shell without adequate sanitization. Git LFS also incorrectly encodes default HTTPS URLs when an SSH URL is configured and the remote host either does not support Git LFS remote commands over SSH or supports HTTP authentication over SSH but git-lfs-authenticate does not return an explicit HTTP URL. This issue is fixed in version 3.8.1.",
+    "exploited": [],
+    "references": [
+      "https://github.com/git-lfs/git-lfs/commit/091a95a796739bd0b8f59d8deeea79a452959508",
+      "https://github.com/git-lfs/git-lfs/commit/92d81117d465469a61dcb78546dd3d88806b25fd",
+      "https://github.com/git-lfs/git-lfs/commit/af5f4579ac1155734bb08f00ca92b9e89f8b51df",
+      "https://github.com/git-lfs/git-lfs/commit/d90ed66f2d465f8b3ba5fd6e4ac3c711c9e0a2d6",
+      "https://github.com/git-lfs/git-lfs/releases/tag/v3.8.1",
+      "https://github.com/git-lfs/git-lfs/security/advisories/GHSA-w3f2-pr6x-wwjc"
+    ],
+    "fetched": "2026-12-18T21:45:59Z"
+  },
+  {
+    "id": "cve:CVE-2026-69261",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-69261",
+    "status": "Awaiting Analysis",
+    "published": "2026-11-19T17:18:58.867",
+    "last_modified": "2026-12-18T21:37:56.610",
+    "cvss": 7.6,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:P/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-522"
+    ],
+    "cpes": [],
+    "description": "Git LFS is a Git extension for versioning large files. From 0.5.0 until 3.8.1, Git LFS may forward a Cookie header after an HTTP redirect to a host other than the one for which the header was intended. That unintended host can therefore receive cookies containing credentials or other confidential values. Authorization headers are never forwarded to inappropriate hosts and are not the affected secret in this vulnerability. This issue is fixed in version 3.8.1.",
+    "exploited": [],
+    "references": [
+      "https://github.com/git-lfs/git-lfs/commit/12c92e05b3433494d4b8695943e7e230744d77d9",
+      "https://github.com/git-lfs/git-lfs/commit/256d371024e6d2cf19efe675d8b9ad089785d0a1",
+      "https://github.com/git-lfs/git-lfs/commit/537203a1fa08fdde4c16288fb039174ff0e692bb",
+      "https://github.com/git-lfs/git-lfs/commit/d65324a7d5104c7a5dcb8c4959933695c8bc10fa",
+      "https://github.com/git-lfs/git-lfs/releases/tag/v3.8.1",
+      "https://github.com/git-lfs/git-lfs/security/advisories/GHSA-x7xj-4j4f-88xr"
+    ],
+    "fetched": "2026-12-18T21:45:59Z"
+  },
+  {
+    "id": "cve:CVE-2026-77318",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-77318",
+    "status": "Awaiting Analysis",
+    "published": "2026-11-19T17:18:59.027",
+    "last_modified": "2026-12-18T21:37:56.610",
+    "cvss": 7.3,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:L/VI:H/VA:L/SC:H/SI:H/SA:L/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-306"
+    ],
+    "cpes": [],
+    "description": "Jupyter MCP Server is a Model Context Protocol server for Jupyter. Prior to 1.0.3, standalone streamable-http mode can enforce MCP_TOKEN on /mcp while leaving the state-changing /api/connect and /api/stop management routes unauthenticated. An unauthenticated network caller can use /api/connect to replace runtime_url and document_url values and their tokens, reset ServerContext, and start a kernel client against attacker-controlled infrastructure, causing the server to send Jupyter API and WebSocket traffic to that backend. The caller can also use /api/stop to stop the current notebook kernel. This boundary failure does not require explicit insecure no-auth mode and occurs outside normal MCP JSON-RPC tool dispatch. This issue is fixed in version 1.0.3.",
+    "exploited": [],
+    "references": [
+      "https://github.com/datalayer/jupyter-mcp-server/commit/c2e98fca2df1bbd608451ec416aaa38a4d246fc5",
+      "https://github.com/datalayer/jupyter-mcp-server/pull/262",
+      "https://github.com/datalayer/jupyter-mcp-server/releases/tag/v1.0.3",
+      "https://github.com/datalayer/jupyter-mcp-server/security/advisories/GHSA-24pw-rf5p-mgp7",
+      "https://github.com/datalayer/jupyter-mcp-server/security/advisories/GHSA-24pw-rf5p-mgp7"
+    ],
+    "fetched": "2026-12-18T21:45:59Z"
+  },
+  {
+    "id": "cve:CVE-2026-77338",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-77338",
+    "status": "Deferred",
+    "published": "2026-11-19T17:18:59.367",
+    "last_modified": "2026-12-18T21:39:00.563",
+    "cvss": 9.3,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-798"
+    ],
+    "cpes": [],
+    "description": "Sprout Track is a self-hosted baby tracking application. Prior to 1.3.5, Sprout Track uses a publicly known hardcoded signing secret when JWT_SECRET is unset, and standard setup does not generate a unique secret. On a network-reachable affected deployment, an unauthenticated attacker can sign JWTs with arbitrary claims, including system-administrator claims, to access administrative functionality and read or modify family, child activity, account, and email data. Deployments with a strong unique JWT_SECRET are not affected. Managed and hosted instances were reported remediated. This issue is fixed in version 1.3.5.",
+    "exploited": [],
+    "references": [
+      "https://github.com/Oak-and-Sprout/sprout-track/commit/2b05592b089009d5a3b86b0769dcf3407a689c6a",
+      "https://github.com/Oak-and-Sprout/sprout-track/pull/200",
+      "https://github.com/Oak-and-Sprout/sprout-track/releases/tag/1.3.5",
+      "https://github.com/Oak-and-Sprout/sprout-track/security/advisories/GHSA-x6rw-w9f5-5hw2"
+    ],
+    "fetched": "2026-12-18T21:45:59Z"
+  },
+  {
+    "id": "cve:CVE-2026-77359",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-77359",
+    "status": "Deferred",
+    "published": "2026-11-19T17:18:59.520",
+    "last_modified": "2026-12-18T21:39:00.563",
+    "cvss": 9.3,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-350"
+    ],
+    "cpes": [],
+    "description": "Jupyter MCP Server is a Model Context Protocol server for Jupyter. Prior to 1.0.3, standalone streamable-http mode validates Host and Origin values for /mcp but does not apply the same browser-origin controls to the state-changing /api/connect and /api/stop management routes. A malicious website can use DNS rebinding so that its hostname resolves to a loopback, LAN, VPN, or published-container MCP listener, then send a browser-shaped request that /api/connect accepts to replace runtime_url and document_url values and start a kernel client against attacker-controlled infrastructure. The attacker can thereby cause Jupyter API and WebSocket traffic to reach that infrastructure and can use /api/stop to stop the current notebook kernel. The default broad bind can increase exposure, but the vulnerability is the missing management-route origin boundary, not a lack of Host validation on /mcp. This issue is fixed in version 1.0.3.",
+    "exploited": [],
+    "references": [
+      "https://github.com/datalayer/jupyter-mcp-server/commit/c2e98fca2df1bbd608451ec416aaa38a4",
+      "https://github.com/datalayer/jupyter-mcp-server/pull/262",
+      "https://github.com/datalayer/jupyter-mcp-server/releases/tag/v1.0.3",
+      "https://github.com/datalayer/jupyter-mcp-server/security/advisories/GHSA-9x8x-crjq-g64h",
+      "https://github.com/datalayer/jupyter-mcp-server/security/advisories/GHSA-9x8x-crjq-g64h"
+    ],
+    "fetched": "2026-12-18T21:45:59Z"
+  },
+  {
+    "id": "cve:CVE-2026-77329",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-77329",
+    "status": "Deferred",
+    "published": "2026-11-20T17:18:26.917",
+    "last_modified": "2026-12-18T21:39:00.563",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:H/VI:H/VA:N/SC:H/SI:H/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-346",
+      "CWE-350"
+    ],
+    "cpes": [],
+    "description": "Tapo provides Rust and Python APIs and an MCP server for TP-Link Tapo smart devices. From 0.3.1 until 0.5.0, the Streamable HTTP implementation in tapo-mcp/src/server.rs calls disable_allowed_hosts() without replacement Host or Origin validation, while TAPO_MCP_API_KEY remains optional for a listener that can bind to all interfaces. A malicious website can use DNS rebinding to send same-origin browser requests to the victim's local or LAN Tapo MCP listener when it runs without an API key. The attacker can invoke exposed tools including control_device for smart-device actuation and take_snapshot for configured cameras. Deployments with TAPO_MCP_API_KEY set are not affected by the unauthenticated path, and exploitation requires a running listener configured with real Tapo credentials and devices, plus victim interaction with the malicious site. This issue is fixed in version 0.5.0.",
+    "exploited": [],
+    "references": [
+      "https://github.com/mihai-dinculescu/tapo/commit/cb9c5d4372bddfa11f19dc653a27c9aa4fa92833",
+      "https://github.com/mihai-dinculescu/tapo/releases/tag/tapo-mcp-v0.5.0",
+      "https://github.com/mihai-dinculescu/tapo/security/advisories/GHSA-2cwc-6wwp-62q6",
+      "https://github.com/mihai-dinculescu/tapo/security/advisories/GHSA-2cwc-6wwp-62q6"
+    ],
+    "fetched": "2026-12-18T21:45:59Z"
+  },
+  {
+    "id": "cve:CVE-2026-77309",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-77309",
+    "status": "Awaiting Analysis",
+    "published": "2026-11-20T18:18:55.847",
+    "last_modified": "2026-12-18T21:37:56.610",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-22",
+      "CWE-459"
+    ],
+    "cpes": [],
+    "description": "AIT GUI provides a framework for building custom websites for real-time telemetry monitoring, commanding, and other mission operations. From 1.0.0 until 2.5.1, POST /tlm/query in ait/gui/__init__.py writes attacker-controlled field data to fields_in.txt, and its no-PCAP error path can abort before deleting that file. The unauthenticated POST /script/run route accepts a scriptPath that resolves outside ScriptRoot, reads the selected file, and executes it as Python. A network-reachable attacker can obtain the ordinary session cookie without credentials, combine the two routes, and execute arbitrary Python code with the AIT-GUI server process privileges. This issue is fixed in version 2.5.1.",
+    "exploited": [],
+    "references": [
+      "https://github.com/NASA-AMMOS/AIT-GUI/blob/2.5.1/CHANGELOG.md",
+      "https://github.com/NASA-AMMOS/AIT-GUI/commit/beb8fc0813eded89f985d3eb9a73535dd327726d",
+      "https://github.com/NASA-AMMOS/AIT-GUI/releases/tag/2.5.1",
+      "https://github.com/NASA-AMMOS/AIT-GUI/security/advisories/GHSA-jrjx-9jjw-747m",
+      "https://github.com/NASA-AMMOS/AIT-GUI/security/advisories/GHSA-jrjx-9jjw-747m"
+    ],
+    "fetched": "2026-12-18T21:45:59Z"
+  },
+  {
+    "id": "cve:CVE-2026-77350",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-77350",
+    "status": "Deferred",
+    "published": "2026-11-20T18:18:56.280",
+    "last_modified": "2026-12-18T21:39:00.563",
+    "cvss": 7.3,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:L",
+    "cwe": [
+      "CWE-693"
+    ],
+    "cpes": [],
+    "description": "pmo-platform is a modular PMO and release-management platform for Claude Code. Prior to 3.69.1, core/hooks/block-credential-reads.sh, core/hooks/block-egress.sh, core/hooks/block-fs-boundary.sh, and core/hooks/block-mcp-writes.sh pin PATH to /usr/bin:/bin, hard-code jq as /usr/bin/jq, and return success when jq is unavailable there. On systems where jq exists only in a Homebrew path, including affected pre-Sequoia or Homebrew-only macOS installations, the hooks can skip credential-read, network-egress, filesystem-boundary, and MCP-write controls. Native deny rules independently protect some credential paths but do not backstop the egress or MCP controls. An attacker who can influence a prompt, repository, or evaluation flow can use the skipped checks to expose secrets or perform unauthorized tool actions. This issue is fixed in version 3.69.1.",
+    "exploited": [],
+    "references": [
+      "https://github.com/cody-hutson/pmo-platform/commit/586b96850e4086a8a3471b7adcebbd571db18840",
+      "https://github.com/cody-hutson/pmo-platform/releases/tag/v3.69.1",
+      "https://github.com/cody-hutson/pmo-platform/security/advisories/GHSA-9cjm-v22x-4x33",
+      "https://github.com/cody-hutson/pmo-platform/security/advisories/GHSA-9cjm-v22x-4x33"
+    ],
+    "fetched": "2026-12-18T21:45:59Z"
+  },
+  {
+    "id": "cve:CVE-2026-77347",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-77347",
+    "status": "Deferred",
+    "published": "2026-11-20T19:18:54.780",
+    "last_modified": "2026-12-18T21:39:00.563",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-125",
+      "CWE-787"
+    ],
+    "cpes": [],
+    "description": "Pozeiden is a MermaidJS renderer written in Zig. Prior to 0.3.0, src/renderers/c4.zig, src/renderers/class.zig, src/renderers/er.zig, and src/renderers/requirement.zig use fixed row-layout arrays while deriving subsequent loop bounds from an untrusted diagram's actual item count, and src/renderers/state.zig indexes a fixed depth array using user-controlled nesting depth. A valid diagram with at least 193 grid items can make the row count exceed the 64-row storage, while a deeply nested state diagram can exceed the col_count depth storage through the public pozeiden.render() path. Safe CLI and ReleaseSafe builds abort the rendering process, enabling reliable denial of service in applications that render untrusted diagrams. ReleaseSmall WASM builds with safety checks disabled instead perform out-of-bounds stack reads or writes, creating a memory-safety violation. This issue is fixed in version 0.3.0.",
+    "exploited": [],
+    "references": [
+      "https://github.com/sc2in/pozeiden/commit/a48c3b11d74e485409644420739a6d61cd395ed3",
+      "https://github.com/sc2in/pozeiden/releases/tag/v0.3.0",
+      "https://github.com/sc2in/pozeiden/security/advisories/GHSA-rg4m-w3p2-gf3p"
+    ],
+    "fetched": "2026-12-18T21:45:59Z"
+  },
+  {
+    "id": "cve:CVE-2026-77383",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-77383",
+    "status": "Deferred",
+    "published": "2026-11-20T19:18:55.113",
+    "last_modified": "2026-12-18T21:39:00.563",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-78"
+    ],
+    "cpes": [],
+    "description": "mcp-ssh-manager is an MCP server for managing servers over SSH with human approval, an encrypted vault, and a live audit trail. Prior to 3.6.7, ssh_db_list, ssh_db_dump, ssh_db_import, and ssh_db_restore in src/database-manager.js interpolate caller-controlled database, table, collection, file path, user, host, port, and password values into shell-evaluated command strings without neutralization. Shell metacharacters in these arguments therefore execute arbitrary commands on the configured SSH target as the account used by the MCP server. ssh_db_list is classified as read-only and remains available in readonly and restricted server security modes, so this path bypasses the command-execution boundary those modes are intended to enforce. The dump and import builders are blocked in readonly mode but remain vulnerable in the default unrestricted mode. The earlier version 3.6.5 hardening covered only ssh_db_query query text; it did not protect the list, dump, import, or restore builders, or the connection flags used by query builders. This issue is fixed in version 3.6.7.",
+    "exploited": [],
+    "references": [
+      "https://github.com/bvisible/mcp-ssh-manager/commit/4c19b350f36f5f09f15662f8d19d2ba9cdf38bd0",
+      "https://github.com/bvisible/mcp-ssh-manager/pull/51",
+      "https://github.com/bvisible/mcp-ssh-manager/releases/tag/v3.6.7",
+      "https://github.com/bvisible/mcp-ssh-manager/security/advisories/GHSA-4jx9-2fwj-pg4j",
+      "https://github.com/bvisible/mcp-ssh-manager/pull/51"
+    ],
+    "fetched": "2026-12-18T21:45:59Z"
+  },
+  {
+    "id": "cve:CVE-2026-61657",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-61657",
+    "status": "Deferred",
+    "published": "2026-12-02T16:17:56.393",
+    "last_modified": "2026-12-18T21:39:00.563",
+    "cvss": 7.5,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+    "cwe": [
+      "CWE-789"
+    ],
+    "cpes": [],
+    "description": "Zserio is a framework for serializing structured data with a compact and efficient way with low overhead. The fix for GHSA-cwq5-8pvq-j65j shipped in zserio-runtime 2.18.1 is incomplete. Prior to version 2.18.2, the new bounds check in Array.read() is gated on arrayTraits.isBitSizeOfConstant(), which returns false for variable-size element types including strings and complex structs. For those types the check is never reached, rawArray.reset(readSize) executes unconditionally with an attacker-controlled value, and a 5-byte payload declaring Integer.MAX_VALUE elements causes an attempted ~16 GB heap allocation that crashes any process parsing untrusted zserio data — with no authentication required. This issue has been patched in version 2.18.2.",
+    "exploited": [],
+    "references": [
+      "https://github.com/ndsev/zserio/releases/tag/v2.18.2",
+      "https://github.com/ndsev/zserio/security/advisories/GHSA-m257-f4fp-gr9f"
+    ],
+    "fetched": "2026-12-18T21:45:59Z"
+  },
+  {
+    "id": "cve:CVE-2026-75519",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-75519",
+    "status": "Deferred",
+    "published": "2026-12-02T16:17:56.720",
+    "last_modified": "2026-12-18T21:39:00.563",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-918"
+    ],
+    "cpes": [],
+    "description": "anymd is a Model Context Protocol server for reading PDF documents. Prior to version 2.4.1, the read_pdf tool accepted URL sources with no SSRF or scheme validation. The URL branch passed source.url directly to PDF.js, which could fetch internal HTTP endpoints (SSRF), follow redirects to private hosts, and read arbitrary local PDFs via file:// URLs — bypassing the path confinement applied to the path source. This issue has been patched in version 2.4.1.",
+    "exploited": [],
+    "references": [
+      "https://github.com/SylphxAI/anymd/commit/b77f9f57b8cd68d600f92382f738d30e4439244b",
+      "https://github.com/SylphxAI/anymd/pull/280",
+      "https://github.com/SylphxAI/anymd/releases/tag/v2.4.1",
+      "https://github.com/SylphxAI/anymd/security/advisories/GHSA-34gp-w56h-r2mv"
+    ],
+    "fetched": "2026-12-18T21:45:59Z"
+  },
+  {
+    "id": "cve:CVE-2026-77290",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-77290",
+    "status": "Deferred",
+    "published": "2026-12-03T16:18:18.053",
+    "last_modified": "2026-12-18T21:39:00.563",
+    "cvss": 7.5,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+    "cwe": [
+      "CWE-918"
+    ],
+    "cpes": [],
+    "description": "The Janssen Project is an open-source identity and access management (IAM) platform. Prior to version 2.2.0, there is a SSRF vulnerability in RedirectionUriService (sector_identifier_uri / DCR), conditional on DCR being enabled. This issue has been patched in version 2.2.0.",
+    "exploited": [],
+    "references": [
+      "https://github.com/JanssenProject/jans/releases/tag/v2.2.0",
+      "https://github.com/JanssenProject/jans/security/advisories/GHSA-9qw4-gwgf-3q27"
+    ],
+    "fetched": "2026-12-18T21:45:59Z"
+  },
+  {
+    "id": "cve:CVE-2026-77291",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-77291",
+    "status": "Deferred",
+    "published": "2026-12-03T16:18:18.260",
+    "last_modified": "2026-12-18T21:39:00.563",
+    "cvss": 9.3,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:N",
+    "cwe": [
+      "CWE-79"
+    ],
+    "cpes": [],
+    "description": "The Janssen Project is an open-source identity and access management (IAM) platform. Prior to version 2.2.0, there is a reflected XSS vulnerability (JavaScript context) in EndSessionUtils. This issue has been patched in version 2.2.0.",
+    "exploited": [],
+    "references": [
+      "https://github.com/JanssenProject/jans/releases/tag/v2.2.0",
+      "https://github.com/JanssenProject/jans/security/advisories/GHSA-vxgw-mxhf-2m6f"
+    ],
+    "fetched": "2026-12-18T21:45:59Z"
+  },
+  {
+    "id": "cve:CVE-2026-61706",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-61706",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-04T00:19:18.413",
+    "last_modified": "2026-12-18T21:37:56.610",
+    "cvss": 7.4,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:A/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-94"
+    ],
+    "cpes": [],
+    "description": "Infracost helps see cloud cost estimates for Terraform in pull requests. From version 4.0.0 to before version 4.2.0, there is a GitHub Actions script injection vulnerability in the infracost/actions/diff action. The \"Derive context\" step interpolated the pull request title straight into a bash run: block. Actions expands ${{ ... }} into the script before bash runs, so a PR title containing $(...), backticks, or ; executes as code on the runner. Anyone who can open a pull request can set the title. Successful exploitation runs arbitrary commands on the Actions runner with the privileges of the workflow. Impact depends on what the workflow exposes: under on: pull_request (the only configuration in Infracost's documentation) fork pull requests run without secrets and with a read-only token, so exposure is limited. If the action is used with pull_request_target, or triggered by a same-repository pull request, the injected code gains the repository's secrets and a writable GITHUB_TOKEN, enabling secret theft and repository modification. Exploiting an untrusted fork pull request also typically requires a maintainer to approve the workflow run. This issue has been patched in version 4.2.0.",
+    "exploited": [],
+    "references": [
+      "https://github.com/infracost/actions/commit/fb736a8f219195d6efdca58682069b16fe1bc280",
+      "https://github.com/infracost/actions/pull/262",
+      "https://github.com/infracost/actions/releases/tag/v4.2.0",
+      "https://github.com/infracost/actions/security/advisories/GHSA-whm3-8375-8m8j"
+    ],
+    "fetched": "2026-12-18T21:45:59Z"
+  },
+  {
+    "id": "cve:CVE-2026-77302",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-77302",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-04T00:19:18.770",
+    "last_modified": "2026-12-18T21:37:56.610",
+    "cvss": 7.0,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:N/VI:H/VA:N/SC:N/SI:H/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-345",
+      "CWE-347"
+    ],
+    "cpes": [],
+    "description": "go-witness and witness are Go modules for generating attestations. Prior to version 0.12.0, a signature-verification bypass lets any party who can obtain a certificate under the trusted root forge a policy that the verifier accepts as signed by a trusted identity. The policy-signature check confers signer trust on a certificate that merely chains to a trusted root and matches the configured identity constraints, even when that certificate's signature over the policy never verified. With Sigstore keyless signing, obtaining such a certificate is common (any accepted OIDC identity), and the impersonated identity's certificate is public, so this is an unauthenticated forgery of the policy. This issue has been patched in version 0.12.0.",
+    "exploited": [],
+    "references": [
+      "https://github.com/in-toto/go-witness/commit/2f6295cb342a893a460fe85bacb8f5ee0e41eb69",
+      "https://github.com/in-toto/go-witness/pull/784",
+      "https://github.com/in-toto/go-witness/releases/tag/v0.12.0",
+      "https://github.com/in-toto/go-witness/security/advisories/GHSA-2v4r-xhmm-ghv8",
+      "https://github.com/in-toto/go-witness/security/advisories/GHSA-2v4r-xhmm-ghv8"
+    ],
+    "fetched": "2026-12-18T21:45:59Z"
+  },
+  {
+    "id": "cve:CVE-2026-77308",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-77308",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-04T00:19:19.330",
+    "last_modified": "2026-12-18T21:37:56.610",
+    "cvss": 9.3,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-15"
+    ],
+    "cpes": [],
+    "description": "Witness is a pluggable framework for software supply chain risk management. Prior to version 0.11.0, the witness CLI auto-loads .witness.yaml from the current working directory on every invocation (default config path at options/root.go:29, loaded by initConfig at cmd/config.go:46). In CI/CD pipelines that check out untrusted Pull Requests, an attacker can include a .witness.yaml that redirects attestation uploads to an attacker-controlled server with sensitive variable filtering disabled, exfiltrating all CI environment variables including secrets. This issue has been patched in version 0.11.0.",
+    "exploited": [],
+    "references": [
+      "https://github.com/in-toto/witness/releases/tag/v0.11.0",
+      "https://github.com/in-toto/witness/security/advisories/GHSA-ggg4-v8vp-jxqh"
+    ],
+    "fetched": "2026-12-18T21:45:59Z"
+  },
+  {
+    "id": "cve:CVE-2026-77417",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-77417",
+    "status": "Deferred",
+    "published": "2026-12-04T00:19:19.673",
+    "last_modified": "2026-12-18T21:39:00.563",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-306"
+    ],
+    "cpes": [],
+    "description": "Local CI is a ground-up rewrite of the GitHub Actions orchestration layer that runs entirely on a personal machine. From version 0.3.0 to before version 0.17.0, dtu-github-actions exposes DTU control endpoints for seeding jobs, registering runners, and dumping state without authentication. An attacker able to reach an active ephemeral DTU server can inject a job that a runner executes. This issue has been patched in version 0.17.0.",
+    "exploited": [],
+    "references": [
+      "https://github.com/redwoodjs/local-ci/releases/tag/dtu-github-actions%400.17.0",
+      "https://github.com/redwoodjs/local-ci/security/advisories/GHSA-pg6p-g2qm-765c"
+    ],
+    "fetched": "2026-12-18T21:45:59Z"
+  },
+  {
+    "id": "cve:CVE-2026-77418",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-77418",
+    "status": "Deferred",
+    "published": "2026-12-04T00:19:20.283",
+    "last_modified": "2026-12-18T21:39:00.563",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-78"
+    ],
+    "cpes": [],
+    "description": "Local CI is a ground-up rewrite of the GitHub Actions orchestration layer that runs entirely on a personal machine. From version 0.8.1 to before version 0.17.0, dtu-github-actions constructs a shell command from attacker-controlled Git compare route parameters. An attacker able to reach the ephemeral DTU server, including from an untrusted job container, can execute commands as the process that runs Agent CI. This issue has been patched in version 0.17.0.",
+    "exploited": [],
+    "references": [
+      "https://github.com/redwoodjs/local-ci/releases/tag/dtu-github-actions%400.17.0",
+      "https://github.com/redwoodjs/local-ci/security/advisories/GHSA-pjxq-wxv9-26gv"
+    ],
+    "fetched": "2026-12-18T21:45:59Z"
+  },
+  {
+    "id": "cve:CVE-2026-62360",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-62360",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-04T17:19:58.220",
+    "last_modified": "2026-12-18T21:37:56.610",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:H/VI:H/VA:N/SC:H/SI:H/SA:L/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-441"
+    ],
+    "cpes": [],
+    "description": "RabbitMQ Cluster Kubernetes Operator deploys and manages RabbitMQ clusters. Prior to version 2.22.0, a namespace user with create permission on rabbitmqclusters.rabbitmq.com can craft a RabbitmqCluster resource that causes the cluster operator to deploy a privileged pod with hostPID, hostNetwork, and hostPath volumes. The operator's service account holds a cluster-wide ClusterRoleBinding and creates the StatefulSet on behalf of the tenant, bypassing PSA enforcement. No admission webhook exists. This issue has been patched in version 2.22.0.",
+    "exploited": [],
+    "references": [
+      "https://github.com/rabbitmq/cluster-operator/releases/tag/v2.22.0",
+      "https://github.com/rabbitmq/cluster-operator/security/advisories/GHSA-hvjc-whr9-649f",
+      "https://github.com/rabbitmq/cluster-operator/security/advisories/GHSA-hvjc-whr9-649f"
+    ],
+    "fetched": "2026-12-18T21:45:59Z"
+  },
+  {
+    "id": "cve:CVE-2026-77432",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-77432",
+    "status": "Deferred",
+    "published": "2026-12-04T17:19:59.060",
+    "last_modified": "2026-12-18T21:39:00.563",
+    "cvss": 9.3,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-89"
+    ],
+    "cpes": [],
+    "description": "activity_notification provides integrated user activity notifications for Ruby on Rails. Prior to version 2.7.0, the notifications_api_controller.rb bulk endpoints (open_all and destroy_all) pass unfiltered request parameters to filtered_by_options, which passes a custom_filter value directly to ActiveRecord's where() as a raw SQL string. An unauthenticated attacker can inject arbitrary SQL conditions, enabling mass data modification, mass data deletion, and information disclosure via boolean-based exfiltration. This issue has been patched in version 2.7.0.",
+    "exploited": [],
+    "references": [
+      "https://github.com/simukappu/activity_notification/commit/ec3b658d1f0b968589148d5db994201546dc0869",
+      "https://github.com/simukappu/activity_notification/releases/tag/v2.7.0",
+      "https://github.com/simukappu/activity_notification/security/advisories/GHSA-h5xx-m7vj-5vg2",
+      "https://github.com/simukappu/activity_notification/security/advisories/GHSA-h5xx-m7vj-5vg2"
+    ],
+    "fetched": "2026-12-18T21:45:59Z"
+  },
+  {
+    "id": "cve:CVE-2026-77456",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-77456",
+    "status": "Deferred",
+    "published": "2026-12-04T17:19:59.253",
+    "last_modified": "2026-12-18T21:39:00.563",
+    "cvss": 8.1,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:N",
+    "cwe": [
+      "CWE-294",
+      "CWE-303",
+      "CWE-345"
+    ],
+    "cpes": [],
+    "description": "OpenID4VP is an open-source credential parsing library for SD-JWT VC and mDOC/mDL formats. Prior to version 0.9.0, verifyPresentation / verifyAuthorizationResponse return valid: true for presentations that carry no holder proof-of-possession and are not bound to the verifier's nonce. Because the issuer-signed material in a presentation (the SD-JWT issuer JWT + disclosures, or the mDOC issuerSigned structure) is disclosed to every verifier and is not secret, an attacker who observes one presentation — e.g. a malicious or compromised relying party, a logged VP token, or an intercepted response — can replay it to any other verifier using this library and be accepted as the legitimate holder, without ever possessing the holder's private key and without satisfying a fresh nonce. This issue has been patched in version 0.9.0.",
+    "exploited": [],
+    "references": [
+      "https://github.com/openeudi/openid4vp/commit/305e975cccbe1c2ebc2b2af6f0f854930c73b68f",
+      "https://github.com/openeudi/openid4vp/releases/tag/v0.9.0",
+      "https://github.com/openeudi/openid4vp/security/advisories/GHSA-h548-cr7v-4v97"
+    ],
+    "fetched": "2026-12-18T21:45:59Z"
+  },
+  {
+    "id": "cve:CVE-2026-61727",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-61727",
+    "status": "Deferred",
+    "published": "2026-12-07T16:18:21.483",
+    "last_modified": "2026-12-18T21:39:00.563",
+    "cvss": 7.5,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+    "cwe": [
+      "CWE-674"
+    ],
+    "cpes": [],
+    "description": "xmloxide is a pure Rust reimplementation of libxml2. Prior to 0.4.4, the DTD parser in src/validation/dtd.rs processes <!ELEMENT> content models through the mutually recursive DtdParser::parse_content_particle and DtdParser::parse_content_spec_group functions without a recursion-depth limit. An attacker can provide a small untrusted XML document with deeply nested content-model groups to exhaust the parser's stack and abort the process, causing denial of service in consumers that parse untrusted XML without removing the DOCTYPE. ParseOptions::max_depth limits element nesting but does not limit DTD content-model nesting. This issue is fixed in version 0.4.4.",
+    "exploited": [],
+    "references": [
+      "https://github.com/jonwiggins/xmloxide/blob/v0.4.4/CHANGELOG.md#044---2026-07-20",
+      "https://github.com/jonwiggins/xmloxide/commit/d606e11ddaf033272d85c5422addd91b79788aba",
+      "https://github.com/jonwiggins/xmloxide/releases/tag/v0.4.4",
+      "https://github.com/jonwiggins/xmloxide/security/advisories/GHSA-7jmw-29gc-ffx4",
+      "https://rustsec.org/advisories/RUSTSEC-2026-0599.html"
+    ],
+    "fetched": "2026-12-18T21:45:59Z"
+  },
+  {
+    "id": "cve:CVE-2026-59972",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-59972",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-07T19:17:45.030",
+    "last_modified": "2026-12-18T21:37:56.610",
+    "cvss": 8.1,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:H/A:H",
+    "cwe": [
+      "CWE-22"
+    ],
+    "cpes": [],
+    "description": "unzipper is a cross-platform Node.js ZIP extraction library using streams. Prior to 0.12.4, lib/extract.js and lib/Open/directory.js check extraction paths using a string prefix rather than a directory boundary. A crafted ZIP entry can escape into a sibling directory whose name shares the extraction root's prefix, allowing files to be written outside the intended directory. The bypass is distinct from classic traversal blocked by the earlier mitigation and can overwrite application files or affect later execution where those files are used. This vulnerability is fixed in 0.12.4.",
+    "exploited": [],
+    "references": [
+      "https://github.com/ZJONSSON/node-unzipper/commit/dd164d828787396d3b657ec08291dac885c11c87",
+      "https://github.com/ZJONSSON/node-unzipper/security/advisories/GHSA-2756-j7rr-9464",
+      "https://github.com/ZJONSSON/node-unzipper/security/advisories/GHSA-2756-j7rr-9464"
+    ],
+    "fetched": "2026-12-18T21:45:59Z"
+  },
+  {
+    "id": "cve:CVE-2026-64853",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-64853",
+    "status": "Deferred",
+    "published": "2026-12-07T20:18:10.853",
+    "last_modified": "2026-12-18T21:39:00.563",
+    "cvss": 7.7,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:N/A:N",
+    "cwe": [
+      "CWE-180",
+      "CWE-22"
+    ],
+    "cpes": [],
+    "description": "Versity Gateway is an S3 object storage server for filesystems. Prior to 1.7.0, the CopyObject and UploadPartCopy operations parse the X-Amz-Copy-Source header differently during validation and in the POSIX and ScoutFS backends. utils.ValidateCopySource decodes the header before splitting the ?versionId= suffix, while backend.ParseCopySource splits before decoding; an encoded separator can therefore make IsObjectNameValid validate a different key from the key used to construct the filesystem path. A principal with source-bucket read and destination-bucket write permissions can cause a file readable by the gateway process to be copied from outside the gateway root into a destination object and retrieve its contents. The described copy is limited by CopyObjectThreshold; S3-proxy and Azure backends are not affected. This issue is fixed in version 1.7.0.",
+    "exploited": [],
+    "references": [
+      "https://github.com/versity/versitygw/commit/67aaa80d999f225724c90f8f9f562e4163075580",
+      "https://github.com/versity/versitygw/releases/tag/v1.7.0",
+      "https://github.com/versity/versitygw/security/advisories/GHSA-4j3m-92w4-89g3",
+      "https://github.com/versity/versitygw/security/advisories/GHSA-4j3m-92w4-89g3"
+    ],
+    "fetched": "2026-12-18T21:45:59Z"
+  },
+  {
+    "id": "cve:CVE-2026-64854",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-64854",
+    "status": "Deferred",
+    "published": "2026-12-07T20:18:11.063",
+    "last_modified": "2026-12-18T21:39:00.563",
+    "cvss": 9.8,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-90"
+    ],
+    "cpes": [],
+    "description": "Versity Gateway is an S3 object storage server for filesystems. Prior to 1.7.0, when LDAP IAM is configured through --iam-ldap-*, LdapIAMService.buildSearchFilter() in auth/iam_ldap.go interpolates an unescaped access-key ID into an LDAP filter before the request signature is verified. Presigned URL X-Amz-Credential and browser POST x-amz-credential values can inject filter syntax; the Authorization header path limits full sub-filter injection but permits wildcard enumeration. The different InvalidAccessKeyId and SignatureDoesNotMatch responses create a blind oracle that an unauthenticated network attacker can use to recover LDAP-backed users' S3 secrets and other attributes readable by the gateway bind account, then authenticate with the victim's privileges. The CLI-configured gateway root account and the internal, IPA, Vault, and S3 IAM backends are not affected. This issue is fixed in version 1.7.0.",
+    "exploited": [],
+    "references": [
+      "https://github.com/versity/versitygw/commit/9ac52cd5c7fe210db5d2323f7cff65d3c76c9f6e",
+      "https://github.com/versity/versitygw/releases/tag/v1.7.0",
+      "https://github.com/versity/versitygw/security/advisories/GHSA-h9jm-vfr6-ppcp",
+      "https://github.com/versity/versitygw/security/advisories/GHSA-h9jm-vfr6-ppcp"
+    ],
+    "fetched": "2026-12-18T21:45:59Z"
+  },
+  {
+    "id": "cve:CVE-2026-62375",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-62375",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-07T21:17:51.160",
+    "last_modified": "2026-12-18T21:37:56.610",
+    "cvss": 7.5,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+    "cwe": [
+      "CWE-190",
+      "CWE-770",
+      "CWE-789"
+    ],
+    "cpes": [],
+    "description": "OpenDJ is an LDAPv3 compliant directory service. Prior to 5.1.2, VLVRequestControl.decode accepts unchecked VLV by-offset beforeCount, afterCount, and offset values, and VLVIndex.readRange and EntryContainer.sortByOffset allocate an array using the counts without limiting its size to the available entries. A client permitted to perform a sorted VLV search can cause excessive allocation or integer overflow, disrupting the search handler or exhausting server memory. The default in-memory sort path is affected even without a configured VLV index. This issue is fixed in version 5.1.2.",
+    "exploited": [],
+    "references": [
+      "https://github.com/OpenIdentityPlatform/OpenDJ/commit/5fa8ed760437453c7694ce9e8bd76d21e2f5d683",
+      "https://github.com/OpenIdentityPlatform/OpenDJ/releases/tag/5.1.2",
+      "https://github.com/OpenIdentityPlatform/OpenDJ/security/advisories/GHSA-q4wx-wj4j-4657"
+    ],
+    "fetched": "2026-12-18T21:45:59Z"
+  },
+  {
+    "id": "cve:CVE-2026-62970",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-62970",
+    "status": "Deferred",
+    "published": "2026-12-07T21:17:51.363",
+    "last_modified": "2026-12-18T21:39:00.563",
+    "cvss": 8.6,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:H/A:L",
+    "cwe": [
+      "CWE-306",
+      "CWE-639",
+      "CWE-862"
+    ],
+    "cpes": [],
+    "description": "Nextcloud MCP Server is a production-ready MCP server that connects AI assistants to a Nextcloud instance. Prior to 0.126.4, the management endpoints PATCH /api/v1/users/{user_id}/scopes and GET /api/v1/users/{user_id}/access use _extract_basic_auth to compare the Basic authentication username to the requested user ID without validating the password. The update_user_scopes and get_user_access handlers then proceed without credential validation. An unauthenticated caller who knows a victim's username can rewrite that user's stored app-password scopes or read their provisioned scopes, loginName and related metadata. Removing scopes can deny the victim access. Exploitation requires the management API to be reachable. This issue is fixed in version 0.126.4.",
+    "exploited": [],
+    "references": [
+      "https://github.com/cbcoutinho/nextcloud-mcp-server/commit/9739058e94510433a587fdb9fa38aee2d5325e40",
+      "https://github.com/cbcoutinho/nextcloud-mcp-server/pull/974",
+      "https://github.com/cbcoutinho/nextcloud-mcp-server/releases/tag/v0.126.4",
+      "https://github.com/cbcoutinho/nextcloud-mcp-server/security/advisories/GHSA-x88r-fhx7-52h6",
+      "https://github.com/cbcoutinho/nextcloud-mcp-server/security/advisories/GHSA-x88r-fhx7-52h6"
+    ],
+    "fetched": "2026-12-18T21:45:59Z"
+  },
+  {
+    "id": "cve:CVE-2026-67634",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-67634",
+    "status": "Analyzed",
+    "published": "2026-12-08T18:24:25.997",
+    "last_modified": "2026-12-18T21:44:49.127",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-122"
+    ],
+    "cpes": [
+      "microsoft:sql_server_2017",
+      "microsoft:sql_server_2019",
+      "microsoft:sql_server_2022",
+      "microsoft:sql_server_2025"
+    ],
+    "description": "Heap-based buffer overflow in SQL Server allows an authorized attacker to execute code over a network.",
+    "exploited": [],
+    "references": [
+      "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-67634"
+    ],
+    "fetched": "2026-12-18T21:45:59Z",
+    "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-68556",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-68556",
+    "status": "Deferred",
+    "published": "2026-12-08T19:18:59.980",
+    "last_modified": "2026-12-18T21:39:00.563",
+    "cvss": 8.1,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:N",
+    "cwe": [
+      "CWE-346"
+    ],
+    "cpes": [],
+    "description": "Turbo EA is a source-available enterprise architecture management solution. Prior to 1.64.4, the MCP OAuth server in mcp-server/turbo_ea_mcp/oauth.py accepts arbitrary client_id and redirect_uri values at /oauth/authorize without matching the client and redirect destination to a registered OAuth client. The vulnerable configuration requires Turbo EA to run with --profile mcp and SSO enabled. After a victim with an active SSO session follows the crafted authorization URL, PendingAuth preserves the attacker-controlled redirect_uri and the server sends the authorization code to that destination. Because the attacker also controls the PKCE challenge, /oauth/token accepts the stolen code and issues a bearer token bound to the victim's Turbo EA session, allowing MCP data access and write-capable tool use under the victim's RBAC permissions. This issue is fixed in version 1.64.4.",
+    "exploited": [],
+    "references": [
+      "https://github.com/vincentmakes/turbo-ea/commit/1db22c55be61b3efaf21c151f3aac3c1850c0051",
+      "https://github.com/vincentmakes/turbo-ea/pull/757",
+      "https://github.com/vincentmakes/turbo-ea/releases/tag/v1.64.4",
+      "https://github.com/vincentmakes/turbo-ea/security/advisories/GHSA-wx5f-576r-gpcx",
+      "https://github.com/vincentmakes/turbo-ea/security/advisories/GHSA-wx5f-576r-gpcx"
+    ],
+    "fetched": "2026-12-18T21:45:59Z"
+  },
+  {
+    "id": "cve:CVE-2026-73859",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-73859",
+    "status": "Deferred",
+    "published": "2026-12-08T19:19:05.847",
+    "last_modified": "2026-12-18T21:39:00.563",
+    "cvss": 7.5,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+    "cwe": [
+      "CWE-20",
+      "CWE-248",
+      "CWE-704"
+    ],
+    "cpes": [],
+    "description": "httpsign is a Go implementation of HTTP Message Signatures (RFC 9421). Prior to 0.5.2, VerifyRequest and VerifyResponse in signatures.go parse attacker-controlled Signature-Input component parameters, and the generateSignatureBase call path invokes the structuredField, binarySequence, trailer, and associatedRequest accessors in fields.go without validating decoded bare-item types. RFC 8941 permits non-boolean values for these parameters, so a malformed value reaches an unchecked boolean type assertion before signature verification and causes an interface conversion panic. Earlier hardening added safe checks for non-string component values but left these boolean accessors unchecked. The message must use the expected signature label, cover configured required components, and carry a fresh created value, but no valid signature or signing key is required. An unauthenticated peer can reset affected net/http requests and produce repeated stack traces in servers, or terminate clients and other processes that invoke verification without panic recovery. This issue is fixed in version 0.5.2.",
+    "exploited": [],
+    "references": [
+      "https://github.com/yaronf/httpsign/commit/55dde1a28a1b9d2fc9334f6c93d8e30cee2ac0de",
+      "https://github.com/yaronf/httpsign/releases/tag/v0.5.2",
+      "https://github.com/yaronf/httpsign/security/advisories/GHSA-6wwm-chj6-h3p2"
+    ],
+    "fetched": "2026-12-18T21:45:59Z"
+  },
+  {
+    "id": "cve:CVE-2026-40932",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-40932",
+    "status": "Deferred",
+    "published": "2026-12-09T20:25:10.143",
+    "last_modified": "2026-12-18T21:39:00.563",
+    "cvss": 8.2,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:H",
+    "cwe": [
+      "CWE-248",
+      "CWE-681"
+    ],
+    "cpes": [],
+    "description": "EVerest is an EV charging software stack. Prior to 2026.02.1, the OCPP 2.0.1 module accepts a SetChargingProfile request from the CSMS containing an extreme floating-point value, such as a limit of 1.7976931348623157e+308, without checking that the value is finite. The value overflows to infinity and is persisted as null in the CHARGING_PROFILES database table, and deserializing the stored profile throws an unhandled nlohmann::json exception. An attacker who controls CSMS charging-profile messages can crash EVerest immediately and prevent EVerest from completing initialization on every subsequent restart until the corrupted database is manually repaired or removed. This issue is fixed in version 2026.02.1.",
+    "exploited": [],
+    "references": [
+      "https://github.com/EVerest/EVerest/commit/4d3cd4f490e4ac20784ab5c18506d3353f150f3a",
+      "https://github.com/EVerest/EVerest/commit/ce0bf6e5e6a5bba0286a744a06e1408b44f31ad4",
+      "https://github.com/EVerest/EVerest/pull/2073",
+      "https://github.com/EVerest/EVerest/pull/2091",
+      "https://github.com/EVerest/EVerest/releases/tag/2026.02.1",
+      "https://github.com/EVerest/EVerest/security/advisories/GHSA-5c2x-34h2-3v55"
+    ],
+    "fetched": "2026-12-18T21:45:59Z"
+  },
+  {
+    "id": "cve:CVE-2026-54169",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-54169",
+    "status": "Deferred",
+    "published": "2026-12-09T20:25:16.483",
+    "last_modified": "2026-12-18T21:39:00.563",
+    "cvss": 7.1,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:L/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-122"
+    ],
+    "cpes": [],
+    "description": "EVerest is an EV charging software stack. Prior to 2026.02.1, the EvseV2G module permits an attacker with internal MQTT access to inject an oversized exi_response during certificate installation in deployments supporting ISO 15118-2 high-level communication. In modules/EVSE/EvseV2G/iso_server.cpp, handle_iso_certificate_installation checks the decoded response against DEFAULT_BUFFER_SIZE but does not subtract V2GTP_HEADER_LENGTH from the available capacity. A payload of up to 8192 bytes is copied into an 8192-byte heap buffer starting at an eight-byte offset. Up to eight attacker-controlled bytes overflow the heap allocation, permitting memory corruption and denial of service. The response is ingested through the internal MQTT bus, not directly from an EV over the PLC charging link; a compromised CSMS, altered CSMS-EVSE traffic, or exposure of the internal broker may provide the required access. The advisory reports a sometimes silent overflow in glibc-based SIL environments and a crash in a musl-based reproduction. Code execution is a potential consequence of memory corruption, not a demonstrated outcome. This issue is fixed in version 2026.02.1.",
+    "exploited": [],
+    "references": [
+      "https://github.com/EVerest/EVerest/commit/7e424de0f823abc211f19c4e962efaf761eea842",
+      "https://github.com/EVerest/EVerest/commit/cf221d86253152c1bb161d550319343e28fbc0b2",
+      "https://github.com/EVerest/EVerest/pull/2083",
+      "https://github.com/EVerest/EVerest/pull/2101",
+      "https://github.com/EVerest/EVerest/releases/tag/2026.02.1",
+      "https://github.com/EVerest/EVerest/security/advisories/GHSA-gggc-vwmj-53wp"
+    ],
+    "fetched": "2026-12-18T21:45:59Z"
+  },
+  {
+    "id": "cve:CVE-2026-62980",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-62980",
+    "status": "Deferred",
+    "published": "2026-12-09T20:25:55.323",
+    "last_modified": "2026-12-18T21:39:00.563",
+    "cvss": 7.5,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+    "cwe": [
+      "CWE-400",
+      "CWE-674",
+      "CWE-770"
+    ],
+    "cpes": [],
+    "description": "Bracex is a Bash style brace expander for Python. Prior to 2.7, the literal-character parser in bracex/__init__.py builds a nested generator for every character, so a sufficiently long string containing no braces makes bracex.expand and bracex.iexpand recurse in proportion to input length. The same expansion behavior is reachable through the command-line interface. Applications passing attacker-controlled patterns, file names, configuration values or request fields to these entry points can suffer denial of service through RecursionError near the normal Python recursion limit. If the application raises the recursion limit, the nested generators can instead overflow the C stack and terminate the Python process with an uncatchable segmentation fault. The expansion limit, defaulting to 1000 and disabled with limit=0, does not bound literal-character depth because self.count is not incremented for that work. Confidentiality and integrity are not affected. This issue is fixed in 2.7.",
+    "exploited": [],
+    "references": [
+      "https://github.com/facelessuser/bracex/blob/2.7/docs/src/markdown/about/changelog.md",
+      "https://github.com/facelessuser/bracex/commit/71f8f6f7e97f4bd032c7a0a3fced8fa3edf54c89",
+      "https://github.com/facelessuser/bracex/security/advisories/GHSA-88pj-cgpg-492r",
+      "https://github.com/facelessuser/bracex/security/advisories/GHSA-88pj-cgpg-492r"
+    ],
+    "fetched": "2026-12-18T21:45:59Z"
+  },
+  {
+    "id": "cve:CVE-2026-62981",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-62981",
+    "status": "Deferred",
+    "published": "2026-12-09T20:25:55.517",
+    "last_modified": "2026-12-18T21:39:00.563",
+    "cvss": 7.5,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+    "cwe": [
+      "CWE-1284",
+      "CWE-400",
+      "CWE-674",
+      "CWE-770"
+    ],
+    "cpes": [],
+    "description": "Bracex is a Bash style brace expander for Python. Prior to 2.7, empty comma slots in brace groups processed by bracex.expand and bracex.iexpand in bracex/__init__.py bypass the expansion limit and permit denial of service. Consecutive commas, a leading comma or a trailing comma add empty output slots without incrementing self.count, and update_count_seq can multiply an empty group's zero count into adjacent counted elements. This permits results and memory consumption beyond limit, including the default of 1000 and a limit of 1, without raising ExpansionLimitException. bracex.iexpand does not avoid the memory impact because itertools.product consumes its input pools when the first result is requested. Adding each comma slot through a nested itertools.chain also makes consumption recurse in C, which can exhaust the thread's C stack and terminate the process with an uncatchable segmentation fault. The crash threshold depends on available stack size; empty slots defeat positive limits, whereas non-empty slots are bounded by positive limits but can also crash with limit=0, the command-line default. Applications passing attacker-controlled input to the expansion entry points remain affected despite strict limits and exception handling. Confidentiality and integrity are not affected. This issue is fixed in 2.7.",
+    "exploited": [],
+    "references": [
+      "https://github.com/facelessuser/bracex/blob/2.7/docs/src/markdown/about/changelog.md",
+      "https://github.com/facelessuser/bracex/commit/1251f7b93b5de54cc3956ab37cb780dc1e5e1676",
+      "https://github.com/facelessuser/bracex/commit/2e466c31385de3a0c7dd925dff05ce604733c48c",
+      "https://github.com/facelessuser/bracex/security/advisories/GHSA-q3p5-v4g2-85hm"
+    ],
+    "fetched": "2026-12-18T21:45:59Z"
+  },
+  {
+    "id": "cve:CVE-2026-63013",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-63013",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-09T20:25:55.680",
+    "last_modified": "2026-12-18T21:37:56.610",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-269",
+      "CWE-862"
+    ],
+    "cpes": [],
+    "description": "SkillTree is a micro-learning gamification platform. Prior to 4.5.1, an authenticated user can gain object-level administrative privileges by creating an admin group through POST /app/admin-group-definitions/{id} and assigning another user's project, quiz or survey, or global badge to that group. The route guard for /admin/admin-group-definitions/** accepts the self-obtained ROLE_ADMIN_GROUP_OWNER authority, while addProjectToAdminGroup, addQuizToAdminGroup, and addGlobalBadgeToAdminGroup in service/src/main/java/skills/services/adminGroup/AdminGroupRoleService.groovy fail to require administration of the selected target. The corresponding POST /admin/admin-group-definitions/{id}/projects/{projectId}, POST /admin/admin-group-definitions/{id}/quizzes/{quizId}, and POST /admin/admin-group-definitions/{id}/badges/{badgeId} routes grant group members ROLE_PROJECT_ADMIN, ROLE_QUIZ_ADMIN, and ROLE_GLOBAL_BADGE_ADMIN respectively. Community restrictions do not supply the missing ownership checks. The resulting access permits reading and deleting target data, including quiz questions and correct answers and normally root-owned, instance-wide global badges. UserAuthService.shouldAddRole scopes the granted roles to the selected objects, so the vulnerability does not grant global root privileges or ROLE_SUPER_DUPER_USER. This issue is fixed in version 4.5.1.",
+    "exploited": [],
+    "references": [
+      "https://github.com/NationalSecurityAgency/skills-service/commit/144fad286b8d28da604e02073512c5b3d9bd864a",
+      "https://github.com/NationalSecurityAgency/skills-service/pull/3925",
+      "https://github.com/NationalSecurityAgency/skills-service/releases/tag/4.5.1",
+      "https://github.com/NationalSecurityAgency/skills-service/security/advisories/GHSA-67x3-r85f-822r",
+      "https://github.com/NationalSecurityAgency/skills-service/security/advisories/GHSA-67x3-r85f-822r"
+    ],
+    "fetched": "2026-12-18T21:45:59Z"
+  },
+  {
+    "id": "cve:CVE-2026-63185",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-63185",
+    "status": "Deferred",
+    "published": "2026-12-09T20:25:56.023",
+    "last_modified": "2026-12-18T21:39:00.563",
+    "cvss": 7.5,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+    "cwe": [
+      "CWE-400",
+      "CWE-407",
+      "CWE-770"
+    ],
+    "cpes": [],
+    "description": "Bracex is a Bash style brace expander for Python. Prior to 3.0, the invalid-brace parser in bracex/__init__.py rewinds and reparses the remaining input after an opening brace fails to form a valid group. Each additional unmatched opening brace approximately doubles get_sequence work in bracex.expand and bracex.iexpand, causing exponential CPU consumption even for very small inputs. Inputs with interleaved literal characters or insufficient closing braces can trigger the same behavior. The command-line interface exposes the same expansion behavior. The expansion limit, defaulting to 1000, does not constrain the repeated parse attempts because self.count measures produced expansion strings and does not increase during the failing reparses; no limit setting, including 0, prevents this behavior or causes ExpansionLimitException to bound the work. Applications passing attacker-controlled patterns, file names, configuration values or request fields to these entry points can suffer denial of service through prolonged CPU occupation. Confidentiality and integrity are not affected. This issue is fixed in 3.0.",
+    "exploited": [],
+    "references": [
+      "https://github.com/facelessuser/bracex/blob/3.0/docs/src/markdown/about/changelog.md",
+      "https://github.com/facelessuser/bracex/commit/bb8a15a9449f119c1b388f8ed2147500b83e3108",
+      "https://github.com/facelessuser/bracex/security/advisories/GHSA-f5rx-pv38-28f9"
+    ],
+    "fetched": "2026-12-18T21:45:59Z"
+  },
+  {
+    "id": "cve:CVE-2026-63348",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-63348",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-09T20:25:56.190",
+    "last_modified": "2026-12-18T21:37:56.610",
+    "cvss": 8.4,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:A/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-74"
+    ],
+    "cpes": [],
+    "description": "menuinst is a cross-platform menu item installation tool. Prior to 2.5.2, Linux menu-item generation concatenates the package-controlled name, description, and command fields from Menu/<name>.json into a .desktop key-file without neutralizing newlines. In menuinst/platforms/linux.py, LinuxMenuItem._write_desktop_file() uses values from platforms/base.py::render(), while menuinst/_schema.py imposes no relevant single-line constraint. A newline in the description creates another Exec= key through Comment=, which is written after the legitimate Exec= entry. Freedesktop launchers using last-key-wins parsing can therefore execute an attacker-controlled command when a user launches the apparently legitimate shortcut. A newline in the command field is independently injectable because shlex.quote and UnixLex.quote_args protect shell arguments rather than line-based key-file syntax. User installs execute in the launching user's context, and all-users or root installs can place the poisoned shortcut system-wide in /usr/share/applications. The filename is slugified, so the demonstrated issue is content injection rather than path traversal or arbitrary-file write. Conda packages already permit install-time pre-link and post-link execution; the distinct impact is bypass of explicit anti-injection controls and stealthy, deferred, user-interactive execution. This issue is fixed in version 2.5.2.",
+    "exploited": [],
+    "references": [
+      "https://github.com/conda/menuinst/commit/3f4bac70a431a25d4f64dc3c2421bb96f917637d",
+      "https://github.com/conda/menuinst/releases/tag/2.5.2",
+      "https://github.com/conda/menuinst/security/advisories/GHSA-fqh4-w37r-x339"
+    ],
+    "fetched": "2026-12-18T21:45:59Z"
+  },
+  {
+    "id": "cve:CVE-2026-63507",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-63507",
+    "status": "Deferred",
+    "published": "2026-12-09T20:25:56.463",
+    "last_modified": "2026-12-18T21:39:00.563",
+    "cvss": 7.1,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:H",
+    "cwe": [
+      "CWE-131",
+      "CWE-248",
+      "CWE-787"
+    ],
+    "cpes": [],
+    "description": "EVerest is an EV charging software stack. Prior to 2026.02.1, the ISO 15118-20 EV-side deserialization in libiso15118 accepts a charging station's AC_ChargeLoopRes or DC_ChargeLoopRes containing MeterInfo.MeterSignature, but the CB2CPP_BYTES bounds check validates the decoded length but copies the entire fixed-size source array. In lib/everest/iso15118/include/iso15118/detail/cb_exi.hpp, CB2CPP_BYTES_IF_USED supplies a freshly constructed empty std::string for the optional MeterInfo::meter_signature. When MeterInfo.MeterSignature is present but empty, 64 bytes are copied into an empty std::string through the beginning iterator, causing stack memory corruption and denial of service of the charging session. The reachable conversion is convert_meterinfo_inverse() in src/iso15118/message/common_types.cpp, called for AC responses in message/ac_charge_loop.cpp and DC responses in message/dc_charge_loop.cpp. A malicious or compromised charging station controls the SECC-to-EV response; a nonempty signature instead raises a runtime exception and can abort the V2G process if uncaught. The empty-field variant overwrites zeroed bytes, and arbitrary code execution has not been established. This issue is fixed in version 2026.02.1.",
+    "exploited": [],
+    "references": [
+      "https://github.com/EVerest/EVerest/commit/73e421ea2e9c0c490dcce8745a5e65677f1656ca",
+      "https://github.com/EVerest/EVerest/commit/bb1999090e12bc332b6d04c86a8ca8313f0c0e49",
+      "https://github.com/EVerest/EVerest/pull/2460",
+      "https://github.com/EVerest/EVerest/pull/2464",
+      "https://github.com/EVerest/EVerest/releases/tag/2026.02.1",
+      "https://github.com/EVerest/EVerest/security/advisories/GHSA-mwr9-98r5-gcqr"
+    ],
+    "fetched": "2026-12-18T21:45:59Z"
+  },
+  {
+    "id": "cve:CVE-2026-63659",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-63659",
+    "status": "Deferred",
+    "published": "2026-12-09T20:25:59.287",
+    "last_modified": "2026-12-18T21:39:00.563",
+    "cvss": 7.4,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
+    "cwe": [
+      "CWE-295",
+      "CWE-297"
+    ],
+    "cpes": [],
+    "description": "lib60870 is a C library implementing IEC 60870-5-based protocols. Prior to 2.4.1, the mbedtls 2.x TLS backend in src/hal/tls/mbedtls/tls_mbedtls.c authenticates known certificates using compareCertificates(), which compares only crt->sig, the X.509 signatureValue, rather than the whole certificate or public key. The vulnerability is reachable by a remote TLS peer when TLSConfiguration_setAllowOnlyKnownCertificates(true) enables allowOnlyKnownCertificates=true and chainValidation=false disables chain validation. These are nondefault settings; defaults enable chainValidation and disable allowOnlyKnownCertificates. An attacker who obtains a pinned certificate's signatureValue, exposed in the peer's certificate during a handshake, can present a different certificate containing the attacker's own public key and the copied signatureValue. mbedtls_x509_crt_parse() only checks consistency of attacker-controlled signatureAlgorithm identifiers, while the certificate's signature is not cryptographically verified on this path. verifyCertificate() accepts the signatureValue match and clears verification flags, and an adequate attacker-controlled key passes the minimum-key-length gate and satisfies CertificateVerify. The peer is consequently accepted as the pinned identity without possession of the pinned peer's private key, allowing peer impersonation or a man-in-the-middle attack that compromises confidentiality and integrity. The mbedtls3 wrapper in src/hal/tls/mbedtls3/tls_mbedtls.c compares full DER data in crt->raw and is not affected; the issue is not memory corruption. This issue is fixed in version 2.4.1.",
+    "exploited": [],
+    "references": [
+      "https://github.com/mz-automation/lib60870/commit/ea0960f0119b1ad08a7be33091b34330d2738eaf",
+      "https://github.com/mz-automation/lib60870/releases/tag/v2.4.1",
+      "https://github.com/mz-automation/lib60870/security/advisories/GHSA-fc2j-39h7-c7v9"
+    ],
+    "fetched": "2026-12-18T21:45:59Z"
+  },
+  {
+    "id": "cve:CVE-2026-64674",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-64674",
+    "status": "Deferred",
+    "published": "2026-12-09T20:25:59.587",
+    "last_modified": "2026-12-18T21:39:00.563",
+    "cvss": 7.2,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:H/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-266",
+      "CWE-862"
+    ],
+    "cpes": [],
+    "description": "Cryptomator Hub is a zero-knowledge key management application for teams and organizations. Prior to 1.5.0-beta4, the emergency access endpoint that starts a recovery process only checks that the caller appears in the submitted recovered key shares, without verifying that the caller belongs to the vault's configured emergency council, that the submitted members match that council, or that the recovery data is cryptographically valid. Because the vault role filter treats any user who appears in any recovery process for a vault as an emergency council member, an authenticated user with only the baseline user role can self-enroll in a recovery process for a vault the user does not own and is not a council member of, and thereby obtain emergency access bypass rights. These rights permit reading and modifying vault membership, changing vault user roles, removing vault authorities, listing users requiring access grants, creating access tokens, and modifying vault settings. This issue is fixed in version 1.5.0-beta4.",
+    "exploited": [],
+    "references": [
+      "https://github.com/cryptomator/hub/commit/8b2f32f4c45f3c287b9bf7829a788ace4f330a04",
+      "https://github.com/cryptomator/hub/releases/tag/1.5.0-beta4",
+      "https://github.com/cryptomator/hub/releases/tag/2.0.0-rc1",
+      "https://github.com/cryptomator/hub/security/advisories/GHSA-99p9-vhhj-2x98"
+    ],
+    "fetched": "2026-12-18T21:45:59Z"
+  },
+  {
+    "id": "cve:CVE-2026-65955",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-65955",
+    "status": "Deferred",
+    "published": "2026-12-09T20:26:10.020",
+    "last_modified": "2026-12-18T21:39:00.563",
+    "cvss": 7.3,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:L",
+    "cwe": [
+      "CWE-693"
+    ],
+    "cpes": [],
+    "description": "Elida is a session-aware reverse proxy for AI agents. Prior to 0.14.2, cmd/elida/main.go constructs the policy engine with policy.NewEngine without forwarding the configured RiskLadder field in policy.Config. The zero value of policy.RiskLadderConfig leaves riskLadderEnabled false in internal/policy/policy.go, so cumulative risk scores are not updated, FlaggedSession.CurrentAction never escalates, and ShouldBlockByRisk() returns false to internal/proxy/proxy.go. The packaged configs/elida.yaml enables policy enforcement and the standard preset, and internal/config/config.go loads the configured risk thresholds, but the startup omission prevents those settings from reaching the engine. Unauthenticated network clients can repeatedly submit policy-violating requests, including prompt-injection content, through the LLM proxy without triggering the configured cumulative throttle, block, or terminate actions, enabling sustained abuse of backend LLM services. Violations are still logged and recorded even though the cumulative risk score remains zero and the escalation mechanism does not enforce the configured policy. Updating the engine through the control API in internal/control/api.go can restore the settings at runtime, but that manual workaround must be repeated after every restart. This issue is fixed in version 0.14.2.",
+    "exploited": [],
+    "references": [
+      "https://github.com/zamorofthat/elida/commit/a22e6f20d5de74e6d4eae314638d9567f21d60a5",
+      "https://github.com/zamorofthat/elida/pull/142",
+      "https://github.com/zamorofthat/elida/releases/tag/v0.14.2",
+      "https://github.com/zamorofthat/elida/security/advisories/GHSA-8w2r-hrh7-3wv5"
+    ],
+    "fetched": "2026-12-18T21:45:59Z"
+  },
+  {
+    "id": "cve:CVE-2026-62358",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-62358",
+    "status": "Deferred",
+    "published": "2026-12-09T21:41:48.850",
+    "last_modified": "2026-12-18T21:39:00.563",
+    "cvss": 7.5,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N",
+    "cwe": [
+      "CWE-347"
+    ],
+    "cpes": [],
+    "description": "secon-tool is a library and command-line tool for secure data exchange in the German health care and social affairs sector. Prior to 1.2.2, clients processing inbound signed and encrypted messages using the GKV SECON security interface accept CMS SignedData messages with an empty signerInfos set as authentic because signature verification does not require at least one signer. An attacker who knows the recipient's public encryption certificate can submit arbitrary, unauthenticated payloads that the recipient treats as signed by a trusted sender. Enrolled-sender certificate authentication at the transport layer blocks an unauthenticated outsider from reaching the verification path, but the library-level defect remains. This issue is fixed in 1.2.2.",
+    "exploited": [],
+    "references": [
+      "https://github.com/DieTechniker/secon-tool/commit/d969689080ec3fe087b903e02792dddb1522b034",
+      "https://github.com/DieTechniker/secon-tool/pull/60",
+      "https://github.com/DieTechniker/secon-tool/releases/tag/1.2.2",
+      "https://github.com/DieTechniker/secon-tool/security/advisories/GHSA-2c7x-4vwq-c58v",
+      "https://www.machinespirits.com/advisory/d8f902"
+    ],
+    "fetched": "2026-12-18T21:45:59Z"
+  },
+  {
+    "id": "cve:CVE-2026-71484",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-71484",
+    "status": "Deferred",
+    "published": "2026-12-09T21:41:49.800",
+    "last_modified": "2026-12-18T21:39:00.563",
+    "cvss": 7.3,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-94"
+    ],
+    "cpes": [],
+    "description": "ContractCase is a contract testing framework. From 0.16.0 until 0.30.0 in the case-connector package, and from 0.19.0 until 0.30.0 in the Java contract-case package, the default case-connector execution path starts a gRPC server without authentication in packages/case-connector/src/connectors/grpc/contract-case-stream.mts using ServerCredentials.createInsecure(). The server binds to IPv6 loopback [::1], with 127.0.0.1 as a fallback, and announces the port on standard output. The ContractDefinition and ContractVerification stream handlers accept LOAD_PLUGIN messages, and packages/case-connector/src/connectors/grpc/contractDefinition.ts extracts caller-controlled moduleNames without sanitization. The values pass through loadPlugin.ts and plugins.ts to BoundaryPluginLoader.loadPlugins() in packages/case-connector/src/connectors/case-boundary/internals/BoundaryPluginLoader.ts, where import() accepts module specifiers without an allowlist, scheme check, or path validation. On Node.js 16 and later, a local attacker able to reach the running server's loopback port can supply a data: URI to execute arbitrary JavaScript during ECMAScript module evaluation, before plugin-interface validation. Execution has the victim process's full operating-system privileges, enabling access to files, environment and memory secrets, file modification or deletion, and persistence or further attacks. No special configuration or further victim interaction after server startup is required; the attack is local despite the advisory's remote-code-execution terminology. This issue is fixed in 0.30.0.",
+    "exploited": [],
+    "references": [
+      "https://github.com/case-contract-testing/contract-case/commit/0e6827a13427dc469f6a0b14fe6cc8d45f34c6ea",
+      "https://github.com/case-contract-testing/contract-case/releases/tag/v0.30.0",
+      "https://github.com/case-contract-testing/contract-case/security/advisories/GHSA-q786-2x7v-hqmc",
+      "https://github.com/case-contract-testing/contract-case/security/advisories/GHSA-q786-2x7v-hqmc"
+    ],
+    "fetched": "2026-12-18T21:45:59Z"
+  },
+  {
+    "id": "cve:CVE-2026-77402",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-77402",
+    "status": "Deferred",
+    "published": "2026-12-09T21:41:50.633",
+    "last_modified": "2026-12-18T21:39:00.563",
+    "cvss": 9.8,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-22",
+      "CWE-697",
+      "CWE-73"
+    ],
+    "cpes": [],
+    "description": "Spiral Framework is a PHP framework. Prior to 3.13.1 and 3.17.1, the HTTP session component accepts an attacker-controlled sid cookie because Spiral\\Session\\Session::validID() compares the preg_match() result with !== false, accepting both a match and a non-match. Spiral\\Session\\Handler\\FileHandler::getFilename() concatenates the chosen ID into a file path without containment. In the default HTTP stack, sid is passed through verbatim and excluded from cookie encryption, so an unauthenticated request can write serialized $_SESSION data and create missing parent directories outside runtime/session using path separators and parent-directory segments. The arbitrary file write does not require application cooperation. If an application stores attacker-influenced values in the session, part of the written contents is attacker-controlled; writing a .php file into a served directory or a location later included as PHP can then lead to remote code execution. Full attacker choice of session IDs also enables session fixation. This issue is fixed in 3.13.1 and 3.17.1.",
+    "exploited": [],
+    "references": [
+      "https://github.com/spiral/framework/commit/9dafc402bbe0dc2363c503965d7db4a2b19363ea",
+      "https://github.com/spiral/framework/commit/a38d2c64f26a1204a0320958b08d616b06cb04e6",
+      "https://github.com/spiral/framework/pull/1291",
+      "https://github.com/spiral/framework/releases/tag/3.13.1",
+      "https://github.com/spiral/framework/releases/tag/3.17.1",
+      "https://github.com/spiral/framework/security/advisories/GHSA-c84m-p8px-4wpx"
+    ],
+    "fetched": "2026-12-18T21:45:59Z"
+  },
+  {
+    "id": "cve:CVE-2026-55757",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-55757",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-10T19:21:54.847",
+    "last_modified": "2026-12-18T21:37:56.610",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-22"
+    ],
+    "cpes": [],
+    "description": "Aerospike Database Server is a flash-optimized, in-memory NoSQL database. From 3.1.3 until 5.7.0.32, 7.1.0.25, 7.2.0.19, 8.0.0.17, and 8.1.2.2, the udf-remove info-protocol command on TCP port 3000 accepts path traversal sequences in its filename parameter because udf_cask_info_remove() in as/src/base/udf_cask.c passes the unvalidated name to as_smd_delete_blocking(). The System Metadata subsystem propagates the deletion to every cluster node, where the path is concatenated with the UDF directory and passed to unlink(). A remote attacker can delete files as the asd process user, causing data loss or denial of service; Community Edition requires no authentication, while Enterprise Edition requires PERM_UDF_ADMIN. This issue is fixed in versions 5.7.0.32, 7.1.0.25, 7.2.0.19, 8.0.0.17, and 8.1.2.2.",
+    "exploited": [],
+    "references": [
+      "https://aerospike.com/docs/database/release/security-bulletins/#as-2026-001",
+      "https://github.com/aerospike/aerospike-server/commit/00fda922d86a2ab385a2db885cebc8210bfd53a8",
+      "https://github.com/aerospike/aerospike-server/commit/0c884817865d34349aa2506787e629287d9ff0f5",
+      "https://github.com/aerospike/aerospike-server/commit/112fe48f1fa2ccdb526a07f099e33b787f7d354a",
+      "https://github.com/aerospike/aerospike-server/commit/3b1586c50f58a64f8911cb7a2ca8fd1dbb81db76",
+      "https://github.com/aerospike/aerospike-server/commit/b014dd487752f93d89f7a72116215e3f04b8afcd",
+      "https://github.com/aerospike/aerospike-server/security/advisories/GHSA-4fhj-cmwj-6gp8"
+    ],
+    "fetched": "2026-12-18T21:45:59Z"
+  },
+  {
+    "id": "cve:CVE-2026-55868",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-55868",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-10T19:21:54.990",
+    "last_modified": "2026-12-18T21:37:56.610",
+    "cvss": 9.1,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H",
+    "cwe": [
+      "CWE-345"
+    ],
+    "cpes": [],
+    "description": "Secure Reliable Transport (SRT) is an open source protocol and technology stack for reliable, secure, low-latency video transport. Prior to 1.5.6, an attacker who can reach a receiver's listening port, or who can observe an active session's source and destination addresses, UDP ports, and SRT socket ID and spoof packets to the receiver, can send a forged KMREQ control message that changes the receiver encryption state from SECURED to BADSECRET. The downgraded receiver accepts unencrypted data in place of the legitimate encrypted stream, enabling stream hijacking, content injection, and interruption of live media. Senders and unencrypted sessions are not affected, and private connectivity, segmentation, and anti-spoofing controls reduce exposure. This issue is fixed in version 1.5.6.",
+    "exploited": [],
+    "references": [
+      "https://github.com/Haivision/srt/commit/c63c311e88aa55e430e3b7d94b89d790994f88c4",
+      "https://github.com/Haivision/srt/pull/3345",
+      "https://github.com/Haivision/srt/releases/tag/v1.5.6",
+      "https://github.com/Haivision/srt/security/advisories/GHSA-4mc6-qmpp-g7gw",
+      "https://srtalliance.org/srt-alliance-security-advisory",
+      "https://www.haivision.com/product-bulletin-srt-security-advisory"
+    ],
+    "fetched": "2026-12-18T21:45:59Z"
+  },
+  {
+    "id": "cve:CVE-2026-57482",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-57482",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-10T19:21:55.410",
+    "last_modified": "2026-12-18T21:37:56.610",
+    "cvss": 9.3,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-22"
+    ],
+    "cpes": [],
+    "description": "Aerospike Database Server is a flash-optimized, in-memory NoSQL database. From 3.1.3 until 5.7.0.32, 7.1.0.25, 7.2.0.19, 8.0.0.17, and 8.1.2.2, the udf-put info-protocol command on TCP port 3000 accepts path traversal sequences in its filename parameter because udf_cask_info_put() in as/src/base/udf_cask.c checks only whether the name contains a dot. The attacker-controlled write is propagated through the System Metadata subsystem, where udf_cask_smd_accept_cb() writes the supplied content on every cluster node. A remote attacker can write arbitrary files as the asd process user; Community Edition requires no authentication, while Enterprise Edition requires PERM_UDF_ADMIN. This issue is fixed in versions 5.7.0.32, 7.1.0.25, 7.2.0.19, 8.0.0.17, and 8.1.2.2.",
+    "exploited": [],
+    "references": [
+      "https://aerospike.com/docs/database/release/security-bulletins/#as-2026-001",
+      "https://github.com/aerospike/aerospike-server/commit/00fda922d86a2ab385a2db885cebc8210bfd53a8",
+      "https://github.com/aerospike/aerospike-server/commit/0c884817865d34349aa2506787e629287d9ff0f5",
+      "https://github.com/aerospike/aerospike-server/commit/112fe48f1fa2ccdb526a07f099e33b787f7d354a",
+      "https://github.com/aerospike/aerospike-server/commit/3b1586c50f58a64f8911cb7a2ca8fd1dbb81db76",
+      "https://github.com/aerospike/aerospike-server/commit/b014dd487752f93d89f7a72116215e3f04b8afcd",
+      "https://github.com/aerospike/aerospike-server/security/advisories/GHSA-qp22-87wx-g4c3"
+    ],
+    "fetched": "2026-12-18T21:45:59Z"
+  },
+  {
+    "id": "cve:CVE-2026-63007",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-63007",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-10T19:21:55.750",
+    "last_modified": "2026-12-18T21:37:56.610",
+    "cvss": 8.1,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
+    "cwe": [
+      "CWE-639",
+      "CWE-862"
+    ],
+    "cpes": [],
+    "description": "Uyuni is an open-source systems management and configuration platform. Prior to 4.3.92-0, 5.1.28-0, and 5.2.19-0, the public formula.setFormulasOfGroup and formula.getCombinedFormulaDataByServerIds methods exposed through /rpc/api require a session key but omit the object-level organization and permission checks used by sibling formula methods. In java/core/src/main/java/com/redhat/rhn/frontend/xmlrpc/formula/FormulaHandler.java, formula.setFormulasOfGroup accepts an unscoped server-group identifier and can change another organization formula assignments and trigger a pillar refresh for its managed systems. FormulaManager.getCombinedFormulaDataForSystems resolves supplied server identifiers without per-system authorization, allowing formula and Salt pillar data that may contain secrets to be returned across organization boundaries. This issue is fixed in versions 4.3.92-0, 5.1.28-0, and 5.2.19-0.",
+    "exploited": [],
+    "references": [
+      "https://github.com/uyuni-project/uyuni/commit/e51364ee2a29d23e81ff393c2f7bf6979c92f325",
+      "https://github.com/uyuni-project/uyuni/pull/12209",
+      "https://github.com/uyuni-project/uyuni/security/advisories/GHSA-6544-8pr9-fhf4"
+    ],
+    "fetched": "2026-12-18T21:45:59Z"
+  },
+  {
+    "id": "cve:CVE-2026-63631",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-63631",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-10T19:21:56.280",
+    "last_modified": "2026-12-18T21:37:56.610",
+    "cvss": 9.9,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:L",
+    "cwe": [
+      "CWE-668",
+      "CWE-862",
+      "CWE-923"
+    ],
+    "cpes": [],
+    "description": "Kubeflow Model Registry provides a central interface for indexing and managing machine learning models, versions, and artifact metadata. Prior to 0.3.11 , the core REST server relies on manifests/kustomize/options/istio/istio-authorization-policy.yaml for tenant isolation, but the policy allows any in-mesh caller with a nonempty Authorization header and no kubeflow-userid header, without constraining the source principal or namespace or validating the token. Because the server performs no application-layer authorization, an unprivileged pod in another tenant can use its own ServiceAccount token to read, modify, archive, or remove registered models, versions, and artifacts, including changing a ModelArtifact URI used by serving runtimes. This issue is fixed in0.3.11.",
+    "exploited": [],
+    "references": [
+      "https://github.com/kubeflow/hub/commit/4bbb86556300f8708eabe13abdd08e7124aececf",
+      "https://github.com/kubeflow/hub/pull/2941",
+      "https://github.com/kubeflow/hub/releases/tag/py-v0.3.11",
+      "https://github.com/kubeflow/hub/security/advisories/GHSA-r7g8-78wq-m666"
+    ],
+    "fetched": "2026-12-18T21:45:59Z"
+  },
+  {
+    "id": "cve:CVE-2026-77279",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-77279",
+    "status": "Deferred",
+    "published": "2026-12-11T22:18:24.127",
+    "last_modified": "2026-12-18T21:39:00.563",
+    "cvss": 9.4,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:L/A:H",
+    "cwe": [
+      "CWE-400",
+      "CWE-73",
+      "CWE-918"
+    ],
+    "cpes": [],
+    "description": "OpenDJ is an LDAPv3 compliant directory service. Prior to 5.1.2, the DSMLv2 SOAP gateway, opendj-dsml-servlet, dereferences attacker-supplied xsd:anyURI values server-side without a scheme allowlist, egress filtering or a size cap, and is reachable without authentication by default. A remote unauthenticated attacker can submit a DSML add or modify request containing a URI that causes server-side requests to internal services and cloud metadata endpoints. The same dereferencing operation permits local file disclosure through file: URIs and memory-exhaustion denial of service through unbounded response reads. This issue is fixed in version 5.1.2.",
+    "exploited": [],
+    "references": [
+      "https://github.com/OpenIdentityPlatform/OpenDJ/commit/131e8576dcf3613f944c3e02527959bbf52370c3",
+      "https://github.com/OpenIdentityPlatform/OpenDJ/releases/tag/5.1.2",
+      "https://github.com/OpenIdentityPlatform/OpenDJ/security/advisories/GHSA-68r5-9hpg-7qw9"
+    ],
+    "fetched": "2026-12-18T21:45:59Z"
   }
 ]
