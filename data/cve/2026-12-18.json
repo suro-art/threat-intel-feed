@@ -9020,5 +9020,119 @@
     ],
     "fetched": "2026-12-18T18:45:59Z",
     "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-129213",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-129213",
+    "status": "Analyzed",
+    "published": "2026-12-08T18:21:15.137",
+    "last_modified": "2026-12-18T18:48:17.870",
+    "cvss": 8.1,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-125"
+    ],
+    "cpes": [
+      "microsoft:365_apps",
+      "microsoft:office_2021",
+      "microsoft:office_2024"
+    ],
+    "description": "Out-of-bounds read in Microsoft Office Visio allows an unauthorized attacker to execute code over a network.",
+    "exploited": [],
+    "references": [
+      "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-129213"
+    ],
+    "fetched": "2026-12-18T19:01:30Z",
+    "changes": "NVD Initial Analysis: added CVSS V3.1 score, affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-130213",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-130213",
+    "status": "Analyzed",
+    "published": "2026-12-08T18:21:42.763",
+    "last_modified": "2026-12-18T19:01:29.803",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-122"
+    ],
+    "cpes": [
+      "microsoft:365_apps",
+      "microsoft:microsoft_365",
+      "microsoft:office_2021",
+      "microsoft:office_2024",
+      "microsoft:office_online_server"
+    ],
+    "description": "Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
+    "exploited": [],
+    "references": [
+      "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130213"
+    ],
+    "fetched": "2026-12-18T19:01:30Z",
+    "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-130214",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-130214",
+    "status": "Analyzed",
+    "published": "2026-12-08T18:21:42.937",
+    "last_modified": "2026-12-18T18:58:28.023",
+    "cvss": 7.5,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-415"
+    ],
+    "cpes": [
+      "microsoft:365_apps",
+      "microsoft:microsoft_365",
+      "microsoft:office_2021",
+      "microsoft:office_2024",
+      "microsoft:office_online_server"
+    ],
+    "description": "Double free in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
+    "exploited": [],
+    "references": [
+      "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130214"
+    ],
+    "fetched": "2026-12-18T19:01:30Z",
+    "changes": "NVD Initial Analysis: added CVSS V3.1 score, affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-130215",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-130215",
+    "status": "Analyzed",
+    "published": "2026-12-08T18:21:43.103",
+    "last_modified": "2026-12-18T18:55:08.433",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-908"
+    ],
+    "cpes": [
+      "microsoft:365_apps",
+      "microsoft:microsoft_365",
+      "microsoft:office_2021",
+      "microsoft:office_2024",
+      "microsoft:office_online_server"
+    ],
+    "description": "Use of uninitialized resource in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
+    "exploited": [],
+    "references": [
+      "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130215"
+    ],
+    "fetched": "2026-12-18T19:01:30Z",
+    "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
   }
 ]
