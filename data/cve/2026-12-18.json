@@ -5622,5 +5622,411 @@
     ],
     "fetched": "2026-12-18T15:01:28Z",
     "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-132444",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-132444",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-14T22:18:30.767",
+    "last_modified": "2026-12-18T15:18:18.537",
+    "cvss": 7.1,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:N",
+    "cwe": [
+      "CWE-862"
+    ],
+    "cpes": [],
+    "description": "This issue was addressed with improved checks. This issue is fixed in macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. An app may be able to capture a user's screen.",
+    "exploited": [],
+    "references": [
+      "https://support.apple.com/en-us/150143",
+      "https://support.apple.com/en-us/150144",
+      "https://support.apple.com/en-us/150145"
+    ],
+    "fetched": "2026-12-18T15:31:15Z",
+    "changes": "134c704f-9b21-4f2e-91b3-4a467353bcc0 CVE Modified: added CVSS V3.1 score, weakness (CWE), SSVC"
+  },
+  {
+    "id": "cve:CVE-2026-142567",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-142567",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-16T10:17:49.420",
+    "last_modified": "2026-12-18T15:18:19.837",
+    "cvss": 7.5,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+    "cwe": [
+      "CWE-681"
+    ],
+    "cpes": [],
+    "description": "Logic in compat_memory_op() takes the guest 32bit data format, converts\nit to the 64bit format to pass to the native do_memory_op() hypercall,\nthen converts the results back to the guest's 32bit format.  One check\nit makes is to confirm that no truncation has occurred.\n\nUsage of the XENMEM_increase_reservation in 32bit HVM or PVH mode can\nhit a stale check inside of Xen.",
+    "exploited": [],
+    "references": [
+      "https://xenbits.xenproject.org/xsa/advisory-550.html",
+      "http://www.openwall.com/lists/oss-security/2026/12/11/40",
+      "http://xenbits.xen.org/xsa/advisory-550.html"
+    ],
+    "fetched": "2026-12-18T15:31:15Z"
+  },
+  {
+    "id": "cve:CVE-2026-142568",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-142568",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-16T10:17:49.530",
+    "last_modified": "2026-12-18T15:18:20.007",
+    "cvss": 7.5,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+    "cwe": [
+      "CWE-476"
+    ],
+    "cpes": [],
+    "description": "Xen uses the x86 emulator for various cases when a PV guest hits a\nfault.  Two paths did not set up the input state for the emulator\ncorrectly, causing the emulator to fall over a NULL pointer.",
+    "exploited": [],
+    "references": [
+      "https://xenbits.xenproject.org/xsa/advisory-551.html",
+      "http://www.openwall.com/lists/oss-security/2026/12/11/39",
+      "http://xenbits.xen.org/xsa/advisory-551.html"
+    ],
+    "fetched": "2026-12-18T15:31:15Z"
+  },
+  {
+    "id": "cve:CVE-2026-142569",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-142569",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-16T10:17:49.650",
+    "last_modified": "2026-12-18T15:18:20.170",
+    "cvss": 7.5,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+    "cwe": [
+      "CWE-362"
+    ],
+    "cpes": [],
+    "description": "x86 guests can register, for each vCPU, an area of their memory which\nXen keeps updated with time information.  A guest can modify the\nregistration for one vCPU from another vCPU, resulting in an update to\nthe time information in the area.  If multiple modifications rate, the\nnew contents can be written into an address which has been unmapped, or\nreused for a new purpose.",
+    "exploited": [],
+    "references": [
+      "https://xenbits.xenproject.org/xsa/advisory-552.html",
+      "http://www.openwall.com/lists/oss-security/2026/12/15/45",
+      "http://xenbits.xen.org/xsa/advisory-552.html"
+    ],
+    "fetched": "2026-12-18T15:31:15Z"
+  },
+  {
+    "id": "cve:CVE-2026-136824",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-136824",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-16T14:20:00.453",
+    "last_modified": "2026-12-18T15:18:19.187",
+    "cvss": 9.8,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-372"
+    ],
+    "cpes": [],
+    "description": "(Incomplete Internal State Distinction) vulnerability in Apache Tomcat when processing WebSocket messages using permessage-deflate and a message is received for which the application has not configured a handler.\n\n\n\nThis issue affects Apache Tomcat: from 11.0.0-M1 through 11.0.29, from 10.1.0-M1 through 10.1.62, from 9.0.0.M1 through 9.0.124.\n\n\n\nThe following versions were EOL at the time the CVE was created but are \nknown to be affected: from 8.5.0 through 8.5.100, from 7.0.56 through 7.0.109. Older unsupported versions may also be affected.\n\n\n\nUsers are recommended to upgrade to version 11.0.30, 10.1.63, 9.0.125, which fix the issue.",
+    "exploited": [],
+    "references": [
+      "https://lists.apache.org/thread.html/9h2rs79qtfkqwj4sbxw5fph06rq7wljq",
+      "http://www.openwall.com/lists/oss-security/2026/12/15/38"
+    ],
+    "fetched": "2026-12-18T15:31:15Z"
+  },
+  {
+    "id": "cve:CVE-2026-154490",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-154490",
+    "status": "Received",
+    "published": "2026-12-16T21:22:29.850",
+    "last_modified": "2026-12-18T15:18:31.997",
+    "cvss": 7.5,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+    "cwe": [
+      "CWE-20",
+      "CWE-400",
+      "CWE-770"
+    ],
+    "cpes": [],
+    "description": "In containerd 2.2 before 2.2.10, 2.3 before 2.3.7 and 2.4 before 2.4.2, a registry can crash the containerd daemon during an image pull when parallel layer fetch is enabled. A crafted Content-Length header in the registry's response causes an unhandled memory allocation panic. Only configurations that enable parallel layer fetch by setting concurrent_layer_fetch_buffer are affected; it is disabled by default. The crash interrupts in-flight container operations and blocks new pod startup until containerd is restarted. Running containers are not affected.",
+    "exploited": [],
+    "references": [
+      "https://github.com/containerd/containerd/commit/44fd201a89b74fb0f7f41b95ec4622ebd38571f0",
+      "https://github.com/containerd/containerd/commit/70c8ae49e440c62ab1797a144ede5cd75f4b46e7",
+      "https://github.com/containerd/containerd/commit/9621a5f9cd80984d2a821e4229b7c632e28e1dd8",
+      "https://github.com/containerd/containerd/releases/tag/v2.2.10",
+      "https://github.com/containerd/containerd/releases/tag/v2.3.7",
+      "https://github.com/containerd/containerd/releases/tag/v2.4.2",
+      "https://github.com/containerd/containerd/security/advisories/GHSA-8647-2jxj-p2rc"
+    ],
+    "fetched": "2026-12-18T15:31:15Z"
+  },
+  {
+    "id": "cve:CVE-2026-114587",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-114587",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-18T15:18:17.420",
+    "last_modified": "2026-12-18T15:18:17.577",
+    "cvss": 7.1,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:H",
+    "cwe": [
+      "CWE-787"
+    ],
+    "cpes": [],
+    "description": "The MCP251xFD CAN driver (drivers/can/can_mcp251xfd.c) copies the raw 4-bit DLC from a received RX object into struct can_frame in mcp251xfd_rxobj_to_canframe() without clamping it for classic (non-FD) frames. ISO 11898-1 permits classic frames with a DLC of 9 to 15, which carry only 8 data bytes, and the controller reports such a DLC unchanged. The driver bounds its own memcpy() but delivers the frame to receive callbacks with dlc still set to 9..15.\n\nWith CONFIG_CAN_FD_MODE disabled (the default), frame->data is 8 bytes but can_dlc_to_bytes() returns up to 64. The ISO-TP receiver (subsys/canbus/isotp) trusts this length. In process_ff_sf() a First Frame with DLC 15 copies 63-64 bytes, and a Single Frame copies up to 15 bytes, from the 8-byte frame into an 8-byte buffer from isotp_rx_sf_ff_pool. net_buf_add_mem() only asserts on tailroom unless CONFIG_NET_BUF_HARDENING is enabled. In process_cf() up to 63 bytes are read from the 8-byte frame into the reassembled message.\n\nAny node able to transmit on the CAN bus can send a single classic frame with DLC 15 to an ISO-TP-bound identifier. This causes an out-of-bounds read of the driver thread's stack and an out-of-bounds write of up to ~56 bytes past a static network buffer. Memory corruption can crash or destabilize the device, and stack contents leak into ISO-TP messages delivered to the application. With CONFIG_CAN_FD_MODE enabled, buffers are 64 bytes and the impact is limited to stale RX FIFO data being copied into the frame.\n\nThe fix clamps the DLC of frames without the FDF flag to 8, so the reported DLC matches the data actually copied.",
+    "exploited": [],
+    "references": [
+      "https://github.com/zephyrproject-rtos/zephyr/commit/0f4ec187db7692dcdf72bfa0bc921a0550d3410a",
+      "https://github.com/zephyrproject-rtos/zephyr/security/advisories/GHSA-82mw-wc2v-g455"
+    ],
+    "fetched": "2026-12-18T15:31:15Z"
+  },
+  {
+    "id": "cve:CVE-2026-114588",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-114588",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-18T15:18:17.610",
+    "last_modified": "2026-12-18T15:18:17.760",
+    "cvss": 7.0,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-415"
+    ],
+    "cpes": [],
+    "description": "The Ambiq Apollo510 I2S driver (drivers/i2s/i2s_ambiq.c) has a double free. i2s_ambiq_write() waits for a free DMA buffer with k_sem_take() and a fixed 100 ms timeout, but ignores the result. On timeout it still copies the caller's block into the DMA buffer, frees the block with k_mem_slab_free(), and returns -EAGAIN. The generic i2s_buf_write() implementation (z_impl_i2s_buf_write() and the user-mode handler z_vrfy_i2s_buf_write()) follows the I2S API contract and frees the block again whenever i2s_write() fails. The same slab block is therefore freed twice.\n\nThe timeout is easy to trigger. tx_ready_sem starts with a count of one and is replenished only by the TX DMA completion interrupt, so a second i2s_buf_write() before the stream is started times out. The same happens while running when DMA does not complete within 100 ms, for example with long blocks or when an external clock master stops BCLK in slave mode. i2s_buf_write is a system call, so on builds with CONFIG_USERSPACE a user-mode thread that has been granted the I2S device can trigger the double free in kernel context.\n\nk_mem_slab_free() does not detect double frees. The double free corrupts the slab free list into a self-loop and underflows num_used, so later allocations hand the same block to several owners at once. Because z_vrfy_i2s_buf_write() copies user data into the allocated block, concurrent user threads can overwrite the free-list link and steer a later allocation, and the kernel's copy of user data, to an attacker-chosen address. This can lead to kernel memory corruption and privilege escalation from user mode. On builds without userspace the effect is memory corruption and denial of service.",
+    "exploited": [],
+    "references": [
+      "https://github.com/zephyrproject-rtos/zephyr/commit/13e6301d42bf71c57b2bc8fff06d23a97e8316f7",
+      "https://github.com/zephyrproject-rtos/zephyr/security/advisories/GHSA-gp59-hpw4-fp3r"
+    ],
+    "fetched": "2026-12-18T15:31:15Z"
+  },
+  {
+    "id": "cve:CVE-2026-132058",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-132058",
+    "status": "Received",
+    "published": "2026-12-18T15:18:18.023",
+    "last_modified": "2026-12-18T15:18:18.023",
+    "cvss": 10.0,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-502"
+    ],
+    "cpes": [],
+    "description": "Perfex CRM is vulnerable to insecure deserialization of untrusted data at the /admin/authentication/ endpoint. The autologin (\"remember me\") cookie is passed to PHP's unserialize() before authentication, which allows an unauthenticated remote attacker to submit a crafted cookie and execute arbitrary code, leading to Remote Code Execution.\n\n\n\n\nThe issue was fixed in 3.4.1. The vendor recommends upgrading to the latest release, 3.4.2, which includes other fixes as well.",
+    "exploited": [],
+    "references": [
+      "https://cert.pl/posts/2026/12/CVE-2026-132058",
+      "https://perfexcrm.com/",
+      "https://perfexcrm.com/docs/classic/3.x/changelog/version-3-4-1-security-maintenance-release"
+    ],
+    "fetched": "2026-12-18T15:31:15Z"
+  },
+  {
+    "id": "cve:CVE-2026-146868",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-146868",
+    "status": "Received",
+    "published": "2026-12-18T15:18:20.373",
+    "last_modified": "2026-12-18T15:18:20.373",
+    "cvss": 9.9,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-434"
+    ],
+    "cpes": [],
+    "description": "An arbitrary file upload vulnerability in the MiCollab Client Service component of Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) could allow an authenticated attacker to upload a crafted file due to insufficient validation of uploaded content. A successful exploit could allow an attacker to execute arbitrary code within the context of the web server, potentially allowing access to sensitive information, modification of system configuration and application data, and disruption of services, with potential impacts on the confidentiality, integrity and availability of the system. This vulnerability affects MiCollab through 10.3 (10.3.0.18) and MiVoice Business Solution Virtual Instance (MiVB SVI) through 2.1 (2.1.0.9). It was exploited in the wild in December 2026.",
+    "exploited": [
+      "exploited in the wild"
+    ],
+    "references": [
+      "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015"
+    ],
+    "fetched": "2026-12-18T15:31:15Z"
+  },
+  {
+    "id": "cve:CVE-2026-153052",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-153052",
+    "status": "Deferred",
+    "published": "2026-12-18T15:18:30.623",
+    "last_modified": "2026-12-18T15:18:30.820",
+    "cvss": 7.5,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+    "cwe": [
+      "CWE-770"
+    ],
+    "cpes": [],
+    "description": "Allocation of resources without limits or throttling in pre-authentication API handling in LXD allows an unauthenticated remote client to cause a denial of service through excessive CPU, memory, or disk consumption via unbounded processing of client certificates, tokens, or OIDC callbacks.",
+    "exploited": [],
+    "references": [
+      "https://github.com/canonical/lxd/security/advisories/GHSA-vqjf-3g4w-qff3"
+    ],
+    "fetched": "2026-12-18T15:31:15Z"
+  },
+  {
+    "id": "cve:CVE-2026-155117",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-155117",
+    "status": "Received",
+    "published": "2026-12-18T15:18:32.153",
+    "last_modified": "2026-12-18T15:18:32.153",
+    "cvss": 7.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-426"
+    ],
+    "cpes": [],
+    "description": "A vulnerability in the NuPoint Unified Messaging (NPM) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an authenticated attacker with local access to execute arbitrary commands with elevated privileges due to improper validation of externally supplied configuration files. A successful exploit could allow the attacker to access sensitive information, modify system configuration and application data, and disrupt services, with impacts to the confidentiality, integrity, and availability of the system. It was exploited in the wild in December 2026.",
+    "exploited": [
+      "exploited in the wild"
+    ],
+    "references": [
+      "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015"
+    ],
+    "fetched": "2026-12-18T15:31:15Z"
+  },
+  {
+    "id": "cve:CVE-2026-155119",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-155119",
+    "status": "Received",
+    "published": "2026-12-18T15:18:32.330",
+    "last_modified": "2026-12-18T15:18:32.330",
+    "cvss": 9.8,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-78"
+    ],
+    "cpes": [],
+    "description": "A command injection vulnerability in the NuPoint Unified Messaging (NPM) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated attacker to execute arbitrary commands within the context of the system due to insufficient parameter sanitization in a user-directory search function. A successful exploit could allow the attacker to achieve remote code execution, with impacts to the confidentiality, integrity, and availability of the system.",
+    "exploited": [],
+    "references": [
+      "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015"
+    ],
+    "fetched": "2026-12-18T15:31:15Z"
+  },
+  {
+    "id": "cve:CVE-2026-155120",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-155120",
+    "status": "Received",
+    "published": "2026-12-18T15:18:32.517",
+    "last_modified": "2026-12-18T15:18:32.517",
+    "cvss": 10.0,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:H/A:H",
+    "cwe": [
+      "CWE-78"
+    ],
+    "cpes": [],
+    "description": "A command injection vulnerability in the NuPoint Unified Messaging (NPM) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated attacker to execute arbitrary commands within the context of the system due to insufficient parameter sanitization. A successful exploit could allow the attacker to achieve remote code execution, with impacts to the integrity and availability of the system.",
+    "exploited": [],
+    "references": [
+      "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015"
+    ],
+    "fetched": "2026-12-18T15:31:15Z"
+  },
+  {
+    "id": "cve:CVE-2026-155121",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-155121",
+    "status": "Received",
+    "published": "2026-12-18T15:18:32.687",
+    "last_modified": "2026-12-18T15:18:32.687",
+    "cvss": 10.0,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-78"
+    ],
+    "cpes": [],
+    "description": "A command injection vulnerability in the NuPoint Unified Messaging (NPM) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated attacker to execute arbitrary commands within the context of the system due to insufficient parameter sanitization in user and mailbox management functions. A successful exploit could allow the attacker to achieve remote code execution, with impacts to the confidentiality, integrity, and availability of the system.",
+    "exploited": [],
+    "references": [
+      "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015"
+    ],
+    "fetched": "2026-12-18T15:31:15Z"
+  },
+  {
+    "id": "cve:CVE-2026-155683",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-155683",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-18T15:18:33.510",
+    "last_modified": "2026-12-18T15:18:33.667",
+    "cvss": 7.3,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-93"
+    ],
+    "cpes": [],
+    "description": "A flaw was found in accountsservice. An authenticated local user can exploit this vulnerability by submitting password data containing line break characters to the D-Bus (Desktop Bus) system service. Because the application fails to validate input before passing it to the underlying account management tool, the injected characters allow modifying password records for arbitrary accounts. This enables a local user to bypass authorization checks and escalate privileges to root.",
+    "exploited": [],
+    "references": [
+      "https://access.redhat.com/security/cve/CVE-2026-155683",
+      "https://bugzilla.redhat.com/show_bug.cgi?id=2602849",
+      "https://gitlab.freedesktop.org/accountsservice/accountsservice/-/merge_requests/191",
+      "https://gitlab.freedesktop.org/accountsservice/accountsservice/-/work_items/148"
+    ],
+    "fetched": "2026-12-18T15:31:15Z"
+  },
+  {
+    "id": "cve:CVE-2026-155719",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-155719",
+    "status": "Received",
+    "published": "2026-12-18T15:18:33.813",
+    "last_modified": "2026-12-18T15:18:33.813",
+    "cvss": 8.6,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:P/VC:H/VI:H/VA:H/SC:L/SI:L/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-79"
+    ],
+    "cpes": [],
+    "description": "The XWiki ShowHide Macro is an extension that shows and hides content with simple animations. It is not bundled with XWiki Standard by default and must be installed manually: only instances where it is installed are affected.\n\n\n\nAny user with edit rights on a page can perform a stored cross-site scripting attack by inserting a showhide macro with crafted parameters. All versions of the extension before 2.2 are affected.\n\n\n\nThe vulnerability has been patched in version 2.2 of the extension.\n\n\n\nThe patch from commit  9af4490 https://github.com/xwiki-contrib/macro-showhide/commit/9af4490d8dfded4d228832faa1ad48c1af927d4d  can be applied manually by editing the Macros.ShowHideMacro page.",
+    "exploited": [],
+    "references": [
+      "https://github.com/xwiki-contrib/macro-showhide/commit/9af4490d8dfded4d228832faa1ad48c1af927d4d",
+      "https://github.com/xwiki-contrib/macro-showhide/security/advisories/GHSA-7gjr-m25f-xqg2",
+      "https://jira.xwiki.org/browse/SHMACRO-12",
+      "https://www.xwiki.org/xwiki/bin/view/SecurityAdvisoryApplication/DisclosedEntries/GHSA-7gjr-m25f-xqg2"
+    ],
+    "fetched": "2026-12-18T15:31:15Z"
   }
 ]
