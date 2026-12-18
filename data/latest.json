@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T12:31:16Z",
+  "generated": "2026-12-18T12:45:56Z",
   "window_hours": 24,
   "news": [
     {
@@ -295,23 +295,40 @@
       "fetched": "2026-12-18T12:31:16Z"
     },
     {
-      "id": "news:6cca1163f5649186",
+      "id": "news:cc0805a8f1cfd995",
       "type": "news",
-      "source": "SecurityWeek",
-      "title": "US Justice Department Reportedly Hacked via NemesIIS Vulnerability",
-      "url": "https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/",
-      "published": "2026-12-17T12:34:51Z",
-      "summary": "Hackers reportedly exploited NemesIIS to breach a DOJ crisis communications system and steal backups of eight of its databases. The post US Justice Department Reportedly Hacked via NemesIIS Vulnerability appeared first on SecurityWeek .",
+      "source": "The Hacker News",
+      "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
+      "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+      "published": "2026-12-18T12:02:23Z",
+      "summary": "Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its master key, the project's maintainers disclosed today in five security advisories. LiteLLM is an open-source AI gateway that sits between a company's applications and its AI model providers, holding the keys for those",
       "exploited": [],
-      "tags": [
-        "Government",
-        "Vulnerabilities",
-        "data breach",
-        "DOJ",
-        "Featured",
-        "Justice Department"
-      ],
-      "fetched": "2026-12-17T12:45:55Z"
+      "tags": [],
+      "fetched": "2026-12-18T12:45:56Z"
+    },
+    {
+      "id": "news:f2b31041d236f9a1",
+      "type": "news",
+      "source": "The Hacker News",
+      "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
+      "url": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
+      "published": "2026-12-18T11:37:38Z",
+      "summary": "A suspected Iranian cyber espionage campaign has leveraged fake Atlantic Council and CBS News pages to host macOS and Windows backdoors, according to new findings from Iru. It's assessed that the goal of the campaign is to target think-tank fellows, former officials, and outside experts. First signs of the activity were recorded in July 2026. \"The July and December infrastructure point to the",
+      "exploited": [],
+      "tags": [],
+      "fetched": "2026-12-18T12:45:56Z"
+    },
+    {
+      "id": "news:f820ea709164325d",
+      "type": "news",
+      "source": "The Hacker News",
+      "title": "How to Prove Your AI Guardrails Stop Real Attacks",
+      "url": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
+      "published": "2026-12-18T11:25:19Z",
+      "summary": "Security teams test their firewalls, EDR systems, and email gateways on a schedule, because experience has taught them that a configured control is not necessarily an effective one. The controls around AI applications haven't progressed to the same standard yet. Most went into production configured, switched on, and reported as done, without facing a real prompt injection or jailbreak. And",
+      "exploited": [],
+      "tags": [],
+      "fetched": "2026-12-18T12:45:56Z"
     },
     {
       "id": "news:dacd627925a21f3d",
@@ -29557,6 +29574,26 @@
       "fetched": "2026-12-18T00:01:48Z"
     },
     {
+      "id": "osv:MAL-2026-22036",
+      "type": "osv",
+      "source": "OSV.dev",
+      "osv_id": "MAL-2026-22036",
+      "ecosystem": "npm",
+      "packages": [
+        "f0-content-parser"
+      ],
+      "malicious": true,
+      "severity": "MALICIOUS",
+      "aliases": [
+        "GHSA-7375-c48v-92mx"
+      ],
+      "title": "Malicious code in f0-content-parser (npm)",
+      "description": "--- _-= Per source details. Do not edit below this line.=-_ ## Source: ghsa-malware (10d9c18776bd891a0cbfcdff0abb26167bd2529973069a97fcfe596f9096fe2d) Any computer that has this package installed or running should be considered fully compromised. All secrets and keys stored on that computer should be rotated immediately from a different computer. The package should be removed, but as full control of the computer may have been given to an outside entity, there is no guarantee that removing the package will remove all malicious software resulting from installing it.",
+      "published": "2026-12-18T12:17:19Z",
+      "url": "https://osv.dev/vulnerability/MAL-2026-22036",
+      "fetched": "2026-12-18T12:45:56Z"
+    },
+    {
       "id": "osv:GHSA-w8m6-r35w-9xrq",
       "type": "osv",
       "source": "OSV.dev",
@@ -29578,9 +29615,9 @@
     }
   ],
   "counts": {
-    "news": 67,
+    "news": 69,
     "cve": 1178,
-    "osv": 2
+    "osv": 3
   },
   "briefings": []
 }
