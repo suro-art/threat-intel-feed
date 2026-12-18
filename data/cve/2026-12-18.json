@@ -670,5 +670,408 @@
       "https://github.com/dcostenco/prism-coder/security/advisories/GHSA-g3wf-5xg2-c4vh"
     ],
     "fetched": "2026-12-18T01:31:04Z"
+  },
+  {
+    "id": "cve:CVE-2026-134913",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-134913",
+    "status": "Received",
+    "published": "2026-12-18T02:17:43.750",
+    "last_modified": "2026-12-18T02:17:43.750",
+    "cvss": 8.5,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:A/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-78"
+    ],
+    "cpes": [],
+    "description": "Yamaha wireless LAN access points contain an OS command injection vulnerability, which may allow an attacker who logged in to WebGUI to execute an arbitrary OS command by sending a specially crafted request.",
+    "exploited": [],
+    "references": [
+      "https://jvn.jp/en/jp/JVN33903110/",
+      "https://www.rtpro.yamaha.co.jp/RT/FAQ/Security/JVN33903110.html"
+    ],
+    "fetched": "2026-12-18T02:31:29Z"
+  },
+  {
+    "id": "cve:CVE-2026-141259",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-141259",
+    "status": "Received",
+    "published": "2026-12-18T02:17:44.830",
+    "last_modified": "2026-12-18T02:17:44.830",
+    "cvss": 8.5,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:A/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-121"
+    ],
+    "cpes": [],
+    "description": "Yamaha wireless LAN access points contain a stack-based buffer overflow vulnerability, which may allow an attacker who logged in to WebGUI to execute arbitrary code or cause a denial-of-service (DoS) condition by sending a specially crafted request.",
+    "exploited": [],
+    "references": [
+      "https://jvn.jp/en/jp/JVN33903110/",
+      "https://www.rtpro.yamaha.co.jp/RT/FAQ/Security/JVN33903110.html"
+    ],
+    "fetched": "2026-12-18T02:31:29Z"
+  },
+  {
+    "id": "cve:CVE-2026-142779",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-142779",
+    "status": "Received",
+    "published": "2026-12-18T02:17:44.993",
+    "last_modified": "2026-12-18T02:17:44.993",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:A/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-288"
+    ],
+    "cpes": [],
+    "description": "Authentication bypass using an alternate path or channel issue exists in Yamaha wireless LAN access points, which may allow an attacker who can access WebGUI to operate WebGUI without authentication.",
+    "exploited": [],
+    "references": [
+      "https://jvn.jp/en/jp/JVN33903110/",
+      "https://www.rtpro.yamaha.co.jp/RT/FAQ/Security/JVN33903110.html"
+    ],
+    "fetched": "2026-12-18T02:31:29Z"
+  },
+  {
+    "id": "cve:CVE-2026-149754",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-149754",
+    "status": "Received",
+    "published": "2026-12-18T02:17:45.360",
+    "last_modified": "2026-12-18T02:17:45.360",
+    "cvss": 8.5,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:A/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-489"
+    ],
+    "cpes": [],
+    "description": "WLX202 contains an active debug code vulnerability. If a logged-in user who knows how to use the debug function accesses the device's WebGUI, the function can be enabled by performing specific operations, and as a result, an arbitrary OS command may be executed and/or configuration settings of the device may be altered.",
+    "exploited": [],
+    "references": [
+      "https://jvn.jp/en/jp/JVN33903110/",
+      "https://www.rtpro.yamaha.co.jp/RT/FAQ/Security/JVN33903110.html"
+    ],
+    "fetched": "2026-12-18T02:31:29Z"
+  },
+  {
+    "id": "cve:CVE-2026-149932",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-149932",
+    "status": "Received",
+    "published": "2026-12-18T02:17:45.547",
+    "last_modified": "2026-12-18T02:17:45.547",
+    "cvss": 9.9,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-306"
+    ],
+    "cpes": [],
+    "description": "TPDIN-SC48-20 V3 switch board firmware versions prior to 3.2.0 are vulnerable to missing authentication on administrative functions, which could allow an unauthenticated network attacker to control physical relays, restart or reset the device, read stored configuration data including credentials, and perform other administrative actions without restriction, presenting a physical safety risk.",
+    "exploited": [],
+    "references": [
+      "https://firm.tyconsystems.com/tpdin-sc48-20-v3/ReleaseNotes_TPDIN-SC48-20-V3.txt",
+      "https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-351-09.json",
+      "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09",
+      "https://www.tyconsystems.com/tpdin-sc48-20-v3-firmware"
+    ],
+    "fetched": "2026-12-18T02:31:29Z"
+  },
+  {
+    "id": "cve:CVE-2026-149933",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-149933",
+    "status": "Received",
+    "published": "2026-12-18T02:17:45.750",
+    "last_modified": "2026-12-18T02:17:45.750",
+    "cvss": 9.9,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-347"
+    ],
+    "cpes": [],
+    "description": "TPDIN-SC48-20 V3 switch board firmware versions prior to 3.2.0 are vulnerable to improper verification of firmware update authenticity, relying only on checksum and hash values rather than a cryptographic signature, which could allow an attacker able to reach the update function to install a modified firmware image that executes with every boot of the device.",
+    "exploited": [],
+    "references": [
+      "https://firm.tyconsystems.com/tpdin-sc48-20-v3/ReleaseNotes_TPDIN-SC48-20-V3.txt",
+      "https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-351-09.json",
+      "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09",
+      "https://www.tyconsystems.com/tpdin-sc48-20-v3-firmware"
+    ],
+    "fetched": "2026-12-18T02:31:29Z"
+  },
+  {
+    "id": "cve:CVE-2026-149934",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-149934",
+    "status": "Received",
+    "published": "2026-12-18T02:17:45.927",
+    "last_modified": "2026-12-18T02:17:45.927",
+    "cvss": 9.9,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-798"
+    ],
+    "cpes": [],
+    "description": "TPDIN-SC48-20 V3 switch board firmware versions prior to 3.2.0 use hard-coded credentials for Telnet and SNMP access. Telnet is enabled by default, SNMP cannot be disabled, and the factory values are reapplied on a factory reset, allowing an attacker with network access to authenticate using the known values.",
+    "exploited": [],
+    "references": [
+      "https://firm.tyconsystems.com/tpdin-sc48-20-v3/ReleaseNotes_TPDIN-SC48-20-V3.txt",
+      "https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-351-09.json",
+      "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09",
+      "https://www.tyconsystems.com/tpdin-sc48-20-v3-firmware"
+    ],
+    "fetched": "2026-12-18T02:31:29Z"
+  },
+  {
+    "id": "cve:CVE-2026-149935",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-149935",
+    "status": "Received",
+    "published": "2026-12-18T02:17:46.097",
+    "last_modified": "2026-12-18T02:17:46.097",
+    "cvss": 8.5,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:H/VA:H/SC:N/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-352"
+    ],
+    "cpes": [],
+    "description": "TPDIN-SC48-20 V3 switch board firmware versions prior to 3.2.0 are vulnerable to cross-site request forgery, performing state-changing administrative actions without verifying that the request originated from the device's own interface, which could allow an attacker to cause an authenticated administrator's browser to execute actions such as device reset, reboot, relay toggling, or log clearing without the administrator's knowledge.",
+    "exploited": [],
+    "references": [
+      "https://firm.tyconsystems.com/tpdin-sc48-20-v3/ReleaseNotes_TPDIN-SC48-20-V3.txt",
+      "https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-351-09.json",
+      "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09",
+      "https://www.tyconsystems.com/tpdin-sc48-20-v3-firmware"
+    ],
+    "fetched": "2026-12-18T02:31:29Z"
+  },
+  {
+    "id": "cve:CVE-2026-149936",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-149936",
+    "status": "Received",
+    "published": "2026-12-18T02:17:46.273",
+    "last_modified": "2026-12-18T02:17:46.273",
+    "cvss": 9.3,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:H/VA:H/SC:N/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-306"
+    ],
+    "cpes": [],
+    "description": "TPDIN-SC48-20 V3 switch board firmware versions prior to 3.2.0 are vulnerable to improper authentication, accepting an empty SNMP community string with write access when a write-community slot is left unset, which could allow an unauthenticated attacker with network access to the SNMP service to perform write operations, including control of port power. Configuring the non-empty community strings does not resolve the issue, and SNMP cannot be disabled in affected versions.",
+    "exploited": [],
+    "references": [
+      "https://firm.tyconsystems.com/tpdin-sc48-20-v3/ReleaseNotes_TPDIN-SC48-20-V3.txt",
+      "https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-351-09.json",
+      "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09",
+      "https://www.tyconsystems.com/tpdin-sc48-20-v3-firmware"
+    ],
+    "fetched": "2026-12-18T02:31:29Z"
+  },
+  {
+    "id": "cve:CVE-2026-149937",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-149937",
+    "status": "Received",
+    "published": "2026-12-18T02:17:46.450",
+    "last_modified": "2026-12-18T02:17:46.450",
+    "cvss": 7.6,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-321"
+    ],
+    "cpes": [],
+    "description": "TPDIN-SC48-20 V3 switch board firmware versions 3.0.8 through 3.1.1 are vulnerable to use of a hard-coded cryptographic key, serving HTTPS with the wolfSSL sample certificate and private key that are identical across all units and publicly distributed, which could allow an attacker able to intercept HTTPS traffic to a device to impersonate it and capture submitted credentials.",
+    "exploited": [],
+    "references": [
+      "https://firm.tyconsystems.com/tpdin-sc48-20-v3/ReleaseNotes_TPDIN-SC48-20-V3.txt",
+      "https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-351-09.json",
+      "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09",
+      "https://www.tyconsystems.com/tpdin-sc48-20-v3-firmware"
+    ],
+    "fetched": "2026-12-18T02:31:29Z"
+  },
+  {
+    "id": "cve:CVE-2026-152143",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-152143",
+    "status": "Received",
+    "published": "2026-12-18T02:17:46.720",
+    "last_modified": "2026-12-18T02:17:46.720",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-36"
+    ],
+    "cpes": [],
+    "description": "The EasyFlow .NET developed by DigiWin has an Arbitrary File Read vulnerability. Unauthenticated remote attackers can exploit Absolute Path Traversal to download arbitrary system files.",
+    "exploited": [],
+    "references": [
+      "https://www.twcert.org.tw/en/cp-139-11588-9cc16-2.html",
+      "https://www.twcert.org.tw/tw/cp-132-11587-4599d-1.html"
+    ],
+    "fetched": "2026-12-18T02:31:29Z"
+  },
+  {
+    "id": "cve:CVE-2026-152144",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-152144",
+    "status": "Received",
+    "published": "2026-12-18T02:17:46.903",
+    "last_modified": "2026-12-18T02:17:46.903",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-89"
+    ],
+    "cpes": [],
+    "description": "The EasyFlow .NET developed by DigiWin has a SQL Injection vulnerability. Unauthenticated remote attackers can inject arbitrary SQL commands to read, modify, and delete database contents.",
+    "exploited": [],
+    "references": [
+      "https://www.twcert.org.tw/en/cp-139-11588-9cc16-2.html",
+      "https://www.twcert.org.tw/tw/cp-132-11587-4599d-1.html"
+    ],
+    "fetched": "2026-12-18T02:31:29Z"
+  },
+  {
+    "id": "cve:CVE-2026-152145",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-152145",
+    "status": "Received",
+    "published": "2026-12-18T02:17:47.073",
+    "last_modified": "2026-12-18T02:17:47.073",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-89"
+    ],
+    "cpes": [],
+    "description": "The EasyFlow .NET developed by DigiWin has a SQL Injection vulnerability. Unauthenticated remote attackers can inject arbitrary SQL commands to read, modify, and delete database contents.",
+    "exploited": [],
+    "references": [
+      "https://www.twcert.org.tw/en/cp-139-11588-9cc16-2.html",
+      "https://www.twcert.org.tw/tw/cp-132-11587-4599d-1.html"
+    ],
+    "fetched": "2026-12-18T02:31:29Z"
+  },
+  {
+    "id": "cve:CVE-2026-152146",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-152146",
+    "status": "Received",
+    "published": "2026-12-18T02:17:47.243",
+    "last_modified": "2026-12-18T02:17:47.243",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-89"
+    ],
+    "cpes": [],
+    "description": "The EasyFlow .NET developed by DigiWin has a SQL Injection vulnerability. Unauthenticated remote attackers can inject arbitrary SQL commands to read, modify, and delete database contents.",
+    "exploited": [],
+    "references": [
+      "https://www.twcert.org.tw/en/cp-139-11588-9cc16-2.html",
+      "https://www.twcert.org.tw/tw/cp-132-11587-4599d-1.html"
+    ],
+    "fetched": "2026-12-18T02:31:29Z"
+  },
+  {
+    "id": "cve:CVE-2026-152147",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-152147",
+    "status": "Received",
+    "published": "2026-12-18T02:17:47.410",
+    "last_modified": "2026-12-18T02:17:47.410",
+    "cvss": 7.1,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-23"
+    ],
+    "cpes": [],
+    "description": "The EasyFlow .NET developed by DigiWin has an Arbitrary File Read vulnerability. Authenticated remote attackers can exploit Relative Path Traversal to read arbitrary system files.",
+    "exploited": [],
+    "references": [
+      "https://www.twcert.org.tw/en/cp-139-11588-9cc16-2.html",
+      "https://www.twcert.org.tw/tw/cp-132-11587-4599d-1.html"
+    ],
+    "fetched": "2026-12-18T02:31:29Z"
+  },
+  {
+    "id": "cve:CVE-2026-152148",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-152148",
+    "status": "Received",
+    "published": "2026-12-18T02:17:47.593",
+    "last_modified": "2026-12-18T02:17:47.593",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-434"
+    ],
+    "cpes": [],
+    "description": "The EasyFlow .NET developed by DigiWin has an Arbitrary File Upload vulnerability. Authenticated remote attackers can upload and execute web shell backdoors, thereby enabling arbitrary code execution on the server.",
+    "exploited": [],
+    "references": [
+      "https://www.twcert.org.tw/en/cp-139-11588-9cc16-2.html",
+      "https://www.twcert.org.tw/tw/cp-132-11587-4599d-1.html"
+    ],
+    "fetched": "2026-12-18T02:31:29Z"
+  },
+  {
+    "id": "cve:CVE-2026-152150",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-152150",
+    "status": "Received",
+    "published": "2026-12-18T02:17:47.913",
+    "last_modified": "2026-12-18T02:17:47.913",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-89"
+    ],
+    "cpes": [],
+    "description": "The EasyFlow GP developed by DigiWin has a SQL Injection vulnerability. Unauthenticated remote attackers can inject arbitrary SQL commands to read, modify, and delete database contents.",
+    "exploited": [],
+    "references": [
+      "https://www.twcert.org.tw/en/cp-139-11590-398bd-2.html",
+      "https://www.twcert.org.tw/tw/cp-132-11589-aa3fd-1.html"
+    ],
+    "fetched": "2026-12-18T02:31:29Z"
   }
 ]
