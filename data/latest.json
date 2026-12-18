@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T17:31:15Z",
+  "generated": "2026-12-18T17:46:03Z",
   "window_hours": 24,
   "news": [
     {
@@ -467,20 +467,6 @@
       "fetched": "2026-12-18T17:31:15Z"
     },
     {
-      "id": "news:3ca778241461d5be",
-      "type": "news",
-      "source": "BleepingComputer",
-      "title": "Germany sends Android device alerts to Keenadu malware victims",
-      "url": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
-      "published": "2026-12-17T17:32:37Z",
-      "summary": "Germany's Federal Office for Information Security (BSI) has sinkholed the Keenadu Android backdoor communications and is using the malware itself to display pop-up warnings to users with infected devices. [...]",
-      "exploited": [],
-      "tags": [
-        "Security"
-      ],
-      "fetched": "2026-12-17T17:45:57Z"
-    },
-    {
       "id": "bcm:VCDSA40167",
       "type": "news",
       "source": "Broadcom VMware Cloud Foundation Advisories",
@@ -820,36 +806,6 @@
     }
   ],
   "cve": [
-    {
-      "id": "kev:CVE-2026-151754",
-      "type": "kev",
-      "source": "CISA KEV",
-      "cve_id": "CVE-2026-151754",
-      "vendor": "Barracuda Networks",
-      "product": "Email Security Gateway (ESG)",
-      "title": "Barracuda Email Security Gateway OS Command Injection Vulnerability",
-      "date_added": "2026-12-17",
-      "due_date": "2026-12-20",
-      "ransomware_use": "Unknown",
-      "description": "Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an unauthenticated remote attacker with access to the web interface to execute arbitrary operating system commands. Successful exploitation may result in root-level access to the appliance.",
-      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "fetched": "2026-12-17T17:45:57Z"
-    },
-    {
-      "id": "kev:CVE-2026-154269",
-      "type": "kev",
-      "source": "CISA KEV",
-      "cve_id": "CVE-2026-154269",
-      "vendor": "Drupal",
-      "product": "Core",
-      "title": "Drupal Core Missing Authorization Vulnerability",
-      "date_added": "2026-12-17",
-      "due_date": "2026-12-20",
-      "ransomware_use": "Unknown",
-      "description": "Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values. An unauthenticated remote attacker could exploit this vulnerability to access and disclose information that should otherwise be restricted.",
-      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "fetched": "2026-12-17T17:45:57Z"
-    },
     {
       "id": "kev:CVE-2026-133146",
       "type": "kev",
@@ -19519,6 +19475,24 @@
       "fetched": "2026-12-18T15:46:03Z"
     },
     {
+      "id": "osv:GHSA-5948-5q78-cvg6",
+      "type": "osv",
+      "source": "OSV.dev",
+      "osv_id": "GHSA-5948-5q78-cvg6",
+      "ecosystem": "PyPI",
+      "packages": [
+        "pretalx"
+      ],
+      "malicious": false,
+      "severity": "HIGH",
+      "aliases": [],
+      "title": "pretalx: Stored Cross-Site Scripting in Organiser Backend",
+      "description": "## Summary Several stored cross-site scripting (XSS) issues let one pretalx user execute JavaScript in the browser of another user viewing the organiser backend. They fall into two classes by who can attack: ### Class A: submitter to organiser A proposal submitter (an unprivileged, self-registered speaker) was able to store HTML in a proposal that executes JavaScript in the browser of an organiser or reviewer who later viewed that proposal. The application's `script-src 'self'` Content Security Policy was bypassed because submitters can also upload files (via the CfP *Resources* field) that ended up served from the same origin with an executable content type. Together these allowed full script execution in an authenticated organiser session. There were three issues found in this category: - **I: DOMPurify bypass** The organiser-side Markdown preview sanitised proposal content client-side with DOMPurify in its default configuration, which keeps `data-*` attributes. htmx is loaded in the organiser backend, so a stored `data-hx-get` / `data-hx-trigger` gadget survived sanitisation and htmx fetched attacker-chosen URLs and swapped their body into the DOM as HTML. - **II: CSP bypass via uploaded files.** In affected versions, the \"Resources\" field accepted uploads of any type, including files that are served from the pretalx origin with a JavaScript content type. With `script-src 'self'`, such a file executes when referenced as a ` `, turning any HTML injection into arbitrary Java",
+      "published": "2026-12-18T17:39:45Z",
+      "url": "https://osv.dev/vulnerability/GHSA-5948-5q78-cvg6",
+      "fetched": "2026-12-18T17:46:03Z"
+    },
+    {
       "id": "osv:GHSA-w8m6-r35w-9xrq",
       "type": "osv",
       "source": "OSV.dev",
@@ -19540,9 +19514,9 @@
     }
   ],
   "counts": {
-    "news": 57,
-    "cve": 754,
-    "osv": 5
+    "news": 56,
+    "cve": 752,
+    "osv": 6
   },
   "briefings": []
 }
