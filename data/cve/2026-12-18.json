@@ -17043,5 +17043,103 @@
       "https://github.com/pdovhomilja/nextcrm-app/security/advisories/GHSA-vq6p-3qj5-p666"
     ],
     "fetched": "2026-12-18T22:01:21Z"
+  },
+  {
+    "id": "cve:CVE-2026-137830",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-137830",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-08T12:18:55.500",
+    "last_modified": "2026-12-18T22:14:28.933",
+    "cvss": 9.3,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-306"
+    ],
+    "cpes": [],
+    "description": "HEOS (AIOS-6) firmware before 3.139.175 exposes a firmware update interface that does not require authentication. An unauthenticated attacker with network access to the device can upload a firmware package without any password, PIN, pairing step or other credential.",
+    "exploited": [],
+    "references": [
+      "https://www.certvde.com/en/advisories/VDE-2026-194/"
+    ],
+    "fetched": "2026-12-18T22:16:15Z"
+  },
+  {
+    "id": "cve:CVE-2026-143944",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-143944",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-08T12:18:57.673",
+    "last_modified": "2026-12-18T22:14:28.933",
+    "cvss": 9.3,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-347"
+    ],
+    "cpes": [],
+    "description": "HEOS (AIOS-6) firmware before 3.139.175 does not verify the authenticity of the root filesystem contained in firmware update packages. An unauthenticated attacker with network access to the device can install a modified firmware package and execute arbitrary code as root, persistently.",
+    "exploited": [],
+    "references": [
+      "https://www.certvde.com/en/advisories/VDE-2026-194/"
+    ],
+    "fetched": "2026-12-18T22:16:15Z"
+  },
+  {
+    "id": "cve:CVE-2026-67640",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-67640",
+    "status": "Analyzed",
+    "published": "2026-12-08T18:24:26.230",
+    "last_modified": "2026-12-18T22:03:04.547",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-121"
+    ],
+    "cpes": [
+      "microsoft:sql_server_2017",
+      "microsoft:sql_server_2019",
+      "microsoft:sql_server_2022",
+      "microsoft:sql_server_2025"
+    ],
+    "description": "Stack-based buffer overflow in SQL Server allows an authorized attacker to execute code over a network.",
+    "exploited": [],
+    "references": [
+      "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-67640"
+    ],
+    "fetched": "2026-12-18T22:16:15Z",
+    "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-67647",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-67647",
+    "status": "Analyzed",
+    "published": "2026-12-08T18:24:26.443",
+    "last_modified": "2026-12-18T22:02:47.020",
+    "cvss": 7.5,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-121"
+    ],
+    "cpes": [
+      "microsoft:sql_server_2022",
+      "microsoft:sql_server_2025"
+    ],
+    "description": "Stack-based buffer overflow in SQL Server allows an authorized attacker to execute code over a network.",
+    "exploited": [],
+    "references": [
+      "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-67647"
+    ],
+    "fetched": "2026-12-18T22:16:15Z",
+    "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
   }
 ]
