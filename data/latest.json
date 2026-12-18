@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T11:15:59Z",
+  "generated": "2026-12-18T11:31:08Z",
   "window_hours": 24,
   "news": [
     {
@@ -1639,6 +1639,50 @@
         "https://patchstack.com/database/wordpress/plugin/json-api-user/vulnerability/wordpress-json-api-user-plugin-4-1-4-privilege-escalation-vulnerability?_s_id=cve"
       ],
       "fetched": "2026-12-18T08:31:15Z"
+    },
+    {
+      "id": "cve:CVE-2026-150834",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-150834",
+      "status": "Deferred",
+      "published": "2026-12-18T11:17:53.367",
+      "last_modified": "2026-12-18T11:17:53.527",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-502"
+      ],
+      "cpes": [],
+      "description": "Deserialization of Untrusted Data vulnerability in WPZOOM Social Icons Widget & Block by WPZOOM social-icons-widget-by-wpzoom allows Object Injection.This issue affects Social Icons Widget & Block by WPZOOM: from n/a through 5.0.5.",
+      "exploited": [],
+      "references": [
+        "https://patchstack.com/database/wordpress/plugin/social-icons-widget-by-wpzoom/vulnerability/wordpress-social-icons-widget-block-by-wpzoom-plugin-5-0-5-php-object-injection-vulnerability?_s_id=cve"
+      ],
+      "fetched": "2026-12-18T11:31:08Z"
+    },
+    {
+      "id": "cve:CVE-2026-150849",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-150849",
+      "status": "Deferred",
+      "published": "2026-12-18T11:17:53.563",
+      "last_modified": "2026-12-18T11:17:53.713",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-502"
+      ],
+      "cpes": [],
+      "description": "Deserialization of Untrusted Data vulnerability in Andy Moyle Church Admin church-admin allows Object Injection.This issue affects Church Admin: from n/a through 5.1.16.",
+      "exploited": [],
+      "references": [
+        "https://patchstack.com/database/wordpress/plugin/church-admin/vulnerability/wordpress-church-admin-plugin-5-1-16-php-object-injection-vulnerability?_s_id=cve"
+      ],
+      "fetched": "2026-12-18T11:31:08Z"
     },
     {
       "id": "cve:CVE-2026-122851",
@@ -3458,6 +3502,126 @@
         "https://patchstack.com/database/wordpress/plugin/woostify-pro/vulnerability/wordpress-woostify-pro-plugin-1-9-6-sql-injection-vulnerability?_s_id=cve"
       ],
       "fetched": "2026-12-18T08:31:15Z"
+    },
+    {
+      "id": "cve:CVE-2026-148728",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-148728",
+      "status": "Deferred",
+      "published": "2026-12-18T11:17:51.597",
+      "last_modified": "2026-12-18T11:17:51.747",
+      "cvss": 9.3,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:L",
+      "cwe": [
+        "CWE-89"
+      ],
+      "cpes": [],
+      "description": "Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in John-Michael L'Allier Create mediavine-create allows SQL Injection.This issue affects Create: from n/a through 3.1.5.",
+      "exploited": [],
+      "references": [
+        "https://patchstack.com/database/wordpress/plugin/mediavine-create/vulnerability/wordpress-create-plugin-3-1-5-sql-injection-vulnerability?_s_id=cve"
+      ],
+      "fetched": "2026-12-18T11:31:08Z"
+    },
+    {
+      "id": "cve:CVE-2026-150907",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-150907",
+      "status": "Deferred",
+      "published": "2026-12-18T11:17:53.743",
+      "last_modified": "2026-12-18T11:17:53.897",
+      "cvss": 9.3,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:L",
+      "cwe": [
+        "CWE-89"
+      ],
+      "cpes": [],
+      "description": "Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in WP Travel Engine WP Travel Engine wp-travel-engine allows Blind SQL Injection.This issue affects WP Travel Engine: from n/a through 6.9.2.",
+      "exploited": [],
+      "references": [
+        "https://patchstack.com/database/wordpress/plugin/wp-travel-engine/vulnerability/wordpress-wp-travel-engine-plugin-6-9-2-sql-injection-vulnerability?_s_id=cve"
+      ],
+      "fetched": "2026-12-18T11:31:08Z"
+    },
+    {
+      "id": "cve:CVE-2026-150940",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-150940",
+      "status": "Deferred",
+      "published": "2026-12-18T11:17:54.060",
+      "last_modified": "2026-12-18T11:17:54.293",
+      "cvss": 9.3,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:L",
+      "cwe": [
+        "CWE-89"
+      ],
+      "cpes": [],
+      "description": "Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in Christoph Vielgrader Relevanssi Live Ajax Search relevanssi-live-ajax-search allows Blind SQL Injection.This issue affects Relevanssi Live Ajax Search: from n/a through 2.6.",
+      "exploited": [],
+      "references": [
+        "https://patchstack.com/database/wordpress/plugin/relevanssi-live-ajax-search/vulnerability/wordpress-relevanssi-live-ajax-search-plugin-2-6-sql-injection-vulnerability?_s_id=cve"
+      ],
+      "fetched": "2026-12-18T11:31:08Z"
+    },
+    {
+      "id": "cve:CVE-2026-155294",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-155294",
+      "status": "Deferred",
+      "published": "2026-12-18T11:17:57.420",
+      "last_modified": "2026-12-18T11:17:57.647",
+      "cvss": 9.3,
+      "severity": "CRITICAL",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-287",
+        "CWE-288"
+      ],
+      "cpes": [],
+      "description": "A weakness has been identified in TOTOLINK X6000R 9.4.0cu.1640_B20260528. This issue affects some unknown processing of the file /cgi-bin/cstecgi.cgi?t=app of the component shttpd. Executing a manipulation of the argument p can lead to authentication bypass using alternate channel. The attack may be performed from remote. The exploit has been made available to the public and could be used for attacks.",
+      "exploited": [],
+      "references": [
+        "https://vuldb.com/cve/CVE-2026-155294",
+        "https://vuldb.com/submit/1138247",
+        "https://vuldb.com/vuln/460949",
+        "https://vuldb.com/vuln/460949/cti",
+        "https://www.totolink.net/"
+      ],
+      "fetched": "2026-12-18T11:31:08Z"
+    },
+    {
+      "id": "cve:CVE-2026-155295",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-155295",
+      "status": "Deferred",
+      "published": "2026-12-18T11:17:57.683",
+      "last_modified": "2026-12-18T11:17:57.960",
+      "cvss": 9.3,
+      "severity": "CRITICAL",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-287",
+        "CWE-306"
+      ],
+      "cpes": [],
+      "description": "A security vulnerability has been detected in TOTOLINK X6000R 9.4.0cu.1640_B20260528. Impacted is the function getVpnAccountCfg/setVpnAccountCfg/delVpnAccountCfg of the component shttpd. The manipulation leads to missing authentication. It is possible to initiate the attack remotely. The exploit has been disclosed publicly and may be used.",
+      "exploited": [],
+      "references": [
+        "https://vuldb.com/cve/CVE-2026-155295",
+        "https://vuldb.com/submit/1138248",
+        "https://vuldb.com/vuln/460950",
+        "https://vuldb.com/vuln/460950/cti",
+        "https://www.totolink.net/"
+      ],
+      "fetched": "2026-12-18T11:31:08Z"
     },
     {
       "id": "cve:CVE-2026-145923",
@@ -6023,6 +6187,73 @@
         "https://community.progress.com/s/article/PAB-December-2026-CVE-2026-144184"
       ],
       "fetched": "2026-12-18T10:31:24Z"
+    },
+    {
+      "id": "cve:CVE-2026-148715",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-148715",
+      "status": "Received",
+      "published": "2026-12-18T11:17:51.407",
+      "last_modified": "2026-12-18T11:17:51.407",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-863"
+      ],
+      "cpes": [],
+      "description": "Incorrect Authorization vulnerability in Apache Camel Karavan.\n\n\n\nIncorrect Authorization vulnerability in Apache Camel Karavan. Setting a Karavan user to inactive, or deleting the user, from the access management page only changed the status recorded on the user. None of the authentication paths read that status: password login, cookie sessions and API tokens. A user who had been deactivated or deleted could therefore still log in with the existing password, keep using sessions opened before the change, and keep using API tokens created before it. The login and session paths kept the roles the account held, and in Karavan an authenticated identity can use the whole platform.\n\n\n\nThis issue affects Apache Camel Karavan: from 4.14.2 before 4.22.3.\n\n\n\nUsers are recommended to upgrade to version 4.22.3, which fixes the issue.",
+      "exploited": [],
+      "references": [
+        "https://camel.apache.org/security/CVE-2026-148715.html",
+        "https://github.com/apache/camel-karavan/commit/6c812137763d7274a73063b862acb021de2a57fe"
+      ],
+      "fetched": "2026-12-18T11:31:08Z"
+    },
+    {
+      "id": "cve:CVE-2026-148814",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-148814",
+      "status": "Deferred",
+      "published": "2026-12-18T11:17:52.777",
+      "last_modified": "2026-12-18T11:17:52.953",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-352"
+      ],
+      "cpes": [],
+      "description": "Cross-Site Request Forgery (CSRF) vulnerability in Tyche software Abandoned Cart Lite for WooCommerce woocommerce-abandoned-cart allows Cross Site Request Forgery.This issue affects Abandoned Cart Lite for WooCommerce: from n/a before 7.0.0.",
+      "exploited": [],
+      "references": [
+        "https://patchstack.com/database/wordpress/plugin/woocommerce-abandoned-cart/vulnerability/wordpress-abandoned-cart-lite-for-woocommerce-plugin-7-0-0-cross-site-request-forgery-csrf-vulnerability?_s_id=cve"
+      ],
+      "fetched": "2026-12-18T11:31:08Z"
+    },
+    {
+      "id": "cve:CVE-2026-150962",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-150962",
+      "status": "Deferred",
+      "published": "2026-12-18T11:17:54.940",
+      "last_modified": "2026-12-18T11:17:55.283",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-352"
+      ],
+      "cpes": [],
+      "description": "Cross-Site Request Forgery (CSRF) vulnerability in Zorem Advanced Local Pickup for WooCommerce advanced-local-pickup-for-woocommerce allows Cross Site Request Forgery.This issue affects Advanced Local Pickup for WooCommerce: from n/a before 1.9.6.",
+      "exploited": [],
+      "references": [
+        "https://patchstack.com/database/wordpress/plugin/advanced-local-pickup-for-woocommerce/vulnerability/wordpress-advanced-local-pickup-for-woocommerce-plugin-1-9-6-cross-site-request-forgery-csrf-vulnerability?_s_id=cve"
+      ],
+      "fetched": "2026-12-18T11:31:08Z"
     },
     {
       "id": "cve:CVE-2026-145323",
@@ -11847,6 +12078,28 @@
       "fetched": "2026-12-18T10:31:24Z"
     },
     {
+      "id": "cve:CVE-2026-150823",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-150823",
+      "status": "Deferred",
+      "published": "2026-12-18T11:17:52.990",
+      "last_modified": "2026-12-18T11:17:53.137",
+      "cvss": 8.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:N/A:L",
+      "cwe": [
+        "CWE-89"
+      ],
+      "cpes": [],
+      "description": "Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in Iqonic Design KiviCare kivicare-clinic-management-system allows SQL Injection.This issue affects KiviCare: from n/a through 4.5.6.",
+      "exploited": [],
+      "references": [
+        "https://patchstack.com/database/wordpress/plugin/kivicare-clinic-management-system/vulnerability/wordpress-kivicare-plugin-4-5-6-sql-injection-vulnerability?_s_id=cve"
+      ],
+      "fetched": "2026-12-18T11:31:08Z"
+    },
+    {
       "id": "cve:CVE-2023-54428",
       "type": "cve",
       "source": "NVD",
@@ -16456,6 +16709,28 @@
       "fetched": "2026-12-18T01:31:04Z"
     },
     {
+      "id": "cve:CVE-2026-142101",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-142101",
+      "status": "Received",
+      "published": "2026-12-18T11:17:50.207",
+      "last_modified": "2026-12-18T11:17:50.207",
+      "cvss": 7.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-732"
+      ],
+      "cpes": [],
+      "description": "Incorrect Permission Assignment for Critical Resource vulnerability in Kriptek Kripto ve Bilişim Teknolojileri Sanayi ve Ticaret A.Ş. Vatos DLP Management Agent allows Replace Binaries.\n\nThis issue affects Vatos DLP Management Agent: from v1.3.642 before v1.3.846.",
+      "exploited": [],
+      "references": [
+        "https://siberguvenlik.gov.tr/guvenlik-bildirimleri/detay/tr-26-1781"
+      ],
+      "fetched": "2026-12-18T11:31:08Z"
+    },
+    {
       "id": "cve:CVE-2026-122908",
       "type": "cve",
       "source": "NVD",
@@ -19638,6 +19913,50 @@
         "https://patchstack.com/database/wordpress/plugin/gravityforms/vulnerability/wordpress-gravity-forms-plugin-3-1-0-3-arbitrary-file-download-vulnerability?_s_id=cve"
       ],
       "fetched": "2026-12-18T08:31:15Z"
+    },
+    {
+      "id": "cve:CVE-2026-148754",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-148754",
+      "status": "Deferred",
+      "published": "2026-12-18T11:17:51.973",
+      "last_modified": "2026-12-18T11:17:52.137",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "cwe": [
+        "CWE-201"
+      ],
+      "cpes": [],
+      "description": "Insertion of Sensitive Information Into Sent Data vulnerability in Crocoblock JetEngine jet-engine allows Retrieve Embedded Sensitive Data.This issue affects JetEngine: from n/a through 3.9.1.3.",
+      "exploited": [],
+      "references": [
+        "https://patchstack.com/database/wordpress/plugin/jet-engine/vulnerability/wordpress-jetengine-plugin-3-9-1-3-sensitive-data-exposure-vulnerability?_s_id=cve"
+      ],
+      "fetched": "2026-12-18T11:31:08Z"
+    },
+    {
+      "id": "cve:CVE-2026-150953",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-150953",
+      "status": "Deferred",
+      "published": "2026-12-18T11:17:54.573",
+      "last_modified": "2026-12-18T11:17:54.837",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "cwe": [
+        "CWE-289"
+      ],
+      "cpes": [],
+      "description": "Authentication Bypass by Alternate Name vulnerability in e4jvikwp VikBooking Hotel Booking Engine & PMS vikbooking allows Authentication Abuse.This issue affects VikBooking Hotel Booking Engine & PMS: from n/a through 1.8.23.",
+      "exploited": [],
+      "references": [
+        "https://patchstack.com/database/wordpress/plugin/vikbooking/vulnerability/wordpress-vikbooking-hotel-booking-engine-pms-plugin-1-8-23-broken-authentication-vulnerability?_s_id=cve"
+      ],
+      "fetched": "2026-12-18T11:31:08Z"
     },
     {
       "id": "cve:CVE-2026-133386",
@@ -25331,6 +25650,141 @@
       "fetched": "2026-12-18T09:31:10Z"
     },
     {
+      "id": "cve:CVE-2026-148599",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-148599",
+      "status": "Deferred",
+      "published": "2026-12-18T11:17:51.183",
+      "last_modified": "2026-12-18T11:17:51.353",
+      "cvss": 7.1,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:L",
+      "cwe": [
+        "CWE-79"
+      ],
+      "cpes": [],
+      "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in WPMU DEV Hummingbird hummingbird-performance allows Stored XSS.This issue affects Hummingbird: from n/a through 4.0.3.",
+      "exploited": [],
+      "references": [
+        "https://patchstack.com/database/wordpress/plugin/hummingbird-performance/vulnerability/wordpress-hummingbird-plugin-4-0-3-cross-site-scripting-xss-vulnerability?_s_id=cve"
+      ],
+      "fetched": "2026-12-18T11:31:08Z"
+    },
+    {
+      "id": "cve:CVE-2026-148744",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-148744",
+      "status": "Deferred",
+      "published": "2026-12-18T11:17:51.780",
+      "last_modified": "2026-12-18T11:17:51.933",
+      "cvss": 7.1,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:L",
+      "cwe": [
+        "CWE-79"
+      ],
+      "cpes": [],
+      "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Weglot Translate Team Weglot Translate weglot allows Stored XSS.This issue affects Weglot Translate: from n/a through 6.5.1.",
+      "exploited": [],
+      "references": [
+        "https://patchstack.com/database/wordpress/plugin/weglot/vulnerability/wordpress-weglot-translate-plugin-6-5-1-cross-site-scripting-xss-vulnerability?_s_id=cve"
+      ],
+      "fetched": "2026-12-18T11:31:08Z"
+    },
+    {
+      "id": "cve:CVE-2026-148785",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-148785",
+      "status": "Deferred",
+      "published": "2026-12-18T11:17:52.367",
+      "last_modified": "2026-12-18T11:17:52.520",
+      "cvss": 7.1,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:L",
+      "cwe": [
+        "CWE-79"
+      ],
+      "cpes": [],
+      "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Payment Plugins Stripe For WooCommerce woo-stripe-payment allows Stored XSS.This issue affects Stripe For WooCommerce: from n/a through 4.0.21.",
+      "exploited": [],
+      "references": [
+        "https://patchstack.com/database/wordpress/plugin/woo-stripe-payment/vulnerability/wordpress-stripe-for-woocommerce-plugin-4-0-21-cross-site-scripting-xss-vulnerability?_s_id=cve"
+      ],
+      "fetched": "2026-12-18T11:31:08Z"
+    },
+    {
+      "id": "cve:CVE-2026-148807",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-148807",
+      "status": "Deferred",
+      "published": "2026-12-18T11:17:52.553",
+      "last_modified": "2026-12-18T11:17:52.717",
+      "cvss": 7.1,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:L",
+      "cwe": [
+        "CWE-79"
+      ],
+      "cpes": [],
+      "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in PluginUs.Net HUSKY woocommerce-products-filter allows Reflected XSS.This issue affects HUSKY: from n/a through 1.5.1.",
+      "exploited": [],
+      "references": [
+        "https://patchstack.com/database/wordpress/plugin/woocommerce-products-filter/vulnerability/wordpress-husky-plugin-1-5-1-cross-site-scripting-xss-vulnerability?_s_id=cve"
+      ],
+      "fetched": "2026-12-18T11:31:08Z"
+    },
+    {
+      "id": "cve:CVE-2026-150828",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-150828",
+      "status": "Deferred",
+      "published": "2026-12-18T11:17:53.173",
+      "last_modified": "2026-12-18T11:17:53.330",
+      "cvss": 7.1,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:L",
+      "cwe": [
+        "CWE-79"
+      ],
+      "cpes": [],
+      "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in CusRev Customer Reviews for WooCommerce customer-reviews-woocommerce allows Stored XSS.This issue affects Customer Reviews for WooCommerce: from n/a through 5.131.0.",
+      "exploited": [],
+      "references": [
+        "https://patchstack.com/database/wordpress/plugin/customer-reviews-woocommerce/vulnerability/wordpress-customer-reviews-for-woocommerce-plugin-5-131-0-cross-site-scripting-xss-vulnerability-2?_s_id=cve"
+      ],
+      "fetched": "2026-12-18T11:31:08Z"
+    },
+    {
+      "id": "cve:CVE-2026-154579",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-154579",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-18T11:17:56.733",
+      "last_modified": "2026-12-18T11:17:56.887",
+      "cvss": 7.1,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:L",
+      "cwe": [
+        "CWE-266"
+      ],
+      "cpes": [],
+      "description": "A flaw was found in Red Hat Advanced Cluster Management for Kubernetes (RHACM) in the multiclusterhub-operator. During the window between operator installation and the first creation of the MulticlusterHub custom resource (CR), a user with namespace edit permissions can create the MulticlusterHub CR in a namespace they control, causing the operator to create its privileged resources in that namespace. This allows privilege escalation on affected clusters. Clusters with an existing MulticlusterHub CR are not affected, as the operator rejects creation of additional instances.",
+      "exploited": [],
+      "references": [
+        "https://access.redhat.com/security/cve/CVE-2026-133354",
+        "https://access.redhat.com/security/cve/CVE-2026-154579",
+        "https://access.redhat.com/security/vulnerabilities/RHSB-2026-022",
+        "https://bugzilla.redhat.com/show_bug.cgi?id=2601232"
+      ],
+      "fetched": "2026-12-18T11:31:08Z"
+    },
+    {
       "id": "cve:CVE-2026-145983",
       "type": "cve",
       "source": "NVD",
@@ -28909,7 +29363,7 @@
   ],
   "counts": {
     "news": 68,
-    "cve": 1148,
+    "cve": 1168,
     "osv": 2
   },
   "briefings": []
