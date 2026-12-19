@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T01:16:04Z",
+  "generated": "2026-12-19T01:31:13Z",
   "window_hours": 24,
   "news": [
     {
@@ -5721,28 +5721,6 @@
       "fetched": "2026-12-18T21:31:25Z"
     },
     {
-      "id": "cve:CVE-2026-97392",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-97392",
-      "status": "Received",
-      "published": "2026-12-18T01:17:52.030",
-      "last_modified": "2026-12-18T01:17:52.030",
-      "cvss": 9.4,
-      "severity": "CRITICAL",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:L",
-      "cwe": [
-        "CWE-306"
-      ],
-      "cpes": [],
-      "description": "Prism Coder provides persistent session memory for AI coding agents. Prior to version 19.2.5, the HTTP bridge forwards network requests to the internal MCP gateway without authentication. A remote caller who can reach the bridge can read persistent project context and modify stored project memory that future AI sessions use. Version 19.2.5 is listed as patched.",
-      "exploited": [],
-      "references": [
-        "https://github.com/dcostenco/prism-coder/security/advisories/GHSA-g3wf-5xg2-c4vh"
-      ],
-      "fetched": "2026-12-18T01:31:04Z"
-    },
-    {
       "id": "cve:CVE-2026-137925",
       "type": "cve",
       "source": "NVD",
@@ -5859,29 +5837,6 @@
         "https://github.com/OpenIdentityPlatform/OpenDJ/security/advisories/GHSA-68r5-9hpg-7qw9"
       ],
       "fetched": "2026-12-18T21:45:59Z"
-    },
-    {
-      "id": "cve:CVE-2026-134911",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-134911",
-      "status": "Received",
-      "published": "2026-12-18T01:17:46.360",
-      "last_modified": "2026-12-18T01:17:46.360",
-      "cvss": 9.3,
-      "severity": "CRITICAL",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-290"
-      ],
-      "cpes": [],
-      "description": "DPS Telecom NetGuardian 832A G5 associates web administrative authorization with the apparent source network address rather than a unique authenticated session. Another client whose requests appear to originate from an authorized address, such as through a shared network address or proxy, could obtain administrative access.",
-      "exploited": [],
-      "references": [
-        "https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-351-02.json",
-        "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02"
-      ],
-      "fetched": "2026-12-18T01:31:04Z"
     },
     {
       "id": "cve:CVE-2026-149936",
@@ -7665,75 +7620,6 @@
         "https://osv.dev/vulnerability/EEF-CVE-2026-141258"
       ],
       "fetched": "2026-12-18T23:31:17Z"
-    },
-    {
-      "id": "cve:CVE-2026-140328",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-140328",
-      "status": "Received",
-      "published": "2026-12-18T01:17:46.547",
-      "last_modified": "2026-12-18T01:17:46.547",
-      "cvss": 8.8,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:H/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-787"
-      ],
-      "cpes": [],
-      "description": "DPS Telecom NetGuardian 832A G5 contains an out-of-bounds write in DCP message processing. An unauthenticated remote attacker could send crafted network data that writes beyond the intended buffer, potentially corrupting memory.",
-      "exploited": [],
-      "references": [
-        "https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-351-02.json",
-        "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02"
-      ],
-      "fetched": "2026-12-18T01:31:04Z"
-    },
-    {
-      "id": "cve:CVE-2026-140438",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-140438",
-      "status": "Received",
-      "published": "2026-12-18T01:17:46.720",
-      "last_modified": "2026-12-18T01:17:46.720",
-      "cvss": 8.8,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-306"
-      ],
-      "cpes": [],
-      "description": "DPS Telecom NetGuardian 832A G5 does not authenticate DCP messages before processing critical device operations. An unauthenticated remote attacker could retrieve the device alarm and point map or restart the device.",
-      "exploited": [],
-      "references": [
-        "https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-351-02.json",
-        "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02"
-      ],
-      "fetched": "2026-12-18T01:31:04Z"
-    },
-    {
-      "id": "cve:CVE-2026-144495",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-144495",
-      "status": "Received",
-      "published": "2026-12-18T01:17:47.790",
-      "last_modified": "2026-12-18T01:17:47.790",
-      "cvss": 8.8,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:H/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-121"
-      ],
-      "cpes": [],
-      "description": "DPS Telecom NetGuardian 832A G5 contains a stack based buffer overflow in its HTTP request processing. An unauthenticated remote attacker could submit a crafted request to corrupt stack memory and restart the device. The vulnerability may also permit alteration of program control flow.",
-      "exploited": [],
-      "references": [
-        "https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-351-02.json",
-        "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02"
-      ],
-      "fetched": "2026-12-18T01:31:04Z"
     },
     {
       "id": "cve:CVE-2026-150936",
@@ -10295,167 +10181,6 @@
       "fetched": "2026-12-18T23:01:49Z"
     },
     {
-      "id": "cve:CVE-2026-134906",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-134906",
-      "status": "Received",
-      "published": "2026-12-18T01:17:46.187",
-      "last_modified": "2026-12-18T01:17:46.187",
-      "cvss": 8.7,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-256"
-      ],
-      "cpes": [],
-      "description": "DPS Telecom NetGuardian 832A G5 uses non-unique default administrative and SNMP credentials, stores and displays the administrative password in plaintext, and performs password comparisons without preserving case distinctions. An attacker could use these weaknesses to recover credentials or obtain unauthorized access to affected services.",
-      "exploited": [],
-      "references": [
-        "https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-351-02.json",
-        "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02"
-      ],
-      "fetched": "2026-12-18T01:31:04Z"
-    },
-    {
-      "id": "cve:CVE-2026-141678",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-141678",
-      "status": "Received",
-      "published": "2026-12-18T01:17:47.063",
-      "last_modified": "2026-12-18T01:17:47.063",
-      "cvss": 8.7,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-319"
-      ],
-      "cpes": [],
-      "description": "DPS Telecom NetGuardian 832A G5 permits administrative credentials to be transmitted over an unencrypted HTTP connection and supports legacy cryptographic mechanisms for protected management services. An attacker able to observe affected network traffic could recover credentials transmitted through the cleartext management interface.",
-      "exploited": [],
-      "references": [
-        "https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-351-02.json",
-        "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02"
-      ],
-      "fetched": "2026-12-18T01:31:04Z"
-    },
-    {
-      "id": "cve:CVE-2026-142704",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-142704",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-18T01:17:47.250",
-      "last_modified": "2026-12-18T01:17:47.387",
-      "cvss": 8.7,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:N",
-      "cwe": [
-        "CWE-863"
-      ],
-      "cpes": [],
-      "description": "The VQL function collect_client() accepts org_id. When set, it calls SwitchDefaultOrg() on the query's shared ServerACLManager before any validation and never restores it. Every later permission check in the same query (artifact_set, collect_client, other CheckAccess callers) is then evaluated against the other org's policy, while the operations themselves still run in the caller's current org. A user with a query role in org A and higher privileges in org B therefore gets org-B privileges inside org A.",
-      "exploited": [],
-      "references": [
-        "http://docs.velociraptor.app/announcements/advisories/cve-2026-142704",
-        "https://github.com/Velocidex/velociraptor/commit/fafeadfa6af530eb9d009d8a9e8198fcdf2383a2"
-      ],
-      "fetched": "2026-12-18T01:31:04Z"
-    },
-    {
-      "id": "cve:CVE-2026-146742",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-146742",
-      "status": "Received",
-      "published": "2026-12-18T01:17:47.997",
-      "last_modified": "2026-12-18T01:17:47.997",
-      "cvss": 8.7,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-327"
-      ],
-      "cpes": [],
-      "description": "DPS Telecom NetGuardian 832A G5 uses reversible XOR based obfuscation to protect stored configuration data. An attacker who obtains an affected configuration file could recover credentials and other sensitive device settings without access to a device specific secret.",
-      "exploited": [],
-      "references": [
-        "https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-351-02.json",
-        "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02"
-      ],
-      "fetched": "2026-12-18T01:31:04Z"
-    },
-    {
-      "id": "cve:CVE-2026-146745",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-146745",
-      "status": "Received",
-      "published": "2026-12-18T01:17:48.190",
-      "last_modified": "2026-12-18T01:17:48.190",
-      "cvss": 8.7,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-321"
-      ],
-      "cpes": [],
-      "description": "DPS Telecom NetGuardian 832A G5 firmware contains a nonunique TLS private key shared across multiple devices. An attacker who obtains the key could decrypt captured HTTPS communications where the applicable TLS configuration uses RSA key exchange.",
-      "exploited": [],
-      "references": [
-        "https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-351-02.json",
-        "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02"
-      ],
-      "fetched": "2026-12-18T01:31:04Z"
-    },
-    {
-      "id": "cve:CVE-2026-147469",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-147469",
-      "status": "Received",
-      "published": "2026-12-18T01:17:49.070",
-      "last_modified": "2026-12-18T01:17:49.070",
-      "cvss": 8.7,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-321"
-      ],
-      "cpes": [],
-      "description": "DPS Telecom NetGuardian 832A G5 firmware contains a hard coded cryptographic key shared across devices for the optional encrypted configuration transfer feature. An attacker who obtains the key material and captures an affected transfer could decrypt credentials and other sensitive configuration information.",
-      "exploited": [],
-      "references": [
-        "https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-351-02.json",
-        "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02"
-      ],
-      "fetched": "2026-12-18T01:31:04Z"
-    },
-    {
-      "id": "cve:CVE-2026-149190",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-149190",
-      "status": "Received",
-      "published": "2026-12-18T01:17:49.420",
-      "last_modified": "2026-12-18T01:17:49.420",
-      "cvss": 8.7,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-347"
-      ],
-      "cpes": [],
-      "description": "DPS Telecom NetGuardian 832A G5 does not cryptographically verify the authenticity of firmware images before installation. An authenticated attacker with firmware update privileges could install a modified firmware image that persists after the device restarts.",
-      "exploited": [],
-      "references": [
-        "https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-351-02.json",
-        "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02"
-      ],
-      "fetched": "2026-12-18T01:31:04Z"
-    },
-    {
       "id": "cve:CVE-2026-142779",
       "type": "cve",
       "source": "NVD",
@@ -12254,62 +11979,6 @@
       "fetched": "2026-12-18T23:31:17Z"
     },
     {
-      "id": "cve:CVE-2026-155181",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-155181",
-      "status": "Deferred",
-      "published": "2026-12-18T01:17:50.880",
-      "last_modified": "2026-12-18T01:17:51.107",
-      "cvss": 8.6,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-74",
-        "CWE-77"
-      ],
-      "cpes": [],
-      "description": "A vulnerability was identified in DrayTek Vigor2960 1.5.1.6. Impacted is the function doAPMUpload of the file mainfunction.cgi of the component apmupload Handler. The manipulation leads to command injection. Remote exploitation of the attack is possible. The exploit is publicly available and might be used. Upgrading to version 1.5.1.7 is recommended to address this issue. It is advisable to upgrade the affected component. The vendor explains: \"1.5.1.6 isn't the latest version of 2960, the latest version fixes many security issues.\"",
-      "exploited": [],
-      "references": [
-        "https://fw.draytek.com.tw/Vigor2960/Firmware/v1.5.1.7/",
-        "https://github.com/yikesoftware/DrayTek_Vigor2960_Security_Analysis/tree/main/cases/DRV2960-0029-authenticated-apmupload-filename-command-injection",
-        "https://vuldb.com/cve/CVE-2026-155181",
-        "https://vuldb.com/submit/1097908",
-        "https://vuldb.com/vuln/460686",
-        "https://vuldb.com/vuln/460686/cti"
-      ],
-      "fetched": "2026-12-18T01:31:04Z"
-    },
-    {
-      "id": "cve:CVE-2026-155182",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-155182",
-      "status": "Deferred",
-      "published": "2026-12-18T01:17:51.150",
-      "last_modified": "2026-12-18T01:17:51.373",
-      "cvss": 8.6,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-77",
-        "CWE-78"
-      ],
-      "cpes": [],
-      "description": "A security flaw has been discovered in DrayTek Vigor2960 1.5.1.6. The affected element is an unknown function of the file mainfunction.cgi of the component cvmupload. The manipulation results in os command injection. The attack can be executed remotely. The exploit has been released to the public and may be used for attacks. Upgrading to version 1.5.1.7 is sufficient to fix this issue. You should upgrade the affected component. The vendor explains: \"1.5.1.6 isn't the latest version of 2960, the latest version fixes many security issues.\"",
-      "exploited": [],
-      "references": [
-        "https://fw.draytek.com.tw/Vigor2960/Firmware/v1.5.1.7/",
-        "https://github.com/yikesoftware/DrayTek_Vigor2960_Security_Analysis/tree/main/cases/DRV2960-0030-authenticated-cvmupload-filename-command-injection",
-        "https://vuldb.com/cve/CVE-2026-155182",
-        "https://vuldb.com/submit/1097909",
-        "https://vuldb.com/vuln/460687",
-        "https://vuldb.com/vuln/460687/cti"
-      ],
-      "fetched": "2026-12-18T01:31:04Z"
-    },
-    {
       "id": "cve:CVE-2026-124419",
       "type": "cve",
       "source": "NVD",
@@ -12993,34 +12662,6 @@
         "https://ericsson.com/en/about-us/security/psirt/cve-2025-59173"
       ],
       "fetched": "2026-12-18T23:31:17Z"
-    },
-    {
-      "id": "cve:CVE-2026-155183",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-155183",
-      "status": "Deferred",
-      "published": "2026-12-18T01:17:51.410",
-      "last_modified": "2026-12-18T01:17:51.640",
-      "cvss": 8.5,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-74",
-        "CWE-77"
-      ],
-      "cpes": [],
-      "description": "A weakness has been identified in DrayTek Vigor2960 up to 1.5.1.6. The impacted element is the function sub_14914 of the file /cgi-bin/mainfunction.cgi. This manipulation of the argument mac_addr causes command injection. The attack is possible to be carried out remotely. The exploit has been made available to the public and could be used for attacks. Upgrading to version 1.5.1.7 is sufficient to resolve this issue. The affected component should be upgraded. The vendor explains: \"1.5.1.6 isn't the latest version of 2960, the latest version fixes many security issues.\"",
-      "exploited": [],
-      "references": [
-        "https://fw.draytek.com.tw/Vigor2960/Firmware/v1.5.1.7/",
-        "https://github.com/yikesoftware/DrayTek_Vigor2960_Security_Analysis/tree/main/cases/DRV2960-0031-authenticated-toswitch-command-injection",
-        "https://vuldb.com/cve/CVE-2026-155183",
-        "https://vuldb.com/submit/1097910",
-        "https://vuldb.com/vuln/460688",
-        "https://vuldb.com/vuln/460688/cti"
-      ],
-      "fetched": "2026-12-18T01:31:04Z"
     },
     {
       "id": "cve:CVE-2026-134913",
@@ -15464,29 +15105,6 @@
       "fetched": "2026-12-18T23:01:49Z"
     },
     {
-      "id": "cve:CVE-2026-97389",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-97389",
-      "status": "Received",
-      "published": "2026-12-18T01:17:51.900",
-      "last_modified": "2026-12-18T01:17:51.900",
-      "cvss": 7.9,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:N/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-95"
-      ],
-      "cpes": [],
-      "description": "Dense-Evolution is a dense statevector quantum simulator. Starting in version 8.0.0 and prior to version 8.1.19, Dense-Evolution's QASMParser evaluates gate-parameter expressions as Python and treats removal of built-in names as a sandbox. An attacker who can supply QASM text to an application using the parser can escape that restriction through accessible Python objects and execute code with the application's privileges. Version 8.1.19 has a patch.",
-      "exploited": [],
-      "references": [
-        "https://github.com/tatopenn-cell/Dense-Evolution/commit/324b7c9c200e51fdf73ed97c1021c3804e457707",
-        "https://github.com/tatopenn-cell/Dense-Evolution/security/advisories/GHSA-48pw-hc64-6r8x"
-      ],
-      "fetched": "2026-12-18T01:31:04Z"
-    },
-    {
       "id": "cve:CVE-2026-142101",
       "type": "cve",
       "source": "NVD",
@@ -16349,30 +15967,6 @@
         "https://sourceware.org/git/?p=glibc.git;a=commitdiff;h=360590d3b2339f1418e82806c334a3dffc7313e7"
       ],
       "fetched": "2026-12-18T23:31:17Z"
-    },
-    {
-      "id": "cve:CVE-2026-147838",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-147838",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-18T01:17:49.240",
-      "last_modified": "2026-12-18T01:17:49.383",
-      "cvss": 7.7,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:N/A:N",
-      "cwe": [
-        "CWE-178",
-        "CWE-863"
-      ],
-      "cpes": [],
-      "description": "The fs and fs_sparse accessors need only READ_RESULTS. A deny list keeps VQL users out of /acl, /backups, /config, /orgs, /secrets and /users. That check runs on the path exactly as the user typed it, and the prefix tree is case-sensitive on every OS except Windows. When the subsequent open fails, the accessor retries through getCorrectCase(), which matches each path component against the real directory listing without regard to case and then opens the real file.",
-      "exploited": [],
-      "references": [
-        "http://docs.velociraptor.app/announcements/advisories/cve-2026-147838",
-        "https://github.com/Velocidex/velociraptor/commit/d83615ee908ad785141f6f14619b91fe5eb751dc"
-      ],
-      "fetched": "2026-12-18T01:31:04Z"
     },
     {
       "id": "cve:CVE-2026-151678",
@@ -20532,53 +20126,6 @@
       "fetched": "2026-12-18T23:31:17Z"
     },
     {
-      "id": "cve:CVE-2026-144494",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-144494",
-      "status": "Received",
-      "published": "2026-12-18T01:17:47.597",
-      "last_modified": "2026-12-18T01:17:47.597",
-      "cvss": 7.1,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-125"
-      ],
-      "cpes": [],
-      "description": "DPS Telecom NetGuardian 832A G5 does not adequately restrict memory access through certain management functions. An authenticated remote attacker could read unintended process memory through the diagnostic interface or cause bounded out of bounds writes through affected configuration handlers. The memory disclosure could expose credentials and cryptographic key material.",
-      "exploited": [],
-      "references": [
-        "https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-351-02.json",
-        "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02"
-      ],
-      "fetched": "2026-12-18T01:31:04Z"
-    },
-    {
-      "id": "cve:CVE-2026-146833",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-146833",
-      "status": "Received",
-      "published": "2026-12-18T01:17:48.363",
-      "last_modified": "2026-12-18T01:17:48.363",
-      "cvss": 7.1,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-863"
-      ],
-      "cpes": [],
-      "description": "Ignition does not correctly enforce the Legacy Database Access client permission on certain database operations. An authenticated Vision client user who lacks this permission could perform unauthorized database operations, including writes, on database connections available to the project.",
-      "exploited": [],
-      "references": [
-        "https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-351-03.json",
-        "https://security.inductiveautomation.com/",
-        "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03"
-      ],
-      "fetched": "2026-12-18T01:31:04Z"
-    },
-    {
       "id": "cve:CVE-2026-152147",
       "type": "cve",
       "source": "NVD",
@@ -22177,29 +21724,6 @@
       "fetched": "2026-12-18T23:31:17Z"
     },
     {
-      "id": "cve:CVE-2026-134590",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-134590",
-      "status": "Received",
-      "published": "2026-12-18T01:17:45.967",
-      "last_modified": "2026-12-18T01:17:45.967",
-      "cvss": 7.0,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:N/VC:N/VI:H/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-121"
-      ],
-      "cpes": [],
-      "description": "DPS Telecom NetGuardian 832A G5 contains stack based buffer overflows in its SSH transport and key exchange processing. An unauthenticated remote attacker could send crafted SSH traffic to corrupt stack memory, potentially causing a denial of service or altering program control flow.",
-      "exploited": [],
-      "references": [
-        "https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-351-02.json",
-        "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02"
-      ],
-      "fetched": "2026-12-18T01:31:04Z"
-    },
-    {
       "id": "cve:CVE-2026-122033",
       "type": "cve",
       "source": "NVD",
@@ -23139,7 +22663,7 @@
   ],
   "counts": {
     "news": 269,
-    "cve": 771,
+    "cve": 751,
     "osv": 12
   },
   "briefings": []
