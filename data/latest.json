@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T20:46:02Z",
+  "generated": "2026-12-19T21:01:42Z",
   "window_hours": 24,
   "news": [
     {
@@ -146,28 +146,6 @@
         "Security"
       ],
       "fetched": "2026-12-19T17:01:43Z"
-    },
-    {
-      "id": "news:712927d025db74dd",
-      "type": "news",
-      "source": "Ars Technica Security",
-      "title": "State Department takes systems offline amid cybersecurity investigation",
-      "url": "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/",
-      "published": "2026-12-18T20:48:59Z",
-      "summary": "The shutdown comes amid active exploitation of a critical Windows flaw.",
-      "exploited": [
-        "actively exploited"
-      ],
-      "tags": [
-        "Security",
-        "Tech",
-        "CVE-2026-142748",
-        "microsoft",
-        "NemesIIS",
-        "U.S. State Department",
-        "Windows"
-      ],
-      "fetched": "2026-12-18T21:01:24Z"
     },
     {
       "id": "news:a9d9c2845c9fdb0b",
@@ -7568,28 +7546,6 @@
       "fetched": "2026-12-19T06:45:58Z"
     },
     {
-      "id": "cve:CVE-2026-122998",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-122998",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-02T02:17:41.530",
-      "last_modified": "2026-12-18T20:48:49.603",
-      "cvss": 8.5,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-940"
-      ],
-      "cpes": [],
-      "description": "An improper verification of source of a communication channel vulnerability in ASUS System Control Interface v3 and System Control Interface  , allows a local, low-privileged user to be accepted as a trusted caller and gain access to restricted RPC commands. Through this trusted channel, the user can reach the package-update RPC handler and execute arbitrary commands with SYSTEM privileges via a crafted package file name.\n\nRefer to the '\nSecurity Update for ASUS System Control Interface  ' section on the ASUS Security Advisory for more information.",
-      "exploited": [],
-      "references": [
-        "https://www.asus.com/security-advisory"
-      ],
-      "fetched": "2026-12-18T21:01:24Z"
-    },
-    {
       "id": "cve:CVE-2026-144458",
       "type": "cve",
       "source": "NVD",
@@ -11729,28 +11685,6 @@
       "fetched": "2026-12-18T23:31:17Z"
     },
     {
-      "id": "cve:CVE-2026-124614",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-124614",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-02T02:17:41.670",
-      "last_modified": "2026-12-18T20:48:49.603",
-      "cvss": 7.1,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:A/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-121"
-      ],
-      "cpes": [],
-      "description": "Stack-based Buffer Overflow in ASUS Router firmware allows an unauthenticated user on the adjacent network to cause a denial of service via a crafted UDP packet sent to a specific port.  \nRefer to the ' Security Update for ASUS Router Firmware ' section on the ASUS Security Advisory for more information.",
-      "exploited": [],
-      "references": [
-        "https://www.asus.com/security-advisory"
-      ],
-      "fetched": "2026-12-18T21:01:24Z"
-    },
-    {
       "id": "cve:CVE-2026-77603",
       "type": "cve",
       "source": "NVD",
@@ -12608,8 +12542,8 @@
     }
   ],
   "counts": {
-    "news": 241,
-    "cve": 363,
+    "news": 240,
+    "cve": 361,
     "osv": 1
   },
   "briefings": []
