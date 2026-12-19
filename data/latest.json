@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T18:01:23Z",
+  "generated": "2026-12-19T18:15:58Z",
   "window_hours": 24,
   "news": [
     {
@@ -146,42 +146,6 @@
         "Security"
       ],
       "fetched": "2026-12-19T17:01:43Z"
-    },
-    {
-      "id": "news:0841f86686a722e7",
-      "type": "news",
-      "source": "The Hacker News",
-      "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
-      "url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
-      "published": "2026-12-18T17:45:31Z",
-      "summary": "ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are being used to deploy a new Rust-based backdoor called SUOMIRAT. \"SUOMIRAT is delivered as a malicious loader DLL that decrypts, decompresses, and manually maps an embedded Rust agent into memory,\" Elastic Security Labs researchers Daniel Stepanic and Jia",
-      "exploited": [],
-      "tags": [],
-      "fetched": "2026-12-18T18:01:24Z"
-    },
-    {
-      "id": "news:6842dc17ec396b10",
-      "type": "news",
-      "source": "The Hacker News",
-      "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
-      "published": "2026-12-18T17:44:35Z",
-      "summary": "Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated hardening script to help customers mitigate their exposure. The list of exploited vulnerabilities is below - CVE-2026-146888 (CVSS score: 9.0) - A command injection vulnerability in the Audio, Web and",
-      "exploited": [],
-      "tags": [],
-      "fetched": "2026-12-18T18:01:24Z"
-    },
-    {
-      "id": "news:9b2dd24cb7d176bf",
-      "type": "news",
-      "source": "Aikido",
-      "title": "What is a honeypot? How AI honeypots trap AI attackers",
-      "url": "https://www.aikido.dev/blog/what-is-a-honeypot",
-      "published": "2026-12-18T00:00:00Z",
-      "summary": "What a honeypot is in cybersecurity, how it compares to honeytokens and canary tokens, and how AI honeypots waste AI attackers' time and tokens. Category: News",
-      "exploited": [],
-      "tags": [],
-      "fetched": "2026-12-18T18:01:24Z"
     },
     {
       "id": "news:03435a10cdfcf74f",
@@ -5858,28 +5822,6 @@
         "https://support.forcepoint.com/s/article/Security-Advisory-Out-of-bounds-write-vulnerability-in-Forcepoint-NGFW-Security-Engine"
       ],
       "fetched": "2026-12-18T23:31:17Z"
-    },
-    {
-      "id": "cve:CVE-2026-116770",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-116770",
-      "status": "Awaiting Analysis",
-      "published": "2026-11-30T20:17:45.170",
-      "last_modified": "2026-12-18T17:58:01.080",
-      "cvss": 9.0,
-      "severity": "CRITICAL",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:N/VA:N/SC:L/SI:H/SA:L/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-200"
-      ],
-      "cpes": [],
-      "description": "The Host Group Updater, a standalone tool available with Secure Access prior to 14.10, has a security vulnerability that discloses protected information. An adversary in a privileged position can use this to impact the Secure Access system. This tool is EOL, Absolute has not released a new version to address this vulnerability. Customers with the Host Group Updater tool installed should update to server 14.10 or later where the tool’s functionality is integrated into the server console and then uninstall the tool.",
-      "exploited": [],
-      "references": [
-        "https://www.absolute.com/platform/security-information/vulnerability-archive/cve-2026-116770-host-group-updater"
-      ],
-      "fetched": "2026-12-18T18:01:24Z"
     },
     {
       "id": "cve:CVE-2026-95858",
@@ -13313,29 +13255,6 @@
       "fetched": "2026-12-18T23:31:17Z"
     },
     {
-      "id": "cve:CVE-2026-135130",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-135130",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-01T17:17:30.273",
-      "last_modified": "2026-12-18T17:58:01.080",
-      "cvss": 7.1,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-522",
-        "CWE-918"
-      ],
-      "cpes": [],
-      "description": "Insufficiently protected credentials in the apoc.ml.* procedures in Neo4j APOC Extended before 5.26.5 and 2026.01.0 before 2026.10.0 allows an authenticated user who is permitted to execute these procedures to obtain server-configured API keys and AWS credentials via a caller-supplied endpoint or path configuration option that directs outbound requests to a host under the user's control.",
-      "exploited": [],
-      "references": [
-        "https://github.com/neo4j-contrib/neo4j-apoc-procedures/security/advisories/GHSA-wv85-f25f-3xjh"
-      ],
-      "fetched": "2026-12-18T18:01:24Z"
-    },
-    {
       "id": "cve:CVE-2026-152331",
       "type": "cve",
       "source": "NVD",
@@ -14627,8 +14546,8 @@
     }
   ],
   "counts": {
-    "news": 249,
-    "cve": 435,
+    "news": 246,
+    "cve": 433,
     "osv": 9
   },
   "briefings": []
