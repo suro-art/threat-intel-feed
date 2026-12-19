@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T19:16:15Z",
+  "generated": "2026-12-19T19:31:27Z",
   "window_hours": 24,
   "news": [
     {
@@ -3949,53 +3949,6 @@
       "fetched": "2026-12-19T06:16:01Z"
     },
     {
-      "id": "cve:CVE-2026-136456",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-136456",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-17T15:23:11.317",
-      "last_modified": "2026-12-18T19:17:50.960",
-      "cvss": 9.8,
-      "severity": "CRITICAL",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-287"
-      ],
-      "cpes": [],
-      "description": "Apache Pinot versions 1.0.0 through 1.6.0 have an authentication bypass affecting broker administration when ZooKeeper-backed Basic Auth is enabled on the broker. In Pinot 1.6.0, a caller who can reach the broker administration API without passing an independent authentication check can read protected operational metadata, such as instance tags, and change the broker’s runtime logging level without Pinot credentials. Operators can mitigate the issue by restricting broker administration to authenticated management traffic. Apache Pinot 1.6.1, released on December 16, 2026, is the first release containing the fix. Users of ZooKeeper-backed Basic Auth on the broker should upgrade to Apache Pinot 1.6.1.",
-      "exploited": [],
-      "references": [
-        "https://github.com/apache/pinot/pull/20370",
-        "https://lists.apache.org/thread/mtnd0bzpq2r2qkfx05n6r78m59r0xgst",
-        "https://github.com/apache/pinot/pull/20370"
-      ],
-      "fetched": "2026-12-18T19:31:16Z"
-    },
-    {
-      "id": "cve:CVE-2026-138351",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-138351",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-17T15:23:14.367",
-      "last_modified": "2026-12-18T19:17:51.693",
-      "cvss": 9.8,
-      "severity": "CRITICAL",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-1392"
-      ],
-      "cpes": [],
-      "description": "Apache Pinot 0.11.0 through 1.6.0 uses a fixed bootstrap password when a controller configured for ZooKeeper Basic Auth initializes an empty user store and the operator omits access.control.init.password. The controller creates administrator records for the controller, broker, and server with the same credential. A person with network access to a service that authenticates against an unchanged record can gain its administrative privileges without a previously issued account. ZooKeeper Basic Auth is opt-in. Broker and server exposure depends on their respective authentication configurations.\n\nFor a new deployment using this factory, set a unique, deployment-specific bootstrap password before initializing the user store. For an existing deployment, check all three component records and rotate any default credentials. Editing the bootstrap configuration or restarting the controller does not rotate existing accounts. Apache Pinot 1.6.1, released December 16, 2026, is the first release containing the fix. Users should upgrade to Apache Pinot 1.6.1. This version requires a nonblank bootstrap password before creating the first user records. Upgrading does not rotate existing administrator passwords.",
-      "exploited": [],
-      "references": [
-        "https://github.com/apache/pinot/pull/20372",
-        "https://lists.apache.org/thread/rltx4vbsdkop7f16zhnoy6x78o490zrf"
-      ],
-      "fetched": "2026-12-18T19:31:16Z"
-    },
-    {
       "id": "cve:CVE-2026-83804",
       "type": "cve",
       "source": "NVD",
@@ -5370,32 +5323,6 @@
       "fetched": "2026-12-18T23:31:17Z"
     },
     {
-      "id": "cve:CVE-2026-149217",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-149217",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-17T15:23:55.023",
-      "last_modified": "2026-12-18T19:17:53.100",
-      "cvss": 9.1,
-      "severity": "CRITICAL",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H",
-      "cwe": [
-        "CWE-306",
-        "CWE-862"
-      ],
-      "cpes": [],
-      "description": "Apache Pinot 1.6.0 is affected when the broker uses either built-in Basic Auth provider, whether backed by configured principals or ZooKeeper. The broker SQL routing debug endpoints can return routing metadata to callers without valid credentials or permission to access the target table. The metadata can include server instance identifiers and segment names. It is unknown whether earlier releases are affected.\n\n\n\nUsers should upgrade to Apache Pinot 1.6.1, the first release that contains the fix. The fix was merged in Apache Pinot PR #20506 (commit 4b98b1e5bd) and backported in commit e798d0e1db.",
-      "exploited": [],
-      "references": [
-        "https://github.com/apache/pinot/pull/20506",
-        "https://github.com/xiangfu0/pinot/commit/e798d0e1db79524745009e782857bf83401e8af4",
-        "https://lists.apache.org/thread/r9v7tsvtn0yb9omxbt8fjyqdw185vlng",
-        "https://github.com/apache/pinot/pull/20506"
-      ],
-      "fetched": "2026-12-18T19:31:16Z"
-    },
-    {
       "id": "cve:CVE-2026-144415",
       "type": "cve",
       "source": "NVD",
@@ -5818,164 +5745,6 @@
         "https://osv.dev/vulnerability/EEF-CVE-2026-141258"
       ],
       "fetched": "2026-12-18T23:31:17Z"
-    },
-    {
-      "id": "cve:CVE-2026-130198",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-130198",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:21:40.360",
-      "last_modified": "2026-12-18T19:27:44.753",
-      "cvss": 8.8,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-822"
-      ],
-      "cpes": [
-        "microsoft:365_apps",
-        "microsoft:microsoft_365",
-        "microsoft:office_2021",
-        "microsoft:office_2024",
-        "microsoft:office_online_server"
-      ],
-      "description": "Untrusted pointer dereference in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130198"
-      ],
-      "fetched": "2026-12-18T19:31:16Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
-    },
-    {
-      "id": "cve:CVE-2026-130204",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-130204",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:21:41.390",
-      "last_modified": "2026-12-18T19:25:44.103",
-      "cvss": 8.8,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-476"
-      ],
-      "cpes": [
-        "microsoft:365_apps",
-        "microsoft:microsoft_365",
-        "microsoft:office_2021",
-        "microsoft:office_2024",
-        "microsoft:office_online_server"
-      ],
-      "description": "Null pointer dereference in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130204"
-      ],
-      "fetched": "2026-12-18T19:31:16Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
-    },
-    {
-      "id": "cve:CVE-2026-130205",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-130205",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:21:41.560",
-      "last_modified": "2026-12-18T19:25:19.907",
-      "cvss": 8.8,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-122"
-      ],
-      "cpes": [
-        "microsoft:365_apps",
-        "microsoft:microsoft_365",
-        "microsoft:office_2021",
-        "microsoft:office_2024",
-        "microsoft:office_online_server"
-      ],
-      "description": "Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130205"
-      ],
-      "fetched": "2026-12-18T19:31:16Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
-    },
-    {
-      "id": "cve:CVE-2026-138350",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-138350",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-17T15:23:14.223",
-      "last_modified": "2026-12-18T19:17:51.537",
-      "cvss": 8.8,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-94"
-      ],
-      "cpes": [],
-      "description": "Apache Pinot 0.10.0 through 1.6.0 inclusive does not enforce the ingestion Groovy setting on transforms defined in schema fields. A user with permission to create or update a table’s schema can cause arbitrary code to run with the permissions of the process that ingests records using that schema. In 0.10.0, the issue affects deployments that explicitly disabled ingestion Groovy. From 0.11.0 onward, ingestion Groovy is disabled by default.\n\n\n\nWorkaround: Restrict access to controller schema validation, schema creation and updates, and table configuration changes to trusted administrators. Review stored schema transforms before using them in ingestion jobs.\n\n\n\nApache Pinot 1.6.1 is the first fixed release. Upgrade all controllers, servers, and minions to 1.6.1. If your deployment intentionally enables ingestion Groovy, set controller.disable.ingestion.groovy=false in cluster configuration before starting the rolling upgrade.",
-      "exploited": [],
-      "references": [
-        "https://github.com/apache/pinot/pull/19235",
-        "https://github.com/apache/pinot/pull/19887",
-        "https://github.com/apache/pinot/pull/19888",
-        "https://lists.apache.org/thread/d0jmbzrjq4464c1qskp9s7m1xc7kprp0",
-        "https://github.com/apache/pinot/pull/19235"
-      ],
-      "fetched": "2026-12-18T19:31:16Z"
-    },
-    {
-      "id": "cve:CVE-2026-151697",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-151697",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-18T19:17:58.210",
-      "last_modified": "2026-12-18T19:17:58.363",
-      "cvss": 8.8,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-266"
-      ],
-      "cpes": [],
-      "description": "A flaw was found in the Ansible Automation Platform (AAP) gateway. When an existing deployment is upgraded in place to AAP 2.6 or 2.7, the migration step that imports organization- and team-scoped role assignments does not record the stable object identifier for each assignment. During the subsequent periodic resource synchronization to downstream services, these assignments are matched by an ambiguous numeric key instead. As a result, affected users can lose their legitimate organization and team access, and—when numeric keys collide between the gateway and a downstream service—a user can be granted administrative control (for example, Organization Administrator) over an organization or team they were never assigned. This can result in unauthorized access to resources and denial of access for legitimate users.",
-      "exploited": [],
-      "references": [
-        "https://access.redhat.com/security/cve/CVE-2026-151697",
-        "https://bugzilla.redhat.com/show_bug.cgi?id=2598199"
-      ],
-      "fetched": "2026-12-18T19:31:16Z"
-    },
-    {
-      "id": "cve:CVE-2026-85752",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-85752",
-      "status": "Received",
-      "published": "2026-12-18T19:18:04.970",
-      "last_modified": "2026-12-18T19:18:04.970",
-      "cvss": 8.8,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-78"
-      ],
-      "cpes": [],
-      "description": "Appcircle Git Clone component clones a Git repository to the build agent with the given arguments. Versions prior to 1.1.2 interpolate branch and tag values into a shell command string. An attacker who can control a repository ref used by a triggered build can execute arbitrary operating-system commands with the build runner's privileges. Version 1.1.2 is listed as patched.",
-      "exploited": [],
-      "references": [
-        "https://github.com/appcircleio/appcircle-git-clone-component/security/advisories/GHSA-3fhh-cg98-6xv9"
-      ],
-      "fetched": "2026-12-18T19:31:16Z"
     },
     {
       "id": "cve:CVE-2026-122744",
@@ -8846,29 +8615,6 @@
       "fetched": "2026-12-18T23:31:17Z"
     },
     {
-      "id": "cve:CVE-2026-102528",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-102528",
-      "status": "Received",
-      "published": "2026-12-18T19:17:46.787",
-      "last_modified": "2026-12-18T19:17:46.787",
-      "cvss": 8.2,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:H",
-      "cwe": [
-        "CWE-126"
-      ],
-      "cpes": [],
-      "description": "Justniffer is a network TCP packet sniffer and logging tool. Versions prior to 0.6.14 contain a buffer over-read vulnerability in its TCP/IP packet reassembly logic when handling undersized or malformed IP fragments. When processing specially crafted IP packets with invalid fragment sizes, the reassembly engine fails to properly validate memory boundaries, allowing out-of-bounds reads. This can be exploited by remote attackers to cause denial of service (application crash) or potentially disclose sensitive information from adjacent memory. The vulnerability exists in the core packet reconstruction functionality that rebuilds fragmented IP packets into coherent TCP flows. An attacker on the network can send malicious packets to trigger the vulnerability without authentication or user interaction. Version 0.6.14 contains a fix.",
-      "exploited": [],
-      "references": [
-        "https://github.com/onotelli/justniffer/releases/tag/v0.6.14",
-        "https://github.com/onotelli/justniffer/security/advisories/GHSA-3gvq-jf6c-94v8"
-      ],
-      "fetched": "2026-12-18T19:31:16Z"
-    },
-    {
       "id": "cve:CVE-2026-144475",
       "type": "cve",
       "source": "NVD",
@@ -9274,30 +9020,6 @@
         "https://osv.dev/vulnerability/EEF-CVE-2026-143855"
       ],
       "fetched": "2026-12-18T23:31:17Z"
-    },
-    {
-      "id": "cve:CVE-2026-140173",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-140173",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-17T15:23:17.200",
-      "last_modified": "2026-12-18T19:17:52.093",
-      "cvss": 8.1,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:H",
-      "cwe": [
-        "CWE-73"
-      ],
-      "cpes": [],
-      "description": "Apache Pinot 0.11.0 through 1.6.0 insufficiently validates copy sources for segment metadata uploads. A caller who can upload segments can cause the controller to copy full contents of files it can read into deep storage using the controller’s credentials. Retrieving the copy requires access to the destination segment or its stored object. Controller access is permissive by default. Operators can reduce exposure by restricting segment upload and download privileges and limiting the controller’s access to files and storage. Apache Pinot 1.6.1, released on December 16, 2026, is the first fixed release. It includes the primary fix in #20428 (3b35a6be50) and its companion #20427 (90b7488ffb). Users should upgrade to Apache Pinot 1.6.1.",
-      "exploited": [],
-      "references": [
-        "https://github.com/apache/pinot/pull/20427",
-        "https://github.com/apache/pinot/pull/20428",
-        "https://lists.apache.org/thread/4mzw0jffg1ljszktrmgoplzkby9txqw9"
-      ],
-      "fetched": "2026-12-18T19:31:16Z"
     },
     {
       "id": "cve:CVE-2026-140174",
@@ -9726,42 +9448,6 @@
         "https://github.com/nxp-imx/imx-manifest/blob/imx-linux-wrynose/GraphicsChangeLog"
       ],
       "fetched": "2026-12-19T06:16:01Z"
-    },
-    {
-      "id": "cve:CVE-2026-122742",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-122742",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:19:29.837",
-      "last_modified": "2026-12-18T19:25:38.260",
-      "cvss": 7.8,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-122"
-      ],
-      "cpes": [
-        "microsoft:windows_10_1607",
-        "microsoft:windows_10_1809",
-        "microsoft:windows_10_21h2",
-        "microsoft:windows_10_22h2",
-        "microsoft:windows_11_24h2",
-        "microsoft:windows_11_25h2",
-        "microsoft:windows_11_26h1",
-        "microsoft:windows_11_26h2",
-        "microsoft:windows_server_2016",
-        "microsoft:windows_server_2019",
-        "microsoft:windows_server_2022",
-        "microsoft:windows_server_2025"
-      ],
-      "description": "Heap-based buffer overflow in Windows CoreShell allows an authorized attacker to elevate privileges locally.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122742"
-      ],
-      "fetched": "2026-12-18T19:31:16Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
       "id": "cve:CVE-2026-130231",
@@ -10479,35 +10165,6 @@
         "https://github.com/CERTCC/VINCE/security/advisories/GHSA-f82f-3wwq-2hjq"
       ],
       "fetched": "2026-12-19T06:45:58Z"
-    },
-    {
-      "id": "cve:CVE-2026-130209",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-130209",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:21:42.077",
-      "last_modified": "2026-12-18T19:19:21.670",
-      "cvss": 7.5,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-122"
-      ],
-      "cpes": [
-        "microsoft:365_apps",
-        "microsoft:microsoft_365",
-        "microsoft:office_2021",
-        "microsoft:office_2024",
-        "microsoft:office_online_server"
-      ],
-      "description": "Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130209"
-      ],
-      "fetched": "2026-12-18T19:31:16Z",
-      "changes": "NVD Initial Analysis: added CVSS V3.1 score, affected products (CPE), reference tags"
     },
     {
       "id": "cve:CVE-2026-130230",
@@ -12313,49 +11970,6 @@
       "fetched": "2026-12-18T23:01:49Z"
     },
     {
-      "id": "cve:CVE-2026-138349",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-138349",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-17T15:23:14.087",
-      "last_modified": "2026-12-18T19:17:51.383",
-      "cvss": 7.2,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-863"
-      ],
-      "cpes": [],
-      "description": "In Apache Pinot 0.12.0 through 1.6.0, controllers configured with ZooKeeper-backed Basic Auth did not consistently require administrator authorization for changes to user accounts. An authenticated non-administrator with access to the relevant controller operations could create an administrator account and gain controller administrator privileges.\n\n\n\nApache Pinot 1.6.1, released December 16, 2026, is the first release containing the fix. Users should upgrade to Apache Pinot 1.6.1. Until the upgrade is complete, restrict controller user and cluster management operations to dedicated administrators and review privileged account changes.",
-      "exploited": [],
-      "references": [
-        "https://github.com/apache/pinot/pull/20368",
-        "https://lists.apache.org/thread/g4lnk2wmkv658crjv61hgjwgflflngk7"
-      ],
-      "fetched": "2026-12-18T19:31:16Z"
-    },
-    {
-      "id": "cve:CVE-2026-149359",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-149359",
-      "status": "Received",
-      "published": "2026-12-18T19:17:54.010",
-      "last_modified": "2026-12-18T19:17:54.010",
-      "cvss": 7.2,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
-      "cwe": [],
-      "cpes": [],
-      "description": "The request decoding engine of WAAP Gateway, applied\nbefore the filtering engine, does not decode content encoded using SQL\nhexadecimal literal notation. Attack payloads encoded this way therefore reach\nthe filtering engine in encoded form, are not matched by its detection\nsignatures, and are forwarded to the protected application. This applies to the\nSQL injection, PHP code injection and web shell upload payloads observed; once\nfully decoded, these payloads are correctly detected and blocked by the\nfiltering engine. Exploitation only requires network access to a protected\napplication; no authentication or user interaction is needed. Exploitation was\nobserved in production traffic of a customer and detected by the customer's own\nsecurity monitoring; the customer has since reported a compromise of two\napplications, whose link with the bypass is under analysis. The decoding engine\nis shared with UBIKA Cloud Protector, which is also affected.",
-      "exploited": [],
-      "references": [
-        "https://documentation.ubikasec.com/home/latest/advisory/2026/waap-hexadecimal-encoding-bypass.html"
-      ],
-      "fetched": "2026-12-18T19:31:16Z"
-    },
-    {
       "id": "cve:CVE-2026-124081",
       "type": "cve",
       "source": "NVD",
@@ -12610,79 +12224,6 @@
         "https://github.com/vega/vega-embed/security/advisories/GHSA-fhjj-hhxx-xwpp"
       ],
       "fetched": "2026-12-18T23:31:17Z"
-    },
-    {
-      "id": "cve:CVE-2026-81183",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-81183",
-      "status": "Received",
-      "published": "2026-12-18T19:18:04.363",
-      "last_modified": "2026-12-18T19:18:04.363",
-      "cvss": 7.1,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-862"
-      ],
-      "cpes": [],
-      "description": "OSP Director Operator Dev Tools provides dev tools for OpenStack Kubernetes Operators. Prior to commit 35a1c6d946fb9de6fa91e4c61666d871431abf48, in the CNOSP demo surfaced in osp-director-dev-tools, a \"demo\" OpenShift user is created and given cluster-admin access. This allows this demo user unrestricted control of the cluster. Commit 35a1c6d946fb9de6fa91e4c61666d871431abf48 contains a patch. Not using the CNOSP demo functionality avoids the problem.",
-      "exploited": [],
-      "references": [
-        "https://github.com/openstack-k8s-operators/osp-director-dev-tools/commit/35a1c6d946fb9de6fa91e4c61666d871431abf48",
-        "https://github.com/openstack-k8s-operators/osp-director-dev-tools/pull/593",
-        "https://github.com/openstack-k8s-operators/osp-director-dev-tools/security/advisories/GHSA-v7xc-3gxj-7vgh"
-      ],
-      "fetched": "2026-12-18T19:31:16Z"
-    },
-    {
-      "id": "cve:CVE-2026-81184",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-81184",
-      "status": "Received",
-      "published": "2026-12-18T19:18:04.510",
-      "last_modified": "2026-12-18T19:18:04.510",
-      "cvss": 7.1,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-862"
-      ],
-      "cpes": [],
-      "description": "OSP Director Operator Dev Tools provides dev tools for OpenStack Kubernetes Operators. Prior to commit 34d58cf791ec32fe9a4ae98e0cc6a4da63fb291e, the CNOSP demo in osp-director-dev-tools grants a permissive OpenShift SecurityContextConstraints policy to all authenticated principals. An authenticated user or service account with permission to create pods can run containers as root with privilege escalation and host ports, bypassing normal container isolation restrictions. Commit 34d58cf791ec32fe9a4ae98e0cc6a4da63fb291e fixes the issue.",
-      "exploited": [],
-      "references": [
-        "https://github.com/openstack-k8s-operators/osp-director-dev-tools/commit/34d58cf791ec32fe9a4ae98e0cc6a4da63fb291e",
-        "https://github.com/openstack-k8s-operators/osp-director-dev-tools/pull/594",
-        "https://github.com/openstack-k8s-operators/osp-director-dev-tools/security/advisories/GHSA-mhqp-f8pf-w9c8"
-      ],
-      "fetched": "2026-12-18T19:31:16Z"
-    },
-    {
-      "id": "cve:CVE-2026-93407",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-93407",
-      "status": "Received",
-      "published": "2026-12-18T19:18:05.163",
-      "last_modified": "2026-12-18T19:18:05.163",
-      "cvss": 7.1,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:L/A:N",
-      "cwe": [
-        "CWE-639",
-        "CWE-863"
-      ],
-      "cpes": [],
-      "description": "Shelf is a platform for tracking physical assets. Prior to version 2.0.1, several Shelf booking endpoints enforce workspace membership but omit per-booking custody checks. An authenticated Self Service or Base member can read and export other members' bookings in the same workspace and add notes to bookings they do not own. Version 2.0.1 is listed as patched.",
-      "exploited": [],
-      "references": [
-        "https://github.com/Shelf-nu/shelf.nu/commit/4e5526ba8c782eb7b0e533eb85d48e1f5e3c0c9d",
-        "https://github.com/Shelf-nu/shelf.nu/pull/2715",
-        "https://github.com/Shelf-nu/shelf.nu/security/advisories/GHSA-w7hm-pwcf-64rc"
-      ],
-      "fetched": "2026-12-18T19:31:16Z"
     },
     {
       "id": "cve:CVE-2026-155795",
@@ -13170,28 +12711,6 @@
         "https://osv.dev/vulnerability/EEF-CVE-2026-141265"
       ],
       "fetched": "2026-12-18T23:31:17Z"
-    },
-    {
-      "id": "cve:CVE-2026-146652",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-146652",
-      "status": "Received",
-      "published": "2026-12-18T19:17:52.633",
-      "last_modified": "2026-12-18T19:17:52.633",
-      "cvss": 7.0,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-732"
-      ],
-      "cpes": [],
-      "description": "In ConnectWise RMM™ scripting plugin versions prior to 1247, the plugin on Windows applied directory permissions that could allow an authenticated local user to gain elevated privilege. ConnectWise has addressed this issue in scripting plugin version 1247 which restricts access to the directory and adds safeguards before scripts are executed. The update is deployed automatically, and no partner action is required. Linux and macOS are not affected.",
-      "exploited": [],
-      "references": [
-        "https://github.com/ConnectWise-Advisories/Disclosures/tree/main/CVE-2026-146652"
-      ],
-      "fetched": "2026-12-18T19:31:16Z"
     },
     {
       "id": "cve:CVE-2026-122743",
@@ -13860,7 +13379,7 @@
   ],
   "counts": {
     "news": 244,
-    "cve": 408,
+    "cve": 389,
     "osv": 9
   },
   "briefings": []
