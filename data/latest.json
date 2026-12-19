@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T16:01:40Z",
+  "generated": "2026-12-19T16:16:19Z",
   "window_hours": 24,
   "news": [
     {
@@ -132,20 +132,6 @@
         "Gaming"
       ],
       "fetched": "2026-12-19T15:31:15Z"
-    },
-    {
-      "id": "news:1bcfba92c51b0f7c",
-      "type": "news",
-      "source": "Socket",
-      "title": "Vlad Kachur Show: The Race to Secure AI-Powered Software Development",
-      "url": "https://socket.dev/blog/vlad-kachur-securing-ai-development?utm_medium=feed",
-      "published": "2026-12-18T14:54:26Z",
-      "summary": "Socket founder and CEO Feross Aboukhadijeh joins Vlad Kachur to discuss why attackers get a head start with AI, how coding agents are changing software supply chain security, and what it takes to keep a growing startup moving fast.",
-      "exploited": [],
-      "tags": [
-        "Security News"
-      ],
-      "fetched": "2026-12-18T16:01:45Z"
     },
     {
       "id": "news:1afaa5f070ef643b",
@@ -6441,148 +6427,6 @@
         "https://osv.dev/vulnerability/EEF-CVE-2026-141258"
       ],
       "fetched": "2026-12-18T23:31:17Z"
-    },
-    {
-      "id": "cve:CVE-2026-130268",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-130268",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:21:51.463",
-      "last_modified": "2026-12-18T15:59:13.060",
-      "cvss": 8.8,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-843"
-      ],
-      "cpes": [
-        "microsoft:365_apps",
-        "microsoft:microsoft_365",
-        "microsoft:office_2021",
-        "microsoft:office_2024",
-        "microsoft:office_online_server"
-      ],
-      "description": "Access of resource using incompatible type ('type confusion') in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130268"
-      ],
-      "fetched": "2026-12-18T16:01:45Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
-    },
-    {
-      "id": "cve:CVE-2026-130270",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-130270",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:21:51.813",
-      "last_modified": "2026-12-18T15:51:19.927",
-      "cvss": 8.8,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-122"
-      ],
-      "cpes": [
-        "microsoft:365_apps",
-        "microsoft:microsoft_365",
-        "microsoft:office_2021",
-        "microsoft:office_2024",
-        "microsoft:office_online_server"
-      ],
-      "description": "Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130270"
-      ],
-      "fetched": "2026-12-18T16:01:45Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
-    },
-    {
-      "id": "cve:CVE-2026-130265",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-130265",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:21:50.920",
-      "last_modified": "2026-12-18T16:11:24.947",
-      "cvss": 8.8,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-121"
-      ],
-      "cpes": [
-        "microsoft:365_apps",
-        "microsoft:microsoft_365",
-        "microsoft:office_2021",
-        "microsoft:office_2024",
-        "microsoft:office_online_server"
-      ],
-      "description": "Stack-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130265"
-      ],
-      "fetched": "2026-12-18T16:15:57Z"
-    },
-    {
-      "id": "cve:CVE-2026-130266",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-130266",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:21:51.100",
-      "last_modified": "2026-12-18T16:06:08.553",
-      "cvss": 8.8,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-122"
-      ],
-      "cpes": [
-        "microsoft:365_apps",
-        "microsoft:microsoft_365",
-        "microsoft:office_2021",
-        "microsoft:office_2024",
-        "microsoft:office_online_server"
-      ],
-      "description": "Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130266"
-      ],
-      "fetched": "2026-12-18T16:15:57Z"
-    },
-    {
-      "id": "cve:CVE-2026-130267",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-130267",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:21:51.280",
-      "last_modified": "2026-12-18T16:03:27.883",
-      "cvss": 8.8,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-122"
-      ],
-      "cpes": [
-        "microsoft:365_apps",
-        "microsoft:microsoft_365",
-        "microsoft:office_2021",
-        "microsoft:office_2024",
-        "microsoft:office_online_server"
-      ],
-      "description": "Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130267"
-      ],
-      "fetched": "2026-12-18T16:15:57Z"
     },
     {
       "id": "cve:CVE-2026-130261",
@@ -17064,8 +16908,8 @@
     }
   ],
   "counts": {
-    "news": 250,
-    "cve": 536,
+    "news": 249,
+    "cve": 531,
     "osv": 10
   },
   "briefings": []
