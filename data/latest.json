@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T03:16:13Z",
+  "generated": "2026-12-19T03:31:33Z",
   "window_hours": 24,
   "news": [
     {
@@ -18900,54 +18900,6 @@
       "fetched": "2026-12-18T23:31:17Z"
     },
     {
-      "id": "cve:CVE-2026-137347",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-137347",
-      "status": "Received",
-      "published": "2026-12-18T03:17:47.343",
-      "last_modified": "2026-12-18T03:17:47.343",
-      "cvss": 7.3,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:L/AC:L/AT:P/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-377",
-        "CWE-379"
-      ],
-      "cpes": [],
-      "description": "Insecure temporary file handling in the self-update mechanism of Flexera Snow Inventory Agent for Linux, Unix, and macOS allows a locally authenticated low-privileged attacker to manipulate temporary files used during the agent update process, which can result in execution of arbitrary code with elevated privileges. This issue affects Snow Inventory Agent for Linux, Unix, and macOS before 26.2.0. Snow Inventory Agent for Windows is not affected.",
-      "exploited": [],
-      "references": [
-        "https://community.flexera.com/s/feed/0D5PL000011qdih0AA",
-        "https://community.flexera.com/s/feed/0D5PL000011qiNH0AY"
-      ],
-      "fetched": "2026-12-18T03:31:16Z"
-    },
-    {
-      "id": "cve:CVE-2026-137348",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-137348",
-      "status": "Received",
-      "published": "2026-12-18T03:17:47.503",
-      "last_modified": "2026-12-18T03:17:47.503",
-      "cvss": 7.3,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:L/AC:L/AT:P/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-377",
-        "CWE-59"
-      ],
-      "cpes": [],
-      "description": "Insecure temporary file handling in the snowcron script of Flexera Snow Inventory Agent for Linux allows a locally authenticated low-privileged attacker to cause arbitrary commands to be executed with root privileges when the script runs during package installation, upgrade, or removal. This issue affects Snow Inventory Agent for Linux before 26.2.0, including installation packages generated with affected versions of Snow Inventory Agent Package Builder.",
-      "exploited": [],
-      "references": [
-        "https://community.flexera.com/s/feed/0D5PL000011qdih0AA",
-        "https://community.flexera.com/s/feed/0D5PL000011qiNH0AY"
-      ],
-      "fetched": "2026-12-18T03:31:16Z"
-    },
-    {
       "id": "cve:CVE-2026-150885",
       "type": "cve",
       "source": "NVD",
@@ -22260,7 +22212,7 @@
   ],
   "counts": {
     "news": 269,
-    "cve": 734,
+    "cve": 732,
     "osv": 12
   },
   "briefings": []
