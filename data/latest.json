@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T20:15:56Z",
+  "generated": "2026-12-19T20:30:06Z",
   "window_hours": 24,
   "news": [
     {
@@ -146,46 +146,6 @@
         "Security"
       ],
       "fetched": "2026-12-19T17:01:43Z"
-    },
-    {
-      "id": "news:a0648b0097d0a2f4",
-      "type": "news",
-      "source": "BleepingComputer",
-      "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
-      "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
-      "published": "2026-12-18T20:12:09Z",
-      "summary": "Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data. [...]",
-      "exploited": [],
-      "tags": [
-        "Security"
-      ],
-      "fetched": "2026-12-18T20:15:59Z"
-    },
-    {
-      "id": "news:534a0c47b29588de",
-      "type": "news",
-      "source": "BleepingComputer",
-      "title": "Side-channel attack could leak 1Password vault data to any site",
-      "url": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
-      "published": "2026-12-18T19:54:51Z",
-      "summary": "A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, users' names, and credit card data to any website users visit with their password vault is unlocked. [...]",
-      "exploited": [],
-      "tags": [
-        "Security"
-      ],
-      "fetched": "2026-12-18T20:15:59Z"
-    },
-    {
-      "id": "news:f10717535a8a200b",
-      "type": "news",
-      "source": "Kevin Beaumont (Mastodon)",
-      "title": "This ICO report on HMRC not patching a 2017 vulnerability, not patching it when told of it by an external party, then covering up the breach…",
-      "url": "https://cyberplace.social/@GossiTheDog/117809108863295254",
-      "published": "2026-12-18T20:05:41Z",
-      "summary": "This ICO report on HMRC not patching a 2017 vulnerability, not patching it when told of it by an external party, then covering up the breach and opting not tell their customers (the whole of the UK public) saying it would “distress” them to know is.. shocking. The ICO needs to be given stronger teeth. I can’t afford for my address to get out due to threats from Kiwi Farms (they still have a topic on me) and the idea home addresses aren’t sensitive info is pretty nuts. https:// therecord.media/british-tax-ag ency-hacked-and-never-told-victims",
-      "exploited": [],
-      "tags": [],
-      "fetched": "2026-12-18T20:15:59Z"
     },
     {
       "id": "news:712927d025db74dd",
@@ -3421,156 +3381,6 @@
   ],
   "cve": [
     {
-      "id": "kev:CVE-2026-152070",
-      "type": "kev",
-      "source": "CISA KEV",
-      "cve_id": "CVE-2026-152070",
-      "vendor": "Acronis",
-      "product": "Acronis Backup",
-      "title": "Acronis Backup Improper Authorization Vulnerability",
-      "date_added": "2026-12-18",
-      "due_date": "2027-01-01",
-      "ransomware_use": "Unknown",
-      "description": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collectioon that allows for local privilege escalation.",
-      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "fetched": "2026-12-18T20:15:59Z"
-    },
-    {
-      "id": "kev:CVE-2026-152079",
-      "type": "kev",
-      "source": "CISA KEV",
-      "cve_id": "CVE-2026-152079",
-      "vendor": "Acronis",
-      "product": "Acronis Backup",
-      "title": "Acronis Backup OS Command Injection Vulnerability",
-      "date_added": "2026-12-18",
-      "due_date": "2027-01-01",
-      "ransomware_use": "Unknown",
-      "description": "Acronis Backup plugin for cPanel & WHM contains an OS command injection vulnerability that allows for local privilege escalation.",
-      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "fetched": "2026-12-18T20:15:59Z"
-    },
-    {
-      "id": "kev:CVE-2026-146888",
-      "type": "kev",
-      "source": "CISA KEV",
-      "cve_id": "CVE-2026-146888",
-      "vendor": "Mitel",
-      "product": "MiCollab",
-      "title": "Mitel MiCollab OS Command Injection Vulnerability",
-      "date_added": "2026-12-18",
-      "due_date": "2026-12-21",
-      "ransomware_use": "Unknown",
-      "description": "Mitel MiCollab contains an OS command injection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary commands on the affected system due to insufficient validation of attacker-controlled input.",
-      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "fetched": "2026-12-18T20:15:59Z"
-    },
-    {
-      "id": "kev:CVE-2026-146879",
-      "type": "kev",
-      "source": "CISA KEV",
-      "cve_id": "CVE-2026-146879",
-      "vendor": "Mitel",
-      "product": "MiCollab",
-      "title": "Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
-      "date_added": "2026-12-18",
-      "due_date": "2026-12-21",
-      "ransomware_use": "Unknown",
-      "description": "Mitel MiCollab contains a use of hard-coded credentials vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated remote attacker to gain unauthorized access to conferencing functionality due to embedded service account credentials. Successful exploitation could allow an attacker to create and schedule conferences, resulting in unauthorized use of conferencing resources and access to conference metadata.",
-      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "fetched": "2026-12-18T20:15:59Z"
-    },
-    {
-      "id": "kev:CVE-2026-146868",
-      "type": "kev",
-      "source": "CISA KEV",
-      "cve_id": "CVE-2026-146868",
-      "vendor": "Mitel",
-      "product": "MiCollab and MiVoice",
-      "title": "Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
-      "date_added": "2026-12-18",
-      "due_date": "2026-12-21",
-      "ransomware_use": "Unknown",
-      "description": "Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) contain an unrestricted upload of file with dangerous type vulnerability in the MiCollab Client Service component that could allow an authenticated remote attacker to upload a specially crafted file due to insufficient validation of uploaded content. Successful exploitation could allow arbitrary code execution in the context of the web server, potentially resulting in unauthorized access to sensitive information, modification of system configuration and application data, and disruption of services.",
-      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "fetched": "2026-12-18T20:15:59Z"
-    },
-    {
-      "id": "kev:CVE-2026-146859",
-      "type": "kev",
-      "source": "CISA KEV",
-      "cve_id": "CVE-2026-146859",
-      "vendor": "Mitel",
-      "product": "MiCollab",
-      "title": "Mitel MiCollab OS Command Injection Vulnerability",
-      "date_added": "2026-12-18",
-      "due_date": "2026-12-21",
-      "ransomware_use": "Unknown",
-      "description": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to execute arbitrary commands within the context of the system due to improper handling of user-controlled input. Successful exploitation could allow remote code execution, potentially impacting the confidentiality, integrity, and availability of the system.",
-      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "fetched": "2026-12-18T20:15:59Z"
-    },
-    {
-      "id": "kev:CVE-2026-146857",
-      "type": "kev",
-      "source": "CISA KEV",
-      "cve_id": "CVE-2026-146857",
-      "vendor": "Mitel",
-      "product": "MiCollab",
-      "title": "Mitel MiCollab SQL Injection Vulnerability",
-      "date_added": "2026-12-18",
-      "due_date": "2026-12-21",
-      "ransomware_use": "Unknown",
-      "description": "Mitel MiCollab contains a SQL injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to conduct a SQL injection attack due to insufficient input validation. Successful exploitation could allow an attacker to execute arbitrary operating system commands, potentially impacting the confidentiality, integrity, and availability of the system.",
-      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "fetched": "2026-12-18T20:15:59Z"
-    },
-    {
-      "id": "kev:CVE-2026-155117",
-      "type": "kev",
-      "source": "CISA KEV",
-      "cve_id": "CVE-2026-155117",
-      "vendor": "Mitel",
-      "product": "MiCollab",
-      "title": "Mitel MiCollab Untrusted Search Path Vulnerability",
-      "date_added": "2026-12-18",
-      "due_date": "2026-12-21",
-      "ransomware_use": "Unknown",
-      "description": "Mitel MiCollab contains an untrusted search path vulnerability in the NuPoint Unified Messaging (NPM) component that could allow an authenticated local attacker to execute arbitrary commands with elevated privileges due to improper validation of externally supplied configuration files.",
-      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "fetched": "2026-12-18T20:15:59Z"
-    },
-    {
-      "id": "kev:CVE-2026-155111",
-      "type": "kev",
-      "source": "CISA KEV",
-      "cve_id": "CVE-2026-155111",
-      "vendor": "Mitel",
-      "product": "MiCollab",
-      "title": "Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability",
-      "date_added": "2026-12-18",
-      "due_date": "2026-12-21",
-      "ransomware_use": "Unknown",
-      "description": "Mitel MiCollab contains an initialization of a resource with an insecure default vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated attacker to execute pre-staged malicious content due to an insecure web server configuration. Successful exploitation could allow arbitrary code execution in the context of the web server, potentially resulting in access to sensitive information, modification of system configuration and application data, and disruption of services.",
-      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "fetched": "2026-12-18T20:15:59Z"
-    },
-    {
-      "id": "kev:CVE-2026-155112",
-      "type": "kev",
-      "source": "CISA KEV",
-      "cve_id": "CVE-2026-155112",
-      "vendor": "Mitel",
-      "product": "MiCollab",
-      "title": "Mitel MiCollab OS Command Injection Vulnerability",
-      "date_added": "2026-12-18",
-      "due_date": "2026-12-21",
-      "ransomware_use": "Unknown",
-      "description": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated attacker to execute arbitrary commands within the context of the system due to insufficient parameter sanitization. Successful exploitation could allow the attacker to achieve remote code execution, impacting the confidentiality, integrity, and availability of the system.",
-      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "fetched": "2026-12-18T20:15:59Z"
-    },
-    {
       "id": "cve:CVE-2026-97388",
       "type": "cve",
       "source": "NVD",
@@ -5745,34 +5555,6 @@
         "https://osv.dev/vulnerability/EEF-CVE-2026-141258"
       ],
       "fetched": "2026-12-18T23:31:17Z"
-    },
-    {
-      "id": "cve:CVE-2026-122744",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-122744",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:19:30.330",
-      "last_modified": "2026-12-18T19:54:58.053",
-      "cvss": 8.8,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-284"
-      ],
-      "cpes": [
-        "microsoft:windows_11_24h2",
-        "microsoft:windows_11_25h2",
-        "microsoft:windows_11_26h1",
-        "microsoft:windows_11_26h2"
-      ],
-      "description": "Improper access control in Windows AppX Deployment Service allows an unauthorized attacker to bypass a security feature over a network.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122744"
-      ],
-      "fetched": "2026-12-18T20:15:59Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
       "id": "cve:CVE-2026-77471",
@@ -11970,34 +11752,6 @@
       "fetched": "2026-12-18T23:01:49Z"
     },
     {
-      "id": "cve:CVE-2026-124081",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-124081",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:20:02.970",
-      "last_modified": "2026-12-18T19:58:28.040",
-      "cvss": 7.2,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-126"
-      ],
-      "cpes": [
-        "microsoft:windows_server_2016",
-        "microsoft:windows_server_2019",
-        "microsoft:windows_server_2022",
-        "microsoft:windows_server_2025"
-      ],
-      "description": "Buffer over-read in Windows DHCP Server allows an authorized attacker to execute code over a network.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124081"
-      ],
-      "fetched": "2026-12-18T20:15:59Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
-    },
-    {
       "id": "cve:CVE-2026-88990",
       "type": "cve",
       "source": "NVD",
@@ -12713,78 +12467,6 @@
       "fetched": "2026-12-18T23:31:17Z"
     },
     {
-      "id": "cve:CVE-2026-122743",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-122743",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:19:30.097",
-      "last_modified": "2026-12-18T19:52:47.250",
-      "cvss": 7.0,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-416"
-      ],
-      "cpes": [
-        "microsoft:windows_10_1607",
-        "microsoft:windows_10_1809",
-        "microsoft:windows_10_21h2",
-        "microsoft:windows_10_22h2",
-        "microsoft:windows_11_24h2",
-        "microsoft:windows_11_25h2",
-        "microsoft:windows_11_26h1",
-        "microsoft:windows_11_26h2",
-        "microsoft:windows_server_2016",
-        "microsoft:windows_server_2019",
-        "microsoft:windows_server_2022",
-        "microsoft:windows_server_2025"
-      ],
-      "description": "Use after free in Windows Group Policy allows an authorized attacker to elevate privileges locally.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122743"
-      ],
-      "fetched": "2026-12-18T20:15:59Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
-    },
-    {
-      "id": "cve:CVE-2026-122745",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-122745",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:19:30.527",
-      "last_modified": "2026-12-18T19:55:26.357",
-      "cvss": 7.0,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-367"
-      ],
-      "cpes": [
-        "microsoft:windows_10_1607",
-        "microsoft:windows_10_1809",
-        "microsoft:windows_10_21h2",
-        "microsoft:windows_10_22h2",
-        "microsoft:windows_11_24h2",
-        "microsoft:windows_11_25h2",
-        "microsoft:windows_11_26h1",
-        "microsoft:windows_11_26h2",
-        "microsoft:windows_server_2016",
-        "microsoft:windows_server_2019",
-        "microsoft:windows_server_2022",
-        "microsoft:windows_server_2025"
-      ],
-      "description": "Improper input validation in Windows Shell allows an authorized attacker to elevate privileges locally.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122745"
-      ],
-      "fetched": "2026-12-18T20:15:59Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
-    },
-    {
       "id": "cve:CVE-2026-130241",
       "type": "cve",
       "source": "NVD",
@@ -13229,138 +12911,12 @@
       "published": "2026-12-19T14:53:15Z",
       "url": "https://osv.dev/vulnerability/MAL-2026-22101",
       "fetched": "2026-12-19T15:16:01Z"
-    },
-    {
-      "id": "osv:MAL-2026-22057",
-      "type": "osv",
-      "source": "OSV.dev",
-      "osv_id": "MAL-2026-22057",
-      "ecosystem": "PyPI",
-      "packages": [
-        "pyhrev202"
-      ],
-      "malicious": true,
-      "severity": "MALICIOUS",
-      "aliases": [],
-      "title": "Malicious code in pyhrev202 (PyPI)",
-      "description": "--- _-= Per source details. Do not edit below this line.=-_ ## Source: kam193 (c45bd86fe0834693b4149c371b44be1f6f5d17ab0366e26b91a4e78d5fe84238) A crafted build backend is used to place a backdoor in the local system or exfiltrate sensitive data like environment variables, Telegram Bot tokens and selected files during installation. --- Category: MALICIOUS - The campaign has clearly malicious intent, like infostealers. Campaign: 2026-12-pyhrev99 Reasons (based on the campaign): - backdoor - files-exfiltration - exfiltration-env-variables - other - uses-telegram-bot - build-backend",
-      "published": "2026-12-18T19:48:43Z",
-      "url": "https://osv.dev/vulnerability/MAL-2026-22057",
-      "fetched": "2026-12-18T20:15:59Z"
-    },
-    {
-      "id": "osv:MAL-2026-22062",
-      "type": "osv",
-      "source": "OSV.dev",
-      "osv_id": "MAL-2026-22062",
-      "ecosystem": "PyPI",
-      "packages": [
-        "pyhrev208"
-      ],
-      "malicious": true,
-      "severity": "MALICIOUS",
-      "aliases": [],
-      "title": "Malicious code in pyhrev208 (PyPI)",
-      "description": "--- _-= Per source details. Do not edit below this line.=-_ ## Source: kam193 (47a84c5e120a715a9fdf4ebfb423a827d5b6b46b151d4cf018382fb11329ee7f) A crafted build backend is used to place a backdoor in the local system or exfiltrate sensitive data like environment variables, Telegram Bot tokens and selected files during installation. --- Category: MALICIOUS - The campaign has clearly malicious intent, like infostealers. Campaign: 2026-12-pyhrev99 Reasons (based on the campaign): - backdoor - files-exfiltration - exfiltration-env-variables - other - uses-telegram-bot - build-backend",
-      "published": "2026-12-18T19:50:21Z",
-      "url": "https://osv.dev/vulnerability/MAL-2026-22062",
-      "fetched": "2026-12-18T20:15:59Z"
-    },
-    {
-      "id": "osv:MAL-2026-22063",
-      "type": "osv",
-      "source": "OSV.dev",
-      "osv_id": "MAL-2026-22063",
-      "ecosystem": "PyPI",
-      "packages": [
-        "pyhrev209"
-      ],
-      "malicious": true,
-      "severity": "MALICIOUS",
-      "aliases": [],
-      "title": "Malicious code in pyhrev209 (PyPI)",
-      "description": "--- _-= Per source details. Do not edit below this line.=-_ ## Source: kam193 (71dfc250d276e2fd0c4142d158821d391674abe38f9386ffb32367d72d794c65) A crafted build backend is used to place a backdoor in the local system or exfiltrate sensitive data like environment variables, Telegram Bot tokens and selected files during installation. --- Category: MALICIOUS - The campaign has clearly malicious intent, like infostealers. Campaign: 2026-12-pyhrev99 Reasons (based on the campaign): - backdoor - files-exfiltration - exfiltration-env-variables - other - uses-telegram-bot - build-backend",
-      "published": "2026-12-18T19:50:52Z",
-      "url": "https://osv.dev/vulnerability/MAL-2026-22063",
-      "fetched": "2026-12-18T20:15:59Z"
-    },
-    {
-      "id": "osv:MAL-2026-22058",
-      "type": "osv",
-      "source": "OSV.dev",
-      "osv_id": "MAL-2026-22058",
-      "ecosystem": "PyPI",
-      "packages": [
-        "pyhrev204"
-      ],
-      "malicious": true,
-      "severity": "MALICIOUS",
-      "aliases": [],
-      "title": "Malicious code in pyhrev204 (PyPI)",
-      "description": "--- _-= Per source details. Do not edit below this line.=-_ ## Source: kam193 (5a95641869c144b0eed90dec73a89fb513a7c61e0059698cb1c58980898fcd9c) A crafted build backend is used to place a backdoor in the local system or exfiltrate sensitive data like environment variables, Telegram Bot tokens and selected files during installation. --- Category: MALICIOUS - The campaign has clearly malicious intent, like infostealers. Campaign: 2026-12-pyhrev99 Reasons (based on the campaign): - backdoor - files-exfiltration - exfiltration-env-variables - other - uses-telegram-bot - build-backend",
-      "published": "2026-12-18T19:49:14Z",
-      "url": "https://osv.dev/vulnerability/MAL-2026-22058",
-      "fetched": "2026-12-18T20:15:59Z"
-    },
-    {
-      "id": "osv:MAL-2026-22059",
-      "type": "osv",
-      "source": "OSV.dev",
-      "osv_id": "MAL-2026-22059",
-      "ecosystem": "PyPI",
-      "packages": [
-        "pyhrev205"
-      ],
-      "malicious": true,
-      "severity": "MALICIOUS",
-      "aliases": [],
-      "title": "Malicious code in pyhrev205 (PyPI)",
-      "description": "--- _-= Per source details. Do not edit below this line.=-_ ## Source: kam193 (2382ef40d9060b104ea8c3771563bb4e87d609b0e5c725f1891bf14de24e6eb0) A crafted build backend is used to place a backdoor in the local system or exfiltrate sensitive data like environment variables, Telegram Bot tokens and selected files during installation. --- Category: MALICIOUS - The campaign has clearly malicious intent, like infostealers. Campaign: 2026-12-pyhrev99 Reasons (based on the campaign): - backdoor - files-exfiltration - exfiltration-env-variables - other - uses-telegram-bot - build-backend",
-      "published": "2026-12-18T19:49:48Z",
-      "url": "https://osv.dev/vulnerability/MAL-2026-22059",
-      "fetched": "2026-12-18T20:15:59Z"
-    },
-    {
-      "id": "osv:MAL-2026-22061",
-      "type": "osv",
-      "source": "OSV.dev",
-      "osv_id": "MAL-2026-22061",
-      "ecosystem": "PyPI",
-      "packages": [
-        "pyhrev207"
-      ],
-      "malicious": true,
-      "severity": "MALICIOUS",
-      "aliases": [],
-      "title": "Malicious code in pyhrev207 (PyPI)",
-      "description": "--- _-= Per source details. Do not edit below this line.=-_ ## Source: kam193 (5802cd1be3e4378b991b54d3d877b122f04486073020f9d6059a4115ee0792f2) A crafted build backend is used to place a backdoor in the local system or exfiltrate sensitive data like environment variables, Telegram Bot tokens and selected files during installation. --- Category: MALICIOUS - The campaign has clearly malicious intent, like infostealers. Campaign: 2026-12-pyhrev99 Reasons (based on the campaign): - backdoor - files-exfiltration - exfiltration-env-variables - other - uses-telegram-bot - build-backend",
-      "published": "2026-12-18T19:50:04Z",
-      "url": "https://osv.dev/vulnerability/MAL-2026-22061",
-      "fetched": "2026-12-18T20:15:59Z"
-    },
-    {
-      "id": "osv:MAL-2026-22060",
-      "type": "osv",
-      "source": "OSV.dev",
-      "osv_id": "MAL-2026-22060",
-      "ecosystem": "PyPI",
-      "packages": [
-        "pyhrev206"
-      ],
-      "malicious": true,
-      "severity": "MALICIOUS",
-      "aliases": [],
-      "title": "Malicious code in pyhrev206 (PyPI)",
-      "description": "--- _-= Per source details. Do not edit below this line.=-_ ## Source: kam193 (5e1208192353941cb05ee90db010d0155ad82e6925205a535f7a2b3fb6d46a11) A crafted build backend is used to place a backdoor in the local system or exfiltrate sensitive data like environment variables, Telegram Bot tokens and selected files during installation. --- Category: MALICIOUS - The campaign has clearly malicious intent, like infostealers. Campaign: 2026-12-pyhrev99 Reasons (based on the campaign): - backdoor - files-exfiltration - exfiltration-env-variables - other - uses-telegram-bot - build-backend",
-      "published": "2026-12-18T19:51:41Z",
-      "url": "https://osv.dev/vulnerability/MAL-2026-22060",
-      "fetched": "2026-12-18T20:15:59Z"
     }
   ],
   "counts": {
-    "news": 244,
-    "cve": 389,
-    "osv": 8
+    "news": 241,
+    "cve": 375,
+    "osv": 1
   },
   "briefings": []
 }
