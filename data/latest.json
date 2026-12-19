@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T10:31:15Z",
+  "generated": "2026-12-19T10:45:58Z",
   "window_hours": 24,
   "news": [
     {
@@ -63,20 +63,6 @@
       "exploited": [],
       "tags": [],
       "fetched": "2026-12-19T10:01:26Z"
-    },
-    {
-      "id": "news:9081b49b64df400b",
-      "type": "news",
-      "source": "BleepingComputer",
-      "title": "Deloitte data breach exposed info of nearly 390,000 employees",
-      "url": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
-      "published": "2026-12-18T10:20:40Z",
-      "summary": "Deloitte, one of the world's largest accounting firms, revealed earlier this week that attackers stole the payroll data of nearly 390,000 employees in a September hack. [...]",
-      "exploited": [],
-      "tags": [
-        "Security"
-      ],
-      "fetched": "2026-12-18T10:31:24Z"
     },
     {
       "id": "news:45fe1c412d6498bc",
@@ -4108,31 +4094,6 @@
       "fetched": "2026-12-18T22:31:44Z"
     },
     {
-      "id": "cve:CVE-2026-154903",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-154903",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-18T10:17:58.683",
-      "last_modified": "2026-12-18T10:17:58.853",
-      "cvss": 9.9,
-      "severity": "CRITICAL",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-269"
-      ],
-      "cpes": [],
-      "description": "A flaw was found in the Red Hat eBPF Manager Operator (bpfman). When the operator is installed through Operator Lifecycle Manager (OLM) v0 on clusters with role aggregation enabled, a user holding namespace-scoped edit or admin permissions inherits the ability to create BpfApplication custom resources. The operator acts on those resources using its own privileged service account: user-supplied eBPF bytecode can be loaded into the kernel of any node the user names, including control-plane nodes, via an arbitrary OCI image reference or a node filesystem path; cross-namespace Secret reads can be performed with the operator's cluster-wide credentials; and a namespaced BpfApplication can attach eBPF programs to pods in all namespaces. A namespace tenant can use this access to compromise nodes, disclose credentials across tenants, or cause cluster-wide denial of service.",
-      "exploited": [],
-      "references": [
-        "https://access.redhat.com/security/cve/CVE-2026-133354",
-        "https://access.redhat.com/security/cve/CVE-2026-154903",
-        "https://access.redhat.com/security/vulnerabilities/RHSB-2026-022",
-        "https://bugzilla.redhat.com/show_bug.cgi?id=2596786"
-      ],
-      "fetched": "2026-12-18T10:31:24Z"
-    },
-    {
       "id": "cve:CVE-2026-110515",
       "type": "cve",
       "source": "NVD",
@@ -7306,29 +7267,6 @@
       "fetched": "2026-12-18T23:31:17Z"
     },
     {
-      "id": "cve:CVE-2026-81487",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-81487",
-      "status": "Received",
-      "published": "2026-12-18T10:18:00.407",
-      "last_modified": "2026-12-18T10:18:00.407",
-      "cvss": 8.9,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:A/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-94"
-      ],
-      "cpes": [],
-      "description": "uniFLOW Server contains\na code injection vulnerability. An authenticated user with access to the\naffected functionality may be able to inject code that is processed by the\napplication. Successful exploitation could result in arbitrary code execution\nin the context of the uniFLOW Server process.",
-      "exploited": [],
-      "references": [
-        "https://ntware.atlassian.net/wiki/spaces/SA/pages/14112948231/2026+Security+Advisory+Security+fixes+uniFLOW+Server",
-        "https://www.canon-europe.com/psirt/advisory-information"
-      ],
-      "fetched": "2026-12-18T10:31:24Z"
-    },
-    {
       "id": "cve:CVE-2026-141258",
       "type": "cve",
       "source": "NVD",
@@ -7356,96 +7294,6 @@
         "https://osv.dev/vulnerability/EEF-CVE-2026-141258"
       ],
       "fetched": "2026-12-18T23:31:17Z"
-    },
-    {
-      "id": "cve:CVE-2026-115335",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-115335",
-      "status": "Received",
-      "published": "2026-12-18T10:17:51.393",
-      "last_modified": "2026-12-18T10:17:51.393",
-      "cvss": 8.8,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-653",
-        "CWE-73"
-      ],
-      "cpes": [],
-      "description": "In Progress Flowmon 12 versions prior to 12.5.12, 13.0 versions prior to 13.0.17, and 13.1 versions prior to 13.1.6, a vulnerability exists whereby an authenticated low-privileged user may send specially crafted requests during the PDF generation process that result in the unintended execution of commands on the underlying system.",
-      "exploited": [],
-      "references": [
-        "https://community.progress.com/s/article/PAB-CVE-2026-115335"
-      ],
-      "fetched": "2026-12-18T10:31:24Z"
-    },
-    {
-      "id": "cve:CVE-2026-142106",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-142106",
-      "status": "Received",
-      "published": "2026-12-18T10:17:56.203",
-      "last_modified": "2026-12-18T10:17:56.203",
-      "cvss": 8.8,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-73",
-        "CWE-863"
-      ],
-      "cpes": [],
-      "description": "In Progress Flowmon 12 versions prior to 12.5.12, 13.0 versions prior to 13.0.17, and 13.1 versions prior to 13.1.6, a vulnerability exists whereby an authenticated low-privileged user may send a specially crafted request during the report export process that results in unintended file system operations on the server, potentially leading to a compromise of the confidentiality, integrity, and availability of the system.",
-      "exploited": [],
-      "references": [
-        "https://community.progress.com/s/article/PAB-December-2026-CVE-2026-142106"
-      ],
-      "fetched": "2026-12-18T10:31:24Z"
-    },
-    {
-      "id": "cve:CVE-2026-144183",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-144183",
-      "status": "Received",
-      "published": "2026-12-18T10:17:56.373",
-      "last_modified": "2026-12-18T10:17:56.373",
-      "cvss": 8.8,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-863"
-      ],
-      "cpes": [],
-      "description": "In Progress Flowmon 12 versions prior to 12.5.12, a vulnerability exists whereby an authenticated low-privileged user may send a specially crafted request during the report generation process that could result in unintended actions being performed with elevated privileges, potentially leading to a compromise of the confidentiality, integrity, and availability of the system.",
-      "exploited": [],
-      "references": [
-        "https://community.progress.com/s/article/PAB-December-2026-CVE-2026-144183"
-      ],
-      "fetched": "2026-12-18T10:31:24Z"
-    },
-    {
-      "id": "cve:CVE-2026-144184",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-144184",
-      "status": "Received",
-      "published": "2026-12-18T10:17:56.530",
-      "last_modified": "2026-12-18T10:17:56.530",
-      "cvss": 8.8,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-352"
-      ],
-      "cpes": [],
-      "description": "In Progress Flowmon 12 versions prior to 12.5.12, 13.0 versions prior to 13.0.17, and 13.1 versions prior to 13.1.6, a vulnerability exists whereby an unauthenticated adversary may provide a malicious link or web page that, when opened by a logged-in administrator, could result in unintended actions being performed within the administrator's authenticated web session, potentially leading to a compromise of the confidentiality, integrity, and availability of the system.",
-      "exploited": [],
-      "references": [
-        "https://community.progress.com/s/article/PAB-December-2026-CVE-2026-144184"
-      ],
-      "fetched": "2026-12-18T10:31:24Z"
     },
     {
       "id": "cve:CVE-2026-148715",
@@ -9763,28 +9611,6 @@
       "fetched": "2026-12-18T23:01:49Z"
     },
     {
-      "id": "cve:CVE-2026-135904",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-135904",
-      "status": "Received",
-      "published": "2026-12-18T10:17:55.703",
-      "last_modified": "2026-12-18T10:17:55.703",
-      "cvss": 8.7,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-89"
-      ],
-      "cpes": [],
-      "description": "Error-based SQL injection in Daylight Studio FUEL CMS 1.4, in the '/admin/fuel/logs/items' resource. An authenticated attacker could inject arbitrary SQL statements and retrieve, modify or delete information from the database.",
-      "exploited": [],
-      "references": [
-        "https://www.incibe.es/en/incibe-cert/notices/aviso/multiple-vulnerabilities-daylight-studios-fuel-cms"
-      ],
-      "fetched": "2026-12-18T10:31:24Z"
-    },
-    {
       "id": "cve:CVE-2026-154210",
       "type": "cve",
       "source": "NVD",
@@ -11952,34 +11778,6 @@
       "fetched": "2026-12-19T06:45:58Z"
     },
     {
-      "id": "cve:CVE-2026-155510",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-155510",
-      "status": "Deferred",
-      "published": "2026-12-18T10:17:59.953",
-      "last_modified": "2026-12-18T10:18:00.073",
-      "cvss": 8.5,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:A/VC:H/VI:H/VA:H/SC:L/SI:L/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-79"
-      ],
-      "cpes": [],
-      "description": "XWiki Platform is a generic wiki platform.\n\n\n\nAny user with edit right can craft a stored XSS by using the async.confirmationMessage setting of the Live Data actions.\n\n\n\nThe vulnerability has been patched in XWiki 16.10.18, 17.10.9 and 18.4.0RC1. The fix makes the ConfirmationBox and Notification widgets handle their text as plain text (XWIKI-24312, XWIKI-24313).\n\n\n\nThere is no workaround in XWiki Standard, except applying the patches to resources/uicomponents/widgets/confirmationBox.js and notification.js in the deployed WAR instead of upgrading.",
-      "exploited": [],
-      "references": [
-        "https://github.com/xwiki/xwiki-platform/commit/39e9a6f300a08392396206bddd5967a64852abe7",
-        "https://github.com/xwiki/xwiki-platform/commit/497f67ab2df88433b86ce896711ab245b3d10b57",
-        "https://github.com/xwiki/xwiki-platform/security/advisories/GHSA-4rxq-p924-rx48",
-        "https://jira.xwiki.org/browse/XWIKI-24209",
-        "https://jira.xwiki.org/browse/XWIKI-24312",
-        "https://jira.xwiki.org/browse/XWIKI-24313",
-        "https://www.xwiki.org/xwiki/bin/view/SecurityAdvisoryApplication/DisclosedEntries/50655cce-9958-4676-b80d-1bca0cf97fbc"
-      ],
-      "fetched": "2026-12-18T10:31:24Z"
-    },
-    {
       "id": "cve:CVE-2026-150823",
       "type": "cve",
       "source": "NVD",
@@ -12983,28 +12781,6 @@
         "https://www.erlang.org/doc/system/versions.html#order-of-versions"
       ],
       "fetched": "2026-12-18T23:31:17Z"
-    },
-    {
-      "id": "cve:CVE-2026-124676",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-124676",
-      "status": "Received",
-      "published": "2026-12-18T10:17:53.120",
-      "last_modified": "2026-12-18T10:17:53.120",
-      "cvss": 8.2,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:P/VC:H/VI:N/VA:N/SC:H/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-863"
-      ],
-      "cpes": [],
-      "description": "In Progress Flowmon 12 versions prior to 12.5.12, 13.0 versions prior to 13.0.17, and 13.1 versions prior to 13.1.6, a vulnerability exists whereby an authenticated low-privileged user may gain unauthorized access to sensitive data after an administrator performs certain configuration actions.",
-      "exploited": [],
-      "references": [
-        "https://community.progress.com/s/article/PBA-CVE-2026-124676"
-      ],
-      "fetched": "2026-12-18T10:31:24Z"
     },
     {
       "id": "cve:CVE-2026-155673",
@@ -14967,28 +14743,6 @@
         "https://sourceware.org/git/?p=glibc.git;a=commitdiff;h=360590d3b2339f1418e82806c334a3dffc7313e7"
       ],
       "fetched": "2026-12-18T23:31:17Z"
-    },
-    {
-      "id": "cve:CVE-2026-124675",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-124675",
-      "status": "Received",
-      "published": "2026-12-18T10:17:52.993",
-      "last_modified": "2026-12-18T10:17:52.993",
-      "cvss": 7.7,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-346"
-      ],
-      "cpes": [],
-      "description": "A vulnerability exists in Progress Flowmon 12 versions prior to 12.5.12, 13.0 versions prior to 13.0.17, and 13.1 versions prior to 13.1.6, whereby a logged-in user who visits a malicious web page provided by an unauthenticated attacker may trigger unintended actions or expose data within their authenticated web session.",
-      "exploited": [],
-      "references": [
-        "https://community.progress.com/s/article/PBA-CVE-2026-124675"
-      ],
-      "fetched": "2026-12-18T10:31:24Z"
     },
     {
       "id": "cve:CVE-2026-149365",
@@ -18457,50 +18211,6 @@
       "fetched": "2026-12-18T23:01:49Z"
     },
     {
-      "id": "cve:CVE-2026-124677",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-124677",
-      "status": "Received",
-      "published": "2026-12-18T10:17:53.233",
-      "last_modified": "2026-12-18T10:17:53.233",
-      "cvss": 7.2,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-78"
-      ],
-      "cpes": [],
-      "description": "In Progress Flowmon versions prior to 12.5.12, a vulnerability exists whereby an authenticated administrator may supply specially crafted input during system configuration that results in unintended commands being executed on the server.",
-      "exploited": [],
-      "references": [
-        "https://community.progress.com/s/article/PBA-CVE-2026-124677"
-      ],
-      "fetched": "2026-12-18T10:31:24Z"
-    },
-    {
-      "id": "cve:CVE-2026-148688",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-148688",
-      "status": "Received",
-      "published": "2026-12-18T10:17:56.693",
-      "last_modified": "2026-12-18T10:17:56.693",
-      "cvss": 7.2,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-863"
-      ],
-      "cpes": [],
-      "description": "In Progress Flowmon 12 versions prior to 12.5.12, 13.0 versions prior to 13.0.17, and 13.1 versions prior to 13.1.6, an authenticated tenant administrator could perform actions outside their authorized scope during tenant configuration, potentially affecting the configuration and data of other tenants.",
-      "exploited": [],
-      "references": [
-        "https://community.progress.com/s/article/PAB-December-2026-CVE-2026-148688"
-      ],
-      "fetched": "2026-12-18T10:31:24Z"
-    },
-    {
       "id": "cve:CVE-2026-78297",
       "type": "cve",
       "source": "NVD",
@@ -21007,8 +20717,8 @@
     }
   ],
   "counts": {
-    "news": 261,
-    "cve": 685,
+    "news": 260,
+    "cve": 673,
     "osv": 12
   },
   "briefings": []
