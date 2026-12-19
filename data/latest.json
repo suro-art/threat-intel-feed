@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T19:01:28Z",
+  "generated": "2026-12-19T19:16:15Z",
   "window_hours": 24,
   "news": [
     {
@@ -146,32 +146,6 @@
         "Security"
       ],
       "fetched": "2026-12-19T17:01:43Z"
-    },
-    {
-      "id": "news:03435a10cdfcf74f",
-      "type": "news",
-      "source": "ReversingLabs",
-      "title": "Threat Researcher’s Notebook: What 24,000 Compiled Exploitation DLLs Reveal About NemesIIS Attacks",
-      "url": "https://www.reversinglabs.com/blog/threat-researchers-notebook-what-24000-compiled-exploitation-dlls-reveal-about-nemesiis-attacks",
-      "published": "2026-12-18T17:30:00Z",
-      "summary": "",
-      "exploited": [],
-      "tags": [
-        "Threat Research"
-      ],
-      "fetched": "2026-12-18T19:01:30Z"
-    },
-    {
-      "id": "news:6b7d2f5bb59a0e80",
-      "type": "news",
-      "source": "Aikido",
-      "title": "Security by deception is back. Was it ever gone?",
-      "url": "https://www.aikido.dev/blog/deception-technology-history-honeypots",
-      "published": "2026-12-18T18:42:00Z",
-      "summary": "Cyber deception stalled because decoys were expensive and easy to spot. AI made deception technology cheap for defenders and a drain on attackers. Category: News",
-      "exploited": [],
-      "tags": [],
-      "fetched": "2026-12-18T19:01:30Z"
     },
     {
       "id": "news:a0648b0097d0a2f4",
@@ -5846,64 +5820,6 @@
       "fetched": "2026-12-18T23:31:17Z"
     },
     {
-      "id": "cve:CVE-2026-130213",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-130213",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:21:42.763",
-      "last_modified": "2026-12-18T19:01:29.803",
-      "cvss": 8.8,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-122"
-      ],
-      "cpes": [
-        "microsoft:365_apps",
-        "microsoft:microsoft_365",
-        "microsoft:office_2021",
-        "microsoft:office_2024",
-        "microsoft:office_online_server"
-      ],
-      "description": "Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130213"
-      ],
-      "fetched": "2026-12-18T19:01:30Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
-    },
-    {
-      "id": "cve:CVE-2026-130215",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-130215",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:21:43.103",
-      "last_modified": "2026-12-18T18:55:08.433",
-      "cvss": 8.8,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-908"
-      ],
-      "cpes": [
-        "microsoft:365_apps",
-        "microsoft:microsoft_365",
-        "microsoft:office_2021",
-        "microsoft:office_2024",
-        "microsoft:office_online_server"
-      ],
-      "description": "Use of uninitialized resource in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130215"
-      ],
-      "fetched": "2026-12-18T19:01:30Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
-    },
-    {
       "id": "cve:CVE-2026-130198",
       "type": "cve",
       "source": "NVD",
@@ -9360,33 +9276,6 @@
       "fetched": "2026-12-18T23:31:17Z"
     },
     {
-      "id": "cve:CVE-2026-129213",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-129213",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:21:15.137",
-      "last_modified": "2026-12-18T18:48:17.870",
-      "cvss": 8.1,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-125"
-      ],
-      "cpes": [
-        "microsoft:365_apps",
-        "microsoft:office_2021",
-        "microsoft:office_2024"
-      ],
-      "description": "Out-of-bounds read in Microsoft Office Visio allows an unauthorized attacker to execute code over a network.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-129213"
-      ],
-      "fetched": "2026-12-18T19:01:30Z",
-      "changes": "NVD Initial Analysis: added CVSS V3.1 score, affected products (CPE), reference tags"
-    },
-    {
       "id": "cve:CVE-2026-140173",
       "type": "cve",
       "source": "NVD",
@@ -10590,100 +10479,6 @@
         "https://github.com/CERTCC/VINCE/security/advisories/GHSA-f82f-3wwq-2hjq"
       ],
       "fetched": "2026-12-19T06:45:58Z"
-    },
-    {
-      "id": "cve:CVE-2026-130214",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-130214",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:21:42.937",
-      "last_modified": "2026-12-18T18:58:28.023",
-      "cvss": 7.5,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-415"
-      ],
-      "cpes": [
-        "microsoft:365_apps",
-        "microsoft:microsoft_365",
-        "microsoft:office_2021",
-        "microsoft:office_2024",
-        "microsoft:office_online_server"
-      ],
-      "description": "Double free in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130214"
-      ],
-      "fetched": "2026-12-18T19:01:30Z",
-      "changes": "NVD Initial Analysis: added CVSS V3.1 score, affected products (CPE), reference tags"
-    },
-    {
-      "id": "cve:CVE-2026-122213",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-122213",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:18:55.933",
-      "last_modified": "2026-12-18T19:15:17.917",
-      "cvss": 7.5,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-416"
-      ],
-      "cpes": [
-        "microsoft:windows_10_1607",
-        "microsoft:windows_10_1809",
-        "microsoft:windows_10_21h2",
-        "microsoft:windows_10_22h2",
-        "microsoft:windows_11_24h2",
-        "microsoft:windows_11_25h2",
-        "microsoft:windows_11_26h1",
-        "microsoft:windows_11_26h2",
-        "microsoft:windows_app",
-        "microsoft:windows_server_2016",
-        "microsoft:windows_server_2019",
-        "microsoft:windows_server_2022",
-        "microsoft:windows_server_2025"
-      ],
-      "description": "Use after free in Windows Remote Desktop allows an unauthorized attacker to execute code over a network.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122213"
-      ],
-      "fetched": "2026-12-18T19:16:04Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
-    },
-    {
-      "id": "cve:CVE-2026-130210",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-130210",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:21:42.263",
-      "last_modified": "2026-12-18T19:13:38.270",
-      "cvss": 7.5,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-122"
-      ],
-      "cpes": [
-        "microsoft:365_apps",
-        "microsoft:microsoft_365",
-        "microsoft:office_2021",
-        "microsoft:office_2024"
-      ],
-      "description": "Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130210"
-      ],
-      "fetched": "2026-12-18T19:16:04Z",
-      "changes": "NVD Initial Analysis: added CVSS V3.1 score, affected products (CPE), reference tags"
     },
     {
       "id": "cve:CVE-2026-130209",
@@ -14064,8 +13859,8 @@
     }
   ],
   "counts": {
-    "news": 246,
-    "cve": 414,
+    "news": 244,
+    "cve": 408,
     "osv": 9
   },
   "briefings": []
