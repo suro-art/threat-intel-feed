@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T14:46:13Z",
+  "generated": "2026-12-19T15:01:33Z",
   "window_hours": 24,
   "news": [
     {
@@ -103,40 +103,6 @@
         "vulnerability"
       ],
       "fetched": "2026-12-19T13:01:28Z"
-    },
-    {
-      "id": "news:39063ca034dab3a7",
-      "type": "news",
-      "source": "SecurityWeek",
-      "title": "In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft",
-      "url": "https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/",
-      "published": "2026-12-18T14:36:17Z",
-      "summary": "Noteworthy stories that might have slipped under the radar: NemesIIS worm, Barnes &#038; Noble cybersecurity incident, critical VMware Kubernetes flaw. The post In Other News: Deloitte Breach Affects 390k, Google&#8217;s Gemini Titanium, Record Crypto Theft appeared first on SecurityWeek .",
-      "exploited": [],
-      "tags": [
-        "Artificial Intelligence",
-        "Data Breaches",
-        "In Other News"
-      ],
-      "fetched": "2026-12-18T14:46:14Z"
-    },
-    {
-      "id": "news:6397f9e9a1e87fa4",
-      "type": "news",
-      "source": "SecurityWeek",
-      "title": "Fake Job Interview Led to 1Password Data Breach",
-      "url": "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/",
-      "published": "2026-12-18T14:31:09Z",
-      "summary": "A threat actor targeted a 1Password developer, stole their GitHub CLI OAuth token, and used it to download data and push malicious code. The post Fake Job Interview Led to 1Password Data Breach appeared first on SecurityWeek .",
-      "exploited": [],
-      "tags": [
-        "Data Breaches",
-        "Incident Response",
-        "1Password",
-        "data breach",
-        "Incident response"
-      ],
-      "fetched": "2026-12-18T14:46:14Z"
     },
     {
       "id": "news:7ee42d518a191b45",
@@ -6623,31 +6589,6 @@
       "fetched": "2026-12-18T23:31:17Z"
     },
     {
-      "id": "cve:CVE-2026-130223",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-130223",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:21:44.453",
-      "last_modified": "2026-12-18T14:45:51.647",
-      "cvss": 8.8,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-266"
-      ],
-      "cpes": [
-        "microsoft:azure_devops"
-      ],
-      "description": "Incorrect privilege assignment in Azure DevOps Server allows an authorized attacker to elevate privileges over a network.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130223"
-      ],
-      "fetched": "2026-12-18T14:46:14Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
-    },
-    {
       "id": "cve:CVE-2026-125145",
       "type": "cve",
       "source": "NVD",
@@ -11934,36 +11875,6 @@
         "https://github.com/nxp-imx/imx-manifest/blob/imx-linux-wrynose/GraphicsChangeLog"
       ],
       "fetched": "2026-12-19T06:16:01Z"
-    },
-    {
-      "id": "cve:CVE-2026-125152",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-125152",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:20:21.563",
-      "last_modified": "2026-12-18T14:47:53.537",
-      "cvss": 7.8,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-416"
-      ],
-      "cpes": [
-        "microsoft:windows_11_24h2",
-        "microsoft:windows_11_25h2",
-        "microsoft:windows_11_26h1",
-        "microsoft:windows_11_26h2",
-        "microsoft:windows_server_2022",
-        "microsoft:windows_server_2025"
-      ],
-      "description": "Use after free in Windows CoreShell allows an authorized attacker to elevate privileges locally.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125152"
-      ],
-      "fetched": "2026-12-18T15:01:28Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
       "id": "cve:CVE-2026-155117",
@@ -17635,8 +17546,8 @@
     }
   ],
   "counts": {
-    "news": 252,
-    "cve": 557,
+    "news": 250,
+    "cve": 555,
     "osv": 10
   },
   "briefings": []
