@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20T23:01:33Z",
+  "generated": "2026-12-20T23:15:59Z",
   "window_hours": 24,
   "news": [
     {
@@ -89,6 +89,30 @@
         "https://vuldb.com/vuln/461785/cti"
       ],
       "fetched": "2026-12-20T21:31:18Z"
+    },
+    {
+      "id": "cve:CVE-2026-86036",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-86036",
+      "status": "Received",
+      "published": "2026-12-20T23:05:27.320",
+      "last_modified": "2026-12-20T23:05:27.320",
+      "cvss": 10.0,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-287",
+        "CWE-288"
+      ],
+      "cpes": [],
+      "description": "WeeChat (Wee Enhanced Environment for Chat) is a free chat client. In versions 4.3.0 through 4.9.3, WeeChat's relay password-hash handler has no case for the plain algorithm and returns its initial success result without checking a password. An unauthenticated attacker who can reach a password-protected relay using the affected authentication configuration can obtain an authenticated relay session without knowing the password. Version 4.9.4 is patched.",
+      "exploited": [],
+      "references": [
+        "https://github.com/weechat/weechat/releases/tag/v4.9.4",
+        "https://github.com/weechat/weechat/security/advisories/GHSA-68ff-gq39-pqjm"
+      ],
+      "fetched": "2026-12-20T23:15:59Z"
     },
     {
       "id": "cve:CVE-2026-141373",
@@ -1593,6 +1617,37 @@
       "fetched": "2026-12-20T21:31:18Z"
     },
     {
+      "id": "cve:CVE-2026-85462",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-85462",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-20T23:04:31.480",
+      "last_modified": "2026-12-20T23:04:31.640",
+      "cvss": 8.7,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:N",
+      "cwe": [
+        "CWE-250"
+      ],
+      "cpes": [],
+      "description": "A flaw was found in quay-operator. When the operator is installed in AllNamespaces mode, its permissions are elevated to a ClusterRole, granting excessive cluster-wide wildcard verbs on various resources such as secrets and pods. An attacker who has compromised the operator pod could exploit this to gain read and write access to all cluster secrets and schedule arbitrary workloads in any namespace. This effectively grants cluster-admin equivalent privileges for confidentiality and most integrity purposes.",
+      "exploited": [],
+      "references": [
+        "https://access.redhat.com/errata/RHSA-2026:119309",
+        "https://access.redhat.com/errata/RHSA-2026:119312",
+        "https://access.redhat.com/errata/RHSA-2026:119313",
+        "https://access.redhat.com/errata/RHSA-2026:119314",
+        "https://access.redhat.com/errata/RHSA-2026:119315",
+        "https://access.redhat.com/errata/RHSA-2026:119316",
+        "https://access.redhat.com/errata/RHSA-2026:119331",
+        "https://access.redhat.com/errata/RHSA-2026:119332",
+        "https://access.redhat.com/errata/RHSA-2026:119333",
+        "https://access.redhat.com/security/cve/CVE-2026-85462"
+      ],
+      "fetched": "2026-12-20T23:15:59Z"
+    },
+    {
       "id": "cve:CVE-2026-144639",
       "type": "cve",
       "source": "NVD",
@@ -1844,6 +1899,37 @@
         "https://www.vulncheck.com/advisories/jupyterlab-from-0.24.0-before-4.6.7-xss-via-saved-update-display-data-output"
       ],
       "fetched": "2026-12-20T21:31:18Z"
+    },
+    {
+      "id": "cve:CVE-2026-85472",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-85472",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-20T23:04:32.673",
+      "last_modified": "2026-12-20T23:04:32.827",
+      "cvss": 8.6,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:N",
+      "cwe": [
+        "CWE-522"
+      ],
+      "cpes": [],
+      "description": "A flaw was found in Quay. The proxy-cache client and repository mirror worker do not properly validate the WWW-Authenticate realm Uniform Resource Locator (URL) provided by an upstream registry. A remote attacker, by controlling or compromising an upstream registry, could redirect token requests to arbitrary internal network endpoints. This could lead to Server-Side Request Forgery (SSRF), allowing the attacker to bypass network restrictions and disclose user-stored registry credentials.",
+      "exploited": [],
+      "references": [
+        "https://access.redhat.com/errata/RHSA-2026:119309",
+        "https://access.redhat.com/errata/RHSA-2026:119312",
+        "https://access.redhat.com/errata/RHSA-2026:119313",
+        "https://access.redhat.com/errata/RHSA-2026:119314",
+        "https://access.redhat.com/errata/RHSA-2026:119315",
+        "https://access.redhat.com/errata/RHSA-2026:119316",
+        "https://access.redhat.com/errata/RHSA-2026:119331",
+        "https://access.redhat.com/errata/RHSA-2026:119332",
+        "https://access.redhat.com/errata/RHSA-2026:119333",
+        "https://access.redhat.com/security/cve/CVE-2026-85472"
+      ],
+      "fetched": "2026-12-20T23:15:59Z"
     },
     {
       "id": "cve:CVE-2026-152498",
@@ -2829,6 +2915,37 @@
       "fetched": "2026-12-20T21:31:18Z"
     },
     {
+      "id": "cve:CVE-2026-85463",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-85463",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-20T23:04:31.727",
+      "last_modified": "2026-12-20T23:04:31.887",
+      "cvss": 7.6,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:L/A:L",
+      "cwe": [
+        "CWE-441"
+      ],
+      "cpes": [],
+      "description": "A flaw was found in the quay-operator. A low-privileged user, by creating a QuayRegistry, can manipulate the operator to claim or contest a network route's hostname. This bypasses security mechanisms intended to prevent unauthorized hostname assignments. This vulnerability could enable traffic interception or denial of service for other services or tenants within the cluster.",
+      "exploited": [],
+      "references": [
+        "https://access.redhat.com/errata/RHSA-2026:119309",
+        "https://access.redhat.com/errata/RHSA-2026:119312",
+        "https://access.redhat.com/errata/RHSA-2026:119313",
+        "https://access.redhat.com/errata/RHSA-2026:119314",
+        "https://access.redhat.com/errata/RHSA-2026:119315",
+        "https://access.redhat.com/errata/RHSA-2026:119316",
+        "https://access.redhat.com/errata/RHSA-2026:119331",
+        "https://access.redhat.com/errata/RHSA-2026:119332",
+        "https://access.redhat.com/errata/RHSA-2026:119333",
+        "https://access.redhat.com/security/cve/CVE-2026-85463"
+      ],
+      "fetched": "2026-12-20T23:15:59Z"
+    },
+    {
       "id": "cve:CVE-2026-108369",
       "type": "cve",
       "source": "NVD",
@@ -2936,6 +3053,81 @@
         "https://support.hpe.com/hpesc/public/docDisplay?docId=hpesbhf05210en_us&docLocale=en_US"
       ],
       "fetched": "2026-12-20T21:31:18Z"
+    },
+    {
+      "id": "cve:CVE-2026-85461",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-85461",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-20T23:04:31.250",
+      "last_modified": "2026-12-20T23:04:31.417",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "cwe": [
+        "CWE-532"
+      ],
+      "cpes": [],
+      "description": "A flaw was found in quay-builder where a registration JSON Web Token (JWT), used for authenticating the builder, is logged at an informational level during startup. This sensitive token is printed verbatim in container logs, which can be accessed by users with namespace view permissions or log-platform operators. An attacker with such access could read the JWT from the logs and use it to impersonate the builder, potentially gaining unauthorized access to push and pull tokens, and SSH deploy keys. This could lead to unauthorized registry operations.",
+      "exploited": [],
+      "references": [
+        "https://access.redhat.com/errata/RHSA-2026:119309",
+        "https://access.redhat.com/errata/RHSA-2026:119312",
+        "https://access.redhat.com/errata/RHSA-2026:119313",
+        "https://access.redhat.com/errata/RHSA-2026:119314",
+        "https://access.redhat.com/errata/RHSA-2026:119315",
+        "https://access.redhat.com/errata/RHSA-2026:119316",
+        "https://access.redhat.com/errata/RHSA-2026:119331",
+        "https://access.redhat.com/errata/RHSA-2026:119332",
+        "https://access.redhat.com/errata/RHSA-2026:119333",
+        "https://access.redhat.com/security/cve/CVE-2026-85461"
+      ],
+      "fetched": "2026-12-20T23:15:59Z"
+    },
+    {
+      "id": "cve:CVE-2026-85754",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-85754",
+      "status": "Received",
+      "published": "2026-12-20T23:04:59.450",
+      "last_modified": "2026-12-20T23:04:59.450",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-78"
+      ],
+      "cpes": [],
+      "description": "Appcircle Cache Pull downloads cache from Appcircle and extracts files and folders to source locations. Prior to version 1.0.7, the cache pull component interpolates `AC_CACHE_LABEL` into shell command strings (`rm -rf`, `mkdir -p`, `unzip`, `curl`) executed via `system` / `run_command_with_log`. A cache label containing shell metacharacters results in OS command execution in the runner context. Version 1.0.7 contains a patch. As a workaround, restrict cache labels to `[A-Za-z0-9._/-]`.",
+      "exploited": [],
+      "references": [
+        "https://github.com/appcircleio/appcircle-cache-pull-component/security/advisories/GHSA-hrgh-c54j-5vgr"
+      ],
+      "fetched": "2026-12-20T23:15:59Z"
+    },
+    {
+      "id": "cve:CVE-2026-85755",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-85755",
+      "status": "Received",
+      "published": "2026-12-20T23:04:59.627",
+      "last_modified": "2026-12-20T23:04:59.627",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-78"
+      ],
+      "cpes": [],
+      "description": "Appcircle Cache Pull downloads cache from Appcircle and extracts files and folders to source locations. Prior to version 1.0.7, the cache push component interpolates `AC_CACHE_LABEL` into shell command strings (`zip`, filesystem ops, `curl`) executed via `system` / `run_command_with_log`. A cache label containing shell metacharacters results in OS command execution in the runner context. Version 1.0.7 contains a patch. As a workaround, Restrict cache labels to `[A-Za-z0-9._/-]`.",
+      "exploited": [],
+      "references": [
+        "https://github.com/appcircleio/appcircle-cache-push-component/security/advisories/GHSA-fgh2-whwr-3jxj"
+      ],
+      "fetched": "2026-12-20T23:15:59Z"
     },
     {
       "id": "cve:CVE-2026-141560",
@@ -4045,6 +4237,37 @@
       "fetched": "2026-12-20T21:31:18Z"
     },
     {
+      "id": "cve:CVE-2026-85470",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-85470",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-20T23:04:32.370",
+      "last_modified": "2026-12-20T23:04:32.520",
+      "cvss": 7.1,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:N",
+      "cwe": [
+        "CWE-532"
+      ],
+      "cpes": [],
+      "description": "A flaw was found in quay/quay-builder-qemu. The entrypoint script incorrectly enables shell xtrace (`set -x`), which causes sensitive user data, including SSH keys and registry pull secrets, to be written to container logs. A local attacker with `pods/log` or node filesystem access could obtain this information. This vulnerability leads to unauthorized information disclosure.",
+      "exploited": [],
+      "references": [
+        "https://access.redhat.com/errata/RHSA-2026:119309",
+        "https://access.redhat.com/errata/RHSA-2026:119312",
+        "https://access.redhat.com/errata/RHSA-2026:119313",
+        "https://access.redhat.com/errata/RHSA-2026:119314",
+        "https://access.redhat.com/errata/RHSA-2026:119315",
+        "https://access.redhat.com/errata/RHSA-2026:119316",
+        "https://access.redhat.com/errata/RHSA-2026:119331",
+        "https://access.redhat.com/errata/RHSA-2026:119332",
+        "https://access.redhat.com/errata/RHSA-2026:119333",
+        "https://access.redhat.com/security/cve/CVE-2026-85470"
+      ],
+      "fetched": "2026-12-20T23:15:59Z"
+    },
+    {
       "id": "cve:CVE-2026-144631",
       "type": "cve",
       "source": "NVD",
@@ -4152,7 +4375,7 @@
   "osv": [],
   "counts": {
     "news": 2,
-    "cve": 171,
+    "cve": 179,
     "osv": 0
   },
   "briefings": []
