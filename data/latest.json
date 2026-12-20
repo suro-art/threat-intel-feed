@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20T20:45:55Z",
+  "generated": "2026-12-20T21:01:22Z",
   "window_hours": 24,
   "news": [
     {
@@ -37,6 +37,38 @@
     }
   ],
   "cve": [
+    {
+      "id": "cve:CVE-2026-141373",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-141373",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-08T18:23:11.400",
+      "last_modified": "2026-12-20T21:00:37.633",
+      "cvss": 9.9,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-20"
+      ],
+      "cpes": [],
+      "description": "A flaw was found in Red Hat OpenShift's Operator Lifecycle Manager. The k8s.io/client-go metadata client used by the OLM catalog-operator does not validate that referenced resource names are valid path segments before constructing API requests. An authenticated user who can create objects in a namespace may craft an object with a malicious owner reference that causes the catalog-operator to issue an authenticated request to an attacker-controlled endpoint, disclosing its privileged service account token. The catalog-operator's service account can create and modify cluster-scoped RBAC, potentially allowing complete cluster compromise.",
+      "exploited": [],
+      "references": [
+        "https://access.redhat.com/errata/RHSA-2026:108005",
+        "https://access.redhat.com/errata/RHSA-2026:108659",
+        "https://access.redhat.com/errata/RHSA-2026:108660",
+        "https://access.redhat.com/errata/RHSA-2026:108661",
+        "https://access.redhat.com/errata/RHSA-2026:108662",
+        "https://access.redhat.com/errata/RHSA-2026:110671",
+        "https://access.redhat.com/errata/RHSA-2026:110672",
+        "https://access.redhat.com/errata/RHSA-2026:110673",
+        "https://access.redhat.com/errata/RHSA-2026:110674",
+        "https://access.redhat.com/errata/RHSA-2026:116567"
+      ],
+      "fetched": "2026-12-20T21:01:22Z",
+      "changes": "secalert CVE Modified: added Affected, Reference"
+    },
     {
       "id": "cve:CVE-2026-108370",
       "type": "cve",
@@ -78,6 +110,30 @@
         "https://www.oracle.com/security-alerts/all-oracle-cves-outside-other-oracle-public-documents.html"
       ],
       "fetched": "2026-12-20T20:45:55Z"
+    },
+    {
+      "id": "cve:CVE-2026-139120",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-139120",
+      "status": "Received",
+      "published": "2026-11-30T14:18:23.227",
+      "last_modified": "2026-12-20T20:56:43.417",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [],
+      "cpes": [],
+      "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nblk-mq: set up a queue under tag_list_lock\n\nblk_mq_init_allocated_queue() only takes tag_list_lock at the end, when\nit adds the queue to the set. Before that it sizes the queue by\nset->nr_hw_queues, hands out set->tags[], maps by set->map[], and\nblk_mq_map_swqueue() frees tags of the set. An update clearing the maps\nat that time makes the new queue free tags that all the other queues\nshare. An NVMe controller reset during a namespace scan does exactly\nthat.\n\nTake the lock before the first look at the set. An update can be part of\nerror handling, so the allocations under the lock must not wait for IO:\nmemalloc_noio_save(), as in add_disk_fwnode().",
+      "exploited": [],
+      "references": [
+        "https://git.kernel.org/stable/c/4fcc499ea9bc31b02393904a1903e794d146f5f7",
+        "https://git.kernel.org/stable/c/515e211124113b4faecf3b0cb20087965286ee0c",
+        "https://git.kernel.org/stable/c/821c8f247ab8acf3e6131d87e7b0234ef7aa4bf4",
+        "https://git.kernel.org/stable/c/e7e089b61901be0f4bac6b1d8c8f8e25cf178280"
+      ],
+      "fetched": "2026-12-20T21:01:22Z",
+      "changes": "416baaa9-dc9f-4396-8d5f-8c081fb06d67 CVE Modified: added Affected, Reference"
     },
     {
       "id": "cve:CVE-2026-107374",
@@ -271,6 +327,30 @@
       "fetched": "2026-12-20T20:45:55Z"
     },
     {
+      "id": "cve:CVE-2026-141560",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-141560",
+      "status": "Received",
+      "published": "2026-12-20T21:00:46.967",
+      "last_modified": "2026-12-20T21:00:46.967",
+      "cvss": 7.4,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:A/VC:H/VI:H/VA:N/SC:L/SI:L/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-79"
+      ],
+      "cpes": [],
+      "description": "LimeSurvey Community Edition versions 7.10.0 through 7.14.0 reflect the surveyid request parameter into the data-params attribute of the administration notification widget without HTML-attribute encoding. An unauthenticated attacker can induce an authenticated administration user with translations-read access to a survey and an important notification to open a crafted quick-translation URL, causing JavaScript to execute within the victim's browser. The impact is bounded by the victim's permissions; a superadministrator session can be used to create another globally privileged user. Fixed in 7.15.0.",
+      "exploited": [],
+      "references": [
+        "https://fluidattacks.com/advisories/poison",
+        "https://github.com/LimeSurvey/LimeSurvey",
+        "https://github.com/LimeSurvey/LimeSurvey/commit/7feaa0bfe71569a0fcbe4ad0841ea0455f221e61"
+      ],
+      "fetched": "2026-12-20T21:01:22Z"
+    },
+    {
       "id": "cve:CVE-2026-125929",
       "type": "cve",
       "source": "NVD",
@@ -429,7 +509,7 @@
   "osv": [],
   "counts": {
     "news": 2,
-    "cve": 16,
+    "cve": 19,
     "osv": 0
   },
   "briefings": []
