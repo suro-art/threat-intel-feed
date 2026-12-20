@@ -221,5 +221,187 @@
       "https://github.com/weechat/weechat/security/advisories/GHSA-68ff-gq39-pqjm"
     ],
     "fetched": "2026-12-20T23:15:59Z"
+  },
+  {
+    "id": "cve:CVE-2027-20593",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2027-20593",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-18T11:17:58.457",
+    "last_modified": "2026-12-20T23:27:24.463",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-288"
+    ],
+    "cpes": [],
+    "description": "In wlan, there is a possible permission bypass due to a missing permission check. This could lead to remote (proximal/adjacent) escalation of privilege with no additional execution privileges needed. User interaction is not needed for exploitation. Patch ID: WCNCR00560215; Issue ID: MSV-14607.",
+    "exploited": [],
+    "references": [
+      "https://www.mediatek.com/product-security-bulletin/December-2026"
+    ],
+    "fetched": "2026-12-20T23:31:11Z"
+  },
+  {
+    "id": "cve:CVE-2026-91974",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-91974",
+    "status": "Received",
+    "published": "2026-12-20T23:16:05.313",
+    "last_modified": "2026-12-20T23:16:05.313",
+    "cvss": 9.3,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-306"
+    ],
+    "cpes": [],
+    "description": "xoa-updater before 0.53.0, the Xen Orchestra Appliance update service, lacks authentication on the /api/updater WebSocket endpoint because xo-server's setUpProxies() forwards WebSocket upgrades without checking the user's session. Unauthenticated attackers can call update() with an attacker-controlled URL serving a malicious npm package and its own SHA-1 digest to execute code as root.",
+    "exploited": [],
+    "references": [
+      "https://github.com/vatesfr/xen-orchestra/security/advisories/GHSA-49m6-wr7w-2vch",
+      "https://www.vulncheck.com/advisories/xen-orchestra-before-0.53.0-unauthenticated-rce-via-api-updater-websocket"
+    ],
+    "fetched": "2026-12-20T23:31:11Z"
+  },
+  {
+    "id": "cve:CVE-2026-91975",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-91975",
+    "status": "Received",
+    "published": "2026-12-20T23:16:05.507",
+    "last_modified": "2026-12-20T23:16:05.507",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-532"
+    ],
+    "cpes": [],
+    "description": "xoa-updater before 0.53.0 in Xen Orchestra Appliance uses the vm-data/system-account-xoa-password XenStore entry to set the xoa SSH password, leaving it in cleartext in XenStore, which is accessible outside the guest and logged unmasked. Low-privileged users can retrieve it via the xo.getAllObjects JSON-RPC method, the web interface, or xenstored-access.log, then gain SSH access to the appliance and take over managed pools.",
+    "exploited": [],
+    "references": [
+      "https://github.com/vatesfr/xen-orchestra/security/advisories/GHSA-2rm4-7pjj-q4gq",
+      "https://www.vulncheck.com/advisories/xen-orchestra-before-0.53.0-cleartext-xoa-ssh-password-exposure-via-xenstore"
+    ],
+    "fetched": "2026-12-20T23:31:11Z"
+  },
+  {
+    "id": "cve:CVE-2026-91976",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-91976",
+    "status": "Received",
+    "published": "2026-12-20T23:16:05.690",
+    "last_modified": "2026-12-20T23:16:05.690",
+    "cvss": 9.2,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-287"
+    ],
+    "cpes": [],
+    "description": "Xen Orchestra xo-server-auth-ldap before 0.10.14 contains an authentication bypass vulnerability that allows remote attackers to sign in as any LDAP user by passing a null password to session.signIn. The null value skips empty-password checks and becomes an LDAP unauthenticated simple bind, letting attackers who know a login name gain that account's access, including XO administrator privileges.",
+    "exploited": [],
+    "references": [
+      "https://github.com/vatesfr/xen-orchestra/security/advisories/GHSA-639q-f4mp-w69f",
+      "https://www.vulncheck.com/advisories/xen-orchestra-xo-server-auth-ldap-before-0.10.14-ldap-authentication-bypass-via-session-signin"
+    ],
+    "fetched": "2026-12-20T23:31:11Z"
+  },
+  {
+    "id": "cve:CVE-2026-91977",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-91977",
+    "status": "Received",
+    "published": "2026-12-20T23:16:05.903",
+    "last_modified": "2026-12-20T23:16:05.903",
+    "cvss": 7.1,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-22"
+    ],
+    "cpes": [],
+    "description": "ZeroClaw through 0.9.0 contains a path traversal vulnerability in the shell tool's path check (SecurityPolicy::forbidden_path_argument_impl), which skips any argument containing '://' on the assumption that it is a URL. Attackers who can steer the agent can create a workspace directory such as 'x:' and run allowlisted commands like 'cat x://../../outside/o.txt' to read files outside the workspace or under forbidden_paths without an approval prompt.",
+    "exploited": [],
+    "references": [
+      "https://github.com/zeroclaw-labs/zeroclaw/security/advisories/GHSA-c465-588p-7gpc",
+      "https://www.vulncheck.com/advisories/zeroclaw-through-0.9.0-path-traversal-via-shell-tool-url-like-arguments"
+    ],
+    "fetched": "2026-12-20T23:31:11Z"
+  },
+  {
+    "id": "cve:CVE-2026-94553",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-94553",
+    "status": "Received",
+    "published": "2026-12-20T23:19:20.693",
+    "last_modified": "2026-12-20T23:19:20.693",
+    "cvss": 7.5,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [],
+    "description": "nfdump is a suite of tools for collecting, processing, and analyzing NetFlow, IPFIX, and sFlow data from network devices. In versions on the 1.7.x branch prior to 1.7.9, nfdump's nfcapd collector frees an exporter's IPFIX templates on a withdraw-all record without clearing its list and cache pointers. An unauthenticated exporter whose traffic the listener accepts can cause the collector to use the freed memory and crash. Version 1.7.9 is marked as patched.",
+    "exploited": [],
+    "references": [
+      "https://github.com/phaag/nfdump/releases/tag/v1.7.9",
+      "https://github.com/phaag/nfdump/security/advisories/GHSA-h97c-j4xh-mrwh"
+    ],
+    "fetched": "2026-12-20T23:31:11Z"
+  },
+  {
+    "id": "cve:CVE-2026-95681",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-95681",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-20T23:20:02.663",
+    "last_modified": "2026-12-20T23:20:02.800",
+    "cvss": 7.7,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:N/A:N",
+    "cwe": [
+      "CWE-918"
+    ],
+    "cpes": [],
+    "description": "IBM Sterling B2B Integrator 6.2.1.0 through 6.2.1.3 and 6.2.2.0 through 6.2.2.2, and IBM Sterling File Gateway 6.2.1.0 through 6.2.1.3 and 6.2.2.0 through 6.2.2.2 are vulnerable to server-side request forgery (SSRF), caused by improper validation of user inputs.",
+    "exploited": [],
+    "references": [
+      "https://www.ibm.com/support/pages/node/7301129"
+    ],
+    "fetched": "2026-12-20T23:31:11Z"
+  },
+  {
+    "id": "cve:CVE-2026-97700",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-97700",
+    "status": "Received",
+    "published": "2026-12-20T23:22:41.380",
+    "last_modified": "2026-12-20T23:22:41.380",
+    "cvss": 7.9,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:N/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-862"
+    ],
+    "cpes": [],
+    "description": "delight-rhino-sandbox is a sandbox to execute JavaScript code with Rhino in Java. Prior to version 0.2.5, when an embedding application enables safe standard objects in delight-rhino-sandbox, scope initialization returns before installing the class access filter and safe wrapper factory. An attacker who can provide JavaScript for that sandbox to execute can access Java classes on the application's classpath and escape the intended restrictions. Version 0.2.5 patches the issue.",
+    "exploited": [],
+    "references": [
+      "https://github.com/javadelight/delight-rhino-sandbox/issues/33",
+      "https://github.com/javadelight/delight-rhino-sandbox/security/advisories/GHSA-j5m8-j3qq-g6vg"
+    ],
+    "fetched": "2026-12-20T23:31:11Z"
   }
 ]
