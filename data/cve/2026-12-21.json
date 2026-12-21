@@ -86,5 +86,291 @@
       "https://wpscan.com/vulnerability/37f5f44f-cf91-480b-a72c-02e30f45d333/"
     ],
     "fetched": "2026-12-21T08:45:58Z"
+  },
+  {
+    "id": "cve:CVE-2026-110027",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-110027",
+    "status": "Received",
+    "published": "2026-12-20T20:18:28.090",
+    "last_modified": "2026-12-21T08:50:11.510",
+    "cvss": 7.1,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:L",
+    "cwe": [
+      "CWE-352"
+    ],
+    "cpes": [],
+    "description": "The Testimonial Slider WordPress plugin before 1.3.4 does not validate a nonce when importing its settings and does not sanitise or escape the imported values, which could allow attackers to make a logged-in administrator import crafted settings through a forged request, leading to Stored XSS that executes in the administrator's session and for site visitors.",
+    "exploited": [],
+    "references": [
+      "https://wpscan.com/vulnerability/1300523d-a4cd-4edd-a1dd-bb340503e806/"
+    ],
+    "fetched": "2026-12-21T09:01:42Z"
+  },
+  {
+    "id": "cve:CVE-2026-112220",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-112220",
+    "status": "Received",
+    "published": "2026-12-20T20:21:54.180",
+    "last_modified": "2026-12-21T08:52:59.907",
+    "cvss": 7.5,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-79"
+    ],
+    "cpes": [],
+    "description": "The Elementor Agent Ready Website Builder WordPress plugin before 4.4.1 does not properly sanitize attacker-controlled data carried in a specially crafted link that can be placed in a comment before passing it to a client-side markup-insertion routine, allowing unauthenticated users to store a payload that executes arbitrary JavaScript in the browser of any visitor who views the page and clicks the link once the comment is publicly visible.",
+    "exploited": [],
+    "references": [
+      "https://wpscan.com/vulnerability/efcbf80e-30cc-4736-9746-46cd9706d7b2/"
+    ],
+    "fetched": "2026-12-21T09:01:42Z"
+  },
+  {
+    "id": "cve:CVE-2026-112229",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-112229",
+    "status": "Received",
+    "published": "2026-12-20T20:21:54.467",
+    "last_modified": "2026-12-21T08:53:00.253",
+    "cvss": 7.1,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:L",
+    "cwe": [
+      "CWE-79"
+    ],
+    "cpes": [],
+    "description": "The Popup Builder  WordPress plugin before 4.4.7 does not escape a user-supplied value before reflecting it into an HTML attribute in the popup editor, and its own output filter permits event-handler attributes, allowing unauthenticated attackers to execute arbitrary JavaScript in the session of a logged-in user who is tricked into opening a crafted link, leading to full site takeover when that user is an administrator.",
+    "exploited": [],
+    "references": [
+      "https://wpscan.com/vulnerability/3b561bab-ba30-4d25-8428-d4fd21607692/"
+    ],
+    "fetched": "2026-12-21T09:01:42Z"
+  },
+  {
+    "id": "cve:CVE-2026-112245",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-112245",
+    "status": "Received",
+    "published": "2026-12-20T20:21:55.650",
+    "last_modified": "2026-12-21T08:53:01.517",
+    "cvss": 7.1,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-502"
+    ],
+    "cpes": [],
+    "description": "The All-in-One WP Migration and Backup WordPress plugin before 7.114 does not properly handle serialized data during its backup import process, allowing a value crafted by a Subscriber-level user to be deserialized into a PHP object when an administrator later exports and then imports or restores a backup. Depending on the other software installed on the site, this PHP Object Injection can lead to further impact.",
+    "exploited": [],
+    "references": [
+      "https://wpscan.com/vulnerability/936d07e7-4cdb-4a0c-9744-1fd8c4c7c0b4/"
+    ],
+    "fetched": "2026-12-21T09:01:42Z"
+  },
+  {
+    "id": "cve:CVE-2026-112246",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-112246",
+    "status": "Received",
+    "published": "2026-12-20T20:21:55.747",
+    "last_modified": "2026-12-21T08:53:01.710",
+    "cvss": 7.1,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-502"
+    ],
+    "cpes": [],
+    "description": "The All-in-One WP Migration and Backup WordPress plugin before 7.114 does not properly handle serialized data during its backup import process, allowing a value crafted by a Subscriber-level user to be deserialized into a PHP object when an administrator later exports and then imports or restores a backup. Depending on the other software installed on the site, this PHP Object Injection can lead to further impact.",
+    "exploited": [],
+    "references": [
+      "https://wpscan.com/vulnerability/7d068f70-d501-4c9a-913f-8acf97bb7c7a/"
+    ],
+    "fetched": "2026-12-21T09:01:42Z"
+  },
+  {
+    "id": "cve:CVE-2026-114411",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-114411",
+    "status": "Received",
+    "published": "2026-12-20T20:25:02.013",
+    "last_modified": "2026-12-21T08:56:32.617",
+    "cvss": 7.5,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-79"
+    ],
+    "cpes": [],
+    "description": "The ShortPixel Image Optimizer  WordPress plugin before 6.6.2 does not properly escape values when rewriting page output for its CDN delivery feature, allowing an unauthenticated user to store a comment author URL and name that is turned into executing JavaScript on any front-end page that renders the stored comment, running in the session of whoever views it, including an administrator.",
+    "exploited": [],
+    "references": [
+      "https://wpscan.com/vulnerability/8cd4a6a6-ca6c-40b8-bd09-4df2b0635266/"
+    ],
+    "fetched": "2026-12-21T09:01:42Z"
+  },
+  {
+    "id": "cve:CVE-2026-114428",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-114428",
+    "status": "Received",
+    "published": "2026-12-20T20:25:02.813",
+    "last_modified": "2026-12-21T08:56:33.367",
+    "cvss": 8.1,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-287"
+    ],
+    "cpes": [],
+    "description": "The InstaWP Connect  WordPress plugin before 0.1.0.89 does not perform an authorization check before serving its bundled database manager interface and leaks the site's database credentials to unauthenticated users, making it possible under certain conditions to access the site database and fully compromise the site.",
+    "exploited": [],
+    "references": [
+      "https://wpscan.com/vulnerability/780346b6-43c4-4ec3-9c9a-ea590bf06054/"
+    ],
+    "fetched": "2026-12-21T09:01:42Z"
+  },
+  {
+    "id": "cve:CVE-2026-115234",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-115234",
+    "status": "Received",
+    "published": "2026-12-20T20:26:17.027",
+    "last_modified": "2026-12-21T08:57:47.787",
+    "cvss": 9.8,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-269"
+    ],
+    "cpes": [],
+    "description": "The User Forms WordPress plugin before 1.3 does not properly restrict which account data can be set during its unauthenticated registration process, allowing an attacker to register an account and simultaneously grant it the administrator role, leading to a full site takeover.",
+    "exploited": [],
+    "references": [
+      "https://wpscan.com/vulnerability/af07f62d-3967-4bea-8976-6a6d7f1f95e9/"
+    ],
+    "fetched": "2026-12-21T09:01:42Z"
+  },
+  {
+    "id": "cve:CVE-2026-115238",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-115238",
+    "status": "Received",
+    "published": "2026-12-20T20:26:17.297",
+    "last_modified": "2026-12-21T08:57:49.083",
+    "cvss": 9.8,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-269"
+    ],
+    "cpes": [],
+    "description": "The WP Roster WordPress plugin before 2.35 does not perform any authentication, capability, or ownership check in a function that updates WordPress user accounts, allowing unauthenticated attackers to overwrite any user's email address, including an administrator's, and, via the standard password-reset flow, take over the account and gain full control of the site.",
+    "exploited": [],
+    "references": [
+      "https://wpscan.com/vulnerability/3655ec19-da51-4ae1-a4bd-b48def95cb39/"
+    ],
+    "fetched": "2026-12-21T09:01:42Z"
+  },
+  {
+    "id": "cve:CVE-2026-115239",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-115239",
+    "status": "Received",
+    "published": "2026-12-20T20:26:17.390",
+    "last_modified": "2026-12-21T08:57:49.293",
+    "cvss": 8.2,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:L",
+    "cwe": [
+      "CWE-284"
+    ],
+    "cpes": [],
+    "description": "The WP Roster WordPress plugin before 2.35 does not perform capability, nonce, or ownership checks on one of its member-update actions, allowing unauthenticated attackers to modify any user's profile and write arbitrary user metadata on any account, including overwriting an administrator's stored capabilities to strip their access and lock them out.",
+    "exploited": [],
+    "references": [
+      "https://wpscan.com/vulnerability/eb6b95c9-4aba-4777-a98c-5c47b2c98958/"
+    ],
+    "fetched": "2026-12-21T09:01:42Z"
+  },
+  {
+    "id": "cve:CVE-2026-115258",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-115258",
+    "status": "Received",
+    "published": "2026-12-20T20:26:19.223",
+    "last_modified": "2026-12-21T08:57:55.247",
+    "cvss": 10.0,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:H/A:H",
+    "cwe": [
+      "CWE-73"
+    ],
+    "cpes": [],
+    "description": "The Chat AI with Dispatcher WordPress plugin before 2.3 does not properly validate a user-supplied file path before deleting the referenced file, allowing unauthenticated users to delete arbitrary files on the server, which can lead to denial of service or, by removing core configuration files, a full site takeover. This requires the Chat AI with Dispatcher WordPress plugin before 2.3's public chat widget to be active.",
+    "exploited": [],
+    "references": [
+      "https://wpscan.com/vulnerability/c5cbc758-9968-43f4-9f17-989df66bbe63/"
+    ],
+    "fetched": "2026-12-21T09:01:42Z"
+  },
+  {
+    "id": "cve:CVE-2026-115344",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-115344",
+    "status": "Received",
+    "published": "2026-12-20T20:26:25.653",
+    "last_modified": "2026-12-21T08:58:02.040",
+    "cvss": 7.5,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-79"
+    ],
+    "cpes": [],
+    "description": "The JetBackup  WordPress plugin before 3.1.25.1.5 does not prevent serialized input from being decoded into live HTML during a cross-domain backup restore, allowing an unauthenticated user to store a crafted value that becomes an executing cross-site scripting payload when the site is later restored onto a different domain.",
+    "exploited": [],
+    "references": [
+      "https://wpscan.com/vulnerability/4ec3a58e-1c90-4cad-b7a5-c3b6adbe16f9/"
+    ],
+    "fetched": "2026-12-21T09:01:42Z"
+  },
+  {
+    "id": "cve:CVE-2026-116498",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-116498",
+    "status": "Received",
+    "published": "2026-12-20T20:27:56.870",
+    "last_modified": "2026-12-21T08:59:39.700",
+    "cvss": 7.5,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-79"
+    ],
+    "cpes": [],
+    "description": "The Popup Builder  WordPress plugin before 4.4.8 does not properly sanitize and escape a popup shortcode attribute before storing it and passing it to a client-side script evaluation, allowing unauthenticated users to inject arbitrary JavaScript that executes in the browser session of any visitor, including a logged-in administrator, who views an affected front-end page.",
+    "exploited": [],
+    "references": [
+      "https://wpscan.com/vulnerability/56c83aaf-5bed-4122-b206-cbfa0cb95a68/"
+    ],
+    "fetched": "2026-12-21T09:01:42Z"
   }
 ]
