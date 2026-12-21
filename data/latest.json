@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T17:31:19Z",
+  "generated": "2026-12-21T17:45:59Z",
   "window_hours": 24,
   "news": [
     {
@@ -6210,6 +6210,67 @@
       "fetched": "2026-12-21T15:46:08Z"
     },
     {
+      "id": "cve:CVE-2026-124096",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-124096",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:20:05.880",
+      "last_modified": "2026-12-21T17:38:34.717",
+      "cvss": 8.1,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-122"
+      ],
+      "cpes": [
+        "microsoft:sharepoint_server"
+      ],
+      "description": "Heap-based buffer overflow in Microsoft Windows Search Component allows an unauthorized attacker to execute code over a network.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124096"
+      ],
+      "fetched": "2026-12-21T17:45:59Z",
+      "changes": "NVD Initial Analysis: added CVSS V3.1 score, affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-128170",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-128170",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:20:59.390",
+      "last_modified": "2026-12-21T17:34:08.923",
+      "cvss": 8.1,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-122"
+      ],
+      "cpes": [
+        "microsoft:windows_10_1607",
+        "microsoft:windows_10_1809",
+        "microsoft:windows_10_21h2",
+        "microsoft:windows_10_22h2",
+        "microsoft:windows_11_24h2",
+        "microsoft:windows_11_25h2",
+        "microsoft:windows_11_26h1",
+        "microsoft:windows_11_26h2",
+        "microsoft:windows_server_2016",
+        "microsoft:windows_server_2019",
+        "microsoft:windows_server_2022",
+        "microsoft:windows_server_2025"
+      ],
+      "description": "Heap-based buffer overflow in Windows Internet Information Services allows an unauthorized attacker to execute code over a network.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-128170"
+      ],
+      "fetched": "2026-12-21T17:45:59Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
       "id": "cve:CVE-2026-118130",
       "type": "cve",
       "source": "NVD",
@@ -6886,6 +6947,36 @@
         "https://creator.pdf24.org/changelog/en.html"
       ],
       "fetched": "2026-12-21T17:31:19Z"
+    },
+    {
+      "id": "cve:CVE-2026-128168",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-128168",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:20:59.170",
+      "last_modified": "2026-12-21T17:37:22.577",
+      "cvss": 7.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-125"
+      ],
+      "cpes": [
+        "microsoft:windows_11_24h2",
+        "microsoft:windows_11_25h2",
+        "microsoft:windows_11_26h1",
+        "microsoft:windows_11_26h2",
+        "microsoft:windows_server_2022",
+        "microsoft:windows_server_2025"
+      ],
+      "description": "Out-of-bounds read in Windows Configuration Manager allows an authorized attacker to elevate privileges locally.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-128168"
+      ],
+      "fetched": "2026-12-21T17:45:59Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
       "id": "cve:CVE-2026-156112",
@@ -9443,6 +9534,42 @@
       "fetched": "2026-12-21T16:31:30Z"
     },
     {
+      "id": "cve:CVE-2026-128164",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-128164",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:20:58.773",
+      "last_modified": "2026-12-21T17:45:41.723",
+      "cvss": 7.1,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:R/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-863"
+      ],
+      "cpes": [
+        "microsoft:windows_10_1607",
+        "microsoft:windows_10_1809",
+        "microsoft:windows_10_21h2",
+        "microsoft:windows_10_22h2",
+        "microsoft:windows_11_24h2",
+        "microsoft:windows_11_25h2",
+        "microsoft:windows_11_26h1",
+        "microsoft:windows_11_26h2",
+        "microsoft:windows_server_2016",
+        "microsoft:windows_server_2019",
+        "microsoft:windows_server_2022",
+        "microsoft:windows_server_2025"
+      ],
+      "description": "Incorrect authorization in Windows Remote Assistance allows an authorized attacker to bypass a security feature over a network.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-128164"
+      ],
+      "fetched": "2026-12-21T17:45:59Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
       "id": "cve:CVE-2026-103759",
       "type": "cve",
       "source": "NVD",
@@ -10313,6 +10440,42 @@
       "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
+      "id": "cve:CVE-2026-124100",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-124100",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:20:06.550",
+      "last_modified": "2026-12-21T17:33:41.640",
+      "cvss": 7.0,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-122"
+      ],
+      "cpes": [
+        "microsoft:windows_10_1607",
+        "microsoft:windows_10_1809",
+        "microsoft:windows_10_21h2",
+        "microsoft:windows_10_22h2",
+        "microsoft:windows_11_24h2",
+        "microsoft:windows_11_25h2",
+        "microsoft:windows_11_26h1",
+        "microsoft:windows_11_26h2",
+        "microsoft:windows_server_2016",
+        "microsoft:windows_server_2019",
+        "microsoft:windows_server_2022",
+        "microsoft:windows_server_2025"
+      ],
+      "description": "Heap-based buffer overflow in Windows SNMP Service allows an authorized attacker to elevate privileges locally.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124100"
+      ],
+      "fetched": "2026-12-21T17:45:59Z",
+      "changes": "NVD Initial Analysis: added CVSS V3.1 score, affected products (CPE), reference tags"
+    },
+    {
       "id": "cve:CVE-2026-144631",
       "type": "cve",
       "source": "NVD",
@@ -10441,7 +10604,7 @@
   ],
   "counts": {
     "news": 22,
-    "cve": 411,
+    "cve": 416,
     "osv": 1
   },
   "briefings": []
