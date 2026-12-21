@@ -5722,5 +5722,112 @@
     ],
     "fetched": "2026-12-21T17:45:59Z",
     "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-128153",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-128153",
+    "status": "Analyzed",
+    "published": "2026-12-08T18:20:57.463",
+    "last_modified": "2026-12-21T18:01:26.277",
+    "cvss": 7.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-125"
+    ],
+    "cpes": [
+      "microsoft:windows_10_1809",
+      "microsoft:windows_10_21h2",
+      "microsoft:windows_10_22h2",
+      "microsoft:windows_11_24h2",
+      "microsoft:windows_11_25h2",
+      "microsoft:windows_11_26h1",
+      "microsoft:windows_11_26h2",
+      "microsoft:windows_server_2019",
+      "microsoft:windows_server_2022",
+      "microsoft:windows_server_2025"
+    ],
+    "description": "Out-of-bounds read in Windows Projected File System allows an authorized attacker to elevate privileges locally.",
+    "exploited": [],
+    "references": [
+      "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-128153"
+    ],
+    "fetched": "2026-12-21T18:01:43Z",
+    "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-128155",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-128155",
+    "status": "Analyzed",
+    "published": "2026-12-08T18:20:57.677",
+    "last_modified": "2026-12-21T18:00:37.620",
+    "cvss": 7.0,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-763",
+      "CWE-908"
+    ],
+    "cpes": [
+      "microsoft:windows_10_1607",
+      "microsoft:windows_10_1809",
+      "microsoft:windows_10_21h2",
+      "microsoft:windows_10_22h2",
+      "microsoft:windows_11_24h2",
+      "microsoft:windows_11_25h2",
+      "microsoft:windows_11_26h1",
+      "microsoft:windows_11_26h2",
+      "microsoft:windows_server_2016",
+      "microsoft:windows_server_2019",
+      "microsoft:windows_server_2022",
+      "microsoft:windows_server_2025"
+    ],
+    "description": "Use of uninitialized resource in Windows Routing and Remote Access Service (RRAS) allows an authorized attacker to elevate privileges locally.",
+    "exploited": [],
+    "references": [
+      "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-128155"
+    ],
+    "fetched": "2026-12-21T18:01:43Z",
+    "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-128160",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-128160",
+    "status": "Analyzed",
+    "published": "2026-12-08T18:20:58.317",
+    "last_modified": "2026-12-21T17:46:44.860",
+    "cvss": 8.0,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-863"
+    ],
+    "cpes": [
+      "microsoft:windows_10_1607",
+      "microsoft:windows_10_1809",
+      "microsoft:windows_10_21h2",
+      "microsoft:windows_10_22h2",
+      "microsoft:windows_11_24h2",
+      "microsoft:windows_11_25h2",
+      "microsoft:windows_11_26h1",
+      "microsoft:windows_11_26h2",
+      "microsoft:windows_server_2016",
+      "microsoft:windows_server_2019",
+      "microsoft:windows_server_2022",
+      "microsoft:windows_server_2025"
+    ],
+    "description": "Incorrect authorization in Windows Remote Assistance allows an authorized attacker to bypass a security feature over a network.",
+    "exploited": [],
+    "references": [
+      "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-128160"
+    ],
+    "fetched": "2026-12-21T18:01:43Z",
+    "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
   }
 ]
