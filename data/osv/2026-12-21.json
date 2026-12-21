@@ -18,5 +18,25 @@
     "published": "2026-12-21T14:17:49Z",
     "url": "https://osv.dev/vulnerability/MAL-2026-22176",
     "fetched": "2026-12-21T14:46:26Z"
+  },
+  {
+    "id": "osv:GHSA-f763-mv98-7rv9",
+    "type": "osv",
+    "source": "OSV.dev",
+    "osv_id": "GHSA-f763-mv98-7rv9",
+    "ecosystem": "npm",
+    "packages": [
+      "mysql2"
+    ],
+    "malicious": false,
+    "severity": "HIGH",
+    "aliases": [
+      "CVE-2026-139877"
+    ],
+    "title": "mysql2: SQL injection under the server's NO_BACKSLASH_ESCAPES SQL mode",
+    "description": "## Summary When a MySQL server runs with the `NO_BACKSLASH_ESCAPES` SQL mode, `mysql2`'s client-side escaping is unsafe and values passed to `connection.query()` are vulnerable to SQL injection - including through the standard parameterised `connection.query('… WHERE x = ?', [value])` pattern that is relied on as safe. - **Root cause:** mysql2 escapes a single quote as `\\'` regardless of SQL mode. Under `NO_BACKSLASH_ESCAPES` the server reads `\\` as a literal character, so the `'` closes the string literal and the text after it runs as SQL. - **Affected path:** values sent via `connection.query()` / `connection.escape()` / `SqlString.escape()` (text protocol). `connection.execute()` (prepared statements) is **not** affected. - **Fix:** fixed in 3.25.0 by commit `ef0dfa4` (PR #4684), which tracks the server's `NO_BACKSLASH_ESCAPES` status and doubles quotes (`''`) when the mode is active. 3.25.0 also adds the `noBackslashEscapes` connection option (PR #4718), which always escapes for that mode regardless of what the server reports. ## Details **Sink.** `connection.query(sql, values)` formats the SQL on the client by substituting each placeholder with an escaped value: ``` connection.query(sql, [value]) lib/base/connection.js (query) -> this.format(sql, values) lib/base/connection.js (format) -> SqlString.format(...) -> SqlString.escape(value) (sql-escaper) escapes ' -> \\' (backslash-quote), unconditionally -> writePacket() sends the formatted SQL to the server ``` The escape r",
+    "published": "2026-12-21T19:32:13Z",
+    "url": "https://osv.dev/vulnerability/GHSA-f763-mv98-7rv9",
+    "fetched": "2026-12-21T20:01:41Z"
   }
 ]

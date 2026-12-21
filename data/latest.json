@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T19:46:11Z",
+  "generated": "2026-12-21T20:01:41Z",
   "window_hours": 24,
   "news": [
     {
@@ -14398,6 +14398,80 @@
       "changes": "NVD Initial Analysis: added CVSS V3.1 score, affected products (CPE), reference tags"
     },
     {
+      "id": "cve:CVE-2026-122942",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-122942",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:19:57.493",
+      "last_modified": "2026-12-21T20:00:07.413",
+      "cvss": 7.0,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-1390"
+      ],
+      "cpes": [
+        "microsoft:windows_10_1607",
+        "microsoft:windows_10_1809",
+        "microsoft:windows_10_21h2",
+        "microsoft:windows_10_22h2",
+        "microsoft:windows_11_24h2",
+        "microsoft:windows_11_25h2",
+        "microsoft:windows_11_26h1",
+        "microsoft:windows_11_26h2",
+        "microsoft:windows_server_2016",
+        "microsoft:windows_server_2019",
+        "microsoft:windows_server_2022",
+        "microsoft:windows_server_2025"
+      ],
+      "description": "Weak authentication in Push Message Routing Service allows an authorized attacker to elevate privileges locally.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122942"
+      ],
+      "fetched": "2026-12-21T20:01:41Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-122953",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-122953",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:19:59.247",
+      "last_modified": "2026-12-21T19:55:38.793",
+      "cvss": 7.0,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-125",
+        "CWE-191",
+        "CWE-197"
+      ],
+      "cpes": [
+        "microsoft:windows_10_1607",
+        "microsoft:windows_10_1809",
+        "microsoft:windows_10_21h2",
+        "microsoft:windows_10_22h2",
+        "microsoft:windows_11_24h2",
+        "microsoft:windows_11_25h2",
+        "microsoft:windows_11_26h1",
+        "microsoft:windows_11_26h2",
+        "microsoft:windows_server_2016",
+        "microsoft:windows_server_2019",
+        "microsoft:windows_server_2022",
+        "microsoft:windows_server_2025"
+      ],
+      "description": "Out-of-bounds read in Application Virtualization allows an authorized attacker to elevate privileges locally.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122953"
+      ],
+      "fetched": "2026-12-21T20:01:41Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
       "id": "cve:CVE-2026-144631",
       "type": "cve",
       "source": "NVD",
@@ -14522,12 +14596,32 @@
       "published": "2026-12-21T14:17:49Z",
       "url": "https://osv.dev/vulnerability/MAL-2026-22176",
       "fetched": "2026-12-21T14:46:26Z"
+    },
+    {
+      "id": "osv:GHSA-f763-mv98-7rv9",
+      "type": "osv",
+      "source": "OSV.dev",
+      "osv_id": "GHSA-f763-mv98-7rv9",
+      "ecosystem": "npm",
+      "packages": [
+        "mysql2"
+      ],
+      "malicious": false,
+      "severity": "HIGH",
+      "aliases": [
+        "CVE-2026-139877"
+      ],
+      "title": "mysql2: SQL injection under the server's NO_BACKSLASH_ESCAPES SQL mode",
+      "description": "## Summary When a MySQL server runs with the `NO_BACKSLASH_ESCAPES` SQL mode, `mysql2`'s client-side escaping is unsafe and values passed to `connection.query()` are vulnerable to SQL injection - including through the standard parameterised `connection.query('… WHERE x = ?', [value])` pattern that is relied on as safe. - **Root cause:** mysql2 escapes a single quote as `\\'` regardless of SQL mode. Under `NO_BACKSLASH_ESCAPES` the server reads `\\` as a literal character, so the `'` closes the string literal and the text after it runs as SQL. - **Affected path:** values sent via `connection.query()` / `connection.escape()` / `SqlString.escape()` (text protocol). `connection.execute()` (prepared statements) is **not** affected. - **Fix:** fixed in 3.25.0 by commit `ef0dfa4` (PR #4684), which tracks the server's `NO_BACKSLASH_ESCAPES` status and doubles quotes (`''`) when the mode is active. 3.25.0 also adds the `noBackslashEscapes` connection option (PR #4718), which always escapes for that mode regardless of what the server reports. ## Details **Sink.** `connection.query(sql, values)` formats the SQL on the client by substituting each placeholder with an escaped value: ``` connection.query(sql, [value]) lib/base/connection.js (query) -> this.format(sql, values) lib/base/connection.js (format) -> SqlString.format(...) -> SqlString.escape(value) (sql-escaper) escapes ' -> \\' (backslash-quote), unconditionally -> writePacket() sends the formatted SQL to the server ``` The escape r",
+      "published": "2026-12-21T19:32:13Z",
+      "url": "https://osv.dev/vulnerability/GHSA-f763-mv98-7rv9",
+      "fetched": "2026-12-21T20:01:41Z"
     }
   ],
   "counts": {
     "news": 29,
-    "cve": 560,
-    "osv": 1
+    "cve": 562,
+    "osv": 2
   },
   "briefings": []
 }
