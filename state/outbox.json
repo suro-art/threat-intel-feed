@@ -1,1 +1,177 @@
-[]
+[
+  {
+    "id": "cve:CVE-2026-95792",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-95792",
+    "status": "Analyzed",
+    "published": "2026-12-01T07:17:19.000",
+    "last_modified": "2026-12-21T18:41:53.637",
+    "cvss": 8.1,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-294"
+    ],
+    "cpes": [
+      "hp:icewall_mfa"
+    ],
+    "description": "A potential security vulnerability identified with HPE IceWall MFA products could be exploited allow improper authentication.",
+    "exploited": [],
+    "references": [
+      "https://support.hpe.com/hpesc/public/docDisplay?docId=hpesbmu05183en_us&docLocale=en_US"
+    ],
+    "fetched": "2026-12-21T18:46:03Z",
+    "changes": "NVD Initial Analysis: added CVSS V3.1 score, affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-137285",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-137285",
+    "status": "Analyzed",
+    "published": "2026-12-01T20:18:50.147",
+    "last_modified": "2026-12-21T18:40:31.640",
+    "cvss": 10.0,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-798"
+    ],
+    "cpes": [
+      "hpe:central"
+    ],
+    "description": "Hard-coded credentials in HPE Networking Central On-Premises (COP) could allow an unauthenticated attacker with network access to log in to the appliance over SSH. Successful exploitation could allow an attacker to gain full administrative control of the affected appliance.",
+    "exploited": [],
+    "references": [
+      "https://support.hpe.com/hpesc/public/docDisplay?docId=hpesbnw05189en_us&docLocale=en_US"
+    ],
+    "fetched": "2026-12-21T18:46:03Z",
+    "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-137286",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-137286",
+    "status": "Analyzed",
+    "published": "2026-12-01T20:18:50.263",
+    "last_modified": "2026-12-21T18:40:02.517",
+    "cvss": 10.0,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:N",
+    "cwe": [
+      "CWE-798"
+    ],
+    "cpes": [
+      "hpe:central"
+    ],
+    "description": "A vulnerability exists due to the use of hard-coded credentials in HPE Networking Central On-Premises (COP). Successful exploitation could allow an unauthenticated remote attacker to obtain and/or modify sensitive information from the affected system.",
+    "exploited": [],
+    "references": [
+      "https://support.hpe.com/hpesc/public/docDisplay?docId=hpesbnw05189en_us&docLocale=en_US"
+    ],
+    "fetched": "2026-12-21T18:46:03Z",
+    "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-137287",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-137287",
+    "status": "Analyzed",
+    "published": "2026-12-01T20:18:50.377",
+    "last_modified": "2026-12-21T18:39:39.923",
+    "cvss": 9.9,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-269"
+    ],
+    "cpes": [
+      "hpe:central"
+    ],
+    "description": "A privilege escalation vulnerability exists in the API layer of HPE Networking Central On-Premises (COP). Successful exploitation could allow a low-privileged authenticated remote attacker to gain administrative access to the affected system.",
+    "exploited": [],
+    "references": [
+      "https://support.hpe.com/hpesc/public/docDisplay?docId=hpesbnw05189en_us&docLocale=en_US"
+    ],
+    "fetched": "2026-12-21T18:46:03Z",
+    "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-137288",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-137288",
+    "status": "Analyzed",
+    "published": "2026-12-01T20:18:50.490",
+    "last_modified": "2026-12-21T18:39:19.140",
+    "cvss": 9.9,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:L",
+    "cwe": [
+      "CWE-77"
+    ],
+    "cpes": [
+      "hpe:central"
+    ],
+    "description": "Command injection vulnerabilities exist in the affected components of HPE Networking Central On-Premises (COP). Successful exploitation could allow a low-privilege authenticated attacker with network access to gain unauthorized access to an internal service, allowing them to view and modify the information it handles, and to disrupt the affected service.",
+    "exploited": [],
+    "references": [
+      "https://support.hpe.com/hpesc/public/docDisplay?docId=hpesbnw05189en_us&docLocale=en_US"
+    ],
+    "fetched": "2026-12-21T18:46:03Z",
+    "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-137289",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-137289",
+    "status": "Analyzed",
+    "published": "2026-12-01T20:18:50.620",
+    "last_modified": "2026-12-21T18:38:16.423",
+    "cvss": 9.8,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-502"
+    ],
+    "cpes": [
+      "hpe:central"
+    ],
+    "description": "Insecure deserialization vulnerabilities in an API endpoint of HPE Networking Central On-Premises (COP) allow an unauthenticated attacker to circumvent existing authentication controls. Successful exploitation of these vulnerabilities could allow an attacker to gain unauthorized access to sensitive information and resources on the affected system and adjacent hosts.",
+    "exploited": [],
+    "references": [
+      "https://support.hpe.com/hpesc/public/docDisplay?docId=hpesbnw05189en_us&docLocale=en_US"
+    ],
+    "fetched": "2026-12-21T18:46:03Z",
+    "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-137298",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-137298",
+    "status": "Analyzed",
+    "published": "2026-12-01T20:18:51.833",
+    "last_modified": "2026-12-21T18:31:29.903",
+    "cvss": 7.7,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:N/A:N",
+    "cwe": [
+      "CWE-1321"
+    ],
+    "cpes": [
+      "hpe:central"
+    ],
+    "description": "An authenticated prototype pollution vulnerability exists in the API of HPE Networking Central On-Premises (COP). Successful exploitation could allow a low-privileged remote attacker to read device configuration information from the affected system.",
+    "exploited": [],
+    "references": [
+      "https://support.hpe.com/hpesc/public/docDisplay?docId=hpesbnw05189en_us&docLocale=en_US"
+    ],
+    "fetched": "2026-12-21T18:46:03Z",
+    "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+  }
+]
