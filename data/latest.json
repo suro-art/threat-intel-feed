@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T18:01:43Z",
+  "generated": "2026-12-21T18:16:08Z",
   "window_hours": 24,
   "news": [
     {
@@ -2734,6 +2734,42 @@
         "https://github.com/elysiajs/elysia/security/advisories/GHSA-wc83-j7p2-6rv9"
       ],
       "fetched": "2026-12-21T16:31:30Z"
+    },
+    {
+      "id": "cve:CVE-2026-124095",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-124095",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:20:05.587",
+      "last_modified": "2026-12-21T18:05:15.760",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-862"
+      ],
+      "cpes": [
+        "microsoft:windows_10_1607",
+        "microsoft:windows_10_1809",
+        "microsoft:windows_10_21h2",
+        "microsoft:windows_10_22h2",
+        "microsoft:windows_11_24h2",
+        "microsoft:windows_11_25h2",
+        "microsoft:windows_11_26h1",
+        "microsoft:windows_11_26h2",
+        "microsoft:windows_server_2016",
+        "microsoft:windows_server_2019",
+        "microsoft:windows_server_2022",
+        "microsoft:windows_server_2025"
+      ],
+      "description": "Improper access control in Windows DNS allows an authorized attacker to perform spoofing over a network.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124095"
+      ],
+      "fetched": "2026-12-21T18:16:08Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
       "id": "cve:CVE-2026-107374",
@@ -7049,6 +7085,42 @@
       "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
+      "id": "cve:CVE-2026-128151",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-128151",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:20:57.230",
+      "last_modified": "2026-12-21T18:06:42.143",
+      "cvss": 7.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-122"
+      ],
+      "cpes": [
+        "microsoft:windows_10_1607",
+        "microsoft:windows_10_1809",
+        "microsoft:windows_10_21h2",
+        "microsoft:windows_10_22h2",
+        "microsoft:windows_11_24h2",
+        "microsoft:windows_11_25h2",
+        "microsoft:windows_11_26h1",
+        "microsoft:windows_11_26h2",
+        "microsoft:windows_server_2016",
+        "microsoft:windows_server_2019",
+        "microsoft:windows_server_2022",
+        "microsoft:windows_server_2025"
+      ],
+      "description": "Heap-based buffer overflow in Windows Telephony Service allows an authorized attacker to elevate privileges locally.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-128151"
+      ],
+      "fetched": "2026-12-21T18:16:08Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
       "id": "cve:CVE-2026-156112",
       "type": "cve",
       "source": "NVD",
@@ -10711,7 +10783,7 @@
   ],
   "counts": {
     "news": 22,
-    "cve": 419,
+    "cve": 421,
     "osv": 1
   },
   "briefings": []
