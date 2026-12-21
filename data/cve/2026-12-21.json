@@ -822,5 +822,1454 @@
       "https://github.com/Velocidex/velociraptor/commit/d83615ee908ad785141f6f14619b91fe5eb751dc"
     ],
     "fetched": "2026-12-21T09:46:00Z"
+  },
+  {
+    "id": "cve:CVE-2026-151683",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-151683",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-21T09:47:12.637",
+    "last_modified": "2026-12-21T09:47:12.750",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-639",
+      "CWE-863"
+    ],
+    "cpes": [],
+    "description": "In Eclipse Ditto versions 3.2.0 to 3.8.16 and 3.9.0 to 3.9.11, the things service can authorize commands on a Thing against the wrong policy. In versions 3.8.7 to 3.8.16 and 3.9.0 to 3.9.11, the policy ID of a rejected \"create Thing\" command for an already existing Thing stays cached and is used to authorize all subsequent commands on the Thing, and after a command which changes the Thing's policy, subsequent commands can still be authorized against the previous policy. In versions 3.2.0 and later, a rejected \"create Thing\" command can also trigger the rollback of a policy that was created by an earlier, successful creation of the same Thing, which deletes the Thing's policy. An authenticated user who knows a Thing's ID can thereby take full control of the Thing or lock out its legitimate users, and access revoked by changing a Thing's policy can remain in effect.",
+    "exploited": [],
+    "references": [
+      "https://github.com/eclipse-ditto/ditto/security/advisories/GHSA-hx7x-932h-mq5h",
+      "https://gitlab.eclipse.org/security/cve-assignment/-/work_items/822"
+    ],
+    "fetched": "2026-12-21T10:01:30Z"
+  },
+  {
+    "id": "cve:CVE-2026-151685",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-151685",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-21T09:47:12.783",
+    "last_modified": "2026-12-21T09:47:12.880",
+    "cvss": 8.4,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:P/VC:H/VI:L/VA:N/SC:H/SI:H/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-79"
+    ],
+    "cpes": [],
+    "description": "In Eclipse Ditto versions 3.1.0 to 3.8.16 and 3.9.0 to 3.9.11, the Ditto Explorer UI inserts untrusted data unescaped into its HTML: in versions 3.5.0 and later, the attribute keys and feature IDs of the selected Thing in a filter dropdown; in versions 3.1.0 and later, the fields of an error response in an error notification, which for a message sent from the UI is the response of the device. A user who may write a single attribute or feature of a Thing, or who controls a device, can execute JavaScript in the Explorer UI of an operator who selects that Thing or sends a message to that device, allowing the attacker to steal the credentials configured in the UI (including DevOps credentials) and act with the operator's permissions.",
+    "exploited": [],
+    "references": [
+      "https://github.com/eclipse-ditto/ditto/security/advisories/GHSA-822q-9r9r-ppgj",
+      "https://gitlab.eclipse.org/security/cve-assignment/-/work_items/823"
+    ],
+    "fetched": "2026-12-21T10:01:30Z"
+  },
+  {
+    "id": "cve:CVE-2026-152212",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-152212",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-21T09:47:33.027",
+    "last_modified": "2026-12-21T09:47:33.133",
+    "cvss": 7.1,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-200",
+      "CWE-863"
+    ],
+    "cpes": [],
+    "description": "In Eclipse Ditto versions 0.9.0 to 3.8.16 and 3.9.0 to 3.9.11, the things-search service does not apply the requester's field-level READ permissions to the sort option of a Thing search. An authenticated user who may read only part of a Thing can sort search results, via the HTTP API as well as the search protocol over WebSocket and connections, by a field the policy does not let them read and learn the order of its values. Sorting by a readable field holding an object also reveals fields inside the object that the user may not read. In addition, the paging cursor of an HTTP search, which is only compressed and base64url-encoded, contains the raw sort values of the last Thing of a page, so the user can read the values of such fields directly.",
+    "exploited": [],
+    "references": [
+      "https://github.com/eclipse-ditto/ditto/security/advisories/GHSA-jq5h-3q3j-82mf",
+      "https://gitlab.eclipse.org/security/cve-assignment/-/work_items/831"
+    ],
+    "fetched": "2026-12-21T10:01:30Z"
+  },
+  {
+    "id": "cve:CVE-2026-152786",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-152786",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-21T09:47:57.720",
+    "last_modified": "2026-12-21T09:47:57.823",
+    "cvss": 7.1,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-200",
+      "CWE-863"
+    ],
+    "cpes": [],
+    "description": "In Eclipse Ditto versions 0.3.0-M2 to 3.8.16 and 3.9.0 to 3.9.11, retrieved parts of a Thing and, in versions 3.9.0 to 3.9.11, Thing events contain values the requester may not read. Retrieving a part of a Thing only requires READ permission on its path or on any path below it, and the things service filters the response afterwards, but it only filtered values that are JSON objects. Arrays were returned unfiltered, including the fields of JSON objects in them on which READ is revoked or not granted (e.g. \"password\" fields of all objects in an \"users\" array, if READ is granted on the Thing and revoked on \"thing:/attributes/users/password\"), and strings, numbers, booleans and arrays were returned completely to requesters who may only read a path below them. If the memory-optimized policy evaluator is configured instead of the default one, even the view of the whole Thing contained such arrays unfiltered. In addition, fields named like the identity and metadata fields of a Thing (thingId, _namespace, _revision, _modified, _created) were returned from any retrieved part of a Thing to every requester who may read any part of it. In versions 3.9.0 to 3.9.11, Thing events delivered via WebSocket, Server-Sent Events and connections likewise contained the fields of JSON objects in arrays on which READ is revoked for the subscriber, as the revoked paths below arrays were neither calculated by the things service nor applied by the gateway and connectivity services. An authenticated subject with partial READ access to a Thing can thereby read data the policy does not grant it access to, via the HTTP API and the Ditto Protocol, for the twin and the live channel, and by subscribing to events.",
+    "exploited": [],
+    "references": [
+      "https://github.com/eclipse-ditto/ditto/security/advisories/GHSA-mcj6-qw43-r7w3",
+      "https://gitlab.eclipse.org/security/cve-assignment/-/work_items/836"
+    ],
+    "fetched": "2026-12-21T10:01:30Z"
+  },
+  {
+    "id": "cve:CVE-2026-154918",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-154918",
+    "status": "Received",
+    "published": "2026-12-21T09:49:19.813",
+    "last_modified": "2026-12-21T09:49:19.813",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-125"
+    ],
+    "cpes": [],
+    "description": "In the Eclipse iceoryx-gateway-dds repository (main), DDS->iceoryx data readers access the 4-element [EndianessString[]](https://github.com/eclipse-iceoryx/iceoryx-gateway-dds/blob/27fea32e4f412678e217919d546371d4c9ccb2ad/include/iceoryx_dds/dds/iox_chunk_datagram_header.hpp#L37) with an index coming from the deserialized [IoxChunkDatagramHeader](https://github.com/eclipse-iceoryx/iceoryx-gateway-dds/blob/27fea32e4f412678e217919d546371d4c9ccb2ad/include/iceoryx_dds/dds/iox_chunk_datagram_header.hpp#L43) without a range check. This can lead to a crash/minor info leak when the header originates from a corrupted DDS sample.",
+    "exploited": [],
+    "references": [
+      "https://github.com/eclipse-iceoryx/iceoryx-gateway-dds/pull/15",
+      "https://github.com/eclipse-iceoryx/iceoryx-gateway-dds/security/advisories/GHSA-5j7h-5248-vqpc",
+      "https://gitlab.eclipse.org/security/cve-assignment/-/work_items/866"
+    ],
+    "fetched": "2026-12-21T10:01:30Z"
+  },
+  {
+    "id": "cve:CVE-2026-155500",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-155500",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-21T09:49:43.600",
+    "last_modified": "2026-12-21T09:49:43.717",
+    "cvss": 8.2,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:N/VA:N/SC:H/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-209",
+      "CWE-73",
+      "CWE-918"
+    ],
+    "cpes": [],
+    "description": "In Eclipse Ditto versions 2.2.0 to 3.8.16 and 3.9.0 to 3.9.11, the CommonJS require() function available to JavaScript payload mapping scripts of the connectivity service loads a module before checking whether it is located in the sandboxed module paths. A user who may create or test connections (by default, a user with DevOps credentials) can therefore make the connectivity service read any file it has access to (e.g. require(\"file:///etc/passwd\"), or absolute paths and \"..\" segments relative to a configured CommonJS module path) and send HTTP GET requests to any URL it can reach, including internal services. The source line of the resulting compile error is returned in the API error response, e.g. of a connection test (POST /api/2/connections?dry-run=true), disclosing the first line of the file or HTTP response - for files without line breaks, such as /proc/self/environ, the complete content. The environment of the connectivity service can contain secrets like database credentials and the key used to encrypt stored connection credentials.",
+    "exploited": [],
+    "references": [
+      "https://github.com/eclipse-ditto/ditto/security/advisories/GHSA-9vrp-8pg4-7wmm",
+      "https://gitlab.eclipse.org/security/cve-assignment/-/work_items/903"
+    ],
+    "fetched": "2026-12-21T10:01:30Z"
+  },
+  {
+    "id": "cve:CVE-2026-155502",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-155502",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-21T09:49:43.757",
+    "last_modified": "2026-12-21T09:49:43.870",
+    "cvss": 7.1,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-204",
+      "CWE-862",
+      "CWE-863"
+    ],
+    "cpes": [],
+    "description": "In Eclipse Ditto versions 3.2.0 to 3.8.16 and 3.9.0 to 3.9.11, an authenticated subject with READ permission on any part of a Thing or Policy can stream the persisted modification events (history) of that entity via the Ditto Protocol (WebSocket, connections), including values it may not read. The things and policies services only check READ permission on the resource path chosen by the requester in the subscription and do not filter the streamed events by the policy, so the requester receives all fields of the Thing including those on which READ is revoked, and the complete Policy including all entries and subjects, also their former values. In addition, in versions 3.9.0 to 3.9.11, the policies service does not check READ permission on the imported entries when the explicitly imported entries of an existing policy import are modified (PUT /api/2/policies/{policyId}/imports/{importedPolicyId}/entries), so a subject with WRITE permission on its own Policy can import entries of another Policy it may not read. In versions 3.9.0 to 3.9.11, references to entries of other Policies are validated before the command is authorized and answered with different errors depending on whether the referenced Policy or entry exists, whether the entry may be imported and whether the requester may read it, so any authenticated subject can find out which Policies and entry labels exist.",
+    "exploited": [],
+    "references": [
+      "https://github.com/eclipse-ditto/ditto/security/advisories/GHSA-g29x-g22f-q87r",
+      "https://gitlab.eclipse.org/security/cve-assignment/-/work_items/905"
+    ],
+    "fetched": "2026-12-21T10:01:30Z"
+  },
+  {
+    "id": "cve:CVE-2026-156142",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-156142",
+    "status": "Received",
+    "published": "2026-12-21T09:50:21.080",
+    "last_modified": "2026-12-21T09:50:21.080",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-863"
+    ],
+    "cpes": [],
+    "description": "Laminar before 0.3.5 contains an incorrect authorization vulnerability that allows unauthenticated attackers to run client-supplied SQL fragments through the public shared evaluation endpoints. Attackers holding a share link can inject SQL via columns[].sql, filterSql, or sortSql to read unshared evaluation datapoints, spans, and traces in the same project.",
+    "exploited": [],
+    "references": [
+      "https://github.com/lmnr-ai/lmnr/blob/v0.3.4/frontend/app/api/shared/evals/%5BevaluationId%5D/route.ts#L25-L72",
+      "https://github.com/lmnr-ai/lmnr/blob/v0.3.4/frontend/lib/actions/shared/evaluation/index.ts#L72-L102",
+      "https://github.com/lmnr-ai/lmnr/commit/84349669967ee44b150110c0cad670b5617f1051",
+      "https://github.com/lmnr-ai/lmnr/pull/2725",
+      "https://github.com/lmnr-ai/lmnr/releases/tag/v0.3.5",
+      "https://www.vulncheck.com/advisories/laminar-before-0.3.5-incorrect-authorization-via-shared-evaluation-sql-fragments"
+    ],
+    "fetched": "2026-12-21T10:01:30Z"
+  },
+  {
+    "id": "cve:CVE-2026-156183",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-156183",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-21T09:50:25.793",
+    "last_modified": "2026-12-21T09:50:25.973",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-770"
+    ],
+    "cpes": [],
+    "description": "pypdf through 7.4.2 contains an allocation without limits vulnerability that allows attackers to exhaust memory by caching decoded object streams, /ToUnicode CMaps and Type1 font programs in decoded_self. Attackers can supply a small crafted PDF with many highly compressed streams to exhaust memory during parsing or text extraction, causing denial of service.",
+    "exploited": [],
+    "references": [
+      "https://github.com/py-pdf/pypdf/blob/7.4.2/pypdf/_cmap.py#L217-L221",
+      "https://github.com/py-pdf/pypdf/blob/7.4.2/pypdf/_cmap.py#L500-L544",
+      "https://github.com/py-pdf/pypdf/blob/7.4.2/pypdf/_reader.py#L416-L480",
+      "https://github.com/py-pdf/pypdf/commit/2550097432a05e044155ddc3be1266c6b3e181a3",
+      "https://github.com/py-pdf/pypdf/pull/4676",
+      "https://github.com/py-pdf/pypdf/security/advisories/GHSA-rvrg-hgq3-7xhv",
+      "https://www.vulncheck.com/advisories/pypdf-through-7.4.2-memory-exhaustion-via-retained-decoded-streams"
+    ],
+    "fetched": "2026-12-21T10:01:30Z"
+  },
+  {
+    "id": "cve:CVE-2026-156184",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-156184",
+    "status": "Received",
+    "published": "2026-12-21T09:50:26.010",
+    "last_modified": "2026-12-21T09:50:26.010",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-1392"
+    ],
+    "cpes": [],
+    "description": "Unstract before 0.207.0 uses a default INTERNAL_SERVICE_API_KEY that allows unauthenticated attackers to bypass authentication on internal API paths. Attackers can send the default bearer token with any X-Organization-ID header to internal views like /internal/v1/api-deployments/ and read other tenants' records.",
+    "exploited": [],
+    "references": [
+      "https://github.com/Zipstack/unstract/blob/v0.206.0/backend/middleware/internal_api_auth.py#L119-L190",
+      "https://github.com/Zipstack/unstract/blob/v0.206.0/backend/sample.env#L123-L126",
+      "https://github.com/Zipstack/unstract/commit/462d389f4d22314ebb0652f76cc3159c4301d4cb",
+      "https://github.com/Zipstack/unstract/releases/tag/v0.207.0",
+      "https://github.com/Zipstack/unstract/security/advisories/GHSA-m93w-76h8-p2m2",
+      "https://www.vulncheck.com/advisories/unstract-before-0.207.0-cross-tenant-access-via-default-internal-service-api-key"
+    ],
+    "fetched": "2026-12-21T10:01:30Z"
+  },
+  {
+    "id": "cve:CVE-2026-156186",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-156186",
+    "status": "Deferred",
+    "published": "2026-12-21T09:50:26.420",
+    "last_modified": "2026-12-21T09:50:26.620",
+    "cvss": 7.1,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-862"
+    ],
+    "cpes": [],
+    "description": "Kirby before 4.9.6 and 5.6.0 contains a missing authorization vulnerability in the files, pages and users Panel field value resolvers, which skip the isListable() access check. Authenticated Panel users with update permission can write arbitrary model IDs into these fields to read titles, UUIDs, emails and tokenized file URLs of restricted models.",
+    "exploited": [],
+    "references": [
+      "https://github.com/getkirby/kirby/blob/5.5.3/config/fields/pages.php#L65-L77",
+      "https://github.com/getkirby/kirby/commit/aff07f3a71d1ef46efdd9b460affd77590137a4b",
+      "https://github.com/getkirby/kirby/commit/c11666dd4e44a857de3635f8290d9239d5a59256",
+      "https://github.com/getkirby/kirby/releases/tag/4.9.6",
+      "https://github.com/getkirby/kirby/releases/tag/5.6.0",
+      "https://github.com/getkirby/kirby/security/advisories/GHSA-8r9g-hhm3-5jfh",
+      "https://www.vulncheck.com/advisories/kirby-before-4.9.6-and-5.6.0-missing-authorization-in-files-pages-and-users-fields"
+    ],
+    "fetched": "2026-12-21T10:01:30Z"
+  },
+  {
+    "id": "cve:CVE-2026-156187",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-156187",
+    "status": "Received",
+    "published": "2026-12-21T09:50:26.657",
+    "last_modified": "2026-12-21T09:50:26.657",
+    "cvss": 8.2,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-354"
+    ],
+    "cpes": [],
+    "description": "Yaronf httpsign before 0.7.1 contains an integrity check validation bypass in WrapHandler and Client that skips Content-Digest body verification when components carry key or tr parameters. Attackers positioned between signer and verifier can replace the message body while forwarding original signature fields, causing verification to succeed over tampered content.",
+    "exploited": [],
+    "references": [
+      "https://github.com/yaronf/httpsign/blob/v0.7.0/client.go#L92-L99",
+      "https://github.com/yaronf/httpsign/blob/v0.7.0/handler.go#L171",
+      "https://github.com/yaronf/httpsign/commit/c27994d651792ecd7c5c66a84ff5ed2c5848de6e",
+      "https://github.com/yaronf/httpsign/releases/tag/v0.7.1",
+      "https://github.com/yaronf/httpsign/security/advisories/GHSA-hfxr-q854-77rg",
+      "https://www.vulncheck.com/advisories/yaronf-httpsign-before-0.7.1-content-digest-validation-bypass-via-key-and-tr-parameters"
+    ],
+    "fetched": "2026-12-21T10:01:30Z"
+  },
+  {
+    "id": "cve:CVE-2026-156189",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-156189",
+    "status": "Received",
+    "published": "2026-12-21T09:50:27.273",
+    "last_modified": "2026-12-21T09:50:27.273",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-306"
+    ],
+    "cpes": [],
+    "description": "ComfyUI-Manager 2.48.1 before 3.43.2 and 4.0 before 4.4.2 contains a missing authentication vulnerability in share_3rdparty.py routes that return saved sharing credentials. Unauthenticated attackers reaching an exposed ComfyUI server can request get_matrix_auth, youml/settings, get_openart_auth, or get_comfyworkflows_auth to read Matrix passwords and third-party API tokens.",
+    "exploited": [],
+    "references": [
+      "https://github.com/Comfy-Org/ComfyUI-Manager/blob/cd9114a933c817f7b1b71bc69f9d2e9d9dc83961/comfyui_manager/glob/share_3rdparty.py#L33-L82",
+      "https://github.com/Comfy-Org/ComfyUI-Manager/commit/13a10217e73ea12294b7380dc477cf6d3463fda8",
+      "https://github.com/Comfy-Org/ComfyUI-Manager/commit/480dc05d99141908bfe6e23a872ee94f5db773b7",
+      "https://github.com/Comfy-Org/ComfyUI-Manager/security/advisories/GHSA-9jhg-2m86-wg34",
+      "https://www.vulncheck.com/advisories/comfyui-manager-2.48.1-before-3.43.2-and-4.0-before-4.4.2-missing-authentication-via-credential-routes"
+    ],
+    "fetched": "2026-12-21T10:01:30Z"
+  },
+  {
+    "id": "cve:CVE-2026-156193",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-156193",
+    "status": "Deferred",
+    "published": "2026-12-21T09:50:27.923",
+    "last_modified": "2026-12-21T09:50:28.170",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-119",
+      "CWE-787"
+    ],
+    "cpes": [],
+    "description": "A weakness has been identified in Symetrix Edge Audio DSP 1.79. Impacted is the function IsUserAuthenticated of the component dialer_cgi. This manipulation of the argument File causes out-of-bounds write. Remote exploitation of the attack is possible. The vendor was contacted early about this disclosure but did not respond in any way.",
+    "exploited": [],
+    "references": [
+      "https://github.com/dihe123/Symetrix_Edge_CGI_Code_Audit_Analysis_Public",
+      "https://vuldb.com/cve/CVE-2026-156193",
+      "https://vuldb.com/submit/1102715",
+      "https://vuldb.com/vuln/461786",
+      "https://vuldb.com/vuln/461786/cti"
+    ],
+    "fetched": "2026-12-21T10:01:30Z"
+  },
+  {
+    "id": "cve:CVE-2026-156196",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-156196",
+    "status": "Deferred",
+    "published": "2026-12-21T09:50:28.300",
+    "last_modified": "2026-12-21T09:50:28.567",
+    "cvss": 9.3,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-287",
+      "CWE-306"
+    ],
+    "cpes": [],
+    "description": "A security vulnerability has been detected in TOTOLINK A720R 4.1.5cu.532_B20210610. The affected element is the function UploadCustomModule of the file /cgi-bin/cstecgi.cgi. Such manipulation of the argument File leads to missing authentication. The attack can be executed remotely. The exploit has been disclosed publicly and may be used.",
+    "exploited": [],
+    "references": [
+      "https://github.com/vuln-1/vuln/blob/main/TOTOLINK/A720R_V4.1.5cu.532_B20210610/report-1.md",
+      "https://vuldb.com/cve/CVE-2026-156196",
+      "https://vuldb.com/submit/1135696",
+      "https://vuldb.com/vuln/461787",
+      "https://vuldb.com/vuln/461787/cti",
+      "https://www.totolink.net/"
+    ],
+    "fetched": "2026-12-21T10:01:30Z"
+  },
+  {
+    "id": "cve:CVE-2026-156197",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-156197",
+    "status": "Deferred",
+    "published": "2026-12-21T09:50:28.680",
+    "last_modified": "2026-12-21T09:50:28.933",
+    "cvss": 8.6,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-77",
+      "CWE-78"
+    ],
+    "cpes": [],
+    "description": "A vulnerability was detected in TOTOLINK N600R 4.3.0cu.7866_B20220506. The impacted element is the function setDiagnosisCfg of the component Validity_check. Performing a manipulation of the argument ipDoamin results in os command injection. The attack is possible to be carried out remotely. The exploit is now public and may be used.",
+    "exploited": [],
+    "references": [
+      "https://github.com/vuln-1/vuln/blob/main/TOTOLINK/N600R_V4.3.0cu.7866_B20220506/report-2.md",
+      "https://vuldb.com/cve/CVE-2026-156197",
+      "https://vuldb.com/submit/1135697",
+      "https://vuldb.com/vuln/461788",
+      "https://vuldb.com/vuln/461788/cti",
+      "https://www.totolink.net/"
+    ],
+    "fetched": "2026-12-21T10:01:30Z"
+  },
+  {
+    "id": "cve:CVE-2026-156203",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-156203",
+    "status": "Deferred",
+    "published": "2026-12-21T09:50:30.360",
+    "last_modified": "2026-12-21T09:50:30.597",
+    "cvss": 7.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-404",
+      "CWE-476"
+    ],
+    "cpes": [],
+    "description": "A flaw has been found in jorisvink kore up to 4.3.0. The affected element is the function worker_unlock of the file src/worker.c of the component Worker Process Management. This manipulation causes null pointer dereference. The attack is possible to be carried out remotely. The exploit has been published and may be used. Patch name: c7dccaa8e37c5adf45656a93653f4ee7423fb61d. Applying a patch is the recommended action to fix this issue.",
+    "exploited": [],
+    "references": [
+      "https://github.com/jorisvink/kore/",
+      "https://github.com/jorisvink/kore/commit/c7dccaa8e37c5adf45656a93653f4ee7423fb61d",
+      "https://vuldb.com/cve/CVE-2026-156203",
+      "https://vuldb.com/submit/1139117",
+      "https://vuldb.com/vuln/461798",
+      "https://vuldb.com/vuln/461798/cti"
+    ],
+    "fetched": "2026-12-21T10:01:30Z"
+  },
+  {
+    "id": "cve:CVE-2026-156211",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-156211",
+    "status": "Deferred",
+    "published": "2026-12-21T09:50:31.110",
+    "last_modified": "2026-12-21T09:50:31.447",
+    "cvss": 9.3,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-287"
+    ],
+    "cpes": [],
+    "description": "A vulnerability has been found in TOTOLINK X5000R 9.1.0cu.2350_B20230313/9.1.0cu.2415_B20250515. Affected by this vulnerability is an unknown functionality of the file /cgi-bin/cstecgi.cgi. Such manipulation of the argument p leads to improper authentication. The attack may be performed from remote. The exploit has been disclosed to the public and may be used.",
+    "exploited": [],
+    "references": [
+      "https://github.com/Rxlls/IOT_TOTOLINK/tree/main",
+      "https://vuldb.com/cve/CVE-2026-156211",
+      "https://vuldb.com/submit/1139503",
+      "https://vuldb.com/vuln/461979",
+      "https://vuldb.com/vuln/461979/cti",
+      "https://www.totolink.net/"
+    ],
+    "fetched": "2026-12-21T10:01:30Z"
+  },
+  {
+    "id": "cve:CVE-2026-156212",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-156212",
+    "status": "Deferred",
+    "published": "2026-12-21T09:50:31.483",
+    "last_modified": "2026-12-21T09:50:31.740",
+    "cvss": 9.3,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-119",
+      "CWE-121"
+    ],
+    "cpes": [],
+    "description": "A vulnerability was found in TOTOLINK A7100RU up to 7.4cu.2313_B20191024. Affected by this issue is the function setDiagnosisCfg of the file /cgi-bin/cstecgi.cgi. Performing a manipulation of the argument ip results in stack-based buffer overflow. It is possible to initiate the attack remotely. The exploit has been made public and could be used.",
+    "exploited": [],
+    "references": [
+      "https://gist.github.com/minifish120/2c23666923e8e3aa1452ff60bdfdcc27",
+      "https://vuldb.com/cve/CVE-2026-156212",
+      "https://vuldb.com/submit/1139836",
+      "https://vuldb.com/vuln/461980",
+      "https://vuldb.com/vuln/461980/cti",
+      "https://www.totolink.net/"
+    ],
+    "fetched": "2026-12-21T10:01:30Z"
+  },
+  {
+    "id": "cve:CVE-2026-156215",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-156215",
+    "status": "Deferred",
+    "published": "2026-12-21T09:50:32.313",
+    "last_modified": "2026-12-21T09:50:32.557",
+    "cvss": 8.6,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-77",
+      "CWE-78"
+    ],
+    "cpes": [],
+    "description": "A security flaw has been discovered in D-Link DIR-1260 up to 4.5.2. This issue affects the function action_ping/action_traceroute of the component anweb. The manipulation of the argument I/s results in os command injection. The attack can be launched remotely. The exploit has been released to the public and may be used for attacks.",
+    "exploited": [],
+    "references": [
+      "https://github.com/Rxlls/IOT_D_Link",
+      "https://vuldb.com/cve/CVE-2026-156215",
+      "https://vuldb.com/submit/1140144",
+      "https://vuldb.com/vuln/461983",
+      "https://vuldb.com/vuln/461983/cti",
+      "https://www.dlink.com/"
+    ],
+    "fetched": "2026-12-21T10:01:30Z"
+  },
+  {
+    "id": "cve:CVE-2026-156216",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-156216",
+    "status": "Deferred",
+    "published": "2026-12-21T09:50:32.590",
+    "last_modified": "2026-12-21T09:50:32.830",
+    "cvss": 8.6,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-77",
+      "CWE-78"
+    ],
+    "cpes": [],
+    "description": "A weakness has been identified in D-Link DAP-2310 1.00_o772. Impacted is the function ExeShell of the file /sbin/atp of the component Web Backend. This manipulation of the argument exeshell causes os command injection. The attack may be initiated remotely. The exploit has been made available to the public and could be used for attacks.",
+    "exploited": [],
+    "references": [
+      "https://gist.github.com/wyxstarry/0d2d1e1474a48783970bd23c5e6820ba",
+      "https://vuldb.com/cve/CVE-2026-156216",
+      "https://vuldb.com/submit/1140707",
+      "https://vuldb.com/vuln/461984",
+      "https://vuldb.com/vuln/461984/cti",
+      "https://www.dlink.com/"
+    ],
+    "fetched": "2026-12-21T10:01:30Z"
+  },
+  {
+    "id": "cve:CVE-2026-156218",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-156218",
+    "status": "Deferred",
+    "published": "2026-12-21T09:50:33.137",
+    "last_modified": "2026-12-21T09:50:33.367",
+    "cvss": 8.6,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-119",
+      "CWE-121"
+    ],
+    "cpes": [],
+    "description": "A vulnerability was detected in Linksys WRT320N 1.0.05.002. The impacted element is the function get_merge_ipaddr of the component httpd. Performing a manipulation results in stack-based buffer overflow. Remote exploitation of the attack is possible. The exploit is now public and may be used.",
+    "exploited": [],
+    "references": [
+      "https://gist.github.com/wyxstarry/749ceb02ebbf33e2281f8f33b37974cc",
+      "https://vuldb.com/cve/CVE-2026-156218",
+      "https://vuldb.com/submit/1140709",
+      "https://vuldb.com/vuln/461986",
+      "https://vuldb.com/vuln/461986/cti",
+      "https://www.linksys.com/"
+    ],
+    "fetched": "2026-12-21T10:01:30Z"
+  },
+  {
+    "id": "cve:CVE-2026-156219",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-156219",
+    "status": "Deferred",
+    "published": "2026-12-21T09:50:33.400",
+    "last_modified": "2026-12-21T09:50:33.640",
+    "cvss": 8.5,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-119",
+      "CWE-120"
+    ],
+    "cpes": [],
+    "description": "A flaw has been found in Linksys WRT320N 1.0.05.002. This affects the function validate_forward_single of the file apply.cgi of the component Single Port Forwarding Validator. Executing a manipulation of the argument enable can lead to buffer overflow. The attack can be executed remotely. The exploit has been published and may be used.",
+    "exploited": [],
+    "references": [
+      "https://gist.github.com/wyxstarry/1c482e0e11e1bf8db167f836a51a54e6",
+      "https://vuldb.com/cve/CVE-2026-156219",
+      "https://vuldb.com/submit/1140710",
+      "https://vuldb.com/vuln/461987",
+      "https://vuldb.com/vuln/461987/cti",
+      "https://www.linksys.com/"
+    ],
+    "fetched": "2026-12-21T10:01:30Z"
+  },
+  {
+    "id": "cve:CVE-2026-156225",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-156225",
+    "status": "Deferred",
+    "published": "2026-12-21T09:50:35.183",
+    "last_modified": "2026-12-21T09:50:35.420",
+    "cvss": 8.5,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:P/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-119",
+      "CWE-121"
+    ],
+    "cpes": [],
+    "description": "A vulnerability was detected in Edimax BR-6208AC up to 1.03. Impacted is the function formPPPoESetup of the file /www/form/form_wan.cgi of the component PPPoE Configuration Handler. The manipulation of the argument pppUserName results in stack-based buffer overflow. The attack may be launched remotely. The exploit is now public and may be used.",
+    "exploited": [],
+    "references": [
+      "https://github.com/Zhaoyang-haha/BR-6208AC-cves/tree/main/04-formpppoesetup-pppusername-overflow",
+      "https://vuldb.com/cve/CVE-2026-156225",
+      "https://vuldb.com/submit/1141887",
+      "https://vuldb.com/vuln/461995",
+      "https://vuldb.com/vuln/461995/cti"
+    ],
+    "fetched": "2026-12-21T10:01:30Z"
+  },
+  {
+    "id": "cve:CVE-2026-156226",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-156226",
+    "status": "Deferred",
+    "published": "2026-12-21T09:50:35.457",
+    "last_modified": "2026-12-21T09:50:35.683",
+    "cvss": 9.3,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-119",
+      "CWE-121"
+    ],
+    "cpes": [],
+    "description": "A flaw has been found in Netis NC63 3.0.0.3327. The affected element is the function FUN_00402f84 of the file netis.cgi. This manipulation causes stack-based buffer overflow. Remote exploitation of the attack is possible. The exploit has been published and may be used.",
+    "exploited": [],
+    "references": [
+      "https://github.com/Zhaoyang-haha/NC63-cves/tree/main/09-base64-encoder-stack-overflow",
+      "https://vuldb.com/cve/CVE-2026-156226",
+      "https://vuldb.com/submit/1141900",
+      "https://vuldb.com/vuln/461996",
+      "https://vuldb.com/vuln/461996/cti"
+    ],
+    "fetched": "2026-12-21T10:01:30Z"
+  },
+  {
+    "id": "cve:CVE-2026-156232",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-156232",
+    "status": "Deferred",
+    "published": "2026-12-21T09:50:37.237",
+    "last_modified": "2026-12-21T09:50:37.467",
+    "cvss": 8.9,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-284",
+      "CWE-434"
+    ],
+    "cpes": [],
+    "description": "A weakness has been identified in TOTOLINK A3700R 6322. Affected by this issue is the function UploadCustomModule of the file /www/cgi-bin/cstecgi.cgi of the component Custom Module Upload. This manipulation of the argument File causes unrestricted upload. The attack can be initiated remotely. The exploit has been made available to the public and could be used for attacks.",
+    "exploited": [],
+    "references": [
+      "https://github.com/w0rkd4tt/Totolink/blob/main/2026/A3700R/01-unauthenticated-custom-cgi-install.md",
+      "https://vuldb.com/cve/CVE-2026-156232",
+      "https://vuldb.com/submit/1142092",
+      "https://vuldb.com/vuln/462002",
+      "https://vuldb.com/vuln/462002/cti",
+      "https://www.totolink.net/"
+    ],
+    "fetched": "2026-12-21T10:01:30Z"
+  },
+  {
+    "id": "cve:CVE-2026-156238",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-156238",
+    "status": "Deferred",
+    "published": "2026-12-21T09:50:38.610",
+    "last_modified": "2026-12-21T09:50:38.840",
+    "cvss": 8.6,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-77",
+      "CWE-78"
+    ],
+    "cpes": [],
+    "description": "A vulnerability was found in Linksys Velop LN1100 1.0.9.216616. The affected element is the function Ol_SetSmartConnectServer in the library libolympus_api.so of the component SmartConnect. The manipulation of the argument uuid results in os command injection. The attack can be executed remotely. The exploit has been made public and could be used. The vendor was contacted early about this disclosure but did not respond in any way.",
+    "exploited": [],
+    "references": [
+      "https://github.com/jackkkk0112/vuls/blob/main/Linksys/Velop_LN11_1.0.9.216616/1_configme_injection/report-1.md",
+      "https://vuldb.com/cve/CVE-2026-156238",
+      "https://vuldb.com/submit/1112064",
+      "https://vuldb.com/vuln/462007",
+      "https://vuldb.com/vuln/462007/cti",
+      "https://www.linksys.com/"
+    ],
+    "fetched": "2026-12-21T10:01:30Z"
+  },
+  {
+    "id": "cve:CVE-2026-156239",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-156239",
+    "status": "Deferred",
+    "published": "2026-12-21T09:50:38.873",
+    "last_modified": "2026-12-21T09:50:39.097",
+    "cvss": 8.5,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-77",
+      "CWE-78"
+    ],
+    "cpes": [],
+    "description": "A vulnerability was determined in Linksys Velop LN1100 1.0.9.216616. The impacted element is the function BTRequestGetSmartConnectStatus of the file /etc/init.d/run_central.sh of the component JNAP Action Handler. This manipulation of the argument pin causes os command injection. The attack is possible to be carried out remotely. The exploit has been publicly disclosed and may be utilized. The vendor was contacted early about this disclosure but did not respond in any way.",
+    "exploited": [],
+    "references": [
+      "https://github.com/jackkkk0112/vuls/blob/main/Linksys/Velop_LN11_1.0.9.216616/2_btsmartconnect_status/report-2.md",
+      "https://vuldb.com/cve/CVE-2026-156239",
+      "https://vuldb.com/submit/1112065",
+      "https://vuldb.com/vuln/462008",
+      "https://vuldb.com/vuln/462008/cti",
+      "https://www.linksys.com/"
+    ],
+    "fetched": "2026-12-21T10:01:30Z"
+  },
+  {
+    "id": "cve:CVE-2026-156240",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-156240",
+    "status": "Deferred",
+    "published": "2026-12-21T09:50:39.140",
+    "last_modified": "2026-12-21T09:50:39.567",
+    "cvss": 8.5,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-77",
+      "CWE-78"
+    ],
+    "cpes": [],
+    "description": "A vulnerability was identified in Linksys Velop LN1100 1.0.9.216616. This affects the function BTRequestStartSmartConnectClient of the file /etc/init.d/run_central.sh of the component JNAP Action Handler. Such manipulation of the argument setupAP leads to os command injection. The attack may be performed from remote. The exploit is publicly available and might be used. The vendor was contacted early about this disclosure but did not respond in any way.",
+    "exploited": [],
+    "references": [
+      "https://github.com/jackkkk0112/vuls/blob/main/Linksys/Velop_LN11_1.0.9.216616/3_btsmartconnect_client/report-3.md",
+      "https://vuldb.com/cve/CVE-2026-156240",
+      "https://vuldb.com/submit/1112066",
+      "https://vuldb.com/submit/1112068",
+      "https://vuldb.com/vuln/462009",
+      "https://vuldb.com/vuln/462009/cti",
+      "https://www.linksys.com/"
+    ],
+    "fetched": "2026-12-21T10:01:30Z"
+  },
+  {
+    "id": "cve:CVE-2026-156241",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-156241",
+    "status": "Deferred",
+    "published": "2026-12-21T09:50:39.627",
+    "last_modified": "2026-12-21T09:50:39.950",
+    "cvss": 8.5,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-77",
+      "CWE-78"
+    ],
+    "cpes": [],
+    "description": "A security flaw has been discovered in Linksys Velop LN1100 1.0.9.216616. This impacts the function BTRequestGetSmartConnectStatus of the file /etc/init.d/run_central.sh of the component JNAP Action Handler. Performing a manipulation of the argument pin results in os command injection. It is possible to initiate the attack remotely. The exploit has been released to the public and may be used for attacks. The vendor was contacted early about this disclosure but did not respond in any way.",
+    "exploited": [],
+    "references": [
+      "https://github.com/jackkkk0112/vuls/blob/main/Linksys/Velop_LN11_1.0.9.216616/4_smartconnect_status/report-4.md",
+      "https://vuldb.com/cve/CVE-2026-156241",
+      "https://vuldb.com/submit/1112067",
+      "https://vuldb.com/vuln/462010",
+      "https://vuldb.com/vuln/462010/cti",
+      "https://www.linksys.com/"
+    ],
+    "fetched": "2026-12-21T10:01:30Z"
+  },
+  {
+    "id": "cve:CVE-2026-156244",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-156244",
+    "status": "Deferred",
+    "published": "2026-12-21T09:50:48.330",
+    "last_modified": "2026-12-21T09:50:48.580",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-287",
+      "CWE-306"
+    ],
+    "cpes": [],
+    "description": "A vulnerability was detected in TRENDnet TEW-921DAP 2.18B03. Affected by this issue is some unknown functionality of the file /www/cgi/ssi. The manipulation of the argument action results in missing authentication. The attack can be launched remotely. The vendor was contacted early about this disclosure but did not respond in any way.",
+    "exploited": [],
+    "references": [
+      "https://vuldb.com/cve/CVE-2026-156244",
+      "https://vuldb.com/submit/1102178",
+      "https://vuldb.com/vuln/462013",
+      "https://vuldb.com/vuln/462013/cti"
+    ],
+    "fetched": "2026-12-21T10:01:30Z"
+  },
+  {
+    "id": "cve:CVE-2026-156245",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-156245",
+    "status": "Deferred",
+    "published": "2026-12-21T09:50:48.620",
+    "last_modified": "2026-12-21T09:50:48.873",
+    "cvss": 9.3,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-287",
+      "CWE-306"
+    ],
+    "cpes": [],
+    "description": "A flaw has been found in TRENDnet TEW-921DAP 2.13B02/2.18B03. This affects an unknown part of the file /www/cgi/ssi of the component Action Dispatcher. This manipulation causes missing authentication. The attack may be initiated remotely. The exploit has been published and may be used. The vendor was contacted early about this disclosure but did not respond in any way.",
+    "exploited": [],
+    "references": [
+      "https://vuldb.com/cve/CVE-2026-156245",
+      "https://vuldb.com/submit/1102179",
+      "https://vuldb.com/vuln/462014",
+      "https://vuldb.com/vuln/462014/cti"
+    ],
+    "fetched": "2026-12-21T10:01:30Z"
+  },
+  {
+    "id": "cve:CVE-2026-156291",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-156291",
+    "status": "Received",
+    "published": "2026-12-21T09:50:49.417",
+    "last_modified": "2026-12-21T09:50:49.417",
+    "cvss": 7.1,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-942"
+    ],
+    "cpes": [],
+    "description": "Webclaw 0.4.0 before 0.7.4 contains a permissive cross-origin policy vulnerability in webclaw-server that allows any origin to access its local API in open mode without validating Origin or Host headers. Attackers can lure operators to malicious pages that call local /v1/* routes directly or via DNS rebinding, fetching URLs from the operator's host and abusing configured LLM provider API keys.",
+    "exploited": [],
+    "references": [
+      "https://github.com/0xMassi/webclaw/blob/main/CHANGELOG.md#074---2026-11-11",
+      "https://github.com/0xMassi/webclaw/blob/v0.7.3/crates/webclaw-server/src/main.rs#L110-L118",
+      "https://github.com/0xMassi/webclaw/commit/435e9c74cb3d71ec45e6c0875bcf7c4e88395ba9",
+      "https://github.com/0xMassi/webclaw/commit/5831d373030bb0f1bb6c264b4145937c1fd17331",
+      "https://github.com/0xMassi/webclaw/releases/tag/v0.7.4",
+      "https://www.vulncheck.com/advisories/webclaw-0.4.0-before-0.7.4-permissive-cors-policy-in-webclaw-server-open-mode"
+    ],
+    "fetched": "2026-12-21T10:01:30Z"
+  },
+  {
+    "id": "cve:CVE-2026-156298",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-156298",
+    "status": "Received",
+    "published": "2026-12-21T09:50:50.973",
+    "last_modified": "2026-12-21T09:50:50.973",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:L/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-306"
+    ],
+    "cpes": [],
+    "description": "Maxun 0.0.28 before 0.1.1 contains a missing authentication vulnerability in browser/server.ts that exposes an unauthenticated Playwright launchServer WebSocket endpoint through the /health and / routes. Unauthenticated attackers can retrieve the wsEndpoint, connect with Playwright to drive headless Chromium, and read files accessible to the browser process via file: URLs.",
+    "exploited": [],
+    "references": [
+      "https://github.com/getmaxun/maxun/blob/v0.1.0/browser/server.ts#L23-L64",
+      "https://github.com/getmaxun/maxun/blob/v0.1.0/docker-compose.yml#L78-L88",
+      "https://github.com/getmaxun/maxun/commit/27df08efd5756b6fae65c0b0562fe14a699ceb59",
+      "https://github.com/getmaxun/maxun/pull/1287",
+      "https://github.com/getmaxun/maxun/releases/tag/v0.1.1",
+      "https://www.vulncheck.com/advisories/maxun-0.0.28-before-0.1.1-missing-authentication-via-playwright-websocket-endpoint"
+    ],
+    "fetched": "2026-12-21T10:01:30Z"
+  },
+  {
+    "id": "cve:CVE-2026-156301",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-156301",
+    "status": "Received",
+    "published": "2026-12-21T09:50:51.570",
+    "last_modified": "2026-12-21T09:50:51.570",
+    "cvss": 9.3,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-1392"
+    ],
+    "cpes": [],
+    "description": "HeadlessX before 2.2.0 contains a default credentials vulnerability where its Docker Compose stack exposes PostgreSQL and Redis on all interfaces with weak or no authentication. Unauthenticated network attackers can log in to PostgreSQL as postgres:postgres or connect to passwordless Redis to read or alter API keys, job results, and job queue state.",
+    "exploited": [],
+    "references": [
+      "https://github.com/saifyxpro/HeadlessX/blob/v2.1.2/infra/docker/.env.example#L16-L29",
+      "https://github.com/saifyxpro/HeadlessX/blob/v2.1.2/infra/docker/docker-compose.yml#L2-L26",
+      "https://github.com/saifyxpro/HeadlessX/commit/cb8155d6aba8b677132b0049dc5142afb95bbf76",
+      "https://github.com/saifyxpro/HeadlessX/releases/tag/v2.2.0",
+      "https://www.vulncheck.com/advisories/headlessx-before-2.2.0-default-credentials-via-exposed-postgresql-and-redis"
+    ],
+    "fetched": "2026-12-21T10:01:30Z"
+  },
+  {
+    "id": "cve:CVE-2026-156302",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-156302",
+    "status": "Received",
+    "published": "2026-12-21T09:50:51.763",
+    "last_modified": "2026-12-21T09:50:51.763",
+    "cvss": 9.3,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:P/VC:H/VI:H/VA:N/SC:H/SI:H/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-79"
+    ],
+    "cpes": [],
+    "description": "Securo 0.15.0 before 0.19.0 contains a stored cross-site scripting vulnerability because _validate_file in attachment_service.py checks only extension and size, trusting uploader-supplied Content-Type. Authenticated members with write access can upload HTML named invoice.pdf with type text/html, stealing other members' localStorage session tokens when opened.",
+    "exploited": [],
+    "references": [
+      "https://github.com/securo-finance/securo/blob/v0.18.0/backend/app/services/attachment_service.py#L29-L39",
+      "https://github.com/securo-finance/securo/commit/e73030880c5dacb418d51113056872dc96dcc840",
+      "https://github.com/securo-finance/securo/releases/tag/v0.19.0",
+      "https://github.com/securo-finance/securo/security/advisories/GHSA-jxf3-r7wj-8frj",
+      "https://www.vulncheck.com/advisories/securo-0.15.0-before-0.19.0-stored-xss-via-attachment-upload-content-type"
+    ],
+    "fetched": "2026-12-21T10:01:30Z"
+  },
+  {
+    "id": "cve:CVE-2026-156308",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-156308",
+    "status": "Received",
+    "published": "2026-12-21T09:50:53.090",
+    "last_modified": "2026-12-21T09:50:53.090",
+    "cvss": 8.2,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-248"
+    ],
+    "cpes": [],
+    "description": "go-mysql before 1.17.1 contains an uncaught exception vulnerability in RowData.ParseBinary in mysql/rowdata.go that slices binary protocol result rows without checking packet length. Attackers controlling the MySQL server or the connection can send truncated prepared statement rows to trigger an unrecovered slice-bounds panic and crash the client application.",
+    "exploited": [],
+    "references": [
+      "https://github.com/go-mysql-org/go-mysql/blob/v1.17.0/mysql/rowdata.go#L78-L130",
+      "https://github.com/go-mysql-org/go-mysql/commit/4fcf5278d47118114ff7a7f65455431151d36828",
+      "https://github.com/go-mysql-org/go-mysql/pull/1279",
+      "https://github.com/go-mysql-org/go-mysql/releases/tag/v1.17.1",
+      "https://github.com/go-mysql-org/go-mysql/security/advisories/GHSA-ww2m-xhgx-rjmr",
+      "https://www.vulncheck.com/advisories/go-mysql-before-1.17.1-uncaught-exception-via-truncated-binary-result-row"
+    ],
+    "fetched": "2026-12-21T10:01:30Z"
+  },
+  {
+    "id": "cve:CVE-2026-156309",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-156309",
+    "status": "Received",
+    "published": "2026-12-21T09:50:53.333",
+    "last_modified": "2026-12-21T09:50:53.333",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-770"
+    ],
+    "cpes": [],
+    "description": "OPC UA .NET Standard Stack before 1.5.378.210 contains an allocation of resources without limits vulnerability in SessionManager.CreateSessionAsync that allows unauthenticated attackers to exhaust the session table. Attackers can repeatedly call CreateSession without ActivateSession to fill MaxSessionCount, causing BadTooManySessions errors that block new or reconnecting clients.",
+    "exploited": [],
+    "references": [
+      "https://github.com/OPCFoundation/OPC-SecurityAdvisories/tree/latest/csaf/2026/012",
+      "https://github.com/OPCFoundation/UA-.NETStandard/blob/1.5.378.196/Libraries/Opc.Ua.Server/Session/SessionManager.cs#L178-L183",
+      "https://github.com/OPCFoundation/UA-.NETStandard/blob/1.5.378.196/Libraries/Opc.Ua.Server/Session/SessionManager.cs#L206-L215",
+      "https://github.com/OPCFoundation/UA-.NETStandard/commit/1703cf56c633d294b68cb2918a7cac9b0da2186e",
+      "https://github.com/OPCFoundation/UA-.NETStandard/releases/tag/1.5.378.210",
+      "https://www.vulncheck.com/advisories/opc-ua-net-standard-stack-before-1.5.378.210-dos-via-non-activated-session-exhaustion"
+    ],
+    "fetched": "2026-12-21T10:01:30Z"
+  },
+  {
+    "id": "cve:CVE-2026-156310",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-156310",
+    "status": "Received",
+    "published": "2026-12-21T09:50:53.553",
+    "last_modified": "2026-12-21T09:50:53.553",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-1336"
+    ],
+    "cpes": [],
+    "description": "Hyvor Blogs before 2.0.32 contains a server-side template injection vulnerability that allows authenticated users with POSTS_WRITE scope to execute OS commands via the post code_head field. Attackers can insert Twig expressions passing PHP functions like system to map, filter, or sort filters, then request the post preview to run commands as the web server user.",
+    "exploited": [],
+    "references": [
+      "https://github.com/hyvor/blogs/blob/2.0.30/symfony/resources/twig/_head.twig#L76-L78",
+      "https://github.com/hyvor/blogs/blob/2.0.30/symfony/src/Service/Delivery/Twig/TwigExtensions.php#L184-L190",
+      "https://github.com/hyvor/blogs/commit/833e1aedf007acd68d3ac8e0f1aea93e2fae332e",
+      "https://github.com/hyvor/blogs/pull/1017",
+      "https://github.com/hyvor/blogs/releases/tag/2.0.32",
+      "https://www.vulncheck.com/advisories/hyvor-blogs-before-2.0.32-server-side-template-injection-via-post-code-head"
+    ],
+    "fetched": "2026-12-21T10:01:30Z"
+  },
+  {
+    "id": "cve:CVE-2026-156316",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-156316",
+    "status": "Deferred",
+    "published": "2026-12-21T09:50:55.047",
+    "last_modified": "2026-12-21T09:50:55.240",
+    "cvss": 9.3,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-269"
+    ],
+    "cpes": [],
+    "description": "Floci 1.5.10 before 2.7.0 contains an improper privilege management vulnerability in CodeBuild emulation that allows unauthenticated attackers to take over the Docker host. Attackers can set privilegedMode in CreateProject or privilegedModeOverride in StartBuild to run privileged build containers, mount host block devices, and execute commands as root.",
+    "exploited": [],
+    "references": [
+      "https://github.com/floci-io/floci/blob/2.6.0/src/main/java/io/floci/aws/services/codebuild/CodeBuildJsonHandler.java#L264-L265",
+      "https://github.com/floci-io/floci/blob/2.6.0/src/main/java/io/floci/aws/services/codebuild/CodeBuildRunner.java#L249-L271",
+      "https://github.com/floci-io/floci/commit/33ecf85ec4cc06cd023856b9864d94d74db67e20",
+      "https://github.com/floci-io/floci/releases/tag/2.7.0",
+      "https://github.com/floci-io/floci/security/advisories/GHSA-rx5g-fxx9-fc5r",
+      "https://www.vulncheck.com/advisories/floci-1.5.10-before-2.7.0-docker-host-takeover-via-codebuild-privilegedmode"
+    ],
+    "fetched": "2026-12-21T10:01:30Z"
+  },
+  {
+    "id": "cve:CVE-2026-156317",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-156317",
+    "status": "Deferred",
+    "published": "2026-12-21T09:50:55.273",
+    "last_modified": "2026-12-21T09:50:55.460",
+    "cvss": 9.3,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-73"
+    ],
+    "cpes": [],
+    "description": "Floci 1.5.8 before 2.7.0 contains an external control of file path vulnerability in Lambda hot-reload that allows unauthenticated attackers to access the Docker host filesystem. Attackers can call CreateFunction or UpdateFunctionCode with Code.S3Bucket set to hot-reload and an absolute host path in Code.S3Key to bind-mount it at /var/task, reading host files and writing them before 2.2.0.",
+    "exploited": [],
+    "references": [
+      "https://github.com/floci-io/floci/blob/2.0.0/src/main/java/io/github/hectorvent/floci/services/lambda/launcher/ContainerLauncher.java#L311",
+      "https://github.com/floci-io/floci/blob/2.6.0/src/main/java/io/floci/aws/services/lambda/LambdaService.java#L4156-L4195",
+      "https://github.com/floci-io/floci/blob/2.6.0/src/main/java/io/floci/aws/services/lambda/launcher/ContainerLauncher.java#L340-L341",
+      "https://github.com/floci-io/floci/commit/3e60bf464d94917b92544b587302896784b77fec",
+      "https://github.com/floci-io/floci/releases/tag/2.7.0",
+      "https://github.com/floci-io/floci/security/advisories/GHSA-jvv3-hmpf-c8qj",
+      "https://www.vulncheck.com/advisories/floci-1.5.8-before-2.7.0-host-filesystem-access-via-lambda-hot-reload-s3key"
+    ],
+    "fetched": "2026-12-21T10:01:30Z"
+  },
+  {
+    "id": "cve:CVE-2026-156319",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-156319",
+    "status": "Received",
+    "published": "2026-12-21T09:50:55.723",
+    "last_modified": "2026-12-21T09:50:55.723",
+    "cvss": 8.5,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-345"
+    ],
+    "cpes": [],
+    "description": "Overwolf for Windows before 0.314.1.1 contains an insufficient verification of data authenticity vulnerability in the Overwolf Updater service running with SYSTEM privileges. Local non-administrator users can abuse the updater service, which fails to verify content authenticity, to execute code with SYSTEM privileges.",
+    "exploited": [],
+    "references": [
+      "https://dev.overwolf.com/ow-native/getting-started/changelog/ow-changelog/",
+      "https://www.vulncheck.com/advisories/overwolf-for-windows-before-0.314.1.1-local-privilege-escalation-via-updater-service"
+    ],
+    "fetched": "2026-12-21T10:01:30Z"
+  },
+  {
+    "id": "cve:CVE-2026-156320",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-156320",
+    "status": "Received",
+    "published": "2026-12-21T09:50:55.910",
+    "last_modified": "2026-12-21T09:50:55.910",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-306"
+    ],
+    "cpes": [],
+    "description": "Portkey AI Gateway 1.8.3 through 1.15.2 contains a missing authentication vulnerability that allows unauthenticated attackers to access the /log/stream server-sent events route in default mode. Attackers with network access to the gateway port can connect to /log/stream to capture provider API keys, Authorization headers, prompts and responses for all proxied traffic.",
+    "exploited": [],
+    "references": [
+      "https://github.com/Portkey-AI/gateway/blob/v1.15.2/src/middlewares/log/index.ts#L18-L48",
+      "https://github.com/Portkey-AI/gateway/blob/v1.15.2/src/start-server.ts#L72-L135",
+      "https://github.com/Portkey-AI/gateway/commit/669825cbe89ee51569918b8f78a9db486fd69dd4",
+      "https://github.com/Portkey-AI/gateway/discussions/1656",
+      "https://www.vulncheck.com/advisories/portkey-ai-gateway-1.8.3-through-1.15.2-missing-authentication-via-log-stream"
+    ],
+    "fetched": "2026-12-21T10:01:30Z"
+  },
+  {
+    "id": "cve:CVE-2026-156325",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-156325",
+    "status": "Received",
+    "published": "2026-12-21T09:50:57.040",
+    "last_modified": "2026-12-21T09:50:57.040",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-78"
+    ],
+    "cpes": [],
+    "description": "Hashview through 0.8.2 contains an OS command injection vulnerability that allows authenticated non-administrative users to execute commands by injecting shell metacharacters into task mask, j_rule, or k_rule fields. Attackers can create tasks via the /tasks/add route whose unescaped values are concatenated by build_hashcat_command() and run with shell=True to execute commands on agent hosts.",
+    "exploited": [],
+    "references": [
+      "https://github.com/hashview/hashview/blob/5c05a6e3bc4fe9f2b5825da3834d1fb6b53f407b/hashview/utils/utils.py#L403-L421",
+      "https://github.com/hashview/hashview/blob/5c05a6e3bc4fe9f2b5825da3834d1fb6b53f407b/install/hashview-agent/hashview-agent.py#L111",
+      "https://github.com/hashview/hashview/commit/7817ac7f4ff8af98a36ce21293cd1d9423ad9c16",
+      "https://github.com/hashview/hashview/issues/297",
+      "https://www.vulncheck.com/advisories/hashview-through-0.8.2-os-command-injection-via-task-mask-and-rule-fields"
+    ],
+    "fetched": "2026-12-21T10:01:30Z"
+  },
+  {
+    "id": "cve:CVE-2026-156392",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-156392",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-21T09:50:59.333",
+    "last_modified": "2026-12-21T09:50:59.550",
+    "cvss": 7.3,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:L/AC:H/AT:P/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [],
+    "description": "FFmpeg 4.2 through 9.1 contains a use-after-free vulnerability in libavfilter/vf_nlmeans_opencl.c, where the CL_RELEASE_*() macros in libavfilter/opencl.h release OpenCL objects without clearing their handles, so after nlmeans_opencl_init() fails, filter_frame() calls clFinish() on the released command queue and uninit() releases the objects again. In builds with OpenCL support, attackers who supply video large enough to make a buffer allocation fail during initialization can trigger the use-after-free and double release inside the OpenCL driver, crashing the process.",
+    "exploited": [],
+    "references": [
+      "https://code.ffmpeg.org/FFmpeg/FFmpeg/pulls/26824",
+      "https://github.com/FFmpeg/FFmpeg",
+      "https://github.com/FFmpeg/FFmpeg/blob/n9.1/libavfilter/vf_nlmeans_opencl.c#L374",
+      "https://github.com/FFmpeg/FFmpeg/commit/250f0aa2c8a3b1d400f93f99d7b1b2c7a3fc2519"
+    ],
+    "fetched": "2026-12-21T10:01:30Z"
+  },
+  {
+    "id": "cve:CVE-2026-156398",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-156398",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-21T09:51:00.620",
+    "last_modified": "2026-12-21T09:51:00.790",
+    "cvss": 7.3,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:L/AC:H/AT:P/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-824"
+    ],
+    "cpes": [],
+    "description": "FFmpeg 4.3 through 9.1 contains a free of an uninitialized pointer vulnerability in libavfilter/vf_deshake_opencl.c, where deshake_opencl_init() sizes the debug queue from the input frame rate times the smoothing multiplier truncated to an int, and filter_frame() does not check whether writing to and reading from that queue succeed. In builds with OpenCL support, attackers who supply video with a low declared frame rate to a deshake_opencl filter with debug enabled can make it read an uninitialized match structure and free the pointer it holds, or fail an assertion, crashing the process and possibly corrupting heap memory.",
+    "exploited": [],
+    "references": [
+      "https://code.ffmpeg.org/FFmpeg/FFmpeg/pulls/26824",
+      "https://github.com/FFmpeg/FFmpeg",
+      "https://github.com/FFmpeg/FFmpeg/blob/n9.1/libavfilter/vf_deshake_opencl.c#L1158",
+      "https://github.com/FFmpeg/FFmpeg/commit/845b4386d2799b8ed857ecb90752497594ce4eb9"
+    ],
+    "fetched": "2026-12-21T10:01:30Z"
+  },
+  {
+    "id": "cve:CVE-2026-156401",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-156401",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-21T09:51:01.213",
+    "last_modified": "2026-12-21T09:51:01.373",
+    "cvss": 7.3,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:L/AC:H/AT:P/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-787"
+    ],
+    "cpes": [],
+    "description": "FFmpeg 5.1 through 9.1 contains a stack buffer overflow vulnerability in cudachromakey_process_internal() in libavfilter/vf_chromakey_cuda.c that creates a texture object for every input plane in a three-entry stack array, although YUVA420P input has four planes. In builds with CUDA support, attackers who supply YUVA420P video to the chromakey_cuda filter can make it write a texture handle past the array and later destroy that out-of-bounds handle, corrupting the stack and crashing the process.",
+    "exploited": [],
+    "references": [
+      "https://code.ffmpeg.org/FFmpeg/FFmpeg/pulls/26806",
+      "https://github.com/FFmpeg/FFmpeg",
+      "https://github.com/FFmpeg/FFmpeg/blob/n9.1/libavfilter/vf_chromakey_cuda.c#L313",
+      "https://github.com/FFmpeg/FFmpeg/commit/36cf15c72bd02030728ac70cb5a2db0760763166"
+    ],
+    "fetched": "2026-12-21T10:01:30Z"
+  },
+  {
+    "id": "cve:CVE-2026-156402",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-156402",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-21T09:51:01.410",
+    "last_modified": "2026-12-21T09:51:01.590",
+    "cvss": 7.3,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:L/AC:H/AT:P/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-787"
+    ],
+    "cpes": [],
+    "description": "FFmpeg 5.1 through 9.1 contains a heap buffer overflow vulnerability in audio_frame() in libavfilter/src_avsynctest.c that allocates the audio for one video frame with a 64-bit sample count narrowed to int, while the write loop runs to the full count. Attackers who can set a very low framerate option on the avsynctest source, for example in a filtergraph built from untrusted text, can make the filter write far past the allocated audio buffer, corrupting heap memory and crashing the process.",
+    "exploited": [],
+    "references": [
+      "https://code.ffmpeg.org/FFmpeg/FFmpeg/pulls/26715",
+      "https://github.com/FFmpeg/FFmpeg",
+      "https://github.com/FFmpeg/FFmpeg/blob/n9.1/libavfilter/src_avsynctest.c#L227",
+      "https://github.com/FFmpeg/FFmpeg/commit/d405d5f8c830bfc675bdbce0ecb9539ddcad9fd3"
+    ],
+    "fetched": "2026-12-21T10:01:30Z"
+  },
+  {
+    "id": "cve:CVE-2026-156404",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-156404",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-21T09:51:01.817",
+    "last_modified": "2026-12-21T09:51:01.967",
+    "cvss": 7.3,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:L/AC:H/AT:P/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-787"
+    ],
+    "cpes": [],
+    "description": "FFmpeg 5.1 through 9.1 contains a heap buffer overflow vulnerability in config_input() in libavfilter/vf_siti.c that sizes the gradient and motion buffers from the frame dimensions without checking the multiplications for overflow. On builds with a 32-bit size_t, attackers who supply video of about 2^30 pixels to the siti filter can make the sizes wrap so that undersized buffers are allocated and then written past their end, corrupting heap memory and causing crashes or possibly code execution.",
+    "exploited": [],
+    "references": [
+      "https://code.ffmpeg.org/FFmpeg/FFmpeg/pulls/26781",
+      "https://github.com/FFmpeg/FFmpeg",
+      "https://github.com/FFmpeg/FFmpeg/blob/n9.1/libavfilter/vf_siti.c#L131",
+      "https://github.com/FFmpeg/FFmpeg/commit/7323bf25e958e792db040fad9aef7b6ad47fed0c"
+    ],
+    "fetched": "2026-12-21T10:01:30Z"
+  },
+  {
+    "id": "cve:CVE-2026-156405",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-156405",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-21T09:51:02.000",
+    "last_modified": "2026-12-21T09:51:02.160",
+    "cvss": 7.3,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:L/AC:H/AT:P/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-787"
+    ],
+    "cpes": [],
+    "description": "FFmpeg through 9.1 contains a heap buffer overflow vulnerability in init_segment() in libavfilter/af_afir.c that allocates the partition buffers with the product of the block size and the number of partitions computed in a signed int. Attackers who supply a very long impulse response at a high sample rate to an afir filter configured with large partition sizes can make the product wrap so that an undersized buffer is allocated and later written past its end, corrupting heap memory and causing crashes or possibly code execution.",
+    "exploited": [],
+    "references": [
+      "https://code.ffmpeg.org/FFmpeg/FFmpeg/pulls/26715",
+      "https://github.com/FFmpeg/FFmpeg",
+      "https://github.com/FFmpeg/FFmpeg/blob/n9.1/libavfilter/af_afir.c#L255",
+      "https://github.com/FFmpeg/FFmpeg/commit/fbe56a14c9a03b6ed80a353ea335914ac66b135a"
+    ],
+    "fetched": "2026-12-21T10:01:30Z"
+  },
+  {
+    "id": "cve:CVE-2026-156408",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-156408",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-21T09:51:02.633",
+    "last_modified": "2026-12-21T09:51:02.800",
+    "cvss": 7.3,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:L/AC:H/AT:P/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-787"
+    ],
+    "cpes": [],
+    "description": "FFmpeg 4.1 through 9.1 contains a heap buffer overflow vulnerability in config_props() in libavfilter/vf_lensfun.c that sizes the distortion coordinate map with the product of the link width and height computed in a signed int. In builds configured with liblensfun, attackers who can set the frame size reaching the filter, for example through the size options of an upstream filter, so that width times height exceeds INT_MAX can make the product wrap so that liblensfun writes coordinates past the undersized heap buffer, corrupting heap memory and causing crashes or possibly code execution.",
+    "exploited": [],
+    "references": [
+      "https://code.ffmpeg.org/FFmpeg/FFmpeg/pulls/26781",
+      "https://github.com/FFmpeg/FFmpeg",
+      "https://github.com/FFmpeg/FFmpeg/blob/n9.1/libavfilter/vf_lensfun.c#L238",
+      "https://github.com/FFmpeg/FFmpeg/commit/f4a6f562c095b0e25190305b1f38a09fda6dadea"
+    ],
+    "fetched": "2026-12-21T10:01:30Z"
+  },
+  {
+    "id": "cve:CVE-2026-156410",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-156410",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-21T09:51:03.027",
+    "last_modified": "2026-12-21T09:51:03.190",
+    "cvss": 7.3,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:L/AC:H/AT:P/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-787"
+    ],
+    "cpes": [],
+    "description": "FFmpeg 5.0 through 9.1 contains a heap buffer overflow vulnerability in filter_frame() in libavfilter/af_asoftclip.c that computes the oversampled output frame size as the input sample count times the oversample factor in a signed int without an overflow check. Attackers who supply very large audio frames to an asoftclip filter configured with a high oversample value can make the product wrap so that an undersized output frame is allocated and then written past its end, corrupting heap memory and causing crashes or possibly code execution.",
+    "exploited": [],
+    "references": [
+      "https://code.ffmpeg.org/FFmpeg/FFmpeg/pulls/26715",
+      "https://github.com/FFmpeg/FFmpeg",
+      "https://github.com/FFmpeg/FFmpeg/blob/n9.1/libavfilter/af_asoftclip.c#L434",
+      "https://github.com/FFmpeg/FFmpeg/commit/8b4e7f848a4ef9c2b7ad6ce7df1800d3cef377ec"
+    ],
+    "fetched": "2026-12-21T10:01:30Z"
+  },
+  {
+    "id": "cve:CVE-2026-156414",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-156414",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-21T09:51:03.813",
+    "last_modified": "2026-12-21T09:51:03.980",
+    "cvss": 8.5,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-787"
+    ],
+    "cpes": [],
+    "description": "FFmpeg 5.0 through 9.1 contains a heap out-of-bounds read and write vulnerability in compute_min_row() and compute_max_row() in libavfilter/vf_morpho.c that use the step between chord lengths of the structuring element as an offset and copy length within lookup table rows sized for the main input width. Attackers who supply a structure input wider than the main video to the morpho filter can make it read and write before the allocated lookup table rows in erosion, dilation and the derived modes, corrupting heap memory and causing crashes or possibly code execution.",
+    "exploited": [],
+    "references": [
+      "https://code.ffmpeg.org/FFmpeg/FFmpeg/pulls/26781",
+      "https://github.com/FFmpeg/FFmpeg",
+      "https://github.com/FFmpeg/FFmpeg/blob/n9.1/libavfilter/vf_morpho.c#L370",
+      "https://github.com/FFmpeg/FFmpeg/commit/c9d616f7de73bc318f705b845616e70b1ce4e2c1"
+    ],
+    "fetched": "2026-12-21T10:01:30Z"
+  },
+  {
+    "id": "cve:CVE-2026-156416",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-156416",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-21T09:51:04.200",
+    "last_modified": "2026-12-21T09:51:04.350",
+    "cvss": 7.3,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:L/AC:H/AT:P/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-787"
+    ],
+    "cpes": [],
+    "description": "FFmpeg 5.1 through 9.1 contains a heap out-of-bounds write vulnerability in blurdetect_config_input() in libavfilter/vf_blurdetect.c that sizes the block score array from the luma dimensions with floor division, while calculate_blur() counts chroma blocks from rounded-up plane and block sizes. Attackers who supply subsampled video with odd dimensions to a blurdetect filter configured with explicit block sizes and chroma planes can make the filter write block scores past the heap buffer, corrupting heap memory and causing crashes or possibly code execution.",
+    "exploited": [],
+    "references": [
+      "https://code.ffmpeg.org/FFmpeg/FFmpeg/pulls/26781",
+      "https://github.com/FFmpeg/FFmpeg",
+      "https://github.com/FFmpeg/FFmpeg/blob/n9.1/libavfilter/vf_blurdetect.c#L117",
+      "https://github.com/FFmpeg/FFmpeg/commit/8eddd4b36fe2a296d9cd839be5b6b905880f439b"
+    ],
+    "fetched": "2026-12-21T10:01:30Z"
+  },
+  {
+    "id": "cve:CVE-2026-156417",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-156417",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-21T09:51:04.383",
+    "last_modified": "2026-12-21T09:51:04.540",
+    "cvss": 7.3,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:L/AC:H/AT:P/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-787"
+    ],
+    "cpes": [],
+    "description": "FFmpeg 8.0 through 9.1 contains a heap buffer overflow vulnerability in filter_frame() in libavfilter/af_whisper.c that copies each whole input frame into the audio queue buffer, which is sized from the queue option, without checking that the frame fits. In builds configured with --enable-whisper, attackers who supply audio whose frames hold more samples than the configured queue, for example with a small queue value, can make the filter write past the heap buffer, corrupting heap memory and causing crashes or possibly code execution.",
+    "exploited": [],
+    "references": [
+      "https://code.ffmpeg.org/FFmpeg/FFmpeg/pulls/26715",
+      "https://github.com/FFmpeg/FFmpeg",
+      "https://github.com/FFmpeg/FFmpeg/blob/n9.1/libavfilter/af_whisper.c#L358",
+      "https://github.com/FFmpeg/FFmpeg/commit/dbc0b0f50d290325e689bff447ef3b632652a005"
+    ],
+    "fetched": "2026-12-21T10:01:30Z"
   }
 ]
