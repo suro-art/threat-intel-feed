@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T22:16:00Z",
+  "generated": "2026-12-21T22:31:21Z",
   "window_hours": 24,
   "news": [
     {
@@ -487,6 +487,24 @@
       "exploited": [],
       "tags": [],
       "fetched": "2026-12-21T21:46:20Z"
+    },
+    {
+      "id": "news:b8d384519c1311d9",
+      "type": "news",
+      "source": "Palo Alto Unit 42",
+      "title": "Breaking the Agentic Attack Lifecycle: Tactical Defense Against Agentic Offensive Frameworks",
+      "url": "https://unit42.paloaltonetworks.com/defense-against-agentic-offensive-frameworks/",
+      "published": "2026-12-21T22:15:05Z",
+      "summary": "We explore how attackers use AOFs to boost attack speed and effectiveness, analyzing key platforms and sharing defender mitigation strategies. The post Breaking the Agentic Attack Lifecycle: Tactical Defense Against Agentic Offensive Frameworks appeared first on Unit 42 .",
+      "exploited": [],
+      "tags": [
+        "General",
+        "Insights",
+        "Agentic AI",
+        "Agentic Offensive Framework",
+        "LLM"
+      ],
+      "fetched": "2026-12-21T22:31:21Z"
     }
   ],
   "cve": [
@@ -943,6 +961,192 @@
       ],
       "fetched": "2026-12-21T21:31:18Z",
       "changes": "134c704f-9b21-4f2e-91b3-4a467353bcc0 CVE Modified: added CVSS V3.1 score, SSVC"
+    },
+    {
+      "id": "cve:CVE-2026-133539",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-133539",
+      "status": "Deferred",
+      "published": "2026-12-07T15:22:09.663",
+      "last_modified": "2026-12-21T22:27:03.357",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-306"
+      ],
+      "cpes": [],
+      "description": "Mogh Tech’s Komodo Periphery v1.19.5 does not require authentication on its HTTP JSON-RPC endpoint when no passkeys are configured, which is the shipped default (CWE-306). An unauthenticated remote attacker can run arbitrary commands as root inside Periphery, or open an interactive root terminal there. Where the Docker socket is mounted, the attacker may also be able to take control of the Docker host. This affects only end-of-life v1 releases. The endpoint was removed in Periphery v2.0.0. This record does not cover a separate authentication issue in v2 releases.",
+      "exploited": [],
+      "references": [
+        "https://takeonme.org/gcves/GCVE-1337-2026-00000000000000011111111111111111110000000000000000000011111101111111111100000000000000001110111111111111111111101000000000000010111"
+      ],
+      "fetched": "2026-12-21T22:31:21Z"
+    },
+    {
+      "id": "cve:CVE-2026-154815",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-154815",
+      "status": "Deferred",
+      "published": "2026-12-17T15:25:59.550",
+      "last_modified": "2026-12-21T22:19:26.357",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-863"
+      ],
+      "cpes": [],
+      "description": "Incorrect Authorization vulnerability in Apache IoTDB MCP Server.\n\n\n\nThis issue affects Apache IoTDB MCP Server: from 0.3.0 before 0.4.0.\n\n\n\nUsers are recommended to upgrade to version 0.4.0, which fixes the issue.",
+      "exploited": [],
+      "references": [
+        "https://lists.apache.org/thread/snbp40mfjm9joccdw095bhxm8880x66l",
+        "http://www.openwall.com/lists/oss-security/2026/12/17/4"
+      ],
+      "fetched": "2026-12-21T22:31:21Z",
+      "changes": "134c704f-9b21-4f2e-91b3-4a467353bcc0 CVE Modified: added CVSS V3.1 score, SSVC"
+    },
+    {
+      "id": "cve:CVE-2026-133529",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-133529",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-17T16:18:20.783",
+      "last_modified": "2026-12-21T22:19:21.753",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-184"
+      ],
+      "cpes": [],
+      "description": "A rules update channel can make SpamAssassin load and run code from its update even when sa-update is run without the option that allows plugins.\n  This issue affects Apache SpamAssassin: from 3.2.0 before 4.0.3.\n  Users are recommended to upgrade to version 4.0.3, which fixes the issue.",
+      "exploited": [],
+      "references": [
+        "https://lists.apache.org/thread.html/7o6skkx9zto3jdtofrtns0qkwd8yoq99"
+      ],
+      "fetched": "2026-12-21T22:31:21Z",
+      "changes": "134c704f-9b21-4f2e-91b3-4a467353bcc0 CVE Modified: added CVSS V3.1 score, SSVC"
+    },
+    {
+      "id": "cve:CVE-2026-133550",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-133550",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-17T16:18:20.897",
+      "last_modified": "2026-12-21T22:19:21.903",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-96"
+      ],
+      "cpes": [],
+      "description": "Malicious rule configuration files can make sa-compile run arbitrary code in SpamAssassin.\n  This issue affects Apache SpamAssassin: from 3.4.0 before 4.0.3.\n  Users are recommended to upgrade to version 4.0.3, which fixes the issue.",
+      "exploited": [],
+      "references": [
+        "https://lists.apache.org/thread.html/7o6skkx9zto3jdtofrtns0qkwd8yoq99"
+      ],
+      "fetched": "2026-12-21T22:31:21Z",
+      "changes": "134c704f-9b21-4f2e-91b3-4a467353bcc0 CVE Modified: added CVSS V3.1 score, SSVC"
+    },
+    {
+      "id": "cve:CVE-2026-155036",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-155036",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-18T01:17:49.830",
+      "last_modified": "2026-12-21T22:26:45.143",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-1336"
+      ],
+      "cpes": [],
+      "description": "Template::Plugin::String versions before 3.107 for Perl allow request data passed to String() to select output filters that run code.\n\nTemplate::Plugin::String provides an object interface for string manipulation in templates.\n\nWhen the value passed to String() is a hash reference, the plugin reads it as its configuration, including the filter option that sets output filters. Request data shaped as a hash, such as a decoded JSON field, can select the evaltt, perl or redirect filter, which is applied when the string is rendered.\n\nAn attacker can run template code with access to the application's template variables, write files through redirect where OUTPUT_PATH is set, or run Perl where EVAL_PERL is enabled.",
+      "exploited": [],
+      "references": [
+        "https://github.com/abw/Template2/commit/f0cecab6e6e92ff1074ca6b930fcb0357d252962.patch",
+        "https://metacpan.org/release/ATOOMIC/Template-Toolkit-3.107/changes"
+      ],
+      "fetched": "2026-12-21T22:31:21Z",
+      "changes": "134c704f-9b21-4f2e-91b3-4a467353bcc0 CVE Modified: added CVSS V3.1 score, SSVC"
+    },
+    {
+      "id": "cve:CVE-2026-155041",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-155041",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-18T01:17:50.250",
+      "last_modified": "2026-12-21T22:26:45.143",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-470"
+      ],
+      "cpes": [],
+      "description": "Template::Stash versions before 3.107 for Perl allow templates to call any loaded Perl function through package-qualified method names.\n\nTemplate::Stash stores template variables and resolves dotted variable names, calling object methods by name.\n\nBoth the Perl and the XS stash call a variable's item as a method of the object without refusing names that contain \"::\". Perl resolves such a name in the named package, so a method name such as File::Path::remove_tree calls that function with the template's arguments. Calling can() from a template also returns a code reference to a method whose name starts with an underscore, which the template can then call although the stash refuses such methods.\n\nA template author can call any function loaded in the process, such as deleting directories with File::Path.",
+      "exploited": [],
+      "references": [
+        "https://github.com/abw/Template2/commit/330ed319c5d64f79060bf2948f322f4f85b53c01.patch",
+        "https://metacpan.org/release/ATOOMIC/Template-Toolkit-3.107/changes"
+      ],
+      "fetched": "2026-12-21T22:31:21Z",
+      "changes": "134c704f-9b21-4f2e-91b3-4a467353bcc0 CVE Modified: added CVSS V3.1 score, SSVC"
+    },
+    {
+      "id": "cve:CVE-2026-155042",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-155042",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-18T01:17:50.360",
+      "last_modified": "2026-12-21T22:26:45.143",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-94"
+      ],
+      "cpes": [],
+      "description": "Template::Parser versions before 3.107 for Perl allow templates to run Perl with EVAL_PERL disabled via a single-quoted string ending in a backslash.\n\nTemplate::Parser compiles templates into Perl code.\n\nA single-quoted string in a template is copied into the generated Perl without escaping a trailing backslash. In a string such as 'a\\' the backslash escapes the closing quote in Perl, so the string runs on and the following template text is compiled as Perl code. BLOCK names, file names and CONSTANTS values were emitted with similarly incomplete escaping.\n\nAnyone who can write a template can run arbitrary Perl in the rendering process.",
+      "exploited": [],
+      "references": [
+        "https://github.com/abw/Template2/commit/7d83b3282ba84a5091c7d8e55c8c7c2d30dde55a.patch",
+        "https://metacpan.org/release/ATOOMIC/Template-Toolkit-3.107/changes"
+      ],
+      "fetched": "2026-12-21T22:31:21Z",
+      "changes": "134c704f-9b21-4f2e-91b3-4a467353bcc0 CVE Modified: added CVSS V3.1 score, SSVC"
+    },
+    {
+      "id": "cve:CVE-2026-152738",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-152738",
+      "status": "Deferred",
+      "published": "2026-12-21T22:19:26.163",
+      "last_modified": "2026-12-21T22:27:03.357",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-88"
+      ],
+      "cpes": [],
+      "description": "Argument injection in Sitejet Builder for cPanel before 4.15.6 allows remote attackers to execute arbitrary commands as the hosting account user.",
+      "exploited": [],
+      "references": [
+        "https://support.cpanel.net/hc/en-us/articles/45887408663063-Vulnerability-CVE-2026-152738-Unauthenticated-Remote-Code-Execution-in-Sitejet-Builder-for-cPanel"
+      ],
+      "fetched": "2026-12-21T22:31:21Z"
     },
     {
       "id": "cve:CVE-2026-141796",
@@ -2238,6 +2442,29 @@
       "fetched": "2026-12-21T19:31:18Z"
     },
     {
+      "id": "cve:CVE-2026-115899",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-115899",
+      "status": "Awaiting Analysis",
+      "published": "2026-11-23T09:17:05.010",
+      "last_modified": "2026-12-21T22:22:17.373",
+      "cvss": 9.3,
+      "severity": "CRITICAL",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-94"
+      ],
+      "cpes": [],
+      "description": "An attacker must control pagination data returned by an upstream API or service queried by an existing REST Collector. The Collector must use affected response-based pagination and process the crafted data during a job run. Successful exploitation executes code with the Worker service account's permissions.",
+      "exploited": [],
+      "references": [
+        "https://csaf.cribl.io/2026/cribl-2026-0007.json",
+        "https://trust.cribl.io/notifications"
+      ],
+      "fetched": "2026-12-21T22:31:21Z"
+    },
+    {
       "id": "cve:CVE-2026-91974",
       "type": "cve",
       "source": "NVD",
@@ -2404,6 +2631,30 @@
         "https://www.vulncheck.com/advisories/teable-1.7.0-through-1.10.0-authentication-bypass-via-built-in-default-jwt-signing-secret"
       ],
       "fetched": "2026-12-21T21:31:18Z"
+    },
+    {
+      "id": "cve:CVE-2026-146430",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-146430",
+      "status": "Deferred",
+      "published": "2026-12-07T09:18:52.300",
+      "last_modified": "2026-12-21T22:27:03.357",
+      "cvss": 9.2,
+      "severity": "CRITICAL",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:H/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-306",
+        "CWE-862"
+      ],
+      "cpes": [],
+      "description": "The CapturePrivate resource in website/web/genericapi.py handles POST requests to make a capture private and return an access seed. Prior to this patch, the handler unconditionally called lookyloo.change_visibility(capture_uuid, visibility='private') and returned the resulting seed to the caller, regardless of whether the capture was already private or whether the caller had any legitimate relationship to it. In Lookyloo's private-capture model the seed is the sole access token: possession of a valid seed grants full read access to the capture's HAR data, page HTML, screenshot, cookies, and storage state. Because the endpoint performed no authentication or ownership check, any unauthenticated party who knew a capture's UUID could obtain a valid seed and read the entire private capture, constituting a confidentiality bypass. The patch introduces a check on the capture's current privacy state before seed generation: when the capture is already private the handler now calls lookyloo.add_seed(capture_uuid, None) rather than change_visibility, and it initialises the cache lookup using session['known_private'] so that the session context influences the code path taken. Error responses are also sanitised to avoid leaking internal exception details to the client. The patch does not add an explicit authentication decorator or ownership check to the endpoint itself; the security improvement relies on the altered seed-generation logic and session-aware cache initialisation.",
+      "exploited": [],
+      "references": [
+        "https://github.com/Lookyloo/lookyloo/commit/635defddac44e96b312db744bc99361d9af79404",
+        "https://vulnerability.circl.lu/disclosure/161b9ff5-62fa-46f8-9658-02bfe7a5b58d"
+      ],
+      "fetched": "2026-12-21T22:31:21Z"
     },
     {
       "id": "cve:CVE-2026-91976",
@@ -2625,6 +2876,217 @@
       ],
       "fetched": "2026-12-21T21:31:18Z",
       "changes": "134c704f-9b21-4f2e-91b3-4a467353bcc0 CVE Modified: added CVSS V3.1 score, SSVC"
+    },
+    {
+      "id": "cve:CVE-2026-127163",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-127163",
+      "status": "Awaiting Analysis",
+      "published": "2026-11-27T00:16:41.440",
+      "last_modified": "2026-12-21T22:22:17.373",
+      "cvss": 9.1,
+      "severity": "CRITICAL",
+      "vector": "CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-295"
+      ],
+      "cpes": [],
+      "description": "Improper certificate validation in websocket connections in Canonical pylxd before 2.4.3 allows a network attacker to read command stdin and spoof command output via impersonating a remote LXD endpoint.",
+      "exploited": [],
+      "references": [
+        "https://github.com/canonical/pylxd/security/advisories/GHSA-3wgp-hmvf-xj8h"
+      ],
+      "fetched": "2026-12-21T22:31:21Z"
+    },
+    {
+      "id": "cve:CVE-2026-140083",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-140083",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-01T21:17:08.810",
+      "last_modified": "2026-12-21T22:22:17.373",
+      "cvss": 9.1,
+      "severity": "CRITICAL",
+      "vector": "CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-295"
+      ],
+      "cpes": [],
+      "description": "Improper certificate validation in HTTPS session creation in Canonical pylxd before 2.4.3 allows an active network attacker to impersonate the LXD endpoint and read and alter API requests and responses, including credentials, secrets, and instance data, via man-in-the-middle interception of HTTPS traffic whose server certificate verification is disabled by default.",
+      "exploited": [],
+      "references": [
+        "https://github.com/canonical/pylxd/security/advisories/GHSA-3797-r4pr-24mv"
+      ],
+      "fetched": "2026-12-21T22:31:21Z"
+    },
+    {
+      "id": "cve:CVE-2026-150752",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-150752",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-17T15:24:31.617",
+      "last_modified": "2026-12-21T22:19:25.193",
+      "cvss": 9.1,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+      "cwe": [
+        "CWE-647"
+      ],
+      "cpes": [],
+      "description": "A vulnerability in Apache Jena Fuseki allows SERVICE operations to bypass restrictions on administration operations.\n\n\n\nThis issue affects Apache Jena Fuseki: through 6.3.0.\n\n\n\nUsers are recommended to upgrade to version 6.4.0, which fixes the issue.",
+      "exploited": [],
+      "references": [
+        "https://lists.apache.org/thread/o60t2v6ch0pklh9shrrzm70lm8wn51vv",
+        "http://www.openwall.com/lists/oss-security/2026/12/17/5"
+      ],
+      "fetched": "2026-12-21T22:31:21Z",
+      "changes": "134c704f-9b21-4f2e-91b3-4a467353bcc0 CVE Modified: added CVSS V3.1 score, SSVC"
+    },
+    {
+      "id": "cve:CVE-2026-120392",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-120392",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-17T16:18:16.063",
+      "last_modified": "2026-12-21T22:19:19.797",
+      "cvss": 9.1,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+      "cwe": [
+        "CWE-488"
+      ],
+      "cpes": [],
+      "description": "A user who can set their own preferences for spamd can add senders to other users' welcomelists in SpamAssassin.\nThis issue affects Apache SpamAssassin: from 3.0.0 before 4.0.3.\nUsers are recommended to upgrade to version 4.0.3, which fixes the issue.",
+      "exploited": [],
+      "references": [
+        "https://lists.apache.org/thread.html/7o6skkx9zto3jdtofrtns0qkwd8yoq99"
+      ],
+      "fetched": "2026-12-21T22:31:21Z",
+      "changes": "134c704f-9b21-4f2e-91b3-4a467353bcc0 CVE Modified: added CVSS V3.1 score, SSVC"
+    },
+    {
+      "id": "cve:CVE-2026-120393",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-120393",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-17T16:18:16.180",
+      "last_modified": "2026-12-21T22:19:19.943",
+      "cvss": 9.1,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H",
+      "cwe": [
+        "CWE-488"
+      ],
+      "cpes": [],
+      "description": "A user who can set their own preferences for spamd can control or disable the DNS-based tests applied to other users' mail in SpamAssassin.\nThis issue affects Apache SpamAssassin: from 3.3.1 before 4.0.3.\nUsers are recommended to upgrade to version 4.0.3, which fixes the issue.",
+      "exploited": [],
+      "references": [
+        "https://lists.apache.org/thread.html/7o6skkx9zto3jdtofrtns0qkwd8yoq99"
+      ],
+      "fetched": "2026-12-21T22:31:21Z",
+      "changes": "134c704f-9b21-4f2e-91b3-4a467353bcc0 CVE Modified: added CVSS V3.1 score, SSVC"
+    },
+    {
+      "id": "cve:CVE-2026-133506",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-133506",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-17T16:18:20.680",
+      "last_modified": "2026-12-21T22:19:21.590",
+      "cvss": 9.1,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H",
+      "cwe": [
+        "CWE-73"
+      ],
+      "cpes": [],
+      "description": "An attacker who can tamper with the DNS answers that sa-update receives can make it install unsigned rule files in SpamAssassin.\n  This issue affects Apache SpamAssassin: from 3.4.0 before 4.0.3.\n  Users are recommended to upgrade to version 4.0.3, which fixes the issue.",
+      "exploited": [],
+      "references": [
+        "https://lists.apache.org/thread.html/7o6skkx9zto3jdtofrtns0qkwd8yoq99"
+      ],
+      "fetched": "2026-12-21T22:31:21Z",
+      "changes": "134c704f-9b21-4f2e-91b3-4a467353bcc0 CVE Modified: added CVSS V3.1 score, SSVC"
+    },
+    {
+      "id": "cve:CVE-2026-133962",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-133962",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-17T16:18:21.007",
+      "last_modified": "2026-12-21T22:19:22.057",
+      "cvss": 9.1,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+      "cwe": [
+        "CWE-470"
+      ],
+      "cpes": [],
+      "description": "A user who can set their own preferences for spamd can call internal functions of spamd, and so end scans of other users' mail, in SpamAssassin.\n  This issue affects Apache SpamAssassin: from 3.4.0 before 4.0.3.\n  Users are recommended to upgrade to version 4.0.3, which fixes the issue.",
+      "exploited": [],
+      "references": [
+        "https://lists.apache.org/thread.html/7o6skkx9zto3jdtofrtns0qkwd8yoq99"
+      ],
+      "fetched": "2026-12-21T22:31:21Z",
+      "changes": "134c704f-9b21-4f2e-91b3-4a467353bcc0 CVE Modified: added CVSS V3.1 score, SSVC"
+    },
+    {
+      "id": "cve:CVE-2026-155037",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-155037",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-18T01:17:49.933",
+      "last_modified": "2026-12-21T22:26:45.143",
+      "cvss": 9.1,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H",
+      "cwe": [
+        "CWE-281",
+        "CWE-59"
+      ],
+      "cpes": [],
+      "description": "Template::App::ttree versions before 3.107 for Perl keep the setuid bit after a failed chown with --preserve and write through destination symlinks with --link.\n\nTemplate::App::ttree is the backend of the ttree command, which processes a directory tree of templates.\n\nWith --preserve, ttree sets each file's mode after calling chown, even when the chown failed. A setuid or setgid source file then becomes a setuid or setgid file owned by the user running ttree.\n\nWith --link, ttree copies the file when the hard link fails, and the copy follows a symbolic link already present at the destination.\n\nA user who can write to the source or destination tree can obtain a setuid program owned by the user running ttree, or overwrite files that user can write.",
+      "exploited": [],
+      "references": [
+        "https://github.com/abw/Template2/commit/4409150ee2006ca51aca1384f05d00f280d79c47.patch",
+        "https://metacpan.org/release/ATOOMIC/Template-Toolkit-3.107/changes"
+      ],
+      "fetched": "2026-12-21T22:31:21Z",
+      "changes": "134c704f-9b21-4f2e-91b3-4a467353bcc0 CVE Modified: added CVSS V3.1 score, SSVC"
+    },
+    {
+      "id": "cve:CVE-2026-92292",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-92292",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-20T23:16:29.330",
+      "last_modified": "2026-12-21T22:26:45.143",
+      "cvss": 9.1,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+      "cwe": [
+        "CWE-93"
+      ],
+      "cpes": [],
+      "description": "Net::SSLeay::Handle versions before 2.00 for Perl allow CRLF injection into the proxy CONNECT request via the host name in make_socket.\n\nWhen a proxy is configured with $Net::SSLeay::proxyhost, make_socket interpolates the host name into the CONNECT request line without rejecting carriage return or line feed characters.\n\nAn attacker who controls the host name can make the proxy connect to arbitrary hosts and ports and send arbitrary data to them.",
+      "exploited": [],
+      "references": [
+        "https://github.com/radiator-software/p5-net-ssleay/commit/5d8ff3ea379816e86f2cd8995cf6401473aed50f.patch",
+        "https://github.com/radiator-software/p5-net-ssleay/commit/5f0493a3cbb0f37af5a9a47403b18d061661d7c4.patch",
+        "https://metacpan.org/release/CHRISN/Net-SSLeay-1.96/source/lib/Net/SSLeay/Handle.pm#L217-240",
+        "https://metacpan.org/release/CHRISN/Net-SSLeay-2.00/changes",
+        "http://www.openwall.com/lists/oss-security/2026/12/19/2"
+      ],
+      "fetched": "2026-12-21T22:31:21Z"
     },
     {
       "id": "cve:CVE-2026-137296",
@@ -3800,6 +4262,99 @@
       "changes": "134c704f-9b21-4f2e-91b3-4a467353bcc0 CVE Modified: added CVSS V3.1 score, SSVC"
     },
     {
+      "id": "cve:CVE-2026-133540",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-133540",
+      "status": "Deferred",
+      "published": "2026-12-07T15:22:09.820",
+      "last_modified": "2026-12-21T22:27:03.357",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-78"
+      ],
+      "cpes": [],
+      "description": "Mogh Tech's Komodo v2.3.4 and earlier versions do not properly escape four user-supplied Deployment settings before placing them into a shell command that starts a container (CWE-78). The settings are the extra arguments, the command, the network name, and the environment variable values. A user with Write and Execute permission on a Deployment can use them to run arbitrary commands as root inside the Periphery agent. Where the Docker socket is mounted, this can extend to control of the Docker host.",
+      "exploited": [],
+      "references": [
+        "https://takeonme.org/gcves/GCVE-1337-2026-00000000000000111111111111111111111000000000000000000011111110001111111100000000000000001011111111111111111111110000000000000011000"
+      ],
+      "fetched": "2026-12-21T22:31:21Z"
+    },
+    {
+      "id": "cve:CVE-2026-133541",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-133541",
+      "status": "Deferred",
+      "published": "2026-12-07T15:22:09.970",
+      "last_modified": "2026-12-21T22:27:03.357",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-88"
+      ],
+      "cpes": [],
+      "description": "Mogh Tech's Komodo v2.3.4 and earlier versions do not properly validate the branch name passed to git when cloning a Repo, Stack, or Build (CWE-88). A user who can set a malicious branch and execute the clone can add git options to the command. That can make git run a hook script from an attacker-controlled repository as root inside the Periphery agent. Where the Docker socket is mounted, this can extend to control of the Docker host.",
+      "exploited": [],
+      "references": [
+        "https://takeonme.org/gcves/GCVE-1337-2026-00000000000000011111111111111111111111100000000000000011111110011111111111000000000000001111111111111111111111111000000000000011001"
+      ],
+      "fetched": "2026-12-21T22:31:21Z"
+    },
+    {
+      "id": "cve:CVE-2026-133485",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-133485",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-17T16:18:20.560",
+      "last_modified": "2026-12-21T22:19:21.430",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-95"
+      ],
+      "cpes": [],
+      "description": "A user who can set their own preferences for spamd can change the settings used to scan other users' mail in SpamAssassin from 3.4.2, and from 4.0.0 can run arbitrary code in spamd, as root when spamd is started as root.\nThis issue affects Apache SpamAssassin: from 3.4.2 before 4.0.3.\nUsers are recommended to upgrade to version 4.0.3, which fixes the issue.",
+      "exploited": [],
+      "references": [
+        "https://lists.apache.org/thread.html/7o6skkx9zto3jdtofrtns0qkwd8yoq99"
+      ],
+      "fetched": "2026-12-21T22:31:21Z",
+      "changes": "134c704f-9b21-4f2e-91b3-4a467353bcc0 CVE Modified: added CVSS V3.1 score, SSVC"
+    },
+    {
+      "id": "cve:CVE-2026-154985",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-154985",
+      "status": "Deferred",
+      "published": "2026-12-20T21:15:43.350",
+      "last_modified": "2026-12-21T22:19:26.540",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-459"
+      ],
+      "cpes": [],
+      "description": "When a Gitea user or organization blocked a user, the blocked user's collaborations on the blocker's repositories were removed in pages of 25, but every other page was skipped. A blocked user who had been a collaborator on more than 25 repositories of the blocking owner kept their read, write or admin access to the skipped repositories, including private ones, while the block was reported as successful. Stars, watches and issue assignments were left behind in the same way. Blocking now removes all collaborations, stars, watches and issue assignments between the two accounts.",
+      "exploited": [],
+      "references": [
+        "https://blog.gitea.com/release-of-28.5.0/",
+        "https://github.com/go-gitea/gitea/pull/40781",
+        "https://github.com/go-gitea/gitea/pull/40819",
+        "https://github.com/go-gitea/gitea/releases/tag/v28.5.0",
+        "https://github.com/go-gitea/gitea/security/advisories/GHSA-vpmc-c96f-hmx5"
+      ],
+      "fetched": "2026-12-21T22:31:21Z"
+    },
+    {
       "id": "cve:CVE-2027-20593",
       "type": "cve",
       "source": "NVD",
@@ -4677,6 +5232,126 @@
       "fetched": "2026-12-21T20:31:21Z"
     },
     {
+      "id": "cve:CVE-2026-115873",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-115873",
+      "status": "Awaiting Analysis",
+      "published": "2026-11-23T09:17:04.820",
+      "last_modified": "2026-12-21T22:22:17.373",
+      "cvss": 8.7,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-94"
+      ],
+      "cpes": [],
+      "description": "A remote attacker must authenticate with Read Only (GroupRead) access to at least one Worker Group and reach the Leader API. A crafted expression can exploit the nested compiler to bypass expression restrictions and execute code with the Leader service account's permissions.",
+      "exploited": [],
+      "references": [
+        "https://csaf.cribl.io/2026/cribl-2026-0006.json",
+        "https://trust.cribl.io/notifications"
+      ],
+      "fetched": "2026-12-21T22:31:21Z"
+    },
+    {
+      "id": "cve:CVE-2026-115900",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-115900",
+      "status": "Awaiting Analysis",
+      "published": "2026-11-23T09:17:05.157",
+      "last_modified": "2026-12-21T22:22:17.373",
+      "cvss": 8.7,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-1321"
+      ],
+      "cpes": [],
+      "description": "An attacker must possess a valid Worker distribution credential, reach the Leader distribution listener, and send crafted authenticated Worker heartbeats. Where mTLS client authentication is enforced, an accepted client certificate and its private key are also required. Successful exploitation bypasses Leader REST authentication and permits administrative API access.",
+      "exploited": [],
+      "references": [
+        "https://csaf.cribl.io/2026/cribl-2026-0008.json",
+        "https://trust.cribl.io/notifications"
+      ],
+      "fetched": "2026-12-21T22:31:21Z"
+    },
+    {
+      "id": "cve:CVE-2026-146432",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-146432",
+      "status": "Deferred",
+      "published": "2026-12-07T09:18:52.550",
+      "last_modified": "2026-12-21T22:27:03.357",
+      "cvss": 8.7,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-284",
+        "CWE-862"
+      ],
+      "cpes": [],
+      "description": "Pandora's web application fails to enforce authorization checks on several routes that serve submission data. The api_task_download route in website/web/__init__.py does not verify that the requesting user holds the read_analysis permission before serving file content, including the txt_preview source which renders the full extracted text of a submission as a PNG image. The html_observables and html_extracted routes similarly lack authorization checks for list_observables and read_analysis respectively.\n\nThe application's before_request hook automatically logs in any unauthenticated visitor as a new User whose default role is RoleName.other. While the other role is documented as having minimal access.",
+      "exploited": [],
+      "references": [
+        "https://github.com/pandora-analysis/pandora/commit/db02249aced5fe0c954b3a4ca345b8cad0b8cdb4",
+        "https://vulnerability.circl.lu/disclosure/2466e268-f5e0-4353-9ab6-d122fd5112b0",
+        "https://vulnerability.circl.lu/disclosure/2466e268-f5e0-4353-9ab6-d122fd5112b0"
+      ],
+      "fetched": "2026-12-21T22:31:21Z"
+    },
+    {
+      "id": "cve:CVE-2026-130030",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-130030",
+      "status": "Deferred",
+      "published": "2026-12-21T22:19:21.163",
+      "last_modified": "2026-12-21T22:27:03.357",
+      "cvss": 8.7,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-125",
+        "CWE-191"
+      ],
+      "cpes": [],
+      "description": "An\nout-of-bounds read exists in the SMS PDU parser of affected routers.\nInsufficient validation of the User Data Header Length and User Data Length\nallows a remote unauthenticated attacker who knows the device SIM number to\ncrash the mobile service with a crafted binary or UCS2 SMS. \n\n\n\n\n\n\n\n\n\nSuccessful Exploitation\nmay interrupt SMS handling and LTE connection management until the device is\nrestarted.",
+      "exploited": [],
+      "references": [
+        "https://www.tp-link.com/en/support/download/tl-mr100-outdoor/#Firmware",
+        "https://www.tp-link.com/en/support/download/tl-mr100/v3.20/#Firmware",
+        "https://www.tp-link.com/en/support/download/tl-mr6400/v7/#Firmware",
+        "https://www.tp-link.com/us/support/faq/5446/"
+      ],
+      "fetched": "2026-12-21T22:31:21Z"
+    },
+    {
+      "id": "cve:CVE-2026-155403",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-155403",
+      "status": "Deferred",
+      "published": "2026-12-21T22:19:28.020",
+      "last_modified": "2026-12-21T22:27:03.357",
+      "cvss": 8.7,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:A/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-306"
+      ],
+      "cpes": [],
+      "description": "An unauthenticated configuration restore vulnerability exists in the web management interface of TP-Link M8200 v1. The configuration backup and restore functions lack appropriate authentication controls, and the backup file is protected using hard-coded cryptographic material. An attacker connected to the same Wi-Fi or local network may obtain and modify a configuration backup and restore the modified configuration without logging in to the management interface. \n\n\n\nSuccessful exploitation may allow unauthorized disclosure and modification of device settings, including Wi-Fi credentials, and may trigger a device restart, disrupting connectivity.",
+      "exploited": [],
+      "references": [
+        "https://www.tp-link.com/en/support/download/m8200/",
+        "https://www.tp-link.com/us/support/faq/5445/"
+      ],
+      "fetched": "2026-12-21T22:31:21Z"
+    },
+    {
       "id": "cve:CVE-2026-85462",
       "type": "cve",
       "source": "NVD",
@@ -5163,6 +5838,28 @@
         "https://wpscan.com/vulnerability/290799f8-447b-4545-a379-51c1ac5e229e/"
       ],
       "fetched": "2026-12-21T19:31:18Z"
+    },
+    {
+      "id": "cve:CVE-2026-136543",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-136543",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-08T16:17:57.473",
+      "last_modified": "2026-12-21T22:22:17.373",
+      "cvss": 8.6,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-862"
+      ],
+      "cpes": [],
+      "description": "A missing authorization check in CommServe affects privilege management. Customers should upgrade both CommServe and Workflow Engine components to a maintenance release containing the fix.  For version 11.46.50 of the software, all quick fixes as of November 27, 2026 must be applied.",
+      "exploited": [],
+      "references": [
+        "https://documentation.commvault.com/securityadvisories/CV_2026_11_3.html"
+      ],
+      "fetched": "2026-12-21T22:31:21Z"
     },
     {
       "id": "cve:CVE-2026-85472",
@@ -5706,6 +6403,51 @@
       "fetched": "2026-12-21T19:31:18Z"
     },
     {
+      "id": "cve:CVE-2026-115901",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-115901",
+      "status": "Awaiting Analysis",
+      "published": "2026-11-23T09:17:05.293",
+      "last_modified": "2026-12-21T22:22:17.373",
+      "cvss": 8.5,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:A/VC:H/VI:H/VA:H/SC:L/SI:L/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-79"
+      ],
+      "cpes": [],
+      "description": "Exploitation requires an identity admitted to a configured trusted IdP application, control of claims selected as the OIDC user identifier, acceptance by configured SSO filters, and a victim with an active Cribl session following a crafted authentication link. Script executes in the Cribl origin, disclosing the victim's session token and permitting access with the victim's privileges; administrator access requires an administrator victim.",
+      "exploited": [],
+      "references": [
+        "https://csaf.cribl.io/2026/cribl-2026-0009.json",
+        "https://trust.cribl.io/notifications"
+      ],
+      "fetched": "2026-12-21T22:31:21Z"
+    },
+    {
+      "id": "cve:CVE-2026-152586",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-152586",
+      "status": "Deferred",
+      "published": "2026-12-21T22:19:25.957",
+      "last_modified": "2026-12-21T22:19:26.120",
+      "cvss": 8.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:N/A:L",
+      "cwe": [
+        "CWE-89"
+      ],
+      "cpes": [],
+      "description": "Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in Bold Grid Client Invoicing by Sprout Invoices sprout-invoices allows Blind SQL Injection.This issue affects Client Invoicing by Sprout Invoices: from n/a before 20.8.22.",
+      "exploited": [],
+      "references": [
+        "https://patchstack.com/database/wordpress/plugin/sprout-invoices/vulnerability/wordpress-client-invoicing-by-sprout-invoices-plugin-20-8-22-sql-injection-vulnerability?_s_id=cve"
+      ],
+      "fetched": "2026-12-21T22:31:21Z"
+    },
+    {
       "id": "cve:CVE-2026-151685",
       "type": "cve",
       "source": "NVD",
@@ -5898,6 +6640,28 @@
         "https://pypi.org/project/awslabs.aws-serverless-mcp-server/0.2.5/"
       ],
       "fetched": "2026-12-21T20:31:21Z"
+    },
+    {
+      "id": "cve:CVE-2026-33196",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-33196",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-08T16:18:09.413",
+      "last_modified": "2026-12-21T22:22:17.373",
+      "cvss": 8.4,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:L/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-122"
+      ],
+      "cpes": [],
+      "description": "AMI APTIOV contains a vulnerability in BIOS\nwhere a user may cause “Heap-based Buffer Overflow” by local\naccess. Successful exploitation of this vulnerability can lead to leakage of sensitive data\nand denial of service, also impacting Confidentiality, Integrity, and Availability.",
+      "exploited": [],
+      "references": [
+        "https://go.ami.com/hubfs/Security%20Advisories/2026/AMI-SA-2026004.pdf"
+      ],
+      "fetched": "2026-12-21T22:31:21Z"
     },
     {
       "id": "cve:CVE-2026-141784",
@@ -6155,6 +6919,31 @@
       ],
       "fetched": "2026-12-21T19:31:18Z",
       "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-146441",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-146441",
+      "status": "Deferred",
+      "published": "2026-12-07T09:18:52.987",
+      "last_modified": "2026-12-21T22:27:03.357",
+      "cvss": 8.3,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:H/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-862",
+        "CWE-918"
+      ],
+      "cpes": [],
+      "description": "A Server-Side Request Forgery (SSRF) vulnerability exists in Lookyloo's web interface in the web_lookyloo_push_view route handler (website/web/__init__.py), accessible via POST to /tree/{tree_uuid}/lookyloo_push. The route accepts a user-supplied remote_lookyloo_url form parameter which is passed directly to the PyLookyloo client constructor without any destination validation. The PyLookyloo client performs outbound HTTP requests (HEAD request via the is_up property, POST request via upload_capture()) to the attacker-specified URL from the server's network position. No allowlist check, IP-range restriction, or URL scheme validation is applied to the destination. This allows an authenticated user to: (1) probe internal network services including loopback, RFC1918, link-local, and cloud metadata endpoints by observing whether is_up returns true; (2) exfiltrate full capture archives (containing HTML, HAR data, cookies, and storage state) to an attacker-controlled host via upload_capture(). The route previously lacked an explicit authentication check in the function body; the patch adds an is_authenticated guard but does not add destination URL validation, leaving the SSRF exploitable by any authenticated user. Lookyloo instances typically reside alongside internal tooling (MISP, TheHive, analyst workstations), making the server's network position particularly valuable for lateral movement.",
+      "exploited": [],
+      "references": [
+        "https://github.com/Lookyloo/lookyloo/commit/4779461d15173bffc50bfcf7462fcce0c795c3b7",
+        "https://vulnerability.circl.lu/disclosure/99b8c99f-a94b-43e7-a950-14446a47fb8e",
+        "https://vulnerability.circl.lu/disclosure/99b8c99f-a94b-43e7-a950-14446a47fb8e"
+      ],
+      "fetched": "2026-12-21T22:31:21Z"
     },
     {
       "id": "cve:CVE-2026-115239",
@@ -6462,6 +7251,52 @@
         "https://www.vulncheck.com/advisories/nasa-cryptolib-1.2.2-through-1.5.2-heap-buffer-overflow-in-kmc-base64urldecode"
       ],
       "fetched": "2026-12-21T21:31:18Z"
+    },
+    {
+      "id": "cve:CVE-2026-141356",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-141356",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-03T21:18:00.350",
+      "last_modified": "2026-12-21T22:26:45.143",
+      "cvss": 8.2,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-522",
+        "CWE-532"
+      ],
+      "cpes": [],
+      "description": "apko versions before 1.5.6 and melange versions before 0.66.1 can expose HTTP Basic Authentication credentials embedded in APK repository URLs. Affected builds can write usernames and passwords in cleartext to logs and error messages, including at the default log level. apko can also expose these credentials in package and index cache directory names and exported trace spans. Anyone with access to this output may obtain the credentials. The earlier fix for CVE-2024-36127 redacted repository URLs during YAML serialization, leaving these other exposure paths open.",
+      "exploited": [],
+      "references": [
+        "https://github.com/chainguard-dev/apko/security/advisories/GHSA-8w38-mp5q-mp8m",
+        "https://github.com/chainguard-dev/apko/security/advisories/GHSA-8w38-mp5q-mp8m"
+      ],
+      "fetched": "2026-12-21T22:31:21Z"
+    },
+    {
+      "id": "cve:CVE-2026-144425",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-144425",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-03T21:18:12.753",
+      "last_modified": "2026-12-21T22:26:45.143",
+      "cvss": 8.2,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-532"
+      ],
+      "cpes": [],
+      "description": "In melange versions 0.46.0 through 0.66.0, melange initramfs can log credentials embedded in APK repository and keyring URLs at the default log level. Starting in 0.46.1, melange source get can also log credentials embedded in Git checkout URLs and expose credentials in clone error messages. Anyone who can read the resulting output, including public CI logs, may obtain the credentials. This issue is fixed in melange 0.66.1.",
+      "exploited": [],
+      "references": [
+        "https://github.com/chainguard-dev/melange/security/advisories/GHSA-79g8-q97f-vcvw"
+      ],
+      "fetched": "2026-12-21T22:31:21Z"
     },
     {
       "id": "cve:CVE-2026-100742",
@@ -6839,6 +7674,56 @@
         "https://github.com/markrai/scrumboy/security/advisories/GHSA-vph4-pmmh-ch6x"
       ],
       "fetched": "2026-12-21T21:31:18Z"
+    },
+    {
+      "id": "cve:CVE-2026-155477",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-155477",
+      "status": "Deferred",
+      "published": "2026-12-20T21:16:06.690",
+      "last_modified": "2026-12-21T22:19:28.170",
+      "cvss": 8.1,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
+      "cwe": [
+        "CWE-1289"
+      ],
+      "cpes": [],
+      "description": "The TOTP single-use check compared the passcode as submitted, while passcode validation ignored surrounding whitespace, so an already used passcode was accepted again when whitespace was added around it. An attacker who knows a user's password and has observed a passcode that user just signed in with could replay it with added whitespace while it is still valid (about a minute) and obtain a web session or authenticated API access (Basic auth with the X-Gitea-OTP header) as that user. The passcode is now trimmed before both validation and the replay check.",
+      "exploited": [],
+      "references": [
+        "https://blog.gitea.com/release-of-28.5.0/",
+        "https://github.com/go-gitea/gitea/pull/40786",
+        "https://github.com/go-gitea/gitea/pull/40820",
+        "https://github.com/go-gitea/gitea/releases/tag/v28.5.0",
+        "https://github.com/go-gitea/gitea/security/advisories/GHSA-jwwc-7pgw-gvf4"
+      ],
+      "fetched": "2026-12-21T22:31:21Z"
+    },
+    {
+      "id": "cve:CVE-2026-114592",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-114592",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-21T22:19:14.840",
+      "last_modified": "2026-12-21T22:19:15.023",
+      "cvss": 8.1,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H",
+      "cwe": [
+        "CWE-787"
+      ],
+      "cpes": [],
+      "description": "The ISO-TP receive path in subsys/canbus/isotp/isotp.c reassembles consecutive frames (CF) into a chain of fixed-size net_buf fragments from isotp_rx_pool. When CF data does not fit in the active fragment, receive_add_mem() writes the remainder into the next fragment without checking that fragment's tailroom. net_buf_add_mem() only asserts on tailroom (unless CONFIG_NET_BUF_HARDENING is enabled), so with assertions disabled the copy writes past the fragment's data slot. The fragment's len then exceeds its size, so net_buf_tailroom() wraps and later CFs keep writing past it. On the error path, process_cf() also ignored the failure and could move the context out of the error state.\n\nAny node on the CAN bus that can send frames with the bound ISO-TP receive ID can trigger the overflow. In released versions, a CF with a CAN DLC of 0 passes the length check in process_cf() through a signed/unsigned conversion, so the whole remaining message length is appended from that one frame and overruns the second fragment in the default configuration. That trigger is fixed by the companion commit a07880fee64. Separately, on CAN FD builds where CONFIG_ISOTP_RX_BUF_SIZE is set below the maximum CF payload (63 bytes), a well-formed 64-byte CF overflows the fragment with fully attacker-chosen bytes.\n\nThe result is an out-of-bounds write into the statically allocated receive buffer pool and adjacent memory. This can crash the device or corrupt kernel data. The fix checks the next fragment's tailroom, returns -ENOBUFS from receive_add_mem(), and stops CF processing so the context stays in the error state. Both this commit and a07880fee64 are needed to fully close the issue.",
+      "exploited": [],
+      "references": [
+        "https://github.com/zephyrproject-rtos/zephyr/commit/80b3aa02a1128b23c0df46aae33154470716d2b9",
+        "https://github.com/zephyrproject-rtos/zephyr/commit/a07880fee64198e58dc00704f31da5dbd6d85c42",
+        "https://github.com/zephyrproject-rtos/zephyr/security/advisories/GHSA-mjmx-w5m5-rj3q"
+      ],
+      "fetched": "2026-12-21T22:31:21Z"
     },
     {
       "id": "cve:CVE-2026-152300",
@@ -7802,6 +8687,52 @@
       "fetched": "2026-12-21T21:31:18Z"
     },
     {
+      "id": "cve:CVE-2026-132856",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-132856",
+      "status": "Awaiting Analysis",
+      "published": "2026-11-23T14:17:23.343",
+      "last_modified": "2026-12-21T22:26:45.143",
+      "cvss": 7.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-347",
+        "CWE-59"
+      ],
+      "cpes": [],
+      "description": "A vulnerability was discovered in the ZoneAlarm client for Windows that allows a low-privileged local user to run code with SYSTEM privileges. An attacker must first be able to run code on the target system as a local user.",
+      "exploited": [],
+      "references": [
+        "https://support.checkpoint.com/results/sk/sk1000415"
+      ],
+      "fetched": "2026-12-21T22:31:21Z"
+    },
+    {
+      "id": "cve:CVE-2026-114591",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-114591",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-21T22:19:14.593",
+      "last_modified": "2026-12-21T22:19:14.800",
+      "cvss": 7.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:C/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-787"
+      ],
+      "cpes": [],
+      "description": "The full-stack check in z_impl_k_stack_push() (kernel/stack.c) was written with the CHECKIF() macro. When CONFIG_NO_RUNTIME_CHECKS is selected, CHECKIF() expands to if (0) and the check is removed at compile time. When CONFIG_ASSERT_ON_ERRORS is selected, the check becomes an __ASSERT_NO_MSG(), which also compiles to nothing unless CONFIG_ASSERT is enabled. No other bound protects the push. The syscall verifier z_vrfy_k_stack_push() only validates the object, so *(stack->next) = data; stack->next++ keeps writing past stack->top on every push.\n\nk_stack_push() is a system call. With CONFIG_USERSPACE enabled, any user-mode thread that has been granted access to a k_stack object can push repeatedly to a full stack. Each push writes one caller-chosen word into kernel memory past the end of the stack's buffer. That buffer is either the static __noinit array created by K_STACK_DEFINE() or a kernel heap allocation from k_stack_alloc_init(). Because next passes top and the equality test never matches again, the overflow is linear, unbounded and fully attacker-controlled. Zephyr's system-call documentation says CONFIG_RUNTIME_ERROR_CHECKS is enforced when user mode is enabled, but Kconfig never enforces this, so both options can be combined with CONFIG_USERSPACE.\n\nA user-mode thread can corrupt adjacent kernel data and escalate to supervisor privilege. With CONFIG_ASSERT_ON_ERRORS and CONFIG_ASSERT both enabled, a user thread can instead trigger a kernel assertion failure and halt the system. Default configurations (CONFIG_RUNTIME_ERROR_CHECKS) are not affected. The fix replaces CHECKIF() with plain if conditions, so the push always returns -ENOMEM on a full stack. The same change also makes z_stack_cleanup() always refuse to free a stack's buffer while a thread is waiting on it.",
+      "exploited": [],
+      "references": [
+        "https://github.com/zephyrproject-rtos/zephyr/commit/1549a652ae4625549f77f96de5eb6729d33ad3fd",
+        "https://github.com/zephyrproject-rtos/zephyr/security/advisories/GHSA-cvj4-f7gp-p2fq"
+      ],
+      "fetched": "2026-12-21T22:31:21Z"
+    },
+    {
       "id": "cve:CVE-2026-156203",
       "type": "cve",
       "source": "NVD",
@@ -8077,6 +9008,30 @@
         "https://www.herodevs.com/vulnerability-directory/cve-2026-155758"
       ],
       "fetched": "2026-12-21T19:31:18Z"
+    },
+    {
+      "id": "cve:CVE-2026-115853",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-115853",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-21T22:19:15.500",
+      "last_modified": "2026-12-21T22:19:15.680",
+      "cvss": 7.6,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:H",
+      "cwe": [
+        "CWE-362",
+        "CWE-416"
+      ],
+      "cpes": [],
+      "description": "net_if_add_tx_timestamp() in subsys/net/ip/net_if.c published the packet on tx_ts_queue before taking the reference that the TX timestamp thread later drops. net_tx_ts_thread() runs at K_PRIO_COOP(1), which is a higher priority than the networking RX/TX traffic-class threads, the gPTP thread and any application thread, and k_fifo_put() is a reschedule point, so the timestamp thread was switched in immediately and executed its net_pkt_unref() before the producer's net_pkt_ref() ran. The packet is at refcount 1 while the driver is transmitting it (ethernet_send() owns that reference), so the premature unref returned the net_pkt to its slab and its net_buf fragments to their pool.\n\nThe defect is reachable from the network on any build that enables a PTP stack (CONFIG_NET_GPTP or CONFIG_PTP, both of which select CONFIG_NET_PKT_TIMESTAMP_THREAD via CONFIG_NET_L2_PTP_TIMESTAMPING) together with an Ethernet driver that reports TX timestamps from thread context, for example drivers/ethernet/eth_stm32_hal_ptp.c, drivers/ethernet/eth_sam_gmac.c, drivers/ethernet/eth_esp32.c and drivers/ethernet/eth_native_tap.c. In the gPTP stack the Sync and Pdelay_Req transmits hold an extra reference and are therefore unaffected, but the Pdelay_Resp built by gptp_handle_pdelay_req() does not - and that message is emitted solely in reaction to a received frame. An unauthenticated node on the same Ethernet segment that sends a single gPTP Pdelay_Req (EtherType 0x88F7, link-local multicast) therefore drives the device straight into the race; the same applies to the Pdelay_Resp of subsys/net/lib/ptp, whose sockets set ZSOCK_SOF_TIMESTAMPING_TX_HARDWARE.\n\nAfter the packet is freed, the sending path performs net_pkt_ref() into the freed slab block, ethernet_send() then reads the freed Ethernet header in ethernet_update_tx_stats() and walks the released fragments in net_pkt_get_len(), and finally calls net_pkt_unref() again - freeing the same net_pkt and the same net_bufs a second time. The observable effects are a fault or panic on the stale pointer and corruption of the net_pkt slab and net_buf pool free lists, after which two later allocations can hand the same packet storage to two different owners, mixing the contents of unrelated inbound and outbound frames. A device with a live PTP neighbour also hits this during normal operation; the security exposure is that any unauthenticated node on the link can trigger it on demand, including on links where no PTP peer is present.\n\nThe fix takes the reference before queueing the packet, so the timestamp thread can never observe the packet at a refcount it is able to drop to zero.",
+      "exploited": [],
+      "references": [
+        "https://github.com/zephyrproject-rtos/zephyr/commit/0bdc6b42384781b8d005569dd0b0c1a338edca24",
+        "https://github.com/zephyrproject-rtos/zephyr/security/advisories/GHSA-mmjc-j7rq-8cx3"
+      ],
+      "fetched": "2026-12-21T22:31:21Z"
     },
     {
       "id": "cve:CVE-2026-85463",
@@ -8804,6 +9759,150 @@
       "fetched": "2026-12-21T20:31:21Z"
     },
     {
+      "id": "cve:CVE-2026-140182",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-140182",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-17T15:23:17.617",
+      "last_modified": "2026-12-21T22:19:22.637",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "cwe": [
+        "CWE-22"
+      ],
+      "cpes": [],
+      "description": "Apache Pinot 1.3.0 through 1.6.0 does not consistently confine broker filesystem response-store deletions to the configured response-store directory. The confirmed storage-layer defect can damage data accessible to the broker process or disrupt availability. Remote reachability through the broker HTTP API has not been established. Restrict response-store deletion to trusted identities and limit broker filesystem permissions. Apache Pinot 1.6.1, released December 16, 2026, is the first release containing the fix. Users should upgrade to Apache Pinot 1.6.1.",
+      "exploited": [],
+      "references": [
+        "https://github.com/apache/pinot/pull/20423",
+        "https://lists.apache.org/thread/twdxlrx6bd5f8nmsntxd7hd9q99zjkrf"
+      ],
+      "fetched": "2026-12-21T22:31:21Z",
+      "changes": "134c704f-9b21-4f2e-91b3-4a467353bcc0 CVE Modified: added CVSS V3.1 score, SSVC"
+    },
+    {
+      "id": "cve:CVE-2026-150738",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-150738",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-17T15:24:31.287",
+      "last_modified": "2026-12-21T22:19:25.020",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "cwe": [
+        "CWE-918"
+      ],
+      "cpes": [],
+      "description": "Server-Side request forgery (SSRF) vulnerability in Apache Jena Fuseki.\n\n\n\nThis issue affects Apache Jena Fuseki, versions through 6.3.0.\n\n\n\nUsers are recommended to upgrade to version 6.4.0, which fixes the issue.",
+      "exploited": [],
+      "references": [
+        "https://lists.apache.org/thread/40lkwbcq6fhjm7jlmjp0qwzox1ftj83m",
+        "http://www.openwall.com/lists/oss-security/2026/12/17/6"
+      ],
+      "fetched": "2026-12-21T22:31:21Z",
+      "changes": "134c704f-9b21-4f2e-91b3-4a467353bcc0 CVE Modified: added CVSS V3.1 score, SSVC"
+    },
+    {
+      "id": "cve:CVE-2026-120395",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-120395",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-17T16:18:16.293",
+      "last_modified": "2026-12-21T22:19:20.093",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "cwe": [
+        "CWE-488"
+      ],
+      "cpes": [],
+      "description": "A user who can set their own preferences for spamd can change how other users' mail is scored in SpamAssassin.\nThis issue affects Apache SpamAssassin: from 3.3.0 before 4.0.3.\nUsers are recommended to upgrade to version 4.0.3, which fixes the issue.",
+      "exploited": [],
+      "references": [
+        "https://lists.apache.org/thread.html/7o6skkx9zto3jdtofrtns0qkwd8yoq99"
+      ],
+      "fetched": "2026-12-21T22:31:21Z",
+      "changes": "134c704f-9b21-4f2e-91b3-4a467353bcc0 CVE Modified: added CVSS V3.1 score, SSVC"
+    },
+    {
+      "id": "cve:CVE-2026-134738",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-134738",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-17T16:18:21.693",
+      "last_modified": "2026-12-21T22:19:22.320",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N",
+      "cwe": [
+        "CWE-488"
+      ],
+      "cpes": [],
+      "description": "A user who can set their own preferences for spamd can stop rules from running on other users' mail in SpamAssassin.\n  This issue affects Apache SpamAssassin: from 3.4.3 before 4.0.3.\n  Users are recommended to upgrade to version 4.0.3, which fixes the issue.",
+      "exploited": [],
+      "references": [
+        "https://lists.apache.org/thread.html/7o6skkx9zto3jdtofrtns0qkwd8yoq99"
+      ],
+      "fetched": "2026-12-21T22:31:21Z",
+      "changes": "134c704f-9b21-4f2e-91b3-4a467353bcc0 CVE Modified: added CVSS V3.1 score, SSVC"
+    },
+    {
+      "id": "cve:CVE-2026-140344",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-140344",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-17T16:18:22.670",
+      "last_modified": "2026-12-21T22:19:22.833",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "cwe": [
+        "CWE-89"
+      ],
+      "cpes": [],
+      "description": "A remote attacker can choose the user preferences applied to a message, or have it passed unscanned, by sending it to a crafted recipient address. This affects spamd reading user preferences from an SQL database through a driver that does not escape backslashes, such as DBD::ODBC with MySQL or MariaDB, at sites that pass recipient addresses to spamc as user names.\n  This issue affects Apache SpamAssassin: from 3.0.0 before 4.0.3.\n  Users are recommended to upgrade to version 4.0.3, which fixes the issue.",
+      "exploited": [],
+      "references": [
+        "https://lists.apache.org/thread.html/7o6skkx9zto3jdtofrtns0qkwd8yoq99"
+      ],
+      "fetched": "2026-12-21T22:31:21Z",
+      "changes": "134c704f-9b21-4f2e-91b3-4a467353bcc0 CVE Modified: added CVSS V3.1 score, SSVC"
+    },
+    {
+      "id": "cve:CVE-2026-78035",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-78035",
+      "status": "Deferred",
+      "published": "2026-12-20T22:51:39.457",
+      "last_modified": "2026-12-21T22:19:31.937",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "cwe": [
+        "CWE-200",
+        "CWE-276"
+      ],
+      "cpes": [],
+      "description": "The Gitea Terraform state registry granted read access to a state to anyone who could see the state's owner. For public users and organizations, which is the default for new organizations, anonymous visitors could download the current and earlier Terraform states, which commonly contain credentials such as cloud access keys and database passwords; for owners with limited visibility, any signed-in user could. Writing and deleting states was not affected. Reading Terraform state now requires actual package access to the owner, and neither owner visibility nor `public-only` tokens grant it.",
+      "exploited": [],
+      "references": [
+        "https://blog.gitea.com/release-of-28.5.0/",
+        "https://github.com/go-gitea/gitea/pull/40810",
+        "https://github.com/go-gitea/gitea/pull/40926",
+        "https://github.com/go-gitea/gitea/releases/tag/v28.5.0",
+        "https://github.com/go-gitea/gitea/security/advisories/GHSA-3cvh-6hw9-9g7w"
+      ],
+      "fetched": "2026-12-21T22:31:21Z"
+    },
+    {
       "id": "cve:CVE-2026-85461",
       "type": "cve",
       "source": "NVD",
@@ -9325,6 +10424,52 @@
       "changes": "NVD Initial Analysis: added CVSS V3.1 score, affected products (CPE), reference tags"
     },
     {
+      "id": "cve:CVE-2026-133445",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-133445",
+      "status": "Awaiting Analysis",
+      "published": "2026-11-25T22:17:16.777",
+      "last_modified": "2026-12-21T22:22:17.373",
+      "cvss": 7.3,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:L/AC:L/AT:P/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-668"
+      ],
+      "cpes": [],
+      "description": "In gdm3 before 51.2, an improper privilege management vulnerability allows an unprivileged local attacker with an active GDM graphical session to execute arbitrary code as root by supplying a malicious environment variable during session reauthentication.",
+      "exploited": [],
+      "references": [
+        "https://gitlab.gnome.org/GNOME/gdm/-/commit/ef40aa46c4a0d1299f0882ff9ef6147d7745b86b",
+        "https://gitlab.gnome.org/GNOME/gdm/-/merge_requests/429"
+      ],
+      "fetched": "2026-12-21T22:31:21Z"
+    },
+    {
+      "id": "cve:CVE-2026-114589",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-114589",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-21T22:19:14.137",
+      "last_modified": "2026-12-21T22:19:14.330",
+      "cvss": 7.3,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:N/I:L/A:H",
+      "cwe": [
+        "CWE-787"
+      ],
+      "cpes": [],
+      "description": "The NXP ADC12 driver (drivers/adc/adc_mcux_adc12.c) did not check that the caller-supplied struct adc_sequence buffer was large enough for the requested conversion. mcux_adc12_start_read() accepted any buffer_size, and the conversion-complete ISR mcux_adc12_isr() stored one 16-bit sample per active channel via *data->buffer++ = result, advancing further for every extra sampling requested through options->extra_samplings. With up to 32 channels and up to 65535 extra samplings, the driver could write far beyond the end of the buffer.\n\nadc_read() and adc_read_async() are system calls. When CONFIG_USERSPACE is enabled, the verification handler in drivers/adc/adc_handlers.c only confirms that the user thread can write buffer_size bytes at buffer, then hands the sequence to the driver, whose ISR writes in supervisor mode without MPU restriction. An unprivileged user-mode thread that has been granted access to the ADC device can therefore pass a small buffer with a large channel mask and extra-sampling count and cause the kernel to overwrite memory adjacent to its own buffer, including kernel or other threads' data.\n\nThe written values are ADC conversion results, so the attacker has limited control over the content, but the length is attacker-chosen; the realistic impact is kernel memory corruption and system crash, with possible integrity compromise across the user/kernel boundary. Builds without CONFIG_USERSPACE are not affected in a security sense, since only trusted kernel code can call the API. The fix validates buffer_size against the active channel count and extra_samplings with adc_sequence_validate_buffer() and returns -ENOMEM when it is too small.",
+      "exploited": [],
+      "references": [
+        "https://github.com/zephyrproject-rtos/zephyr/commit/ae0cce6fc49b0147f87b3671f28438c0eaead53c",
+        "https://github.com/zephyrproject-rtos/zephyr/security/advisories/GHSA-4jj7-whhw-g286"
+      ],
+      "fetched": "2026-12-21T22:31:21Z"
+    },
+    {
       "id": "cve:CVE-2026-132076",
       "type": "cve",
       "source": "NVD",
@@ -9713,6 +10858,33 @@
         "https://community.ui.com/releases/Security-Advisory-Bulletin-074/54fce862-9199-4e30-aa8d-25099f0073e8"
       ],
       "fetched": "2026-12-21T19:31:18Z"
+    },
+    {
+      "id": "cve:CVE-2026-130032",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-130032",
+      "status": "Deferred",
+      "published": "2026-12-21T22:19:21.300",
+      "last_modified": "2026-12-21T22:27:03.357",
+      "cvss": 7.2,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:A/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-125",
+        "CWE-191",
+        "CWE-787"
+      ],
+      "cpes": [],
+      "description": "Out-of-bounds\nread and write vulnerabilities exist in the SMS PDU parser of affected routers.\nInsufficient validation of SMS center address, originating address, and user\ndata length fields may allow an attacker with a rogue base station in radio\nrange to deliver a crafted SMS PDU that reads beyond received data or corrupts\na stack message structure. \n\n\n\n\n\n\n\n\n\nExploitation\nmay crash the mobile service, disrupting SMS handling and LTE connection\nmanagement until restart, and may cause limited memory corruption.",
+      "exploited": [],
+      "references": [
+        "https://www.tp-link.com/en/support/download/tl-mr100-outdoor/#Firmware",
+        "https://www.tp-link.com/en/support/download/tl-mr100/v3.20/#Firmware",
+        "https://www.tp-link.com/en/support/download/tl-mr6400/v7/#Firmware",
+        "https://www.tp-link.com/us/support/faq/5446/"
+      ],
+      "fetched": "2026-12-21T22:31:21Z"
     },
     {
       "id": "cve:CVE-2026-105393",
@@ -10504,6 +11676,99 @@
       "fetched": "2026-12-21T19:31:18Z"
     },
     {
+      "id": "cve:CVE-2026-115903",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-115903",
+      "status": "Awaiting Analysis",
+      "published": "2026-11-23T09:17:05.437",
+      "last_modified": "2026-12-21T22:22:17.373",
+      "cvss": 7.1,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-863"
+      ],
+      "cpes": [],
+      "description": "An authenticated attacker must reach the Edge file APIs through the Leader or directly on an Edge node. On affected managed Edge deployments with RBAC, Read Only access permits these calls. Disclosure is limited to files readable by the Edge process under its operating-system permissions and capabilities.",
+      "exploited": [],
+      "references": [
+        "https://csaf.cribl.io/2026/cribl-2026-0010.json",
+        "https://trust.cribl.io/notifications"
+      ],
+      "fetched": "2026-12-21T22:31:21Z"
+    },
+    {
+      "id": "cve:CVE-2026-136760",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-136760",
+      "status": "Deferred",
+      "published": "2026-11-26T14:17:24.270",
+      "last_modified": "2026-12-21T22:27:03.357",
+      "cvss": 7.1,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-90"
+      ],
+      "cpes": [],
+      "description": "When authenticating through the Web HMI or Desktop HMI with POSIX LDAP, an attacker can bypass some of Panorama Suite's injection protections. The attacker must know the username and password of a valid account in the LDAP directory. An authenticated attacker may then gain access to areas or business roles they are not authorized to use, or obtain unauthorized permissions in Panorama. Installations that do not use POSIX LDAP authentication are not affected. LDAP Active Directory authentication is not affected.\n\n\n\nAffected versions:\n\n  *  Panorama Suite 2020\n  *  Panorama Suite 2022-SP1\n  *  Panorama Suite 2023\n  *  Panorama Suite 2025\n  *  Panorama Suite 2025 Updated Dec. 25 (before update PS-2510-02-1317)\n\n\n\n\nRemediation: For Panorama Suite 2025 Updated Dec. 25, install update PS-2510-02-1317 or later. For the other affected versions, upgrade to Panorama Suite 2025 Updated Dec. 25 and install update PS-2510-02-1317 or later.\n\n\n\nPlease refer to security bulletin BS-040 on the Panorama CSIRT website:  https://my.codra.net/en-gb/csirt .",
+      "exploited": [],
+      "references": [
+        "https://my.codra.net/en-gb/csirt"
+      ],
+      "fetched": "2026-12-21T22:31:21Z"
+    },
+    {
+      "id": "cve:CVE-2026-134926",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-134926",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-17T16:18:21.850",
+      "last_modified": "2026-12-21T22:19:22.460",
+      "cvss": 7.1,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
+      "cwe": [
+        "CWE-272"
+      ],
+      "cpes": [],
+      "description": "A local user whose mail is scanned by spamd started as root can write to and read files of other users' groups, and of root's group if spamd was started with it, in SpamAssassin.\n  This issue affects Apache SpamAssassin: from 3.4.2 before 4.0.3.\n  Users are recommended to upgrade to version 4.0.3, which fixes the issue.",
+      "exploited": [],
+      "references": [
+        "https://lists.apache.org/thread.html/7o6skkx9zto3jdtofrtns0qkwd8yoq99"
+      ],
+      "fetched": "2026-12-21T22:31:21Z",
+      "changes": "134c704f-9b21-4f2e-91b3-4a467353bcc0 CVE Modified: added CVSS V3.1 score, SSVC"
+    },
+    {
+      "id": "cve:CVE-2026-114593",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-114593",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-21T22:19:15.060",
+      "last_modified": "2026-12-21T22:19:15.230",
+      "cvss": 7.1,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:A/AC:H/PR:N/UI:N/S:U/C:L/I:H/A:H",
+      "cwe": [
+        "CWE-125",
+        "CWE-787"
+      ],
+      "cpes": [],
+      "description": "The ISO-TP receive path in subsys/canbus/isotp/isotp.c does not check that a Consecutive Frame (CF) actually contains its address-extension and PCI bytes. In process_cf(), a CF with a DLC of 0 (or 1 with extended addressing) makes can_dl - index negative. In the comparison against the uint32_t remaining length, that negative value converts to a large unsigned number, so the CF length check passes and data_len is set to the entire remaining message length.\n\nreceive_add_mem() then copies that many bytes from the received struct can_frame into the receive net_buf chain. It spills into only one further fragment and does not check that fragment's capacity. The copy reads past the frame on the CAN driver's stack and writes past the end of an isotp_rx_pool buffer: by about 100 bytes with default settings and block size 0, and by up to several kilobytes when a non-zero flow-control block size is used.\n\nA node on the CAN bus can trigger this by sending a First Frame to a bound ISO-TP receive address and then a truncated CF. The out-of-range PCI byte must read as a valid CF with the expected sequence number. This happens with CAN controller drivers that copy whole mailbox data words regardless of DLC (for example STM32 bxCAN and NXP FlexCAN), where the bytes after the DLC keep earlier, attacker-primeable frame content. The impact is memory corruption in ISR context, which most likely causes a crash, plus disclosure of stack bytes in the reassembled message. Enabling CONFIG_ISOTP_REQUIRE_RX_PADDING blocks the path.",
+      "exploited": [],
+      "references": [
+        "https://github.com/zephyrproject-rtos/zephyr/commit/80b3aa02a1128b23c0df46aae33154470716d2b9",
+        "https://github.com/zephyrproject-rtos/zephyr/commit/a07880fee64198e58dc00704f31da5dbd6d85c42",
+        "https://github.com/zephyrproject-rtos/zephyr/security/advisories/GHSA-p63c-3j6m-9fvh"
+      ],
+      "fetched": "2026-12-21T22:31:21Z"
+    },
+    {
       "id": "cve:CVE-2026-85470",
       "type": "cve",
       "source": "NVD",
@@ -11184,6 +12449,28 @@
         "https://support.apple.com/en-us/150281"
       ],
       "fetched": "2026-12-21T21:31:18Z"
+    },
+    {
+      "id": "cve:CVE-2026-33199",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-33199",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-08T16:18:09.710",
+      "last_modified": "2026-12-21T22:22:17.373",
+      "cvss": 7.0,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:L/AC:H/AT:P/PR:H/UI:N/VC:H/VI:L/VA:L/SC:H/SI:L/SA:L/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-367"
+      ],
+      "cpes": [],
+      "description": "AMI APTIOV contains a vulnerability in BIOS\nwhere a user may cause the “TOCTOU Race Condition” by local access. Successful\nexploitation of this vulnerability may lead to OOB read, unintended memory disclosure, and impact system Confidentiality.",
+      "exploited": [],
+      "references": [
+        "https://go.ami.com/hubfs/Security%20Advisories/2026/AMI-SA-2026004.pdf"
+      ],
+      "fetched": "2026-12-21T22:31:21Z"
     }
   ],
   "osv": [
@@ -11229,8 +12516,8 @@
     }
   ],
   "counts": {
-    "news": 33,
-    "cve": 417,
+    "news": 34,
+    "cve": 471,
     "osv": 2
   },
   "briefings": []
