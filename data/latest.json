@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T18:16:08Z",
+  "generated": "2026-12-21T18:31:21Z",
   "window_hours": 24,
   "news": [
     {
@@ -696,6 +696,30 @@
       "fetched": "2026-12-21T15:46:08Z"
     },
     {
+      "id": "cve:CVE-2026-155389",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-155389",
+      "status": "Received",
+      "published": "2026-12-21T18:19:58.050",
+      "last_modified": "2026-12-21T18:19:58.050",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-90"
+      ],
+      "cpes": [],
+      "description": "Fireshare facilitates self-hosted media and link sharing. Prior to version 1.7.8, an unauthenticated LDAP Injection in app/server/fireshare/auth.py for the username field, allowing authentication bypass and directory enumeration. This issue has been patched in version 1.7.8.",
+      "exploited": [],
+      "references": [
+        "https://github.com/fireshare-app/fireshare/commit/b1318cf92d561f3c915c89331a90f0283cd64895",
+        "https://github.com/fireshare-app/fireshare/releases/tag/v1.7.8",
+        "https://github.com/fireshare-app/fireshare/security/advisories/GHSA-j6gq-jchg-q883"
+      ],
+      "fetched": "2026-12-21T18:31:21Z"
+    },
+    {
       "id": "cve:CVE-2026-108370",
       "type": "cve",
       "source": "NVD",
@@ -983,6 +1007,31 @@
         "https://lists.apache.org/thread.html/swfh054tf7hphhybq4qkbo6yfggt7y87"
       ],
       "fetched": "2026-12-21T15:46:08Z"
+    },
+    {
+      "id": "cve:CVE-2026-137290",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-137290",
+      "status": "Analyzed",
+      "published": "2026-12-01T20:18:50.813",
+      "last_modified": "2026-12-21T18:22:23.190",
+      "cvss": 9.6,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:N",
+      "cwe": [
+        "CWE-918"
+      ],
+      "cpes": [
+        "hpe:central"
+      ],
+      "description": "A server-side request forgery (SSRF) vulnerability exists in the API of HPE Networking Central On-Premises (COP). Successful exploitation could allow a remote attacker authenticated with low privileges to obtain and/or modify sensitive information from the affected system.",
+      "exploited": [],
+      "references": [
+        "https://support.hpe.com/hpesc/public/docDisplay?docId=hpesbnw05189en_us&docLocale=en_US"
+      ],
+      "fetched": "2026-12-21T18:31:21Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
       "id": "cve:CVE-2026-153059",
@@ -1615,6 +1664,108 @@
       "fetched": "2026-12-21T17:31:19Z"
     },
     {
+      "id": "cve:CVE-2026-137291",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-137291",
+      "status": "Analyzed",
+      "published": "2026-12-01T20:18:50.963",
+      "last_modified": "2026-12-21T18:23:06.607",
+      "cvss": 9.3,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:H/A:N",
+      "cwe": [
+        "CWE-287"
+      ],
+      "cpes": [
+        "hpe:central"
+      ],
+      "description": "An authentication bypass in the API of HPE Networking Central On-Premises (COP) allows an unauthenticated remote attacker to circumvent existing authentication controls. Successful exploitation could allow an attacker to gain unauthorized read-write access to the sensitive system information.",
+      "exploited": [],
+      "references": [
+        "https://support.hpe.com/hpesc/public/docDisplay?docId=hpesbnw05189en_us&docLocale=en_US"
+      ],
+      "fetched": "2026-12-21T18:31:21Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-137292",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-137292",
+      "status": "Analyzed",
+      "published": "2026-12-01T20:18:51.083",
+      "last_modified": "2026-12-21T18:24:12.313",
+      "cvss": 9.3,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:N",
+      "cwe": [
+        "CWE-352"
+      ],
+      "cpes": [
+        "hpe:central"
+      ],
+      "description": "A cross-site request forgery (CSRF) vulnerability in the web-based management interface of HPE Networking Central On-Premises (COP) could allow an unauthenticated remote attacker to perform actions on behalf of an authenticated user, when certain preconditions are met.",
+      "exploited": [],
+      "references": [
+        "https://support.hpe.com/hpesc/public/docDisplay?docId=hpesbnw05189en_us&docLocale=en_US"
+      ],
+      "fetched": "2026-12-21T18:31:21Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-137293",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-137293",
+      "status": "Analyzed",
+      "published": "2026-12-01T20:18:51.200",
+      "last_modified": "2026-12-21T18:24:43.290",
+      "cvss": 9.3,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:H/A:N",
+      "cwe": [
+        "CWE-287"
+      ],
+      "cpes": [
+        "hpe:central"
+      ],
+      "description": "An authentication bypass vulnerability exists in the API of HPE Networking Central On-Premises (COP). Successful exploitation could allow an unauthenticated remote attacker to send arbitrary email messages on behalf of the affected system.",
+      "exploited": [],
+      "references": [
+        "https://support.hpe.com/hpesc/public/docDisplay?docId=hpesbnw05189en_us&docLocale=en_US"
+      ],
+      "fetched": "2026-12-21T18:31:21Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-156789",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-156789",
+      "status": "Received",
+      "published": "2026-12-21T18:20:27.737",
+      "last_modified": "2026-12-21T18:20:27.737",
+      "cvss": 9.3,
+      "severity": "CRITICAL",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:N/SC:H/SI:H/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-1385"
+      ],
+      "cpes": [],
+      "description": "Interceptor before 2.1.2 contains a missing origin validation vulnerability in startWsServer that allows remote attackers to control the browser extension by connecting to daemon WebSocket port 19222 without Origin checks or credentials. Attackers can lure users to a malicious web page, or reach the port from the local network before 1.0.3, to send evaluate, cookies_get and screenshot actions to run script in tabs and read cookies and page content.",
+      "exploited": [],
+      "references": [
+        "https://github.com/Hacker-Valley-Media/Interceptor/blob/v2.1.1/daemon/index.ts#L2293-L2305",
+        "https://github.com/Hacker-Valley-Media/Interceptor/commit/d62b33a0894279a520fd998d20d046b7ac26da89",
+        "https://github.com/Hacker-Valley-Media/Interceptor/issues/274",
+        "https://github.com/Hacker-Valley-Media/Interceptor/pull/310",
+        "https://github.com/Hacker-Valley-Media/Interceptor/releases/tag/v2.1.2",
+        "https://www.vulncheck.com/advisories/interceptor-before-2.1.2-missing-websocket-origin-validation-via-daemon-control-port"
+      ],
+      "fetched": "2026-12-21T18:31:21Z"
+    },
+    {
       "id": "cve:CVE-2026-152407",
       "type": "cve",
       "source": "NVD",
@@ -2177,6 +2328,134 @@
         "https://support.sonatype.com/hc/en-us/articles/58676340610963/"
       ],
       "fetched": "2026-12-21T17:31:19Z"
+    },
+    {
+      "id": "cve:CVE-2026-137294",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-137294",
+      "status": "Analyzed",
+      "published": "2026-12-01T20:18:51.320",
+      "last_modified": "2026-12-21T18:24:58.223",
+      "cvss": 9.1,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+      "cwe": [
+        "CWE-798"
+      ],
+      "cpes": [
+        "hpe:central"
+      ],
+      "description": "Hard-coded credentials exist in On-Premises deployments of HPE Networking Central On-Premises (COP). Successful exploitation could allow an unauthenticated remote attacker to gain unauthorized access to the affected system.",
+      "exploited": [],
+      "references": [
+        "https://support.hpe.com/hpesc/public/docDisplay?docId=hpesbnw05189en_us&docLocale=en_US"
+      ],
+      "fetched": "2026-12-21T18:31:21Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-137295",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-137295",
+      "status": "Analyzed",
+      "published": "2026-12-01T20:18:51.450",
+      "last_modified": "2026-12-21T18:25:57.277",
+      "cvss": 9.1,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+      "cwe": [
+        "CWE-287"
+      ],
+      "cpes": [
+        "hpe:central"
+      ],
+      "description": "Broken authentication controls in the affected interface of HPE Networking Central On-Premises (COP) could allow an unauthenticated remote attacker to gain unauthorized access to the affected system, impacting both confidentiality and integrity. Successful exploitation could allow an attacker to modify the configuration of managed devices.",
+      "exploited": [],
+      "references": [
+        "https://support.hpe.com/hpesc/public/docDisplay?docId=hpesbnw05189en_us&docLocale=en_US"
+      ],
+      "fetched": "2026-12-21T18:31:21Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-155390",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-155390",
+      "status": "Received",
+      "published": "2026-12-21T18:19:58.233",
+      "last_modified": "2026-12-21T18:19:58.233",
+      "cvss": 9.1,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:L/A:L",
+      "cwe": [
+        "CWE-115",
+        "CWE-538",
+        "CWE-918"
+      ],
+      "cpes": [],
+      "description": "Fireshare facilitates self-hosted media and link sharing. Prior to version 1.7.9, an SSRF vulnerability where logged-in people can direct the server to send GET requests to arbitrary IP addresses or websites and even obtain the info downloaded through a separate API call, causing undesired information leaks and actions by malicious actors. If LDAP is not enabled, admin privilege is required to exploit this vulnerability. If LDAP is enabled with LDAP_ADMIN_GROUP properly set, then both non-admins and admins can exploit this vulnerability. This issue has been patched in version 1.7.9.",
+      "exploited": [],
+      "references": [
+        "https://github.com/fireshare-app/fireshare/commit/9bd61ad30cc4bd6a0088e73353f6c27dad464488",
+        "https://github.com/fireshare-app/fireshare/pull/703",
+        "https://github.com/fireshare-app/fireshare/releases/tag/v1.7.9",
+        "https://github.com/fireshare-app/fireshare/security/advisories/GHSA-rj8v-23p2-jprf"
+      ],
+      "fetched": "2026-12-21T18:31:21Z"
+    },
+    {
+      "id": "cve:CVE-2026-156781",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-156781",
+      "status": "Deferred",
+      "published": "2026-12-21T18:20:26.000",
+      "last_modified": "2026-12-21T18:20:26.297",
+      "cvss": 9.1,
+      "severity": "CRITICAL",
+      "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-184"
+      ],
+      "cpes": [],
+      "description": "Authlib joserfc 1.7.7 before 1.8.0 contains an incomplete denylist in OctBinding.import_from_bytes() that accepts certificates and prefixed public keys as HMAC secrets. Unauthenticated attackers who know public key material passed to OctKey.import_key() or an oct JWK k value can forge HS256 tokens the application accepts.",
+      "exploited": [],
+      "references": [
+        "https://github.com/authlib/joserfc/blob/1.7.7/src/joserfc/_rfc7518/oct_key.py#L43-L65",
+        "https://github.com/authlib/joserfc/blob/1.8.0/docs/changelog.rst",
+        "https://github.com/authlib/joserfc/commit/bf664155d1d057779c0db93ac2e677dba75c86e5",
+        "https://github.com/authlib/joserfc/releases/tag/1.8.0",
+        "https://www.vulncheck.com/advisories/authlib-joserfc-1.7.7-before-1.8.0-signature-forgery-via-prefixed-public-key-as-oct-key"
+      ],
+      "fetched": "2026-12-21T18:31:21Z"
+    },
+    {
+      "id": "cve:CVE-2026-137296",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-137296",
+      "status": "Analyzed",
+      "published": "2026-12-01T20:18:51.590",
+      "last_modified": "2026-12-21T18:26:29.687",
+      "cvss": 9.0,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-287"
+      ],
+      "cpes": [
+        "hpe:central"
+      ],
+      "description": "An authentication bypass vulnerability exists in the API of HPE Networking Central On-Premises (COP). Successful exploitation could allow an unauthenticated remote attacker to gain unauthorized access to the affected system.",
+      "exploited": [],
+      "references": [
+        "https://support.hpe.com/hpesc/public/docDisplay?docId=hpesbnw05189en_us&docLocale=en_US"
+      ],
+      "fetched": "2026-12-21T18:31:21Z",
+      "changes": "NVD Initial Analysis: added CVSS V3.1 score, affected products (CPE), reference tags"
     },
     {
       "id": "cve:CVE-2026-156109",
@@ -2770,6 +3049,64 @@
       ],
       "fetched": "2026-12-21T18:16:08Z",
       "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-124085",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-124085",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:20:03.907",
+      "last_modified": "2026-12-21T18:28:25.030",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-122"
+      ],
+      "cpes": [
+        "microsoft:windows_10_1607",
+        "microsoft:windows_10_1809",
+        "microsoft:windows_10_21h2",
+        "microsoft:windows_10_22h2",
+        "microsoft:windows_11_24h2",
+        "microsoft:windows_11_25h2",
+        "microsoft:windows_11_26h1",
+        "microsoft:windows_11_26h2",
+        "microsoft:windows_server_2016",
+        "microsoft:windows_server_2019",
+        "microsoft:windows_server_2022",
+        "microsoft:windows_server_2025"
+      ],
+      "description": "Heap-based buffer overflow in Windows SNMP Service allows an authorized attacker to execute code over a network.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124085"
+      ],
+      "fetched": "2026-12-21T18:31:21Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-155931",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-155931",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-21T18:20:02.853",
+      "last_modified": "2026-12-21T18:20:03.003",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-416"
+      ],
+      "cpes": [],
+      "description": "Tanium addressed a use-after-free vulnerability in Cloud Workloads.",
+      "exploited": [],
+      "references": [
+        "https://security.tanium.com/TAN-2026-184"
+      ],
+      "fetched": "2026-12-21T18:31:21Z"
     },
     {
       "id": "cve:CVE-2026-107374",
@@ -3717,6 +4054,56 @@
       "fetched": "2026-12-21T17:31:19Z"
     },
     {
+      "id": "cve:CVE-2026-156766",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-156766",
+      "status": "Received",
+      "published": "2026-12-21T18:20:22.773",
+      "last_modified": "2026-12-21T18:20:22.773",
+      "cvss": 8.7,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-787"
+      ],
+      "cpes": [],
+      "description": "atari800 7.0.0 before 7.3.0, when built with libcurl download support, contains a heap buffer overflow in Download_And_Extract() in src/download.c via mismatched zip size fields. Attackers serving a crafted stored zip entry whose compressed size exceeds its uncompressed size can overwrite heap memory, crashing atari800 and potentially executing code.",
+      "exploited": [],
+      "references": [
+        "https://github.com/atari800/atari800/blob/ATARI800_7_2_1/src/download.c#L190-L201",
+        "https://github.com/atari800/atari800/commit/04ce4c266b673369ab92d422cd0e64e496e6d9c0",
+        "https://github.com/atari800/atari800/releases/tag/ATARI800_7_3_0",
+        "https://www.vulncheck.com/advisories/atari800-7.0.0-before-7.3.0-heap-buffer-overflow-via-download-and-extract"
+      ],
+      "fetched": "2026-12-21T18:31:21Z"
+    },
+    {
+      "id": "cve:CVE-2026-156779",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-156779",
+      "status": "Received",
+      "published": "2026-12-21T18:20:25.503",
+      "last_modified": "2026-12-21T18:20:25.503",
+      "cvss": 8.7,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-1284"
+      ],
+      "cpes": [],
+      "description": "bitmagnet 0.1.0 through 0.10.0 contains an improper quantity validation vulnerability in NodeAddr.UnmarshalBinary() that allocates a negative slice length without checking input holds at least two bytes. Unauthenticated remote attackers can send a single crafted bencoded datagram to the DHT port to trigger an unrecovered panic that terminates the process.",
+      "exploited": [],
+      "references": [
+        "https://github.com/bitmagnet-io/bitmagnet/blob/v0.10.0/internal/protocol/dht/nodeaddr.go#L34-L48",
+        "https://github.com/bitmagnet-io/bitmagnet/blob/v0.10.0/internal/protocol/dht/server/server.go#L88-L93",
+        "https://github.com/bitmagnet-io/bitmagnet/issues/537",
+        "https://www.vulncheck.com/advisories/bitmagnet-0.1.0-through-0.10.0-denial-of-service-via-dht-nodeaddr"
+      ],
+      "fetched": "2026-12-21T18:31:21Z"
+    },
+    {
       "id": "cve:CVE-2026-102575",
       "type": "cve",
       "source": "NVD",
@@ -4494,6 +4881,85 @@
       "fetched": "2026-12-21T17:31:19Z"
     },
     {
+      "id": "cve:CVE-2026-156777",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-156777",
+      "status": "Received",
+      "published": "2026-12-21T18:20:24.887",
+      "last_modified": "2026-12-21T18:20:24.887",
+      "cvss": 8.6,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-89"
+      ],
+      "cpes": [],
+      "description": "Yiisoft db-pgsql 2.0.0 before 2.1.0 contains an SQL injection vulnerability in MultiRangeValueBuilder::build() that concatenates multirange array elements into a quoted SQL literal without escaping or parameter binding. Authenticated users controlling array values passed to PostgreSQL multirange columns via insert(), insertBatch(), update() or upsert() can close the literal and append SQL to change their role or copy password hashes.",
+      "exploited": [],
+      "references": [
+        "https://github.com/yiisoft/db-pgsql/blob/2.0.1/src/Expression/Builder/MultiRangeValueBuilder.php#L23-L35",
+        "https://github.com/yiisoft/db-pgsql/commit/5852a11d1da5eb4805a4df41df0d85fa113cb75d",
+        "https://github.com/yiisoft/db-pgsql/releases/tag/2.1.0",
+        "https://github.com/yiisoft/db-pgsql/security/advisories/GHSA-vg8m-wx3q-gxx9",
+        "https://www.vulncheck.com/advisories/yiisoft-db-pgsql-2.0.0-before-2.1.0-sql-injection-via-multirangevaluebuilder"
+      ],
+      "fetched": "2026-12-21T18:31:21Z"
+    },
+    {
+      "id": "cve:CVE-2026-156784",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-156784",
+      "status": "Received",
+      "published": "2026-12-21T18:20:26.773",
+      "last_modified": "2026-12-21T18:20:26.773",
+      "cvss": 8.6,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-22"
+      ],
+      "cpes": [],
+      "description": "FIT 1.5.0 through 1.6.0-beta.2 contains a path traversal vulnerability because decryptPath in encrypted sync does not reject '..' segments or absolute paths. Attackers with repository push access and the shared encryption password can push tree entries decrypting to traversal sequences, creating, overwriting or deleting files outside the Obsidian vault.",
+      "exploited": [],
+      "references": [
+        "https://github.com/joshuakto/fit/blob/1.5.0/src/encryption.ts#L137-L160",
+        "https://github.com/joshuakto/fit/blob/1.5.0/src/localVault.ts#L410-L430",
+        "https://github.com/joshuakto/fit/blob/1.5.0/src/remoteGitHubVault.ts#L739-L756",
+        "https://github.com/joshuakto/fit/commit/8301f25835bed7011ed7b80d0098486b98067432",
+        "https://github.com/joshuakto/fit/commit/c887a57d21f18159a7b927c0ba025881acd745a7",
+        "https://github.com/joshuakto/fit/issues/461",
+        "https://www.vulncheck.com/advisories/fit-1.5.0-through-1.6.0-beta.2-path-traversal-via-encrypted-sync-remote-paths"
+      ],
+      "fetched": "2026-12-21T18:31:21Z"
+    },
+    {
+      "id": "cve:CVE-2026-156785",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-156785",
+      "status": "Deferred",
+      "published": "2026-12-21T18:20:26.970",
+      "last_modified": "2026-12-21T18:20:27.133",
+      "cvss": 8.6,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-287"
+      ],
+      "cpes": [],
+      "description": "Plane through 1.5.2 contains an improper authentication vulnerability in Adapter.complete_login_or_signup that lets unauthenticated attackers pre-hijack accounts for e-mail addresses they do not own. Attackers can register via POST /auth/sign-up/ and create a non-expiring API token, then keep access through the password, session, and token after the victim signs in by magic code or OAuth.",
+      "exploited": [],
+      "references": [
+        "https://github.com/makeplane/plane/blob/v1.5.2/apps/api/plane/authentication/adapter/base.py#L308-L393",
+        "https://github.com/makeplane/plane/commit/7fe3e20e0036d71518c945c6527bdfd3d92219f3",
+        "https://github.com/makeplane/plane/pull/10533",
+        "https://www.vulncheck.com/advisories/plane-through-1.5.2-account-pre-hijacking-via-unverified-password-sign-up"
+      ],
+      "fetched": "2026-12-21T18:31:21Z"
+    },
+    {
       "id": "cve:CVE-2026-144639",
       "type": "cve",
       "source": "NVD",
@@ -5036,6 +5502,184 @@
         "https://www.totolink.net/"
       ],
       "fetched": "2026-12-21T15:46:08Z"
+    },
+    {
+      "id": "cve:CVE-2026-114172",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-114172",
+      "status": "Received",
+      "published": "2026-12-21T18:19:15.630",
+      "last_modified": "2026-12-21T18:19:15.630",
+      "cvss": 8.5,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:A/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:L/SI:L/SA:L/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-78"
+      ],
+      "cpes": [],
+      "description": "An OS\ncommand injection vulnerability in the VPN controller's thirdvpn get_ping\noperation of TP-Link Archer AX12 v1 allows an adjacent, authenticated attacker\nwith administrative privileges to inject arbitrary system commands through\ncrafted input supplied to the id parameter. \n\n\n\n\n\nSuccessful\nexploitation could allow the attacker to execute arbitrary commands with root\nprivileges, potentially resulting in full control of the affected device and\ncompromise of its confidentiality, integrity, and availability.",
+      "exploited": [],
+      "references": [
+        "https://www.tp-link.com/en/support/download/archer-ax12/#Firmware",
+        "https://www.tp-link.com/us/support/faq/5442/"
+      ],
+      "fetched": "2026-12-21T18:31:21Z"
+    },
+    {
+      "id": "cve:CVE-2026-156763",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-156763",
+      "status": "Received",
+      "published": "2026-12-21T18:20:22.220",
+      "last_modified": "2026-12-21T18:20:22.220",
+      "cvss": 8.5,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-121"
+      ],
+      "cpes": [],
+      "description": "libhsplasma before 2026.12.06 contains a stack-based buffer overflow in plVertCoder::IDecode() that allows attackers to corrupt stack memory via an unchecked UV channel count. Attackers can supply a crafted .prp page with an encoded vertex buffer to write page-controlled values up to 40 bytes past the stack-local plVertCoder object.",
+      "exploited": [],
+      "references": [
+        "https://github.com/H-uru/libhsplasma/blob/2025.11.04/core/PRP/Geometry/plGBufferGroup.cpp#L183-L199",
+        "https://github.com/H-uru/libhsplasma/blob/2025.11.04/core/PRP/Geometry/plVertCoder.cpp#L78-L83",
+        "https://github.com/H-uru/libhsplasma/commit/0e571d3848bfeb93f669f2b7d28a448ea511b2b0",
+        "https://github.com/H-uru/libhsplasma/pull/318",
+        "https://github.com/H-uru/libhsplasma/releases/tag/2026.12.06",
+        "https://www.vulncheck.com/advisories/libhsplasma-before-2026.12.06-stack-buffer-overflow-via-plvertcoder-uv-channel-count"
+      ],
+      "fetched": "2026-12-21T18:31:21Z"
+    },
+    {
+      "id": "cve:CVE-2026-156764",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-156764",
+      "status": "Received",
+      "published": "2026-12-21T18:20:22.393",
+      "last_modified": "2026-12-21T18:20:22.393",
+      "cvss": 8.5,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-787"
+      ],
+      "cpes": [],
+      "description": "nomacs 3.22.0-rc.2 before 3.22.6 and 3.23.1 through 3.23.5 contains a heap-based buffer overflow in DkBasicLoader::loadROH() that allocates a single byte instead of a full pixel array. Attackers can supply a crafted ROH file of at least 21,376,000 bytes that, when opened, writes file-derived bytes past the heap allocation and crashes the application.",
+      "exploited": [],
+      "references": [
+        "https://github.com/nomacs/nomacs/blob/3.22.5/ImageLounge/src/DkCore/DkBasicLoader.cpp#L605-L624",
+        "https://github.com/nomacs/nomacs/commit/03160c281ad849811f57ccdeeefc6a30785869ad",
+        "https://github.com/nomacs/nomacs/commit/9aed661459e8fec85a8b3533051704601005de03",
+        "https://github.com/nomacs/nomacs/releases/tag/3.22.6",
+        "https://www.vulncheck.com/advisories/nomacs-3.22.0-rc.2-before-3.22.6-and-3.23.1-through-3.23.5-heap-buffer-overflow-via-loadroh"
+      ],
+      "fetched": "2026-12-21T18:31:21Z"
+    },
+    {
+      "id": "cve:CVE-2026-156765",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-156765",
+      "status": "Received",
+      "published": "2026-12-21T18:20:22.590",
+      "last_modified": "2026-12-21T18:20:22.590",
+      "cvss": 8.5,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-787"
+      ],
+      "cpes": [],
+      "description": "nomacs before 3.22.6 and 3.23.1 through 3.23.5 contains a heap buffer overflow in DkTgaLoader::load() that fails to bound run-length encoded TGA pixel packets. Attackers can supply a crafted TGA file that, when opened, writes file-controlled pixel data past the heap buffer, crashing nomacs and potentially executing code.",
+      "exploited": [],
+      "references": [
+        "https://github.com/nomacs/nomacs/blob/3.22.5/ImageLounge/src/DkCore/DkBasicLoader.cpp#L2630-L2681",
+        "https://github.com/nomacs/nomacs/commit/5cf71c2aa74de6133d24469395ff4608e9fff3f0",
+        "https://github.com/nomacs/nomacs/commit/f652f2eebcd11ccf12538787e454d35cffc0f19c",
+        "https://github.com/nomacs/nomacs/releases/tag/3.22.6",
+        "https://www.vulncheck.com/advisories/nomacs-before-3.22.6-and-3.23.1-through-3.23.5-heap-buffer-overflow-via-dktgaloader-load"
+      ],
+      "fetched": "2026-12-21T18:31:21Z"
+    },
+    {
+      "id": "cve:CVE-2026-156767",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-156767",
+      "status": "Received",
+      "published": "2026-12-21T18:20:22.957",
+      "last_modified": "2026-12-21T18:20:22.957",
+      "cvss": 8.5,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-787"
+      ],
+      "cpes": [],
+      "description": "WinUAE before 6.1.0 contains an out-of-bounds write vulnerability in Depack_PM20() in prowizard/rippers/Promizer20.c that fails to validate Promizer 2.0 module pattern counts, sizes and references. Attackers can supply Amiga software or a disk image with a crafted Promizer 2.0 module to make the ripper overflow stack and heap buffers, crashing the emulator and potentially executing code.",
+      "exploited": [],
+      "references": [
+        "https://github.com/tonioni/WinUAE/blob/6030/prowizard/rippers/Promizer20.c#L224-L270",
+        "https://github.com/tonioni/WinUAE/blob/6030/prowizard/rippers/Promizer20.c#L84-L156",
+        "https://github.com/tonioni/WinUAE/commit/5afbe9896bdbd32cc8d0cbffe127119e998b33cd",
+        "https://www.vulncheck.com/advisories/winuae-before-6.1.0-out-of-bounds-write-via-promizer-2.0-ripper-depack-pm20"
+      ],
+      "fetched": "2026-12-21T18:31:21Z"
+    },
+    {
+      "id": "cve:CVE-2026-156768",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-156768",
+      "status": "Received",
+      "published": "2026-12-21T18:20:23.140",
+      "last_modified": "2026-12-21T18:20:23.140",
+      "cvss": 8.5,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-787"
+      ],
+      "cpes": [],
+      "description": "Calligra before 26.12.0 contains a heap buffer overflow vulnerability in the Word 97 import filter's copySprm() function that allows attackers to write past heap buffers by supplying unchecked sprm parameter lengths. Attackers can craft a Word 97 document that, when opened in Calligra Words or converted with calligraconverter, overflows the mergeUpechpx() buffer to crash the application or execute code.",
+      "exploited": [],
+      "references": [
+        "https://invent.kde.org/office/calligra/-/blob/v26.08.3/filters/words/msword-odf/wv2/src/styles.cpp#L812-L911",
+        "https://invent.kde.org/office/calligra/-/commit/1a29ce91e995ccdda01e7f6e39c1cf70234dd6c5",
+        "https://invent.kde.org/office/calligra/-/commit/f082531705da6b8d11b9e361b3b68ac27fb45e71",
+        "https://invent.kde.org/office/calligra/-/merge_requests/198",
+        "https://invent.kde.org/office/calligra/-/tags/v26.12.0",
+        "https://www.vulncheck.com/advisories/kde-calligra-before-26.12.0-heap-buffer-overflow-via-copysprm"
+      ],
+      "fetched": "2026-12-21T18:31:21Z"
+    },
+    {
+      "id": "cve:CVE-2026-156769",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-156769",
+      "status": "Received",
+      "published": "2026-12-21T18:20:23.330",
+      "last_modified": "2026-12-21T18:20:23.330",
+      "cvss": 8.5,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-787"
+      ],
+      "cpes": [],
+      "description": "pdfTeX through 1.40.29 contains an out-of-bounds write vulnerability in read_sfd() that allows attackers to corrupt heap memory via unchecked charcode indexes. Attackers can supply a crafted .sfd subfont definition file with offset tokens that write file-controlled values past the 256-entry charcodes array, crashing pdfTeX or potentially executing code.",
+      "exploited": [],
+      "references": [
+        "https://github.com/TeX-Live/texlive-source/blob/5d5646550e9abbc5560c04ecfc853de9d4e9995c/texk/web2c/pdftexdir/subfont.c#L140-L165",
+        "https://github.com/TeX-Live/texlive-source/commit/2c82b120523cb447d08a06afe37b53c767f9744c",
+        "https://www.vulncheck.com/advisories/pdftex-through-1.40.29-out-of-bounds-write-via-read-sfd-in-subfont-c"
+      ],
+      "fetched": "2026-12-21T18:31:21Z"
     },
     {
       "id": "cve:CVE-2026-152498",
@@ -5725,6 +6369,31 @@
       "fetched": "2026-12-21T16:31:30Z"
     },
     {
+      "id": "cve:CVE-2026-137297",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-137297",
+      "status": "Analyzed",
+      "published": "2026-12-01T20:18:51.717",
+      "last_modified": "2026-12-21T18:30:56.237",
+      "cvss": 8.3,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:A/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-77"
+      ],
+      "cpes": [
+        "hpe:central"
+      ],
+      "description": "Command injection vulnerabilities in the API endpoint of HPE Networking Central On-Premises (COP) could allow a remote low-privilege authenticated attacker to perform actions on the underlying system. Successful exploitation could allow the attacker to execute arbitrary commands on the underlying host with elevated privileges.",
+      "exploited": [],
+      "references": [
+        "https://support.hpe.com/hpesc/public/docDisplay?docId=hpesbnw05189en_us&docLocale=en_US"
+      ],
+      "fetched": "2026-12-21T18:31:21Z",
+      "changes": "NVD Initial Analysis: added CVSS V3.1 score, affected products (CPE), reference tags"
+    },
+    {
       "id": "cve:CVE-2026-150191",
       "type": "cve",
       "source": "NVD",
@@ -5990,6 +6659,64 @@
         "https://github.com/Jefferson49/joomla-oauth2-server/releases/tag/v1.1.1"
       ],
       "fetched": "2026-12-21T17:31:19Z"
+    },
+    {
+      "id": "cve:CVE-2026-136524",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-136524",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-09T15:18:13.577",
+      "last_modified": "2026-12-21T18:19:47.783",
+      "cvss": 8.2,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-416"
+      ],
+      "cpes": [],
+      "description": "A flaw was found in GRUB2. Incomplete repair of the doubly linked command list when removing DYNCMD entries in read_command_list() leaves a successor command's prev pointer referencing freed memory. An attacker who can modify unsigned ESP files such as command.lst can, under Secure Boot, force a prefix-driven list reload, unload a signed embedded module, reclaim the freed module memory with attacker-controlled data, and execute arbitrary native code in the signed bootloader without modifying the signed EFI image.",
+      "exploited": [],
+      "references": [
+        "https://access.redhat.com/errata/RHSA-2026:119878",
+        "https://access.redhat.com/errata/RHSA-2026:119879",
+        "https://access.redhat.com/errata/RHSA-2026:120575",
+        "https://access.redhat.com/security/cve/CVE-2026-136524",
+        "https://bugzilla.redhat.com/show_bug.cgi?id=2583735",
+        "https://gitlab.freedesktop.org/gnu-grub/grub/-/commit/6bdc6630ec3aefcdb5e6afad1e8f9667f422efb9",
+        "https://gitlab.freedesktop.org/gnu-grub/grub/-/releases/grub-2.18-rc1"
+      ],
+      "fetched": "2026-12-21T18:31:21Z",
+      "changes": "secalert CVE Modified: added Affected, Reference"
+    },
+    {
+      "id": "cve:CVE-2026-138620",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-138620",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-09T15:18:15.580",
+      "last_modified": "2026-12-21T18:19:48.180",
+      "cvss": 8.2,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-190"
+      ],
+      "cpes": [],
+      "description": "A flaw was found in grub2. Negative width or height values from an unsigned theme file can be stored in unsigned viewport dimensions. Integer wrap in viewport clamping can leave an oversized viewport, allowing graphical menu drawing to write past the framebuffer and potentially execute code during boot.",
+      "exploited": [],
+      "references": [
+        "https://access.redhat.com/errata/RHSA-2026:119878",
+        "https://access.redhat.com/errata/RHSA-2026:119879",
+        "https://access.redhat.com/errata/RHSA-2026:120575",
+        "https://access.redhat.com/security/cve/CVE-2026-138620",
+        "https://bugzilla.redhat.com/show_bug.cgi?id=2585946",
+        "https://gitlab.freedesktop.org/gnu-grub/grub/-/commit/c383a370202b4982a52f4b00a51179565b03a787",
+        "https://gitlab.freedesktop.org/gnu-grub/grub/-/releases/grub-2.18-rc1"
+      ],
+      "fetched": "2026-12-21T18:31:21Z",
+      "changes": "secalert CVE Modified: added Affected, Reference"
     },
     {
       "id": "cve:CVE-2026-154137",
@@ -6305,6 +7032,35 @@
       ],
       "fetched": "2026-12-21T17:45:59Z",
       "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-92728",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-92728",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-04T20:19:43.973",
+      "last_modified": "2026-12-21T18:20:33.147",
+      "cvss": 8.1,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H",
+      "cwe": [
+        "CWE-787"
+      ],
+      "cpes": [],
+      "description": "A heap out-of-bounds write flaw was found in GRUB2's DNS response parser. In recv_hook() (grub-core/net/dns.c), the address array is allocated from the DNS answer count (ancount), but A/AAAA appends across CNAME-triggered reparses do not check that capacity. The power-of-two CNAME cycle detector can lag for non-power-of-two cycle periods, allowing naddresses to exceed ancount and write past the allocated heap buffer when GRUB performs DNS resolution during boot.",
+      "exploited": [],
+      "references": [
+        "https://access.redhat.com/errata/RHSA-2026:120575",
+        "https://access.redhat.com/security/cve/CVE-2026-92728",
+        "https://bugzilla.redhat.com/show_bug.cgi?id=2465375",
+        "https://github.com/aniziki/grub2boot",
+        "https://gitlab.freedesktop.org/gnu-grub/grub/-/commit/9ed762f4d7d9b184dca478f7a16fc0c0eed501d0",
+        "https://gitlab.freedesktop.org/gnu-grub/grub/-/releases/grub-2.18-rc1",
+        "https://bugzilla.redhat.com/show_bug.cgi?id=2465375"
+      ],
+      "fetched": "2026-12-21T18:31:21Z",
+      "changes": "secalert CVE Modified: added Affected, Reference"
     },
     {
       "id": "cve:CVE-2026-118130",
@@ -7121,6 +7877,28 @@
       "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
+      "id": "cve:CVE-2026-144861",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-144861",
+      "status": "Received",
+      "published": "2026-12-21T17:18:10.810",
+      "last_modified": "2026-12-21T18:19:50.967",
+      "cvss": 7.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-79"
+      ],
+      "cpes": [],
+      "description": "PDF24 Creator for Windows improperly renders data from imported JSON invoice files as HTML in the Toolbox feature \"Create invoice visually\". Importing a crafted invoice allows attacker-controlled JavaScript to execute in the embedded WebView. This allows manipulation of content within the application interface. The vulnerability was addressed in version 11.31.1. The issue was confirmed in versions 11.30.1 and 11.31.0. Earlier versions dating back to the introduction of the feature in 11.2.0 are potentially affected but have not been verified.",
+      "exploited": [],
+      "references": [
+        "https://creator.pdf24.org/changelog/en.html"
+      ],
+      "fetched": "2026-12-21T18:31:21Z"
+    },
+    {
       "id": "cve:CVE-2026-156112",
       "type": "cve",
       "source": "NVD",
@@ -7322,6 +8100,33 @@
         "https://www.vulncheck.com/advisories/teamcp-before-commit-aeb3df9-authorization-bypass-via-mcp-session-id-header"
       ],
       "fetched": "2026-12-21T15:46:08Z"
+    },
+    {
+      "id": "cve:CVE-2026-156783",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-156783",
+      "status": "Received",
+      "published": "2026-12-21T18:20:26.563",
+      "last_modified": "2026-12-21T18:20:26.563",
+      "cvss": 7.6,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:L/UI:N/VC:H/VI:H/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-613"
+      ],
+      "cpes": [],
+      "description": "GlitchTip before 7.0.1 contains an insufficient session expiration vulnerability in invite acceptance that allows authenticated attackers to reuse accepted invite tokens because validate_token checks only HMAC and age. Attackers holding an accepted invite link can send POST requests to the accept endpoint to reassign the membership, including owner roles, to their own account and evict the legitimate member.",
+      "exploited": [],
+      "references": [
+        "https://gitlab.com/glitchtip/glitchtip-backend/-/blob/v7.0.0/apps/organizations_ext/api.py#L430-475",
+        "https://gitlab.com/glitchtip/glitchtip-backend/-/blob/v7.0.0/apps/organizations_ext/invitation_backend.py#L14-41",
+        "https://gitlab.com/glitchtip/glitchtip-backend/-/commit/95aabc985d4f660565673fede493ef5d42ca7ce6",
+        "https://gitlab.com/glitchtip/glitchtip-backend/-/merge_requests/2653",
+        "https://gitlab.com/glitchtip/glitchtip-backend/-/releases/v7.0.1",
+        "https://www.vulncheck.com/advisories/glitchtip-before-7.0.1-organization-membership-takeover-via-reusable-invite-token"
+      ],
+      "fetched": "2026-12-21T18:31:21Z"
     },
     {
       "id": "cve:CVE-2026-156045",
@@ -7857,6 +8662,167 @@
         "https://success.trendmicro.com/en-US/solution/KA-0025632"
       ],
       "fetched": "2026-12-21T16:31:30Z"
+    },
+    {
+      "id": "cve:CVE-2026-125628",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-125628",
+      "status": "Awaiting Analysis",
+      "published": "2026-11-30T20:17:45.840",
+      "last_modified": "2026-12-21T18:19:21.983",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "cwe": [
+        "CWE-843"
+      ],
+      "cpes": [],
+      "description": "A **type confusion** has been found in the ldapsrv_do_call() function in ldap_backend.c of the LDAP server in the **Samba** package. The function reads an extended response as an extended request while checking a connection that has not authenticated. A network attacker or user sends an extended response as the first LDAP message. The process that accepted the connection also serves other LDAP clients. That process exits, which disconnects those clients, and the directory starts a replacement process. Sending the message again crashes the replacement, and each further crash waits longer before the next replacement starts, so repeating the message keeps the LDAP service from staying available.",
+      "exploited": [],
+      "references": [
+        "https://access.redhat.com/security/cve/CVE-2026-125628",
+        "https://bugzilla.redhat.com/show_bug.cgi?id=2587434",
+        "https://bugzilla.samba.org/show_bug.cgi?id=16306",
+        "https://gitlab.com/samba-team/samba/-/merge_requests/4819"
+      ],
+      "fetched": "2026-12-21T18:31:21Z",
+      "changes": "secalert CVE Modified: added Affected"
+    },
+    {
+      "id": "cve:CVE-2026-137299",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-137299",
+      "status": "Analyzed",
+      "published": "2026-12-01T20:18:51.950",
+      "last_modified": "2026-12-21T18:21:19.157",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "cwe": [
+        "CWE-89"
+      ],
+      "cpes": [
+        "hpe:central"
+      ],
+      "description": "A query string injection vulnerability exists in the API of HPE Networking Central On-Premises (COP). Successful exploitation could allow an unauthenticated remote attacker to gain unauthorized read access to sensitive information on the affected system.",
+      "exploited": [],
+      "references": [
+        "https://support.hpe.com/hpesc/public/docDisplay?docId=hpesbnw05189en_us&docLocale=en_US"
+      ],
+      "fetched": "2026-12-21T18:31:21Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-147411",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-147411",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-09T09:18:16.023",
+      "last_modified": "2026-12-21T18:19:52.127",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "cwe": [
+        "CWE-400"
+      ],
+      "cpes": [],
+      "description": "Netty's STOMP codec (netty-codec-stomp) is vulnerable to denial of service through excessive CPU consumption during repeated STOMP header parsing. A remote peer can send crafted STOMP frames such that the time spent parsing headers on the decoding thread grows superlinearly with the input, starving event loops and degrading or stalling other connections served by the same thread. No authentication or special privileges are required beyond the ability to send STOMP frames to the application.\n\nAffected are users of netty-codec-stomp versions up to and including 4.1.141.Final and from 4.2.0.Final through 4.2.21.Final. The issue is fixed in 4.1.142.Final and 4.2.22.Final. The upstream advisory did not include a summary text; this description is based on the advisory title, its CVSS vector (CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H) and CWE-400.",
+      "exploited": [],
+      "references": [
+        "https://access.redhat.com/errata/RHSA-2026:120604",
+        "https://access.redhat.com/security/cve/CVE-2026-147411",
+        "https://bugzilla.redhat.com/show_bug.cgi?id=2593152",
+        "https://github.com/netty/netty/security/advisories/GHSA-45h7-34qq-rc6g",
+        "https://github.com/netty/netty/security/advisories/GHSA-45h7-34qq-rc6g"
+      ],
+      "fetched": "2026-12-21T18:31:21Z",
+      "changes": "secalert CVE Modified: added Affected, Reference"
+    },
+    {
+      "id": "cve:CVE-2026-147419",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-147419",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-09T09:18:16.273",
+      "last_modified": "2026-12-21T18:19:52.287",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N",
+      "cwe": [
+        "CWE-444"
+      ],
+      "cpes": [],
+      "description": "The fix for CVE-2025-67735 in `netty-codec-http` is incomplete. `HttpUtil.isEncodingSafeStartLineToken` rejects only CR, LF and SP in the request-target and in custom method names. It accepts all other control characters (`0x00`-`0x1F`, including HTAB, NUL, VT and FF) and DEL (`0x7F`). RFC 9112 permits only `VCHAR` and `obs-text` in the request-target. `DefaultHttpRequest` and `DefaultFullHttpRequest` use this check at construction and mutation time, so they accept such values. `HttpRequestEncoder` then writes `request.uri()` to the wire unmodified.  An attacker who influences any part of the request-target can make Netty emit request lines containing these control characters. Against lenient backends, an embedded HTAB can inject a different HTTP version into the request line, causing version-downgrade desynchronization and HTTP request smuggling. Against C/C++ or C-string-based backends, an embedded NUL can truncate the request-target, which can bypass path-based access controls. Backends that strictly validate the request line are not affected.  Affected are users of `netty-codec-http` that send HTTP/1.1 requests where part of the request-target is attacker-influenced. This includes direct use of `DefaultHttpRequest` or `DefaultFullHttpRequest` with `HttpRequestEncoder`, libraries built on Netty, and `HttpProxyHandler`. It also includes HTTP/2-to-HTTP/1.1 gateways that use `Http2StreamFrameToHttpObjectCodec`, where a `:path` value containing control characters is carried into the resulting `HttpRequest` and encoded verbatim. Affected versions are 4.1.139.Final and earlier, and 4.2.0.Final through 4.2.19.Final.  ---",
+      "exploited": [],
+      "references": [
+        "https://access.redhat.com/errata/RHSA-2026:120604",
+        "https://access.redhat.com/security/cve/CVE-2026-147419",
+        "https://bugzilla.redhat.com/show_bug.cgi?id=2593160",
+        "https://github.com/netty/netty/security/advisories/GHSA-42mp-m8rq-6rgj",
+        "https://github.com/netty/netty/security/advisories/GHSA-42mp-m8rq-6rgj"
+      ],
+      "fetched": "2026-12-21T18:31:21Z",
+      "changes": "secalert CVE Modified: added Affected, Reference"
+    },
+    {
+      "id": "cve:CVE-2026-147425",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-147425",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-09T09:18:17.313",
+      "last_modified": "2026-12-21T18:19:53.413",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "cwe": [
+        "CWE-789"
+      ],
+      "cpes": [],
+      "description": "Netty's MQTT codec trusts the attacker-declared Remaining Length of an inbound `SUBACK` or `UNSUBACK` packet. `MqttDecoder.decodeSubackPayload()` and `MqttDecoder.decodeUnsubAckPayload()` pass the value derived from it (`bytesRemainingInVariablePart`) directly as the initial capacity of an `ArrayList`. This happens before any payload bytes are read and with no upper bound. The Remaining Length can be as large as 268,435,455, so a packet of about 7 bytes can force the JVM to eagerly allocate a very large backing array.  The result is denial of service. When the application has raised `maxBytesInMessage` above its default of 8092, a single small packet can trigger a heap allocation of roughly 1 GB to 2 GB and an `OutOfMemoryError`. This disrupts the MQTT client and any other services sharing the same JVM. With the default `maxBytesInMessage`, the oversized packet is rejected with a `TooLongFrameException` before the allocation, and the per-packet allocation stays small, about 65 KB. The attacker must be able to send `SUBACK` or `UNSUBACK` packets to the client, for example as a malicious or compromised broker, or as a network attacker on an unencrypted MQTT connection. No authentication or user interaction is needed on the client.  Users of `io.netty:netty-codec-mqtt` are affected if they use `MqttDecoder` in a client pipeline that receives broker responses. The affected versions are 4.1.52.Final through 4.1.139.Final and 4.2.0.Final through 4.2.19.Final. The risk is greatest where `maxBytesInMessage` has been raised well above the default, as is common in IoT and telemetry workloads.  Exposure can be reduced, though not eliminated, by keeping `maxBytesInMessage` at a conservative value that matches the expected maximum MQTT message size, since this limits the size of the per-packet allocation.  ---",
+      "exploited": [],
+      "references": [
+        "https://access.redhat.com/errata/RHSA-2026:120604",
+        "https://access.redhat.com/security/cve/CVE-2026-147425",
+        "https://bugzilla.redhat.com/show_bug.cgi?id=2593166",
+        "https://github.com/netty/netty/security/advisories/GHSA-84gx-4cj4-rm7q",
+        "https://github.com/netty/netty/security/advisories/GHSA-84gx-4cj4-rm7q"
+      ],
+      "fetched": "2026-12-21T18:31:21Z",
+      "changes": "secalert CVE Modified: added Affected, Reference"
+    },
+    {
+      "id": "cve:CVE-2026-136678",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-136678",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-09T15:18:14.577",
+      "last_modified": "2026-12-21T18:19:47.983",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:C/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-787"
+      ],
+      "cpes": [],
+      "description": "A flaw was found in grub2's XFS filesystem driver. When parsing a single-extent XFS directory, grub2 uses an untrusted on-disk leaf_count to compute the end of directory entries without adequate bounds checks. A local attacker who can present a crafted XFS filesystem to GRUB can trigger an out-of-bounds NUL write on the heap, potentially leading to arbitrary code execution and Secure Boot lockdown bypass.",
+      "exploited": [],
+      "references": [
+        "https://access.redhat.com/errata/RHSA-2026:119878",
+        "https://access.redhat.com/errata/RHSA-2026:119879",
+        "https://access.redhat.com/errata/RHSA-2026:120575",
+        "https://access.redhat.com/security/cve/CVE-2026-136678",
+        "https://bugzilla.redhat.com/show_bug.cgi?id=2583885",
+        "https://gitlab.freedesktop.org/gnu-grub/grub/-/commit/dbea586c8ecf7e658f968113c4b41b8e8ac1e7fd",
+        "https://gitlab.freedesktop.org/gnu-grub/grub/-/releases/grub-2.18-rc1"
+      ],
+      "fetched": "2026-12-21T18:31:21Z",
+      "changes": "secalert CVE Modified: added Affected, Reference"
     },
     {
       "id": "cve:CVE-2026-108369",
@@ -8613,6 +9579,56 @@
       "fetched": "2026-12-21T15:46:08Z"
     },
     {
+      "id": "cve:CVE-2026-137300",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-137300",
+      "status": "Analyzed",
+      "published": "2026-12-01T20:18:52.060",
+      "last_modified": "2026-12-21T18:21:21.377",
+      "cvss": 7.3,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:L",
+      "cwe": [
+        "CWE-287"
+      ],
+      "cpes": [
+        "hpe:central"
+      ],
+      "description": "An authentication bypass vulnerability exists in the session handling mechanism of HPE Networking Central On-Premises (COP). Successful exploitation could allow an unauthenticated remote attacker to gain unauthorized access to the affected system.",
+      "exploited": [],
+      "references": [
+        "https://support.hpe.com/hpesc/public/docDisplay?docId=hpesbnw05189en_us&docLocale=en_US"
+      ],
+      "fetched": "2026-12-21T18:31:21Z",
+      "changes": "NVD Initial Analysis: added CVSS V3.1 score, affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-137301",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-137301",
+      "status": "Analyzed",
+      "published": "2026-12-01T20:18:52.170",
+      "last_modified": "2026-12-21T18:21:26.123",
+      "cvss": 7.3,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:N",
+      "cwe": [
+        "CWE-79"
+      ],
+      "cpes": [
+        "hpe:central"
+      ],
+      "description": "A vulnerability in the web-based management interface of HPE Networking Central On-Premises (COP) could allow a low-privileged authenticated remote attacker to conduct a stored cross-site scripting (XSS) attack against other users of the system. Successful exploitation could allow an attacker to execute arbitrary script code in a victim's browser with elevated privileges, when certain preconditions are met.",
+      "exploited": [],
+      "references": [
+        "https://support.hpe.com/hpesc/public/docDisplay?docId=hpesbnw05189en_us&docLocale=en_US"
+      ],
+      "fetched": "2026-12-21T18:31:21Z",
+      "changes": "NVD Initial Analysis: added CVSS V3.1 score, affected products (CPE), reference tags"
+    },
+    {
       "id": "cve:CVE-2026-125929",
       "type": "cve",
       "source": "NVD",
@@ -8988,6 +10004,31 @@
         "https://bugzilla.redhat.com/show_bug.cgi?id=2438997"
       ],
       "fetched": "2026-12-21T15:46:08Z"
+    },
+    {
+      "id": "cve:CVE-2026-155386",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-155386",
+      "status": "Deferred",
+      "published": "2026-12-21T18:19:57.507",
+      "last_modified": "2026-12-21T18:19:57.667",
+      "cvss": 7.2,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-269",
+        "CWE-863"
+      ],
+      "cpes": [],
+      "description": "Tracecat is an open-source security automation platform for teams and AI agents. From version 1.0.0-beta.14 to before version 1.0.0-beta.51-rc.14, role-assignment operations verified that a role existed but did not ensure the caller was permitted to grant all scopes carried by that role. The fix applies the same grant-scope ceiling across direct user, group, invitation, and related role-assignment paths. This issue has been patched in version 1.0.0-beta.51-rc.14.",
+      "exploited": [],
+      "references": [
+        "https://github.com/TracecatHQ/tracecat/commit/84c5f994372cadbd3945d88697c2c26499683f71",
+        "https://github.com/TracecatHQ/tracecat/releases/tag/1.0.0-beta.51-rc.14",
+        "https://github.com/TracecatHQ/tracecat/security/advisories/GHSA-gcp8-xp59-qqvp"
+      ],
+      "fetched": "2026-12-21T18:31:21Z"
     },
     {
       "id": "cve:CVE-2026-105462",
@@ -9710,6 +10751,185 @@
       ],
       "fetched": "2026-12-21T17:45:59Z",
       "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-137302",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-137302",
+      "status": "Analyzed",
+      "published": "2026-12-01T20:18:52.287",
+      "last_modified": "2026-12-21T18:21:29.490",
+      "cvss": 7.1,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:H/A:N",
+      "cwe": [
+        "CWE-352"
+      ],
+      "cpes": [
+        "hpe:central"
+      ],
+      "description": "A cross-site request forgery (CSRF) vulnerability exists in the web interface of HPE Networking Central On-Premises (COP). Successful exploitation could allow a remote attacker to perform actions as the victim user, when certain preconditions are met.",
+      "exploited": [],
+      "references": [
+        "https://support.hpe.com/hpesc/public/docDisplay?docId=hpesbnw05189en_us&docLocale=en_US"
+      ],
+      "fetched": "2026-12-21T18:31:21Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-137303",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-137303",
+      "status": "Analyzed",
+      "published": "2026-12-01T20:18:52.400",
+      "last_modified": "2026-12-21T18:21:32.483",
+      "cvss": 7.1,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:C/C:N/I:H/A:L",
+      "cwe": [
+        "CWE-22"
+      ],
+      "cpes": [
+        "hpe:central"
+      ],
+      "description": "A path traversal vulnerability exists in the API of HPE Networking Central On-Premises (COP). Successful exploitation could allow a low-privileged authenticated remote attacker to overwrite certain files on the affected system, possibly leading to a denial-of-service condition.",
+      "exploited": [],
+      "references": [
+        "https://support.hpe.com/hpesc/public/docDisplay?docId=hpesbnw05189en_us&docLocale=en_US"
+      ],
+      "fetched": "2026-12-21T18:31:21Z",
+      "changes": "NVD Initial Analysis: added CVSS V3.1 score, affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-137304",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-137304",
+      "status": "Analyzed",
+      "published": "2026-12-01T20:18:52.517",
+      "last_modified": "2026-12-21T18:21:35.620",
+      "cvss": 7.1,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:H/A:L",
+      "cwe": [
+        "CWE-352"
+      ],
+      "cpes": [
+        "hpe:central"
+      ],
+      "description": "A cross-site request forgery (CSRF) vulnerability exists in the web-based management interface of HPE Networking Central On-Premises (COP). Successful exploitation could allow an unauthenticated remote attacker to perform unauthorized configuration changes for certain managed devices on behalf of an authenticated user.",
+      "exploited": [],
+      "references": [
+        "https://support.hpe.com/hpesc/public/docDisplay?docId=hpesbnw05189en_us&docLocale=en_US"
+      ],
+      "fetched": "2026-12-21T18:31:21Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-156759",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-156759",
+      "status": "Received",
+      "published": "2026-12-21T18:20:21.390",
+      "last_modified": "2026-12-21T18:20:21.390",
+      "cvss": 7.1,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-639"
+      ],
+      "cpes": [],
+      "description": "Easy!Appointments through 1.6.1 contains an authorization bypass vulnerability that allows authenticated providers or secretaries to overwrite records of unmanaged providers by supplying a user-controlled id. Attackers can submit store requests in Appointments, Unavailabilities or Working_plan_exceptions controllers with a foreign record id to overwrite appointments and reassign them to providers they control.",
+      "exploited": [],
+      "references": [
+        "https://github.com/alextselegidis/easyappointments/blob/1.6.1/application/controllers/Appointments.php#L143-L181",
+        "https://github.com/alextselegidis/easyappointments/blob/1.6.1/application/controllers/Unavailabilities.php#L116-L143",
+        "https://github.com/alextselegidis/easyappointments/commit/854e85fb68d1ee07424dc2ac380bc4fc5b4c3006",
+        "https://www.vulncheck.com/advisories/easy-appointments-through-1.6.1-authorization-bypass-via-id-in-store-actions"
+      ],
+      "fetched": "2026-12-21T18:31:21Z"
+    },
+    {
+      "id": "cve:CVE-2026-156770",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-156770",
+      "status": "Received",
+      "published": "2026-12-21T18:20:23.507",
+      "last_modified": "2026-12-21T18:20:23.507",
+      "cvss": 7.1,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:A/AC:L/AT:N/PR:N/UI:N/VC:L/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-862"
+      ],
+      "cpes": [],
+      "description": "hostapd 2.12 through 2.12.2 contains a missing authorization vulnerability in hostapd_handle_link_reconf_req() that allows unauthenticated associated stations to request AP MLD link additions. Attackers in radio range can send Link Reconfiguration Request frames to crash hostapd via a NULL state machine or obtain the group temporal key before the 4-way handshake.",
+      "exploited": [],
+      "references": [
+        "https://git.w1.fi/cgit/hostap/commit/?id=9bfffbeb82af2637f0c55a16f5cbdf3d084c0545",
+        "https://git.w1.fi/cgit/hostap/commit/?id=f13d98a46592040c17256d5757dc69c4adcbf318",
+        "https://git.w1.fi/cgit/hostap/tree/src/ap/ieee802_11_eht.c?h=hostap_2_12_2#n1859",
+        "https://git.w1.fi/cgit/hostap/tree/src/ap/ieee802_11_eht.c?h=hostap_2_12_2#n2677",
+        "https://www.vulncheck.com/advisories/hostapd-2.12-through-2.12.2-missing-authorization-via-ap-mld-link-reconfiguration-request"
+      ],
+      "fetched": "2026-12-21T18:31:21Z"
+    },
+    {
+      "id": "cve:CVE-2026-156780",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-156780",
+      "status": "Received",
+      "published": "2026-12-21T18:20:25.753",
+      "last_modified": "2026-12-21T18:20:25.753",
+      "cvss": 7.1,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:L/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-352"
+      ],
+      "cpes": [],
+      "description": "bitmagnet 0.1.0 through 0.10.0 contains a cross-site request forgery vulnerability caused by a permissive default CORS policy and missing CSRF or Origin checks. Attackers can lure users of localhost or LAN instances to malicious pages that read the torrent index, run destructive mutations like torrent.delete, or write records via /import.",
+      "exploited": [],
+      "references": [
+        "https://github.com/bitmagnet-io/bitmagnet/blob/v0.10.0/internal/boilerplate/httpserver/config.go#L51-L58",
+        "https://github.com/bitmagnet-io/bitmagnet/blob/v0.10.0/internal/gql/httpserver/httpserver.go#L52-L71",
+        "https://github.com/bitmagnet-io/bitmagnet/blob/v0.10.0/internal/importer/httpserver/httpserver.go#L53-L59",
+        "https://github.com/bitmagnet-io/bitmagnet/issues/538",
+        "https://www.vulncheck.com/advisories/bitmagnet-0.1.0-through-0.10.0-cross-site-request-forgery-via-graphql-and-import"
+      ],
+      "fetched": "2026-12-21T18:31:21Z"
+    },
+    {
+      "id": "cve:CVE-2026-156782",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-156782",
+      "status": "Received",
+      "published": "2026-12-21T18:20:26.340",
+      "last_modified": "2026-12-21T18:20:26.340",
+      "cvss": 7.1,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-862"
+      ],
+      "cpes": [],
+      "description": "MinIO through RELEASE.2025-10-15T17-29-55Z contains a missing authorization vulnerability in PostPolicyBucketHandler that skips policy and IAM checks for x-minio-fanout-list destination keys. Authenticated attackers limited to a prefix or single object can submit an allowed top-level key and list denied keys to overwrite arbitrary objects in the bucket.",
+      "exploited": [],
+      "references": [
+        "https://github.com/minio/minio/blob/RELEASE.2025-10-15T17-29-55Z/cmd/bucket-handlers.go#L1016-L1032",
+        "https://github.com/minio/minio/blob/RELEASE.2025-10-15T17-29-55Z/cmd/bucket-handlers.go#L1156-L1171",
+        "https://github.com/minio/minio/blob/RELEASE.2025-10-15T17-29-55Z/cmd/post-policy-fan-out.go#L46-L127",
+        "https://github.com/pgsty/silo/commit/40cd80e8af1d183ebde3eb8a67ab78e3baa2cd14",
+        "https://github.com/pgsty/silo/releases/tag/RELEASE.2026-12-16T00-00-00Z",
+        "https://www.vulncheck.com/advisories/minio-through-release-2025-10-15t17-29-55z-missing-authorization-via-x-minio-fanout-list"
+      ],
+      "fetched": "2026-12-21T18:31:21Z"
     },
     {
       "id": "cve:CVE-2026-103759",
@@ -10655,6 +11875,200 @@
       "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
+      "id": "cve:CVE-2026-124083",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-124083",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:20:03.433",
+      "last_modified": "2026-12-21T18:29:31.977",
+      "cvss": 7.0,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-416"
+      ],
+      "cpes": [
+        "microsoft:windows_10_1607",
+        "microsoft:windows_10_1809",
+        "microsoft:windows_10_21h2",
+        "microsoft:windows_10_22h2",
+        "microsoft:windows_11_24h2",
+        "microsoft:windows_11_25h2",
+        "microsoft:windows_11_26h1",
+        "microsoft:windows_11_26h2",
+        "microsoft:windows_server_2016",
+        "microsoft:windows_server_2019",
+        "microsoft:windows_server_2022",
+        "microsoft:windows_server_2025"
+      ],
+      "description": "Use after free in Windows Network Connection Broker allows an authorized attacker to elevate privileges locally.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124083"
+      ],
+      "fetched": "2026-12-21T18:31:21Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-124086",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-124086",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:20:04.157",
+      "last_modified": "2026-12-21T18:27:49.670",
+      "cvss": 7.0,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-822"
+      ],
+      "cpes": [
+        "microsoft:windows_10_1809",
+        "microsoft:windows_10_21h2",
+        "microsoft:windows_10_22h2",
+        "microsoft:windows_11_24h2",
+        "microsoft:windows_11_25h2",
+        "microsoft:windows_11_26h1",
+        "microsoft:windows_11_26h2",
+        "microsoft:windows_server_2019",
+        "microsoft:windows_server_2022",
+        "microsoft:windows_server_2025"
+      ],
+      "description": "Untrusted pointer dereference in Windows Cloud Files Mini Filter Driver allows an authorized attacker to elevate privileges locally.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124086"
+      ],
+      "fetched": "2026-12-21T18:31:21Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-124088",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-124088",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:20:04.650",
+      "last_modified": "2026-12-21T18:26:54.923",
+      "cvss": 7.0,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-416"
+      ],
+      "cpes": [
+        "microsoft:windows_10_1607",
+        "microsoft:windows_10_1809",
+        "microsoft:windows_10_21h2",
+        "microsoft:windows_10_22h2",
+        "microsoft:windows_11_24h2",
+        "microsoft:windows_11_25h2",
+        "microsoft:windows_11_26h1",
+        "microsoft:windows_11_26h2",
+        "microsoft:windows_server_2016",
+        "microsoft:windows_server_2019",
+        "microsoft:windows_server_2022",
+        "microsoft:windows_server_2025"
+      ],
+      "description": "Use after free in Windows TCP/IP allows an authorized attacker to elevate privileges locally.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124088"
+      ],
+      "fetched": "2026-12-21T18:31:21Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-124090",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-124090",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:20:05.130",
+      "last_modified": "2026-12-21T18:18:26.960",
+      "cvss": 7.0,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-122",
+        "CWE-190"
+      ],
+      "cpes": [
+        "microsoft:windows_10_1607",
+        "microsoft:windows_10_1809",
+        "microsoft:windows_10_21h2",
+        "microsoft:windows_10_22h2",
+        "microsoft:windows_11_24h2",
+        "microsoft:windows_11_25h2",
+        "microsoft:windows_11_26h1",
+        "microsoft:windows_11_26h2",
+        "microsoft:windows_server_2016",
+        "microsoft:windows_server_2019",
+        "microsoft:windows_server_2022",
+        "microsoft:windows_server_2025"
+      ],
+      "description": "Heap-based buffer overflow in Windows Camera Frame Server allows an authorized attacker to elevate privileges locally.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124090"
+      ],
+      "fetched": "2026-12-21T18:31:21Z",
+      "changes": "NVD Initial Analysis: added CVSS V3.1 score, affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-156773",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-156773",
+      "status": "Received",
+      "published": "2026-12-21T18:20:24.050",
+      "last_modified": "2026-12-21T18:20:24.050",
+      "cvss": 7.0,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:A/AC:L/AT:N/PR:L/UI:N/VC:N/VI:L/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-416"
+      ],
+      "cpes": [],
+      "description": "hostapd 2.12 through 2.12.2 built with CONFIG_IEEE80211BE contains a use-after-free vulnerability in hostapd_link_reconf_resp_tx_status() that lets nearby non-AP MLDs crash an AP MLD. Attackers can leave a link marked valid without a STA entry, then send a second Link Reconfiguration Request deleting that link, terminating hostapd for all clients.",
+      "exploited": [],
+      "references": [
+        "https://git.w1.fi/cgit/hostap/commit/?id=5dd714d8473978efeb6c8ab80fdef4738455527e",
+        "https://git.w1.fi/cgit/hostap/commit/?id=87eb5ef2bcd6c88d5fed91994082f8aa0103d29b",
+        "https://git.w1.fi/cgit/hostap/commit/?id=cc14fc7760303d7caec8702f78fadfde125a94ae",
+        "https://git.w1.fi/cgit/hostap/tree/src/ap/ieee802_11_eht.c?h=hostap_2_12_2#n1700",
+        "https://www.vulncheck.com/advisories/hostapd-2.12-through-2.12.2-use-after-free-via-hostapd-link-reconf-resp-tx-status"
+      ],
+      "fetched": "2026-12-21T18:31:21Z"
+    },
+    {
+      "id": "cve:CVE-2026-156776",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-156776",
+      "status": "Received",
+      "published": "2026-12-21T18:20:24.643",
+      "last_modified": "2026-12-21T18:20:24.643",
+      "cvss": 7.0,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:A/AC:L/AT:N/PR:L/UI:N/VC:N/VI:L/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-416"
+      ],
+      "cpes": [],
+      "description": "hostapd through 2.12.2 built with CONFIG_IEEE80211BE as an AP MLD with IEEE 802.1X AKM contains a use-after-free vulnerability in sm_AUTH_PAE_AUTHENTICATED_Enter() in src/eapol_auth/eapol_auth_sm.c. Authenticated stations completing EAP on one link and reconnecting to another link with opportunistic key caching can trigger writes to the freed EAPOL state machine, corrupting heap memory and terminating hostapd.",
+      "exploited": [],
+      "references": [
+        "https://git.w1.fi/cgit/hostap/commit/?id=c1e546930e1501bbe868929c26f3c3161e8ea64c",
+        "https://git.w1.fi/cgit/hostap/commit/?id=d625c631cabee35eb9ecf7104722fd53ff60d9f8",
+        "https://git.w1.fi/cgit/hostap/tree/src/eapol_auth/eapol_auth_sm.c?h=hostap_2_12_2#n315",
+        "https://www.vulncheck.com/advisories/hostapd-through-2.12.2-use-after-free-via-sm-auth-pae-authenticated-enter-in-eapol-authenticator"
+      ],
+      "fetched": "2026-12-21T18:31:21Z"
+    },
+    {
       "id": "cve:CVE-2026-144631",
       "type": "cve",
       "source": "NVD",
@@ -10783,7 +12197,7 @@
   ],
   "counts": {
     "news": 22,
-    "cve": 421,
+    "cve": 474,
     "osv": 1
   },
   "briefings": []
