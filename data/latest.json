@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T08:31:23Z",
+  "generated": "2026-12-21T08:45:58Z",
   "window_hours": 24,
   "news": [
     {
@@ -45,6 +45,25 @@
         "Konami"
       ],
       "fetched": "2026-12-21T08:31:23Z"
+    },
+    {
+      "id": "news:6ea97e2cbe660567",
+      "type": "news",
+      "source": "SecurityWeek",
+      "title": "Congress Rushes to Tighten AI Export Controls in Aftermath of Nvidia Investigations",
+      "url": "https://www.securityweek.com/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/",
+      "published": "2026-12-21T08:37:18Z",
+      "summary": "Congress is rushing to clamp down on national security risks in the aftermath of Nvidia’s technology making its way to China. The post Congress Rushes to Tighten AI Export Controls in Aftermath of Nvidia Investigations appeared first on SecurityWeek .",
+      "exploited": [],
+      "tags": [
+        "Artificial Intelligence",
+        "Government",
+        "AI",
+        "bill",
+        "export controls",
+        "law"
+      ],
+      "fetched": "2026-12-21T08:45:58Z"
     },
     {
       "id": "news:400a03c3e6951656",
@@ -2747,6 +2766,50 @@
       "fetched": "2026-12-20T21:31:18Z"
     },
     {
+      "id": "cve:CVE-2026-100742",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-100742",
+      "status": "Received",
+      "published": "2026-12-20T20:05:13.073",
+      "last_modified": "2026-12-21T08:36:27.733",
+      "cvss": 8.1,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-287"
+      ],
+      "cpes": [],
+      "description": "The miniOrange OTP Login, Verification and SMS Notifications WordPress plugin before 5.5.8 does not require any password or one-time-code verification on one of its passwordless login flows, allowing unauthenticated attackers to log in as any user, including administrators, by supplying only a valid username. Exploitation requires the miniOrange OTP Login, Verification and SMS Notifications WordPress plugin before 5.5.8 to be configured for OTP-only login with its delayed-OTP option enabled, and the targeted user to have completed a legitimate OTP login within the configured delay window.",
+      "exploited": [],
+      "references": [
+        "https://wpscan.com/vulnerability/6b46c797-20ce-4020-abc0-45040b0aea5b/"
+      ],
+      "fetched": "2026-12-21T08:45:58Z"
+    },
+    {
+      "id": "cve:CVE-2026-107236",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-107236",
+      "status": "Received",
+      "published": "2026-12-20T20:13:09.067",
+      "last_modified": "2026-12-21T08:44:49.430",
+      "cvss": 8.1,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-94"
+      ],
+      "cpes": [],
+      "description": "The Backup and Staging by WP Time Capsule WordPress plugin before 1.22.30 does not prevent unauthenticated access to a restore helper it copies into the web root during a restore, and it builds a PHP configuration file from unsanitised request input which it then includes, allowing unauthenticated attackers to execute arbitrary code on sites where a restore has been performed.",
+      "exploited": [],
+      "references": [
+        "https://wpscan.com/vulnerability/e0bf4c5c-5683-45b4-98a0-d84c41d1eb18/"
+      ],
+      "fetched": "2026-12-21T08:45:58Z"
+    },
+    {
       "id": "cve:CVE-2026-118130",
       "type": "cve",
       "source": "NVD",
@@ -3124,6 +3187,28 @@
         "https://access.redhat.com/security/cve/CVE-2026-85463"
       ],
       "fetched": "2026-12-20T23:15:59Z"
+    },
+    {
+      "id": "cve:CVE-2026-107499",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-107499",
+      "status": "Received",
+      "published": "2026-12-20T20:13:29.887",
+      "last_modified": "2026-12-21T08:45:11.890",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-79"
+      ],
+      "cpes": [],
+      "description": "The Drag and Drop Multiple File Upload for Contact Form 7 WordPress plugin before 1.4.2 does not adequately restrict the file types that can be uploaded through one of its upload modes, relying on an incomplete blacklist of file extensions, which makes it possible for unauthenticated attackers to upload a file that the browser renders as active content from the site's own origin, leading to Stored Cross-Site Scripting that executes in the session of a logged-in user, such as an administrator, who opens it.",
+      "exploited": [],
+      "references": [
+        "https://wpscan.com/vulnerability/37f5f44f-cf91-480b-a72c-02e30f45d333/"
+      ],
+      "fetched": "2026-12-21T08:45:58Z"
     },
     {
       "id": "cve:CVE-2026-108369",
@@ -3820,6 +3905,28 @@
         "https://www.vulncheck.com/advisories/snipe-it-before-8.8.1-unrestricted-file-upload-via-legacy-audit-image-field"
       ],
       "fetched": "2026-12-20T21:31:18Z"
+    },
+    {
+      "id": "cve:CVE-2026-105393",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-105393",
+      "status": "Received",
+      "published": "2026-12-20T20:11:07.420",
+      "last_modified": "2026-12-21T08:42:44.820",
+      "cvss": 7.1,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:L",
+      "cwe": [
+        "CWE-79"
+      ],
+      "cpes": [],
+      "description": "The Asset CleanUp: Page Speed Booster WordPress plugin before 1.4.0.7 does not escape a user-supplied asset handle before reflecting it into an admin-bar menu that is rendered as raw HTML, allowing unauthenticated attackers to run arbitrary web scripts in the session of a high privilege user, such as an administrator, who is tricked into opening a crafted link.",
+      "exploited": [],
+      "references": [
+        "https://wpscan.com/vulnerability/0ef7208c-cf40-43d9-9613-3f40a4051b51/"
+      ],
+      "fetched": "2026-12-21T08:45:58Z"
     },
     {
       "id": "cve:CVE-2026-103759",
@@ -4600,8 +4707,8 @@
   ],
   "osv": [],
   "counts": {
-    "news": 5,
-    "cve": 187,
+    "news": 6,
+    "cve": 191,
     "osv": 0
   },
   "briefings": []
