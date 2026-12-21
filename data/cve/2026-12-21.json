@@ -9627,5 +9627,57 @@
     ],
     "fetched": "2026-12-21T20:01:41Z",
     "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-122732",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-122732",
+    "status": "Analyzed",
+    "published": "2026-12-08T18:19:28.703",
+    "last_modified": "2026-12-21T20:03:18.147",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-23"
+    ],
+    "cpes": [
+      "microsoft:visual_studio_2017",
+      "microsoft:visual_studio_2019",
+      "microsoft:visual_studio_2022"
+    ],
+    "description": "Relative path traversal in Visual Studio allows an unauthorized attacker to execute code over a network.",
+    "exploited": [],
+    "references": [
+      "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122732"
+    ],
+    "fetched": "2026-12-21T20:16:34Z",
+    "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-122789",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-122789",
+    "status": "Analyzed",
+    "published": "2026-12-08T18:19:37.040",
+    "last_modified": "2026-12-21T20:02:13.547",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-94"
+    ],
+    "cpes": [
+      "microsoft:visual_studio_code"
+    ],
+    "description": "Improper control of generation of code ('code injection') in Visual Studio Code allows an unauthorized attacker to execute code over a network.",
+    "exploited": [],
+    "references": [
+      "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122789"
+    ],
+    "fetched": "2026-12-21T20:16:34Z",
+    "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
   }
 ]

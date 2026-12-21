@@ -424,5 +424,27 @@
       "Security"
     ],
     "fetched": "2026-12-21T19:31:18Z"
+  },
+  {
+    "id": "news:97ccb726163f4bc3",
+    "type": "news",
+    "source": "Sonatype",
+    "title": "LiteLLM Proxy Vulnerabilities Put AI Credentials at Risk",
+    "url": "https://www.sonatype.com/blog/litellm-proxy-vulnerabilities-put-ai-credentials-at-risk",
+    "published": "2026-12-21T20:12:27Z",
+    "summary": "TL;DR BerriAI published five security advisories for LiteLLM's proxy. They describe four distinct issues, including a Critical-severity flaw that could let a caller with a valid virtual key expose provider credentials and other proxy secrets. Upgrade to the patched release for your LiteLLM version branch: 1.108.33, 1.112.9, 1.113.7, or 1.114.1. Inventory deployments, review relevant configurations, and investigate possible exposure. Rotate credentials if compromise is suspected. The December 2026 advisories reflect a broader trend of LiteLLM security disclosures this year, spanning both malicious PyPI releases and vulnerabilities in the proxy. On December 18, 2026, Berr iAI published five security advisories affec ting the LiteLLM proxy. Two are rated critical, including a critical 9.9-rated flaw that could expose credentials stored by the proxy. The issues affect different request-handling and proxy features, so the impact depends in part on how LiteLLM is deployed and configured. LiteLLM acts as a gateway between applications and model providers. It can hold provider API keys, a master key, database credentials, and cloud credentials in its environment. That position makes the proxy an important system to identify and secure when assessing exposure. These findings are vulnerabilities in the proxy, not another known malicious LiteLLM package release. Earlier this year, w e analyzed malicious LiteLLM PyPI versions th at delivered a credential stealer and additional payloads. That incident involved compromised package releases, while these December advisories concern flaws in the proxy itself. A Request-Parsing Flaw Could Expose Credentials The most severe issue involves a mismatch in how the proxy reads request bodies. LiteLLM checked a request body during authentication, then read it again in the route handler. For a form Content-Type written with mixed case, the authentication check could see an empty body while the handler later read the body as JSON. As a result",
+    "exploited": [],
+    "tags": [
+      "vulnerability",
+      "vulnerabilities",
+      "open source risk",
+      "security vulnerabilities",
+      "security advisory",
+      "security research",
+      "artificial intelligence",
+      "AI",
+      "Sonatype Guide"
+    ],
+    "fetched": "2026-12-21T20:16:34Z"
   }
 ]

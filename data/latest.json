@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T20:01:41Z",
+  "generated": "2026-12-21T20:16:34Z",
   "window_hours": 24,
   "news": [
     {
@@ -427,6 +427,28 @@
         "Security"
       ],
       "fetched": "2026-12-21T19:31:18Z"
+    },
+    {
+      "id": "news:97ccb726163f4bc3",
+      "type": "news",
+      "source": "Sonatype",
+      "title": "LiteLLM Proxy Vulnerabilities Put AI Credentials at Risk",
+      "url": "https://www.sonatype.com/blog/litellm-proxy-vulnerabilities-put-ai-credentials-at-risk",
+      "published": "2026-12-21T20:12:27Z",
+      "summary": "TL;DR BerriAI published five security advisories for LiteLLM's proxy. They describe four distinct issues, including a Critical-severity flaw that could let a caller with a valid virtual key expose provider credentials and other proxy secrets. Upgrade to the patched release for your LiteLLM version branch: 1.108.33, 1.112.9, 1.113.7, or 1.114.1. Inventory deployments, review relevant configurations, and investigate possible exposure. Rotate credentials if compromise is suspected. The December 2026 advisories reflect a broader trend of LiteLLM security disclosures this year, spanning both malicious PyPI releases and vulnerabilities in the proxy. On December 18, 2026, Berr iAI published five security advisories affec ting the LiteLLM proxy. Two are rated critical, including a critical 9.9-rated flaw that could expose credentials stored by the proxy. The issues affect different request-handling and proxy features, so the impact depends in part on how LiteLLM is deployed and configured. LiteLLM acts as a gateway between applications and model providers. It can hold provider API keys, a master key, database credentials, and cloud credentials in its environment. That position makes the proxy an important system to identify and secure when assessing exposure. These findings are vulnerabilities in the proxy, not another known malicious LiteLLM package release. Earlier this year, w e analyzed malicious LiteLLM PyPI versions th at delivered a credential stealer and additional payloads. That incident involved compromised package releases, while these December advisories concern flaws in the proxy itself. A Request-Parsing Flaw Could Expose Credentials The most severe issue involves a mismatch in how the proxy reads request bodies. LiteLLM checked a request body during authentication, then read it again in the route handler. For a form Content-Type written with mixed case, the authentication check could see an empty body while the handler later read the body as JSON. As a result",
+      "exploited": [],
+      "tags": [
+        "vulnerability",
+        "vulnerabilities",
+        "open source risk",
+        "security vulnerabilities",
+        "security advisory",
+        "security research",
+        "artificial intelligence",
+        "AI",
+        "Sonatype Guide"
+      ],
+      "fetched": "2026-12-21T20:16:34Z"
     }
   ],
   "cve": [
@@ -4315,6 +4337,58 @@
         "https://issues.chromium.org/issues/580853040"
       ],
       "fetched": "2026-12-21T19:31:18Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-122732",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-122732",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:19:28.703",
+      "last_modified": "2026-12-21T20:03:18.147",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-23"
+      ],
+      "cpes": [
+        "microsoft:visual_studio_2017",
+        "microsoft:visual_studio_2019",
+        "microsoft:visual_studio_2022"
+      ],
+      "description": "Relative path traversal in Visual Studio allows an unauthorized attacker to execute code over a network.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122732"
+      ],
+      "fetched": "2026-12-21T20:16:34Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-122789",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-122789",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:19:37.040",
+      "last_modified": "2026-12-21T20:02:13.547",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-94"
+      ],
+      "cpes": [
+        "microsoft:visual_studio_code"
+      ],
+      "description": "Improper control of generation of code ('code injection') in Visual Studio Code allows an unauthorized attacker to execute code over a network.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122789"
+      ],
+      "fetched": "2026-12-21T20:16:34Z",
       "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
@@ -14619,8 +14693,8 @@
     }
   ],
   "counts": {
-    "news": 29,
-    "cve": 562,
+    "news": 30,
+    "cve": 564,
     "osv": 2
   },
   "briefings": []
