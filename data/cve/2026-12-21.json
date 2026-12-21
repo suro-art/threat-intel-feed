@@ -9679,5 +9679,186 @@
     ],
     "fetched": "2026-12-21T20:16:34Z",
     "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-122722",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-122722",
+    "status": "Analyzed",
+    "published": "2026-12-08T18:19:27.487",
+    "last_modified": "2026-12-21T20:20:15.850",
+    "cvss": 7.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-122"
+    ],
+    "cpes": [
+      "microsoft:windows_10_1607",
+      "microsoft:windows_10_1809",
+      "microsoft:windows_10_21h2",
+      "microsoft:windows_10_22h2",
+      "microsoft:windows_11_24h2",
+      "microsoft:windows_11_25h2",
+      "microsoft:windows_11_26h1",
+      "microsoft:windows_11_26h2",
+      "microsoft:windows_server_2016",
+      "microsoft:windows_server_2019",
+      "microsoft:windows_server_2022",
+      "microsoft:windows_server_2025"
+    ],
+    "description": "Heap-based buffer overflow in Microsoft Graphics Component allows an authorized attacker to elevate privileges locally.",
+    "exploited": [],
+    "references": [
+      "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122722"
+    ],
+    "fetched": "2026-12-21T20:31:21Z",
+    "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-156644",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-156644",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-21T18:20:20.383",
+    "last_modified": "2026-12-21T20:18:42.797",
+    "cvss": 7.7,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:N/I:H/A:N",
+    "cwe": [
+      "CWE-269"
+    ],
+    "cpes": [],
+    "description": "A flaw was found in Infinispan Operator. An authenticated user with namespace edit privileges can supply custom hostname values within custom resource configuration fields. Because the operator reconciles these parameters using elevated cluster capabilities without sufficient authorization checks, the user can claim arbitrary route hostnames on the shared cluster router.",
+    "exploited": [],
+    "references": [
+      "https://access.redhat.com/kb/7151456",
+      "https://access.redhat.com/security/cve/CVE-2026-133354",
+      "https://access.redhat.com/security/cve/CVE-2026-156644",
+      "https://access.redhat.com/security/vulnerabilities/RHSB-2026-022",
+      "https://bugzilla.redhat.com/show_bug.cgi?id=2596846"
+    ],
+    "fetched": "2026-12-21T20:31:21Z"
+  },
+  {
+    "id": "cve:CVE-2026-146849",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-146849",
+    "status": "Received",
+    "published": "2026-12-21T20:18:32.427",
+    "last_modified": "2026-12-21T20:18:32.427",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-78"
+    ],
+    "cpes": [],
+    "description": "Anchore Enterprise before 6.4.0 contains an OS command injection vulnerability in the catalog service that fails to validate container registry response values. Authenticated users who can add images or create repository subscriptions can point to a malicious registry returning crafted manifest lists to execute commands as the catalog service user and access other accounts' data.",
+    "exploited": [],
+    "references": [
+      "https://docs.anchore.com/current/docs/release_notes/enterprise/6040/",
+      "https://www.vulncheck.com/advisories/anchore-enterprise-before-6.4.0-os-command-injection-via-catalog-service"
+    ],
+    "fetched": "2026-12-21T20:31:21Z"
+  },
+  {
+    "id": "cve:CVE-2026-155803",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-155803",
+    "status": "Received",
+    "published": "2026-12-21T20:18:33.680",
+    "last_modified": "2026-12-21T20:18:33.680",
+    "cvss": 8.4,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:A/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-1336",
+      "CWE-94"
+    ],
+    "cpes": [],
+    "description": "Improper neutralization of special elements used in a template engine in the web application deployment tool in AWS Serverless MCP Server (aws-serverless-mcp-server) before version 0.2.5 might allow an actor who controls content that the agent processes to create resources, including IAM roles, in the user's AWS account through crafted deployment request values. The actor might also be able to modify the CloudFront Function that serves the deployed website. This issue affects servers that are started with write access enabled, which is the configuration that the README recommends.\n\n\n\nTo remediate this issue, users should upgrade to version 0.2.5 or later.",
+    "exploited": [],
+    "references": [
+      "https://aws.amazon.com/security/security-bulletins/2026-237-aws/",
+      "https://github.com/awslabs/mcp/security/advisories/GHSA-55vw-9v3p-3p7g",
+      "https://pypi.org/project/awslabs.aws-serverless-mcp-server/0.2.5/"
+    ],
+    "fetched": "2026-12-21T20:31:21Z"
+  },
+  {
+    "id": "cve:CVE-2026-156906",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-156906",
+    "status": "Received",
+    "published": "2026-12-21T20:18:51.680",
+    "last_modified": "2026-12-21T20:18:51.680",
+    "cvss": 7.5,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:L/AC:H/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-197"
+    ],
+    "cpes": [],
+    "description": "In NTFS-3G before 2026.11.23, there is a Numeric Truncation Error associated with ntfs_bitmap_set_bits_in_run(). An attacker can mount a crafted image with a setuid root ntfs-3g as part of exploitation. (Also, an attacker can chain this with other flaws to gain root privileges.)",
+    "exploited": [],
+    "references": [
+      "https://github.com/tuxera/ntfs-3g/commit/3fcf2093343eaffeb3d84417fc73ecaab3722965",
+      "https://github.com/tuxera/ntfs-3g/commit/e555f63a03fb00572e3acf7f3f0f38d4b374ad1b",
+      "https://www.openwall.com/lists/oss-security/2026/11/27/12"
+    ],
+    "fetched": "2026-12-21T20:31:21Z"
+  },
+  {
+    "id": "cve:CVE-2026-156908",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-156908",
+    "status": "Received",
+    "published": "2026-12-21T20:18:51.810",
+    "last_modified": "2026-12-21T20:18:51.810",
+    "cvss": 7.5,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:L/AC:H/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-190"
+    ],
+    "cpes": [],
+    "description": "In NTFS-3G before 2026.11.23, there is an Integer Overflow associated with ntfs_mapping_pairs_decompress_i(). An attacker can mount a crafted image with a setuid root ntfs-3g to gain root privileges.",
+    "exploited": [],
+    "references": [
+      "https://github.com/tuxera/ntfs-3g/commit/2c3ad604dcdbcf9f419d5df5d3e1122a5f729ac7",
+      "https://www.openwall.com/lists/oss-security/2026/11/27/12"
+    ],
+    "fetched": "2026-12-21T20:31:21Z"
+  },
+  {
+    "id": "cve:CVE-2026-94552",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-94552",
+    "status": "Received",
+    "published": "2026-12-21T20:19:41.370",
+    "last_modified": "2026-12-21T20:19:41.370",
+    "cvss": 7.5,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+    "cwe": [
+      "CWE-369"
+    ],
+    "cpes": [],
+    "description": "nfdump is a suite of tools for collecting, processing, and analyzing NetFlow, IPFIX, and sFlow data from network devices. Prior to version 1.7.9, `nfcapd` accepts an IPFIX Options Template whose attacker-controlled field lengths make the 16-bit cumulative record offset wrap from 65,535 to zero. A second IPFIX data set selecting that template reaches an integer division by the wrapped `optionSize` before the existing zero check. The process terminates with `SIGFPE`. The trigger consists of two UDP datagrams, 34 and 21 bytes. No authentication, local account, file upload, or collector-operator action is required after the listener accepts the exporter's source address. The same root cause reaches two handlers: NBAR option data and interface-name option data. There is no evidence of memory corruption, data disclosure, or code execution. The proven impact is repeatable denial of service of the collector process. Version 1.7.9 contains a patch.",
+    "exploited": [],
+    "references": [
+      "https://github.com/phaag/nfdump/releases/tag/v1.7.9",
+      "https://github.com/phaag/nfdump/security/advisories/GHSA-9q9x-c3p9-pp6r",
+      "https://github.com/phaag/nfdump/security/advisories/GHSA-9q9x-c3p9-pp6r"
+    ],
+    "fetched": "2026-12-21T20:31:21Z"
   }
 ]
