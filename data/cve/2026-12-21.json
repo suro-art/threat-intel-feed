@@ -614,5 +614,115 @@
       "https://wpscan.com/vulnerability/4ccf8efe-14bf-486f-b463-92184a44c743/"
     ],
     "fetched": "2026-12-21T09:16:02Z"
+  },
+  {
+    "id": "cve:CVE-2026-129439",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-129439",
+    "status": "Received",
+    "published": "2026-12-20T20:44:18.987",
+    "last_modified": "2026-12-21T09:16:41.697",
+    "cvss": 8.1,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-287"
+    ],
+    "cpes": [],
+    "description": "The WP SAML Auth WordPress plugin before 2.3.5 does not ensure the signature validated on a SAML response covers the element the user identity is read from, allowing unauthenticated attackers to forge a response via signature wrapping and log in as any user, including administrators, when they can supply a single artifact signed by the configured identity provider.",
+    "exploited": [],
+    "references": [
+      "https://wpscan.com/vulnerability/934fa5f1-551d-47c5-9d56-8ba63502bf48/"
+    ],
+    "fetched": "2026-12-21T09:31:18Z"
+  },
+  {
+    "id": "cve:CVE-2026-132076",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-132076",
+    "status": "Received",
+    "published": "2026-12-20T20:48:21.733",
+    "last_modified": "2026-12-21T09:21:00.573",
+    "cvss": 7.2,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-94"
+    ],
+    "cpes": [],
+    "description": "The JetHost Total Care  WordPress plugin before 2.5.2 does not properly sanitise and escape some of its settings before writing them to the wp-config.php file, allowing users with the administrator role on a site of a multisite network to inject arbitrary PHP code that is executed across the whole network.",
+    "exploited": [],
+    "references": [
+      "https://wpscan.com/vulnerability/09080a46-db40-4b47-a9cf-d89aba592b2a/"
+    ],
+    "fetched": "2026-12-21T09:31:18Z"
+  },
+  {
+    "id": "cve:CVE-2026-135447",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-135447",
+    "status": "Received",
+    "published": "2026-12-20T20:52:23.123",
+    "last_modified": "2026-12-21T09:25:13.773",
+    "cvss": 7.5,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-287"
+    ],
+    "cpes": [],
+    "description": "The AJAX Auth  WordPress plugin before 4.6.2 does not limit, throttle or invalidate failed attempts at its emailed two-factor verification code, allowing an attacker who already knows a user's password to brute-force the six-digit code and log in as that user, including administrators, bypassing two-factor authentication.",
+    "exploited": [],
+    "references": [
+      "https://wpscan.com/vulnerability/a854c5b3-e826-4938-be98-f884632411ef/"
+    ],
+    "fetched": "2026-12-21T09:31:18Z"
+  },
+  {
+    "id": "cve:CVE-2026-135448",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-135448",
+    "status": "Received",
+    "published": "2026-12-20T20:52:23.220",
+    "last_modified": "2026-12-21T09:25:13.920",
+    "cvss": 7.5,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-287"
+    ],
+    "cpes": [],
+    "description": "The AJAX Auth  WordPress plugin before 4.6.2 does not require the pending second factor to be completed before letting the account holder register a new passkey during a two-factor login, allowing an attacker who knows a user's password to add their own passkey to that account and then log in with it, bypassing the user's existing second factor (up to administrator account takeover), when passkeys are enabled as a two-factor method, which is not the default.",
+    "exploited": [],
+    "references": [
+      "https://wpscan.com/vulnerability/4acc492a-f4dd-4b30-ab44-386849bc868c/"
+    ],
+    "fetched": "2026-12-21T09:31:18Z"
+  },
+  {
+    "id": "cve:CVE-2026-136709",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-136709",
+    "status": "Received",
+    "published": "2026-12-20T20:53:55.260",
+    "last_modified": "2026-12-21T09:26:48.523",
+    "cvss": 7.2,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-94"
+    ],
+    "cpes": [],
+    "description": "The Ajax Load More  WordPress plugin before 8.0.3 does not restrict the saving of repeater templates, which are written as PHP files to a publicly reachable directory, to users who are allowed to edit code, and does not honour its own option for disabling template editing when saving, allowing an administrator of a single subsite on a multisite network to execute arbitrary code on the server and take over the whole network.",
+    "exploited": [],
+    "references": [
+      "https://wpscan.com/vulnerability/2c042b0f-176d-43cc-b0f0-03b067ec9dd7/"
+    ],
+    "fetched": "2026-12-21T09:31:18Z"
   }
 ]
