@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T19:16:06Z",
+  "generated": "2026-12-21T19:31:18Z",
   "window_hours": 24,
   "news": [
     {
@@ -413,6 +413,20 @@
         "Threat Research"
       ],
       "fetched": "2026-12-21T19:16:06Z"
+    },
+    {
+      "id": "news:caa805b824a98fa8",
+      "type": "news",
+      "source": "BleepingComputer",
+      "title": "Coinbase discloses vendor data breach exposing KYC verification info",
+      "url": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
+      "published": "2026-12-21T15:26:55Z",
+      "summary": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers who hacked identity verification service provider AU10TIX stole some of its customers' KYC (Know Your Customer) verification information. [...]",
+      "exploited": [],
+      "tags": [
+        "Security"
+      ],
+      "fetched": "2026-12-21T19:31:18Z"
     }
   ],
   "cve": [
@@ -920,6 +934,75 @@
       ],
       "fetched": "2026-12-21T18:46:03Z",
       "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-135332",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-135332",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:22:32.307",
+      "last_modified": "2026-12-21T19:21:37.263",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-122"
+      ],
+      "cpes": [
+        "microsoft:windows_defender_engine"
+      ],
+      "description": "Heap-based buffer overflow in Microsoft Defender allows an unauthorized attacker to execute code over a network.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135332"
+      ],
+      "fetched": "2026-12-21T19:31:18Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-86704",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-86704",
+      "status": "Received",
+      "published": "2026-12-21T19:19:11.207",
+      "last_modified": "2026-12-21T19:19:11.207",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-287"
+      ],
+      "cpes": [],
+      "description": "The PasswordFree WordPress plugin before 1.1.8 does not correctly verify the login code on one of its REST routes, allowing unauthenticated attackers to obtain a session for any user of the site, including administrators.",
+      "exploited": [],
+      "references": [
+        "https://wpscan.com/vulnerability/ff9d3053-be3e-4cb9-903e-cea48be9eb15/"
+      ],
+      "fetched": "2026-12-21T19:31:18Z"
+    },
+    {
+      "id": "cve:CVE-2026-87751",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-87751",
+      "status": "Received",
+      "published": "2026-12-21T19:19:11.540",
+      "last_modified": "2026-12-21T19:19:11.540",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-434"
+      ],
+      "cpes": [],
+      "description": "The WooCommerce Live Preview WordPress plugin before 3.0.0 does not validate the type or extension of uploaded files before writing them to a publicly accessible directory, allowing unauthenticated users to upload arbitrary files, including PHP ones, and run code on the server. On hosts that prevent PHP execution in the uploads directory, the same flaw still allows arbitrary HTML and SVG files to be hosted on the site, leading to stored XSS.",
+      "exploited": [],
+      "references": [
+        "https://wpscan.com/vulnerability/e6ba031f-261a-4b16-9a66-d00a11a06a4a/"
+      ],
+      "fetched": "2026-12-21T19:31:18Z"
     },
     {
       "id": "cve:CVE-2026-108370",
@@ -1493,6 +1576,110 @@
         "https://issues.chromium.org/issues/584279551"
       ],
       "fetched": "2026-12-21T19:16:06Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-141823",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-141823",
+      "status": "Analyzed",
+      "published": "2026-12-09T07:21:43.240",
+      "last_modified": "2026-12-21T19:17:44.260",
+      "cvss": 9.6,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-416"
+      ],
+      "cpes": [
+        "google:chrome"
+      ],
+      "description": "Use after free in Accessibility in Google Chrome prior to 158.0.8127.107 allowed a remote attacker to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+      "exploited": [],
+      "references": [
+        "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html",
+        "https://issues.chromium.org/issues/584204083"
+      ],
+      "fetched": "2026-12-21T19:31:18Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-141841",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-141841",
+      "status": "Analyzed",
+      "published": "2026-12-09T07:21:46.593",
+      "last_modified": "2026-12-21T19:17:55.890",
+      "cvss": 9.6,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-787"
+      ],
+      "cpes": [
+        "google:chrome"
+      ],
+      "description": "Out of bounds write in ANGLE in Google Chrome on on Android prior to 158.0.8127.107 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+      "exploited": [],
+      "references": [
+        "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html",
+        "https://issues.chromium.org/issues/568903530"
+      ],
+      "fetched": "2026-12-21T19:31:18Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-141844",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-141844",
+      "status": "Analyzed",
+      "published": "2026-12-09T07:21:47.107",
+      "last_modified": "2026-12-21T19:17:44.653",
+      "cvss": 9.6,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-416"
+      ],
+      "cpes": [
+        "google:chrome"
+      ],
+      "description": "Use after free in QUIC in Google Chrome on on Android prior to 158.0.8127.107 allowed a remote attacker to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+      "exploited": [],
+      "references": [
+        "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html",
+        "https://issues.chromium.org/issues/577402226"
+      ],
+      "fetched": "2026-12-21T19:31:18Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-141874",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-141874",
+      "status": "Analyzed",
+      "published": "2026-12-09T07:21:52.447",
+      "last_modified": "2026-12-21T19:17:04.217",
+      "cvss": 9.6,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-416"
+      ],
+      "cpes": [
+        "google:chrome"
+      ],
+      "description": "Use after free in Views in Google Chrome on on Windows prior to 158.0.8127.107 allowed a remote attacker leveraging social engineering to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+      "exploited": [],
+      "references": [
+        "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html",
+        "https://issues.chromium.org/issues/586246587"
+      ],
+      "fetched": "2026-12-21T19:31:18Z",
       "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
@@ -2228,6 +2415,56 @@
       "fetched": "2026-12-21T18:31:21Z"
     },
     {
+      "id": "cve:CVE-2026-155815",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-155815",
+      "status": "Received",
+      "published": "2026-12-21T19:18:57.693",
+      "last_modified": "2026-12-21T19:18:57.693",
+      "cvss": 9.3,
+      "severity": "CRITICAL",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-306"
+      ],
+      "cpes": [],
+      "description": "mcp-python-interpreter versions 1.2.4 through 1.2.5 contain a missing authentication vulnerability in the streamable-http and sse transports, which bind to 0.0.0.0:8000 by default and expose the run_python_code tool without any authentication. The run_python_code tool passes caller-supplied Python to eval() and exec() in the server process with full builtins. When the HTTP transport is enabled, as it is by default in the project's Dockerfile with DNS rebinding protection disabled, any unauthenticated network client can complete the MCP handshake and call run_python_code to execute arbitrary code with the privileges of the server process.",
+      "exploited": [],
+      "references": [
+        "https://github.com/Teycir/mcp-python-interpreter-cve",
+        "https://github.com/yzfly/mcp-python-interpreter/blob/0e7b72b901bab9a245865e0e334d4e8c6bee1699/Dockerfile#L27-L38",
+        "https://github.com/yzfly/mcp-python-interpreter/blob/0e7b72b901bab9a245865e0e334d4e8c6bee1699/mcp_python_interpreter/main.py#L35-L51",
+        "https://github.com/yzfly/mcp-python-interpreter/blob/0e7b72b901bab9a245865e0e334d4e8c6bee1699/mcp_python_interpreter/server.py#L519-L520",
+        "https://github.com/yzfly/mcp-python-interpreter/blob/0e7b72b901bab9a245865e0e334d4e8c6bee1699/mcp_python_interpreter/server.py#L99-L107",
+        "https://github.com/yzfly/mcp-python-interpreter/issues/17",
+        "https://www.vulncheck.com/advisories/mcp-python-interpreter-through-1.2.5-unauthenticated-remote-code-execution-via-http-transport"
+      ],
+      "fetched": "2026-12-21T19:31:18Z"
+    },
+    {
+      "id": "cve:CVE-2026-85269",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-85269",
+      "status": "Received",
+      "published": "2026-12-21T19:19:11.063",
+      "last_modified": "2026-12-21T19:19:11.063",
+      "cvss": 9.3,
+      "severity": "CRITICAL",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:L/SI:L/SA:L/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:Amber",
+      "cwe": [
+        "CWE-502"
+      ],
+      "cpes": [],
+      "description": "A Deserialization of Untrusted Data vulnerability in the Thrift metastore expression processing component in Google Cloud Dataproc Metastore (2.3.6 and 3.1.2) prior to 2026-11-26 and Cloud Dataproc (2.3) image versions prior to 2.3.42 on Google Cloud Platform allows an unauthenticated attacker with network access to the Thrift endpoint to execute arbitrary code using a crafted serialized partition filter expression.\n\n\nThis vulnerability was patched on 26 November 2026 for the managed Dataproc Metastore service, and no customer action is needed for managed instances.",
+      "exploited": [],
+      "references": [
+        "https://docs.cloud.google.com/dataproc-metastore/docs/release-notes#December_19_2026"
+      ],
+      "fetched": "2026-12-21T19:31:18Z"
+    },
+    {
       "id": "cve:CVE-2026-152407",
       "type": "cve",
       "source": "NVD",
@@ -2678,6 +2915,67 @@
       "fetched": "2026-12-21T15:46:08Z"
     },
     {
+      "id": "cve:CVE-2026-156488",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-156488",
+      "status": "Received",
+      "published": "2026-12-21T19:18:58.757",
+      "last_modified": "2026-12-21T19:18:58.757",
+      "cvss": 9.2,
+      "severity": "CRITICAL",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-134"
+      ],
+      "cpes": [],
+      "description": "When an application logs a user-controlled mapping through the LogfireLoggingHandler of the Logfire Python SDK, as in logger.info('signup from %(username)s', json_body), the keys of the mapping can overwrite the attributes the handler uses internally. As a result, the message template used by Logfire can be user-controlled, which can result in denial of service or arbitrary code execution.\n\nWhen a mapping is passed as the args of a logging call, the fill_attributes() method merges all of its keys into the attributes of the log record, after having set the attributes Logfire uses internally (such as the message and the message template). emit() then reads the message template back from the merged attributes and passes it to Logfire.log(), which under some conditions formats it using the attributes of the record. Logfire message templates follow the str.format() syntax, meaning fields can perform attribute and item lookups on these attributes, and can specify a format spec.\n\nTwo kinds of logging calls are affected if the keys of the mapping are user-controlled (e.g. a parsed JSON body): a '%(key)s' style message with a mapping as args, such as logger.info('signup from %(username)s', json_body), and a message without any placeholder with a mapping as args, such as logger.info('webhook received', payload). Positional arguments, as in logger.info('form: %s', form), and the 'extra' argument aren't affected. The Loguru handler (only with enqueue=True) and the structlog processor are affected in a similar way, when user-controlled keys are passed as keyword arguments.\n\nThe impact is data disclosure if the attacker gains access to the formatted logs, arbitrary code execution under some conditions, and denial of service with certain complex string formatting patterns.\n\nThe issue was fixed in commit 342a5122117345abd03ebc42711620ca4fa0f2e6. Message template formatting was further restricted in commits 137643a582fe978e122ece1a5c5bdd6e09ab91dc (6.0.1) and 0cac3ba7a049686b329ab334343e820dac593788 (6.1.0).\n\nAs a workaround, don't pass mappings with user-controlled keys as logging args: pass them as a positional argument, as in logger.info('form: %s', form), or remove the keys starting with 'logfire.' beforehand.",
+      "exploited": [],
+      "references": [
+        "https://docs.python.org/3/library/string.html#formatstrings",
+        "https://github.com/pydantic/logfire/blob/v6.0.0/logfire-sdk/logfire/_internal/main.py#L774",
+        "https://github.com/pydantic/logfire/blob/v6.0.0/logfire-sdk/logfire/integrations/logging.py#L129",
+        "https://github.com/pydantic/logfire/blob/v6.0.0/logfire-sdk/logfire/integrations/logging.py#L83",
+        "https://github.com/pydantic/logfire/commit/0cac3ba7a049686b329ab334343e820dac593788",
+        "https://github.com/pydantic/logfire/commit/137643a582fe978e122ece1a5c5bdd6e09ab91dc",
+        "https://github.com/pydantic/logfire/commit/342a5122117345abd03ebc42711620ca4fa0f2e6",
+        "https://github.com/pydantic/logfire/security/advisories/GHSA-jr2p-9px8-3rhq",
+        "https://pydantic.dev/docs/logfire/api/logfire/#logfire.LogfireLoggingHandler"
+      ],
+      "fetched": "2026-12-21T19:31:18Z"
+    },
+    {
+      "id": "cve:CVE-2026-156489",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-156489",
+      "status": "Received",
+      "published": "2026-12-21T19:18:58.950",
+      "last_modified": "2026-12-21T19:18:58.950",
+      "cvss": 9.2,
+      "severity": "CRITICAL",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-134"
+      ],
+      "cpes": [],
+      "description": "When an application instrumented with logfire.instrument_mcp() from the Logfire Python SDK calls a tool of an MCP server, the name of the tool is used as part of the message template of the created span. As this name is provided by the MCP server, the message template used by Logfire can be controlled by the server, which can result in denial of service or arbitrary code execution.\n\nWith version 1 of the mcp package, instrument_mcp() wraps the BaseSession.send_request() method to create a span for every request. For tool calls, the wrapper appends the name of the tool to the string passed to Logfire.span() as the message template, which is then formatted using the attributes of the span. These attributes include the request object. Logfire message templates follow the str.format() syntax, meaning fields can perform attribute and item lookups on these attributes, and can specify a format spec.\n\nA tool call is affected if the MCP server isn't trusted and the tool is called using the name advertised by the server, for example when the application lists the tools of the server with session.list_tools() and passes one of the returned names to session.call_tool(). Version 2 of the mcp package isn't affected, as instrument_mcp() does nothing there. The Claude Agent SDK integration built the message template of tool spans in a similar way, and was fixed in the same commit.\n\nAffected are applications using logfire.instrument_mcp() with version 1 of the mcp package, and calling tools of MCP servers they don't trust (such as remote or sandboxed servers). The impact is data disclosure if the attacker gains access to the formatted logs, arbitrary code execution under some conditions, and denial of service with certain complex string formatting patterns.\n\nThe issue was fixed in commit 473677179b1e47308fcd87210ef2177e1caa8ac5. Message template formatting was further restricted in commits 137643a582fe978e122ece1a5c5bdd6e09ab91dc (6.0.1) and 0cac3ba7a049686b329ab334343e820dac593788 (6.1.0).\n\nAs a workaround, only connect to trusted MCP servers, or validate the names of the tools (e.g. against the [a-zA-Z0-9_-]+ pattern) before calling them.",
+      "exploited": [],
+      "references": [
+        "https://docs.python.org/3/library/string.html#formatstrings",
+        "https://github.com/pydantic/logfire/blob/v6.0.0/logfire-sdk/logfire/_internal/integrations/mcp.py#L30",
+        "https://github.com/pydantic/logfire/blob/v6.0.0/logfire-sdk/logfire/_internal/integrations/mcp.py#L58",
+        "https://github.com/pydantic/logfire/blob/v6.0.0/logfire-sdk/logfire/_internal/integrations/mcp.py#L75-L78",
+        "https://github.com/pydantic/logfire/commit/0cac3ba7a049686b329ab334343e820dac593788",
+        "https://github.com/pydantic/logfire/commit/137643a582fe978e122ece1a5c5bdd6e09ab91dc",
+        "https://github.com/pydantic/logfire/commit/473677179b1e47308fcd87210ef2177e1caa8ac5",
+        "https://github.com/pydantic/logfire/security/advisories/GHSA-rgqf-mf77-7rcf",
+        "https://pydantic.dev/docs/logfire/api/logfire/#logfire.Logfire.instrument_mcp",
+        "https://pypi.org/project/mcp/"
+      ],
+      "fetched": "2026-12-21T19:31:18Z"
+    },
+    {
       "id": "cve:CVE-2026-156111",
       "type": "cve",
       "source": "NVD",
@@ -2918,6 +3216,30 @@
       ],
       "fetched": "2026-12-21T18:31:21Z",
       "changes": "NVD Initial Analysis: added CVSS V3.1 score, affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-150277",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-150277",
+      "status": "Received",
+      "published": "2026-12-21T19:18:53.797",
+      "last_modified": "2026-12-21T19:18:53.797",
+      "cvss": 9.0,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-79",
+        "CWE-862"
+      ],
+      "cpes": [],
+      "description": "Reitti is a personal location tracking and analysis application. Reitti allows users to create custom map styles. Prior to version 5.8.0, two independent flaws combine into a complete attack chain. First, missing authorization check on the `shared` parameter.`MapStylesSettingsController.buildFromParams()` reads `shared` directly from request parameters and does not check the caller's role. An ordinary `ROLE_USER` can create a style with `shared=TRUE`. Second, style names cause stored XSS. `MapStyleControllerAdvice` serializes all styles to JSON, and six templates write that JSON into a `<script>` block using the unescaped Thymeleaf expression `/*[(${mapStylesJson})]*/`. A style name containing `</script><script>...</script>` closes the script block and executes arbitrary JavaScript. Because `findAll()` returns shared styles to all users, an ordinary user can plant persistent script that executes in other users' sessions, including administrators'. The attacker does not need to send a link or lure the victim into clicking an attacker-controlled link; the victim only needs to use Reitti normally. Version 5.8.0 patches the issue.",
+      "exploited": [],
+      "references": [
+        "https://github.com/dedicatedcode/reitti/releases/tag/v5.8.0",
+        "https://github.com/dedicatedcode/reitti/security/advisories/GHSA-5xp7-4c9r-2wxr"
+      ],
+      "fetched": "2026-12-21T19:31:18Z"
     },
     {
       "id": "cve:CVE-2026-156109",
@@ -3918,6 +4240,84 @@
       "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
+      "id": "cve:CVE-2026-141819",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-141819",
+      "status": "Analyzed",
+      "published": "2026-12-09T07:21:42.500",
+      "last_modified": "2026-12-21T19:20:26.690",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-416"
+      ],
+      "cpes": [
+        "google:chrome"
+      ],
+      "description": "Use after free in ServiceWorker in Google Chrome prior to 158.0.8127.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+      "exploited": [],
+      "references": [
+        "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html",
+        "https://issues.chromium.org/issues/565681452"
+      ],
+      "fetched": "2026-12-21T19:31:18Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-141820",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-141820",
+      "status": "Analyzed",
+      "published": "2026-12-09T07:21:42.720",
+      "last_modified": "2026-12-21T19:19:34.727",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-416"
+      ],
+      "cpes": [
+        "google:chrome"
+      ],
+      "description": "Use after free in WebCodecs in Google Chrome prior to 158.0.8127.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: Medium)",
+      "exploited": [],
+      "references": [
+        "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html",
+        "https://issues.chromium.org/issues/576082223"
+      ],
+      "fetched": "2026-12-21T19:31:18Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-141822",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-141822",
+      "status": "Analyzed",
+      "published": "2026-12-09T07:21:43.090",
+      "last_modified": "2026-12-21T19:18:13.040",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-125"
+      ],
+      "cpes": [
+        "google:chrome"
+      ],
+      "description": "Out of bounds read in Cache in Google Chrome prior to 158.0.8127.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+      "exploited": [],
+      "references": [
+        "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html",
+        "https://issues.chromium.org/issues/580853040"
+      ],
+      "fetched": "2026-12-21T19:31:18Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
       "id": "cve:CVE-2026-107374",
       "type": "cve",
       "source": "NVD",
@@ -4913,6 +5313,197 @@
       "fetched": "2026-12-21T18:31:21Z"
     },
     {
+      "id": "cve:CVE-2026-149371",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-149371",
+      "status": "Received",
+      "published": "2026-12-21T19:18:52.437",
+      "last_modified": "2026-12-21T19:18:52.437",
+      "cvss": 8.7,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-617"
+      ],
+      "cpes": [],
+      "description": "Reachable assertion in the snapshot URL handling in Posit Software, PBC Posit Package Manager 2026.10.0 before 2026.12.0 allows remote unauthenticated attackers to stop the server process via a single GET request for a snapshot URL that names two versions of the same Bioconductor source.\n\n\n\nNOTE: Package Manager caches the snapshot URL once it has been validated, so the same request stops the process again after each restart.",
+      "exploited": [],
+      "references": [
+        "https://docs.posit.co/announcements/posts/PSA-2026-0014.html",
+        "https://docs.posit.co/rspm/news/package-manager/#posit-package-manager-2026.12.0",
+        "https://trust.posit.co/updates"
+      ],
+      "fetched": "2026-12-21T19:31:18Z"
+    },
+    {
+      "id": "cve:CVE-2026-156846",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-156846",
+      "status": "Received",
+      "published": "2026-12-21T19:19:05.960",
+      "last_modified": "2026-12-21T19:19:05.960",
+      "cvss": 8.7,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-770"
+      ],
+      "cpes": [],
+      "description": "Zeek before 8.0.11 and 8.1.0 before 9.0.1 contains a memory exhaustion vulnerability in File::DeliverChunk() that limits file reassembly only by buffered bytes, not block count. Remote attackers on a monitored network can send files as hundreds of thousands of tiny non-contiguous chunks via HTTP Content-Range responses to exhaust memory and disrupt monitoring.",
+      "exploited": [],
+      "references": [
+        "https://github.com/zeek/zeek/blob/v8.0.10/src/file_analysis/File.cc#L368-L401",
+        "https://github.com/zeek/zeek/commit/436545448474baa62a0c6bce5c54b4bb59776513",
+        "https://github.com/zeek/zeek/commit/7b33963b380d2a25e60e0bfe21b12cd8f508eaf0",
+        "https://github.com/zeek/zeek/commit/aca057210699e568c32cfb7e60c54c21099bfad0",
+        "https://github.com/zeek/zeek/releases/tag/v8.0.11",
+        "https://github.com/zeek/zeek/releases/tag/v9.0.1",
+        "https://github.com/zeek/zeek/security/advisories/GHSA-q2jp-3x4p-fp6c",
+        "https://www.vulncheck.com/advisories/zeek-before-8.0.11-and-9.0.1-memory-exhaustion-via-file-reassembly-blocks"
+      ],
+      "fetched": "2026-12-21T19:31:18Z"
+    },
+    {
+      "id": "cve:CVE-2026-156850",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-156850",
+      "status": "Received",
+      "published": "2026-12-21T19:19:06.727",
+      "last_modified": "2026-12-21T19:19:06.727",
+      "cvss": 8.7,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-407"
+      ],
+      "cpes": [],
+      "description": "Knot DNS before 3.5.10 and 3.6.0 before 3.6.2 contains an algorithmic complexity vulnerability in knot_dname_wire_check() that allows unauthenticated remote attackers to exhaust CPU by sending unlimited chained compression pointers. Attackers can send single UDP datagrams with thousands of backward pointers referenced by thousands of records to exhaust knotd query-processing workers and deny service.",
+      "exploited": [],
+      "references": [
+        "https://github.com/CZ-NIC/knot/blob/v3.6.0/src/libknot/dname.c#L65-L99",
+        "https://github.com/CZ-NIC/knot/blob/v3.6.0/src/libknot/packet/rrset-wire.c#L526-L537",
+        "https://github.com/CZ-NIC/knot/blob/v3.6.2/NEWS",
+        "https://github.com/CZ-NIC/knot/commit/45cb14a022536c8b029f398dff8516e34d5a5435",
+        "https://github.com/CZ-NIC/knot/commit/47cdfb909737ff695c474113af0f85cf675aef45",
+        "https://github.com/CZ-NIC/knot/commit/77d84dcd28c9ae02ca7c255be9c2c776d166c6e3",
+        "https://www.knot-dns.cz/2026-10-21-version-362.html",
+        "https://www.vulncheck.com/advisories/knot-dns-before-3.5.10-and-3.6.2-dos-via-chained-compression-pointers"
+      ],
+      "fetched": "2026-12-21T19:31:18Z"
+    },
+    {
+      "id": "cve:CVE-2026-156851",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-156851",
+      "status": "Received",
+      "published": "2026-12-21T19:19:06.910",
+      "last_modified": "2026-12-21T19:19:06.910",
+      "cvss": 8.7,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-772"
+      ],
+      "cpes": [],
+      "description": "Knot DNS 3.5.6 before 3.5.10 and 3.6.0 before 3.6.2 contains a denial of service vulnerability because knot_quic_table_sweep() fails to evict QUIC connections on the XDP path. Unauthenticated remote attackers can flood a DNS-over-QUIC XDP listener with QUIC Initial packets to permanently exhaust the connection table, persisting after the flood stops.",
+      "exploited": [],
+      "references": [
+        "https://github.com/CZ-NIC/knot/blob/v3.6.0/src/knot/server/xdp-handler.c#L385",
+        "https://github.com/CZ-NIC/knot/blob/v3.6.0/src/libknot/quic/quic_conn.c#L103-L154",
+        "https://github.com/CZ-NIC/knot/blob/v3.6.2/NEWS",
+        "https://github.com/CZ-NIC/knot/commit/25451d0e63bd07a9a116c7a44fb08b84b84e1ac9",
+        "https://github.com/CZ-NIC/knot/commit/b72153847bbb926be955b70b04691740d3978bb3",
+        "https://www.knot-dns.cz/2026-10-21-version-362.html",
+        "https://www.vulncheck.com/advisories/knot-dns-3.5.6-before-3.5.10-and-3.6.0-before-3.6.2-quic-xdp-dos"
+      ],
+      "fetched": "2026-12-21T19:31:18Z"
+    },
+    {
+      "id": "cve:CVE-2026-156852",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-156852",
+      "status": "Received",
+      "published": "2026-12-21T19:19:07.250",
+      "last_modified": "2026-12-21T19:19:07.250",
+      "cvss": 8.7,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-835"
+      ],
+      "cpes": [],
+      "description": "Knot DNS 3.4.0 before 3.5.10 and 3.6.0 before 3.6.2 contains a denial of service vulnerability in knot_tls_send() that busy-spins on non-fatal GNUTLS_E_AGAIN errors. Unauthenticated attackers can complete a DNS-over-TLS handshake, pipeline queries with large responses, and stop reading to trap TCP workers at full CPU, denying DNS-over-TLS and TCP DNS service.",
+      "exploited": [],
+      "references": [
+        "https://github.com/CZ-NIC/knot/blob/v3.6.0/src/libknot/quic/tls.c#L298-L311",
+        "https://github.com/CZ-NIC/knot/blob/v3.6.2/NEWS",
+        "https://github.com/CZ-NIC/knot/commit/2840816c2356ab3c5788bc404c2f5b13994026af",
+        "https://github.com/CZ-NIC/knot/commit/9c7ab007d9a51872ab6b0ea59063857db49d36d0",
+        "https://www.knot-dns.cz/2026-10-21-version-362.html",
+        "https://www.vulncheck.com/advisories/knot-dns-3.4.0-before-3.5.10-and-3.6.0-before-3.6.2-dos-via-knot-tls-send"
+      ],
+      "fetched": "2026-12-21T19:31:18Z"
+    },
+    {
+      "id": "cve:CVE-2026-156855",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-156855",
+      "status": "Received",
+      "published": "2026-12-21T19:19:08.120",
+      "last_modified": "2026-12-21T19:19:08.120",
+      "cvss": 8.7,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-346"
+      ],
+      "cpes": [],
+      "description": "DeepSeek-Reasonix before 1.34.0 contains an origin validation error in the reasonix serve HTTP API that checks neither Host nor Origin headers, with default auth mode none. Attackers can lure users to a DNS rebinding page to call POST /bypass, POST /submit, and GET /history, executing commands and reading session transcripts.",
+      "exploited": [],
+      "references": [
+        "https://github.com/esengine/DeepSeek-Reasonix/blob/v1.33.0/internal/serve/auth.go#L206-L214",
+        "https://github.com/esengine/DeepSeek-Reasonix/blob/v1.33.0/internal/serve/serve.go#L584-L616",
+        "https://github.com/esengine/DeepSeek-Reasonix/commit/a54659c2c5b0f4e57aae2b44d41f421c6a71e8cf",
+        "https://github.com/esengine/DeepSeek-Reasonix/releases/tag/v1.34.0",
+        "https://www.aeon.fun/security/advisories/reasonix-serve-dns-rebinding-agent-control",
+        "https://www.vulncheck.com/advisories/deepseek-reasonix-before-1.34.0-dns-rebinding-origin-validation-error-in-reasonix-serve"
+      ],
+      "fetched": "2026-12-21T19:31:18Z"
+    },
+    {
+      "id": "cve:CVE-2026-156859",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-156859",
+      "status": "Deferred",
+      "published": "2026-12-21T19:19:10.000",
+      "last_modified": "2026-12-21T19:19:10.163",
+      "cvss": 8.7,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-346"
+      ],
+      "cpes": [],
+      "description": "HKUDS nanobot before 0.3.0 contains an origin validation error in the WebUI gateway's /webui/bootstrap route that issues WebSocket and REST API tokens to loopback peers without validating Host or Origin headers. Remote attackers can lure a user to a malicious page and use DNS rebinding to obtain tokens, then message the agent to run shell commands on the user's machine.",
+      "exploited": [],
+      "references": [
+        "https://github.com/HKUDS/nanobot/blob/v0.2.2/nanobot/webui/http_utils.py#L122-L131",
+        "https://github.com/HKUDS/nanobot/blob/v0.2.2/nanobot/webui/ws_http.py#L301-L315",
+        "https://github.com/HKUDS/nanobot/commit/207813d3b5654afd28b33da805806b142da89c30",
+        "https://github.com/HKUDS/nanobot/releases/tag/v0.3.0",
+        "https://www.aeon.fun/security/advisories/nanobot-webui-gateway-dns-rebinding",
+        "https://www.vulncheck.com/advisories/hkuds-nanobot-before-0.3.0-rce-via-dns-rebinding-of-webui-bootstrap"
+      ],
+      "fetched": "2026-12-21T19:31:18Z"
+    },
+    {
       "id": "cve:CVE-2026-102575",
       "type": "cve",
       "source": "NVD",
@@ -5769,6 +6360,28 @@
       "fetched": "2026-12-21T18:31:21Z"
     },
     {
+      "id": "cve:CVE-2026-6436",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-6436",
+      "status": "Received",
+      "published": "2026-12-21T19:19:10.890",
+      "last_modified": "2026-12-21T19:19:10.890",
+      "cvss": 8.6,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:N",
+      "cwe": [
+        "CWE-89"
+      ],
+      "cpes": [],
+      "description": "The BP Profile Search WordPress plugin before 5.9 does not properly sanitize and escape a parameter before using it in a SQL query, allowing unauthenticated users to perform SQL injection attacks.",
+      "exploited": [],
+      "references": [
+        "https://wpscan.com/vulnerability/290799f8-447b-4545-a379-51c1ac5e229e/"
+      ],
+      "fetched": "2026-12-21T19:31:18Z"
+    },
+    {
       "id": "cve:CVE-2026-144639",
       "type": "cve",
       "source": "NVD",
@@ -6489,6 +7102,78 @@
         "https://www.vulncheck.com/advisories/pdftex-through-1.40.29-out-of-bounds-write-via-read-sfd-in-subfont-c"
       ],
       "fetched": "2026-12-21T18:31:21Z"
+    },
+    {
+      "id": "cve:CVE-2026-150029",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-150029",
+      "status": "Received",
+      "published": "2026-12-21T19:18:53.470",
+      "last_modified": "2026-12-21T19:18:53.470",
+      "cvss": 8.5,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:A/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-123",
+        "CWE-862",
+        "CWE-94"
+      ],
+      "cpes": [],
+      "description": "An arbitrary memory access vulnerability exists in the Kasa EP25 due to insufficient address validation in the ATSE command. Successful exploitation may allow an authenticated attacker to execute arbitrary code, access sensitive memory, and hijack firmware control flow, potentially compromising the confidentiality, integrity, and availability of the device. The effects do not persist after reboot.",
+      "exploited": [],
+      "references": [
+        "https://www.tp-link.com/us/support/download/ep25p4/v2.60/#Firmware-Release-Notes",
+        "https://www.tp-link.com/us/support/faq/5443/"
+      ],
+      "fetched": "2026-12-21T19:31:18Z"
+    },
+    {
+      "id": "cve:CVE-2026-155421",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-155421",
+      "status": "Received",
+      "published": "2026-12-21T19:18:56.730",
+      "last_modified": "2026-12-21T19:18:56.730",
+      "cvss": 8.5,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-782"
+      ],
+      "cpes": [],
+      "description": "The AXWIO64.sys developed by Axiomtek has an Exposed IOCTL with Insufficient Access Control vulnerability. Authenticated local attackers can read and write arbitrary physical memory and I/O ports through the driver to read or modify kernel memory, escalate privileges, or cause a system crash.",
+      "exploited": [],
+      "references": [
+        "https://www.twcert.org.tw/en/cp-139-11607-20b31-2.html",
+        "https://www.twcert.org.tw/tw/cp-132-11606-17eab-1.html"
+      ],
+      "fetched": "2026-12-21T19:31:18Z"
+    },
+    {
+      "id": "cve:CVE-2026-155957",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-155957",
+      "status": "Received",
+      "published": "2026-12-21T19:18:58.580",
+      "last_modified": "2026-12-21T19:18:58.580",
+      "cvss": 8.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:L/A:N",
+      "cwe": [
+        "CWE-918"
+      ],
+      "cpes": [],
+      "description": "ZTNET is a self-hosted panel for managing ZeroTier controllers and Central accounts. Prior to version 0.8.6, the per-user setting `UserOptions.ztCentralApiUrl` can be written by any authenticated user through the tRPC mutation `auth.setZtApi`. The input is validated only as `z.string()`: there is no protocol, host, port, DNS resolution, or private-address check, and no role check. The value is then used verbatim as the base URL for server-side HTTP requests issued by `ping_api`, `network.getUserNetworks`, `network.getNetworkById`, and `network.createNetwork`. Consequently, any self-registered ordinary USER can point the panel at loopback addresses, RFC1918 addresses, Docker bridge gateways, the link-local metadata address `169[.]254[.]169[.]254`, or any reachable internal service, and read the upstream response body back through ztnet's own API. These requests follow cross-host redirects by default, can issue POST requests, and can even reconstruct `text/plain` bodies character by character. Version 0.8.6 contains a fix.",
+      "exploited": [],
+      "references": [
+        "https://github.com/sinamics/ztnet/pull/1048",
+        "https://github.com/sinamics/ztnet/pull/1049",
+        "https://github.com/sinamics/ztnet/security/advisories/GHSA-w4x7-99qm-5w6r"
+      ],
+      "fetched": "2026-12-21T19:31:18Z"
     },
     {
       "id": "cve:CVE-2026-152498",
@@ -7332,6 +8017,32 @@
       "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
+      "id": "cve:CVE-2026-141856",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-141856",
+      "status": "Analyzed",
+      "published": "2026-12-09T07:21:49.187",
+      "last_modified": "2026-12-21T19:17:13.317",
+      "cvss": 8.3,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-416"
+      ],
+      "cpes": [
+        "google:chrome"
+      ],
+      "description": "Use after free in XR in Google Chrome on on Android prior to 158.0.8127.107 allowed a remote attacker who had compromised the renderer process to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+      "exploited": [],
+      "references": [
+        "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html",
+        "https://issues.chromium.org/issues/568899475"
+      ],
+      "fetched": "2026-12-21T19:31:18Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
       "id": "cve:CVE-2026-150191",
       "type": "cve",
       "source": "NVD",
@@ -7655,6 +8366,33 @@
       ],
       "fetched": "2026-12-21T18:31:21Z",
       "changes": "secalert CVE Modified: added Affected, Reference"
+    },
+    {
+      "id": "cve:CVE-2026-155816",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-155816",
+      "status": "Deferred",
+      "published": "2026-12-21T19:18:57.883",
+      "last_modified": "2026-12-21T19:18:58.050",
+      "cvss": 8.2,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-22"
+      ],
+      "cpes": [],
+      "description": "cli-mcp-server through 0.2.5 contains a path confinement bypass vulnerability in the _is_path_safe function, which checks that a resolved path is inside ALLOWED_DIR with a plain string prefix comparison and no path separator boundary. Attackers who can supply commands to the run_command tool, such as through a prompt-injected MCP client, can use the default allowlisted commands like cat and ls to read and list files in any sibling directory whose name begins with the ALLOWED_DIR path, for example /app2 or /app-backup when ALLOWED_DIR is /app.",
+      "exploited": [],
+      "references": [
+        "https://github.com/MladenSU/cli-mcp-server/blob/5d30d7024f9e2da40ca09d270a710292bc0b8029/src/cli_mcp_server/server.py#L149-L173",
+        "https://github.com/MladenSU/cli-mcp-server/issues/30",
+        "https://github.com/MladenSU/cli-mcp-server/pull/26",
+        "https://github.com/Teycir/cli-mcp-server-jail-escape-cve-ready",
+        "https://pypi.org/project/cli-mcp-server/",
+        "https://www.vulncheck.com/advisories/cli-mcp-server-through-0.2.5-allowed-dir-path-confinement-bypass-via-directory-prefix"
+      ],
+      "fetched": "2026-12-21T19:31:18Z"
     },
     {
       "id": "cve:CVE-2026-154137",
@@ -8024,6 +8762,80 @@
       ],
       "fetched": "2026-12-21T18:46:03Z",
       "changes": "NVD Initial Analysis: added CVSS V3.1 score, affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-121666",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-121666",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:18:52.457",
+      "last_modified": "2026-12-21T19:31:13.880",
+      "cvss": 8.1,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-306"
+      ],
+      "cpes": [
+        "microsoft:azure_cyclecloud"
+      ],
+      "description": "Missing authentication for critical function in Azure CycleCloud allows an unauthorized attacker to elevate privileges over a network.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-121666"
+      ],
+      "fetched": "2026-12-21T19:31:18Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-156674",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-156674",
+      "status": "Received",
+      "published": "2026-12-21T19:19:03.493",
+      "last_modified": "2026-12-21T19:19:03.493",
+      "cvss": 8.1,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
+      "cwe": [
+        "CWE-200",
+        "CWE-522"
+      ],
+      "cpes": [],
+      "description": "ZTNET is a self-hosted panel for managing ZeroTier controllers and Central accounts. Prior to version 0.8.6, its tRPC endpoint `org.getOrgById` only verifies that the caller is a READ_ONLY (lowest-privilege) member of the target organization, and then queries via Prisma `include: { users: true, webhooks: true, ... }` and returns verbatim all scalar fields of every `User` row in the organization. Any user holding the READ_ONLY role can, with a single HTTP request, obtain the bcrypt password hashes, `twoFactorSecret`, `tempPassword`, `twoFactorRecoveryCodes`, and other credential material of the organization administrator and other members. Version 0.8.6 patches the issue.",
+      "exploited": [],
+      "references": [
+        "https://github.com/sinamics/ztnet/commit/053f10d43ca5047b79133f9fc085f63d84313391",
+        "https://github.com/sinamics/ztnet/pull/1048",
+        "https://github.com/sinamics/ztnet/security/advisories/GHSA-6mj4-pg63-p25w"
+      ],
+      "fetched": "2026-12-21T19:31:18Z"
+    },
+    {
+      "id": "cve:CVE-2026-156675",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-156675",
+      "status": "Received",
+      "published": "2026-12-21T19:19:03.790",
+      "last_modified": "2026-12-21T19:19:03.790",
+      "cvss": 8.1,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
+      "cwe": [
+        "CWE-639",
+        "CWE-862"
+      ],
+      "cpes": [],
+      "description": "Reitti is a personal location tracking and analysis application. Reitti implements object-level authorization by hand in each controller. Prior to version 5.8.0, `MemoryController` performs a `grantsAccessTo(MEMORY, memoryId)` check for magic-link tokens, but neither `MemoryBlockController` nor `ReittiPhotoApiController` reuses that logic. First, block endpoint scope bypass: An unauthenticated visitor holding a share link with \"memory A only\" edit permission can read, create, modify, and delete blocks in any other memory belonging to the same owner. Second, photo endpoint lacks ownership check: Any authenticated user can read photos under any user's memory; any magic-link session (including read-only) can also read memories outside its scope and photos in other users' memories. The two flaws can be combined into a complete exploit chain: enumerate blocks and image galleries of out-of-scope memories through the block endpoint to obtain photo filenames, then download the files through the photo endpoint. Version 5.8.0 patches the issue.",
+      "exploited": [],
+      "references": [
+        "https://github.com/dedicatedcode/reitti/releases/tag/v5.8.0",
+        "https://github.com/dedicatedcode/reitti/security/advisories/GHSA-hqfj-4w5j-45g6"
+      ],
+      "fetched": "2026-12-21T19:31:18Z"
     },
     {
       "id": "cve:CVE-2026-118130",
@@ -8887,6 +9699,71 @@
       "fetched": "2026-12-21T18:31:21Z"
     },
     {
+      "id": "cve:CVE-2026-135326",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-135326",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:22:31.730",
+      "last_modified": "2026-12-21T19:23:50.140",
+      "cvss": 7.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-416"
+      ],
+      "cpes": [
+        "microsoft:windows_11_24h2",
+        "microsoft:windows_11_25h2",
+        "microsoft:windows_11_26h1",
+        "microsoft:windows_11_26h2",
+        "microsoft:windows_server_2025"
+      ],
+      "description": "Use after free in Windows Device Association Service allows an authorized attacker to elevate privileges locally.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135326"
+      ],
+      "fetched": "2026-12-21T19:31:18Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-135327",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-135327",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:22:32.097",
+      "last_modified": "2026-12-21T19:23:14.837",
+      "cvss": 7.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:C/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-416"
+      ],
+      "cpes": [
+        "microsoft:windows_10_1607",
+        "microsoft:windows_10_1809",
+        "microsoft:windows_10_21h2",
+        "microsoft:windows_10_22h2",
+        "microsoft:windows_11_24h2",
+        "microsoft:windows_11_25h2",
+        "microsoft:windows_11_26h1",
+        "microsoft:windows_11_26h2",
+        "microsoft:windows_server_2016",
+        "microsoft:windows_server_2019",
+        "microsoft:windows_server_2022",
+        "microsoft:windows_server_2025"
+      ],
+      "description": "Use after free in Windows Hyper-V allows an authorized attacker to elevate privileges locally.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135327"
+      ],
+      "fetched": "2026-12-21T19:31:18Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
       "id": "cve:CVE-2026-156112",
       "type": "cve",
       "source": "NVD",
@@ -9140,6 +10017,52 @@
         "https://www.vulncheck.com/advisories/glitchtip-before-7.0.1-organization-membership-takeover-via-reusable-invite-token"
       ],
       "fetched": "2026-12-21T18:31:21Z"
+    },
+    {
+      "id": "cve:CVE-2026-150276",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-150276",
+      "status": "Received",
+      "published": "2026-12-21T19:18:53.623",
+      "last_modified": "2026-12-21T19:18:53.623",
+      "cvss": 7.6,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:H/I:L/A:N",
+      "cwe": [
+        "CWE-79"
+      ],
+      "cpes": [],
+      "description": "Reitti is a personal location tracking and analysis application. Prior to version 5.8.0, the `upload-image` endpoint fully trusts the client-supplied filename, taking only the substring after the last `.` as the extension and writing the uploaded content to disk as `memories/{memoryId}/{UUID}.{client extension}`, with no extension allowlist and no MIME or image content validation. The photo retrieval endpoint subsequently infers the `Content-Type` from the on-disk filename via `Files.probeContentType()` and returns the original content inline under the same origin, without forcing `attachment` and without setting a CSP. Consequently, any authenticated user can upload an `.html` file disguised as an image and send its URL to another logged-in user; when the victim opens the link, the attacker-supplied JavaScript executes in the application's same-origin context and can read session data and call same-origin APIs. Version 5.8.0 patches the issue.",
+      "exploited": [],
+      "references": [
+        "https://github.com/dedicatedcode/reitti/releases/tag/v5.8.0",
+        "https://github.com/dedicatedcode/reitti/security/advisories/GHSA-8ch3-46gh-f6g4"
+      ],
+      "fetched": "2026-12-21T19:31:18Z"
+    },
+    {
+      "id": "cve:CVE-2026-155758",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-155758",
+      "status": "Received",
+      "published": "2026-12-21T19:18:57.270",
+      "last_modified": "2026-12-21T19:18:57.270",
+      "cvss": 7.6,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:L/A:L",
+      "cwe": [
+        "CWE-184"
+      ],
+      "cpes": [],
+      "description": "A Cross-Site Scripting (XSS) vulnerability has been identified in AngularJS, which allows attackers to run arbitrary JavaScript in an application's origin, when a user clicks an '<area>' element (the clickable region of an image map) whose link URL the attacker controls.\n\n\n\nAngularJS sanitizes link URLs that aren't trusted, such as the 'href' of '<a>' and '<area>' elements, so that 'javascript:' URLs can't run. However, due to a bug, the 'href' of '<area>' elements is not sanitized when bound with attribute interpolation, 'ngHref' or 'ngAttrHref', so an attacker who controls such a URL can run arbitrary JavaScript in the application's origin when a user clicks the area.\n\n\n\nThis issue affects AngularJS versions 1.0.5 to 1.0.8 and 1.1.3 and greater.\n\n\n\nNote:\n\n\n\nThe AngularJS project was already End-of-Life when this CVE was published and will not receive any updates to address this issue. For more information see the End-of-Life announcement (https://docs.angularjs.org/misc/version-support-status).",
+      "exploited": [],
+      "references": [
+        "https://codepen.io/herodevs/pen/bNWPWog/7e9ec0784b94b5854f9bf217688db877",
+        "https://www.herodevs.com/vulnerability-directory/cve-2026-155758"
+      ],
+      "fetched": "2026-12-21T19:31:18Z"
     },
     {
       "id": "cve:CVE-2026-156045",
@@ -9889,6 +10812,54 @@
       ],
       "fetched": "2026-12-21T19:16:06Z",
       "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-141821",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-141821",
+      "status": "Analyzed",
+      "published": "2026-12-09T07:21:42.930",
+      "last_modified": "2026-12-21T19:18:46.400",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-367"
+      ],
+      "cpes": [
+        "google:chrome"
+      ],
+      "description": "Race condition in V8 in Google Chrome prior to 158.0.8127.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: Medium)",
+      "exploited": [],
+      "references": [
+        "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html",
+        "https://issues.chromium.org/issues/581436208"
+      ],
+      "fetched": "2026-12-21T19:31:18Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-147203",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-147203",
+      "status": "Received",
+      "published": "2026-12-21T19:18:48.020",
+      "last_modified": "2026-12-21T19:18:48.020",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-287"
+      ],
+      "cpes": [],
+      "description": "The Active Directory Integration / LDAP Integration WordPress plugin before 5.4.7 does not verify that the directory entry a user authenticates against belongs to the WordPress account it then logs them into, allowing anyone who holds a directory entry whose configured login attribute matches another WordPress user's login or email to log in as that user, including an administrator, and to overwrite that account's email address. Exploitation depends on a directory in which such a colliding entry can exist.",
+      "exploited": [],
+      "references": [
+        "https://wpscan.com/vulnerability/f6ff68ba-4b00-4965-8cb6-7fb0130080d9/"
+      ],
+      "fetched": "2026-12-21T19:31:18Z"
     },
     {
       "id": "cve:CVE-2026-108369",
@@ -11097,6 +12068,116 @@
       "fetched": "2026-12-21T18:31:21Z"
     },
     {
+      "id": "cve:CVE-2026-149114",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-149114",
+      "status": "Received",
+      "published": "2026-12-21T19:18:52.260",
+      "last_modified": "2026-12-21T19:18:52.260",
+      "cvss": 7.2,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-94"
+      ],
+      "cpes": [],
+      "description": "The atec Debug WordPress plugin before 1.2.40 does not escape or validate the memory limit value it writes into wp-config.php, and does not restrict that write to super administrators, allowing the administrator of a single site in a multisite network to inject PHP code that runs across the whole network.",
+      "exploited": [],
+      "references": [
+        "https://wpscan.com/vulnerability/98038d75-34bd-451f-a0ec-287aad5ac755/"
+      ],
+      "fetched": "2026-12-21T19:31:18Z"
+    },
+    {
+      "id": "cve:CVE-2026-156816",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-156816",
+      "status": "Received",
+      "published": "2026-12-21T19:19:04.070",
+      "last_modified": "2026-12-21T19:19:04.070",
+      "cvss": 7.2,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-78"
+      ],
+      "cpes": [],
+      "description": "A malicious actor with access to the network and high privileges could exploit a Command Injection vulnerability found in UniFi Mobile Routers to escalate privileges on the device.",
+      "exploited": [],
+      "references": [
+        "https://community.ui.com/releases/Security-Advisory-Bulletin-074/54fce862-9199-4e30-aa8d-25099f0073e8"
+      ],
+      "fetched": "2026-12-21T19:31:18Z"
+    },
+    {
+      "id": "cve:CVE-2026-156817",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-156817",
+      "status": "Received",
+      "published": "2026-12-21T19:19:04.433",
+      "last_modified": "2026-12-21T19:19:04.433",
+      "cvss": 7.2,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-78"
+      ],
+      "cpes": [],
+      "description": "A malicious actor with access to the network and high privileges could exploit a Command Injection vulnerability found in UniFi Mobile Routers to escalate privileges on the device.",
+      "exploited": [],
+      "references": [
+        "https://community.ui.com/releases/Security-Advisory-Bulletin-074/54fce862-9199-4e30-aa8d-25099f0073e8"
+      ],
+      "fetched": "2026-12-21T19:31:18Z"
+    },
+    {
+      "id": "cve:CVE-2026-156818",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-156818",
+      "status": "Received",
+      "published": "2026-12-21T19:19:04.627",
+      "last_modified": "2026-12-21T19:19:04.627",
+      "cvss": 7.2,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-78"
+      ],
+      "cpes": [],
+      "description": "A malicious actor with access to the network and high privileges could exploit a Command Injection vulnerability found in UniFi Mobile Routers to escalate privileges on the device.",
+      "exploited": [],
+      "references": [
+        "https://community.ui.com/releases/Security-Advisory-Bulletin-074/54fce862-9199-4e30-aa8d-25099f0073e8"
+      ],
+      "fetched": "2026-12-21T19:31:18Z"
+    },
+    {
+      "id": "cve:CVE-2026-156819",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-156819",
+      "status": "Received",
+      "published": "2026-12-21T19:19:04.897",
+      "last_modified": "2026-12-21T19:19:04.897",
+      "cvss": 7.2,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-78"
+      ],
+      "cpes": [],
+      "description": "A malicious actor with access to the network and high privileges could exploit a Command Injection vulnerability found in UniFi Mobile Routers to escalate privileges on the device.",
+      "exploited": [],
+      "references": [
+        "https://community.ui.com/releases/Security-Advisory-Bulletin-074/54fce862-9199-4e30-aa8d-25099f0073e8"
+      ],
+      "fetched": "2026-12-21T19:31:18Z"
+    },
+    {
       "id": "cve:CVE-2026-105462",
       "type": "cve",
       "source": "NVD",
@@ -11996,6 +13077,87 @@
         "https://www.vulncheck.com/advisories/minio-through-release-2025-10-15t17-29-55z-missing-authorization-via-x-minio-fanout-list"
       ],
       "fetched": "2026-12-21T18:31:21Z"
+    },
+    {
+      "id": "cve:CVE-2026-156847",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-156847",
+      "status": "Received",
+      "published": "2026-12-21T19:19:06.140",
+      "last_modified": "2026-12-21T19:19:06.140",
+      "cvss": 7.1,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:A/AC:L/AT:N/PR:N/UI:N/VC:N/VI:L/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-191"
+      ],
+      "cpes": [],
+      "description": "iwd 0.13 through 3.12 contains an integer underflow vulnerability in eap_tls_handle_fragmented_request() that allows rogue network operators to write outside a heap reassembly buffer. Attackers operating a rogue access point or authentication server can send an L-flagged fragment under four bytes before credential checks, corrupting root iwd daemon memory and crashing it.",
+      "exploited": [],
+      "references": [
+        "https://git.kernel.org/pub/scm/network/wireless/iwd.git/tree/src/eap-tls-common.c?h=3.12#n474",
+        "https://git.kernel.org/pub/scm/network/wireless/iwd.git/tree/src/eap-tls-common.c?h=3.12#n591",
+        "https://lore.kernel.org/iwd/179704780344.2433035.9175528578619111859@uc.surf/",
+        "https://patchwork.kernel.org/project/iwd/patch/179704780344.2433035.9175528578619111859@uc.surf/",
+        "https://www.vulncheck.com/advisories/iwd-0.13-through-3.12-heap-out-of-bounds-write-via-eap-tls-fragment-length-underflow"
+      ],
+      "fetched": "2026-12-21T19:31:18Z"
+    },
+    {
+      "id": "cve:CVE-2026-156848",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-156848",
+      "status": "Deferred",
+      "published": "2026-12-21T19:19:06.327",
+      "last_modified": "2026-12-21T19:19:06.490",
+      "cvss": 7.1,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-863"
+      ],
+      "cpes": [],
+      "description": "Dolibarr ERP CRM before 24.0.0 contains an incorrect authorization vulnerability in DocumentsApi::post() that ignores the accessallowed result of dol_check_secure_access_document() for the POST /documents/upload endpoint. Authenticated API users lacking a module's create right, such as read-only proposal users, can write or overwrite files in that module's document directories.",
+      "exploited": [],
+      "references": [
+        "https://github.com/Dolibarr/dolibarr/blob/21.0.4/htdocs/api/class/api_documents.class.php#L815-L818",
+        "https://github.com/Dolibarr/dolibarr/blob/21.0.4/htdocs/api/class/api_documents.class.php#L837-L840",
+        "https://github.com/Dolibarr/dolibarr/commit/1f217c564c779ca46e2cc06e4ffc59e03211894f",
+        "https://github.com/Dolibarr/dolibarr/pull/39125",
+        "https://github.com/Dolibarr/dolibarr/releases/tag/24.0.0",
+        "https://www.vulncheck.com/advisories/dolibarr-erp-crm-before-24.0.0-incorrect-authorization-via-rest-api-document-upload"
+      ],
+      "fetched": "2026-12-21T19:31:18Z"
+    },
+    {
+      "id": "cve:CVE-2026-156860",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-156860",
+      "status": "Deferred",
+      "published": "2026-12-21T19:19:10.200",
+      "last_modified": "2026-12-21T19:19:10.367",
+      "cvss": 7.1,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-639"
+      ],
+      "cpes": [],
+      "description": "RAGFlow 0.26.0 before 0.27.3 contains an authorization bypass vulnerability in get_document_image() that allows authenticated users to read other tenants' stored objects by supplying a crafted image_id. Attackers holding any session, API, or beta SDK token can specify another tenant's bucket and object key to retrieve their document images and other shared storage objects.",
+      "exploited": [],
+      "references": [
+        "https://github.com/infiniflow/ragflow/blob/v0.27.2/api/apps/restful_apis/document_api.py#L1831-L1867",
+        "https://github.com/infiniflow/ragflow/commit/9ea0246f8d453a144fb4f903d163b2ba6b91ed2c",
+        "https://github.com/infiniflow/ragflow/issues/14763",
+        "https://github.com/infiniflow/ragflow/pull/16080",
+        "https://github.com/infiniflow/ragflow/releases/tag/v0.27.3",
+        "https://www.aeon.fun/security/advisories/ragflow-document-read-cross-tenant-authorization",
+        "https://www.vulncheck.com/advisories/ragflow-0.26.0-before-0.27.3-cross-tenant-object-storage-read-via-documents-images"
+      ],
+      "fetched": "2026-12-21T19:31:18Z"
     },
     {
       "id": "cve:CVE-2026-103759",
@@ -13262,8 +14424,8 @@
     }
   ],
   "counts": {
-    "news": 28,
-    "cve": 512,
+    "news": 29,
+    "cve": 557,
     "osv": 1
   },
   "briefings": []
