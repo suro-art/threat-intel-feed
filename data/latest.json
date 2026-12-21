@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T14:31:20Z",
+  "generated": "2026-12-21T14:46:26Z",
   "window_hours": 24,
   "news": [
     {
@@ -698,6 +698,58 @@
         "https://www.connectwise.com/company/trust/security-bulletins/2026-12-18-r1soft-vulnerability-bulletin"
       ],
       "fetched": "2026-12-20T21:31:18Z"
+    },
+    {
+      "id": "cve:CVE-2026-141796",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-141796",
+      "status": "Analyzed",
+      "published": "2026-12-09T07:21:38.480",
+      "last_modified": "2026-12-21T14:39:07.147",
+      "cvss": 9.6,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-416"
+      ],
+      "cpes": [
+        "google:chrome"
+      ],
+      "description": "Use after free in Skia in Google Chrome on on Android prior to 158.0.8127.107 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+      "exploited": [],
+      "references": [
+        "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html",
+        "https://issues.chromium.org/issues/580859133"
+      ],
+      "fetched": "2026-12-21T14:46:26Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-141809",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-141809",
+      "status": "Analyzed",
+      "published": "2026-12-09T07:21:40.837",
+      "last_modified": "2026-12-21T14:31:21.457",
+      "cvss": 9.6,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-20"
+      ],
+      "cpes": [
+        "google:chrome"
+      ],
+      "description": "Improper input validation in GPU in Google Chrome prior to 158.0.8127.107 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Critical)",
+      "exploited": [],
+      "references": [
+        "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html",
+        "https://issues.chromium.org/issues/577781532"
+      ],
+      "fetched": "2026-12-21T14:46:26Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
       "id": "cve:CVE-2026-153059",
@@ -1709,6 +1761,32 @@
         "https://www.vulncheck.com/advisories/maxun-0.0.28-before-0.1.1-missing-authentication-via-playwright-websocket-endpoint"
       ],
       "fetched": "2026-12-21T10:01:30Z"
+    },
+    {
+      "id": "cve:CVE-2026-141808",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-141808",
+      "status": "Analyzed",
+      "published": "2026-12-09T07:21:40.623",
+      "last_modified": "2026-12-21T14:34:13.953",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-416"
+      ],
+      "cpes": [
+        "google:chrome"
+      ],
+      "description": "Use after free in WebXR in Google Chrome prior to 158.0.8127.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+      "exploited": [],
+      "references": [
+        "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html",
+        "https://issues.chromium.org/issues/569370395"
+      ],
+      "fetched": "2026-12-21T14:46:26Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
       "id": "cve:CVE-2026-107374",
@@ -4578,6 +4656,36 @@
       "fetched": "2026-12-21T10:01:30Z"
     },
     {
+      "id": "cve:CVE-2026-116963",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-116963",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-09T15:18:07.710",
+      "last_modified": "2026-12-21T14:38:15.220",
+      "cvss": 7.7,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:H/VI:H/VA:H/SC:L/SI:L/SA:L/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-180",
+        "CWE-61"
+      ],
+      "cpes": [],
+      "description": "UNIX Symbolic Link (Symlink) Following vulnerability in Erlang OTP ssh (ssh_sftpd module) allows an authenticated SFTP user to read, create, modify, and delete files outside the directory configured with the root option, through a symbolic link inside the root that points outside it.\n\nrelate_file_name/3 in lib/ssh/src/ssh_sftpd.erl enforces the root option on the path string only. It joins the client path with the current directory, removes . and .. components as text, and checks the result with is_within_root/2. The file system then follows symbolic links in that path. Every request that takes a path is affected, except SSH_FXP_REALPATH, which resolves links before the check. An SFTP client cannot create such a link, because SSH_FXP_SYMLINK keeps link targets inside the root, so the link must already exist. Access is limited by the file system permissions of the OS user that runs the Erlang VM.\n\nThis issue affects OTP from OTP 17.0 before OTP 27.3.4.21, OTP 28.5.0.10, and OTP 29.2, corresponding to ssh from 3.0.1 before 5.2.11.16, 5.5.2.9, and 6.1.",
+      "exploited": [],
+      "references": [
+        "https://cna.erlef.org/cves/CVE-2026-116963.html",
+        "https://github.com/erlang/otp/commit/07b8f441ca711f9812fad9e9115bab3c3aa92f79",
+        "https://github.com/erlang/otp/commit/8c3370f524ccc0e474849c1c1bb3d44651308ce6",
+        "https://github.com/erlang/otp/commit/9a3bac890982f735eddb6f63127c7563e81159df",
+        "https://github.com/erlang/otp/commit/dab0724c65aa96a5d1a2fdf3024974a91485e508",
+        "https://github.com/erlang/otp/security/advisories/GHSA-3mmc-xjxm-qx9w",
+        "https://osv.dev/vulnerability/EEF-CVE-2026-116963",
+        "https://www.erlang.org/doc/system/versions.html#order-of-versions"
+      ],
+      "fetched": "2026-12-21T14:46:26Z"
+    },
+    {
       "id": "cve:CVE-2026-155971",
       "type": "cve",
       "source": "NVD",
@@ -6966,6 +7074,43 @@
       "fetched": "2026-12-20T23:31:11Z"
     },
     {
+      "id": "cve:CVE-2026-124110",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-124110",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:20:08.300",
+      "last_modified": "2026-12-21T14:38:54.033",
+      "cvss": 7.0,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-416",
+        "CWE-822"
+      ],
+      "cpes": [
+        "microsoft:windows_10_1607",
+        "microsoft:windows_10_1809",
+        "microsoft:windows_10_21h2",
+        "microsoft:windows_10_22h2",
+        "microsoft:windows_11_24h2",
+        "microsoft:windows_11_25h2",
+        "microsoft:windows_11_26h1",
+        "microsoft:windows_11_26h2",
+        "microsoft:windows_server_2016",
+        "microsoft:windows_server_2019",
+        "microsoft:windows_server_2022",
+        "microsoft:windows_server_2025"
+      ],
+      "description": "Use after free in Windows Diagnostic Policy Service allows an authorized attacker to elevate privileges locally.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124110"
+      ],
+      "fetched": "2026-12-21T14:46:26Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
       "id": "cve:CVE-2026-144631",
       "type": "cve",
       "source": "NVD",
@@ -7070,11 +7215,32 @@
       "fetched": "2026-12-20T21:31:18Z"
     }
   ],
-  "osv": [],
+  "osv": [
+    {
+      "id": "osv:MAL-2026-22176",
+      "type": "osv",
+      "source": "OSV.dev",
+      "osv_id": "MAL-2026-22176",
+      "ecosystem": "npm",
+      "packages": [
+        "@ditthtzyriness/kantor-ai-workspace"
+      ],
+      "malicious": true,
+      "severity": "MALICIOUS",
+      "aliases": [
+        "GHSA-rj48-wfrv-qxh9"
+      ],
+      "title": "Malicious code in @ditthtzyriness/kantor-ai-workspace (npm)",
+      "description": "--- _-= Per source details. Do not edit below this line.=-_ ## Source: ghsa-malware (136a1e80832ca78607fbc47fc69b0d2d67df42ee7c8cc00933ea2992f64c36b5) Any computer that has this package installed or running should be considered fully compromised. All secrets and keys stored on that computer should be rotated immediately from a different computer. The package should be removed, but as full control of the computer may have been given to an outside entity, there is no guarantee that removing the package will remove all malicious software resulting from installing it.",
+      "published": "2026-12-21T14:17:49Z",
+      "url": "https://osv.dev/vulnerability/MAL-2026-22176",
+      "fetched": "2026-12-21T14:46:26Z"
+    }
+  ],
   "counts": {
     "news": 18,
-    "cve": 279,
-    "osv": 0
+    "cve": 284,
+    "osv": 1
   },
   "briefings": []
 }
