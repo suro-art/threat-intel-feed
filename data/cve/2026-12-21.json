@@ -9860,5 +9860,433 @@
       "https://github.com/phaag/nfdump/security/advisories/GHSA-9q9x-c3p9-pp6r"
     ],
     "fetched": "2026-12-21T20:31:21Z"
+  },
+  {
+    "id": "cve:CVE-2026-77230",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-77230",
+    "status": "Awaiting Analysis",
+    "published": "2026-11-25T19:17:39.077",
+    "last_modified": "2026-12-21T21:18:12.760",
+    "cvss": 9.2,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-502"
+    ],
+    "cpes": [],
+    "description": "Camunda 8.8.0 before 8.8.47, 8.9.0 before 8.9.29, 8.10.0 before 8.10.10, and 8.11.0-alpha1 contain an insecure deserialization vulnerability in the persistent web session feature, which stores session attributes as Java-serialized data in secondary storage and deserializes them via an ObjectInputStream without an ObjectInputFilter. Attackers with write access to the web session index, such as an unauthenticated Elasticsearch cluster deployed via Camunda's docker-compose files, can plant a crafted serialized object and trigger deserialization by presenting a matching session cookie, which combined with a gadget chain like the bundled Commons Collections 3.1-RC1 library can lead to code execution as the Camunda service account.",
+    "exploited": [],
+    "references": [
+      "https://codeant.ai/security-research/cve-2026-77230-camunda-8-session-deserialization",
+      "https://github.com/camunda/camunda/commit/5870c91d4ec8c2dae96db60f3261daed2273baf2",
+      "https://github.com/camunda/camunda/commit/82b490cd41a685118b63a378d8963334711b7d8d",
+      "https://github.com/camunda/camunda/commit/aaf0498ec37dc9b43dbbab2616f3bf5303f911ce",
+      "https://github.com/camunda/camunda/commit/fc363d6d0fc7999463f23d98700b292af1737916",
+      "https://github.com/camunda/camunda/releases/tag/8.10.10",
+      "https://github.com/camunda/camunda/releases/tag/8.8.47",
+      "https://github.com/camunda/camunda/releases/tag/8.9.29",
+      "https://www.vulncheck.com/advisories/camunda-8-insecure-deserialization-via-web-session-storage"
+    ],
+    "fetched": "2026-12-21T21:31:18Z",
+    "changes": "disclosure CVE Modified: added Reference; removed Reference"
+  },
+  {
+    "id": "cve:CVE-2026-155034",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-155034",
+    "status": "Received",
+    "published": "2026-12-18T01:17:49.600",
+    "last_modified": "2026-12-21T21:18:03.717",
+    "cvss": 9.1,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [],
+    "description": "Template::Stash::XS versions before 3.107 for Perl read freed memory when code run during a variable lookup frees the value being read.\n\nTemplate::Stash::XS is the default XS implementation of the Template Toolkit variable store.\n\nA lookup can run Perl code, such as an overloaded key object or a code reference in the stash, and that code can free the value being read. The XS stash takes a key's string before its overload code runs, and uses a hash slice's hash, the intermediate values of a dotted variable and the list join separator without holding a reference to them.\n\nReading freed or out-of-bounds memory can crash the rendering process.",
+    "exploited": [],
+    "references": [
+      "https://github.com/abw/Template2/commit/7ffb53cba3c5de55d875d79331be37d4bbab6bcb.patch",
+      "https://github.com/abw/Template2/commit/aa3d8ecc1368a8ad27b96538769198739ceee4d4.patch",
+      "https://github.com/abw/Template2/commit/d3770d605bfedad7aa912af516d81c6e1b476259.patch",
+      "https://metacpan.org/release/ATOOMIC/Template-Toolkit-3.107/changes"
+    ],
+    "fetched": "2026-12-21T21:31:18Z",
+    "changes": "134c704f-9b21-4f2e-91b3-4a467353bcc0 CVE Modified: added CVSS V3.1 score, SSVC"
+  },
+  {
+    "id": "cve:CVE-2026-155035",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-155035",
+    "status": "Received",
+    "published": "2026-12-18T01:17:49.720",
+    "last_modified": "2026-12-21T21:18:03.867",
+    "cvss": 9.8,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-22"
+    ],
+    "cpes": [],
+    "description": "Template::Provider versions before 3.107 for Perl write and load compiled templates outside COMPILE_DIR via parent-directory elements in a template name.\n\nTemplate::Provider loads and compiles templates.\n\nThe compiled file name is the template's path appended to COMPILE_DIR. With ABSOLUTE or RELATIVE enabled, \"..\" elements in a template name are kept, so the compiled Perl is written to, and later loaded from, a path outside COMPILE_DIR.\n\nOn Windows, the RELATIVE check and the redirect filter's parent-directory check look only for \"/\", so names using \"..\\\" or a drive-relative \"C:x\" are not refused.\n\nAn attacker who controls a template name can make the application write compiled Perl outside COMPILE_DIR, and load and run any compiled template file found at the resulting path.",
+    "exploited": [],
+    "references": [
+      "https://github.com/abw/Template2/commit/2ead39ae185a95e500f9bc45348a675edecc678f.patch",
+      "https://github.com/abw/Template2/commit/972ffb44dda5055d97dc5787b7529300d59c063b.patch",
+      "https://github.com/abw/Template2/commit/e54f16a605b15cf393159eb132e186c09d83f149.patch",
+      "https://metacpan.org/release/ATOOMIC/Template-Toolkit-3.107/changes"
+    ],
+    "fetched": "2026-12-21T21:31:18Z",
+    "changes": "134c704f-9b21-4f2e-91b3-4a467353bcc0 CVE Modified: added CVSS V3.1 score, SSVC"
+  },
+  {
+    "id": "cve:CVE-2026-155040",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-155040",
+    "status": "Received",
+    "published": "2026-12-18T01:17:50.147",
+    "last_modified": "2026-12-21T21:18:04.013",
+    "cvss": 9.8,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-470"
+    ],
+    "cpes": [],
+    "description": "Template::Directive versions before 3.107 for Perl allow request data to run Perl through a list value in an interpolated variable name.\n\nTemplate::Directive generates the Perl code for template directives.\n\nThe interpolated form ${name} looks up the value of name and uses it as a variable name. When that value is an array reference, the stash walks it as a variable path of names and arguments instead, so the value chooses which methods are called and with what arguments. A path through the template variable reaches the Template::Document constructor, which compiles Perl from its argument.\n\nAn attacker who can make that value a list, for example through a decoded JSON body, can call methods on template variables with chosen arguments and run Perl with EVAL_PERL disabled.",
+    "exploited": [],
+    "references": [
+      "https://github.com/abw/Template2/commit/1d1a5857bc89c167d3f97554690922d67da89b8f.patch",
+      "https://metacpan.org/release/ATOOMIC/Template-Toolkit-3.107/changes"
+    ],
+    "fetched": "2026-12-21T21:31:18Z",
+    "changes": "134c704f-9b21-4f2e-91b3-4a467353bcc0 CVE Modified: added CVSS V3.1 score, SSVC"
+  },
+  {
+    "id": "cve:CVE-2026-155043",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-155043",
+    "status": "Received",
+    "published": "2026-12-18T01:17:50.463",
+    "last_modified": "2026-12-21T21:18:04.177",
+    "cvss": 7.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-749"
+    ],
+    "cpes": [],
+    "description": "Template::Document versions before 3.107 for Perl allow templates to run Perl and write files with EVAL_PERL disabled via the template variable.\n\nTemplate::Document is the compiled template object, which templates see as the template variable.\n\nA template can call new() and write_perl_file() on that object. new() compiles the Perl source passed as its BLOCK argument, and write_perl_file() writes a Perl file to any path.\n\nA template author can run arbitrary Perl and write files with the permissions of the rendering process.",
+    "exploited": [],
+    "references": [
+      "https://github.com/abw/Template2/commit/f64d1fc98fe179d2823eeef278b1872e2c84403c.patch",
+      "https://metacpan.org/release/ATOOMIC/Template-Toolkit-3.107/changes"
+    ],
+    "fetched": "2026-12-21T21:31:18Z",
+    "changes": "134c704f-9b21-4f2e-91b3-4a467353bcc0 CVE Modified: added CVSS V3.1 score, SSVC"
+  },
+  {
+    "id": "cve:CVE-2026-155046",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-155046",
+    "status": "Received",
+    "published": "2026-12-18T01:17:50.773",
+    "last_modified": "2026-12-21T21:18:04.593",
+    "cvss": 9.1,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H",
+    "cwe": [
+      "CWE-124"
+    ],
+    "cpes": [],
+    "description": "Template::Stash::XS versions before 3.107 for Perl write below the Perl argument stack when method calls fail during a dotted variable lookup.\n\nTemplate::Stash::XS is the default XS implementation of the Template Toolkit variable store.\n\nWhen a method call made during a lookup dies and the stash treats the error as a missing method, it pops a value the failed call never left on the stack. Each such failure lowers the stack pointer by one slot. A long dotted variable over objects whose methods fail this way moves it below the start of the stack, and later pushes write there.\n\nFor long method names the error text the stash compares against is truncated before the package name, so Perl's own missing-method error from an AUTOLOAD that delegates to another object also matches.\n\nA template that looks up such a variable corrupts memory in the rendering process, which can crash it.",
+    "exploited": [],
+    "references": [
+      "https://github.com/abw/Template2/commit/e209a2635c2ebc079736d64aaea02a5fca569947.patch",
+      "https://metacpan.org/release/ATOOMIC/Template-Toolkit-3.107/changes"
+    ],
+    "fetched": "2026-12-21T21:31:18Z",
+    "changes": "134c704f-9b21-4f2e-91b3-4a467353bcc0 CVE Modified: added CVSS V3.1 score, SSVC"
+  },
+  {
+    "id": "cve:CVE-2026-155412",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-155412",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-18T02:17:49.343",
+    "last_modified": "2026-12-21T21:18:04.733",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-841"
+    ],
+    "cpes": [],
+    "description": "Inappropriate implementation in Maglev in Google Chrome prior to 154.0.8037.57 allowed a remote attacker to potentially exploit heap corruption via a crafted HTML page. (Chromium security severity: High)",
+    "exploited": [],
+    "references": [
+      "https://issues.chromium.org/issues/598308171"
+    ],
+    "fetched": "2026-12-21T21:31:18Z",
+    "changes": "134c704f-9b21-4f2e-91b3-4a467353bcc0 CVE Modified: added CVSS V3.1 score, SSVC"
+  },
+  {
+    "id": "cve:CVE-2026-155413",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-155413",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-18T02:17:49.467",
+    "last_modified": "2026-12-21T21:18:04.890",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-841"
+    ],
+    "cpes": [],
+    "description": "Inappropriate implementation in Maglev in Google Chrome prior to 156.0.8078.47 allowed a remote attacker to potentially exploit heap corruption via a crafted HTML page. (Chromium security severity: Medium)",
+    "exploited": [],
+    "references": [
+      "https://issues.chromium.org/issues/561655174"
+    ],
+    "fetched": "2026-12-21T21:31:18Z",
+    "changes": "134c704f-9b21-4f2e-91b3-4a467353bcc0 CVE Modified: added CVSS V3.1 score, SSVC"
+  },
+  {
+    "id": "cve:CVE-2026-114015",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-114015",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-21T21:18:01.520",
+    "last_modified": "2026-12-21T21:18:01.687",
+    "cvss": 8.1,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-295"
+    ],
+    "cpes": [],
+    "description": "A certificate validation issue was addressed with improved certificate validation. This issue is fixed in HomePod Software Version 27.3.1, HomeView Software Version 27.3.1, Safari 27.3.1, iOS 18.7.13 and iPadOS 18.7.13, iOS 27.3.1 and iPadOS 27.3.1, iPadOS 17.7.12, iPadOS 26.7.5, macOS Golden Gate 27.3.1, macOS Sequoia 15.8.4, macOS Sequoia 15.8.5, macOS Sonoma 14.8.10, macOS Tahoe 26.7.5, tvOS 27.3.1, visionOS 27.3.1, watchOS 26.6.2, watchOS 27.3.1. An attacker in a privileged network position may be able to intercept network traffic.",
+    "exploited": [],
+    "references": [
+      "https://support.apple.com/en-us/150145",
+      "https://support.apple.com/en-us/150281",
+      "https://support.apple.com/en-us/150282",
+      "https://support.apple.com/en-us/150283",
+      "https://support.apple.com/en-us/150284",
+      "https://support.apple.com/en-us/150285",
+      "https://support.apple.com/en-us/150286",
+      "https://support.apple.com/en-us/150287",
+      "https://support.apple.com/en-us/150288",
+      "https://support.apple.com/en-us/150289"
+    ],
+    "fetched": "2026-12-21T21:31:18Z"
+  },
+  {
+    "id": "cve:CVE-2026-119752",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-119752",
+    "status": "Received",
+    "published": "2026-12-21T21:18:01.747",
+    "last_modified": "2026-12-21T21:18:01.747",
+    "cvss": 8.2,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-121"
+    ],
+    "cpes": [],
+    "description": "NASA Trick through 25.2.0 contains a stack-based buffer overflow vulnerability in the JSON Variable Server, where Trick::JSONVariableServerThread::parse_request() parses data received from the network with sscanf(\"%s %s\") into fixed-size stack buffers of 32 and 512 bytes without field width limits. Unauthenticated remote attackers who can reach the JSON Variable Server port can send a single oversized request to overflow the stack buffers and crash the simulation, causing a denial of service. Only simulations built with TRICK_JSON_VARIABLE_SERVER defined in their S_define include the affected component.",
+    "exploited": [],
+    "references": [
+      "https://github.com/nasa/trick/blob/b9b058529f4d3c2ebc5afe8d40237022929a395d/trick_source/sim_services/JSONVariableServer/JSONVariableServerThread.cpp#L96-L104",
+      "https://github.com/nasa/trick/issues/2324",
+      "https://www.vulncheck.com/advisories/nasa-trick-through-25.2.0-stack-based-buffer-overflow-in-json-variable-server-parse-request"
+    ],
+    "fetched": "2026-12-21T21:31:18Z"
+  },
+  {
+    "id": "cve:CVE-2026-144748",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-144748",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-21T21:18:02.270",
+    "last_modified": "2026-12-21T21:18:02.430",
+    "cvss": 7.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-22"
+    ],
+    "cpes": [],
+    "description": "A flaw was found in dnf5. The dnf5daemon-server D-Bus service, used by GNOME Software, performs no authorization when opening a session, accepts a caller-supplied repository variable, and skips the authorization check on download-only offline transactions. As a result, a local unprivileged user can make the root daemon load and store attacker-controlled repository metadata during an offline transaction. When libdnf5 stores environment group (comps) definitions from that metadata, it constructs the output file path from a group ID without validation and follows symlinks when writing, allowing arbitrary files to be overwritten with root privileges and resulting in local privilege escalation to root. The libdnf5 write can also be triggered by any repository whose comps metadata is loaded during an offline transaction, including in administrator-authorized updates. Systems shipping the affected dnf5 packages, including default Fedora Workstation installations, are affected.",
+    "exploited": [],
+    "references": [
+      "https://access.redhat.com/security/cve/CVE-2026-144748",
+      "https://bugzilla.redhat.com/show_bug.cgi?id=2598317",
+      "https://github.com/rpm-software-management/dnf5/commit/6fdd519b3a40e01e5f3ff10ff883cca6a40d6fe4",
+      "https://github.com/rpm-software-management/dnf5/commit/741e6601b439a1264cf84e1976b87c55b35f3bc3"
+    ],
+    "fetched": "2026-12-21T21:31:18Z"
+  },
+  {
+    "id": "cve:CVE-2026-144981",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-144981",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-21T21:18:02.460",
+    "last_modified": "2026-12-21T21:18:02.600",
+    "cvss": 7.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-862"
+    ],
+    "cpes": [],
+    "description": "A flaw was found in dnf5. The dnf5daemon-server do_transaction D-Bus method skips authorization checks when the transaction is marked download-only, even when it stages an offline update, and the staged transaction is not bound to the user who prepared it. A local unprivileged user can exploit this to choose the packages that the next offline system update installs with root privileges at boot, without a password. When dnf5 executes the staged transaction, it installs the packages with OpenPGP signature checks disabled, so they are never signature-verified. This can lead to a full system compromise, for example by installing an older, vulnerable version of a package. Systems shipping the affected dnf5 packages, including default Fedora Workstation installations, are affected.",
+    "exploited": [],
+    "references": [
+      "https://access.redhat.com/security/cve/CVE-2026-144981",
+      "https://bugzilla.redhat.com/show_bug.cgi?id=2598306",
+      "https://github.com/rpm-software-management/dnf5/commit/ca3b3c52c41ae905ae52aa75a80bd4f11c5ac138"
+    ],
+    "fetched": "2026-12-21T21:31:18Z"
+  },
+  {
+    "id": "cve:CVE-2026-145459",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-145459",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-21T21:18:02.827",
+    "last_modified": "2026-12-21T21:18:02.963",
+    "cvss": 7.0,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-89"
+    ],
+    "cpes": [],
+    "description": "The issue was addressed by restricting folders where SQLite databases are processed during backup. This issue is fixed in iOS 27.3.1 and iPadOS 27.3.1. Processing a maliciously crafted SQLite database may lead to arbitrary code execution. Apple is aware of a report that this issue may have been exploited in an extremely sophisticated attack against specific targeted individuals on versions of iOS before iOS 27.3.",
+    "exploited": [
+      "exploited"
+    ],
+    "references": [
+      "https://support.apple.com/en-us/150281"
+    ],
+    "fetched": "2026-12-21T21:31:18Z"
+  },
+  {
+    "id": "cve:CVE-2026-70625",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-70625",
+    "status": "Received",
+    "published": "2026-12-21T21:18:11.910",
+    "last_modified": "2026-12-21T21:18:11.910",
+    "cvss": 9.2,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-1188"
+    ],
+    "cpes": [],
+    "description": "Teable self-hosted 1.7.0 through 1.10.0, including release build release.2026-12-19T13-35-10Z.4428, contains an insecure default initialization vulnerability in the backend authentication configuration that allows unauthenticated remote attackers to forge valid authentication tokens. When neither BACKEND_JWT_SECRET nor SECRET_KEY is set, the backend signs and verifies JWTs with a built-in secret that is published in the project's public source code, and the instance starts with only a log warning. The vendor's standalone Docker example ships with SECRET_KEY commented out. An attacker who knows a valid user ID or base ID can sign a token with the public secret to impersonate that user, including an instance administrator, or to obtain owner permissions on that base, allowing them to read, modify, and delete its data.",
+    "exploited": [],
+    "references": [
+      "https://github.com/teableio/teable/blob/b51c9ef9fcd6a5a179ff3d1dd3f51ff29ac0b4cb/apps/nestjs-backend/src/configs/secrets/resolve-secret.ts#L32-L41",
+      "https://github.com/teableio/teable/blob/b51c9ef9fcd6a5a179ff3d1dd3f51ff29ac0b4cb/apps/nestjs-backend/src/configs/secrets/secret-specs.ts#L107-L113",
+      "https://github.com/teableio/teable/blob/b51c9ef9fcd6a5a179ff3d1dd3f51ff29ac0b4cb/dockers/examples/standalone/.env#L16-L23",
+      "https://help.teable.ai/en/deploy/env#secrets-and-rotation",
+      "https://www.vulncheck.com/advisories/teable-1.7.0-through-1.10.0-authentication-bypass-via-built-in-default-jwt-signing-secret"
+    ],
+    "fetched": "2026-12-21T21:31:18Z"
+  },
+  {
+    "id": "cve:CVE-2026-75585",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-75585",
+    "status": "Received",
+    "published": "2026-12-21T21:18:12.117",
+    "last_modified": "2026-12-21T21:18:12.117",
+    "cvss": 8.2,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-197"
+    ],
+    "cpes": [],
+    "description": "NASA CryptoLib 1.4.3 through 1.5.2 contains a heap-based buffer overflow vulnerability in base64Decode() in the KMC crypto service client (src/crypto/kmc/base64.c), where the expected decoded length and the destination buffer size are stored in 16-bit unsigned integers, so the bounds check added as the fix for CVE-2026-22697 is computed on truncated values and the decode loop itself is not bounded by the buffer size. Attackers who control the KMC service response can supply base64ciphertext or base64cleartext values whose decoded length exceeds 65535 bytes to pass the check and write tens of kilobytes of attacker-controlled data past the end of a small heap buffer in cryptography_encrypt(), cryptography_decrypt(), cryptography_aead_encrypt() or cryptography_aead_decrypt(), crashing the process. The affected code is only compiled when CryptoLib is built with the non-default CRYPTO_KMC option, and exploitation requires an attacker who controls the KMC service HTTP response, such as a malicious or compromised KMC crypto service or a network attacker in deployments that disable TLS certificate and hostname verification.",
+    "exploited": [],
+    "references": [
+      "https://github.com/nasa/CryptoLib/blob/c216ede78b2f51b42838b13955602c0b481b53c2/src/crypto/kmc/base64.c#L177-L266",
+      "https://github.com/nasa/CryptoLib/commit/d65a49ab55e31ab68b38ad233fe0563f9a82b704",
+      "https://github.com/nasa/CryptoLib/security/advisories/GHSA-qjx3-83jh-2jc4",
+      "https://www.vulncheck.com/advisories/nasa-cryptolib-1.4.3-through-1.5.2-heap-buffer-overflow-in-kmc-base64decode-via-16-bit-length-truncation"
+    ],
+    "fetched": "2026-12-21T21:31:18Z"
+  },
+  {
+    "id": "cve:CVE-2026-76064",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-76064",
+    "status": "Received",
+    "published": "2026-12-21T21:18:12.313",
+    "last_modified": "2026-12-21T21:18:12.313",
+    "cvss": 8.2,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-122"
+    ],
+    "cpes": [],
+    "description": "NASA CryptoLib 1.2.2 through 1.5.2 contains a heap-based buffer overflow vulnerability in base64urlDecode() in the KMC crypto service client (src/crypto/kmc/base64url.c), which decodes the initialVector value from the KMC encrypt response metadata into a heap buffer of (iv_len * 2 + 1) bytes without enforcing the buffer size. Versions before 1.5.1 have no destination size check at all, and the check added in 1.5.1 subtracts the count of trailing '=' characters a second time after stripping them, so appended padding lowers the expected length below the buffer size. Attackers who control the KMC service response can supply an oversized initialVector value to write over 100 bytes of attacker-controlled data past the end of the IV buffer in cryptography_encrypt() or cryptography_aead_encrypt(), crashing the process. The affected code is only compiled when CryptoLib is built with the non-default CRYPTO_KMC option, and exploitation requires an attacker who controls the KMC service HTTP response, such as a malicious or compromised KMC crypto service or a network attacker in deployments that disable TLS certificate and hostname verification.",
+    "exploited": [],
+    "references": [
+      "https://github.com/nasa/CryptoLib/blob/c216ede78b2f51b42838b13955602c0b481b53c2/src/crypto/kmc/base64url.c#L204-L304",
+      "https://github.com/nasa/CryptoLib/commit/d65a49ab55e31ab68b38ad233fe0563f9a82b704",
+      "https://www.vulncheck.com/advisories/nasa-cryptolib-1.2.2-through-1.5.2-heap-buffer-overflow-in-kmc-base64urldecode"
+    ],
+    "fetched": "2026-12-21T21:31:18Z"
+  },
+  {
+    "id": "cve:CVE-2026-97695",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-97695",
+    "status": "Received",
+    "published": "2026-12-21T21:18:13.370",
+    "last_modified": "2026-12-21T21:18:13.370",
+    "cvss": 8.1,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:H",
+    "cwe": [
+      "CWE-863"
+    ],
+    "cpes": [],
+    "description": "Scrumboy is self-hosted project management software for tracking work on boards, collaborating with teams, and automating workflows. In versions 3.22.5 and prior, Scrumboy's temporary-board claim handler checks an owner field that is unset at creation instead of checking the recorded creator. An authenticated user who knows another user's board identifier can claim it as a permanent project, take ownership, and lock the original creator out. The issue has been resolved in version 3.22.6.",
+    "exploited": [],
+    "references": [
+      "https://github.com/markrai/scrumboy/commit/ad6ed396cbc04f887bb8ac082e482114f366f3fb",
+      "https://github.com/markrai/scrumboy/releases/tag/v3.22.6",
+      "https://github.com/markrai/scrumboy/security/advisories/GHSA-vph4-pmmh-ch6x"
+    ],
+    "fetched": "2026-12-21T21:31:18Z"
   }
 ]
