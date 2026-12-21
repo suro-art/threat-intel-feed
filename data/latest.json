@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T19:31:18Z",
+  "generated": "2026-12-21T19:46:11Z",
   "window_hours": 24,
   "news": [
     {
@@ -9764,6 +9764,42 @@
       "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
+      "id": "cve:CVE-2026-142679",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-142679",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:23:23.580",
+      "last_modified": "2026-12-21T19:38:08.797",
+      "cvss": 7.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-122"
+      ],
+      "cpes": [
+        "microsoft:windows_10_1607",
+        "microsoft:windows_10_1809",
+        "microsoft:windows_10_21h2",
+        "microsoft:windows_10_22h2",
+        "microsoft:windows_11_24h2",
+        "microsoft:windows_11_25h2",
+        "microsoft:windows_11_26h1",
+        "microsoft:windows_11_26h2",
+        "microsoft:windows_server_2016",
+        "microsoft:windows_server_2019",
+        "microsoft:windows_server_2022",
+        "microsoft:windows_server_2025"
+      ],
+      "description": "Heap-based buffer overflow in Windows Print Spooler Components allows an authorized attacker to elevate privileges locally.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142679"
+      ],
+      "fetched": "2026-12-21T19:46:11Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
       "id": "cve:CVE-2026-156112",
       "type": "cve",
       "source": "NVD",
@@ -14297,6 +14333,71 @@
       "fetched": "2026-12-21T18:31:21Z"
     },
     {
+      "id": "cve:CVE-2026-135321",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-135321",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:22:30.690",
+      "last_modified": "2026-12-21T19:40:32.297",
+      "cvss": 7.0,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-77"
+      ],
+      "cpes": [
+        "microsoft:windows_server_2016",
+        "microsoft:windows_server_2019",
+        "microsoft:windows_server_2022",
+        "microsoft:windows_server_2025"
+      ],
+      "description": "Improper neutralization of special elements used in a command ('command injection') in Windows File Server Resource Management Service allows an authorized attacker to elevate privileges locally.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135321"
+      ],
+      "fetched": "2026-12-21T19:46:11Z",
+      "changes": "NVD Initial Analysis: added CVSS V3.1 score, affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-135322",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-135322",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:22:30.877",
+      "last_modified": "2026-12-21T19:39:19.550",
+      "cvss": 7.0,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-416",
+        "CWE-822"
+      ],
+      "cpes": [
+        "microsoft:windows_10_1607",
+        "microsoft:windows_10_1809",
+        "microsoft:windows_10_21h2",
+        "microsoft:windows_10_22h2",
+        "microsoft:windows_11_24h2",
+        "microsoft:windows_11_25h2",
+        "microsoft:windows_11_26h1",
+        "microsoft:windows_11_26h2",
+        "microsoft:windows_server_2016",
+        "microsoft:windows_server_2019",
+        "microsoft:windows_server_2022",
+        "microsoft:windows_server_2025"
+      ],
+      "description": "Use after free in Windows Routing and Remote Access Service (RRAS) allows an authorized attacker to elevate privileges locally.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135322"
+      ],
+      "fetched": "2026-12-21T19:46:11Z",
+      "changes": "NVD Initial Analysis: added CVSS V3.1 score, affected products (CPE), reference tags"
+    },
+    {
       "id": "cve:CVE-2026-144631",
       "type": "cve",
       "source": "NVD",
@@ -14425,7 +14526,7 @@
   ],
   "counts": {
     "news": 29,
-    "cve": 557,
+    "cve": 560,
     "osv": 1
   },
   "briefings": []
