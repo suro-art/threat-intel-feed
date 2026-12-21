@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T15:16:00Z",
+  "generated": "2026-12-21T15:31:23Z",
   "window_hours": 24,
   "news": [
     {
@@ -276,6 +276,32 @@
         "Security"
       ],
       "fetched": "2026-12-21T15:16:00Z"
+    },
+    {
+      "id": "news:5a3717a4d30f89e0",
+      "type": "news",
+      "source": "BleepingComputer",
+      "title": "Coinbase data breach exposes customer KYC verification information",
+      "url": "https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/",
+      "published": "2026-12-21T15:26:55Z",
+      "summary": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers who hacked identity verification service provider AU10TIX stole some of its customers' KYC (Know Your Customer) verification information. [...]",
+      "exploited": [],
+      "tags": [
+        "Security"
+      ],
+      "fetched": "2026-12-21T15:31:23Z"
+    },
+    {
+      "id": "news:d25667245801918d",
+      "type": "news",
+      "source": "The Hacker News",
+      "title": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+      "url": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
+      "published": "2026-12-21T15:10:41Z",
+      "summary": "Somewhere in an old database, a security bug survived for 24 years. That's a long time for something nobody wants to find. And now that it's public, people are already poking at it. The newer stuff isn't much more reassuring. A job interview can end in a company breach. An official software download can come with malware. Even a simple friend request can put a phone at risk without the owner",
+      "exploited": [],
+      "tags": [],
+      "fetched": "2026-12-21T15:31:23Z"
     },
     {
       "id": "news:64c9a29ff2bc00dc",
@@ -1953,6 +1979,32 @@
         "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-45590"
       ],
       "fetched": "2026-12-21T15:01:40Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-141817",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-141817",
+      "status": "Analyzed",
+      "published": "2026-12-09T07:21:42.147",
+      "last_modified": "2026-12-21T15:17:41.947",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-416"
+      ],
+      "cpes": [
+        "google:chrome"
+      ],
+      "description": "Use after free in Paint in Google Chrome prior to 158.0.8127.107 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+      "exploited": [],
+      "references": [
+        "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html",
+        "https://issues.chromium.org/issues/584385833"
+      ],
+      "fetched": "2026-12-21T15:31:23Z",
       "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
@@ -7560,8 +7612,8 @@
     }
   ],
   "counts": {
-    "news": 19,
-    "cve": 296,
+    "news": 21,
+    "cve": 297,
     "osv": 1
   },
   "briefings": []
