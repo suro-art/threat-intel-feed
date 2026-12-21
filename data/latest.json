@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T09:31:18Z",
+  "generated": "2026-12-21T09:46:00Z",
   "window_hours": 24,
   "news": [
     {
@@ -1158,6 +1158,57 @@
       "fetched": "2026-12-21T09:16:02Z"
     },
     {
+      "id": "cve:CVE-2026-142181",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-142181",
+      "status": "Deferred",
+      "published": "2026-12-02T17:17:38.643",
+      "last_modified": "2026-12-21T09:34:36.420",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-215"
+      ],
+      "cpes": [],
+      "description": "Dgraph 25.4.0 before 25.5.2 contains an information disclosure vulnerability that allows unauthenticated remote attackers to read the Zero admin token by querying unsanitized /debug/pprof/cmdline and /debug/vars handlers. Attackers can extract the --security token from the exposed command line and call protected endpoints such as /removeNode, /moveTablet, /assign, and /state to disrupt or reconfigure the cluster.",
+      "exploited": [],
+      "references": [
+        "https://github.com/dgraph-io/dgraph/blob/v25.5.1/dgraph/cmd/alpha/run.go#L609-L611",
+        "https://github.com/dgraph-io/dgraph/blob/v25.5.1/dgraph/cmd/zero/run.go#L320-L330",
+        "https://github.com/dgraph-io/dgraph/blob/v25.5.1/x/server.go#L98-L140",
+        "https://github.com/dgraph-io/dgraph/releases/tag/v25.5.2",
+        "https://www.vulncheck.com/advisories/dgraph-25.4.0-through-25.5.1-zero-admin-token-disclosure-via-debug-endpoints"
+      ],
+      "fetched": "2026-12-21T09:46:00Z",
+      "changes": "disclosure CVE Modified: changed description; added Affected, Reference"
+    },
+    {
+      "id": "cve:CVE-2026-144471",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-144471",
+      "status": "Received",
+      "published": "2026-12-21T09:37:40.833",
+      "last_modified": "2026-12-21T09:37:40.833",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-22"
+      ],
+      "cpes": [],
+      "description": "dcm4che through 5.35.2 contains a path traversal vulnerability in the StoreSCP tool (org.dcm4che3.tool.storescp.StoreSCP in dcm4che-tool-storescp) that, when no --filepath format is configured, uses the Affected SOP Instance UID from a C-STORE request as the file name under the storage directory without validating it. Remote unauthenticated attackers who can open a DICOM association to StoreSCP can send a C-STORE request whose Affected SOP Instance UID contains ../ sequences to create or overwrite arbitrary files with the privileges of the StoreSCP process.",
+      "exploited": [],
+      "references": [
+        "https://github.com/dcm4che/dcm4che",
+        "https://github.com/dcm4che/dcm4che/commit/271b9050cc7855817f681e81341828b77752a8fc",
+        "https://github.com/dcm4che/dcm4che/issues/1616"
+      ],
+      "fetched": "2026-12-21T09:46:00Z"
+    },
+    {
       "id": "cve:CVE-2026-107374",
       "type": "cve",
       "source": "NVD",
@@ -1510,6 +1561,30 @@
         "https://www.mediatek.com/product-security-bulletin/December-2026"
       ],
       "fetched": "2026-12-20T23:31:11Z"
+    },
+    {
+      "id": "cve:CVE-2026-149145",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-149145",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-21T09:42:34.267",
+      "last_modified": "2026-12-21T09:42:34.430",
+      "cvss": 8.7,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:N",
+      "cwe": [
+        "CWE-269",
+        "CWE-863"
+      ],
+      "cpes": [],
+      "description": "Velociraptor allows a child org's administrator to impersonate any user in their own org. This allows the child org administrator to impersonate an org administrator, and then further escalate access to other orgs which this org administrator has access to.",
+      "exploited": [],
+      "references": [
+        "http://docs.velociraptor.app/announcements/advisories/cve-2026-149145",
+        "https://github.com/Velocidex/velociraptor/commit/d83615ee908ad785141f6f14619b91fe5eb751dc"
+      ],
+      "fetched": "2026-12-21T09:46:00Z"
     },
     {
       "id": "cve:CVE-2026-102575",
@@ -4567,6 +4642,29 @@
       "fetched": "2026-12-21T09:16:02Z"
     },
     {
+      "id": "cve:CVE-2026-142001",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-142001",
+      "status": "Received",
+      "published": "2026-12-21T09:34:24.193",
+      "last_modified": "2026-12-21T09:34:24.193",
+      "cvss": 7.1,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-611"
+      ],
+      "cpes": [],
+      "description": "The legacy TEI import format (dkpro-core-tei, \"TEI P5 XML (legacy)\") parsed uploaded XML without disabling DTDs and external entities. This format is enabled by default. A user who can import documents into a project (a project manager, which includes any user allowed to create projects) could upload a TEI file that references external entities. That gave them:\n\n\n\n- File disclosure: the server reads local files, including application configuration such as settings.properties, and they can be retrieved by exporting the document in another format.\n\n\n\n- Server-side request forgery (SSRF): the server fetches attacker-chosen URLs, for example internal services or cloud metadata endpoints.\n\n\n\n- Denial of service: through entity expansion.\n\n\n\nFixed in 42.4. Published as GitHub Security Advisory GHSA-wqjh-66mq-3fwh.",
+      "exploited": [],
+      "references": [
+        "https://github.com/eclipse-inception/inception/security/advisories/GHSA-wqjh-66mq-3fwh",
+        "https://gitlab.eclipse.org/security/cve-assignment/-/work_items/676"
+      ],
+      "fetched": "2026-12-21T09:46:00Z"
+    },
+    {
       "id": "cve:CVE-2026-103759",
       "type": "cve",
       "source": "NVD",
@@ -5346,7 +5444,7 @@
   "osv": [],
   "counts": {
     "news": 6,
-    "cve": 220,
+    "cve": 224,
     "osv": 0
   },
   "briefings": []
