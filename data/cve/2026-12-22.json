@@ -1748,5 +1748,282 @@
       "https://bugzilla.redhat.com/show_bug.cgi?id=2602013"
     ],
     "fetched": "2026-12-22T11:31:15Z"
+  },
+  {
+    "id": "cve:CVE-2026-95466",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-95466",
+    "status": "Received",
+    "published": "2026-12-22T05:20:10.250",
+    "last_modified": "2026-12-22T12:19:25.600",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-1188"
+    ],
+    "cpes": [],
+    "description": "In ProcessReceiveSecurity of src/core/mac/mac.cpp, there is a possible authentication bypass due to an insecure default all-zero Key Encryption Key (KEK) accepted for IEEE 802.15.4 KeyIdMode0 frames without checking whether commissioning is active or the KEK is set. This could lead to adjacent network escalation of privilege onto the Thread mesh with no additional execution privileges needed. User interaction is not needed for exploitation.",
+    "exploited": [],
+    "references": [
+      "https://support.google.com/product-documentation/answer/19043319"
+    ],
+    "fetched": "2026-12-22T12:31:20Z"
+  },
+  {
+    "id": "cve:CVE-2025-71487",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2025-71487",
+    "status": "Received",
+    "published": "2026-12-22T12:19:16.647",
+    "last_modified": "2026-12-22T12:19:16.647",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-125"
+    ],
+    "cpes": [],
+    "description": "Qicosmos iguana before 1.2.0 contains an out-of-bounds read vulnerability in can_follow_number() and is_numeric() caused by sign-extending signed char lookup table indexes. Attackers can supply JSON with a byte of 0x80 or above following a number, parsed via iguana::from_json(), to trigger a wild read that crashes the application.",
+    "exploited": [],
+    "references": [
+      "https://github.com/qicosmos/iguana/blob/1.1.0/iguana/json_reader.hpp#L81-L92",
+      "https://github.com/qicosmos/iguana/blob/1.1.0/iguana/json_util.hpp#L193-L238",
+      "https://github.com/qicosmos/iguana/commit/4d0fe86add0783b9edaaaa5b645d5d35ad8bf949",
+      "https://github.com/qicosmos/iguana/issues/368",
+      "https://github.com/qicosmos/iguana/releases/tag/1.2.0",
+      "https://www.vulncheck.com/advisories/iguana-before-1.2.0-out-of-bounds-read-via-can-follow-number"
+    ],
+    "fetched": "2026-12-22T12:31:20Z"
+  },
+  {
+    "id": "cve:CVE-2025-71504",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2025-71504",
+    "status": "Received",
+    "published": "2026-12-22T12:19:17.767",
+    "last_modified": "2026-12-22T12:19:17.767",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-127"
+    ],
+    "cpes": [],
+    "description": "Qicosmos iguana before 1.2.0 contains a buffer under-read vulnerability in yaml_skip_till() in iguana/yaml_util.hpp that reads *(it - 2) without bounds checking. Attackers can supply a YAML document with ':' at the first key position to iguana::from_yaml() to trigger a heap read before the buffer, crashing the application.",
+    "exploited": [],
+    "references": [
+      "https://github.com/qicosmos/iguana/blob/1.1.0/iguana/yaml_reader.hpp#L549-L554",
+      "https://github.com/qicosmos/iguana/blob/1.1.0/iguana/yaml_util.hpp#L50-L86",
+      "https://github.com/qicosmos/iguana/commit/4d0fe86add0783b9edaaaa5b645d5d35ad8bf949",
+      "https://github.com/qicosmos/iguana/issues/370",
+      "https://github.com/qicosmos/iguana/releases/tag/1.2.0",
+      "https://www.vulncheck.com/advisories/qicosmos-iguana-before-1.2.0-buffer-under-read-via-yaml-skip-till"
+    ],
+    "fetched": "2026-12-22T12:31:20Z"
+  },
+  {
+    "id": "cve:CVE-2025-71505",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2025-71505",
+    "status": "Received",
+    "published": "2026-12-22T12:19:17.967",
+    "last_modified": "2026-12-22T12:19:17.967",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-125"
+    ],
+    "cpes": [],
+    "description": "iguana before 1.2.0 contains an out-of-bounds read vulnerability in parse_escape_str() and yaml_parse_value() in iguana/yaml_reader.hpp that fail to check iterator bounds and quoted scalar length. Attackers can supply a YAML document with a crafted quoted string, such as a lone double quote, to iguana::from_yaml() to trigger a heap read past the input buffer and crash the application.",
+    "exploited": [],
+    "references": [
+      "https://github.com/qicosmos/iguana/blob/1.1.0/iguana/yaml_reader.hpp#L146-L180",
+      "https://github.com/qicosmos/iguana/blob/1.1.0/iguana/yaml_reader.hpp#L32-L83",
+      "https://github.com/qicosmos/iguana/commit/4d0fe86add0783b9edaaaa5b645d5d35ad8bf949",
+      "https://github.com/qicosmos/iguana/issues/371",
+      "https://github.com/qicosmos/iguana/releases/tag/1.2.0",
+      "https://www.vulncheck.com/advisories/iguana-before-1.2.0-out-of-bounds-read-via-parse-escape-str-in-yaml-reader-hpp"
+    ],
+    "fetched": "2026-12-22T12:31:20Z"
+  },
+  {
+    "id": "cve:CVE-2026-11599",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-11599",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-22T12:19:18.833",
+    "last_modified": "2026-12-22T12:19:19.000",
+    "cvss": 9.9,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-918"
+    ],
+    "cpes": [],
+    "description": "A flaw was found in the Red Hat OpenShift AI (RHOAI) odh-model-controller. This controller processes a URL annotation from InferenceService resources without proper validation. A user with standard edit permissions can exploit this by setting the annotation to an attacker-controlled URL. This action causes the controller to send its Service Account (SA) bearer token to the attacker, enabling privilege escalation to cluster-admin with cluster-wide impact.",
+    "exploited": [],
+    "references": [
+      "https://access.redhat.com/security/cve/CVE-2026-11599",
+      "https://bugzilla.redhat.com/show_bug.cgi?id=2486182"
+    ],
+    "fetched": "2026-12-22T12:31:20Z"
+  },
+  {
+    "id": "cve:CVE-2026-154712",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-154712",
+    "status": "Received",
+    "published": "2026-12-22T12:19:20.983",
+    "last_modified": "2026-12-22T12:19:20.983",
+    "cvss": 8.3,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-23"
+    ],
+    "cpes": [],
+    "description": "Joomla Extension - kubik-rubik.de - Path traversal in image deletion allows unauthenticated file deletion in EBR - Easybook Reloaded extension 6.1.0.0-6.1.1.0 - The entry save deleted the file named in a request parameter below the image folder of the extension without restricting the path and without comparing it with the image stored for the entry. On sites where the image folder exists, this allowed users who may add entries, by default unauthenticated visitors, to delete files outside that folder. Fixed in version 6.1.1.1.",
+    "exploited": [],
+    "references": [
+      "https://kubik-rubik.de/ebr-easybook-reloaded"
+    ],
+    "fetched": "2026-12-22T12:31:20Z"
+  },
+  {
+    "id": "cve:CVE-2026-157208",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-157208",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-22T12:19:23.253",
+    "last_modified": "2026-12-22T12:19:23.410",
+    "cvss": 7.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-119"
+    ],
+    "cpes": [],
+    "description": "A flaw was found in ImageMagick. This issue is an incomplete fix for CVE-2026-116149. A prior remediation for a stack-based buffer overflow in the handling of bzip2 compressed images did not include the prerequisite error-recording logic required for the status guard to take effect. As a result, crafted bzip2-compressed images can still overwrite stack memory during decoding, leading to memory corruption or a Denial of Service (DoS).",
+    "exploited": [],
+    "references": [
+      "https://access.redhat.com/security/cve/CVE-2026-157208",
+      "https://bugzilla.redhat.com/show_bug.cgi?id=2604747"
+    ],
+    "fetched": "2026-12-22T12:31:20Z"
+  },
+  {
+    "id": "cve:CVE-2026-157251",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-157251",
+    "status": "Deferred",
+    "published": "2026-12-22T12:19:23.943",
+    "last_modified": "2026-12-22T12:19:24.103",
+    "cvss": 9.3,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-121"
+    ],
+    "cpes": [],
+    "description": "Hamlib before 4.7.0 contains a stack-based buffer overflow in rigctl_parse() that allows remote unauthenticated attackers to overwrite stack buffers via unbounded scanf reads. Attackers can send overlong whitespace-free command names or arguments to the rigctld TCP port before password checks to crash the daemon or execute code.",
+    "exploited": [],
+    "references": [
+      "https://github.com/Hamlib/Hamlib/blob/4.6.5/tests/rigctl_parse.c#L815-L827",
+      "https://github.com/Hamlib/Hamlib/blob/4.6.5/tests/rigctl_parse.c#L950-L956",
+      "https://github.com/Hamlib/Hamlib/commit/9d40f9f180ee3a6a9e36149288e7b1dc87854154",
+      "https://github.com/Hamlib/Hamlib/commit/f6734ad832e63f8dfb7d7167721532bec1f492f6",
+      "https://github.com/Hamlib/Hamlib/pull/1984",
+      "https://github.com/Hamlib/Hamlib/releases/tag/4.7.0",
+      "https://www.vulncheck.com/advisories/hamlib-before-4.7.0-stack-based-buffer-overflow-via-rigctld-rigctl-parse"
+    ],
+    "fetched": "2026-12-22T12:31:20Z"
+  },
+  {
+    "id": "cve:CVE-2026-157252",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-157252",
+    "status": "Deferred",
+    "published": "2026-12-22T12:19:24.143",
+    "last_modified": "2026-12-22T12:19:24.303",
+    "cvss": 9.3,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-121"
+    ],
+    "cpes": [],
+    "description": "Hamlib before 4.7.0 contains a stack-based buffer overflow vulnerability in rotctl_parse() that allows remote unauthenticated attackers to overwrite the rotctld stack via unbounded scanf reads. Attackers can send an overlong whitespace-free command argument to the rotctld TCP port, overflowing 128-byte buffers to crash the daemon or potentially execute code.",
+    "exploited": [],
+    "references": [
+      "https://github.com/Hamlib/Hamlib/blob/4.6.5/tests/rotctl_parse.c#L782-L786",
+      "https://github.com/Hamlib/Hamlib/commit/330b7912167497a92e5db0ca89080be30a5be7e3",
+      "https://github.com/Hamlib/Hamlib/pull/1984",
+      "https://github.com/Hamlib/Hamlib/releases/tag/4.7.0",
+      "https://www.vulncheck.com/advisories/hamlib-before-4.7.0-stack-based-buffer-overflow-via-rotctld-rotctl-parse"
+    ],
+    "fetched": "2026-12-22T12:31:20Z"
+  },
+  {
+    "id": "cve:CVE-2026-157253",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-157253",
+    "status": "Deferred",
+    "published": "2026-12-22T12:19:24.340",
+    "last_modified": "2026-12-22T12:19:24.507",
+    "cvss": 9.3,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-121"
+    ],
+    "cpes": [],
+    "description": "Hamlib before 4.7.0 contains a stack-based buffer overflow vulnerability in ampctl_parse() that allows remote unauthenticated attackers to overwrite stack memory via unbounded scanf reads. Attackers connected to the ampctld TCP port can send overlong whitespace-free arguments exceeding the 128-byte arg buffers to crash the daemon or potentially execute code.",
+    "exploited": [],
+    "references": [
+      "https://github.com/Hamlib/Hamlib/blob/4.6.5/tests/ampctl_parse.c#L706-L710",
+      "https://github.com/Hamlib/Hamlib/commit/de5087f57a715b75cb9f4131e9321ae2709218d3",
+      "https://github.com/Hamlib/Hamlib/pull/1984",
+      "https://github.com/Hamlib/Hamlib/releases/tag/4.7.0",
+      "https://www.vulncheck.com/advisories/hamlib-before-4.7.0-stack-based-buffer-overflow-via-ampctl-parse-in-ampctld"
+    ],
+    "fetched": "2026-12-22T12:31:20Z"
+  },
+  {
+    "id": "cve:CVE-2026-157255",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-157255",
+    "status": "Received",
+    "published": "2026-12-22T12:19:25.047",
+    "last_modified": "2026-12-22T12:19:25.047",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-835"
+    ],
+    "cpes": [],
+    "description": "Iguana before 1.2.0 contains an infinite loop vulnerability in yaml_skip_till() that allows remote attackers to hang parsing by supplying a '#' not preceded by a space. Attackers can submit crafted YAML such as 'm#sg: 1' to applications using iguana::from_yaml() to spin the parsing thread at 100% CPU, causing denial of service.",
+    "exploited": [],
+    "references": [
+      "https://github.com/qicosmos/iguana/blob/1.1.0/iguana/yaml_util.hpp#L51-L77",
+      "https://github.com/qicosmos/iguana/commit/4d0fe86add0783b9edaaaa5b645d5d35ad8bf949",
+      "https://github.com/qicosmos/iguana/pull/378",
+      "https://github.com/qicosmos/iguana/releases/tag/1.2.0",
+      "https://www.vulncheck.com/advisories/iguana-before-1.2.0-infinite-loop-via-in-yaml-skip-till"
+    ],
+    "fetched": "2026-12-22T12:31:20Z"
   }
 ]
