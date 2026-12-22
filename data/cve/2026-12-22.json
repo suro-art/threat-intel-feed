@@ -5098,5 +5098,41 @@
       "https://github.com/openhtmltopdf/openhtmltopdf/security/advisories/GHSA-2mg4-pc8j-fq85"
     ],
     "fetched": "2026-12-22T15:31:19Z"
+  },
+  {
+    "id": "cve:CVE-2026-124162",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-124162",
+    "status": "Analyzed",
+    "published": "2026-12-08T18:20:13.880",
+    "last_modified": "2026-12-22T15:35:35.110",
+    "cvss": 7.5,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N",
+    "cwe": [
+      "CWE-444"
+    ],
+    "cpes": [
+      "microsoft:windows_10_1607",
+      "microsoft:windows_10_1809",
+      "microsoft:windows_10_21h2",
+      "microsoft:windows_10_22h2",
+      "microsoft:windows_11_24h2",
+      "microsoft:windows_11_25h2",
+      "microsoft:windows_11_26h1",
+      "microsoft:windows_11_26h2",
+      "microsoft:windows_server_2016",
+      "microsoft:windows_server_2019",
+      "microsoft:windows_server_2022",
+      "microsoft:windows_server_2025"
+    ],
+    "description": "Inconsistent interpretation of http requests ('http request/response smuggling') in Windows HTTP Protocol Stack allows an unauthorized attacker to perform tampering over a network.",
+    "exploited": [],
+    "references": [
+      "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124162"
+    ],
+    "fetched": "2026-12-22T15:46:01Z",
+    "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
   }
 ]
