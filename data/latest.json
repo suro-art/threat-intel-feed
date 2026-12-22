@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T20:46:09Z",
+  "generated": "2026-12-22T21:01:31Z",
   "window_hours": 24,
   "news": [
     {
@@ -1050,6 +1050,34 @@
       "exploited": [],
       "tags": [],
       "fetched": "2026-12-22T20:16:02Z"
+    },
+    {
+      "id": "news:adbbcc69c2d9c881",
+      "type": "news",
+      "source": "MSRC Security Update Guide",
+      "title": "CVE-2026-96321 Remote Desktop Display Driver Information Disclosure Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-96321",
+      "published": "2026-12-22T16:00:00Z",
+      "summary": "Updated an acknowledgement. This is an informational change only.",
+      "exploited": [],
+      "tags": [
+        "CVE"
+      ],
+      "fetched": "2026-12-22T21:01:31Z"
+    },
+    {
+      "id": "news:afbeb6dd67582987",
+      "type": "news",
+      "source": "MSRC Security Update Guide",
+      "title": "CVE-2026-105537 Mailslot File System Information Disclosure Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105537",
+      "published": "2026-12-22T16:00:00Z",
+      "summary": "Updated an acknowledgement. This is an informational change only.",
+      "exploited": [],
+      "tags": [
+        "CVE"
+      ],
+      "fetched": "2026-12-22T21:01:31Z"
     },
     {
       "id": "news:6bbd18f9053e9eff",
@@ -9540,6 +9568,74 @@
       "fetched": "2026-12-22T20:46:09Z"
     },
     {
+      "id": "cve:CVE-2026-124124",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-124124",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:20:10.667",
+      "last_modified": "2026-12-22T20:58:18.443",
+      "cvss": 7.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-843"
+      ],
+      "cpes": [
+        "microsoft:windows_10_21h2",
+        "microsoft:windows_10_22h2",
+        "microsoft:windows_11_24h2",
+        "microsoft:windows_11_25h2",
+        "microsoft:windows_11_26h1",
+        "microsoft:windows_11_26h2",
+        "microsoft:windows_server_2022",
+        "microsoft:windows_server_2025"
+      ],
+      "description": "Access of resource using incompatible type ('type confusion') in Windows Frame Server Network Camera Source allows an authorized attacker to elevate privileges locally.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124124"
+      ],
+      "fetched": "2026-12-22T21:01:31Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-135306",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-135306",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:22:28.440",
+      "last_modified": "2026-12-22T20:46:28.187",
+      "cvss": 7.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-843"
+      ],
+      "cpes": [
+        "microsoft:windows_10_1607",
+        "microsoft:windows_10_1809",
+        "microsoft:windows_10_21h2",
+        "microsoft:windows_10_22h2",
+        "microsoft:windows_11_24h2",
+        "microsoft:windows_11_25h2",
+        "microsoft:windows_11_26h1",
+        "microsoft:windows_11_26h2",
+        "microsoft:windows_server_2016",
+        "microsoft:windows_server_2019",
+        "microsoft:windows_server_2022",
+        "microsoft:windows_server_2025"
+      ],
+      "description": "Access of resource using incompatible type ('type confusion') in Windows iSCSI allows an authorized attacker to elevate privileges locally.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135306"
+      ],
+      "fetched": "2026-12-22T21:01:31Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
       "id": "cve:CVE-2026-155043",
       "type": "cve",
       "source": "NVD",
@@ -14157,8 +14253,8 @@
     }
   ],
   "counts": {
-    "news": 78,
-    "cve": 487,
+    "news": 80,
+    "cve": 489,
     "osv": 21
   },
   "briefings": []
