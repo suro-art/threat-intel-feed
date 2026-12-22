@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T00:31:17Z",
+  "generated": "2026-12-22T00:45:59Z",
   "window_hours": 24,
   "news": [
     {
@@ -7870,6 +7870,31 @@
       "fetched": "2026-12-21T23:31:16Z"
     },
     {
+      "id": "cve:CVE-2026-137601",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-137601",
+      "status": "Analyzed",
+      "published": "2026-12-02T21:18:05.773",
+      "last_modified": "2026-12-22T00:32:15.537",
+      "cvss": 8.1,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
+      "cwe": [
+        "CWE-287"
+      ],
+      "cpes": [
+        "devolutions:devolutions_server"
+      ],
+      "description": "Improper authentication in the external identity provider (Microsoft Entra ID) sign-in flow in Devolutions Server 2026.3.15.0 and earlier allows an authenticated low-privileged user to access another user's account via a client-controlled user name that is not bound to the provider-validated identity.",
+      "exploited": [],
+      "references": [
+        "https://devolutions.net/security/advisories/DEVO-2026-0048/"
+      ],
+      "fetched": "2026-12-22T00:45:59Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
       "id": "cve:CVE-2026-100742",
       "type": "cve",
       "source": "NVD",
@@ -13177,7 +13202,7 @@
   ],
   "counts": {
     "news": 35,
-    "cve": 493,
+    "cve": 494,
     "osv": 5
   },
   "briefings": []
