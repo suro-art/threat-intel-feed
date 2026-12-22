@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T22:16:01Z",
+  "generated": "2026-12-22T22:31:18Z",
   "window_hours": 24,
   "news": [
     {
@@ -3402,6 +3402,52 @@
       "fetched": "2026-12-22T20:31:17Z"
     },
     {
+      "id": "cve:CVE-2026-113805",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-113805",
+      "status": "Received",
+      "published": "2026-12-22T22:19:44.340",
+      "last_modified": "2026-12-22T22:19:44.340",
+      "cvss": 9.3,
+      "severity": "CRITICAL",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-502"
+      ],
+      "cpes": [],
+      "description": "Deserialization of untrusted data in the LabelArchive handler (AXInterface.LabelArchive.StringToObject) in Nextworld ScanWorkX 7.13.0.1 on Windows allows an unauthenticated remote attacker to execute arbitrary code in the context of the ScanWorkX service account via a crafted length-prefixed XML request to TCP port 20001 containing a base64-encoded .NET BinaryFormatter payload in the LabelArchive element, which is deserialized with no type restriction.",
+      "exploited": [],
+      "references": [
+        "https://github.com/jcarpenter-r7/ScanWorkX-PoCs/blob/387329d039fe7f12ff821bd3350da24308ca0a0e/deserialization.py",
+        "https://www.rapid7.com/blog/post/ve-cve-2026-113805-cve-2026-113806-cve-2026-113807-cloud-inventory-scanworkx/"
+      ],
+      "fetched": "2026-12-22T22:31:18Z"
+    },
+    {
+      "id": "cve:CVE-2026-146670",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-146670",
+      "status": "Received",
+      "published": "2026-12-22T22:19:49.590",
+      "last_modified": "2026-12-22T22:19:49.590",
+      "cvss": 9.3,
+      "severity": "CRITICAL",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-306",
+        "CWE-639"
+      ],
+      "cpes": [],
+      "description": "Missing authentication in the WebAuthn/FIDO2 REST API of Evidian Web Access Manager (WAM) in both on-premise and SaaS deployments. A remote attacker could register an attacker-controlled FIDO2 authenticator on an arbitrary existing account and then successfully authenticate as that user, leading to account takeover.",
+      "exploited": [],
+      "references": [
+        "https://customercare.evidian.com/page/q009697"
+      ],
+      "fetched": "2026-12-22T22:31:18Z"
+    },
+    {
       "id": "cve:CVE-2026-115899",
       "type": "cve",
       "source": "NVD",
@@ -6291,6 +6337,29 @@
       "fetched": "2026-12-22T20:31:17Z"
     },
     {
+      "id": "cve:CVE-2026-113806",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-113806",
+      "status": "Received",
+      "published": "2026-12-22T22:19:44.473",
+      "last_modified": "2026-12-22T22:19:44.473",
+      "cvss": 8.7,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-73"
+      ],
+      "cpes": [],
+      "description": "Improper restriction of the destination file path in the DropLabel handler (NetworkListener.Listener.DropLabelFile) in Nextworld ScanWorkX 7.13.0.1 on Windows allows an unauthenticated remote attacker to create or overwrite arbitrary text files at any location writable by the ScanWorkX service account via a crafted length-prefixed XML request to TCP port 20001 specifying the path in the DropLabel element and the file contents in the Contents element. The written content is text only, not byte-exact binary.",
+      "exploited": [],
+      "references": [
+        "https://github.com/jcarpenter-r7/ScanWorkX-PoCs/blob/387329d039fe7f12ff821bd3350da24308ca0a0e/file_write.py",
+        "https://www.rapid7.com/blog/post/ve-cve-2026-113805-cve-2026-113806-cve-2026-113807-cloud-inventory-scanworkx/"
+      ],
+      "fetched": "2026-12-22T22:31:18Z"
+    },
+    {
       "id": "cve:CVE-2026-115873",
       "type": "cve",
       "source": "NVD",
@@ -6931,6 +7000,31 @@
       "fetched": "2026-12-22T19:31:24Z"
     },
     {
+      "id": "cve:CVE-2026-155827",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-155827",
+      "status": "Received",
+      "published": "2026-12-22T22:19:49.867",
+      "last_modified": "2026-12-22T22:19:49.867",
+      "cvss": 8.6,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-95"
+      ],
+      "cpes": [],
+      "description": "Dolibarr ERP/CRM 23.0.2 prior to 24.0.5 contains an authenticated remote code execution vulnerability in the dol_eval_standard() function in htdocs/core/lib/functions.lib.php, which fails to forbid function calls made through an array access. The function-detection regex captures only the string key of an expression such as ['new User' => 'exec']['new User']('command'), which is treated as an allowed new User instantiation, so the exec() call reaches eval(). Attackers with administrator privileges can place such an expression in the computed field of an extrafield to execute arbitrary operating system commands as the web server user. This issue is a bypass of the hardening added for CVE-2026-22666.",
+      "exploited": [],
+      "references": [
+        "https://github.com/Dolibarr/dolibarr/commit/810156367cc3f8fe40a9b68fb3fc6b6bcfb92334",
+        "https://github.com/Dolibarr/dolibarr/pull/44314",
+        "https://github.com/Dolibarr/dolibarr/releases/tag/24.0.5",
+        "https://www.vulncheck.com/advisories/dolibarr-erp-crm-prior-to-24.0.5-authenticated-rce-via-dol-eval-standard-array-access-call-sandbox-bypass"
+      ],
+      "fetched": "2026-12-22T22:31:18Z"
+    },
+    {
       "id": "cve:CVE-2026-136543",
       "type": "cve",
       "source": "NVD",
@@ -7515,6 +7609,32 @@
         "https://www.msi.com/Landing/MSI-Center%22"
       ],
       "fetched": "2026-12-22T19:31:24Z"
+    },
+    {
+      "id": "cve:CVE-2026-102746",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-102746",
+      "status": "Received",
+      "published": "2026-12-22T22:19:43.187",
+      "last_modified": "2026-12-22T22:19:43.187",
+      "cvss": 8.4,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-787"
+      ],
+      "cpes": [],
+      "description": "Tcpreplay is a suite of pcap tools for *NIX and Windows. In versions 4.5.4 and earlier, and version 4.6.0-beta1, the Fragroute TCP segmentation and IP fragmentation modules accept negative sizes from a rules file and later use them as unsigned copy lengths. An attacker who can influence the rules supplied to a Fragroute-enabled build can cause heap corruption and a process crash when it processes applicable traffic. The fault results from the signed-to-unsigned conversion, not from malicious packet contents. Versions 4.5.5 and 4.6.0-beta2 fix the issue.",
+      "exploited": [],
+      "references": [
+        "https://github.com/appneta/tcpreplay/commit/7f614de219029daaf00cf597c2127f6d5a751b3e",
+        "https://github.com/appneta/tcpreplay/commit/bea131873c3884f7706a39b4a902d2e3a8a1a5c7",
+        "https://github.com/appneta/tcpreplay/releases/tag/v4.5.5",
+        "https://github.com/appneta/tcpreplay/releases/tag/v4.6.0-beta2",
+        "https://github.com/appneta/tcpreplay/security/advisories/GHSA-27v4-xhfx-g2rx"
+      ],
+      "fetched": "2026-12-22T22:31:18Z"
     },
     {
       "id": "cve:CVE-2026-33196",
@@ -9706,6 +9826,333 @@
       ],
       "fetched": "2026-12-22T22:01:27Z",
       "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-112431",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-112431",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-14T22:17:59.233",
+      "last_modified": "2026-12-22T22:19:43.503",
+      "cvss": 7.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-269"
+      ],
+      "cpes": [],
+      "description": "An authorization issue was addressed with improved state management. This issue is fixed in macOS Golden Gate 27.2, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. An app may be able to gain root privileges.",
+      "exploited": [],
+      "references": [
+        "https://support.apple.com/en-us/149521",
+        "https://support.apple.com/en-us/150144",
+        "https://support.apple.com/en-us/150145"
+      ],
+      "fetched": "2026-12-22T22:31:18Z",
+      "changes": "134c704f-9b21-4f2e-91b3-4a467353bcc0 CVE Modified: added CVSS V3.1 score, weakness (CWE), SSVC; removed SSVC"
+    },
+    {
+      "id": "cve:CVE-2026-112439",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-112439",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-14T22:17:59.617",
+      "last_modified": "2026-12-22T22:19:43.673",
+      "cvss": 7.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-269"
+      ],
+      "cpes": [],
+      "description": "This issue was addressed with improved checks. This issue is fixed in macOS Golden Gate 27.2, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. An app may be able to gain root privileges.",
+      "exploited": [],
+      "references": [
+        "https://support.apple.com/en-us/149521",
+        "https://support.apple.com/en-us/150144",
+        "https://support.apple.com/en-us/150145"
+      ],
+      "fetched": "2026-12-22T22:31:18Z",
+      "changes": "134c704f-9b21-4f2e-91b3-4a467353bcc0 CVE Modified: added CVSS V3.1 score, weakness (CWE), SSVC; removed SSVC"
+    },
+    {
+      "id": "cve:CVE-2026-112445",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-112445",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-14T22:17:59.853",
+      "last_modified": "2026-12-22T22:19:43.840",
+      "cvss": 7.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-269"
+      ],
+      "cpes": [],
+      "description": "A permissions issue was addressed with additional restrictions. This issue is fixed in macOS Golden Gate 27.2, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. An app may be able to gain root privileges.",
+      "exploited": [],
+      "references": [
+        "https://support.apple.com/en-us/149521",
+        "https://support.apple.com/en-us/150144",
+        "https://support.apple.com/en-us/150145"
+      ],
+      "fetched": "2026-12-22T22:31:18Z",
+      "changes": "134c704f-9b21-4f2e-91b3-4a467353bcc0 CVE Modified: added CVSS V3.1 score, weakness (CWE), SSVC; removed SSVC"
+    },
+    {
+      "id": "cve:CVE-2026-112578",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-112578",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-14T22:18:02.193",
+      "last_modified": "2026-12-22T22:19:44.000",
+      "cvss": 7.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-269"
+      ],
+      "cpes": [],
+      "description": "A permissions issue was addressed with additional restrictions. This issue is fixed in macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. An app may be able to gain root privileges.",
+      "exploited": [],
+      "references": [
+        "https://support.apple.com/en-us/150143",
+        "https://support.apple.com/en-us/150144",
+        "https://support.apple.com/en-us/150145"
+      ],
+      "fetched": "2026-12-22T22:31:18Z",
+      "changes": "134c704f-9b21-4f2e-91b3-4a467353bcc0 CVE Modified: added CVSS V3.1 score, weakness (CWE), SSVC; removed SSVC"
+    },
+    {
+      "id": "cve:CVE-2026-112674",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-112674",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-14T22:18:07.403",
+      "last_modified": "2026-12-22T22:19:44.170",
+      "cvss": 7.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-269"
+      ],
+      "cpes": [],
+      "description": "A permissions issue was addressed with additional restrictions. This issue is fixed in iPadOS 26.7.4, macOS Golden Gate 27.2, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. An app may be able to gain root privileges.",
+      "exploited": [],
+      "references": [
+        "https://support.apple.com/en-us/149521",
+        "https://support.apple.com/en-us/150142",
+        "https://support.apple.com/en-us/150144",
+        "https://support.apple.com/en-us/150145"
+      ],
+      "fetched": "2026-12-22T22:31:18Z",
+      "changes": "134c704f-9b21-4f2e-91b3-4a467353bcc0 CVE Modified: added CVSS V3.1 score, weakness (CWE), SSVC; removed SSVC"
+    },
+    {
+      "id": "cve:CVE-2026-113885",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-113885",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-14T22:18:08.497",
+      "last_modified": "2026-12-22T22:19:44.707",
+      "cvss": 7.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-59"
+      ],
+      "cpes": [],
+      "description": "This issue was addressed with improved handling of symlinks. This issue is fixed in macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. An app may be able to gain root privileges.",
+      "exploited": [],
+      "references": [
+        "https://support.apple.com/en-us/150143",
+        "https://support.apple.com/en-us/150144",
+        "https://support.apple.com/en-us/150145"
+      ],
+      "fetched": "2026-12-22T22:31:18Z",
+      "changes": "134c704f-9b21-4f2e-91b3-4a467353bcc0 CVE Modified: added CVSS V3.1 score, weakness (CWE), SSVC; removed SSVC"
+    },
+    {
+      "id": "cve:CVE-2026-113917",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-113917",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-14T22:18:09.997",
+      "last_modified": "2026-12-22T22:19:44.870",
+      "cvss": 7.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-863"
+      ],
+      "cpes": [],
+      "description": "An authorization issue was addressed with improved state management. This issue is fixed in macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. An app may be able to gain root privileges.",
+      "exploited": [],
+      "references": [
+        "https://support.apple.com/en-us/150143",
+        "https://support.apple.com/en-us/150144",
+        "https://support.apple.com/en-us/150145"
+      ],
+      "fetched": "2026-12-22T22:31:18Z",
+      "changes": "134c704f-9b21-4f2e-91b3-4a467353bcc0 CVE Modified: added CVSS V3.1 score, weakness (CWE), SSVC; removed SSVC"
+    },
+    {
+      "id": "cve:CVE-2026-113929",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-113929",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-14T22:18:11.120",
+      "last_modified": "2026-12-22T22:19:45.040",
+      "cvss": 7.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-269"
+      ],
+      "cpes": [],
+      "description": "A logic issue was addressed with improved checks. This issue is fixed in macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. An app may be able to gain root privileges.",
+      "exploited": [],
+      "references": [
+        "https://support.apple.com/en-us/150143",
+        "https://support.apple.com/en-us/150144",
+        "https://support.apple.com/en-us/150145"
+      ],
+      "fetched": "2026-12-22T22:31:18Z",
+      "changes": "134c704f-9b21-4f2e-91b3-4a467353bcc0 CVE Modified: added CVSS V3.1 score, weakness (CWE), SSVC; removed SSVC"
+    },
+    {
+      "id": "cve:CVE-2026-114017",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-114017",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-14T22:18:14.150",
+      "last_modified": "2026-12-22T22:19:45.240",
+      "cvss": 7.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-269"
+      ],
+      "cpes": [],
+      "description": "An authentication issue was addressed with improved state management. This issue is fixed in macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. An app may be able to gain root privileges.",
+      "exploited": [],
+      "references": [
+        "https://support.apple.com/en-us/150143",
+        "https://support.apple.com/en-us/150144",
+        "https://support.apple.com/en-us/150145"
+      ],
+      "fetched": "2026-12-22T22:31:18Z",
+      "changes": "134c704f-9b21-4f2e-91b3-4a467353bcc0 CVE Modified: added CVSS V3.1 score, weakness (CWE), SSVC; removed SSVC"
+    },
+    {
+      "id": "cve:CVE-2026-132331",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-132331",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-14T22:18:21.843",
+      "last_modified": "2026-12-22T22:19:48.633",
+      "cvss": 7.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-59"
+      ],
+      "cpes": [],
+      "description": "This issue was addressed with improved handling of symlinks. This issue is fixed in macOS Golden Gate 27.3, macOS Tahoe 26.7.4. An app may be able to gain root privileges.",
+      "exploited": [],
+      "references": [
+        "https://support.apple.com/en-us/150143",
+        "https://support.apple.com/en-us/150144"
+      ],
+      "fetched": "2026-12-22T22:31:18Z",
+      "changes": "134c704f-9b21-4f2e-91b3-4a467353bcc0 CVE Modified: added CVSS V3.1 score, weakness (CWE), SSVC; removed SSVC"
+    },
+    {
+      "id": "cve:CVE-2026-132352",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-132352",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-14T22:18:23.733",
+      "last_modified": "2026-12-22T22:19:48.790",
+      "cvss": 7.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-269"
+      ],
+      "cpes": [],
+      "description": "A logic issue was addressed with improved checks. This issue is fixed in macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. An attacker may be able to elevate their privileges.",
+      "exploited": [],
+      "references": [
+        "https://support.apple.com/en-us/150143",
+        "https://support.apple.com/en-us/150144",
+        "https://support.apple.com/en-us/150145"
+      ],
+      "fetched": "2026-12-22T22:31:18Z",
+      "changes": "134c704f-9b21-4f2e-91b3-4a467353bcc0 CVE Modified: added CVSS V3.1 score, weakness (CWE), SSVC; removed SSVC"
+    },
+    {
+      "id": "cve:CVE-2026-132357",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-132357",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-14T22:18:24.263",
+      "last_modified": "2026-12-22T22:19:49.270",
+      "cvss": 7.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-269"
+      ],
+      "cpes": [],
+      "description": "A permissions issue was addressed with additional restrictions. This issue is fixed in macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. An app may be able to gain root privileges.",
+      "exploited": [],
+      "references": [
+        "https://support.apple.com/en-us/150143",
+        "https://support.apple.com/en-us/150144",
+        "https://support.apple.com/en-us/150145"
+      ],
+      "fetched": "2026-12-22T22:31:18Z",
+      "changes": "134c704f-9b21-4f2e-91b3-4a467353bcc0 CVE Modified: added CVSS V3.1 score, weakness (CWE), SSVC; removed SSVC"
+    },
+    {
+      "id": "cve:CVE-2026-102743",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-102743",
+      "status": "Received",
+      "published": "2026-12-22T22:19:42.867",
+      "last_modified": "2026-12-22T22:19:42.867",
+      "cvss": 7.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-121",
+        "CWE-787"
+      ],
+      "cpes": [],
+      "description": "Tcpreplay is a suite of pcap tools for *NIX and Windows. In versions 4.5.4 and earlier, and version 4.6.0-beta1, the Fragroute-enabled tcprewrite, trules parser copies a diagnostic string into a smaller caller-provided stack buffer without checking its length. Processing an oversized untrusted rules file can corrupt stack memory and crash the program during initialization. The overflow happens before packet processing begins. Versions 4.5.5 and 4.6.0-beta2 fix the issue.",
+      "exploited": [],
+      "references": [
+        "https://github.com/appneta/tcpreplay/commit/7f614de219029daaf00cf597c2127f6d5a751b3e",
+        "https://github.com/appneta/tcpreplay/commit/bea131873c3884f7706a39b4a902d2e3a8a1a5c7",
+        "https://github.com/appneta/tcpreplay/releases/tag/v4.5.5",
+        "https://github.com/appneta/tcpreplay/releases/tag/v4.6.0-beta2",
+        "https://github.com/appneta/tcpreplay/security/advisories/GHSA-777w-9599-w8g4"
+      ],
+      "fetched": "2026-12-22T22:31:18Z"
     },
     {
       "id": "cve:CVE-2026-132856",
@@ -14135,6 +14582,56 @@
       "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
+      "id": "cve:CVE-2026-132354",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-132354",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-14T22:18:23.950",
+      "last_modified": "2026-12-22T22:19:48.950",
+      "cvss": 7.0,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-362"
+      ],
+      "cpes": [],
+      "description": "A race condition was addressed with additional validation. This issue is fixed in macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. An app may be able to gain root privileges.",
+      "exploited": [],
+      "references": [
+        "https://support.apple.com/en-us/150143",
+        "https://support.apple.com/en-us/150144",
+        "https://support.apple.com/en-us/150145"
+      ],
+      "fetched": "2026-12-22T22:31:18Z",
+      "changes": "134c704f-9b21-4f2e-91b3-4a467353bcc0 CVE Modified: added CVSS V3.1 score, weakness (CWE), SSVC; removed SSVC"
+    },
+    {
+      "id": "cve:CVE-2026-132356",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-132356",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-14T22:18:24.150",
+      "last_modified": "2026-12-22T22:19:49.107",
+      "cvss": 7.0,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-362"
+      ],
+      "cpes": [],
+      "description": "A race condition was addressed with additional validation. This issue is fixed in macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. An app may be able to gain root privileges.",
+      "exploited": [],
+      "references": [
+        "https://support.apple.com/en-us/150143",
+        "https://support.apple.com/en-us/150144",
+        "https://support.apple.com/en-us/150145"
+      ],
+      "fetched": "2026-12-22T22:31:18Z",
+      "changes": "134c704f-9b21-4f2e-91b3-4a467353bcc0 CVE Modified: added CVSS V3.1 score, weakness (CWE), SSVC; removed SSVC"
+    },
+    {
       "id": "cve:CVE-2026-33199",
       "type": "cve",
       "source": "NVD",
@@ -14579,7 +15076,7 @@
   ],
   "counts": {
     "news": 80,
-    "cve": 498,
+    "cve": 518,
     "osv": 21
   },
   "briefings": []
