@@ -11349,5 +11349,1184 @@
       "https://www.vulncheck.com/advisories/dolibarr-erp-crm-prior-to-24.0.5-authenticated-rce-via-dol-eval-standard-array-access-call-sandbox-bypass"
     ],
     "fetched": "2026-12-22T22:31:18Z"
+  },
+  {
+    "id": "cve:CVE-2026-144576",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-144576",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-04T02:17:00.120",
+    "last_modified": "2026-12-22T23:18:23.740",
+    "cvss": 8.5,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-829"
+    ],
+    "cpes": [],
+    "description": "PDM before 2.30.0 contains a code execution vulnerability that allows attackers to run commands by supplying a project-controlled interpreter path in .pdm-python or legacy .pdm.toml files. Attackers can publish a repository whose interpreter path points to a bundled script, which resolve_interpreter() executes when a user runs read-only commands like pdm list or pdm info.",
+    "exploited": [],
+    "references": [
+      "https://github.com/pdm-project/pdm/blob/2.29.8/src/pdm/models/python.py#L24-L32",
+      "https://github.com/pdm-project/pdm/blob/2.29.8/src/pdm/project/core.py#L264-L272",
+      "https://github.com/pdm-project/pdm/blob/2.29.8/src/pdm/project/core.py#L297-L311",
+      "https://github.com/pdm-project/pdm/blob/2.29.8/src/pdm/project/core.py#L342-L345",
+      "https://github.com/pdm-project/pdm/commit/6a4fc0d47233d659a324cd1135c7d58288ed9fd8",
+      "https://github.com/pdm-project/pdm/commit/a340882460d1f38a35a3cdf57ce279b90286e1ca",
+      "https://github.com/pdm-project/pdm/releases/tag/2.30.0",
+      "https://github.com/pdm-project/pdm/security/advisories/GHSA-5cwc-6mr9-96wr",
+      "https://github.com/pdm-project/pdm/security/advisories/GHSA-m5f8-qvqh-fw7v",
+      "https://www.vulncheck.com/advisories/pdm-through-2.29.8-code-execution-via-project-controlled-pdm-python-file"
+    ],
+    "fetched": "2026-12-22T23:31:31Z",
+    "changes": "disclosure CVE Modified: changed description; added Affected, Reference"
+  },
+  {
+    "id": "cve:CVE-2026-156609",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-156609",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-22T23:18:25.457",
+    "last_modified": "2026-12-22T23:18:25.593",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-862"
+    ],
+    "cpes": [],
+    "description": "A missing authorization issue was discovered in Elastic Cloud Enterprise that could lead to privilege escalation. An attacker with a valid Elastic Cloud Enterprise API key could gain privileges beyond the key's scope, up to those of the user who created the key.",
+    "exploited": [],
+    "references": [
+      "https://discuss.elastic.co/t/392679"
+    ],
+    "fetched": "2026-12-22T23:31:31Z"
+  },
+  {
+    "id": "cve:CVE-2026-156665",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-156665",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-22T23:18:25.623",
+    "last_modified": "2026-12-22T23:18:25.803",
+    "cvss": 7.4,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
+    "cwe": [],
+    "cpes": [],
+    "description": "An improper neutralization of input vulnerability was discovered in Kibana Agent Builder. An attacker who can place specially crafted content in data that the deployment ingests could cause the AI agent to perform unauthorized actions when a user asks the agent to process that data. This could allow the attacker to read or modify data with the privileges of that user. If the Alert analysis workflow is enabled and attached to detection rules, this issue can be triggered without user interaction.",
+    "exploited": [],
+    "references": [
+      "https://discuss.elastic.co/t/392680"
+    ],
+    "fetched": "2026-12-22T23:31:31Z"
+  },
+  {
+    "id": "cve:CVE-2026-156814",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-156814",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-22T23:18:26.283",
+    "last_modified": "2026-12-22T23:18:26.440",
+    "cvss": 7.1,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:L/A:N",
+    "cwe": [
+      "CWE-266"
+    ],
+    "cpes": [],
+    "description": "An issue was discovered in Kibana where a product API endpoint does not consistently apply validation rules when updating Fleet package policies. An attacker with Fleet management permissions can bypass intended restrictions by supplying a specially crafted payload to this API endpoint. Consequently, the attacker could escalate privileges and obtain read and limited write access to certain internal product indices.",
+    "exploited": [],
+    "references": [
+      "https://discuss.elastic.co/t/392689"
+    ],
+    "fetched": "2026-12-22T23:31:31Z"
+  },
+  {
+    "id": "cve:CVE-2026-157164",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-157164",
+    "status": "Deferred",
+    "published": "2026-12-22T23:18:27.043",
+    "last_modified": "2026-12-22T23:18:27.277",
+    "cvss": 8.5,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-77",
+      "CWE-78"
+    ],
+    "cpes": [],
+    "description": "A vulnerability was found in usmannasir cyberpanel up to 1.9.1. Affected by this issue is the function leaveSwarm of the file highAvailability/haManager.py of the component Cloud API. The manipulation of the argument commands results in os command injection. The attack may be performed from remote. The exploit has been made public and could be used. The vendor was contacted early about this disclosure but did not respond in any way.",
+    "exploited": [],
+    "references": [
+      "https://github.com/usmannasir/cyberpanel/",
+      "https://github.com/usmannasir/cyberpanel/security/advisories/GHSA-27jx-5239-v6rw",
+      "https://vuldb.com/cve/CVE-2026-157164",
+      "https://vuldb.com/submit/1118458",
+      "https://vuldb.com/vuln/463069",
+      "https://vuldb.com/vuln/463069/cti"
+    ],
+    "fetched": "2026-12-22T23:31:31Z"
+  },
+  {
+    "id": "cve:CVE-2026-158232",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-158232",
+    "status": "Received",
+    "published": "2026-12-22T23:18:27.580",
+    "last_modified": "2026-12-22T23:18:27.580",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-502"
+    ],
+    "cpes": [],
+    "description": "Dawarich before 1.26.0 contains an insecure deserialization vulnerability that allows authenticated users to instantiate arbitrary Ruby classes by uploading import files parsed with bare Oj.load in object mode. Attackers can upload user archives or OwnTracks .rec files containing Oj ^o or ^c tagged JSON lines to achieve remote code execution through gadget chains in the background import worker.",
+    "exploited": [],
+    "references": [
+      "https://github.com/Freika/dawarich/blob/1.22.0/app/services/users/import_data/v2_handler.rb#L101-L129",
+      "https://github.com/Freika/dawarich/blob/1.25.0/app/services/own_tracks/rec_parser.rb#L18",
+      "https://github.com/Freika/dawarich/blob/1.25.0/config/initializers/oj.rb#L3",
+      "https://github.com/Freika/dawarich/commit/08266155f644606823f18aa141129ce7089b5ae1",
+      "https://github.com/Freika/dawarich/commit/d9896716e324518521aa333246e6fd7df07b9c8a",
+      "https://github.com/Freika/dawarich/releases/tag/1.26.0",
+      "https://www.vulncheck.com/advisories/dawarich-before-1.26.0-insecure-deserialization-via-oj-object-mode-in-data-import"
+    ],
+    "fetched": "2026-12-22T23:31:31Z"
+  },
+  {
+    "id": "cve:CVE-2026-158233",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-158233",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-22T23:18:29.057",
+    "last_modified": "2026-12-22T23:18:29.223",
+    "cvss": 8.2,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-306"
+    ],
+    "cpes": [],
+    "description": "Dify before 1.17.0 contains a missing authentication vulnerability in BedrockRetrievalApi.post() that allows unauthenticated attackers to access the POST /console/api/test/retrieval endpoint without login checks. Attackers can supply a Bedrock knowledge base ID and query to retrieve knowledge base content using the server's configured AWS credentials.",
+    "exploited": [],
+    "references": [
+      "https://github.com/langgenius/dify/blob/1.16.1/api/controllers/console/datasets/external.py#L441-L455",
+      "https://github.com/langgenius/dify/commit/c1bde25bcced24bd50920081a065234f64b82b60",
+      "https://github.com/langgenius/dify/issues/40741",
+      "https://github.com/langgenius/dify/releases/tag/1.17.0",
+      "https://www.vulncheck.com/advisories/dify-before-1.17.0-missing-authentication-via-console-api-test-retrieval"
+    ],
+    "fetched": "2026-12-22T23:31:31Z"
+  },
+  {
+    "id": "cve:CVE-2026-158234",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-158234",
+    "status": "Deferred",
+    "published": "2026-12-22T23:18:29.257",
+    "last_modified": "2026-12-22T23:18:29.447",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-212"
+    ],
+    "cpes": [],
+    "description": "Flowise 3.1.0 through 3.1.4 contains an information disclosure vulnerability in sanitizeFlowDataForPublicEndpoint() that allows unauthenticated attackers to read secrets by requesting public chatflow data. Attackers can request GET /api/v1/public-chatflows/:id or the public chatbot configuration endpoint to retrieve MCP bearer tokens, CustomMCP configurations, and unstripped authentication headers from flowData.",
+    "exploited": [],
+    "references": [
+      "https://gist.github.com/RahilSahu/2c5c9433dc2ab09bfb93b7ddff5f2907",
+      "https://github.com/FlowiseAI/Flowise/blob/flowise%403.1.4/packages/server/src/services/chatflows/index.ts#L589",
+      "https://github.com/FlowiseAI/Flowise/blob/flowise%403.1.4/packages/server/src/utils/sanitizeFlowData.ts#L26-L60",
+      "https://www.vulncheck.com/advisories/flowise-3.1.0-through-3.1.4-information-disclosure-via-public-chatflow-flowdata"
+    ],
+    "fetched": "2026-12-22T23:31:31Z"
+  },
+  {
+    "id": "cve:CVE-2026-158236",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-158236",
+    "status": "Deferred",
+    "published": "2026-12-22T23:18:29.673",
+    "last_modified": "2026-12-22T23:18:29.837",
+    "cvss": 7.1,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-862"
+    ],
+    "cpes": [],
+    "description": "Dolibarr before 24.0.5 contains a missing authorization vulnerability in htdocs/core/actions_massactions.inc.php that allows authenticated users to modify objects by supplying arbitrary IDs in the toselect[] array. Restricted users can trigger action=assignsalerepresentative or action=affectuser with confirm=yes to assign themselves to any third party or private project, gaining persistent read access to their documents and tasks.",
+    "exploited": [],
+    "references": [
+      "https://github.com/Dolibarr/dolibarr/blob/24.0.4/htdocs/core/actions_massactions.inc.php#L144-L152",
+      "https://github.com/Dolibarr/dolibarr/blob/24.0.4/htdocs/core/actions_massactions.inc.php#L1534-L1545",
+      "https://github.com/Dolibarr/dolibarr/blob/24.0.4/htdocs/core/actions_massactions.inc.php#L1702-L1712",
+      "https://github.com/Dolibarr/dolibarr/commit/3ef310b68f8919010782abfe569d1e69a95b5acb",
+      "https://github.com/Dolibarr/dolibarr/pull/44584",
+      "https://github.com/Dolibarr/dolibarr/releases/tag/24.0.5",
+      "https://www.vulncheck.com/advisories/dolibarr-before-24.0.5-missing-authorization-via-assignsalerepresentative-and-affectuser-mass-actions"
+    ],
+    "fetched": "2026-12-22T23:31:31Z"
+  },
+  {
+    "id": "cve:CVE-2026-158237",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-158237",
+    "status": "Received",
+    "published": "2026-12-22T23:18:29.867",
+    "last_modified": "2026-12-22T23:18:29.867",
+    "cvss": 7.1,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-639"
+    ],
+    "cpes": [],
+    "description": "RMQTT through 0.24.0 contains an authorization bypass vulnerability that allows authenticated attackers to hijack other users' sessions by reusing their client ID in the MQTT CONNECT handshake. Attackers can connect with clean session disabled to resume a victim's session, disconnect the victim, and receive queued and subsequent messages on ACL-denied topics.",
+    "exploited": [],
+    "references": [
+      "https://github.com/rmqtt/rmqtt/blob/0.24.0/rmqtt/src/v3.rs#L250-L260",
+      "https://github.com/rmqtt/rmqtt/blob/0.24.0/rmqtt/src/v3.rs#L334-L338",
+      "https://github.com/rmqtt/rmqtt/blob/0.24.0/rmqtt/src/v5.rs#L291-L301",
+      "https://github.com/rmqtt/rmqtt/commit/834836ec54feae871dd33248153fd74ff8d01450",
+      "https://github.com/rmqtt/rmqtt/pull/565",
+      "https://www.vulncheck.com/advisories/rmqtt-through-0.24.0-authorization-bypass-via-client-id-session-resumption"
+    ],
+    "fetched": "2026-12-22T23:31:31Z"
+  },
+  {
+    "id": "cve:CVE-2026-158238",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-158238",
+    "status": "Received",
+    "published": "2026-12-22T23:18:30.053",
+    "last_modified": "2026-12-22T23:18:30.053",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-95"
+    ],
+    "cpes": [],
+    "description": "mirror-leech-telegram-bot before commit bdbf0d0 contains an eval injection vulnerability in YtDlp.new_event() in bot/modules/ytdlp.py that passes the -opt argument to Python eval(). Non-owner members of authorized chats can send /ytdl or /ytdlleech commands with crafted -opt values to execute Python code and OS commands with bot process privileges.",
+    "exploited": [],
+    "references": [
+      "https://github.com/anasty17/mirror-leech-telegram-bot/blob/736796e058717c19e8a44143b904066f950b6561/bot/core/handlers.py#L305-L317",
+      "https://github.com/anasty17/mirror-leech-telegram-bot/blob/736796e058717c19e8a44143b904066f950b6561/bot/modules/ytdlp.py#L326",
+      "https://github.com/anasty17/mirror-leech-telegram-bot/commit/bdbf0d01a45bdb21f8693c33bb150f9a707106c2",
+      "https://www.vulncheck.com/advisories/mirror-leech-telegram-bot-before-commit-bdbf0d0-code-injection-via-opt-in-ytdl"
+    ],
+    "fetched": "2026-12-22T23:31:31Z"
+  },
+  {
+    "id": "cve:CVE-2026-158241",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-158241",
+    "status": "Received",
+    "published": "2026-12-22T23:18:30.630",
+    "last_modified": "2026-12-22T23:18:30.630",
+    "cvss": 8.6,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-640"
+    ],
+    "cpes": [],
+    "description": "Alerta 6.0.0 before 9.1.2 contains a weak password recovery vulnerability that allows unauthenticated attackers to poison reset links by supplying a forged Referer header to POST /auth/forgot. Attackers can make send_password_reset() embed a valid reset token in a link to an attacker-controlled host, capturing it when the victim clicks to take over accounts including administrators.",
+    "exploited": [],
+    "references": [
+      "https://github.com/alerta/alerta/blob/v9.1.1/alerta/auth/basic.py#L127-L145",
+      "https://github.com/alerta/alerta/blob/v9.1.1/alerta/auth/utils.py#L76-L102",
+      "https://github.com/alerta/alerta/commit/18e05e50fa39d892774a3d000e192f07aa41c00b",
+      "https://github.com/alerta/alerta/releases/tag/v9.1.2",
+      "https://github.com/alerta/alerta/security/advisories/GHSA-359x-2985-9wrq",
+      "https://www.vulncheck.com/advisories/alerta-6.0.0-before-9.1.2-weak-password-recovery-via-referer-header"
+    ],
+    "fetched": "2026-12-22T23:31:31Z"
+  },
+  {
+    "id": "cve:CVE-2026-158243",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-158243",
+    "status": "Received",
+    "published": "2026-12-22T23:18:30.987",
+    "last_modified": "2026-12-22T23:18:30.987",
+    "cvss": 9.3,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-290"
+    ],
+    "cpes": [],
+    "description": "Kodbox before 1.71.04 contains an authentication bypass vulnerability in KodSSO::checkToken() that allows unauthenticated attackers to forge identities by spoofing the Host header. Attackers can point the Host, X-Forwarded-Host, or X-Forwarded-Server header at a controlled server returning forged administrator JSON to reach the bundled Adminer database manager.",
+    "exploited": [],
+    "references": [
+      "https://github.com/kalcaddle/kodbox/blob/1.70.03/app/api/KodSSO.class.php#L179-L210",
+      "https://github.com/kalcaddle/kodbox/blob/1.70.03/app/api/KodSSO.class.php#L48-L80",
+      "https://github.com/kalcaddle/kodbox/blob/1.70.03/plugins/adminer/adminer/index.php#L4-L5",
+      "https://github.com/kalcaddle/kodbox/commit/88c03ef221057f00de3909f427066c3f224953c4",
+      "https://github.com/kalcaddle/kodbox/issues/445",
+      "https://github.com/kalcaddle/kodbox/releases/tag/1.71.04",
+      "https://www.vulncheck.com/advisories/kodbox-before-1.71.04-authentication-bypass-via-host-header-in-kodsso"
+    ],
+    "fetched": "2026-12-22T23:31:31Z"
+  },
+  {
+    "id": "cve:CVE-2026-158247",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-158247",
+    "status": "Received",
+    "published": "2026-12-22T23:18:31.703",
+    "last_modified": "2026-12-22T23:18:31.703",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-862"
+    ],
+    "cpes": [],
+    "description": "OpenDeepWiki before 2.0.7 contains a missing authorization vulnerability in RepositoryDocsService and RepositoryService handlers that look up repositories without checking the IsPublic flag or requesting user. Unauthenticated attackers can query the tree, docs, branches, and list endpoints to read private repository wikis, git URLs, and branches, and abuse /assign and incremental-update endpoints.",
+    "exploited": [],
+    "references": [
+      "https://github.com/AIDotNet/OpenDeepWiki/blob/v2.0.6/src/OpenDeepWiki/Services/Repositories/RepositoryDocsService.cs#L359-L375",
+      "https://github.com/AIDotNet/OpenDeepWiki/blob/v2.0.6/src/OpenDeepWiki/Services/Repositories/RepositoryDocsService.cs#L459-L463",
+      "https://github.com/AIDotNet/OpenDeepWiki/blob/v2.0.6/src/OpenDeepWiki/Services/Repositories/RepositoryService.cs#L207-L234",
+      "https://github.com/AIDotNet/OpenDeepWiki/commit/0749ba8b8dd789b1326be7f86710ab07244c51df",
+      "https://github.com/AIDotNet/OpenDeepWiki/issues/406",
+      "https://github.com/AIDotNet/OpenDeepWiki/releases/tag/v2.0.7",
+      "https://www.vulncheck.com/advisories/opendeepwiki-before-2.0.7-missing-authorization-in-repository-tree-docs-and-list-endpoints"
+    ],
+    "fetched": "2026-12-22T23:31:31Z"
+  },
+  {
+    "id": "cve:CVE-2026-158251",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-158251",
+    "status": "Received",
+    "published": "2026-12-22T23:18:32.437",
+    "last_modified": "2026-12-22T23:18:32.437",
+    "cvss": 9.4,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-78"
+    ],
+    "cpes": [],
+    "description": "Proxmox VE libpve-network-api-perl before 1.6.16 contains an OS command injection vulnerability that allows SDN administrators to execute root commands by abusing inconsistent subnet identifier parsing. Attackers holding the PVESDNAdmin role can create a subnet with shell metacharacters interpolated into ifupdown2 route or SNAT lines, executing commands as root on every cluster node.",
+    "exploited": [],
+    "references": [
+      "https://forum.proxmox.com/threads/proxmox-virtual-environment-security-advisories.149331/post-878811",
+      "https://git.proxmox.com/?p=pve-network.git;a=blob;f=src/PVE/Network/SDN/SubnetPlugin.pm;hb=905c612e3047000bd52da9a0a80cd581766b7c75#l35",
+      "https://git.proxmox.com/?p=pve-network.git;a=blob;f=src/PVE/Network/SDN/Zones/SimplePlugin.pm;hb=905c612e3047000bd52da9a0a80cd581766b7c75#l145",
+      "https://git.proxmox.com/?p=pve-network.git;a=blob;f=src/PVE/Network/SDN/Zones/SimplePlugin.pm;hb=905c612e3047000bd52da9a0a80cd581766b7c75#l182",
+      "https://git.proxmox.com/?p=pve-network.git;a=commit;h=3a2c526356ed7bc7b0810c1062e92db9104b7e5d",
+      "https://git.proxmox.com/?p=pve-network.git;a=commit;h=6c0c49478a3e169fcff94e4faba0353e7649bfb9",
+      "https://git.proxmox.com/?p=pve-network.git;a=commit;h=6d62fd0f91b241e9ce7ad28d0549c09a83682b55",
+      "https://www.vulncheck.com/advisories/proxmox-ve-libpve-network-api-perl-before-1.6.16-os-command-injection-via-sdn-subnet"
+    ],
+    "fetched": "2026-12-22T23:31:31Z"
+  },
+  {
+    "id": "cve:CVE-2026-158252",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-158252",
+    "status": "Received",
+    "published": "2026-12-22T23:18:32.627",
+    "last_modified": "2026-12-22T23:18:32.627",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-770"
+    ],
+    "cpes": [],
+    "description": "Inscriptis before 2.9.0 contains an uncontrolled resource consumption vulnerability in Canvas.open_block() and Canvas.close_block() that appends unlimited newlines for block margins. Attackers can supply HTML with repeated sibling blocks using large margin-top or margin-bottom values to make get_text() allocate massive output and exhaust memory.",
+    "exploited": [],
+    "references": [
+      "https://github.com/weblyzard/inscriptis/blob/2.8.0/src/inscriptis/model/canvas/__init__.py#L119-L130",
+      "https://github.com/weblyzard/inscriptis/blob/2.8.0/src/inscriptis/model/canvas/__init__.py#L68-L81",
+      "https://github.com/weblyzard/inscriptis/commit/6fdcb6f3bdfb052a72b87bf028b9ae7962a5449a",
+      "https://github.com/weblyzard/inscriptis/releases/tag/2.9.0",
+      "https://github.com/weblyzard/inscriptis/security/advisories/GHSA-r62v-qrhw-5pr2",
+      "https://www.vulncheck.com/advisories/inscriptis-before-2.9.0-memory-exhaustion-via-summed-css-vertical-margins"
+    ],
+    "fetched": "2026-12-22T23:31:31Z"
+  },
+  {
+    "id": "cve:CVE-2026-158253",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-158253",
+    "status": "Received",
+    "published": "2026-12-22T23:18:32.813",
+    "last_modified": "2026-12-22T23:18:32.813",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-770"
+    ],
+    "cpes": [],
+    "description": "Inscriptis before 2.8.0 contains an uncontrolled resource consumption vulnerability in Prefix.register_prefix() that sums nested padding-left values without any upper bound. Attackers supplying HTML to get_text() can nest dozens of large-padding elements around repeated lines to turn kilobytes of input into gigabytes of output, exhausting memory.",
+    "exploited": [],
+    "references": [
+      "https://github.com/weblyzard/inscriptis/blob/2.7.7/src/inscriptis/model/canvas/prefix.py#L26-L34",
+      "https://github.com/weblyzard/inscriptis/blob/2.7.7/src/inscriptis/model/canvas/prefix.py#L56-L69",
+      "https://github.com/weblyzard/inscriptis/commit/8c5c06a55d1f1ab39317f1c8deca279cce359afc",
+      "https://github.com/weblyzard/inscriptis/releases/tag/2.8.0",
+      "https://github.com/weblyzard/inscriptis/security/advisories/GHSA-hx8g-p7p2-7ffq",
+      "https://github.com/weblyzard/inscriptis/security/advisories/GHSA-m6p9-2jq4-55qw",
+      "https://www.vulncheck.com/advisories/inscriptis-before-2.8.0-memory-exhaustion-via-summed-nested-css-padding"
+    ],
+    "fetched": "2026-12-22T23:31:31Z"
+  },
+  {
+    "id": "cve:CVE-2026-158256",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-158256",
+    "status": "Received",
+    "published": "2026-12-22T23:18:33.350",
+    "last_modified": "2026-12-22T23:18:33.350",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:A/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-1188"
+    ],
+    "cpes": [],
+    "description": "Tidewave for Rails 0.2.0 before 0.9.2 contains an insecure default configuration that sets allow_remote_access to true, causing valid_client_ip? to skip loopback checks on REMOTE_ADDR. Unauthenticated network attackers can reach a Rails development server bound to a non-loopback interface and call Tidewave MCP tools like project_eval to execute arbitrary Ruby code.",
+    "exploited": [],
+    "references": [
+      "https://github.com/tidewave-ai/tidewave_rails/blob/v0.9.1/lib/tidewave.rb#L446-L456",
+      "https://github.com/tidewave-ai/tidewave_rails/blob/v0.9.1/lib/tidewave/configuration.rb#L7-L9",
+      "https://github.com/tidewave-ai/tidewave_rails/commit/ebe4e1610cbacafbec047d90682de5a1ffa34e94",
+      "https://github.com/tidewave-ai/tidewave_rails/security/advisories/GHSA-9fvq-2m75-4m4w",
+      "https://rubygems.org/gems/tidewave/versions/0.9.2",
+      "https://www.vulncheck.com/advisories/tidewave-for-rails-0.2.0-before-0.9.2-rce-via-insecure-allow-remote-access-default"
+    ],
+    "fetched": "2026-12-22T23:31:31Z"
+  },
+  {
+    "id": "cve:CVE-2026-158257",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-158257",
+    "status": "Received",
+    "published": "2026-12-22T23:18:33.540",
+    "last_modified": "2026-12-22T23:18:33.540",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-20"
+    ],
+    "cpes": [],
+    "description": "Community Store for Concrete CMS before 2.8.2 contains an improper input validation vulnerability in Cart::add() that allows unauthenticated shoppers to manipulate order totals by submitting option items from other products. Attackers can submit a po<groupID> field referencing another product's option item with a negative price adjustment to reduce the order total down to zero.",
+    "exploited": [],
+    "references": [
+      "https://github.com/concretecms-community-store/community_store/blob/v2.8.1/src/CommunityStore/Cart/Cart.php#L364-L391",
+      "https://github.com/concretecms-community-store/community_store/commit/fa93e441ef4d358f4b7a20362612597b51fb124c",
+      "https://github.com/concretecms-community-store/community_store/releases/tag/v2.8.2",
+      "https://github.com/concretecms-community-store/community_store/security/advisories/GHSA-wpp9-mhw4-4rf9",
+      "https://www.vulncheck.com/advisories/community-store-for-concrete-cms-before-2.8.2-order-total-manipulation-via-cart-add"
+    ],
+    "fetched": "2026-12-22T23:31:31Z"
+  },
+  {
+    "id": "cve:CVE-2026-158264",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-158264",
+    "status": "Received",
+    "published": "2026-12-22T23:18:34.870",
+    "last_modified": "2026-12-22T23:18:34.870",
+    "cvss": 8.5,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-787"
+    ],
+    "cpes": [],
+    "description": "cdrkit through 1.1.11 contains a global buffer overflow vulnerability in the parse_rr() function of isoinfo that allows attackers to overwrite adjacent global data by supplying oversized Rock Ridge NM records. Attackers can craft an ISO 9660 image with NM records, including via CE continuation areas, that corrupt program state or crash isoinfo when listed with -R.",
+    "exploited": [],
+    "references": [
+      "https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=1157788",
+      "https://salsa.debian.org/debian/cdrkit/-/blob/upstream/1.1.11/genisoimage/diag/isoinfo.c#L404-L412",
+      "https://www.vulncheck.com/advisories/cdrkit-through-1.1.11-isoinfo-global-buffer-overflow-via-rock-ridge-nm-record"
+    ],
+    "fetched": "2026-12-22T23:31:31Z"
+  },
+  {
+    "id": "cve:CVE-2026-158267",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-158267",
+    "status": "Received",
+    "published": "2026-12-22T23:18:35.413",
+    "last_modified": "2026-12-22T23:18:35.413",
+    "cvss": 8.5,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-787"
+    ],
+    "cpes": [],
+    "description": "Cdrkit through 1.1.11 contains a global buffer overflow vulnerability in the parse_rr() function of isoinfo that allows attackers to overwrite global data by supplying oversized Rock Ridge SL symlink components. Attackers can craft an ISO 9660 image with excessive SL components, including CE continuation records, overflowing the 2048-byte xname buffer when listed with isoinfo -R to corrupt program state or crash isoinfo.",
+    "exploited": [],
+    "references": [
+      "https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=1157788",
+      "https://salsa.debian.org/debian/cdrkit/-/blob/upstream/1.1.11/genisoimage/diag/isoinfo.c#L424-L470",
+      "https://www.vulncheck.com/advisories/cdrkit-through-1.1.11-isoinfo-global-buffer-overflow-via-rock-ridge-sl-records"
+    ],
+    "fetched": "2026-12-22T23:31:31Z"
+  },
+  {
+    "id": "cve:CVE-2026-158269",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-158269",
+    "status": "Received",
+    "published": "2026-12-22T23:18:35.793",
+    "last_modified": "2026-12-22T23:18:35.793",
+    "cvss": 7.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-122"
+    ],
+    "cpes": [],
+    "description": "cdrkit through 1.1.11 contains a heap buffer overflow vulnerability in the process_cddb_titles() function of icedax that allows remote attackers to overwrite heap memory via unbounded strcat of DTITLE lines. Attackers controlling or intercepting the unencrypted CDDBP server connection can return multiple long DTITLE lines during disc ripping to write attacker-chosen data past the global.disctitle heap block.",
+    "exploited": [],
+    "references": [
+      "https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=1157786",
+      "https://salsa.debian.org/debian/cdrkit/-/blob/upstream/1.1.11/icedax/toc.c#L944-L958",
+      "https://www.vulncheck.com/advisories/cdrkit-through-1.1.11-icedax-heap-buffer-overflow-via-cddb-disc-title"
+    ],
+    "fetched": "2026-12-22T23:31:31Z"
+  },
+  {
+    "id": "cve:CVE-2026-158270",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-158270",
+    "status": "Deferred",
+    "published": "2026-12-22T23:18:36.010",
+    "last_modified": "2026-12-22T23:18:36.177",
+    "cvss": 9.1,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-295"
+    ],
+    "cpes": [],
+    "description": "rConfig Core 8.0.0 before 8.3.9 contains an improper certificate validation vulnerability in SocialiteController::redirect() that disables TLS verification when downloading SAML2 identity provider metadata. Network-positioned attackers can serve metadata containing a signing certificate they control to forge SAML sign-ins as any SSO-linked account, including administrators.",
+    "exploited": [],
+    "references": [
+      "https://github.com/rconfig/rconfig/blob/core-8.3.8/app/Http/Controllers/SocialiteController.php#L23-L31",
+      "https://github.com/rconfig/rconfig/commit/20c712295793a0a858255ef5b9d7ffcf7483208f",
+      "https://github.com/rconfig/rconfig/releases/tag/core-8.3.9",
+      "https://www.rconfig.com/security-advisories",
+      "https://www.vulncheck.com/advisories/rconfig-core-8.0.0-before-8.3.9-improper-certificate-validation-in-saml2-metadata-retrieval"
+    ],
+    "fetched": "2026-12-22T23:31:31Z"
+  },
+  {
+    "id": "cve:CVE-2026-158271",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-158271",
+    "status": "Received",
+    "published": "2026-12-22T23:18:36.217",
+    "last_modified": "2026-12-22T23:18:36.217",
+    "cvss": 9.3,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:N/SC:H/SI:H/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-1336"
+    ],
+    "cpes": [],
+    "description": "rConfig Core 8.0.0 before 8.3.10 and rConfig Pro 8.0.0 before 8.5.1 contain a cross-site scripting vulnerability via client-side Vue template injection on sign-in pages, allowing attackers to execute script in victims' browsers. Authenticated users can store Vue expressions in the login banner via PATCH /api/settings/banner/1, and unauthenticated attackers can craft /password/reset/{token} links to steal sign-in credentials and act within victim sessions.",
+    "exploited": [],
+    "references": [
+      "https://github.com/rconfig/rconfig/blob/core-8.3.9/resources/views/auth/login.blade.php#L18",
+      "https://github.com/rconfig/rconfig/blob/core-8.3.9/resources/views/auth/passwords/reset.blade.php#L9",
+      "https://github.com/rconfig/rconfig/commit/3664aa2e62469c60fe98e71f8c4dbc96f196d0ca",
+      "https://github.com/rconfig/rconfig/releases/tag/core-8.3.10",
+      "https://github.com/rconfig/rconfig/security/advisories/GHSA-57fp-gf7r-fv4m",
+      "https://www.rconfig.com/security-advisories",
+      "https://www.vulncheck.com/advisories/rconfig-core-8.0.0-before-8.3.10-and-pro-before-8.5.1-xss-via-vue-template-injection"
+    ],
+    "fetched": "2026-12-22T23:31:31Z"
+  },
+  {
+    "id": "cve:CVE-2026-158273",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-158273",
+    "status": "Received",
+    "published": "2026-12-22T23:18:36.603",
+    "last_modified": "2026-12-22T23:18:36.603",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-22"
+    ],
+    "cpes": [],
+    "description": "serverless-aws-static-file-handler before 5.0.4 contains a path traversal vulnerability in StaticFileHandler.get() that joins request paths onto clientFilesPath without containment checks. Unauthenticated attackers can send request paths containing ../ sequences to read files accessible to the Lambda function, including application source code and bundled secrets.",
+    "exploited": [],
+    "references": [
+      "https://github.com/activescott/serverless-aws-static-file-handler/blob/v5.0.3/src/StaticFileHandler.js#L146-L152",
+      "https://github.com/activescott/serverless-aws-static-file-handler/commit/8f504c4c118c682cd6b4dde345bc1560809fce4d",
+      "https://github.com/activescott/serverless-aws-static-file-handler/pull/496",
+      "https://github.com/activescott/serverless-aws-static-file-handler/releases/tag/v5.0.4",
+      "https://github.com/activescott/serverless-aws-static-file-handler/security/advisories/GHSA-p39w-77mx-rw8j",
+      "https://www.vulncheck.com/advisories/serverless-aws-static-file-handler-before-5.0.4-path-traversal-via-staticfilehandler-get"
+    ],
+    "fetched": "2026-12-22T23:31:31Z"
+  },
+  {
+    "id": "cve:CVE-2026-158276",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-158276",
+    "status": "Received",
+    "published": "2026-12-22T23:18:37.230",
+    "last_modified": "2026-12-22T23:18:37.230",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-22"
+    ],
+    "cpes": [],
+    "description": "Tunarr before 2026.12.1 contains a path traversal vulnerability in extractLocalUploadFilename() and deleteIfLocalAndCleared() in iconUtil.ts that allows unauthenticated attackers to delete files by abusing unvalidated backslash sequences. On Windows, attackers can set a channel icon path through the channel update API using backslash traversal, then clear the icon to delete any file writable by the server process.",
+    "exploited": [],
+    "references": [
+      "https://github.com/chrisbenincasa/tunarr/blob/v2026.11.3/server/src/util/iconUtil.ts#L24-L28",
+      "https://github.com/chrisbenincasa/tunarr/blob/v2026.11.3/server/src/util/iconUtil.ts#L53-L70",
+      "https://github.com/chrisbenincasa/tunarr/commit/07ad7707b3634c4dc10662c477a235c300fb87b2",
+      "https://github.com/chrisbenincasa/tunarr/releases/tag/v2026.12.1",
+      "https://www.vulncheck.com/advisories/tunarr-before-2026.12.1-arbitrary-file-deletion-via-channel-icon-path-traversal"
+    ],
+    "fetched": "2026-12-22T23:31:31Z"
+  },
+  {
+    "id": "cve:CVE-2026-158278",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-158278",
+    "status": "Received",
+    "published": "2026-12-22T23:18:37.670",
+    "last_modified": "2026-12-22T23:18:37.670",
+    "cvss": 9.3,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:N/SC:H/SI:H/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-79"
+    ],
+    "cpes": [],
+    "description": "Outstatic 1.5.0-canary.0 before 2.2.6 contains a cross-site scripting vulnerability in the /api/outstatic/media/* route that serves fetched GitHub files without Content-Type or CSP headers. Attackers can send signed-in editors a media link to attacker-hosted HTML or SVG files, executing script that steals the editor's session and repo-scoped GitHub token.",
+    "exploited": [],
+    "references": [
+      "https://github.com/avitorio/outstatic/blob/v2.2.5/packages/outstatic/src/app/api/media/index.ts#L55-L78",
+      "https://github.com/avitorio/outstatic/commit/79fc5b4d647cc627926792ad4ddbcec6ebb1927f",
+      "https://github.com/avitorio/outstatic/releases/tag/v2.2.6",
+      "https://github.com/avitorio/outstatic/security/advisories/GHSA-m5mx-r6vf-843p",
+      "https://www.vulncheck.com/advisories/outstatic-1.5.0-canary.0-before-2.2.6-xss-via-media-route-content-type"
+    ],
+    "fetched": "2026-12-22T23:31:31Z"
+  },
+  {
+    "id": "cve:CVE-2026-158282",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-158282",
+    "status": "Received",
+    "published": "2026-12-22T23:18:38.420",
+    "last_modified": "2026-12-22T23:18:38.420",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-863"
+    ],
+    "cpes": [],
+    "description": "OverblogGraphQLBundle before 1.11.0 contains an incorrect authorization vulnerability in AccessResolver::processFilter() that treats promise-returning hasAccess() results as truthy in non-strict mode. Attackers who can query fields protected by access expressions referencing object can read protected scalar values, list items, and connection edges even when the promise resolves to false.",
+    "exploited": [],
+    "references": [
+      "https://github.com/overblog/GraphQLBundle/blob/v1.10.0/src/Resolver/AccessResolver.php#L81-L112",
+      "https://github.com/overblog/GraphQLBundle/commit/89ab67e5ae04b94f7c4312ea94c01ce2f3554d2f",
+      "https://github.com/overblog/GraphQLBundle/pull/1256",
+      "https://github.com/overblog/GraphQLBundle/releases/tag/v1.11.0",
+      "https://www.vulncheck.com/advisories/overbloggraphqlbundle-before-1.11.0-authorization-bypass-via-promise-returning-access-check"
+    ],
+    "fetched": "2026-12-22T23:31:31Z"
+  },
+  {
+    "id": "cve:CVE-2026-158283",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-158283",
+    "status": "Received",
+    "published": "2026-12-22T23:18:38.603",
+    "last_modified": "2026-12-22T23:18:38.603",
+    "cvss": 7.1,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-352"
+    ],
+    "cpes": [],
+    "description": "Overblog GraphQLBundle before 1.11.0 contains a cross-site request forgery vulnerability in GraphController::createResponse() that executes GraphQL mutations received via GET requests. Attackers can lure authenticated users to pages triggering top-level GET navigation carrying mutations, which run with session cookies to change data on their behalf.",
+    "exploited": [],
+    "references": [
+      "https://github.com/overblog/GraphQLBundle/blob/v1.10.0/src/Controller/GraphController.php#L57-L69",
+      "https://github.com/overblog/GraphQLBundle/commit/da1e090e0fcf4a7187ba99a7585d6e0e98cf9d43",
+      "https://github.com/overblog/GraphQLBundle/pull/1257",
+      "https://github.com/overblog/GraphQLBundle/releases/tag/v1.11.0",
+      "https://www.vulncheck.com/advisories/overbloggraphqlbundle-before-1.11.0-csrf-via-graphql-mutations-over-get"
+    ],
+    "fetched": "2026-12-22T23:31:31Z"
+  },
+  {
+    "id": "cve:CVE-2026-158285",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-158285",
+    "status": "Received",
+    "published": "2026-12-22T23:18:38.960",
+    "last_modified": "2026-12-22T23:18:38.960",
+    "cvss": 7.1,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-476"
+    ],
+    "cpes": [],
+    "description": "JsSIP before 3.14.1 contains a NULL pointer dereference vulnerability in RTCSession._receiveNotify() that fails to return after rejecting NOTIFY requests lacking an Event header. Remote session peers can send an in-dialog NOTIFY without an Event header to raise an uncaught TypeError, terminating the hosting Node.js process.",
+    "exploited": [],
+    "references": [
+      "https://github.com/versatica/JsSIP/blob/3.14.0/src/RTCSession.js#L2331-L2338",
+      "https://github.com/versatica/JsSIP/commit/337b4712bb86cae0ccac1b0733e3e3a64de4d9df",
+      "https://github.com/versatica/JsSIP/releases/tag/3.14.1",
+      "https://www.vulncheck.com/advisories/jssip-before-3.14.1-denial-of-service-via-in-dialog-notify-without-event-header"
+    ],
+    "fetched": "2026-12-22T23:31:31Z"
+  },
+  {
+    "id": "cve:CVE-2026-158286",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-158286",
+    "status": "Received",
+    "published": "2026-12-22T23:18:39.140",
+    "last_modified": "2026-12-22T23:18:39.140",
+    "cvss": 8.9,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:N/VA:N/SC:H/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-693"
+    ],
+    "cpes": [],
+    "description": "@metaharness/darwin 0.13.0 before 0.16.1 contains a protection mechanism failure in the Tier-2 agent sandbox, where removeAmbientCapabilities() strips fetch and WebSocket but leaves console in scope. Attackers with a malicious variant evaluated in the sandbox can reach stdio streams via console._stdout to open outbound TCP connections to metadata endpoints or internal services.",
+    "exploited": [],
+    "references": [
+      "https://github.com/ruvnet/metaharness/blob/darwin-v0.16.0/packages/darwin-mode/src/tier2-driver.ts#L82-L99",
+      "https://github.com/ruvnet/metaharness/commit/8e19401232eeae59b321b0f58c57bbaab8350b89",
+      "https://github.com/ruvnet/metaharness/pull/577",
+      "https://github.com/ruvnet/metaharness/releases/tag/darwin-v0.16.1",
+      "https://www.vulncheck.com/advisories/metaharness-darwin-0.13.0-before-0.16.1-tier-2-sandbox-network-bypass-via-console"
+    ],
+    "fetched": "2026-12-22T23:31:31Z"
+  },
+  {
+    "id": "cve:CVE-2026-158288",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-158288",
+    "status": "Received",
+    "published": "2026-12-22T23:18:39.637",
+    "last_modified": "2026-12-22T23:18:39.637",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-22"
+    ],
+    "cpes": [],
+    "description": "graphql-docs 6.0.0 before 6.0.1 contains a path traversal vulnerability in GraphQLDocs::App#serve_asset that allows unauthenticated attackers to read files outside the layouts/assets directory. Attackers can request /assets/ paths containing ../ sequences to read any file accessible to the Rack server process.",
+    "exploited": [],
+    "references": [
+      "https://github.com/brettchalupa/graphql-docs/blob/v6.0.0/lib/graphql-docs/app.rb#L258-L271",
+      "https://github.com/brettchalupa/graphql-docs/commit/73723690f0e6d9678c2bd698194e4a57f90e00b7",
+      "https://github.com/brettchalupa/graphql-docs/releases/tag/v6.0.1",
+      "https://github.com/brettchalupa/graphql-docs/security/advisories/GHSA-756g-6v8q-6gj7",
+      "https://www.vulncheck.com/advisories/graphql-docs-6.0.0-before-6.0.1-path-traversal-via-assets-route"
+    ],
+    "fetched": "2026-12-22T23:31:31Z"
+  },
+  {
+    "id": "cve:CVE-2026-158289",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-158289",
+    "status": "Received",
+    "published": "2026-12-22T23:18:39.830",
+    "last_modified": "2026-12-22T23:18:39.830",
+    "cvss": 8.5,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-95"
+    ],
+    "cpes": [],
+    "description": "LUNAR before commit a9ef88c contains a code injection vulnerability in nuttered_eval() in src/cif2lmp.py that passes CIF symmetry operation entries to eval(). Attackers can supply a crafted .cif file with malicious _symmetry_equiv_pos_as_xyz entries that use Python attribute traversal to reach os.system and execute commands as the processing user.",
+    "exploited": [],
+    "references": [
+      "https://github.com/CMMRLab/LUNAR/blob/13bd8082469f0c7d45946fa33570a720b8ab0f30/src/cif2lmp.py#L377-L387",
+      "https://github.com/CMMRLab/LUNAR/blob/13bd8082469f0c7d45946fa33570a720b8ab0f30/src/cif2lmp.py#L501-L505",
+      "https://github.com/CMMRLab/LUNAR/commit/a9ef88cd64e965fd412ba2f4ff535797fa73fe12",
+      "https://github.com/CMMRLab/LUNAR/issues/14",
+      "https://www.vulncheck.com/advisories/lunar-before-commit-a9ef88c-code-injection-via-nuttered-eval-in-cif2lmp-py"
+    ],
+    "fetched": "2026-12-22T23:31:31Z"
+  },
+  {
+    "id": "cve:CVE-2026-158290",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-158290",
+    "status": "Received",
+    "published": "2026-12-22T23:18:40.010",
+    "last_modified": "2026-12-22T23:18:40.010",
+    "cvss": 7.0,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-379"
+    ],
+    "cpes": [],
+    "description": "SeldomQA lounger before 1.8.1 contains an insecure deserialization vulnerability that allows local users to execute code as another user by planting malicious pickle files in a shared temporary cache directory. Attackers can pre-create the fixed <tempdir>/.diskcache directory used by the disk_cache decorator without a cache_path, causing pickle.load() to execute their payload when the victim calls a decorated function.",
+    "exploited": [],
+    "references": [
+      "https://github.com/SeldomQA/lounger/blob/92faaf48c151a36fb57a5d8e9982e8ec5ebf829e/lounger/utils/cache.py#L194-L243",
+      "https://github.com/SeldomQA/lounger/commit/8af5072e256eed99936472bfef800c1debff795e",
+      "https://github.com/SeldomQA/lounger/issues/33",
+      "https://pypi.org/project/lounger/1.8.1/",
+      "https://www.vulncheck.com/advisories/seldomqa-lounger-before-1.8.1-insecure-deserialization-via-shared-disk-cache-directory"
+    ],
+    "fetched": "2026-12-22T23:31:31Z"
+  },
+  {
+    "id": "cve:CVE-2026-158291",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-158291",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-22T23:18:40.193",
+    "last_modified": "2026-12-22T23:18:40.347",
+    "cvss": 8.5,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-94"
+    ],
+    "cpes": [],
+    "description": "pydantic-avro before 0.13.1 contains a code injection vulnerability in the avro_to_pydantic code generator that allows attackers to inject Python code through unvalidated Avro record, enum, symbol, and field names. Attackers who control a converted Avro schema can embed Python statements in names, which execute when the generated model module is imported.",
+    "exploited": [],
+    "references": [
+      "https://github.com/godatadriven/pydantic-avro/blob/v0.13.0/src/pydantic_avro/from_avro/types.py#L60-L123",
+      "https://github.com/godatadriven/pydantic-avro/commit/41b2ed263acfd472e58e95106ac77df7e2b64b7d",
+      "https://github.com/godatadriven/pydantic-avro/releases/tag/v0.13.1",
+      "https://github.com/godatadriven/pydantic-avro/security/advisories/GHSA-gpjf-jfv4-p3qc",
+      "https://www.vulncheck.com/advisories/pydantic-avro-before-0.13.1-code-injection-via-avro-to-pydantic-generated-code"
+    ],
+    "fetched": "2026-12-22T23:31:31Z"
+  },
+  {
+    "id": "cve:CVE-2026-158292",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-158292",
+    "status": "Received",
+    "published": "2026-12-22T23:18:40.380",
+    "last_modified": "2026-12-22T23:18:40.380",
+    "cvss": 8.5,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-95"
+    ],
+    "cpes": [],
+    "description": "jaxkineticmodel before 0.0.5 contains a code injection vulnerability in get_events_dictionary() that allows attackers to execute code by passing SBML event trigger text to sympy.sympify(). Attackers can supply a crafted SBML Level 2 model whose trigger MathML calls builtins like eval and chr, executing code as the user loading it with SBMLModel().",
+    "exploited": [],
+    "references": [
+      "https://github.com/AbeelLab/jaxkineticmodel/blob/2247707c052e98d6bf548ccfa02fffb2c6288312/jaxkineticmodel/load_sbml/sbml_model.py#L383-L403",
+      "https://github.com/AbeelLab/jaxkineticmodel/commit/f503ab4b9f561865c69280df82b524a571185a13",
+      "https://github.com/AbeelLab/jaxkineticmodel/issues/5",
+      "https://www.vulncheck.com/advisories/jaxkineticmodel-before-0.0.5-code-injection-via-sbml-event-trigger"
+    ],
+    "fetched": "2026-12-22T23:31:31Z"
+  },
+  {
+    "id": "cve:CVE-2026-158293",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-158293",
+    "status": "Received",
+    "published": "2026-12-22T23:18:40.570",
+    "last_modified": "2026-12-22T23:18:40.570",
+    "cvss": 8.5,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-78"
+    ],
+    "cpes": [],
+    "description": "deflacue before 2.1.1 contains an OS command injection vulnerability in Deflacue.sox_extract_audio() and Deflacue._process_command() that allows attackers to execute commands via crafted cue sheet metadata. Attackers can embed shell syntax such as $(...) in fields like TITLE, which are passed in --add-comment arguments to subprocess.Popen with shell=True, executing commands as the splitting user.",
+    "exploited": [],
+    "references": [
+      "https://github.com/idlesign/deflacue/blob/v2.1.0/src/deflacue/deflacue.py#L127-L141",
+      "https://github.com/idlesign/deflacue/blob/v2.1.0/src/deflacue/deflacue.py#L247-L266",
+      "https://github.com/idlesign/deflacue/commit/0fb3e1f9dd97e6ad0aaccc65ca8993cb9718305e",
+      "https://github.com/idlesign/deflacue/issues/8",
+      "https://github.com/idlesign/deflacue/releases/tag/v2.1.1",
+      "https://www.vulncheck.com/advisories/deflacue-before-2.1.1-os-command-injection-via-cue-sheet-metadata"
+    ],
+    "fetched": "2026-12-22T23:31:31Z"
+  },
+  {
+    "id": "cve:CVE-2026-158294",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-158294",
+    "status": "Received",
+    "published": "2026-12-22T23:18:40.763",
+    "last_modified": "2026-12-22T23:18:40.763",
+    "cvss": 8.5,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-95"
+    ],
+    "cpes": [],
+    "description": "py_mesa_reader before 0.4.1 contains an eval injection vulnerability in MesaData.read_log_data() and read_model_data() that passes MESA file header values to eval(). Attackers can supply a crafted MESA LOGS directory, history.data, profile, or .mod model file to execute Python code as the user loading it.",
+    "exploited": [],
+    "references": [
+      "https://github.com/wmwolf/py_mesa_reader/blob/0.4.0/mesa_reader/__init__.py#L190-L210",
+      "https://github.com/wmwolf/py_mesa_reader/blob/0.4.0/mesa_reader/__init__.py#L270-L294",
+      "https://github.com/wmwolf/py_mesa_reader/commit/b0a8b1f0ef13dd229dee18faf1c5be2dde2cdcd9",
+      "https://github.com/wmwolf/py_mesa_reader/issues/27",
+      "https://github.com/wmwolf/py_mesa_reader/releases/tag/0.4.1",
+      "https://github.com/wmwolf/py_mesa_reader/security/advisories/GHSA-4cfp-39gj-gq9w",
+      "https://www.vulncheck.com/advisories/py-mesa-reader-before-0.4.1-code-injection-via-eval-in-mesadata"
+    ],
+    "fetched": "2026-12-22T23:31:31Z"
+  },
+  {
+    "id": "cve:CVE-2026-158295",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-158295",
+    "status": "Received",
+    "published": "2026-12-22T23:18:40.950",
+    "last_modified": "2026-12-22T23:18:40.950",
+    "cvss": 8.5,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-78"
+    ],
+    "cpes": [],
+    "description": "biobb_common before 5.4.1 contains an OS command injection vulnerability in unzip_list() and unzip_top() that allows attackers to execute shell commands via crafted zip member names. Attackers can supply topology or trajectory zips with shell metacharacters in member names, which CmdWrapper.launch() runs unquoted with shell=True when biobb_gromacs blocks process them.",
+    "exploited": [],
+    "references": [
+      "https://github.com/bioexcel/biobb_common/blob/v5.4.0/biobb_common/command_wrapper/cmd_wrapper.py#L64-L79",
+      "https://github.com/bioexcel/biobb_common/blob/v5.4.0/biobb_common/tools/file_utils.py#L155-L172",
+      "https://github.com/bioexcel/biobb_common/blob/v5.4.0/biobb_common/tools/file_utils.py#L235-L253",
+      "https://github.com/bioexcel/biobb_common/commit/6a07c9e7c00ad14d72bcc4f42e11febd566ac452",
+      "https://github.com/bioexcel/biobb_common/issues/21",
+      "https://www.vulncheck.com/advisories/biobb-common-before-5.4.1-os-command-injection-via-zip-member-names-in-unzip-top"
+    ],
+    "fetched": "2026-12-22T23:31:31Z"
+  },
+  {
+    "id": "cve:CVE-2026-158296",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-158296",
+    "status": "Received",
+    "published": "2026-12-22T23:18:41.133",
+    "last_modified": "2026-12-22T23:18:41.133",
+    "cvss": 8.5,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-95"
+    ],
+    "cpes": [],
+    "description": "cardiac-geometries before 1.1.9 contains an eval injection vulnerability in populate_data(), Geometry.from_folder(), and load_microstructure() that passes HDF5 function signature attributes to eval(). Attackers can supply a crafted geometry .h5 file with malicious signature attributes to execute arbitrary Python code as the user who loads it.",
+    "exploited": [],
+    "references": [
+      "https://github.com/ComputationalPhysiology/cardiac-geometries/blob/v1.1.8/src/cardiac_geometries/geometry.py#L227-L256",
+      "https://github.com/ComputationalPhysiology/cardiac-geometries/blob/v1.1.8/src/cardiac_geometries/geometry.py#L73-L79",
+      "https://github.com/ComputationalPhysiology/cardiac-geometries/commit/a0c78d3e4433525962e070fac16904731ece5afe",
+      "https://github.com/ComputationalPhysiology/cardiac-geometries/issues/99",
+      "https://github.com/ComputationalPhysiology/cardiac-geometries/releases/tag/v1.1.9",
+      "https://www.vulncheck.com/advisories/cardiac-geometries-before-1.1.9-code-injection-via-eval-in-geometry-from-file"
+    ],
+    "fetched": "2026-12-22T23:31:31Z"
+  },
+  {
+    "id": "cve:CVE-2026-158297",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-158297",
+    "status": "Received",
+    "published": "2026-12-22T23:18:41.317",
+    "last_modified": "2026-12-22T23:18:41.317",
+    "cvss": 7.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-95"
+    ],
+    "cpes": [],
+    "description": "ampworks before 0.1.1 contains a code injection vulnerability in the dQdV GUI upload_data callback that passes the triggering component prop_id to eval(). Attackers can lure a GUI user to a malicious page, use DNS rebinding against the unvalidated Host header, and send a crafted trigger id to execute Python code as the user.",
+    "exploited": [],
+    "references": [
+      "https://github.com/NatLabRockies/ampworks/blob/v0.1.0/src/ampworks/dqdv/gui_files/layout/sidebar.py#L476-L489",
+      "https://github.com/NatLabRockies/ampworks/commit/6abad6801b862da7bd4119e6072ba70a63e872fe",
+      "https://github.com/NatLabRockies/ampworks/commit/e90a329dc3d7b7d7d9a37defab4e89a919d07e7a",
+      "https://github.com/NatLabRockies/ampworks/issues/46",
+      "https://www.vulncheck.com/advisories/ampworks-before-0.1.1-code-injection-via-eval-in-dqdv-gui-upload-data-callback"
+    ],
+    "fetched": "2026-12-22T23:31:31Z"
+  },
+  {
+    "id": "cve:CVE-2026-158298",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-158298",
+    "status": "Received",
+    "published": "2026-12-22T23:18:41.493",
+    "last_modified": "2026-12-22T23:18:41.493",
+    "cvss": 9.3,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-78"
+    ],
+    "cpes": [],
+    "description": "ovos-tts-plugin-cotovia before 0.5.1a1 contains an OS command injection vulnerability in CotoviaTTSPlugin.get_tts() that interpolates the text to synthesize into a shell command run with subprocess.call(shell=True). Attackers who control spoken text, such as unauthenticated ovos-tts-server clients, can include $() or backtick command substitution to execute commands as the TTS process user.",
+    "exploited": [],
+    "references": [
+      "https://github.com/OpenVoiceOS/ovos-tts-plugin-cotovia/blob/0.4.3/ovos_tts_plugin_cotovia/__init__.py#L54-L84",
+      "https://github.com/OpenVoiceOS/ovos-tts-plugin-cotovia/commit/eb0416a4e51eea9f70ada052fe7c44cafcb612d5",
+      "https://github.com/OpenVoiceOS/ovos-tts-plugin-cotovia/issues/39",
+      "https://www.vulncheck.com/advisories/ovos-tts-plugin-cotovia-before-0.5-1a1-os-command-injection-via-get-tts"
+    ],
+    "fetched": "2026-12-22T23:31:31Z"
+  },
+  {
+    "id": "cve:CVE-2026-158299",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-158299",
+    "status": "Received",
+    "published": "2026-12-22T23:18:41.673",
+    "last_modified": "2026-12-22T23:18:41.673",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-248"
+    ],
+    "cpes": [],
+    "description": "DStarGateway 0.5 through 1.0 contains an uncaught exception vulnerability in CStringUtils::stringToPort() that allows remote unauthenticated ircDDB users to crash the gateway with oversized port values. Attackers can send a NATTRAVERSAL_DEXTRA or NATTRAVERSAL_DPLUS private message with a port of 4294967296 or more, triggering an unhandled boost::bad_lexical_cast that terminates the gateway process.",
+    "exploited": [],
+    "references": [
+      "https://github.com/F4FXL/DStarGateway/blob/v1.0/BaseCommon/StringUtils.cpp#L40-L52",
+      "https://github.com/F4FXL/DStarGateway/blob/v1.0/DStarGateway/DStarGatewayThread.cpp#L405-L418",
+      "https://github.com/F4FXL/DStarGateway/blob/v1.0/DStarGateway/DStarGatewayThread.cpp#L814-L840",
+      "https://github.com/F4FXL/DStarGateway/blob/v1.0/IRCDDB/IRCDDBApp.cpp#L952-L970",
+      "https://github.com/F4FXL/DStarGateway/commit/55e493e32107dd1c00283985fc56559a11362d99",
+      "https://github.com/F4FXL/DStarGateway/pull/74",
+      "https://github.com/g4klx/DStarGateway/pull/21",
+      "https://www.vulncheck.com/advisories/dstargateway-0.5-through-1.0-denial-of-service-via-oversized-nat-traversal-port"
+    ],
+    "fetched": "2026-12-22T23:31:31Z"
+  },
+  {
+    "id": "cve:CVE-2026-158327",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-158327",
+    "status": "Deferred",
+    "published": "2026-12-22T23:18:42.500",
+    "last_modified": "2026-12-22T23:18:42.677",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-1284"
+    ],
+    "cpes": [],
+    "description": "SGLang before 1.0.1 contains a denial of service vulnerability in get_lm_head_pruned_lens() that ignores the prefill-only token_indices_to_pool path when computing LoRA lm_head row counts. Unauthenticated attackers can send prefill-only POST /generate requests with multiple token_indices_to_pool positions to trigger an uncaught scheduler RuntimeError that terminates LoRA-enabled servers.",
+    "exploited": [],
+    "references": [
+      "https://github.com/sgl-project/sglang/blob/v1.0.0/python/sglang/srt/lora/utils.py#L588-L628",
+      "https://github.com/sgl-project/sglang/commit/5892a3c24a8b085e7c818cf73e1b72f27ef38ea6",
+      "https://github.com/sgl-project/sglang/releases/tag/v1.0.1",
+      "https://www.vulncheck.com/advisories/sglang-before-1.0.1-denial-of-service-via-token-indices-to-pool-with-lora-lm-head"
+    ],
+    "fetched": "2026-12-22T23:31:31Z"
+  },
+  {
+    "id": "cve:CVE-2026-158328",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-158328",
+    "status": "Deferred",
+    "published": "2026-12-22T23:18:42.713",
+    "last_modified": "2026-12-22T23:18:42.900",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-248"
+    ],
+    "cpes": [],
+    "description": "SGLang through 1.0.1 contains a denial of service vulnerability in ModelRunner._extend_forward_kwargs() that passes input_embeds to Qwen3VLForConditionalGeneration.forward(), which lacks that parameter. Unauthenticated attackers can send a single POST /generate request with input_embeds to a Qwen3-VL or Qwen3.5 server using --disable-radix-cache, raising an uncaught TypeError that terminates the server.",
+    "exploited": [],
+    "references": [
+      "https://github.com/sgl-project/sglang/blob/v1.0.1/python/sglang/srt/model_executor/model_runner.py#L2179-L2180",
+      "https://github.com/sgl-project/sglang/blob/v1.0.1/python/sglang/srt/models/qwen3_vl.py#L1616-L1623",
+      "https://github.com/sgl-project/sglang/pull/57478",
+      "https://www.vulncheck.com/advisories/sglang-through-1.0.1-denial-of-service-via-input-embeds-on-qwen3-vl-models"
+    ],
+    "fetched": "2026-12-22T23:31:31Z"
   }
 ]
