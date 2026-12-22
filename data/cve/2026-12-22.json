@@ -7255,5 +7255,41 @@
       "https://www.vulncheck.com/advisories/php-hr-13.7.9-unrestricted-file-upload-via-profile-picture"
     ],
     "fetched": "2026-12-22T17:31:18Z"
+  },
+  {
+    "id": "cve:CVE-2026-125593",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-125593",
+    "status": "Analyzed",
+    "published": "2026-12-08T18:20:38.767",
+    "last_modified": "2026-12-22T17:44:17.157",
+    "cvss": 7.5,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-190"
+    ],
+    "cpes": [
+      "microsoft:windows_10_1607",
+      "microsoft:windows_10_1809",
+      "microsoft:windows_10_21h2",
+      "microsoft:windows_10_22h2",
+      "microsoft:windows_11_24h2",
+      "microsoft:windows_11_25h2",
+      "microsoft:windows_11_26h1",
+      "microsoft:windows_11_26h2",
+      "microsoft:windows_server_2016",
+      "microsoft:windows_server_2019",
+      "microsoft:windows_server_2022",
+      "microsoft:windows_server_2025"
+    ],
+    "description": "Integer overflow or wraparound in Windows Management Instrumentation allows an unauthorized attacker to execute code over a network.",
+    "exploited": [],
+    "references": [
+      "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125593"
+    ],
+    "fetched": "2026-12-22T17:46:03Z",
+    "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
   }
 ]

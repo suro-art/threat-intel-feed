@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T17:31:18Z",
+  "generated": "2026-12-22T17:46:03Z",
   "window_hours": 24,
   "news": [
     {
@@ -3487,124 +3487,6 @@
       "fetched": "2026-12-22T16:31:23Z"
     },
     {
-      "id": "cve:CVE-2026-136464",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-136464",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-08T22:19:19.950",
-      "last_modified": "2026-12-21T17:18:09.633",
-      "cvss": 9.3,
-      "severity": "CRITICAL",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-306"
-      ],
-      "cpes": [],
-      "description": "HP has identified potential security vulnerabilities in the HP advance software that may enable elevation of privilege, denial of service, information disclosure and/or remote code execution, under certain conditions, impacting the HP Advance server hosting the software.",
-      "exploited": [],
-      "references": [
-        "https://support.hp.com/us-en/document/ish_16130490-16130543-16/hpsbpi04175"
-      ],
-      "fetched": "2026-12-21T17:31:19Z",
-      "changes": "hp-security-alert CVE Modified: added CVSS V4.0 score; removed CVSS V4.0 score"
-    },
-    {
-      "id": "cve:CVE-2026-136466",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-136466",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-08T22:19:20.173",
-      "last_modified": "2026-12-21T17:18:09.840",
-      "cvss": 9.3,
-      "severity": "CRITICAL",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-306"
-      ],
-      "cpes": [],
-      "description": "HP has identified potential security vulnerabilities in the HP advance software that may enable elevation of privilege, denial of service, information disclosure and/or remote code execution, under certain conditions, impacting the HP Advance server hosting the software.",
-      "exploited": [],
-      "references": [
-        "https://support.hp.com/us-en/document/ish_16130490-16130543-16/hpsbpi04175"
-      ],
-      "fetched": "2026-12-21T17:31:19Z",
-      "changes": "hp-security-alert CVE Modified: added CVSS V4.0 score; removed CVSS V4.0 score"
-    },
-    {
-      "id": "cve:CVE-2026-154683",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-154683",
-      "status": "Received",
-      "published": "2026-12-21T17:18:15.157",
-      "last_modified": "2026-12-21T17:18:15.157",
-      "cvss": 9.3,
-      "severity": "CRITICAL",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-78"
-      ],
-      "cpes": [],
-      "description": "Joomla Extension - joomcoder.com - Unauthenticated OS command injection in Audio field in JoomCCK extension 1.0-6.4.4 - The file conversion method of the Audio field could be called through the field AJAX endpoints without a permission check and passed a file name to the shell without escaping, allowing unauthenticated users to execute operating system commands. The issue is fixed in version 6.4.5.",
-      "exploited": [],
-      "references": [
-        "https://github.com/JoomCoder-com/JoomCCK/releases/tag/6.4.5",
-        "https://github.com/JoomCoder-com/JoomCCK/security/advisories/GHSA-9c5m-pmpw-rj9f",
-        "https://www.joomcoder.com/"
-      ],
-      "fetched": "2026-12-21T17:31:19Z"
-    },
-    {
-      "id": "cve:CVE-2026-154684",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-154684",
-      "status": "Received",
-      "published": "2026-12-21T17:18:15.337",
-      "last_modified": "2026-12-21T17:18:15.337",
-      "cvss": 9.3,
-      "severity": "CRITICAL",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-89"
-      ],
-      "cpes": [],
-      "description": "Joomla Extension - joomcoder.com - Unauthenticated SQL injection in Multi-level select and Geo fields in JoomCCK extension 1.0-6.4.4 - Methods of the Multi-level select field and the Geo field of the Extended version could be called through the field AJAX endpoints without a permission check and used request values in database queries without proper escaping, allowing unauthenticated users to inject SQL. The issue is fixed in version 6.4.5.",
-      "exploited": [],
-      "references": [
-        "https://github.com/JoomCoder-com/JoomCCK/releases/tag/6.4.5",
-        "https://github.com/JoomCoder-com/JoomCCK/security/advisories/GHSA-9c5m-pmpw-rj9f",
-        "https://www.joomcoder.com/"
-      ],
-      "fetched": "2026-12-21T17:31:19Z"
-    },
-    {
-      "id": "cve:CVE-2026-154685",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-154685",
-      "status": "Received",
-      "published": "2026-12-21T17:18:15.467",
-      "last_modified": "2026-12-21T17:18:15.467",
-      "cvss": 9.3,
-      "severity": "CRITICAL",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-266"
-      ],
-      "cpes": [],
-      "description": "Joomla Extension - joomcoder.com - Privilege escalation through user group selection in Register field in JoomCCK extension 1.0-6.4.4 - The Register field of the Extended version accepted the user group of a new account from the request, allowing unauthenticated users to register an account in any user group, including Super Users, on sites that use the field in a form. The issue is fixed in version 6.4.5.",
-      "exploited": [],
-      "references": [
-        "https://github.com/JoomCoder-com/JoomCCK/releases/tag/6.4.5",
-        "https://github.com/JoomCoder-com/JoomCCK/security/advisories/GHSA-9c5m-pmpw-rj9f",
-        "https://www.joomcoder.com/"
-      ],
-      "fetched": "2026-12-21T17:31:19Z"
-    },
-    {
       "id": "cve:CVE-2026-137291",
       "type": "cve",
       "source": "NVD",
@@ -4232,26 +4114,6 @@
         "https://www.vulncheck.com/advisories/cypht-before-2.15.0-improper-certificate-validation-in-imap-smtp-and-autodiscovery"
       ],
       "fetched": "2026-12-22T16:31:23Z"
-    },
-    {
-      "id": "cve:CVE-2026-154392",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-154392",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-21T17:18:12.727",
-      "last_modified": "2026-12-21T17:18:12.840",
-      "cvss": 9.1,
-      "severity": "CRITICAL",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [],
-      "cpes": [],
-      "description": "Nexus Repository 3 does not properly invalidate format-specific bearer tokens when a local user account is deleted. If an account with the same user ID is created later, a token issued for the deleted account can authenticate as the new account and gain its privileges.",
-      "exploited": [],
-      "references": [
-        "https://support.sonatype.com/hc/en-us/articles/58676340610963/"
-      ],
-      "fetched": "2026-12-21T17:31:19Z"
     },
     {
       "id": "cve:CVE-2026-137294",
@@ -7085,30 +6947,6 @@
       "fetched": "2026-12-22T17:31:18Z"
     },
     {
-      "id": "cve:CVE-2026-154650",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-154650",
-      "status": "Received",
-      "published": "2026-12-21T17:18:14.293",
-      "last_modified": "2026-12-21T17:18:14.293",
-      "cvss": 8.7,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-862"
-      ],
-      "cpes": [],
-      "description": "Joomla Extension - joomcoder.com - Missing authorization in field element view in JoomCCK extension 1.0-6.4.4 - The field layout of the elements view invoked field methods without checking access to the record or the field, allowing unauthenticated visitors to read the plaintext values of Password fields of arbitrary records. The issue is fixed in version 6.4.5.",
-      "exploited": [],
-      "references": [
-        "https://github.com/JoomCoder-com/JoomCCK/releases/tag/6.4.5",
-        "https://github.com/JoomCoder-com/JoomCCK/security/advisories/GHSA-3q68-fh9w-c9m9",
-        "https://www.joomcoder.com/"
-      ],
-      "fetched": "2026-12-21T17:31:19Z"
-    },
-    {
       "id": "cve:CVE-2026-156766",
       "type": "cve",
       "source": "NVD",
@@ -7887,52 +7725,6 @@
         "https://vuldb.com/vuln/462834/cti"
       ],
       "fetched": "2026-12-22T16:31:23Z"
-    },
-    {
-      "id": "cve:CVE-2026-154611",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-154611",
-      "status": "Received",
-      "published": "2026-12-21T17:18:13.023",
-      "last_modified": "2026-12-21T17:18:13.023",
-      "cvss": 8.6,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-862"
-      ],
-      "cpes": [],
-      "description": "Joomla Extension - astroidframe.work - Installation of arbitrary extensions through the template installer in Astroid Template Framework extension 3.1.2-3.6.3 - The template installer accepted any download URL and any extension type and only required the permission to manage templates, allowing backend users without access to the Joomla installer to install arbitrary extensions. The issue is fixed in version 4.0.0.",
-      "exploited": [],
-      "references": [
-        "https://astroidframe.work",
-        "https://github.com/templaza/astroid-framework/releases/tag/v4.0.0"
-      ],
-      "fetched": "2026-12-21T17:31:19Z"
-    },
-    {
-      "id": "cve:CVE-2026-154612",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-154612",
-      "status": "Received",
-      "published": "2026-12-21T17:18:13.183",
-      "last_modified": "2026-12-21T17:18:13.183",
-      "cvss": 8.6,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-89"
-      ],
-      "cpes": [],
-      "description": "Joomla Extension - astroidframe.work - SQL injection in Dynamic Content in Astroid Template Framework extension 3.2.0-3.6.3 - Source, field names, aliases and ordering of a Dynamic Content layout were used in the database query without validation or quoting, and the layout of an Astroid layout module could be saved without the permission to manage templates, allowing backend users to inject SQL. The issue is fixed in version 4.0.0.",
-      "exploited": [],
-      "references": [
-        "https://astroidframe.work",
-        "https://github.com/templaza/astroid-framework/releases/tag/v4.0.0"
-      ],
-      "fetched": "2026-12-21T17:31:19Z"
     },
     {
       "id": "cve:CVE-2026-156777",
@@ -8765,98 +8557,6 @@
       "fetched": "2026-12-22T15:31:19Z"
     },
     {
-      "id": "cve:CVE-2026-154644",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-154644",
-      "status": "Received",
-      "published": "2026-12-21T17:18:13.493",
-      "last_modified": "2026-12-21T17:18:13.493",
-      "cvss": 8.4,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:P/VC:H/VI:H/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-79"
-      ],
-      "cpes": [],
-      "description": "Joomla Extension - astroidframe.work - Stored XSS through the custom code fields of menu items in Astroid Template Framework extension 2.0.0-3.6.3 - The custom code fields of a menu item were available to every user who can edit menu items and were printed into the page without filtering, allowing users whose text filter does not permit unfiltered HTML to inject arbitrary HTML and JavaScript. The issue is fixed in version 4.0.0.",
-      "exploited": [],
-      "references": [
-        "https://astroidframe.work",
-        "https://github.com/templaza/astroid-framework/releases/tag/v4.0.0"
-      ],
-      "fetched": "2026-12-21T17:31:19Z"
-    },
-    {
-      "id": "cve:CVE-2026-154645",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-154645",
-      "status": "Received",
-      "published": "2026-12-21T17:18:13.630",
-      "last_modified": "2026-12-21T17:18:13.630",
-      "cvss": 8.4,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:P/VC:H/VI:H/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-79"
-      ],
-      "cpes": [],
-      "description": "Joomla Extension - astroidframe.work - Stored XSS in Open Graph meta tags, author box and article type output in Astroid Template Framework extension 2.0.0-3.6.3 - Article, menu item and author profile values were printed without output escaping in the Open Graph meta tags, the author box and the article type classes, allowing users who can edit articles or their profile to inject arbitrary HTML and JavaScript. The issue is fixed in version 4.0.0.",
-      "exploited": [],
-      "references": [
-        "https://astroidframe.work",
-        "https://github.com/templaza/astroid-framework/releases/tag/v4.0.0"
-      ],
-      "fetched": "2026-12-21T17:31:19Z"
-    },
-    {
-      "id": "cve:CVE-2026-154646",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-154646",
-      "status": "Received",
-      "published": "2026-12-21T17:18:13.747",
-      "last_modified": "2026-12-21T17:18:13.747",
-      "cvss": 8.4,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:A/VC:H/VI:H/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-79"
-      ],
-      "cpes": [],
-      "description": "Joomla Extension - astroidframe.work - Reflected XSS in the body class in Astroid Template Framework extension 2.0.0-3.6.3 - The option and view request parameters were added to the class attribute of the body element without proper filtering and escaping, allowing attackers to inject HTML attributes and JavaScript through a crafted link. The issue is fixed in version 4.0.0.",
-      "exploited": [],
-      "references": [
-        "https://astroidframe.work",
-        "https://github.com/templaza/astroid-framework/releases/tag/v4.0.0"
-      ],
-      "fetched": "2026-12-21T17:31:19Z"
-    },
-    {
-      "id": "cve:CVE-2026-154648",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-154648",
-      "status": "Received",
-      "published": "2026-12-21T17:18:14.020",
-      "last_modified": "2026-12-21T17:18:14.020",
-      "cvss": 8.4,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:P/VC:H/VI:H/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-434"
-      ],
-      "cpes": [],
-      "description": "Joomla Extension - astroidframe.work - Stored XSS through SVG files in the media manager in Astroid Template Framework extension 2.0.0-3.6.3 - The upload and rename actions of the Astroid media manager did not apply the content checks of the Joomla media manager, allowing backend users with access to the media manager to store SVG files that contain JavaScript. The issue is fixed in version 4.0.0.",
-      "exploited": [],
-      "references": [
-        "https://astroidframe.work",
-        "https://github.com/templaza/astroid-framework/releases/tag/v4.0.0"
-      ],
-      "fetched": "2026-12-21T17:31:19Z"
-    },
-    {
       "id": "cve:CVE-2026-155803",
       "type": "cve",
       "source": "NVD",
@@ -9400,29 +9100,6 @@
       "changes": "134c704f-9b21-4f2e-91b3-4a467353bcc0 CVE Modified: added CVSS V3.1 score, weakness (CWE), SSVC"
     },
     {
-      "id": "cve:CVE-2026-154652",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-154652",
-      "status": "Received",
-      "published": "2026-12-21T17:18:14.433",
-      "last_modified": "2026-12-21T17:18:14.433",
-      "cvss": 8.2,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-304"
-      ],
-      "cpes": [],
-      "description": "Joomla Extension - Jefferson49 - Multi-factor authentication bypass in authorization code flow in OAuth 2.0 Server extension 1.0.0-1.1.0 - The authorization endpoint issued OAuth 2.0 authorization codes as soon as the password step of the Joomla login was passed, without waiting for the completion of Joomla's multi-factor authentication. The issue is fixed in version 1.1.1.",
-      "exploited": [],
-      "references": [
-        "https://github.com/Jefferson49/joomla-oauth2-server",
-        "https://github.com/Jefferson49/joomla-oauth2-server/releases/tag/v1.1.1"
-      ],
-      "fetched": "2026-12-21T17:31:19Z"
-    },
-    {
       "id": "cve:CVE-2026-136524",
       "type": "cve",
       "source": "NVD",
@@ -9958,67 +9635,6 @@
         "https://security.tanium.com/TAN-2026-154"
       ],
       "fetched": "2026-12-22T17:31:18Z"
-    },
-    {
-      "id": "cve:CVE-2026-124096",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-124096",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:20:05.880",
-      "last_modified": "2026-12-21T17:38:34.717",
-      "cvss": 8.1,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-122"
-      ],
-      "cpes": [
-        "microsoft:sharepoint_server"
-      ],
-      "description": "Heap-based buffer overflow in Microsoft Windows Search Component allows an unauthorized attacker to execute code over a network.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124096"
-      ],
-      "fetched": "2026-12-21T17:45:59Z",
-      "changes": "NVD Initial Analysis: added CVSS V3.1 score, affected products (CPE), reference tags"
-    },
-    {
-      "id": "cve:CVE-2026-128170",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-128170",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:20:59.390",
-      "last_modified": "2026-12-21T17:34:08.923",
-      "cvss": 8.1,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-122"
-      ],
-      "cpes": [
-        "microsoft:windows_10_1607",
-        "microsoft:windows_10_1809",
-        "microsoft:windows_10_21h2",
-        "microsoft:windows_10_22h2",
-        "microsoft:windows_11_24h2",
-        "microsoft:windows_11_25h2",
-        "microsoft:windows_11_26h1",
-        "microsoft:windows_11_26h2",
-        "microsoft:windows_server_2016",
-        "microsoft:windows_server_2019",
-        "microsoft:windows_server_2022",
-        "microsoft:windows_server_2025"
-      ],
-      "description": "Heap-based buffer overflow in Windows Internet Information Services allows an unauthorized attacker to execute code over a network.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-128170"
-      ],
-      "fetched": "2026-12-21T17:45:59Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
       "id": "cve:CVE-2026-92728",
@@ -10981,116 +10597,6 @@
       "fetched": "2026-12-22T17:31:18Z"
     },
     {
-      "id": "cve:CVE-2026-128171",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-128171",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:20:59.607",
-      "last_modified": "2026-12-21T17:30:38.327",
-      "cvss": 7.8,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-416"
-      ],
-      "cpes": [
-        "microsoft:windows_10_1809",
-        "microsoft:windows_10_21h2",
-        "microsoft:windows_10_22h2",
-        "microsoft:windows_11_24h2",
-        "microsoft:windows_11_25h2",
-        "microsoft:windows_11_26h1",
-        "microsoft:windows_11_26h2",
-        "microsoft:windows_server_2019",
-        "microsoft:windows_server_2022",
-        "microsoft:windows_server_2025"
-      ],
-      "description": "Use after free in Windows Cloud Files Mini Filter Driver allows an authorized attacker to elevate privileges locally.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-128171"
-      ],
-      "fetched": "2026-12-21T17:31:19Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
-    },
-    {
-      "id": "cve:CVE-2026-144859",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-144859",
-      "status": "Received",
-      "published": "2026-12-21T17:18:10.290",
-      "last_modified": "2026-12-21T17:18:10.290",
-      "cvss": 7.8,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-749",
-        "CWE-79"
-      ],
-      "cpes": [],
-      "description": "PDF24 Creator for Windows improperly renders PDF bookmark titles as HTML in the Toolbox feature \"Edit PDF bookmarks\". Opening a crafted PDF in this feature allows attacker-controlled JavaScript to execute in the embedded WebView and access native application functions. An attacker can read local files and execute arbitrary code with the privileges of the logged-in Windows user. The vulnerability was addressed in version 11.31.0. The issue was confirmed in version 11.30.1. Earlier versions dating back to the introduction of the feature in 11.26.0 are potentially affected but have not been verified.",
-      "exploited": [],
-      "references": [
-        "https://creator.pdf24.org/changelog/en.html"
-      ],
-      "fetched": "2026-12-21T17:31:19Z"
-    },
-    {
-      "id": "cve:CVE-2026-144860",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-144860",
-      "status": "Received",
-      "published": "2026-12-21T17:18:10.617",
-      "last_modified": "2026-12-21T17:18:10.617",
-      "cvss": 7.8,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-749",
-        "CWE-79"
-      ],
-      "cpes": [],
-      "description": "PDF24 Creator for Windows improperly renders data from imported JSON invoice files as HTML in the Toolbox feature \"Create invoice visually\". Importing a crafted invoice allows attacker-controlled JavaScript to execute in the embedded WebView and access native application functions, resulting in arbitrary code execution with the privileges of the logged-in Windows user. The demonstrated code execution was no longer reproducible in version 11.31.0. The issue was confirmed in version 11.30.1. Earlier versions dating back to the introduction of the feature in 11.2.0 are potentially affected but have not been verified.",
-      "exploited": [],
-      "references": [
-        "https://creator.pdf24.org/changelog/en.html"
-      ],
-      "fetched": "2026-12-21T17:31:19Z"
-    },
-    {
-      "id": "cve:CVE-2026-128168",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-128168",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:20:59.170",
-      "last_modified": "2026-12-21T17:37:22.577",
-      "cvss": 7.8,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-125"
-      ],
-      "cpes": [
-        "microsoft:windows_11_24h2",
-        "microsoft:windows_11_25h2",
-        "microsoft:windows_11_26h1",
-        "microsoft:windows_11_26h2",
-        "microsoft:windows_server_2022",
-        "microsoft:windows_server_2025"
-      ],
-      "description": "Out-of-bounds read in Windows Configuration Manager allows an authorized attacker to elevate privileges locally.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-128168"
-      ],
-      "fetched": "2026-12-21T17:45:59Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
-    },
-    {
       "id": "cve:CVE-2026-128153",
       "type": "cve",
       "source": "NVD",
@@ -11715,29 +11221,6 @@
         "https://vuldb.com/vuln/462839/cti"
       ],
       "fetched": "2026-12-22T17:31:18Z"
-    },
-    {
-      "id": "cve:CVE-2026-154649",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-154649",
-      "status": "Received",
-      "published": "2026-12-21T17:18:14.153",
-      "last_modified": "2026-12-21T17:18:14.153",
-      "cvss": 7.7,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-89"
-      ],
-      "cpes": [],
-      "description": "Joomla Extension - schefa.com - SQL injection in checkin task in Secretary extension 3.1.4-4.3.0 - The checkin task of the list controllers did not validate the submitted record ids and concatenated them into an SQL statement, resulting in an SQL injection. The issue is fixed in version 4.4.0.",
-      "exploited": [],
-      "references": [
-        "https://github.com/schefa/Secretary",
-        "https://github.com/schefa/Secretary/releases/tag/4.4.0"
-      ],
-      "fetched": "2026-12-21T17:31:19Z"
     },
     {
       "id": "cve:CVE-2026-137298",
@@ -12886,6 +12369,42 @@
         "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135313"
       ],
       "fetched": "2026-12-22T16:46:23Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-125593",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-125593",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:20:38.767",
+      "last_modified": "2026-12-22T17:44:17.157",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-190"
+      ],
+      "cpes": [
+        "microsoft:windows_10_1607",
+        "microsoft:windows_10_1809",
+        "microsoft:windows_10_21h2",
+        "microsoft:windows_10_22h2",
+        "microsoft:windows_11_24h2",
+        "microsoft:windows_11_25h2",
+        "microsoft:windows_11_26h1",
+        "microsoft:windows_11_26h2",
+        "microsoft:windows_server_2016",
+        "microsoft:windows_server_2019",
+        "microsoft:windows_server_2022",
+        "microsoft:windows_server_2025"
+      ],
+      "description": "Integer overflow or wraparound in Windows Management Instrumentation allows an unauthorized attacker to execute code over a network.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125593"
+      ],
+      "fetched": "2026-12-22T17:46:03Z",
       "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
@@ -14365,42 +13884,6 @@
       "fetched": "2026-12-22T17:31:18Z"
     },
     {
-      "id": "cve:CVE-2026-128164",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-128164",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:20:58.773",
-      "last_modified": "2026-12-21T17:45:41.723",
-      "cvss": 7.1,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:R/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-863"
-      ],
-      "cpes": [
-        "microsoft:windows_10_1607",
-        "microsoft:windows_10_1809",
-        "microsoft:windows_10_21h2",
-        "microsoft:windows_10_22h2",
-        "microsoft:windows_11_24h2",
-        "microsoft:windows_11_25h2",
-        "microsoft:windows_11_26h1",
-        "microsoft:windows_11_26h2",
-        "microsoft:windows_server_2016",
-        "microsoft:windows_server_2019",
-        "microsoft:windows_server_2022",
-        "microsoft:windows_server_2025"
-      ],
-      "description": "Incorrect authorization in Windows Remote Assistance allows an authorized attacker to bypass a security feature over a network.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-128164"
-      ],
-      "fetched": "2026-12-21T17:45:59Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
-    },
-    {
       "id": "cve:CVE-2026-137302",
       "type": "cve",
       "source": "NVD",
@@ -15296,78 +14779,6 @@
       "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
-      "id": "cve:CVE-2026-124103",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-124103",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:20:06.983",
-      "last_modified": "2026-12-21T17:31:18.760",
-      "cvss": 7.0,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-416"
-      ],
-      "cpes": [
-        "microsoft:windows_10_1607",
-        "microsoft:windows_10_1809",
-        "microsoft:windows_10_21h2",
-        "microsoft:windows_10_22h2",
-        "microsoft:windows_11_24h2",
-        "microsoft:windows_11_25h2",
-        "microsoft:windows_11_26h1",
-        "microsoft:windows_11_26h2",
-        "microsoft:windows_server_2016",
-        "microsoft:windows_server_2019",
-        "microsoft:windows_server_2022",
-        "microsoft:windows_server_2025"
-      ],
-      "description": "Use after free in Windows Network Setup Service allows an authorized attacker to elevate privileges locally.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124103"
-      ],
-      "fetched": "2026-12-21T17:31:19Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
-    },
-    {
-      "id": "cve:CVE-2026-124100",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-124100",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:20:06.550",
-      "last_modified": "2026-12-21T17:33:41.640",
-      "cvss": 7.0,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-122"
-      ],
-      "cpes": [
-        "microsoft:windows_10_1607",
-        "microsoft:windows_10_1809",
-        "microsoft:windows_10_21h2",
-        "microsoft:windows_10_22h2",
-        "microsoft:windows_11_24h2",
-        "microsoft:windows_11_25h2",
-        "microsoft:windows_11_26h1",
-        "microsoft:windows_11_26h2",
-        "microsoft:windows_server_2016",
-        "microsoft:windows_server_2019",
-        "microsoft:windows_server_2022",
-        "microsoft:windows_server_2025"
-      ],
-      "description": "Heap-based buffer overflow in Windows SNMP Service allows an authorized attacker to elevate privileges locally.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124100"
-      ],
-      "fetched": "2026-12-21T17:45:59Z",
-      "changes": "NVD Initial Analysis: added CVSS V3.1 score, affected products (CPE), reference tags"
-    },
-    {
       "id": "cve:CVE-2026-128155",
       "type": "cve",
       "source": "NVD",
@@ -15905,7 +15316,7 @@
   ],
   "counts": {
     "news": 82,
-    "cve": 561,
+    "cve": 538,
     "osv": 6
   },
   "briefings": []
