@@ -8556,5 +8556,633 @@
     ],
     "fetched": "2026-12-22T19:01:33Z",
     "changes": "NVD Initial Analysis: added CVSS V3.1 score, affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-107233",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-107233",
+    "status": "Deferred",
+    "published": "2026-12-22T12:19:18.163",
+    "last_modified": "2026-12-22T19:18:06.543",
+    "cvss": 9.8,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-121",
+      "CWE-125",
+      "CWE-20",
+      "CWE-457",
+      "CWE-617",
+      "CWE-674",
+      "CWE-787"
+    ],
+    "cpes": [],
+    "description": "Improper Input Validation vulnerability in Apache Mynewt mcumgr device management subsystem.\n\nThe CBOR attribute decoder (cborattr) used by mcumgr did not limit the nesting depth of skipped values, did not check that string arrays fit in the destination buffer, could leave decoded strings unterminated or uninitialized, and accepted negative values for unsigned attributes. In addition, the shell command execution handler used uninitialized arguments for requests without arguments, and the serial (UART) transport asserted on back-to-back request lines and could overflow a stack buffer when sending some responses. Specially crafted management requests could lead to memory corruption, stack exhaustion, disclosure of device memory through the echo, statistics, file system and image upload commands, or a device reset (denial of service). Some of these issues require shell command execution over the management protocol (SHELL_BRIDGE) or the serial transport (SMP_UART) to be enabled.\n\nThis issue affects Apache Mynewt: through 1.15.0.\n\nUsers are recommended to upgrade to version 1.16.0, which fixes the issue.",
+    "exploited": [],
+    "references": [
+      "https://github.com/apache/mynewt-core/commit/371617e6a4858675b70a32b18da11328f0f4d584",
+      "https://github.com/apache/mynewt-core/commit/3d34c6085c51702762a61487ec5c478dea715e91",
+      "https://github.com/apache/mynewt-core/commit/531a6145cfbbc474db38aa7697921d493bc671af",
+      "https://github.com/apache/mynewt-core/commit/579e3af0ebfe57248d0936583b2a9acd3df6b980",
+      "https://github.com/apache/mynewt-core/commit/5a318392aacad77bf43906946db403538adcaa62",
+      "https://github.com/apache/mynewt-core/commit/c544f4562a3087fc9b596eb70afd3e9f1724c72a",
+      "https://github.com/apache/mynewt-core/commit/f86369b509beafce6aeb00f6470ea67a6cbddfba",
+      "https://lists.apache.org/thread/sl752zdq4pbn4h8jwl9zjdw2c4h8bq2y",
+      "http://www.openwall.com/lists/oss-security/2026/12/22/2"
+    ],
+    "fetched": "2026-12-22T19:31:24Z"
+  },
+  {
+    "id": "cve:CVE-2026-107234",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-107234",
+    "status": "Deferred",
+    "published": "2026-12-22T12:19:18.337",
+    "last_modified": "2026-12-22T19:18:06.720",
+    "cvss": 7.5,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+    "cwe": [
+      "CWE-20",
+      "CWE-415",
+      "CWE-476",
+      "CWE-787",
+      "CWE-835"
+    ],
+    "cpes": [],
+    "description": "Improper Input Validation vulnerability in Apache Mynewt OIC (CoAP) implementation.\n\nThe CoAP option parser did not validate extended option lengths against the remaining message length, the CoAP engine kept a pointer to a freed transaction after sending a non-confirmable message, and the OIC representation parser truncated array element counts, did not check array element types and sizes, ignored CBOR decoding errors and allocation failures, and did not validate the type of discovery response values. A specially crafted CoAP message sent by an unauthenticated network peer, or a response sent by a malicious OIC server, could make the device loop forever, free memory twice, or corrupt heap memory, leading to denial of service or memory corruption. This issue requires OIC support (net/oic) to be enabled; some of these issues require OIC server (OC_SERVER) or client (OC_CLIENT) support.\n\nThis issue affects Apache Mynewt: through 1.15.0.\n\nUsers are recommended to upgrade to version 1.16.0, which fixes the issue.",
+    "exploited": [],
+    "references": [
+      "https://github.com/apache/mynewt-core/commit/2643f8954e987c1bcca813f523770adef1585738",
+      "https://github.com/apache/mynewt-core/commit/3f51b5c7f6b0ca7f92f3976acb00c0e55c4f9d6f",
+      "https://github.com/apache/mynewt-core/commit/436f5ba541d462fa287b6ece586b5f88bdc6baa7",
+      "https://github.com/apache/mynewt-core/commit/756a88782c73ab2443a3cb5b57fb3cf223a93d20",
+      "https://github.com/apache/mynewt-core/commit/bd93db70d5a5710a8864dcef4b78f6b196011496",
+      "https://lists.apache.org/thread/1zgh2cp85h392q3y4y9t3npylxjb4t6b",
+      "http://www.openwall.com/lists/oss-security/2026/12/22/3"
+    ],
+    "fetched": "2026-12-22T19:31:24Z"
+  },
+  {
+    "id": "cve:CVE-2026-107235",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-107235",
+    "status": "Deferred",
+    "published": "2026-12-22T12:19:18.473",
+    "last_modified": "2026-12-22T19:18:06.897",
+    "cvss": 9.8,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-121"
+    ],
+    "cpes": [],
+    "description": "Stack-based Buffer Overflow vulnerability in Apache Mynewt configuration subsystem.\n\nThe configuration name parser did not limit the number of name components written to a fixed size stack array and did not reject names without components. A specially crafted configuration name in a mcumgr configuration read or write request, a shell command or stored configuration could overflow a stack buffer, leading to memory corruption or denial of service.\n\nThis issue affects Apache Mynewt: through 1.15.0.\n\nUsers are recommended to upgrade to version 1.16.0, which fixes the issue.",
+    "exploited": [],
+    "references": [
+      "https://github.com/apache/mynewt-core/commit/1b8cf8618fad2960d9ba217cbb2125181238568c",
+      "https://github.com/apache/mynewt-core/commit/c51a2caa61526cd7b9d32599d7f75efc82489e58",
+      "https://lists.apache.org/thread/2fc2t6ondcs3c25y3vh496xwvzqxmcrx",
+      "http://www.openwall.com/lists/oss-security/2026/12/22/4"
+    ],
+    "fetched": "2026-12-22T19:31:24Z"
+  },
+  {
+    "id": "cve:CVE-2026-107749",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-107749",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-22T12:19:18.593",
+    "last_modified": "2026-12-22T19:18:07.037",
+    "cvss": 7.5,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+    "cwe": [
+      "CWE-617"
+    ],
+    "cpes": [],
+    "description": "Reachable Assertion vulnerability in Apache NimBLE controller when synchronizing to periodic advertising.\n\nThe controller did not validate the channel map received in SyncInfo, either in an extended advertising PDU or in a Periodic Advertising Sync Transfer from a connected device, and stored the channel map received in a Channel Map Update Indication in periodic advertising data before validating it. It also left a chained PDU scheduled when the additional controller data of a periodic advertising PDU was invalid. A specially crafted PDU could trigger an assertion, resulting in a device reset (denial of service). If assertions are disabled, the controller may instead listen on an incorrect channel or corrupt its scheduler state. This issue requires periodic advertising support to be enabled and the device to be synchronizing or synchronized to a periodic advertising train, or accepting periodic advertising sync transfer.\n\nThis issue affects Apache NimBLE: through 1.10.0.\n\nUsers are recommended to upgrade to version 1.11.0, which fixes the issue.",
+    "exploited": [],
+    "references": [
+      "https://github.com/apache/mynewt-nimble/commit/23c8766fea1295961b71796329fafc5f477a148f",
+      "https://github.com/apache/mynewt-nimble/commit/51c6a967fb5aec2a87a41a6f6d86b464286b981a",
+      "https://github.com/apache/mynewt-nimble/commit/dc80c7a01c936043ee9fc8255354ad289d92263c",
+      "https://lists.apache.org/thread/rxc7r26gjngpjfr5n4sz67bmvxs2720v",
+      "http://www.openwall.com/lists/oss-security/2026/12/22/8"
+    ],
+    "fetched": "2026-12-22T19:31:24Z"
+  },
+  {
+    "id": "cve:CVE-2026-107760",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-107760",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-22T12:19:18.707",
+    "last_modified": "2026-12-22T19:18:07.203",
+    "cvss": 9.1,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H",
+    "cwe": [
+      "CWE-125"
+    ],
+    "cpes": [],
+    "description": "Out-of-bounds Read vulnerability in Apache NimBLE controller when processing received extended advertising PDUs.\n\nThe controller did not check that the extended header length of a received extended advertising PDU covers all header fields indicated as present. A specially crafted PDU sent by a nearby unauthenticated device could cause the controller to read beyond the received data. When active scanning is used, some of those bytes could be transmitted over the air in a scan request. This issue requires extended advertising support to be enabled and the device to be scanning.\n\nThis issue affects Apache NimBLE: through 1.10.0.\n\nUsers are recommended to upgrade to version 1.11.0, which fixes the issue.",
+    "exploited": [],
+    "references": [
+      "https://github.com/apache/mynewt-nimble/commit/c01acb720986ebc71b7336e40d6b96768d742fad",
+      "https://github.com/apache/mynewt-nimble/issues/2353",
+      "https://lists.apache.org/thread/4oqmfgbqx3vb28h70b8rhbf6xqkgvqh9",
+      "http://www.openwall.com/lists/oss-security/2026/12/22/9"
+    ],
+    "fetched": "2026-12-22T19:31:24Z"
+  },
+  {
+    "id": "cve:CVE-2026-125413",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-125413",
+    "status": "Deferred",
+    "published": "2026-12-22T12:19:19.040",
+    "last_modified": "2026-12-22T19:18:14.967",
+    "cvss": 7.5,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+    "cwe": [
+      "CWE-125",
+      "CWE-617"
+    ],
+    "cpes": [],
+    "description": "Out-of-bounds Read vulnerability in Apache Mynewt lwIP socket adaptation layer (lwip_mn).\n\nThe TCP and UDP receive handlers copied chained packet buffers using the length of the first buffer for every element of the chain, reading beyond shorter buffers and exposing heap memory in data delivered to the application. The TCP receive handler also asserted when no buffers were available for received data. A remote network peer could cause disclosure of device memory or a device reset (denial of service). This issue requires the lwIP network stack to be used.\n\nThis issue affects Apache Mynewt: through 1.15.0.\n\nUsers are recommended to upgrade to version 1.16.0, which fixes the issue.",
+    "exploited": [],
+    "references": [
+      "https://github.com/apache/mynewt-core/commit/309fa118a2c7e09b1dd3d27ca19f565980e51a7d",
+      "https://lists.apache.org/thread/1mn09hbxqqc6zrw1zv18p5b92r186wyz",
+      "http://www.openwall.com/lists/oss-security/2026/12/22/5"
+    ],
+    "fetched": "2026-12-22T19:31:24Z"
+  },
+  {
+    "id": "cve:CVE-2026-125416",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-125416",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-22T12:19:19.233",
+    "last_modified": "2026-12-22T19:18:15.117",
+    "cvss": 7.5,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+    "cwe": [
+      "CWE-130",
+      "CWE-20",
+      "CWE-476"
+    ],
+    "cpes": [],
+    "description": "Improper Input Validation vulnerability in Apache NimBLE host L2CAP credit based channels.\n\nThe host did not validate channel identifiers received in an L2CAP Credit Based Reconfigure Request, did not check the channel when handling a Reconfigure Response, did not enforce credits on credit based channels, did not check that a buffer for the received SDU was available, and checked the length of SDU continuation frames incorrectly. A connected, unauthenticated peer could make the host overwrite the ATT MTU of a fixed channel and call a NULL callback, dereference a NULL pointer or receive data beyond the channel MTU, resulting in a device crash or buffer exhaustion (denial of service). This issue requires L2CAP connection oriented channels (BLE_L2CAP_COC_MAX_NUM) or enhanced credit based flow control (BLE_L2CAP_ENHANCED_COC, also enabled with EATT) to be enabled.\n\nThis issue affects Apache NimBLE: through 1.10.0.\n\nUsers are recommended to upgrade to version 1.11.0, which fixes the issue.",
+    "exploited": [],
+    "references": [
+      "https://github.com/apache/mynewt-nimble/commit/0f50420b8e7a814a379b31c36e4895b1939c29e2",
+      "https://github.com/apache/mynewt-nimble/commit/32aee3eec292583d5599bf5cf10ecd36c0d66a87",
+      "https://github.com/apache/mynewt-nimble/commit/6f8ad274a8f6686486b0431d3dcb6c8cd286fa70",
+      "https://github.com/apache/mynewt-nimble/commit/950ce53552e7da04fde24cac3bdfbe1e508640d2",
+      "https://github.com/apache/mynewt-nimble/commit/debcb8598bccc64edad9d241919ac546baea616e",
+      "https://lists.apache.org/thread/wgd7m05mf8vdjnknlfx22mvcy24df25v",
+      "http://www.openwall.com/lists/oss-security/2026/12/22/10"
+    ],
+    "fetched": "2026-12-22T19:31:24Z"
+  },
+  {
+    "id": "cve:CVE-2026-125417",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-125417",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-22T12:19:19.387",
+    "last_modified": "2026-12-22T19:18:15.283",
+    "cvss": 9.8,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-287",
+      "CWE-303"
+    ],
+    "cpes": [],
+    "description": "Improper Authentication vulnerability in Apache NimBLE host security manager.\n\nWhen initiating LE legacy pairing with passkey or OOB authentication, the host accepted a pairing confirm value from the peer before sending its own. During key distribution the host also accepted keys that were not negotiated and did not validate the identity address distributed by the peer. In addition, the host reported a received Pairing Failed PDU with the reserved reason 0 to the application as a successful encryption change. A malicious pairing peer could complete pairing without knowledge of the passkey or OOB data, resulting in a bond flagged as authenticated (MITM protected) with keys known to the attacker, or, even using Just Works pairing, overwrite the stored bond of another, trusted device or replace the keys of a Secure Connections bond while the bond kept its security properties. A peer could also make the application treat a link as encrypted while it was not. Legacy pairing is enabled by default; overwriting bonds requires bonding to be enabled.\n\nThis issue affects Apache NimBLE: through 1.10.0.\n\nUsers are recommended to upgrade to version 1.11.0, which fixes the issue.",
+    "exploited": [],
+    "references": [
+      "https://github.com/apache/mynewt-nimble/commit/196b960f5ddf803906a408cf1a1135ae5e0a08fa",
+      "https://github.com/apache/mynewt-nimble/commit/2882363a8bc104e2a26115e130fe5dfa7c6d87b1",
+      "https://github.com/apache/mynewt-nimble/commit/5917004e89cdff115d488a7116af48389e95c9c3",
+      "https://github.com/apache/mynewt-nimble/commit/f1a7820a276827852f1f0059855a6ef6ce392485",
+      "https://lists.apache.org/thread/p8gdh3s4xcckpsvxy7xp6lr3ngq2s1hl",
+      "http://www.openwall.com/lists/oss-security/2026/12/22/11"
+    ],
+    "fetched": "2026-12-22T19:31:24Z"
+  },
+  {
+    "id": "cve:CVE-2026-125420",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-125420",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-22T12:19:19.517",
+    "last_modified": "2026-12-22T19:18:15.447",
+    "cvss": 7.5,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+    "cwe": [
+      "CWE-125",
+      "CWE-191"
+    ],
+    "cpes": [],
+    "description": "Out-of-bounds Read vulnerability in Apache NimBLE host advertising data parser.\n\nAn advertising data field with zero length caused an integer underflow of the field value length. A nearby unauthenticated advertiser could make host advertising data consumers read up to 255 bytes beyond the received data, exposing memory contents to the application. This issue requires the device to be scanning.\n\nThis issue affects Apache NimBLE: through 1.10.0.\n\nUsers are recommended to upgrade to version 1.11.0, which fixes the issue.",
+    "exploited": [],
+    "references": [
+      "https://github.com/apache/mynewt-nimble/commit/263e22a4210fad203cf90aef947078bf793ae118",
+      "https://lists.apache.org/thread/j27o3slk5hkckoq1vj2zxlyrr0dqtm93",
+      "http://www.openwall.com/lists/oss-security/2026/12/22/12"
+    ],
+    "fetched": "2026-12-22T19:31:24Z"
+  },
+  {
+    "id": "cve:CVE-2026-125421",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-125421",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-22T12:19:19.640",
+    "last_modified": "2026-12-22T19:18:15.593",
+    "cvss": 7.5,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+    "cwe": [
+      "CWE-401"
+    ],
+    "cpes": [],
+    "description": "Missing Release of Memory after Effective Lifetime vulnerability in Apache NimBLE host ATT server.\n\nThe host leaked a buffer for every malformed ATT Multiple Handle Value Notification. A connected, unauthenticated peer could exhaust the shared buffer pool, stopping communication on all connections (denial of service). This issue requires support for Multiple Handle Value Notifications (BLE_ATT_SVR_NOTIFY_MULTI, enabled by default with BLE_VERSION 52 or newer).\n\nThis issue affects Apache NimBLE: through 1.10.0.\n\nUsers are recommended to upgrade to version 1.11.0, which fixes the issue.",
+    "exploited": [],
+    "references": [
+      "https://github.com/apache/mynewt-nimble/commit/d44c8018aee8d4c8e345cbc269eaec459953367f",
+      "https://lists.apache.org/thread/gpxpsxblf098fh9mdjswxj80dhkl3vyb",
+      "http://www.openwall.com/lists/oss-security/2026/12/22/13"
+    ],
+    "fetched": "2026-12-22T19:31:24Z"
+  },
+  {
+    "id": "cve:CVE-2026-125422",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-125422",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-22T12:19:19.760",
+    "last_modified": "2026-12-22T19:18:15.747",
+    "cvss": 9.8,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-415",
+      "CWE-416",
+      "CWE-476"
+    ],
+    "cpes": [],
+    "description": "Use After Free vulnerability in Apache NimBLE host Enhanced ATT (EATT).\n\nThe host freed the EATT bearer context while events referencing it were still queued, and when selecting an EATT bearer for sending ATT PDUs it did not check that the bearer was already connected, so a bearer whose L2CAP channel was still being established had no channel assigned. A connected peer disconnecting an EATT channel while such an event was pending, or not responding to the L2CAP Credit Based Connection Request, could cause a use after free and a double free of buffers, or a NULL pointer dereference when a GATT procedure or notification is sent, leading to memory corruption or a device crash (denial of service). This issue requires EATT (BLE_EATT_CHAN_NUM) to be enabled, which is disabled by default.\n\nThis issue affects Apache NimBLE: through 1.10.0.\n\nUsers are recommended to upgrade to version 1.11.0, which fixes the issue.",
+    "exploited": [],
+    "references": [
+      "https://github.com/apache/mynewt-nimble/commit/5ce1ce740673213971bd2d8eecd2f594dba00023",
+      "https://github.com/apache/mynewt-nimble/commit/98bae95a23f7cd415ad3e4525482968012817fe6",
+      "https://lists.apache.org/thread/vhybmvs7qp62ybb0wh7bvqc1z1ftwh8l",
+      "http://www.openwall.com/lists/oss-security/2026/12/22/14"
+    ],
+    "fetched": "2026-12-22T19:31:24Z"
+  },
+  {
+    "id": "cve:CVE-2026-125425",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-125425",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-22T12:19:19.887",
+    "last_modified": "2026-12-22T19:18:15.907",
+    "cvss": 8.1,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H",
+    "cwe": [
+      "CWE-125",
+      "CWE-20",
+      "CWE-401",
+      "CWE-787"
+    ],
+    "cpes": [],
+    "description": "Improper Input Validation vulnerability in Apache NimBLE Bluetooth Mesh provisioning.\n\nThe Total Length field of a received PB-ADV Transaction Start PDU was not validated against the receive buffer size, the received segment and the number of segments, a PB-ADV Transaction Continuation PDU with segment index 0 was accepted before Transaction Start was received, and buffers allocated for sending provisioning PDUs were never freed. A nearby unauthenticated device could make an unprovisioned device read beyond the PB-ADV receive buffer or write before it, use the provisioning acknowledgement as an oracle to disclose adjacent memory contents, or exhaust the shared buffer pool by repeatedly opening a provisioning link and sending malformed PDUs, resulting in memory corruption or denial of service. This issue requires Bluetooth Mesh provisioning to be enabled and the device to be unprovisioned.\n\nThis issue affects Apache NimBLE: through 1.10.0.\n\nUsers are recommended to upgrade to version 1.11.0, which fixes the issue.",
+    "exploited": [],
+    "references": [
+      "https://github.com/apache/mynewt-nimble/commit/34a74689dacced3c928484fb66ef79acefa4102d",
+      "https://github.com/apache/mynewt-nimble/commit/702b8d66b9a692e6274e5fab2145e7aa22b7033c",
+      "https://github.com/apache/mynewt-nimble/commit/839b66a2466347372e79dd7ee932823003f48be3",
+      "https://lists.apache.org/thread/g663s1ogm0yxo14l5l1lyd5h2gnhdh1f",
+      "http://www.openwall.com/lists/oss-security/2026/12/22/15"
+    ],
+    "fetched": "2026-12-22T19:31:24Z"
+  },
+  {
+    "id": "cve:CVE-2026-125427",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-125427",
+    "status": "Deferred",
+    "published": "2026-12-22T12:19:20.137",
+    "last_modified": "2026-12-22T19:18:16.270",
+    "cvss": 9.8,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-121"
+    ],
+    "cpes": [],
+    "description": "Stack-based Buffer Overflow vulnerability in Apache Mynewt JSON decoder (encoding/json).\n\nThe decoder checked the length of decoded string values only for regular characters and not for escape sequences. A specially crafted JSON document containing a string with many escape sequences could write attacker controlled data past a buffer on the stack, leading to memory corruption, code execution or denial of service. This issue affects applications that use the JSON decoder to process untrusted input.\n\nThis issue affects Apache Mynewt: through 1.15.0.\n\nUsers are recommended to upgrade to version 1.16.0, which fixes the issue.",
+    "exploited": [],
+    "references": [
+      "https://github.com/apache/mynewt-core/commit/d87a42d832fdd158a5ce337e69ffc18668c74baa",
+      "https://lists.apache.org/thread/vlr4kzqoj0ht7jljjgqhjso5lto77j8k",
+      "http://www.openwall.com/lists/oss-security/2026/12/22/7"
+    ],
+    "fetched": "2026-12-22T19:31:24Z"
+  },
+  {
+    "id": "cve:CVE-2026-125428",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-125428",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-22T12:19:20.250",
+    "last_modified": "2026-12-22T19:18:16.420",
+    "cvss": 9.1,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H",
+    "cwe": [
+      "CWE-125",
+      "CWE-20",
+      "CWE-787"
+    ],
+    "cpes": [],
+    "description": "Improper Input Validation vulnerability in Apache NimBLE LE Audio broadcast sink and Broadcast Audio Scan Service (BASS).\n\nThe broadcast sink used the number of subgroups received in the Broadcast Audio Source Endpoint (BASE) without checking it against the size of the subgroups array. BASS looked up the handler for an opcode written to the Control Point characteristic using the size of the handler table in bytes instead of the number of entries, and stored the full length of Add Source and Modify Source metadata that was truncated to the metadata buffer. A nearby unauthenticated device broadcasting a specially crafted BASE could make a synchronizing sink write past the subgroups array, and a connected peer could make the host read beyond the BASS handler table and call a function pointer from out-of-bounds memory, or make the Receive State characteristic disclose memory beyond the metadata buffer, leading to memory corruption, information disclosure or denial of service. This issue requires the LE Audio broadcast sink (BLE_AUDIO_BROADCAST_SINK) or BASS (BLE_SVC_AUDIO_BASS, with a paired peer, which is possible with Just Works pairing) to be enabled.\n\nThis issue affects Apache NimBLE: through 1.10.0.\n\nUsers are recommended to upgrade to version 1.11.0, which fixes the issue.",
+    "exploited": [],
+    "references": [
+      "https://github.com/apache/mynewt-nimble/commit/93a6bcbbdd27a5fe74d7a6405eb1ea804a6ab528",
+      "https://github.com/apache/mynewt-nimble/commit/94b12fa4b93af0d583f78ae993f2b299c3ae0945",
+      "https://github.com/apache/mynewt-nimble/commit/af136a9db21a45be7e453a0841314d431c0fcc28",
+      "https://lists.apache.org/thread/cppbhqk6mn383r9l657lwo5s3qnsbrop",
+      "http://www.openwall.com/lists/oss-security/2026/12/22/16"
+    ],
+    "fetched": "2026-12-22T19:31:24Z"
+  },
+  {
+    "id": "cve:CVE-2026-120664",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-120664",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-22T14:19:24.790",
+    "last_modified": "2026-12-22T19:18:08.647",
+    "cvss": 7.5,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+    "cwe": [
+      "CWE-407"
+    ],
+    "cpes": [],
+    "description": "Issue summary: Verifying a certificate chain whose leaf carries an invalid\nRFC 3779 IPAddrBlocks extension, one that lists the same address family many\ntimes, may cause X.509 path validation to perform a disproportionately large\namount of work if the application's verify callback accepts verification\nerrors.\n\nImpact summary: An application whose verify callback accepts all\nverification errors, a configuration that is not recommended for production\nuse, can be made to spend up to about a minute of CPU time verifying one\ncertificate chain of under 100 KiB, causing Denial of Service. The chain is\nrejected in the end.\n\nCWE: CWE-407: Inefficient Algorithmic Complexity\n\nDescription: RFC 3779 requires an IPAddrBlocks extension to be in canonical\nform, and X509_verify_cert() reports a certificate whose extension is not as\nX509_V_ERR_INVALID_EXTENSION. If the verify callback accepts that error, path\nvalidation goes on to check the invalid extension against each issuer anyway.\nA leaf that repeats an address family D times makes each of those checks D\ntimes as expensive, and if the callback also accepts every\nX509_V_ERR_UNNESTED_RESOURCE error, the cost grows with the number of issuers.\n\nReaching this requires a certificate carrying such an invalid extension that\nis either signed by a trusted CA, or presented in an untrusted chain that the\ncallback also accepts. The latter in practice means a callback that returns 1\nfor all errors and leaves the decision until after verification, as shown in\nSSL_CTX_set_verify(3). This configuration is not recommended for production\nuse: X509_verify_cert(3) describes a callback that waives every error as\nalmost always wrong outside of diagnostics. In TLS the cost is bounded by the\ncertificate list size limit and the verify depth; about a minute assumes the\ndefault depth of 100. No memory is corrupted or disclosed, and the chain is\nrejected.\n\nFIPS impact: no\nThe affected code is outside the FIPS module boundary.",
+    "exploited": [],
+    "references": [
+      "https://github.com/openssl/openssl/commit/7b8b76968ed09e0d9b9e4a920f269c4b639953f9",
+      "https://github.com/openssl/openssl/commit/93d9177064d51eeb03916a4ad21b7d701682d531",
+      "https://github.com/openssl/openssl/commit/a1e718ca936e8020b1d1cbaab006c6f30d1b6ae0",
+      "https://openssl-library.org/news/secadv/20261222.txt"
+    ],
+    "fetched": "2026-12-22T19:31:24Z"
+  },
+  {
+    "id": "cve:CVE-2026-157961",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-157961",
+    "status": "Received",
+    "published": "2026-12-22T17:19:14.363",
+    "last_modified": "2026-12-22T19:18:53.457",
+    "cvss": 8.4,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-280"
+    ],
+    "cpes": [],
+    "description": "MSI Center 2.0.74.0 contains a local privilege escalation vulnerability through the MSI.CentralServer.exe system service which listens on a TCP port bound to 127.0.0.1 and performs no authentication, enabling a local attacker to provide a command with  ..\\ escape the intended directory and resolves to any path on the volume.",
+    "exploited": [],
+    "references": [
+      "https://cbev0x.github.io/personal/research/2026/12/21/MSI_Center_EoP.html",
+      "https://www.msi.com/Landing/MSI-Center%22"
+    ],
+    "fetched": "2026-12-22T19:31:24Z"
+  },
+  {
+    "id": "cve:CVE-2026-119015",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-119015",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-22T19:18:07.930",
+    "last_modified": "2026-12-22T19:18:08.090",
+    "cvss": 9.9,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-94"
+    ],
+    "cpes": [],
+    "description": "Adobe Experience Manager Forms is affected by an Improper Control of Generation of Code ('Code Injection') vulnerability that could result in arbitrary code execution in the context of the current user. A low-privileged attacker could exploit this vulnerability to execute arbitrary code. Exploitation of this issue does not require user interaction. Scope is changed.",
+    "exploited": [],
+    "references": [
+      "https://www.adobe.com/trust/security/products/aem-forms/apsb26-240.html"
+    ],
+    "fetched": "2026-12-22T19:31:24Z"
+  },
+  {
+    "id": "cve:CVE-2026-119016",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-119016",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-22T19:18:08.130",
+    "last_modified": "2026-12-22T19:18:08.267",
+    "cvss": 9.9,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-502"
+    ],
+    "cpes": [],
+    "description": "Adobe Experience Manager Forms is affected by a Deserialization of Untrusted Data vulnerability that could result in arbitrary code execution in the context of the current user. A low-privileged attacker could exploit this vulnerability to execute arbitrary code. Exploitation of this issue does not require user interaction. Scope is changed.",
+    "exploited": [],
+    "references": [
+      "https://www.adobe.com/trust/security/products/aem-forms/apsb26-240.html"
+    ],
+    "fetched": "2026-12-22T19:31:24Z"
+  },
+  {
+    "id": "cve:CVE-2026-132867",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-132867",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-22T19:18:18.813",
+    "last_modified": "2026-12-22T19:18:18.967",
+    "cvss": 7.7,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:N/A:N",
+    "cwe": [
+      "CWE-22"
+    ],
+    "cpes": [],
+    "description": "Adobe Experience Manager Forms is affected by an Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') vulnerability that could lead to arbitrary file system read. An attacker could exploit this vulnerability to access sensitive files and directories outside the intended access scope. Exploitation of this issue does not require user interaction. Scope is changed.",
+    "exploited": [],
+    "references": [
+      "https://www.adobe.com/trust/security/products/aem-forms/apsb26-240.html"
+    ],
+    "fetched": "2026-12-22T19:31:24Z"
+  },
+  {
+    "id": "cve:CVE-2026-155823",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-155823",
+    "status": "Received",
+    "published": "2026-12-22T19:18:33.587",
+    "last_modified": "2026-12-22T19:18:33.587",
+    "cvss": 8.2,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-121",
+      "CWE-195"
+    ],
+    "cpes": [],
+    "description": "MMDVM-Host prior to commit 3da53d8, including 1.0, contains a signed to unsigned conversion vulnerability in the Transparent Data UDP handler in CMMDVMHost::run(), which stores the -1 returned by CUDPSocket::read() for an empty datagram in an unsigned length that passes the greater-than-zero check, causing CModem::writeTransparentData() to copy 0xFFFFFFFF bytes into a 250-byte stack buffer. Unauthenticated remote attackers who can reach the Transparent Data port (40095 by default), which listens on all interfaces and accepts datagrams from any source, can send a single empty UDP datagram to crash MMDVM-Host and take the repeater or hotspot off the air, causing a denial of service. Only deployments with [Transparent Data] Enable=1 are affected.",
+    "exploited": [],
+    "references": [
+      "https://github.com/g4klx/MMDVM-Host/commit/3da53d8a2532854974b122294906d4b745c36ca1",
+      "https://www.vulncheck.com/advisories/mmdvm-host-stack-out-of-bounds-write-via-empty-transparent-data-udp-datagram"
+    ],
+    "fetched": "2026-12-22T19:31:24Z"
+  },
+  {
+    "id": "cve:CVE-2026-156255",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-156255",
+    "status": "Deferred",
+    "published": "2026-12-22T19:18:38.630",
+    "last_modified": "2026-12-22T19:18:38.850",
+    "cvss": 8.6,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-22"
+    ],
+    "cpes": [],
+    "description": "A security vulnerability has been detected in Linksys Velop LN1100 1.0.9.216616. This impacts an unknown function of the file /cgi-bin/container.cgi?CMD=install of the component Web Interface CGI Handler. Such manipulation of the argument c_name leads to path traversal. It is possible to launch the attack remotely. The exploit has been disclosed publicly and may be used. The vendor was contacted early about this disclosure but did not respond in any way.",
+    "exploited": [],
+    "references": [
+      "https://github.com/jackkkk0112/vuls/blob/main/Linksys/Velop_LN11_1.0.9.216616/7_container_traversal/report-7.md",
+      "https://vuldb.com/cve/CVE-2026-156255",
+      "https://vuldb.com/submit/1112070",
+      "https://vuldb.com/vuln/462021",
+      "https://vuldb.com/vuln/462021/cti",
+      "https://www.linksys.com/"
+    ],
+    "fetched": "2026-12-22T19:31:24Z"
+  },
+  {
+    "id": "cve:CVE-2026-156337",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-156337",
+    "status": "Deferred",
+    "published": "2026-12-22T19:18:39.697",
+    "last_modified": "2026-12-22T19:18:39.923",
+    "cvss": 8.5,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-119",
+      "CWE-121"
+    ],
+    "cpes": [],
+    "description": "A flaw has been found in TOTOLINK A950RG 4.1.2cu.5268_B20221104. The impacted element is the function setWiFiRepeaterConfig in the library /lib/cste_modules/wireless.so. This manipulation of the argument apcliKey causes stack-based buffer overflow. It is possible to initiate the attack remotely. The exploit has been published and may be used.",
+    "exploited": [],
+    "references": [
+      "https://github.com/doanmanhducz/TOTOLINK/blob/main/2026/A950RG/01-setWiFiRepeaterConfig-apcliKey-stack-overflow.md",
+      "https://vuldb.com/cve/CVE-2026-156337",
+      "https://vuldb.com/submit/1142095",
+      "https://vuldb.com/vuln/462140",
+      "https://vuldb.com/vuln/462140/cti",
+      "https://www.totolink.net/"
+    ],
+    "fetched": "2026-12-22T19:31:24Z"
+  },
+  {
+    "id": "cve:CVE-2026-156340",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-156340",
+    "status": "Deferred",
+    "published": "2026-12-22T19:18:39.960",
+    "last_modified": "2026-12-22T19:18:40.213",
+    "cvss": 8.5,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-119",
+      "CWE-121"
+    ],
+    "cpes": [],
+    "description": "A vulnerability was determined in TOTOLINK A950RG up to 4.1.2cu.5268_B20221104. Affected is the function setWiFiWdsAddConfig of the file wireless.so. Executing a manipulation of the argument wdsList can lead to stack-based buffer overflow. The attack can be launched remotely. The exploit has been publicly disclosed and may be utilized.",
+    "exploited": [],
+    "references": [
+      "https://github.com/doanmanhducz/TOTOLINK/blob/main/2026/A950RG/04-setWiFiWdsAddConfig-wdsList-stack-overflow.md",
+      "https://vuldb.com/cve/CVE-2026-156340",
+      "https://vuldb.com/submit/1142101",
+      "https://vuldb.com/submit/1142105",
+      "https://vuldb.com/vuln/462143",
+      "https://vuldb.com/vuln/462143/cti",
+      "https://www.totolink.net/"
+    ],
+    "fetched": "2026-12-22T19:31:24Z"
+  },
+  {
+    "id": "cve:CVE-2026-71358",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-71358",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-22T19:18:56.473",
+    "last_modified": "2026-12-22T19:18:56.633",
+    "cvss": 8.6,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:N",
+    "cwe": [
+      "CWE-918"
+    ],
+    "cpes": [],
+    "description": "Adobe Experience Manager Forms is affected by a Server-Side Request Forgery (SSRF) vulnerability that could result in privilege escalation. Exploitation of this issue does not require user interaction. Scope is changed.",
+    "exploited": [],
+    "references": [
+      "https://www.adobe.com/trust/security/products/aem-forms/apsb26-240.html"
+    ],
+    "fetched": "2026-12-22T19:31:24Z"
   }
 ]
