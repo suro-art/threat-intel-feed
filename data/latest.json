@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T18:31:23Z",
+  "generated": "2026-12-22T18:46:05Z",
   "window_hours": 24,
   "news": [
     {
@@ -1210,6 +1210,36 @@
   ],
   "cve": [
     {
+      "id": "kev:CVE-2026-138442",
+      "type": "kev",
+      "source": "CISA KEV",
+      "cve_id": "CVE-2026-138442",
+      "vendor": "ServiceNow",
+      "product": "ServiceNow AI Platform",
+      "title": "ServiceNow AI Platform Unsafe Reflection Vulnerability",
+      "date_added": "2026-12-22",
+      "due_date": "2026-12-25",
+      "ransomware_use": "Unknown",
+      "description": "ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (“unsafe reflection”) vulnerability that allows an unauthenticated remote attacker to bypass script sandbox restrictions and execute arbitrary code on an affected instance.",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "fetched": "2026-12-22T18:46:05Z"
+    },
+    {
+      "id": "kev:CVE-2026-145459",
+      "type": "kev",
+      "source": "CISA KEV",
+      "cve_id": "CVE-2026-145459",
+      "vendor": "Apple",
+      "product": "iOS and iPadOS",
+      "title": "Apple iOS and iPadOS SQL Injection Vulnerability",
+      "date_added": "2026-12-22",
+      "due_date": "2026-12-25",
+      "ransomware_use": "Unknown",
+      "description": "Apple iOS and iPadOS contain a SQL injection vulnerability in MobileBackup in which processing a maliciously crafted SQLite database during backup may lead to arbitrary code execution.",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "fetched": "2026-12-22T18:46:05Z"
+    },
+    {
       "id": "cve:CVE-2026-102659",
       "type": "cve",
       "source": "NVD",
@@ -1232,56 +1262,6 @@
         "https://github.com/pheditor/pheditor/security/advisories/GHSA-f25v-x6vr-962g"
       ],
       "fetched": "2026-12-22T18:31:23Z"
-    },
-    {
-      "id": "cve:CVE-2026-137285",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-137285",
-      "status": "Analyzed",
-      "published": "2026-12-01T20:18:50.147",
-      "last_modified": "2026-12-21T18:40:31.640",
-      "cvss": 10.0,
-      "severity": "CRITICAL",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-798"
-      ],
-      "cpes": [
-        "hpe:central"
-      ],
-      "description": "Hard-coded credentials in HPE Networking Central On-Premises (COP) could allow an unauthenticated attacker with network access to log in to the appliance over SSH. Successful exploitation could allow an attacker to gain full administrative control of the affected appliance.",
-      "exploited": [],
-      "references": [
-        "https://support.hpe.com/hpesc/public/docDisplay?docId=hpesbnw05189en_us&docLocale=en_US"
-      ],
-      "fetched": "2026-12-21T18:46:03Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
-    },
-    {
-      "id": "cve:CVE-2026-137286",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-137286",
-      "status": "Analyzed",
-      "published": "2026-12-01T20:18:50.263",
-      "last_modified": "2026-12-21T18:40:02.517",
-      "cvss": 10.0,
-      "severity": "CRITICAL",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:N",
-      "cwe": [
-        "CWE-798"
-      ],
-      "cpes": [
-        "hpe:central"
-      ],
-      "description": "A vulnerability exists due to the use of hard-coded credentials in HPE Networking Central On-Premises (COP). Successful exploitation could allow an unauthenticated remote attacker to obtain and/or modify sensitive information from the affected system.",
-      "exploited": [],
-      "references": [
-        "https://support.hpe.com/hpesc/public/docDisplay?docId=hpesbnw05189en_us&docLocale=en_US"
-      ],
-      "fetched": "2026-12-21T18:46:03Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
       "id": "cve:CVE-2026-134857",
@@ -1400,56 +1380,6 @@
         "https://www.adobe.com/trust/security/products/experience-manager/apsb26-199.html"
       ],
       "fetched": "2026-12-22T18:31:23Z"
-    },
-    {
-      "id": "cve:CVE-2026-137287",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-137287",
-      "status": "Analyzed",
-      "published": "2026-12-01T20:18:50.377",
-      "last_modified": "2026-12-21T18:39:39.923",
-      "cvss": 9.9,
-      "severity": "CRITICAL",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-269"
-      ],
-      "cpes": [
-        "hpe:central"
-      ],
-      "description": "A privilege escalation vulnerability exists in the API layer of HPE Networking Central On-Premises (COP). Successful exploitation could allow a low-privileged authenticated remote attacker to gain administrative access to the affected system.",
-      "exploited": [],
-      "references": [
-        "https://support.hpe.com/hpesc/public/docDisplay?docId=hpesbnw05189en_us&docLocale=en_US"
-      ],
-      "fetched": "2026-12-21T18:46:03Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
-    },
-    {
-      "id": "cve:CVE-2026-137288",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-137288",
-      "status": "Analyzed",
-      "published": "2026-12-01T20:18:50.490",
-      "last_modified": "2026-12-21T18:39:19.140",
-      "cvss": 9.9,
-      "severity": "CRITICAL",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:L",
-      "cwe": [
-        "CWE-77"
-      ],
-      "cpes": [
-        "hpe:central"
-      ],
-      "description": "Command injection vulnerabilities exist in the affected components of HPE Networking Central On-Premises (COP). Successful exploitation could allow a low-privilege authenticated attacker with network access to gain unauthorized access to an internal service, allowing them to view and modify the information it handles, and to disrupt the affected service.",
-      "exploited": [],
-      "references": [
-        "https://support.hpe.com/hpesc/public/docDisplay?docId=hpesbnw05189en_us&docLocale=en_US"
-      ],
-      "fetched": "2026-12-21T18:46:03Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
       "id": "cve:CVE-2026-147724",
@@ -1764,31 +1694,6 @@
         "https://lists.apache.org/thread.html/mxwxw5pl1tmskq1x5wpt5jt6yr8q70od"
       ],
       "fetched": "2026-12-22T18:31:23Z"
-    },
-    {
-      "id": "cve:CVE-2026-137289",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-137289",
-      "status": "Analyzed",
-      "published": "2026-12-01T20:18:50.620",
-      "last_modified": "2026-12-21T18:38:16.423",
-      "cvss": 9.8,
-      "severity": "CRITICAL",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-502"
-      ],
-      "cpes": [
-        "hpe:central"
-      ],
-      "description": "Insecure deserialization vulnerabilities in an API endpoint of HPE Networking Central On-Premises (COP) allow an unauthenticated attacker to circumvent existing authentication controls. Successful exploitation of these vulnerabilities could allow an attacker to gain unauthorized access to sensitive information and resources on the affected system and adjacent hosts.",
-      "exploited": [],
-      "references": [
-        "https://support.hpe.com/hpesc/public/docDisplay?docId=hpesbnw05189en_us&docLocale=en_US"
-      ],
-      "fetched": "2026-12-21T18:46:03Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
       "id": "cve:CVE-2026-135332",
@@ -7725,6 +7630,56 @@
       "fetched": "2026-12-22T16:31:23Z"
     },
     {
+      "id": "cve:CVE-2026-148707",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-148707",
+      "status": "Analyzed",
+      "published": "2026-12-09T15:18:59.680",
+      "last_modified": "2026-12-22T18:34:17.830",
+      "cvss": 8.6,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-94"
+      ],
+      "cpes": [
+        "n-able:n-central"
+      ],
+      "description": "The custom branding function in N-able N-central before 2026.4.1 HF5 passes user-supplied values to the LESS stylesheet compiler without validation. An authenticated attacker who can edit branding settings can inject LESS directives, including plugin directives, to execute arbitrary code on the N-central server.",
+      "exploited": [],
+      "references": [
+        "https://me.n-able.com/s/security-advisory/aArVy0000002tZtKAI"
+      ],
+      "fetched": "2026-12-22T18:46:05Z",
+      "changes": "NVD Initial Analysis: added CVSS V3.1 score, affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-148708",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-148708",
+      "status": "Analyzed",
+      "published": "2026-12-09T15:18:59.840",
+      "last_modified": "2026-12-22T18:33:43.200",
+      "cvss": 8.6,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-862"
+      ],
+      "cpes": [
+        "n-able:n-central"
+      ],
+      "description": "N-able N-central before 2026.4.1 HF5 does not check permissions on the outbound mail relay (SMTP authentication) and disk diagnostics administration pages, or permissions and ownership when returning automation policy information. An authenticated attacker with low privileges can read and change the server's outbound mail relay settings and read automation policies belonging to other customers.",
+      "exploited": [],
+      "references": [
+        "https://me.n-able.com/s/security-advisory/aArVy0000002tbVKAQ"
+      ],
+      "fetched": "2026-12-22T18:46:05Z",
+      "changes": "NVD Initial Analysis: added CVSS V3.1 score, affected products (CPE), reference tags"
+    },
+    {
       "id": "cve:CVE-2026-6436",
       "type": "cve",
       "source": "NVD",
@@ -9401,31 +9356,6 @@
       "fetched": "2026-12-22T18:31:23Z"
     },
     {
-      "id": "cve:CVE-2026-95792",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-95792",
-      "status": "Analyzed",
-      "published": "2026-12-01T07:17:19.000",
-      "last_modified": "2026-12-21T18:41:53.637",
-      "cvss": 8.1,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-294"
-      ],
-      "cpes": [
-        "hp:icewall_mfa"
-      ],
-      "description": "A potential security vulnerability identified with HPE IceWall MFA products could be exploited allow improper authentication.",
-      "exploited": [],
-      "references": [
-        "https://support.hpe.com/hpesc/public/docDisplay?docId=hpesbmu05183en_us&docLocale=en_US"
-      ],
-      "fetched": "2026-12-21T18:46:03Z",
-      "changes": "NVD Initial Analysis: added CVSS V3.1 score, affected products (CPE), reference tags"
-    },
-    {
       "id": "cve:CVE-2026-121666",
       "type": "cve",
       "source": "NVD",
@@ -10993,31 +10923,6 @@
       "fetched": "2026-12-22T18:31:23Z"
     },
     {
-      "id": "cve:CVE-2026-137298",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-137298",
-      "status": "Analyzed",
-      "published": "2026-12-01T20:18:51.833",
-      "last_modified": "2026-12-21T18:31:29.903",
-      "cvss": 7.7,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:N/A:N",
-      "cwe": [
-        "CWE-1321"
-      ],
-      "cpes": [
-        "hpe:central"
-      ],
-      "description": "An authenticated prototype pollution vulnerability exists in the API of HPE Networking Central On-Premises (COP). Successful exploitation could allow a low-privileged remote attacker to read device configuration information from the affected system.",
-      "exploited": [],
-      "references": [
-        "https://support.hpe.com/hpesc/public/docDisplay?docId=hpesbnw05189en_us&docLocale=en_US"
-      ],
-      "fetched": "2026-12-21T18:46:03Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
-    },
-    {
       "id": "cve:CVE-2026-156644",
       "type": "cve",
       "source": "NVD",
@@ -12252,6 +12157,42 @@
         "https://lists.apache.org/thread.html/60smlbgn1mn6omy3lgtv5otqs7p69cst"
       ],
       "fetched": "2026-12-22T18:31:23Z"
+    },
+    {
+      "id": "cve:CVE-2026-125601",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-125601",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:20:40.493",
+      "last_modified": "2026-12-22T18:33:28.553",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:C/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-416"
+      ],
+      "cpes": [
+        "microsoft:windows_10_1607",
+        "microsoft:windows_10_1809",
+        "microsoft:windows_10_21h2",
+        "microsoft:windows_10_22h2",
+        "microsoft:windows_11_24h2",
+        "microsoft:windows_11_25h2",
+        "microsoft:windows_11_26h1",
+        "microsoft:windows_11_26h2",
+        "microsoft:windows_server_2016",
+        "microsoft:windows_server_2019",
+        "microsoft:windows_server_2022",
+        "microsoft:windows_server_2025"
+      ],
+      "description": "Use after free in Windows Hyper-V allows an authorized attacker to elevate privileges locally.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125601"
+      ],
+      "fetched": "2026-12-22T18:46:05Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
       "id": "cve:CVE-2026-130250",
@@ -14760,7 +14701,7 @@
   ],
   "counts": {
     "news": 84,
-    "cve": 519,
+    "cve": 517,
     "osv": 6
   },
   "briefings": []
