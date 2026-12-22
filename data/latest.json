@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T15:01:38Z",
+  "generated": "2026-12-22T15:16:03Z",
   "window_hours": 24,
   "news": [
     {
@@ -361,20 +361,6 @@
       "fetched": "2026-12-22T14:31:23Z"
     },
     {
-      "id": "news:656b04257dac10fd",
-      "type": "news",
-      "source": "BleepingComputer",
-      "title": "Why Infostealer-Stolen Passwords Outlive the Infection",
-      "url": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/",
-      "published": "2026-12-21T15:01:11Z",
-      "summary": "Passwords stolen by infostealers can remain usable for months or even years after the original infection has been remediated. Specops Software examines why these credentials pose a lasting threat and how organizations can detect exposed passwords and prevent their continued use. [...]",
-      "exploited": [],
-      "tags": [
-        "Security"
-      ],
-      "fetched": "2026-12-21T15:16:00Z"
-    },
-    {
       "id": "news:5a3717a4d30f89e0",
       "type": "news",
       "source": "BleepingComputer",
@@ -714,56 +700,6 @@
         "https://bugzilla.redhat.com/show_bug.cgi?id=2486182"
       ],
       "fetched": "2026-12-22T12:31:20Z"
-    },
-    {
-      "id": "cve:CVE-2026-44816",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-44816",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:24:19.570",
-      "last_modified": "2026-12-21T15:06:32.663",
-      "cvss": 9.9,
-      "severity": "CRITICAL",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-273"
-      ],
-      "cpes": [
-        "microsoft:identity_manager"
-      ],
-      "description": "Improper check for dropped privileges in Microsoft Identity Manager (MIM) allows an authorized attacker to elevate privileges over a network.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-44816"
-      ],
-      "fetched": "2026-12-21T15:16:00Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
-    },
-    {
-      "id": "cve:CVE-2026-96240",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-96240",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:24:30.970",
-      "last_modified": "2026-12-21T15:02:29.427",
-      "cvss": 9.9,
-      "severity": "CRITICAL",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-863"
-      ],
-      "cpes": [
-        "microsoft:identity_manager"
-      ],
-      "description": "Incorrect authorization in Microsoft Identity Manager (MIM) allows an authorized attacker to elevate privileges over a network.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-96240"
-      ],
-      "fetched": "2026-12-21T15:16:00Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
       "id": "cve:CVE-2026-137287",
@@ -1402,84 +1338,6 @@
         "https://support.cpanel.net/hc/en-us/articles/45887408663063-Vulnerability-CVE-2026-152738-Unauthenticated-Remote-Code-Execution-in-Sitejet-Builder-for-cPanel"
       ],
       "fetched": "2026-12-21T22:31:21Z"
-    },
-    {
-      "id": "cve:CVE-2026-141777",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-141777",
-      "status": "Analyzed",
-      "published": "2026-12-09T07:21:35.087",
-      "last_modified": "2026-12-21T14:57:01.880",
-      "cvss": 9.6,
-      "severity": "CRITICAL",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-787"
-      ],
-      "cpes": [
-        "google:chrome"
-      ],
-      "description": "Out of bounds write in Dawn in Google Chrome on on Windows prior to 158.0.8127.107 allowed a remote attacker to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
-      "exploited": [],
-      "references": [
-        "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html",
-        "https://issues.chromium.org/issues/586388186"
-      ],
-      "fetched": "2026-12-21T15:01:40Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
-    },
-    {
-      "id": "cve:CVE-2026-141778",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-141778",
-      "status": "Analyzed",
-      "published": "2026-12-09T07:21:35.247",
-      "last_modified": "2026-12-21T14:56:10.750",
-      "cvss": 9.6,
-      "severity": "CRITICAL",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-416"
-      ],
-      "cpes": [
-        "google:chrome"
-      ],
-      "description": "Use after free in Skia in Google Chrome on on Android prior to 158.0.8127.107 allowed a remote attacker to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
-      "exploited": [],
-      "references": [
-        "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html",
-        "https://issues.chromium.org/issues/585389786"
-      ],
-      "fetched": "2026-12-21T15:01:40Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
-    },
-    {
-      "id": "cve:CVE-2026-141785",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-141785",
-      "status": "Analyzed",
-      "published": "2026-12-09T07:21:36.557",
-      "last_modified": "2026-12-21T14:51:43.423",
-      "cvss": 9.6,
-      "severity": "CRITICAL",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-416"
-      ],
-      "cpes": [
-        "google:chrome"
-      ],
-      "description": "Use after free in ANGLE in Google Chrome on on Android prior to 158.0.8127.107 allowed a remote attacker to execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
-      "exploited": [],
-      "references": [
-        "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html",
-        "https://issues.chromium.org/issues/577141997"
-      ],
-      "fetched": "2026-12-21T15:01:40Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
       "id": "cve:CVE-2026-152231",
@@ -4473,31 +4331,6 @@
       "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
-      "id": "cve:CVE-2026-45590",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-45590",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:24:21.573",
-      "last_modified": "2026-12-21T14:59:42.160",
-      "cvss": 8.8,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-502"
-      ],
-      "cpes": [
-        "microsoft:identity_manager"
-      ],
-      "description": "Deserialization of untrusted data in Microsoft Identity Manager (MIM) allows an authorized attacker to elevate privileges over a network.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-45590"
-      ],
-      "fetched": "2026-12-21T15:01:40Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
-    },
-    {
       "id": "cve:CVE-2026-141817",
       "type": "cve",
       "source": "NVD",
@@ -6244,58 +6077,6 @@
         "https://www.cve.org/CVERecord?id=CVE-2026-67463"
       ],
       "fetched": "2026-12-22T14:31:23Z"
-    },
-    {
-      "id": "cve:CVE-2026-118898",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-118898",
-      "status": "Deferred",
-      "published": "2026-11-25T05:18:27.293",
-      "last_modified": "2026-12-21T15:06:42.270",
-      "cvss": 8.7,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-502"
-      ],
-      "cpes": [],
-      "description": "Deserialization of Untrusted Data vulnerability in lasp-lang partisan allows an unauthenticated remote attacker to abort the Erlang VM of a node via Excessive Allocation. partisan_peer_service_server:handle_info/2 decodes every frame that arrives on the peer listener with binary_to_term/1, without the safe option, before handle_inbound/2 interprets the message and before any peer authentication takes place. TLS is off by default and the listener accepts connections from any host, so one frame that names more atoms than the atom table holds aborts the VM. partisan_peer_service_client:handle_info/2 decodes frames from the server side of a connection the same way.\n\nThe decode also materializes funs, ports and references the frame encodes and inflates compressed terms. The demonstrated impact is denial of service. partisan does not invoke decoded funs, so code execution was not shown.\n\nThis issue affects partisan: from 3.0.0 before 6.4.0.",
-      "exploited": [],
-      "references": [
-        "https://cna.erlef.org/cves/CVE-2026-118898.html",
-        "https://github.com/lasp-lang/partisan/commit/04314463df1d3cb213c7a07beb60bf7af3389dfc",
-        "https://github.com/lasp-lang/partisan/commit/5c75b3368620ef9f7f07af5e7f70ade95030fe92",
-        "https://github.com/lasp-lang/partisan/security/advisories/GHSA-38p4-3gp9-mfx9",
-        "https://osv.dev/vulnerability/EEF-CVE-2026-118898",
-        "https://cna.erlef.org/cves/CVE-2026-118898.html"
-      ],
-      "fetched": "2026-12-21T15:16:00Z"
-    },
-    {
-      "id": "cve:CVE-2026-107184",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-107184",
-      "status": "Deferred",
-      "published": "2026-12-09T15:18:06.917",
-      "last_modified": "2026-12-21T15:06:42.270",
-      "cvss": 8.7,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-409",
-        "CWE-502"
-      ],
-      "cpes": [],
-      "description": "Deserialization of Untrusted Data vulnerability in priestjim gen_rpc allows an unauthenticated remote attacker to exhaust node resources. The RPC server accepts a TCP connection and decodes the first packet with erlang:binary_to_term/1 before comparing the decoded term against the node cookie. Any host able to reach the listening port therefore controls a full external-term-format decode, with no credential.\n\nThe decode is unrestricted in two independent ways. It interns every atom the term names, so a packet naming unseen atoms can exhaust the atom table and abort the VM. It also accepts the compressed external term format and expands it with no size bound, at roughly 1029 times the packet size, so a small packet forces a large allocation. A packet that matches no clause is decoded all the same before it is rejected.\n\nThe decode has moved between modules over time. In 1.x it is in gen_rpc_tcp_acceptor:waiting_for_data/2. In 2.x it is in gen_rpc_driver_tcp:authenticate_client/3 and gen_rpc_driver_ssl:authenticate_client/3. From 3.0.0 both drivers delegate to gen_rpc_driver:authenticate_client/4, which decodes the same way.\n\nThis issue affects gen_rpc: from 1.0.0 onward.",
-      "exploited": [],
-      "references": [
-        "https://cna.erlef.org/cves/CVE-2026-107184.html",
-        "https://github.com/priestjim/gen_rpc/commit/75a5ba661fc4b504888bc39010a7658f3e3e7b59",
-        "https://osv.dev/vulnerability/EEF-CVE-2026-107184"
-      ],
-      "fetched": "2026-12-21T15:16:00Z"
     },
     {
       "id": "cve:CVE-2026-148632",
@@ -8543,32 +8324,6 @@
       "fetched": "2026-12-22T14:31:23Z"
     },
     {
-      "id": "cve:CVE-2026-141784",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-141784",
-      "status": "Analyzed",
-      "published": "2026-12-09T07:21:36.350",
-      "last_modified": "2026-12-21T14:52:41.677",
-      "cvss": 8.3,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-190"
-      ],
-      "cpes": [
-        "google:chrome"
-      ],
-      "description": "Integer overflow in Skia in Google Chrome on on Android prior to 158.0.8127.107 allowed a remote attacker who had compromised the renderer process to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: High)",
-      "exploited": [],
-      "references": [
-        "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html",
-        "https://issues.chromium.org/issues/584312553"
-      ],
-      "fetched": "2026-12-21T15:01:40Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
-    },
-    {
       "id": "cve:CVE-2026-120972",
       "type": "cve",
       "source": "NVD",
@@ -10274,6 +10029,42 @@
       "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
+      "id": "cve:CVE-2026-125579",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-125579",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:20:36.837",
+      "last_modified": "2026-12-22T15:04:36.637",
+      "cvss": 7.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-122"
+      ],
+      "cpes": [
+        "microsoft:windows_10_1607",
+        "microsoft:windows_10_1809",
+        "microsoft:windows_10_21h2",
+        "microsoft:windows_10_22h2",
+        "microsoft:windows_11_24h2",
+        "microsoft:windows_11_25h2",
+        "microsoft:windows_11_26h1",
+        "microsoft:windows_11_26h2",
+        "microsoft:windows_server_2016",
+        "microsoft:windows_server_2019",
+        "microsoft:windows_server_2022",
+        "microsoft:windows_server_2025"
+      ],
+      "description": "Heap-based buffer overflow in Windows Event Logging Service allows an authorized attacker to elevate privileges locally.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125579"
+      ],
+      "fetched": "2026-12-22T15:16:03Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
       "id": "cve:CVE-2026-15268",
       "type": "cve",
       "source": "NVD",
@@ -11750,6 +11541,42 @@
       "fetched": "2026-12-22T14:31:23Z"
     },
     {
+      "id": "cve:CVE-2026-125475",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-125475",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:20:24.173",
+      "last_modified": "2026-12-22T15:10:12.403",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:A/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-122"
+      ],
+      "cpes": [
+        "microsoft:windows_10_1607",
+        "microsoft:windows_10_1809",
+        "microsoft:windows_10_21h2",
+        "microsoft:windows_10_22h2",
+        "microsoft:windows_11_24h2",
+        "microsoft:windows_11_25h2",
+        "microsoft:windows_11_26h1",
+        "microsoft:windows_11_26h2",
+        "microsoft:windows_server_2016",
+        "microsoft:windows_server_2019",
+        "microsoft:windows_server_2022",
+        "microsoft:windows_server_2025"
+      ],
+      "description": "Heap-based buffer overflow in Windows Link Layer Topology Discovery Protocol allows an unauthorized attacker to execute code over an adjacent network.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125475"
+      ],
+      "fetched": "2026-12-22T15:16:03Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
       "id": "cve:CVE-2026-134184",
       "type": "cve",
       "source": "NVD",
@@ -12806,56 +12633,6 @@
       "fetched": "2026-12-22T14:31:23Z"
     },
     {
-      "id": "cve:CVE-2026-20961",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-20961",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:24:18.510",
-      "last_modified": "2026-12-21T15:12:16.517",
-      "cvss": 7.2,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-863"
-      ],
-      "cpes": [
-        "microsoft:entra_connect"
-      ],
-      "description": "Incorrect authorization in Microsoft Entra Connect Sync allows an authorized attacker to elevate privileges over a network.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-20961"
-      ],
-      "fetched": "2026-12-21T15:16:00Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
-    },
-    {
-      "id": "cve:CVE-2026-45477",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-45477",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:24:21.193",
-      "last_modified": "2026-12-21T15:04:47.280",
-      "cvss": 7.2,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-502"
-      ],
-      "cpes": [
-        "microsoft:identity_manager"
-      ],
-      "description": "Deserialization of untrusted data in Microsoft Identity Manager (MIM) allows an authorized attacker to execute code over a network.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-45477"
-      ],
-      "fetched": "2026-12-21T15:16:00Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
-    },
-    {
       "id": "cve:CVE-2026-135064",
       "type": "cve",
       "source": "NVD",
@@ -13488,33 +13265,6 @@
         "https://www.cve.org/CVERecord?id=CVE-2026-47460"
       ],
       "fetched": "2026-12-22T14:31:23Z"
-    },
-    {
-      "id": "cve:CVE-2026-118892",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-118892",
-      "status": "Deferred",
-      "published": "2026-12-07T05:18:56.107",
-      "last_modified": "2026-12-21T15:06:42.270",
-      "cvss": 7.1,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-770"
-      ],
-      "cpes": [],
-      "description": "Allocation of Resources Without Limits or Throttling vulnerability in the HTTP transport of ScriptKittyOS beam_mcp allows a client that the host's authorize/1 hook admits to make the server hold memory far above the 1 MiB request body cap via an HTTP/2 request body sent as many 1-byte DATA frames.\n\nOver HTTP/2, read_by_deadline/5 in lib/beam_mcp/transport/http.ex asks the adapter for one DATA frame per read and keeps each piece in a nested list until the body is complete. The body cap counts bytes, not frames, so each 1-byte frame costs list cells and a binary term. The stream process holds this memory until the body completes or the read deadline (15 seconds by default) ends the request.\n\nThis issue affects beam_mcp: from 0.6.0 before 1.0.1.",
-      "exploited": [],
-      "references": [
-        "https://cna.erlef.org/cves/CVE-2026-118892.html",
-        "https://github.com/ScriptKittyOS/beam_mcp/commit/86fa442d8e448f101885290e14eb865da06ff4ef",
-        "https://github.com/ScriptKittyOS/beam_mcp/commit/aced1c011bfbf80b3c714c63f5e296645b897af2",
-        "https://github.com/ScriptKittyOS/beam_mcp/security/advisories/GHSA-8w6x-6m4v-6mpv",
-        "https://osv.dev/vulnerability/EEF-CVE-2026-118892",
-        "https://github.com/ScriptKittyOS/beam_mcp/security/advisories/GHSA-8w6x-6m4v-6mpv"
-      ],
-      "fetched": "2026-12-21T15:16:00Z"
     },
     {
       "id": "cve:CVE-2026-156529",
@@ -15212,8 +14962,8 @@
     }
   ],
   "counts": {
-    "news": 42,
-    "cve": 563,
+    "news": 41,
+    "cve": 553,
     "osv": 6
   },
   "briefings": []
