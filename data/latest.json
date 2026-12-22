@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T17:01:55Z",
+  "generated": "2026-12-22T17:15:59Z",
   "window_hours": 24,
   "news": [
     {
@@ -9535,6 +9535,34 @@
       "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
+      "id": "cve:CVE-2026-128005",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-128005",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:20:55.610",
+      "last_modified": "2026-12-22T17:03:18.680",
+      "cvss": 8.1,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-362"
+      ],
+      "cpes": [
+        "microsoft:windows_server_2016",
+        "microsoft:windows_server_2019",
+        "microsoft:windows_server_2022",
+        "microsoft:windows_server_2025"
+      ],
+      "description": "Concurrent execution using shared resource with improper synchronization ('race condition') in Windows Network File System allows an unauthorized attacker to execute code over a network.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-128005"
+      ],
+      "fetched": "2026-12-22T17:15:59Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
       "id": "cve:CVE-2026-124096",
       "type": "cve",
       "source": "NVD",
@@ -14573,6 +14601,65 @@
       "fetched": "2026-12-22T16:31:23Z"
     },
     {
+      "id": "cve:CVE-2026-127997",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-127997",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:20:55.067",
+      "last_modified": "2026-12-22T17:12:03.483",
+      "cvss": 7.0,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-415"
+      ],
+      "cpes": [
+        "microsoft:windows_11_24h2",
+        "microsoft:windows_11_25h2",
+        "microsoft:windows_11_26h1",
+        "microsoft:windows_11_26h2",
+        "microsoft:windows_server_2025"
+      ],
+      "description": "Double free in Windows Kernel allows an authorized attacker to elevate privileges locally.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-127997"
+      ],
+      "fetched": "2026-12-22T17:15:59Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-128000",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-128000",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:20:55.233",
+      "last_modified": "2026-12-22T17:09:27.453",
+      "cvss": 7.0,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-362",
+        "CWE-416"
+      ],
+      "cpes": [
+        "microsoft:windows_11_24h2",
+        "microsoft:windows_11_25h2",
+        "microsoft:windows_11_26h1",
+        "microsoft:windows_11_26h2",
+        "microsoft:windows_server_2025"
+      ],
+      "description": "Concurrent execution using shared resource with improper synchronization ('race condition') in Windows Kernel allows an authorized attacker to elevate privileges locally.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-128000"
+      ],
+      "fetched": "2026-12-22T17:15:59Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
       "id": "cve:CVE-2026-124103",
       "type": "cve",
       "source": "NVD",
@@ -15182,7 +15269,7 @@
   ],
   "counts": {
     "news": 82,
-    "cve": 532,
+    "cve": 535,
     "osv": 6
   },
   "briefings": []
