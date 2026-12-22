@@ -10787,5 +10787,70 @@
       "https://bugzilla.redhat.com/show_bug.cgi?id=2596833"
     ],
     "fetched": "2026-12-22T21:31:18Z"
+  },
+  {
+    "id": "cve:CVE-2026-127966",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-127966",
+    "status": "Analyzed",
+    "published": "2026-12-08T18:20:50.167",
+    "last_modified": "2026-12-22T22:00:28.817",
+    "cvss": 7.0,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [
+      "microsoft:windows_11_24h2",
+      "microsoft:windows_11_25h2",
+      "microsoft:windows_11_26h1",
+      "microsoft:windows_11_26h2",
+      "microsoft:windows_server_2025"
+    ],
+    "description": "Use after free in Windows Kernel allows an authorized attacker to elevate privileges locally.",
+    "exploited": [],
+    "references": [
+      "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-127966"
+    ],
+    "fetched": "2026-12-22T22:01:27Z",
+    "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-127968",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-127968",
+    "status": "Analyzed",
+    "published": "2026-12-08T18:20:50.550",
+    "last_modified": "2026-12-22T21:50:25.110",
+    "cvss": 7.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [
+      "microsoft:windows_10_1607",
+      "microsoft:windows_10_1809",
+      "microsoft:windows_10_21h2",
+      "microsoft:windows_10_22h2",
+      "microsoft:windows_11_24h2",
+      "microsoft:windows_11_25h2",
+      "microsoft:windows_11_26h1",
+      "microsoft:windows_11_26h2",
+      "microsoft:windows_server_2016",
+      "microsoft:windows_server_2019",
+      "microsoft:windows_server_2022",
+      "microsoft:windows_server_2025"
+    ],
+    "description": "Use after free in Windows Routing and Remote Access Service (RRAS) allows an authorized attacker to elevate privileges locally.",
+    "exploited": [],
+    "references": [
+      "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-127968"
+    ],
+    "fetched": "2026-12-22T22:01:27Z",
+    "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
   }
 ]
