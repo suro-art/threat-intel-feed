@@ -155,5 +155,165 @@
     "published": "2026-12-22T19:16:56Z",
     "url": "https://osv.dev/vulnerability/MAL-2026-22262",
     "fetched": "2026-12-22T19:46:01Z"
+  },
+  {
+    "id": "osv:GHSA-rv4q-c6mr-wxp7",
+    "type": "osv",
+    "source": "OSV.dev",
+    "osv_id": "GHSA-rv4q-c6mr-wxp7",
+    "ecosystem": "Maven",
+    "packages": [
+      "org.openidentityplatform.opendj:opendj-core"
+    ],
+    "malicious": false,
+    "severity": "HIGH",
+    "aliases": [
+      "CVE-2026-62366"
+    ],
+    "title": "OpenDJ has unauthenticated stack exhaustion when decoding an LDAP search filter (DoS)",
+    "description": "## Summary The LDAP search-filter BER decoder recurses over nested `AND`/`OR`/`NOT` components without a depth limit. The existing nesting limit is enforced only during filter *evaluation*, which runs **after** decoding. An unauthenticated client can send a single small `SearchRequest` with a deeply nested filter that overflows the JVM stack (`StackOverflowError`) at message-decode time, before any authorization check. ## Impact Because `StackOverflowError` is an `Error` rather than an `Exception`, it bypasses the normal catch blocks and kills the shared request-handler thread. A few crafted requests can take the LDAP/LDAPS listener offline until the server is restarted. Availability impact only — no disclosure or modification of data. ## Exploitation conditions Network access to the LDAP(S) port. No authentication and no pre-existing directory data are required. ## Remediation Upgrade to the patched build. The decoder now bounds filter nesting depth (the same limit already applied during evaluation) and rejects excess nesting as a protocol error; error handling was additionally hardened so such a failure can no longer take down the request-handler thread. ## Workaround Restrict network access to the LDAP/LDAPS ports until the patch is applied.",
+    "published": "2026-12-22T19:36:36Z",
+    "url": "https://osv.dev/vulnerability/GHSA-rv4q-c6mr-wxp7",
+    "fetched": "2026-12-22T20:01:51Z"
+  },
+  {
+    "id": "osv:GHSA-q49f-qmq2-hgc9",
+    "type": "osv",
+    "source": "OSV.dev",
+    "osv_id": "GHSA-q49f-qmq2-hgc9",
+    "ecosystem": "Maven",
+    "packages": [
+      "org.openidentityplatform.openam:openam-core"
+    ],
+    "malicious": false,
+    "severity": "HIGH",
+    "aliases": [
+      "CVE-2026-63488"
+    ],
+    "title": "OpenAM: Pre-authentication LDAP injection (certificate authentication)",
+    "description": "## Summary The certificate authentication module builds LDAP search filters from certificate Subject DN attribute values (e.g. CN, UID) by direct string concatenation, without RFC 4515 escaping (`AMCertStore.setSearchFilter`). An attacker who can present a client certificate with LDAP filter metacharacters (`*`, `(`, `)`, `\\`) in its Subject DN can inject into the filter. This occurs **pre-authentication**, since certificate authentication is itself the authentication step (notably exploitable with portal-gateway certificate authentication). ## Impact - Authentication bypass — a payload such as `*)(objectClass=*` can match arbitrary directory entries. - Directory enumeration via blind LDAP injection techniques. - Denial of service through expensive wildcard queries. ## Affected / Fix - Affects OpenAM releases up to and including **16.1.1**. ## Mitigation (before upgrading) - Disable certificate authentication (especially portal-gateway certificate authentication) where it is not required. - Accept client certificates only from a trusted CA, and ensure any gateway-supplied client-certificate header cannot be spoofed by untrusted clients. ## Credit Vulnerability independently discovered and responsibly disclosed by Zhixi \"Jace\" Sun (@manus-use).",
+    "published": "2026-12-22T19:40:30Z",
+    "url": "https://osv.dev/vulnerability/GHSA-q49f-qmq2-hgc9",
+    "fetched": "2026-12-22T20:01:51Z"
+  },
+  {
+    "id": "osv:GHSA-6v4p-4w5x-9fp2",
+    "type": "osv",
+    "source": "OSV.dev",
+    "osv_id": "GHSA-6v4p-4w5x-9fp2",
+    "ecosystem": "PyPI",
+    "packages": [
+      "suricata-update"
+    ],
+    "malicious": false,
+    "severity": "HIGH",
+    "aliases": [
+      "CVE-2026-63347"
+    ],
+    "title": "suricata-update: rule archive path traversal allows arbitrary file write",
+    "description": "### Impact suricata-update's embedded-file handling for downloaded rule archives did not confine destination paths for files referenced by rule keywords such as `lua`, `filemd5`, `filesha1`, and `filesha256`. A malicious tar or zip rule archive can reference members containing `../` so that suricata-update writes attacker-controlled files outside the configured rules directory. ### Patches Upgrade to suricata-update 1.3.8. If using Suricata-Update as bundled with Suricata, Suricata 8.0.6 and 7.0.17 will contain Suricata-Update 1.3.8. ### Workarounds Avoid running Suricata-Update as root; instead, use a dedicated account. See [Running as a User Other Than Root](https://docs.suricata.io/en/suricata-8.0.5/security.html#running-as-a-user-other-than-root) in the Suricata documentation. Additionally, avoid untrusted ruleset archives. ### Credits Reported by Guillem Lefait.",
+    "published": "2026-12-22T19:37:16Z",
+    "url": "https://osv.dev/vulnerability/GHSA-6v4p-4w5x-9fp2",
+    "fetched": "2026-12-22T20:01:51Z"
+  },
+  {
+    "id": "osv:GHSA-vm58-h4v3-qw6w",
+    "type": "osv",
+    "source": "OSV.dev",
+    "osv_id": "GHSA-vm58-h4v3-qw6w",
+    "ecosystem": "Maven",
+    "packages": [
+      "org.openidentityplatform.openam:openam-entitlements"
+    ],
+    "malicious": false,
+    "severity": "HIGH",
+    "aliases": [
+      "CVE-2026-63487"
+    ],
+    "title": "OpenAM: LDAP injection in entitlement REST API",
+    "description": "## Summary The entitlement REST API (`/ws/1/entitlement/privilege`) builds LDAP search filters by directly concatenating the user-supplied `filter` query-parameter value, without RFC 4515 escaping (`SearchFilter.getFilter`). Any authenticated user can inject LDAP filter metacharacters (`*`, `(`, `)`, `\\`) into the entitlement/policy search filter. ## Impact - LDAP filter injection allowing enumeration of entitlement privilege names and metadata. - Directory data extraction via blind LDAP injection techniques. - Potential authorization impact on policy searches/evaluation. - Exploitable by **any authenticated user** (not only administrators). ## Affected / Fix - Affects OpenAM releases up to and including **16.1.1**. - A fix is prepared: the search value is placed into the LDAP filter via safe, RFC 4515-escaped construction (`Filter.equality(...)`). ## Mitigation (before upgrading) - Restrict access to the entitlement REST endpoint (`/ws/1/entitlement/privilege`) to trusted callers at the reverse proxy / network layer. - Limit which accounts can authenticate to and query the entitlement/policy REST API. ## Credit Vulnerability independently discovered and responsibly disclosed by Zhixi \"Jace\" Sun (@manus-use).",
+    "published": "2026-12-22T19:40:22Z",
+    "url": "https://osv.dev/vulnerability/GHSA-vm58-h4v3-qw6w",
+    "fetched": "2026-12-22T20:01:51Z"
+  },
+  {
+    "id": "osv:GHSA-f4gj-9m66-8rcx",
+    "type": "osv",
+    "source": "OSV.dev",
+    "osv_id": "GHSA-f4gj-9m66-8rcx",
+    "ecosystem": "Maven",
+    "packages": [
+      "org.openidentityplatform.openam:openam-entitlements"
+    ],
+    "malicious": false,
+    "severity": "CRITICAL",
+    "aliases": [
+      "CVE-2026-63468"
+    ],
+    "title": "OpenAM has remote code execution via XACML policy import",
+    "description": "## Summary The XACML policy import endpoint (`/xacml/policies`) instantiates arbitrary classes from attacker-controlled XACML XML. `XACMLPrivilegeUtils.createDefaultObject()` calls `Class.forName(className).newInstance()`, where `className` is taken from the `DataType` attribute of ` ` elements in the imported policy, with no allowlist. The `instanceof` type check runs only *after* instantiation, so the target class's static initializer and constructor already execute. Any class on the OpenAM classpath with a no-argument constructor can be instantiated, enabling **remote code execution**. A related sink in the resource-attribute path (`ResourceAttributeUtil`) is reachable from the same import. ## Impact - Remote code execution via arbitrary class instantiation (static initializers / constructors run regardless of the later type check). - Exploitable by a realm administrator importing a crafted XACML policy — a privilege escalation to code execution on the OpenAM host. ## Affected / Fix - Affects OpenAM releases up to and including **16.1.1**. - A fix is prepared: the class is loaded without initialization and rejected unless it implements the expected entitlement type before any instantiation, at both import sinks. ## Mitigation (before upgrading) - Restrict access to the XACML import endpoint (`/xacml/policies`) and grant realm-administration/policy-import privileges only to fully trusted operators. - Restrict the endpoint at the reverse proxy / network layer where XACML imp",
+    "published": "2026-12-22T19:38:36Z",
+    "url": "https://osv.dev/vulnerability/GHSA-f4gj-9m66-8rcx",
+    "fetched": "2026-12-22T20:01:51Z"
+  },
+  {
+    "id": "osv:GHSA-w858-46wv-v45w",
+    "type": "osv",
+    "source": "OSV.dev",
+    "osv_id": "GHSA-w858-46wv-v45w",
+    "ecosystem": "Maven",
+    "packages": [
+      "org.openidentityplatform.openam:openam-core"
+    ],
+    "malicious": false,
+    "severity": "HIGH",
+    "aliases": [
+      "CVE-2026-63463"
+    ],
+    "title": "OpenAM has unauthenticated stored SSRF (JAXRPC notification registration)",
+    "description": "## Summary An unauthenticated attacker can register an arbitrary callback URL via the legacy JAXRPC endpoint (`/jaxrpc/*`, methods `registerNotificationURL` / `registerNotificationURL_idrepo`). OpenAM then sends a server-side HTTP POST to every registered URL on each service-configuration change, resulting in a **persistent, stored server-side request forgery (SSRF)**. No authentication is required to register the callback. ## Impact - SSRF to internal services and cloud metadata endpoints; internal network/port probing. - Disclosure of configuration-change details carried in the notification payloads. - Persistent — fires on every configuration change until the server is restarted. ## Affected / Fix - Affects OpenAM releases up to and including **16.1.1**. - A fix is prepared for the next release: the registration methods now require the caller to be an authenticated **server or agent**, and can be toggled at runtime. ## Mitigation (before upgrading) - Restrict access to `/jaxrpc/*` at the reverse proxy or network layer. - Apply egress filtering to outbound HTTP from the OpenAM host. ## Credit Vulnerability independently discovered and responsibly disclosed by Zhixi \"Jace\" Sun (@manus-use).",
+    "published": "2026-12-22T19:37:46Z",
+    "url": "https://osv.dev/vulnerability/GHSA-w858-46wv-v45w",
+    "fetched": "2026-12-22T20:01:51Z"
+  },
+  {
+    "id": "osv:GHSA-f3h5-h6ch-chp2",
+    "type": "osv",
+    "source": "OSV.dev",
+    "osv_id": "GHSA-f3h5-h6ch-chp2",
+    "ecosystem": "npm",
+    "packages": [
+      "keyguard-express"
+    ],
+    "malicious": false,
+    "severity": "HIGH",
+    "aliases": [
+      "CVE-2026-81874"
+    ],
+    "title": "KeyGuard Express has cross-tenant authorization bypass in org-scoped admin tokens",
+    "description": "keyguard-express supports two admin token roles: owner (full access) and org_admin (intended to be scoped to a single organization). The middleware requireOrgAccess only verified that a calling token had an organization assigned to it — it did not verify that the organization matched the specific resource being acted on. As a result, the following endpoints performed no ownership check against the target resource: POST /keys/:keyId/rotate DELETE /keys/:keyId GET /orgs/:orgId/route-limits PUT /orgs/:orgId/route-limits Any valid org_admin token could revoke, rotate, or view/modify keys and rate limits for any other organization.",
+    "published": "2026-12-22T19:37:00Z",
+    "url": "https://osv.dev/vulnerability/GHSA-f3h5-h6ch-chp2",
+    "fetched": "2026-12-22T20:01:51Z"
+  },
+  {
+    "id": "osv:GHSA-5hgj-6j53-p729",
+    "type": "osv",
+    "source": "OSV.dev",
+    "osv_id": "GHSA-5hgj-6j53-p729",
+    "ecosystem": "Maven",
+    "packages": [
+      "org.openidentityplatform.openam:openam-scripting"
+    ],
+    "malicious": false,
+    "severity": "CRITICAL",
+    "aliases": [
+      "CVE-2026-62261"
+    ],
+    "title": "OpenAM: Groovy script sandbox escape leads to authenticated RCE",
+    "description": "## Summary OpenAM sandboxes Groovy scripts with `org.kohsuke.groovy.sandbox`, which only intercepts **runtime** calls. The Groovy compiler is configured with no AST-transform restriction, so compile-time annotations such as `@groovy.transform.ASTTest` and `@Grab` execute arbitrary code **during compilation**, before the runtime sandbox applies. Validating or creating a server-side script compiles it, so submitting a script is enough to run code. ## Impact Any authenticated user with **script validate or create rights in any realm** — including delegated realm administrators, not only the super-admin — can execute arbitrary OS commands as the OpenAM JVM user, compromising the whole instance and every realm/tenant it hosts. The `validate` action alone triggers execution; no persistence or script-execution flow is required. The JVM `SecurityManager` backstop is inert on modern JDKs (returns `null` on JDK 24+). ## Affected OpenAM server-side scripting (Groovy); confirmed on 16.1.1. The endpoint `/json/{realm}/scripts` is authorized only by realm `MODIFY` delegation. ## Root cause The Groovy `CompilerConfiguration` adds only the runtime sandbox transformer; it has no `SecureASTCustomizer` or AST-transform rejection, so local compile-time transformation annotations run during compilation — before any runtime control. ## Remediation Reject compile-time AST transforms (`@ASTTest`, `@Grab` family) in the Groovy `CompilerConfiguration` at the `CONVERSION` phase, before they execute, an",
+    "published": "2026-12-22T19:35:49Z",
+    "url": "https://osv.dev/vulnerability/GHSA-5hgj-6j53-p729",
+    "fetched": "2026-12-22T20:01:51Z"
   }
 ]
