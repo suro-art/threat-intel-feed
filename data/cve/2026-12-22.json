@@ -6622,5 +6622,638 @@
     ],
     "fetched": "2026-12-22T17:15:59Z",
     "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-127983",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-127983",
+    "status": "Analyzed",
+    "published": "2026-12-08T18:20:52.027",
+    "last_modified": "2026-12-22T17:19:34.123",
+    "cvss": 7.0,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [
+      "microsoft:windows_11_24h2",
+      "microsoft:windows_11_25h2",
+      "microsoft:windows_11_26h1",
+      "microsoft:windows_11_26h2",
+      "microsoft:windows_server_2025"
+    ],
+    "description": "Use after free in Windows Kernel allows an authorized attacker to elevate privileges locally.",
+    "exploited": [],
+    "references": [
+      "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-127983"
+    ],
+    "fetched": "2026-12-22T17:31:18Z",
+    "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-132365",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-132365",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-14T22:18:24.890",
+    "last_modified": "2026-12-22T17:18:41.153",
+    "cvss": 8.2,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:H",
+    "cwe": [
+      "CWE-119"
+    ],
+    "cpes": [],
+    "description": "A buffer overflow was addressed with improved bounds checking. This issue is fixed in macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. A remote attacker may be able to cause unexpected system termination or corrupt kernel memory.",
+    "exploited": [],
+    "references": [
+      "https://support.apple.com/en-us/150143",
+      "https://support.apple.com/en-us/150144",
+      "https://support.apple.com/en-us/150145"
+    ],
+    "fetched": "2026-12-22T17:31:18Z",
+    "changes": "134c704f-9b21-4f2e-91b3-4a467353bcc0 CVE Modified: added CVSS V3.1 score, weakness (CWE), SSVC"
+  },
+  {
+    "id": "cve:CVE-2026-132404",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-132404",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-14T22:18:27.167",
+    "last_modified": "2026-12-22T17:18:41.793",
+    "cvss": 8.1,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:N",
+    "cwe": [
+      "CWE-285"
+    ],
+    "cpes": [],
+    "description": "An authorization issue was addressed with improved state management. This issue is fixed in iOS 27.3 and iPadOS 27.3, iPadOS 26.7.4, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, visionOS 27.3. Processing maliciously crafted web content may lead to unexpected behavior.",
+    "exploited": [],
+    "references": [
+      "https://support.apple.com/en-us/150141",
+      "https://support.apple.com/en-us/150142",
+      "https://support.apple.com/en-us/150143",
+      "https://support.apple.com/en-us/150144",
+      "https://support.apple.com/en-us/150145",
+      "https://support.apple.com/en-us/150148"
+    ],
+    "fetched": "2026-12-22T17:31:18Z",
+    "changes": "134c704f-9b21-4f2e-91b3-4a467353bcc0 CVE Modified: added CVSS V3.1 score, weakness (CWE), SSVC"
+  },
+  {
+    "id": "cve:CVE-2026-151779",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-151779",
+    "status": "Deferred",
+    "published": "2026-12-21T09:47:17.040",
+    "last_modified": "2026-12-22T17:18:48.883",
+    "cvss": 7.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-78"
+    ],
+    "cpes": [],
+    "description": "Cache::FileCache versions before 2.00 for Perl allow local users to run shell commands as the cache's user via file names planted in the cache directory.\n\nCache::FileCache implements the Cache::Cache interface with entries stored as files.\n\nget_keys() lists every file in the namespace directory tree and reads each one with a two-argument open(), so a file name ending in | runs as a shell command. purge() and size() call get_keys(), as does every set() on a Cache::SizeAwareFileCache with a max_size. By default the cache is kept in the system temporary directory, and every directory in it is created world-writable.\n\nAny local user who can create a file in the cache tree can run commands as the account that uses the cache.",
+    "exploited": [],
+    "references": [
+      "https://metacpan.org/release/RJBS/Cache-Cache-2.00/changes",
+      "http://www.openwall.com/lists/oss-security/2026/12/20/3"
+    ],
+    "fetched": "2026-12-22T17:31:18Z"
+  },
+  {
+    "id": "cve:CVE-2026-116655",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-116655",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-22T17:18:37.697",
+    "last_modified": "2026-12-22T17:18:37.857",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-415",
+      "CWE-416"
+    ],
+    "cpes": [],
+    "description": "Tanium addressed a use-after-free vulnerability in Enforce Client Extension.",
+    "exploited": [],
+    "references": [
+      "https://security.tanium.com/TAN-2026-195"
+    ],
+    "fetched": "2026-12-22T17:31:18Z"
+  },
+  {
+    "id": "cve:CVE-2026-123636",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-123636",
+    "status": "Received",
+    "published": "2026-12-22T17:18:39.453",
+    "last_modified": "2026-12-22T17:18:39.453",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-502"
+    ],
+    "cpes": [],
+    "description": "Deserialization of Untrusted Data vulnerability in the handoff data handler of OpenRiak riak_kv allows a remote attacker to crash a node via a crafted handoff object. riak_kv_vnode:handle_handoff_data/2 decodes each object it receives during partition handoff with binary_to_term/1 in decode_binary_object/1, and again in riak_object:from_binary/3, without the safe option. The riak_core handoff receiver forwards PT_MSG_OBJ frames to the vnode without decoding them, so this decode is reachable even where the receiver's own decoding is safe, and the receiver checks no peer before forwarding unless handoff_ssl_options is set.\n\nA single object that names enough previously unseen atoms fills the atom table and aborts the virtual machine. The try/catch in handle_handoff_data/2 does not prevent this, because the atoms are interned before any pattern match fails.\n\nThis issue affects riak_kv: before 3.4.2.",
+    "exploited": [],
+    "references": [
+      "https://cna.erlef.org/cves/CVE-2026-123636.html",
+      "https://github.com/OpenRiak/riak_kv/commit/31a7f05d8d9d226f650f5cfb4c096e246690365b",
+      "https://github.com/OpenRiak/riak_kv/commit/fe666ed1b4e75baee39754fd8eaf4eee7c52b77f",
+      "https://github.com/OpenRiak/riak_kv/security/advisories/GHSA-9q8x-3mwx-wfxh",
+      "https://osv.dev/vulnerability/EEF-CVE-2026-123636",
+      "https://cna.erlef.org/cves/CVE-2026-123636.html"
+    ],
+    "fetched": "2026-12-22T17:31:18Z"
+  },
+  {
+    "id": "cve:CVE-2026-125713",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-125713",
+    "status": "Received",
+    "published": "2026-12-22T17:18:40.097",
+    "last_modified": "2026-12-22T17:18:40.097",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-502"
+    ],
+    "cpes": [],
+    "description": "Deserialization of Untrusted Data vulnerability in the vector clock handling of OpenRiak riak_kv allows a remote client to crash a node via a crafted encoded vector clock. Riak returns each object's vector clock to the client in encoded form and expects it back unchanged on a later write. riak_object:decode_vclock/1 decodes that value with binary_to_term/1 without the safe option, and nothing binds it to a vector clock the cluster issued. The PB get, put and delete requests and the HTTP object resource all reach it.\n\nA vector clock that names enough previously unseen atoms fills the atom table and aborts the virtual machine. The HTTP object resource decodes the X-Riak-Vclock header in service_available/2, which webmachine runs before is_authorized/2, so a request with any method reaches the decode without credentials, even when Riak security is enabled. The PB requests reach it after authentication, but Riak security is disabled by default.\n\nThis issue affects riak_kv: before 3.4.2.",
+    "exploited": [],
+    "references": [
+      "https://cna.erlef.org/cves/CVE-2026-125713.html",
+      "https://github.com/OpenRiak/riak_kv/commit/35516ef3a1d7004097568e2490d6802d83b2231c",
+      "https://github.com/OpenRiak/riak_kv/commit/fe666ed1b4e75baee39754fd8eaf4eee7c52b77f",
+      "https://github.com/OpenRiak/riak_kv/security/advisories/GHSA-r56m-699p-cjrc",
+      "https://osv.dev/vulnerability/EEF-CVE-2026-125713"
+    ],
+    "fetched": "2026-12-22T17:31:18Z"
+  },
+  {
+    "id": "cve:CVE-2026-127291",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-127291",
+    "status": "Received",
+    "published": "2026-12-22T17:18:40.487",
+    "last_modified": "2026-12-22T17:18:40.487",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-502"
+    ],
+    "cpes": [],
+    "description": "Deserialization of Untrusted Data vulnerability in the secondary index query handling of OpenRiak riak_kv allows a remote client to crash a node via a crafted continuation. A paginated 2i query returns an opaque continuation, which the client sends back to fetch the next page. riak_index:decode_continuation/1 decodes that value with binary_to_term/1 without the safe option, and nothing binds it to the continuation the node issued. The HTTP index resource, RpbIndexReq and RpbCSBucketReq all reach it.\n\nA continuation that names enough previously unseen atoms fills the atom table and aborts the virtual machine. The HTTP resource parses the query in malformed_request/2, which webmachine runs before is_authorized/2, so no credentials are needed even when Riak security is enabled. The PB requests reach the decode after authentication, but Riak security is disabled by default.\n\nThis issue affects riak_kv: before 3.4.2.",
+    "exploited": [],
+    "references": [
+      "https://cna.erlef.org/cves/CVE-2026-127291.html",
+      "https://github.com/OpenRiak/riak_kv/commit/35516ef3a1d7004097568e2490d6802d83b2231c",
+      "https://github.com/OpenRiak/riak_kv/commit/b0bc9fb3d61ab04b825ef1d5d3b87e6ebdc17932",
+      "https://github.com/OpenRiak/riak_kv/security/advisories/GHSA-2m3x-4x3x-x25g",
+      "https://osv.dev/vulnerability/EEF-CVE-2026-127291"
+    ],
+    "fetched": "2026-12-22T17:31:18Z"
+  },
+  {
+    "id": "cve:CVE-2026-131799",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-131799",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-22T17:18:40.900",
+    "last_modified": "2026-12-22T17:18:41.057",
+    "cvss": 7.7,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:N/A:N",
+    "cwe": [
+      "CWE-73"
+    ],
+    "cpes": [],
+    "description": "Tanium addressed an improper input validation vulnerability in Threat Response.",
+    "exploited": [],
+    "references": [
+      "https://security.tanium.com/TAN-2026-200"
+    ],
+    "fetched": "2026-12-22T17:31:18Z"
+  },
+  {
+    "id": "cve:CVE-2026-140259",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-140259",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-22T17:18:45.297",
+    "last_modified": "2026-12-22T17:18:45.443",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-78"
+    ],
+    "cpes": [],
+    "description": "Tanium addressed an improper input validation vulnerability in Automate.",
+    "exploited": [],
+    "references": [
+      "https://security.tanium.com/TAN-2026-228"
+    ],
+    "fetched": "2026-12-22T17:31:18Z"
+  },
+  {
+    "id": "cve:CVE-2026-140307",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-140307",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-22T17:18:45.820",
+    "last_modified": "2026-12-22T17:18:45.967",
+    "cvss": 8.1,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:H",
+    "cwe": [
+      "CWE-862"
+    ],
+    "cpes": [],
+    "description": "Tanium addressed an improper access controls vulnerability in Patch.",
+    "exploited": [],
+    "references": [
+      "https://security.tanium.com/TAN-2026-197"
+    ],
+    "fetched": "2026-12-22T17:31:18Z"
+  },
+  {
+    "id": "cve:CVE-2026-143896",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-143896",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-22T17:18:46.663",
+    "last_modified": "2026-12-22T17:18:46.803",
+    "cvss": 7.4,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
+    "cwe": [
+      "CWE-307"
+    ],
+    "cpes": [],
+    "description": "Dell Secure Connect Gateway (SCG) 5.0 Application versions prior to 5.38.00.00 and Appliance versions prior to 5.38.00.14, contains an Improper Restriction of Excessive Authentication Attempts vulnerability. An unauthenticated attacker with remote access could potentially exploit this vulnerability, leading to Elevation of privileges.",
+    "exploited": [],
+    "references": [
+      "https://www.dell.com/support/kbdoc/en-in/000540868/dsa-2026-531-security-update-for-dell-secure-connect-gateway-application-and-appliance-multiple-vulnerabilities"
+    ],
+    "fetched": "2026-12-22T17:31:18Z"
+  },
+  {
+    "id": "cve:CVE-2026-143897",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-143897",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-22T17:18:46.833",
+    "last_modified": "2026-12-22T17:18:46.980",
+    "cvss": 7.4,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
+    "cwe": [
+      "CWE-307"
+    ],
+    "cpes": [],
+    "description": "Dell Secure Connect Gateway (SCG) 5.0 Appliance, versions prior to 5.38.00.14, contains an Improper Restriction of Excessive Authentication Attempts vulnerability. An unauthenticated attacker with remote access could potentially exploit this vulnerability, leading to Information exposure.",
+    "exploited": [],
+    "references": [
+      "https://www.dell.com/support/kbdoc/en-in/000540868/dsa-2026-531-security-update-for-dell-secure-connect-gateway-application-and-appliance-multiple-vulnerabilities"
+    ],
+    "fetched": "2026-12-22T17:31:18Z"
+  },
+  {
+    "id": "cve:CVE-2026-144197",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-144197",
+    "status": "Received",
+    "published": "2026-12-22T17:18:47.473",
+    "last_modified": "2026-12-22T17:18:47.473",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-502"
+    ],
+    "cpes": [],
+    "description": "Deserialization of Untrusted Data vulnerability in the HTTP object resource of OpenRiak riak_kv allows a remote client to crash a node via a crafted object value. A PUT or POST to the object API stores the request body unchanged for every content type except application/x-erlang-binary. For that content type, riak_kv_wm_utils:accept_value/2 decodes the body with binary_to_term/1 without the safe option.\n\nA body that names enough previously unseen atoms fills the atom table and aborts the virtual machine. riak_kv_wm_object:accept_doc_body/2 reaches the decode after is_authorized/2 and forbidden/2. With Riak security enabled, the client needs credentials and the riak_kv.put permission on the bucket. Riak security is disabled by default.\n\nThis issue affects riak_kv: before 3.4.2.",
+    "exploited": [],
+    "references": [
+      "https://cna.erlef.org/cves/CVE-2026-144197.html",
+      "https://github.com/OpenRiak/riak_kv/commit/5c06af5427343d1eb347ed8fcfbe41f392b6a0d5",
+      "https://github.com/OpenRiak/riak_kv/commit/fe666ed1b4e75baee39754fd8eaf4eee7c52b77f",
+      "https://github.com/OpenRiak/riak_kv/security/advisories/GHSA-m69j-5p3f-9qhx",
+      "https://osv.dev/vulnerability/EEF-CVE-2026-144197"
+    ],
+    "fetched": "2026-12-22T17:31:18Z"
+  },
+  {
+    "id": "cve:CVE-2026-144297",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-144297",
+    "status": "Received",
+    "published": "2026-12-22T17:18:47.650",
+    "last_modified": "2026-12-22T17:18:47.650",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-470"
+    ],
+    "cpes": [],
+    "description": "CWE-470: Use of Externally-Controlled Input to Select Classes or Code ('Unsafe Reflection') in Progress Sitefinity versions 4.0 and later prior to 14.4, 14.4.x through 14.4.8154, 15.0.x through 15.0.8236, 15.1.x through 15.1.8337, 15.2.x through 15.2.8444, 15.3.x through 15.3.8533, and 15.4.x through 15.4.8643 allows a remote authenticated attacker with low privileges to execute arbitrary code on the server, resulting in full compromise of confidentiality, integrity, and availability of affected installations.",
+    "exploited": [],
+    "references": [
+      "https://community.progress.com/s/article/Sitefinity-Critical-Security-Advisory-for-Addressing-Security-Vulnerabilities-December-2026"
+    ],
+    "fetched": "2026-12-22T17:31:18Z"
+  },
+  {
+    "id": "cve:CVE-2026-155241",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-155241",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-22T17:18:53.850",
+    "last_modified": "2026-12-22T17:18:54.010",
+    "cvss": 8.1,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:H",
+    "cwe": [
+      "CWE-22"
+    ],
+    "cpes": [],
+    "description": "Tanium addressed an arbitrary file deletion vulnerability in Comply.",
+    "exploited": [],
+    "references": [
+      "https://security.tanium.com/TAN-2026-154"
+    ],
+    "fetched": "2026-12-22T17:31:18Z"
+  },
+  {
+    "id": "cve:CVE-2026-155264",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-155264",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-22T17:18:54.040",
+    "last_modified": "2026-12-22T17:18:54.187",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-78",
+      "CWE-95"
+    ],
+    "cpes": [],
+    "description": "Tanium addressed an unauthorized code execution vulnerability in Reveal.",
+    "exploited": [],
+    "references": [
+      "https://security.tanium.com/TAN-2026-211"
+    ],
+    "fetched": "2026-12-22T17:31:18Z"
+  },
+  {
+    "id": "cve:CVE-2026-155270",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-155270",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-22T17:18:54.620",
+    "last_modified": "2026-12-22T17:18:54.770",
+    "cvss": 7.1,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:H/A:N",
+    "cwe": [
+      "CWE-863"
+    ],
+    "cpes": [],
+    "description": "Tanium addressed an improper access controls vulnerability in Enforce.",
+    "exploited": [],
+    "references": [
+      "https://security.tanium.com/TAN-2026-187"
+    ],
+    "fetched": "2026-12-22T17:31:18Z"
+  },
+  {
+    "id": "cve:CVE-2026-155402",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-155402",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-22T17:18:59.440",
+    "last_modified": "2026-12-22T17:18:59.590",
+    "cvss": 7.6,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:L/A:L",
+    "cwe": [
+      "CWE-863"
+    ],
+    "cpes": [],
+    "description": "Tanium addressed an improper access controls vulnerability in Tanium Server.",
+    "exploited": [],
+    "references": [
+      "https://security.tanium.com/TAN-2026-215"
+    ],
+    "fetched": "2026-12-22T17:31:18Z"
+  },
+  {
+    "id": "cve:CVE-2026-155820",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-155820",
+    "status": "Received",
+    "published": "2026-12-22T17:19:02.250",
+    "last_modified": "2026-12-22T17:19:02.250",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-434"
+    ],
+    "cpes": [],
+    "description": "StudERP 17.1.1 contains an unrestricted file upload vulnerability in the photo field of the guru/profile/update teacher profile endpoint, which does not validate the extension or content of uploaded files and stores them in a web-accessible location where the web server executes them. Authenticated attackers with a teacher account can upload a PHP file as their profile photo and request its stored path to execute arbitrary code on the server.",
+    "exploited": [],
+    "references": [
+      "https://olografix.org/acme/_poc/StudERP-POC_upload.pdf",
+      "https://www.studerp.com/",
+      "https://www.vulncheck.com/advisories/studerp-17.1.1-unrestricted-file-upload-via-teacher-profile-photo"
+    ],
+    "fetched": "2026-12-22T17:31:18Z"
+  },
+  {
+    "id": "cve:CVE-2026-155877",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-155877",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-22T17:19:06.663",
+    "last_modified": "2026-12-22T17:19:06.820",
+    "cvss": 7.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-367",
+      "CWE-78"
+    ],
+    "cpes": [],
+    "description": "Tanium addressed an improper input validation vulnerability and a time-of-check time-of-use race condition vulnerability in TanOS.",
+    "exploited": [],
+    "references": [
+      "https://security.tanium.com/TAN-2026-213"
+    ],
+    "fetched": "2026-12-22T17:31:18Z"
+  },
+  {
+    "id": "cve:CVE-2026-156913",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-156913",
+    "status": "Deferred",
+    "published": "2026-12-22T17:19:12.000",
+    "last_modified": "2026-12-22T17:19:12.220",
+    "cvss": 7.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-119",
+      "CWE-787"
+    ],
+    "cpes": [],
+    "description": "A vulnerability was identified in Edimax BR-6428nS 1.16. Affected by this vulnerability is the function setWAN of the file /bin/webs of the component goform. Such manipulation of the argument pppUserName leads to out-of-bounds write. The attack can be executed remotely. The exploit is publicly available and might be used. The vendor was contacted early about this disclosure but did not respond in any way.",
+    "exploited": [],
+    "references": [
+      "https://github.com/ruanyi101/router-firmware-security-advisories/tree/main/edimax/br-6428ns_v2/1.16/BR6428NSV2-F3",
+      "https://vuldb.com/cve/CVE-2026-156913",
+      "https://vuldb.com/submit/1114050",
+      "https://vuldb.com/vuln/462837",
+      "https://vuldb.com/vuln/462837/cti"
+    ],
+    "fetched": "2026-12-22T17:31:18Z"
+  },
+  {
+    "id": "cve:CVE-2026-156914",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-156914",
+    "status": "Deferred",
+    "published": "2026-12-22T17:19:12.260",
+    "last_modified": "2026-12-22T17:19:12.480",
+    "cvss": 7.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-119",
+      "CWE-125"
+    ],
+    "cpes": [],
+    "description": "A weakness has been identified in Edimax BR-6428nS 1.16. This affects the function formUploadConfig of the file /goform/formUploadConfig of the component goform. Executing a manipulation can lead to out-of-bounds read. The attack may be performed from remote. The exploit has been made available to the public and could be used for attacks. The vendor was contacted early about this disclosure but did not respond in any way.",
+    "exploited": [],
+    "references": [
+      "https://github.com/ruanyi101/router-firmware-security-advisories/tree/main/edimax/br-6428ns_v2/1.16/BR6428NSV2-F4",
+      "https://vuldb.com/cve/CVE-2026-156914",
+      "https://vuldb.com/submit/1114051",
+      "https://vuldb.com/vuln/462839",
+      "https://vuldb.com/vuln/462839/cti"
+    ],
+    "fetched": "2026-12-22T17:31:18Z"
+  },
+  {
+    "id": "cve:CVE-2026-157999",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-157999",
+    "status": "Received",
+    "published": "2026-12-22T17:19:14.487",
+    "last_modified": "2026-12-22T17:19:14.487",
+    "cvss": 9.4,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-78"
+    ],
+    "cpes": [],
+    "description": "AMHandlers provides resource handlers for the FABRIC testbed. From version 1.5.0 through 2.0.2, its CPU pinning and NUMA tuning operational actions pass caller-supplied values to an Ansible shell task without adequate validation. An authenticated user authorized to perform one of these actions on a provisioned resource can cause commands to run on the worker node under the account used by the Aggregate Manager. Version 2.1.0 fixes the issue",
+    "exploited": [],
+    "references": [
+      "https://github.com/fabric-testbed/AMHandlers/pull/171",
+      "https://github.com/fabric-testbed/AMHandlers/security/advisories/GHSA-29qx-3cjq-jm47"
+    ],
+    "fetched": "2026-12-22T17:31:18Z"
+  },
+  {
+    "id": "cve:CVE-2026-77861",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-77861",
+    "status": "Received",
+    "published": "2026-12-22T17:19:16.340",
+    "last_modified": "2026-12-22T17:19:16.340",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-502"
+    ],
+    "cpes": [],
+    "description": "Deserialization of Untrusted Data vulnerability in the partition handoff receiver of riak_core, as shipped in riak_core_lite, OpenRiak riak_core, riak_core_ng and riak_core_ng_up, allows an unauthenticated remote attacker to crash a node via a crafted handoff frame. The handoff listener accepts TCP connections on the configured handoff port and hands each socket to riak_core_handoff_receiver, which decodes the payload of PT_MSG_BATCH, PT_MSG_VERIFY_NODE and PT_MSG_CONFIGURE frames with binary_to_term/1 and the PT_MSG_OLDSYNC payload with binary_to_atom/2 before any authentication takes place.\n\nA single frame that names enough previously unseen atoms fills the atom table and aborts the virtual machine, taking down the node and every application on it.\n\nThis issue affects riak_core_ng_up: from 1.0.0 onward; riak_core_ng: from 1.0.0 onward; riak_core: before 3.4.2; riak_core_lite: from 0.9.0 before 0.11.2 and from 1.0.0 onward.",
+    "exploited": [],
+    "references": [
+      "https://cna.erlef.org/cves/CVE-2026-77861.html",
+      "https://github.com/Kyorai/riak_core/commit/90f6ce85fb18af204004c738b3878c579612c923",
+      "https://github.com/OpenRiak/riak_core/commit/90f6ce85fb18af204004c738b3878c579612c923",
+      "https://github.com/OpenRiak/riak_core/commit/fe897f3ee39bc950b3ae50b484baeb9cb008915c",
+      "https://github.com/OpenRiak/riak_core/security/advisories/GHSA-v95c-4x3r-5g3h",
+      "https://github.com/basho/riak_core/commit/90f6ce85fb18af204004c738b3878c579612c923",
+      "https://github.com/cjimison/riak_core/commit/90f6ce85fb18af204004c738b3878c579612c923",
+      "https://github.com/riak-core-lite/riak_core_lite/commit/4288d3801d32a1a3884e38b4174199cc825b8005",
+      "https://github.com/riak-core-lite/riak_core_lite/commit/90f6ce85fb18af204004c738b3878c579612c923",
+      "https://osv.dev/vulnerability/EEF-CVE-2026-77861"
+    ],
+    "fetched": "2026-12-22T17:31:18Z"
+  },
+  {
+    "id": "cve:CVE-2026-7369",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-7369",
+    "status": "Received",
+    "published": "2026-12-22T17:19:16.717",
+    "last_modified": "2026-12-22T17:19:16.717",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-434"
+    ],
+    "cpes": [],
+    "description": "PHP HR 13.7.9 contains an unrestricted file upload vulnerability in the profile_picture field of the team/edit_submit/{id} profile update endpoint, which does not validate the extension or content of uploaded files and stores them under media/employees/profile/ where the web server executes them. Authenticated low-privileged attackers can upload a PHP file as their profile picture and request its stored path to execute arbitrary code on the server.",
+    "exploited": [],
+    "references": [
+      "https://olografix.org/acme/_poc/PHP_HR-POC_upload.pdf",
+      "https://www.phpcrm.com/",
+      "https://www.vulncheck.com/advisories/php-hr-13.7.9-unrestricted-file-upload-via-profile-picture"
+    ],
+    "fetched": "2026-12-22T17:31:18Z"
   }
 ]
