@@ -2431,5 +2431,77 @@
       "https://bugzilla.redhat.com/show_bug.cgi?id=2442283"
     ],
     "fetched": "2026-12-22T13:31:19Z"
+  },
+  {
+    "id": "cve:CVE-2026-125526",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-125526",
+    "status": "Analyzed",
+    "published": "2026-12-08T18:20:30.140",
+    "last_modified": "2026-12-22T14:14:05.880",
+    "cvss": 7.0,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-59"
+    ],
+    "cpes": [
+      "microsoft:windows_10_1607",
+      "microsoft:windows_10_1809",
+      "microsoft:windows_10_21h2",
+      "microsoft:windows_10_22h2",
+      "microsoft:windows_11_24h2",
+      "microsoft:windows_11_25h2",
+      "microsoft:windows_11_26h1",
+      "microsoft:windows_11_26h2",
+      "microsoft:windows_server_2016",
+      "microsoft:windows_server_2019",
+      "microsoft:windows_server_2022",
+      "microsoft:windows_server_2025"
+    ],
+    "description": "Improper link resolution before file access ('link following') in Windows Shell allows an authorized attacker to elevate privileges locally.",
+    "exploited": [],
+    "references": [
+      "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125526"
+    ],
+    "fetched": "2026-12-22T14:16:04Z",
+    "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-125527",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-125527",
+    "status": "Analyzed",
+    "published": "2026-12-08T18:20:30.390",
+    "last_modified": "2026-12-22T14:11:16.753",
+    "cvss": 7.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-122"
+    ],
+    "cpes": [
+      "microsoft:windows_10_1607",
+      "microsoft:windows_10_1809",
+      "microsoft:windows_10_21h2",
+      "microsoft:windows_10_22h2",
+      "microsoft:windows_11_24h2",
+      "microsoft:windows_11_25h2",
+      "microsoft:windows_11_26h1",
+      "microsoft:windows_11_26h2",
+      "microsoft:windows_server_2016",
+      "microsoft:windows_server_2019",
+      "microsoft:windows_server_2022",
+      "microsoft:windows_server_2025"
+    ],
+    "description": "Heap-based buffer overflow in Windows Win32K allows an authorized attacker to elevate privileges locally.",
+    "exploited": [],
+    "references": [
+      "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125527"
+    ],
+    "fetched": "2026-12-22T14:16:04Z",
+    "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
   }
 ]
