@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T16:31:23Z",
+  "generated": "2026-12-22T16:46:23Z",
   "window_hours": 24,
   "news": [
     {
@@ -945,6 +945,37 @@
       "exploited": [],
       "tags": [],
       "fetched": "2026-12-22T16:01:38Z"
+    },
+    {
+      "id": "news:bf5cae539fd59ecf",
+      "type": "news",
+      "source": "BleepingComputer",
+      "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
+      "url": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
+      "published": "2026-12-22T16:32:08Z",
+      "summary": "Threat actors flooded the top of Vercel's skills.sh rankings with thousands of malicious AI agent skills designed to deliver Windows malware that steals browser data, cryptocurrency wallets, and Steam and Roblox sessions. [...]",
+      "exploited": [],
+      "tags": [
+        "Security",
+        "Artificial Intelligence"
+      ],
+      "fetched": "2026-12-22T16:46:23Z"
+    },
+    {
+      "id": "news:808ad79b14a0c0f7",
+      "type": "news",
+      "source": "SecurityWeek",
+      "title": "Hackers Accessed Data of 26.5 Million Yazio Users",
+      "url": "https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users/",
+      "published": "2026-12-22T16:33:51Z",
+      "summary": "Hackers breached the company’s internal systems and accessed names, email addresses, and nutrition and fitness profile information. The post Hackers Accessed Data of 26.5 Million Yazio Users appeared first on SecurityWeek .",
+      "exploited": [],
+      "tags": [
+        "Data Breaches",
+        "data breach",
+        "Yazio"
+      ],
+      "fetched": "2026-12-22T16:46:23Z"
     },
     {
       "id": "news:751b084f5f6f86a5",
@@ -5030,28 +5061,38 @@
       "fetched": "2026-12-22T16:31:23Z"
     },
     {
-      "id": "cve:CVE-2026-156669",
+      "id": "cve:CVE-2026-135314",
       "type": "cve",
       "source": "NVD",
-      "cve_id": "CVE-2026-156669",
-      "status": "Received",
-      "published": "2026-12-21T16:18:37.610",
-      "last_modified": "2026-12-21T16:18:37.610",
+      "cve_id": "CVE-2026-135314",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:22:29.687",
+      "last_modified": "2026-12-22T16:38:15.917",
       "cvss": 8.8,
       "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
       "cwe": [
-        "CWE-863"
+        "CWE-822"
       ],
-      "cpes": [],
-      "description": "mount() registers a catch-all route. When aot is false, the dynamic handler answers a mounted route through an early return that runs before the lifecycle, so onBeforeHandle, derive, resolve, onTransform and onAfterHandle never execute for mounted routes. An application that protects a mounted sub-application with a parent or scoped guard (for example an onBeforeHandle that enforces authentication) has that guard silently skipped, so the mounted routes are reachable without the checks the guard performs. The app's own routes keep their hooks, and under the default aot:true the mount branch does not exist. Fixed in 1.4.31.",
+      "cpes": [
+        "microsoft:windows_10_1809",
+        "microsoft:windows_10_21h2",
+        "microsoft:windows_10_22h2",
+        "microsoft:windows_11_24h2",
+        "microsoft:windows_11_25h2",
+        "microsoft:windows_11_26h1",
+        "microsoft:windows_11_26h2",
+        "microsoft:windows_server_2019",
+        "microsoft:windows_server_2022",
+        "microsoft:windows_server_2025"
+      ],
+      "description": "Untrusted pointer dereference in Windows Storage Spaces Controller allows an unauthorized attacker to execute code over a network.",
       "exploited": [],
       "references": [
-        "https://github.com/elysiajs/elysia/commit/1cf5ce15dc4de23a96c769b5500a8d6fac8a8373",
-        "https://github.com/elysiajs/elysia/issues/1667",
-        "https://github.com/elysiajs/elysia/security/advisories/GHSA-wc83-j7p2-6rv9"
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135314"
       ],
-      "fetched": "2026-12-21T16:31:30Z"
+      "fetched": "2026-12-22T16:46:23Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
       "id": "cve:CVE-2026-124095",
@@ -6744,29 +6785,6 @@
       "fetched": "2026-12-22T16:31:23Z"
     },
     {
-      "id": "cve:CVE-2026-156670",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-156670",
-      "status": "Received",
-      "published": "2026-12-21T16:18:37.780",
-      "last_modified": "2026-12-21T16:18:37.780",
-      "cvss": 8.7,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-20"
-      ],
-      "cpes": [],
-      "description": "In Elysia instantiated with aot:false, request and response validation decides failure by comparing the validator result to boolean false. Standard Schema validators (Zod, Valibot and others) do not return false on failure; they return an object carrying an issues array (or a Promise). The dynamic adapter therefore treats a failed validation as success, so attacker-controlled request bodies, queries, params, headers and cookies that violate the declared schema are passed through to the handler instead of being rejected with 422. Applications that rely on a declared route schema to keep malformed external input out of handlers are affected. Fixed in 1.4.30 by returning a boolean from the Standard Schema check.",
-      "exploited": [],
-      "references": [
-        "https://github.com/elysiajs/elysia/commit/b8256ccf6a06b92fa292ff1c4c92d808b842e9ce",
-        "https://github.com/elysiajs/elysia/security/advisories/GHSA-2p5p-r4r9-f9jm"
-      ],
-      "fetched": "2026-12-21T16:31:30Z"
-    },
-    {
       "id": "cve:CVE-2026-154650",
       "type": "cve",
       "source": "NVD",
@@ -7569,58 +7587,6 @@
         "https://vuldb.com/vuln/462834/cti"
       ],
       "fetched": "2026-12-22T16:31:23Z"
-    },
-    {
-      "id": "cve:CVE-2026-156671",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-156671",
-      "status": "Deferred",
-      "published": "2026-12-21T16:18:37.953",
-      "last_modified": "2026-12-21T16:18:38.133",
-      "cvss": 8.6,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:A/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-94"
-      ],
-      "cpes": [],
-      "description": "Cursor renders Git commit metadata (author name, author email and commit message) into Markdown hovers for the blame, timeline and source-control graph views with the MarkdownString marked isTrusted=true. The author fields are appended without neutralizing Markdown link syntax, so a commit whose author name or email contains a command: URI (for example command:workbench.action.terminal.sendSequence) produces a clickable link that executes an editor command with no confirmation prompt when a victim opens a malicious repository and clicks it. Because editor commands can drive the integrated terminal, this yields arbitrary command execution (data exfiltration, persistence, file deletion). The exposure is amplified when an AI agent surfaces the commit content. Cursor is built on VS Code; the upstream fix constrains the hover to an explicit command allow-list (microsoft/vscode bc01289e90a7, PR #271530, in VS Code 1.106). NOTE: the fixed Cursor version is pending vendor confirmation; AISLE's advisory states the issue was remediated by the vendor.",
-      "exploited": [],
-      "references": [
-        "https://aisle.com/blog/aisle-discovers-1-click-rce-vulnerability-in-cursor-vs-code-and-google-antigravity",
-        "https://github.com/microsoft/vscode/commit/bc01289e90a71b236160d540bc8a647def4fe1c4",
-        "https://github.com/microsoft/vscode/pull/271530"
-      ],
-      "fetched": "2026-12-21T16:31:30Z"
-    },
-    {
-      "id": "cve:CVE-2026-75067",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-75067",
-      "status": "Received",
-      "published": "2026-12-21T16:18:39.300",
-      "last_modified": "2026-12-21T16:18:39.300",
-      "cvss": 8.6,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-269"
-      ],
-      "cpes": [],
-      "description": "MMGIS before 5.5.5 contains an improper privilege management vulnerability in the POST /api/accounts/generateResetPasswordLink endpoint, which lets any Admin generate a password reset token for any user ID and returns the token in the response. A mission-scoped Admin (permission 110) can generate a token for a higher-privileged account, including a SuperAdmin, and use it with POST /api/users/resetPassword to set that account's password, taking full administrative control of the instance.",
-      "exploited": [],
-      "references": [
-        "https://github.com/Caycon/cve-advisories/blob/main/2026/MMGIS/CVE-2026-75067.md",
-        "https://github.com/NASA-AMMOS/MMGIS/blob/74db6f234a0542b2d0e92711b23e5861b22da5f0/plugins/core/backend/Accounts/routes/accounts.js#L184",
-        "https://github.com/NASA-AMMOS/MMGIS/blob/74db6f234a0542b2d0e92711b23e5861b22da5f0/plugins/core/backend/Users/routes/users.js#L450",
-        "https://github.com/NASA-AMMOS/MMGIS/commit/10d74e11b0fca9109394761871d908416498d0f9",
-        "https://github.com/NASA-AMMOS/MMGIS/pull/1146",
-        "https://github.com/NASA-AMMOS/MMGIS/releases/tag/5.5.5",
-        "https://www.vulncheck.com/advisories/mmgis-before-5.5.5-account-takeover-via-unguarded-password-reset-token-generation"
-      ],
-      "fetched": "2026-12-21T16:31:30Z"
     },
     {
       "id": "cve:CVE-2026-154611",
@@ -8711,29 +8677,6 @@
       "fetched": "2026-12-22T14:31:23Z"
     },
     {
-      "id": "cve:CVE-2026-156667",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-156667",
-      "status": "Received",
-      "published": "2026-12-21T16:18:37.240",
-      "last_modified": "2026-12-21T16:18:37.240",
-      "cvss": 8.3,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:L/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-347"
-      ],
-      "cpes": [],
-      "description": "In composeHandler, the per-route cookie validator config was merged with itself (mergeCookie(validator.cookie.config, validator.cookie?.config ?? {})) instead of with the application-level cookie config. As a result, a route that declares a cookie schema does not inherit the app-level cookie configuration set on new Elysia({ cookie: { ... } }) — including the signing secrets and the httpOnly, secure and sameSite attributes. On such routes signed cookies are therefore handled without the configured secret (so their signatures are not verified against it) and the intended cookie security attributes are not applied. Fixed in 1.4.28 by merging app.config.cookie into the route cookie validator config (PR #1794).",
-      "exploited": [],
-      "references": [
-        "https://github.com/elysiajs/elysia/commit/ac2da07218b4616f06fe38d62501c196d73cbaae",
-        "https://github.com/elysiajs/elysia/pull/1794"
-      ],
-      "fetched": "2026-12-21T16:31:30Z"
-    },
-    {
       "id": "cve:CVE-2026-137297",
       "type": "cve",
       "source": "NVD",
@@ -9562,6 +9505,34 @@
         "https://github.com/fastify/fastify-jwt/security/advisories/GHSA-c76c-2mq5-6g7m"
       ],
       "fetched": "2026-12-22T16:31:23Z"
+    },
+    {
+      "id": "cve:CVE-2026-124137",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-124137",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:20:11.557",
+      "last_modified": "2026-12-22T16:32:04.517",
+      "cvss": 8.1,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-416"
+      ],
+      "cpes": [
+        "microsoft:windows_server_2016",
+        "microsoft:windows_server_2019",
+        "microsoft:windows_server_2022",
+        "microsoft:windows_server_2025"
+      ],
+      "description": "Use after free in Windows Deployment Services allows an unauthorized attacker to execute code over a network.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124137"
+      ],
+      "fetched": "2026-12-22T16:46:23Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
       "id": "cve:CVE-2026-124096",
@@ -10474,392 +10445,69 @@
       "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
-      "id": "cve:CVE-2026-111773",
+      "id": "cve:CVE-2026-125557",
       "type": "cve",
       "source": "NVD",
-      "cve_id": "CVE-2026-111773",
-      "status": "Received",
-      "published": "2026-12-21T16:18:25.240",
-      "last_modified": "2026-12-21T16:18:25.240",
-      "cvss": 7.8,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-427"
-      ],
-      "cpes": [],
-      "description": "An insecure permissions vulnerability in Apex One (on-premise) could allow a local attacker to write files to a SYSTEM-trusted directory on affected installations.\n\nPlease note: an attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability.",
-      "exploited": [],
-      "references": [
-        "https://success.trendmicro.com/en-US/solution/KA-0024778"
-      ],
-      "fetched": "2026-12-21T16:31:30Z"
-    },
-    {
-      "id": "cve:CVE-2026-111774",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-111774",
-      "status": "Received",
-      "published": "2026-12-21T16:18:25.423",
-      "last_modified": "2026-12-21T16:18:25.423",
-      "cvss": 7.8,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-427"
-      ],
-      "cpes": [],
-      "description": "An DLL search order hijacking vulnerability in Apex One (on-premise) could allow a local attacker to execute arbitrary code as SYSTEM on affected installations.\n\nPlease note: an attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability.",
-      "exploited": [],
-      "references": [
-        "https://success.trendmicro.com/en-US/solution/KA-0024778"
-      ],
-      "fetched": "2026-12-21T16:31:30Z"
-    },
-    {
-      "id": "cve:CVE-2026-111775",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-111775",
-      "status": "Received",
-      "published": "2026-12-21T16:18:25.587",
-      "last_modified": "2026-12-21T16:18:25.587",
-      "cvss": 7.8,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-284"
-      ],
-      "cpes": [],
-      "description": "An OPIC interface access vulnerability in Apex One (on-premise) could allow a local attacker to trigger SYSTEM-level processes or manipulate quarantined files on affected installations.\n\nPlease note: an attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability.",
-      "exploited": [],
-      "references": [
-        "https://success.trendmicro.com/en-US/solution/KA-0024778"
-      ],
-      "fetched": "2026-12-21T16:31:30Z"
-    },
-    {
-      "id": "cve:CVE-2026-111777",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-111777",
-      "status": "Received",
-      "published": "2026-12-21T16:18:25.920",
-      "last_modified": "2026-12-21T16:18:25.920",
-      "cvss": 7.8,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-427"
-      ],
-      "cpes": [],
-      "description": "An uncontrolled search path element in Apex One (on-premise) could allow a local attacker to escalate privileges on affected installations.\n\nPlease note: an attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability.",
-      "exploited": [],
-      "references": [
-        "https://success.trendmicro.com/en-US/solution/KA-0024778",
-        "https://www.zerodayinitiative.com/advisories/ZDI-26-989/"
-      ],
-      "fetched": "2026-12-21T16:31:30Z"
-    },
-    {
-      "id": "cve:CVE-2026-111778",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-111778",
-      "status": "Received",
-      "published": "2026-12-21T16:18:26.083",
-      "last_modified": "2026-12-21T16:18:26.083",
-      "cvss": 7.8,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-269"
-      ],
-      "cpes": [],
-      "description": "A COM hijacking vulnerability Apex One/SEP agent could allow a local attacker to escalate privileges on affected installations.\n\nPlease note: an attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability.",
-      "exploited": [],
-      "references": [
-        "https://success.trendmicro.com/en-US/solution/KA-0024778",
-        "https://www.zerodayinitiative.com/advisories/ZDI-26-977/"
-      ],
-      "fetched": "2026-12-21T16:31:30Z"
-    },
-    {
-      "id": "cve:CVE-2026-111779",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-111779",
-      "status": "Received",
-      "published": "2026-12-21T16:18:26.240",
-      "last_modified": "2026-12-21T16:18:26.240",
-      "cvss": 7.8,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-346"
-      ],
-      "cpes": [],
-      "description": "An origin validation vulnerability in the Apex One/SEP agent could allow a local attacker to escalate privileges on affected installations.\n\nPlease note: an attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability.",
-      "exploited": [],
-      "references": [
-        "https://success.trendmicro.com/en-US/solution/KA-0024778",
-        "https://www.zerodayinitiative.com/advisories/ZDI-26-978/"
-      ],
-      "fetched": "2026-12-21T16:31:30Z"
-    },
-    {
-      "id": "cve:CVE-2026-111780",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-111780",
-      "status": "Received",
-      "published": "2026-12-21T16:18:26.427",
-      "last_modified": "2026-12-21T16:18:26.427",
-      "cvss": 7.8,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-346"
-      ],
-      "cpes": [],
-      "description": "An origin validation vulnerability in the Apex One/SEP agent could allow a local attacker to escalate privileges on affected installations. This is similar to CVE-2026-111779 but affects a different component.\n\nPlease note: an attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability.",
-      "exploited": [],
-      "references": [
-        "https://success.trendmicro.com/en-US/solution/KA-0024778",
-        "https://www.zerodayinitiative.com/advisories/ZDI-26-979/"
-      ],
-      "fetched": "2026-12-21T16:31:30Z"
-    },
-    {
-      "id": "cve:CVE-2026-111781",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-111781",
-      "status": "Received",
-      "published": "2026-12-21T16:18:26.907",
-      "last_modified": "2026-12-21T16:18:26.907",
-      "cvss": 7.8,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-346"
-      ],
-      "cpes": [],
-      "description": "An origin validation vulnerability in the Apex One agent could allow a local attacker to escalate privileges on affected installations. This is similar to CVE-2026-111780 but affects a different component.\n\nPlease note: an attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability.",
-      "exploited": [],
-      "references": [
-        "https://success.trendmicro.com/en-US/solution/KA-0024778",
-        "https://www.zerodayinitiative.com/advisories/ZDI-26-980/"
-      ],
-      "fetched": "2026-12-21T16:31:30Z"
-    },
-    {
-      "id": "cve:CVE-2026-111782",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-111782",
-      "status": "Received",
-      "published": "2026-12-21T16:18:27.160",
-      "last_modified": "2026-12-21T16:18:27.160",
-      "cvss": 7.8,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-121"
-      ],
-      "cpes": [],
-      "description": "A stack-based buffer overflow vulnerability in the Apex One agent could allow a local attacker to escalate privileges on affected installations.\n\nPlease note: an attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability.",
-      "exploited": [],
-      "references": [
-        "https://success.trendmicro.com/en-US/solution/KA-0024778",
-        "https://www.zerodayinitiative.com/advisories/ZDI-26-981/"
-      ],
-      "fetched": "2026-12-21T16:31:30Z"
-    },
-    {
-      "id": "cve:CVE-2026-111783",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-111783",
-      "status": "Received",
-      "published": "2026-12-21T16:18:27.320",
-      "last_modified": "2026-12-21T16:18:27.320",
+      "cve_id": "CVE-2026-125557",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:20:34.533",
+      "last_modified": "2026-12-22T16:31:26.753",
       "cvss": 7.8,
       "severity": "HIGH",
       "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
       "cwe": [
         "CWE-122"
       ],
-      "cpes": [],
-      "description": "A heap-based buffer overflow vulnerability in the Apex One/SEP agent could allow a local attacker to escalate privileges on affected installations.\n\nPlease note: an attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability.",
+      "cpes": [
+        "microsoft:windows_10_1607",
+        "microsoft:windows_10_1809",
+        "microsoft:windows_10_21h2",
+        "microsoft:windows_10_22h2",
+        "microsoft:windows_11_24h2",
+        "microsoft:windows_11_25h2",
+        "microsoft:windows_11_26h1",
+        "microsoft:windows_11_26h2",
+        "microsoft:windows_server_2016",
+        "microsoft:windows_server_2019",
+        "microsoft:windows_server_2022",
+        "microsoft:windows_server_2025"
+      ],
+      "description": "Heap-based buffer overflow in Windows Installer allows an authorized attacker to elevate privileges locally.",
       "exploited": [],
       "references": [
-        "https://success.trendmicro.com/en-US/solution/KA-0024778",
-        "https://www.zerodayinitiative.com/advisories/ZDI-26-982/"
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125557"
       ],
-      "fetched": "2026-12-21T16:31:30Z"
+      "fetched": "2026-12-22T16:46:23Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
-      "id": "cve:CVE-2026-111784",
+      "id": "cve:CVE-2026-135315",
       "type": "cve",
       "source": "NVD",
-      "cve_id": "CVE-2026-111784",
-      "status": "Received",
-      "published": "2026-12-21T16:18:27.477",
-      "last_modified": "2026-12-21T16:18:27.477",
-      "cvss": 7.8,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-122"
-      ],
-      "cpes": [],
-      "description": "A null pointer deference vulnerability in the Apex One/SEP agent could allow a local attacker to escalate privileges on affected installations.\n\nPlease note: an attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability.",
-      "exploited": [],
-      "references": [
-        "https://success.trendmicro.com/en-US/solution/KA-0024778",
-        "https://www.zerodayinitiative.com/advisories/ZDI-26-983/"
-      ],
-      "fetched": "2026-12-21T16:31:30Z"
-    },
-    {
-      "id": "cve:CVE-2026-111785",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-111785",
-      "status": "Received",
-      "published": "2026-12-21T16:18:27.637",
-      "last_modified": "2026-12-21T16:18:27.637",
-      "cvss": 7.8,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-122"
-      ],
-      "cpes": [],
-      "description": "A heap-based buffer overflow vulnerability in the Apex One/SEP agent could allow a local attacker to escalate privileges on affected installations. This is similar to CVE-2026-111783, but affects a different component.\n\nPlease note: an attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability.",
-      "exploited": [],
-      "references": [
-        "https://success.trendmicro.com/en-US/solution/KA-0024778",
-        "https://www.zerodayinitiative.com/advisories/ZDI-26-984/"
-      ],
-      "fetched": "2026-12-21T16:31:30Z"
-    },
-    {
-      "id": "cve:CVE-2026-111786",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-111786",
-      "status": "Received",
-      "published": "2026-12-21T16:18:27.800",
-      "last_modified": "2026-12-21T16:18:27.800",
+      "cve_id": "CVE-2026-135315",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:22:29.883",
+      "last_modified": "2026-12-22T16:32:32.657",
       "cvss": 7.8,
       "severity": "HIGH",
       "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
       "cwe": [
         "CWE-125"
       ],
-      "cpes": [],
-      "description": "An out-of-bounds read vulnerability in the Apex One/SEP agent could allow a local attacker to escalate privileges on affected installations.\n\nPlease note: an attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability.",
+      "cpes": [
+        "microsoft:windows_11_24h2",
+        "microsoft:windows_11_25h2",
+        "microsoft:windows_11_26h1",
+        "microsoft:windows_11_26h2",
+        "microsoft:windows_server_2025"
+      ],
+      "description": "Out-of-bounds read in Windows Storage Port Driver allows an authorized attacker to elevate privileges locally.",
       "exploited": [],
       "references": [
-        "https://success.trendmicro.com/en-US/solution/KA-0024778",
-        "https://www.zerodayinitiative.com/advisories/ZDI-26-985/"
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135315"
       ],
-      "fetched": "2026-12-21T16:31:30Z"
-    },
-    {
-      "id": "cve:CVE-2026-111787",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-111787",
-      "status": "Received",
-      "published": "2026-12-21T16:18:27.983",
-      "last_modified": "2026-12-21T16:18:27.983",
-      "cvss": 7.8,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-125"
-      ],
-      "cpes": [],
-      "description": "A server type confusion vulnerability in the Apex One/SEP agent could allow a local attacker to escalate privileges on affected installations.\n\nPlease note: an attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability.",
-      "exploited": [],
-      "references": [
-        "https://success.trendmicro.com/en-US/solution/KA-0024778",
-        "https://www.zerodayinitiative.com/advisories/ZDI-26-986/"
-      ],
-      "fetched": "2026-12-21T16:31:30Z"
-    },
-    {
-      "id": "cve:CVE-2026-111788",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-111788",
-      "status": "Received",
-      "published": "2026-12-21T16:18:28.143",
-      "last_modified": "2026-12-21T16:18:28.143",
-      "cvss": 7.8,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-125"
-      ],
-      "cpes": [],
-      "description": "A server type confusion vulnerability in the Apex One/SEP agent could allow a local attacker to escalate privileges on affected installations. This is similar to CVE-2026-111787 but affects a different component.\n\nPlease note: an attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability.",
-      "exploited": [],
-      "references": [
-        "https://success.trendmicro.com/en-US/solution/KA-0024778",
-        "https://www.zerodayinitiative.com/advisories/ZDI-26-987/"
-      ],
-      "fetched": "2026-12-21T16:31:30Z"
-    },
-    {
-      "id": "cve:CVE-2026-111789",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-111789",
-      "status": "Received",
-      "published": "2026-12-21T16:18:28.303",
-      "last_modified": "2026-12-21T16:18:28.303",
-      "cvss": 7.8,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-346"
-      ],
-      "cpes": [],
-      "description": "An origin validation vulnerability in the Apex One agent could allow a local attacker to escalate privileges on affected installations. This is similar to CVE-2026-111781 but affects a different component.\n\nPlease note: an attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability.",
-      "exploited": [],
-      "references": [
-        "https://success.trendmicro.com/en-US/solution/KA-0024778",
-        "https://www.zerodayinitiative.com/advisories/ZDI-26-325/"
-      ],
-      "fetched": "2026-12-21T16:31:30Z"
-    },
-    {
-      "id": "cve:CVE-2026-111790",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-111790",
-      "status": "Received",
-      "published": "2026-12-21T16:18:28.463",
-      "last_modified": "2026-12-21T16:18:28.463",
-      "cvss": 7.8,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-346"
-      ],
-      "cpes": [],
-      "description": "An origin validation vulnerability in the Apex One agent could allow a local attacker to escalate privileges on affected installations. This is similar to CVE-2026-111789 but affects a different component.\n\nPlease note: an attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability.",
-      "exploited": [],
-      "references": [
-        "https://success.trendmicro.com/en-US/solution/KA-0024778",
-        "https://www.zerodayinitiative.com/advisories/ZDI-26-988/"
-      ],
-      "fetched": "2026-12-21T16:31:30Z"
+      "fetched": "2026-12-22T16:46:23Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
       "id": "cve:CVE-2026-128171",
@@ -12636,48 +12284,40 @@
       "fetched": "2026-12-22T16:31:23Z"
     },
     {
-      "id": "cve:CVE-2026-147596",
+      "id": "cve:CVE-2026-135313",
       "type": "cve",
       "source": "NVD",
-      "cve_id": "CVE-2026-147596",
-      "status": "Received",
-      "published": "2026-12-21T16:18:31.447",
-      "last_modified": "2026-12-21T16:18:31.447",
+      "cve_id": "CVE-2026-135313",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:22:29.463",
+      "last_modified": "2026-12-22T16:39:06.733",
       "cvss": 7.5,
       "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:A/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
       "cwe": [
-        "CWE-1393"
+        "CWE-125"
       ],
-      "cpes": [],
-      "description": "A default credential vulnerability in TrendAI Vision One Service Gateway could allow an attacker to gain privileged access to an affected appliance. The issue applies only to appliances on which an optional support access feature has been enabled by an administrator.\n\nPlease note: an attacker must have network access to the affected appliance, such as access to the same local network or to the appliance console.",
+      "cpes": [
+        "microsoft:windows_10_1607",
+        "microsoft:windows_10_1809",
+        "microsoft:windows_10_21h2",
+        "microsoft:windows_10_22h2",
+        "microsoft:windows_11_24h2",
+        "microsoft:windows_11_25h2",
+        "microsoft:windows_11_26h1",
+        "microsoft:windows_11_26h2",
+        "microsoft:windows_server_2016",
+        "microsoft:windows_server_2019",
+        "microsoft:windows_server_2022",
+        "microsoft:windows_server_2025"
+      ],
+      "description": "Out-of-bounds read in Windows Message Queuing allows an unauthorized attacker to deny service over a network.",
       "exploited": [],
       "references": [
-        "https://success.trendmicro.com/en-US/solution/KA-0025632"
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135313"
       ],
-      "fetched": "2026-12-21T16:31:30Z"
-    },
-    {
-      "id": "cve:CVE-2026-147597",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-147597",
-      "status": "Received",
-      "published": "2026-12-21T16:18:31.613",
-      "last_modified": "2026-12-21T16:18:31.613",
-      "cvss": 7.5,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:A/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-798"
-      ],
-      "cpes": [],
-      "description": "A vulnerability in TrendAI Vision One Service Gateway involving a shared, pre-installed support access key could allow an attacker who has obtained that key to gain privileged access to an affected appliance. The key is a component of a TrendAI support feature and is not publicly available.\n\nPlease note: an attacker must first obtain the key, which is controlled by TrendAI, and must also have network access to the affected appliance.",
-      "exploited": [],
-      "references": [
-        "https://success.trendmicro.com/en-US/solution/KA-0025632"
-      ],
-      "fetched": "2026-12-21T16:31:30Z"
+      "fetched": "2026-12-22T16:46:23Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
       "id": "cve:CVE-2026-125628",
@@ -14090,59 +13730,6 @@
       "fetched": "2026-12-22T16:31:23Z"
     },
     {
-      "id": "cve:CVE-2026-75069",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-75069",
-      "status": "Received",
-      "published": "2026-12-21T16:18:39.690",
-      "last_modified": "2026-12-21T16:18:39.690",
-      "cvss": 7.1,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-639"
-      ],
-      "cpes": [],
-      "description": "MMGIS before 5.5.5 contains an authorization bypass vulnerability in the POST /api/files/getfile endpoint, where a request with an array of Draw file IDs is authorized if at least one of the files is readable by the caller, after which the features of every listed file are returned. An authenticated user can include one of their own file IDs alongside the ID of another user's private Draw file to read the private file's contents.",
-      "exploited": [],
-      "references": [
-        "https://github.com/Caycon/cve-advisories/blob/main/2026/MMGIS/CVE-2026-75069.md",
-        "https://github.com/NASA-AMMOS/MMGIS/blob/74db6f234a0542b2d0e92711b23e5861b22da5f0/plugins/core/backend/Draw/routes/filesutils.js#L16",
-        "https://github.com/NASA-AMMOS/MMGIS/commit/10d74e11b0fca9109394761871d908416498d0f9",
-        "https://github.com/NASA-AMMOS/MMGIS/pull/1146",
-        "https://github.com/NASA-AMMOS/MMGIS/releases/tag/5.5.5",
-        "https://www.vulncheck.com/advisories/mmgis-before-5.5.5-mixed-id-authorization-bypass-via-draw-file-read-endpoint"
-      ],
-      "fetched": "2026-12-21T16:31:30Z"
-    },
-    {
-      "id": "cve:CVE-2026-75073",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-75073",
-      "status": "Received",
-      "published": "2026-12-21T16:18:40.480",
-      "last_modified": "2026-12-21T16:18:40.480",
-      "cvss": 7.1,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-639"
-      ],
-      "cpes": [],
-      "description": "MMGIS through 5.5.5 contains an authorization bypass vulnerability in the POST /api/draw/merge endpoint, which checks that the caller may edit the destination Draw file but does not check that the polygon features being merged belong to that file. An authenticated user can merge features from another user's private Draw file into their own file, copying the victim's geometry, and with a victim feature as prop_id its properties, into a file the attacker can read.",
-      "exploited": [],
-      "references": [
-        "https://github.com/Caycon/cve-advisories/blob/main/2026/MMGIS/CVE-2026-75073.md",
-        "https://github.com/NASA-AMMOS/MMGIS/blob/5.5.5/plugins/core/backend/Draw/routes/draw.js#L1306",
-        "https://github.com/NASA-AMMOS/MMGIS/blob/74db6f234a0542b2d0e92711b23e5861b22da5f0/plugins/core/backend/Draw/routes/draw.js#L1282",
-        "https://github.com/NASA-AMMOS/MMGIS/pull/1185",
-        "https://www.vulncheck.com/advisories/mmgis-through-5.5.5-cross-file-object-level-authorization-bypass-via-draw-merge-endpoint"
-      ],
-      "fetched": "2026-12-21T16:31:30Z"
-    },
-    {
       "id": "cve:CVE-2026-128164",
       "type": "cve",
       "source": "NVD",
@@ -14986,60 +14573,6 @@
       "fetched": "2026-12-22T16:31:23Z"
     },
     {
-      "id": "cve:CVE-2026-75066",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-75066",
-      "status": "Received",
-      "published": "2026-12-21T16:18:39.070",
-      "last_modified": "2026-12-21T16:18:39.070",
-      "cvss": 7.0,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:L/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-269"
-      ],
-      "cpes": [],
-      "description": "MMGIS before 5.5.5 contains an improper privilege management vulnerability in the POST /api/accounts/update endpoint, which accepts changes to an account's missions_managing list from any Admin without requiring SuperAdmin. Because missions_managing is the field the Configure backend trusts for mission-level authorization, a mission-scoped Admin (permission 110) can add arbitrary missions to their own account and then edit the configuration and layers of missions they were not assigned to manage.",
-      "exploited": [],
-      "references": [
-        "https://github.com/Caycon/cve-advisories/blob/main/2026/MMGIS/CVE-2026-75066.md",
-        "https://github.com/NASA-AMMOS/MMGIS/blob/74db6f234a0542b2d0e92711b23e5861b22da5f0/plugins/core/backend/Accounts/routes/accounts.js#L101",
-        "https://github.com/NASA-AMMOS/MMGIS/commit/10d74e11b0fca9109394761871d908416498d0f9",
-        "https://github.com/NASA-AMMOS/MMGIS/pull/1146",
-        "https://github.com/NASA-AMMOS/MMGIS/releases/tag/5.5.5",
-        "https://www.vulncheck.com/advisories/mmgis-before-5.5.5-privilege-escalation-via-missions-managing-self-assignment-in-account-update-endpoint"
-      ],
-      "fetched": "2026-12-21T16:31:30Z"
-    },
-    {
-      "id": "cve:CVE-2026-75068",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-75068",
-      "status": "Received",
-      "published": "2026-12-21T16:18:39.487",
-      "last_modified": "2026-12-21T16:18:39.487",
-      "cvss": 7.0,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:N/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-863"
-      ],
-      "cpes": [],
-      "description": "MMGIS before 5.5.5 contains an incorrect authorization vulnerability in the POST /api/configure/destroy endpoint, which checks only mission-level permission instead of requiring SuperAdmin. A mission-scoped Admin (permission 110) can delete a mission they manage, removing every stored configuration version and renaming its mission directory, although the permission model reserves mission deletion for SuperAdmin (111).",
-      "exploited": [],
-      "references": [
-        "https://github.com/Caycon/cve-advisories/blob/main/2026/MMGIS/CVE-2026-75068.md",
-        "https://github.com/NASA-AMMOS/MMGIS/blob/74db6f234a0542b2d0e92711b23e5861b22da5f0/plugins/core/backend/Config/routes/configs.js#L900",
-        "https://github.com/NASA-AMMOS/MMGIS/commit/10d74e11b0fca9109394761871d908416498d0f9",
-        "https://github.com/NASA-AMMOS/MMGIS/pull/1146",
-        "https://github.com/NASA-AMMOS/MMGIS/releases/tag/5.5.5",
-        "https://www.vulncheck.com/advisories/mmgis-before-5.5.5-privilege-boundary-violation-via-mission-destruction-endpoint"
-      ],
-      "fetched": "2026-12-21T16:31:30Z"
-    },
-    {
       "id": "cve:CVE-2026-124103",
       "type": "cve",
       "source": "NVD",
@@ -15648,8 +15181,8 @@
     }
   ],
   "counts": {
-    "news": 80,
-    "cve": 555,
+    "news": 82,
+    "cve": 532,
     "osv": 6
   },
   "briefings": []
