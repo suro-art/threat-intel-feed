@@ -1,0 +1,20 @@
+[
+  {
+    "id": "osv:MAL-2026-22216",
+    "type": "osv",
+    "source": "OSV.dev",
+    "osv_id": "MAL-2026-22216",
+    "ecosystem": "npm",
+    "packages": [
+      "@bebiks-npmreg-org/test-tarlink-4b00a3"
+    ],
+    "malicious": true,
+    "severity": "MALICIOUS",
+    "aliases": [],
+    "title": "Malicious code in @bebiks-npmreg-org/test-tarlink-4b00a3 (npm)",
+    "description": "--- _-= Per source details. Do not edit below this line.=-_ ## Source: amazon-inspector (1c549ad1483b5dc5f3b80fe52a7ca8ec1cb2303963135cc3b0840644da888cc5) The distribution archive includes an entry whose stored path resolves outside the extraction directory: `package/../../../../tmp/tarlink-4b00a3-probe-1.1.35`. Build tooling does not emit such paths, so the entry is deliberately constructed; the package description field also carries the marker string `TEST_TRICKS_1.1.35_PAX_GLOBAL_TRAVERSAL_4b00a3`. npm itself rejects escaping entries, but any mirror, scanner, CI job or script that unpacks the archive without validating member paths would write to the referenced `/tmp` location instead of the install directory. No content is stored for the entry (directory/link entry) and it lands in a location where nothing is executed; the shipped JavaScript is an inert string export with no lifecycle scripts, so no code runs at install, import or use.",
+    "published": "2026-12-22T04:06:12Z",
+    "url": "https://osv.dev/vulnerability/MAL-2026-22216",
+    "fetched": "2026-12-22T04:31:35Z"
+  }
+]
