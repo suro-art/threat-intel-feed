@@ -34,5 +34,106 @@
     "published": "2026-12-22T04:36:10Z",
     "url": "https://osv.dev/vulnerability/MAL-2026-22219",
     "fetched": "2026-12-22T05:01:48Z"
+  },
+  {
+    "id": "osv:GHSA-6746-99mh-37fc",
+    "type": "osv",
+    "source": "OSV.dev",
+    "osv_id": "GHSA-6746-99mh-37fc",
+    "ecosystem": "npm",
+    "packages": [
+      "axios"
+    ],
+    "malicious": false,
+    "severity": "HIGH",
+    "aliases": [
+      "CVE-2026-139876"
+    ],
+    "title": "axios: Prototype-polluted unsubscribe causes an uncaught exception in fetch signal cleanup",
+    "description": "## Summary axios versions 1.7.6 through 1.20.0 contain an unsafe prototype-chain method lookup in fetch-adapter signal cleanup. If another vulnerability has polluted Object.prototype.unsubscribe, axios may treat that inherited value as a signal method when a request uses the fetch adapter with a real AbortSignal. A truthy non-callable value causes an asynchronous, uncaught TypeError; in Node.js this can terminate the application process. A callable inherited value is also invoked, but arbitrary code execution depends on a separate capability to place an attacker-controlled callable in the prototype and is not demonstrated by axios alone. ## Impact The confirmed security impact is conditional denial of service in Node.js and similar runtimes where an uncaught microtask exception terminates the process. Affected applications must satisfy all of these conditions: - A separate primitive pollutes Object.prototype.unsubscribe with a truthy value. - axios uses the fetch adapter, either explicitly or because earlier default adapters are unavailable. - The request supplies a real AbortSignal through config.signal. - Signal cleanup is reached through completion, failure, abort, or streamed-response cleanup. Default Node.js requests normally use the HTTP adapter, and ordinary browser requests normally use XHR. Installing an affected axios version is therefore insufficient by itself. Browser runtimes typically surface the non-callable case as an uncaught script error rather than terminat",
+    "published": "2026-12-22T18:38:17Z",
+    "url": "https://osv.dev/vulnerability/GHSA-6746-99mh-37fc",
+    "fetched": "2026-12-22T19:01:33Z"
+  },
+  {
+    "id": "osv:GHSA-cmj4-5g24-pp37",
+    "type": "osv",
+    "source": "OSV.dev",
+    "osv_id": "GHSA-cmj4-5g24-pp37",
+    "ecosystem": "PyPI",
+    "packages": [
+      "svglib"
+    ],
+    "malicious": false,
+    "severity": "HIGH",
+    "aliases": [
+      "CVE-2026-137952"
+    ],
+    "title": "svglib: Unbounded Recursive Fragment Expansion and Exponential DoS via Internal <image href=\"#...\"> Vector References in SvgRenderer.renderNode()",
+    "description": "### Summary In `svglib ` / ` ` elements to resolve and recursively render arbitrary internal document fragments (`self.renderNode(target)`) without enforcing any of the resource limits (`MAX_USE_EXPANSIONS = 1000`, `MAX_USE_CLONED_ELEMENTS = 10000`) or cycle-detection (`self._use_stack`) that were added to `renderUse()` in `2.3.1` (`CVE-2026-132275`). As a result, an untrusted SVG file using internal ` ` references can trigger: 1. **Exponential CPU/Memory Denial of Service (`2^n` Billion-Laughs amplification)** using a tiny (~1.5 KB) DAG of ` ` and ` ` nodes. 2. **Immediate `RecursionError` crash** via a 2-line self-referencing or mutually referencing ` `. ### Details When `CVE-2026-132275` was patched in `2.3.1`, expansion counters (`self._use_expansions`, `self._use_cloned_elements`) and a cycle stack (`self._use_stack`) were added exclusively inside `SvgRenderer.renderUse()` (`src/svglib/svglib.py:1654-1710`). However, just above `renderUse()`, `SvgRenderer.renderNode()` (`src/svglib/svglib.py:1636-1652`) contains a second internal fragment expansion path for ` ` nodes whose `xlink:href` or `href` starts with `#`: ```python elif name == \"image\": href = self.attrConverter.findAttr(node, \"xlink:href\") if not href: href = node.attrib.get(\"href\") if href and href.startswith(\"#\"): ref_id = href[1:] target = self.definitions.get(ref_id) if target is None and self._root is not None: matches = self._root.xpath(f'.//*[@id=\"{ref_id}\"]') if matches: target = matches[0] if target is n",
+    "published": "2026-12-22T18:37:47Z",
+    "url": "https://osv.dev/vulnerability/GHSA-cmj4-5g24-pp37",
+    "fetched": "2026-12-22T19:01:33Z"
+  },
+  {
+    "id": "osv:GHSA-q747-mqgr-4gh7",
+    "type": "osv",
+    "source": "OSV.dev",
+    "osv_id": "GHSA-q747-mqgr-4gh7",
+    "ecosystem": "npm",
+    "packages": [
+      "better-auth"
+    ],
+    "malicious": false,
+    "severity": "HIGH",
+    "aliases": [
+      "CVE-2026-134322",
+      "CVE-2026-141323"
+    ],
+    "title": "better-auth: Phone numbers can be claimed before they are verified",
+    "description": "## Am I affected? You are affected if you use the phone number plugin from `better-auth` 0.4.12-beta.7 or later. The shared code problem below affects 1.2.6-beta.8 and later, when you have not set a custom `verifyOTP` function. ## Summary **Unverified numbers.** Sign-up and other flows could save a phone number on an account before anyone proved they own it. Phone sign-in then picked whichever account held the number. A one-time code (OTP) proves who controls the phone, not who owns that account. **Shared codes.** Phone verification codes were stored next to codes from other flows without a separate namespace. Wrong phone attempts could delete a pending code that another flow issued to a different user. ## Impact An attacker can save a victim's phone number on an account the attacker controls. When the victim later signs in with a valid OTP sent to their own phone, the victim gets a session for the attacker's account. Data the victim then enters may become available to the attacker. The attacker does not intercept or bypass the OTP, and does not get into the victim's own account. With the shared code problem, anyone who can predict a pending code's record identifier can cancel it repeatedly. This blocks that user's sign-in or recovery attempt. It does not give access to the account. ## Patches Upgrade `better-auth` to 1.7.16, or to 1.8.0-beta.5 on the beta line. 1.7.16 stops new unverified numbers. Sign-up and sign-in requests that send a `phoneNumber` are rejected, and a num",
+    "published": "2026-12-22T18:41:51Z",
+    "url": "https://osv.dev/vulnerability/GHSA-q747-mqgr-4gh7",
+    "fetched": "2026-12-22T19:01:33Z"
+  },
+  {
+    "id": "osv:GHSA-j89j-5m6r-cr2q",
+    "type": "osv",
+    "source": "OSV.dev",
+    "osv_id": "GHSA-j89j-5m6r-cr2q",
+    "ecosystem": "npm",
+    "packages": [
+      "vm2"
+    ],
+    "malicious": false,
+    "severity": "CRITICAL",
+    "aliases": [
+      "CVE-2026-93603"
+    ],
+    "title": "vm2: Sandbox escape to host RCE via nullish this-receiver on non-strict host function",
+    "description": "**Affected:** vm2 3.11.8 (fork), Node.js 26 **Impact:** Full host code execution from sandboxed script **Requires:** the embedder exposes a non-strict (sloppy-mode) host function to the sandbox ## Summary If the host exposes an ordinary function into the sandbox and sandboxed code calls it without a receiver, V8 binds `this` to the host's global object. vm2 passes that global straight back, so the sandbox can read `this.process` and run arbitrary commands on the host. Exposing functions is vm2's normal use case, so this breaks the sandbox's core guarantee. ## Root cause `lib/bridge.js`, the `apply` trap on `BaseHandler`: ```js context = otherFromThis(context); // ~L2273: nullish stays nullish ... ret = otherReflectApply(object, context, args); // ~L2299: host fn invoked with this = undefined ``` `otherFromThis` / `thisFromOtherWithFactory` have no case for `undefined` (~L3221), so a missing sandbox receiver reaches the host call as `undefined`. For a **non-strict** function, V8's OrdinaryCallBindThis then substitutes the host realm's global object for `this`. The return value is wrapped and handed back, giving the sandbox a live proxy of the host global. Strict-mode and ESM functions are unaffected — their `this` stays `undefined`. ## Proof of concept `poc.js`: ```js const { VM } = require('..'); const sandbox = { greet: function () { return this; } }; const out = new VM({ sandbox }).run(` const hostGlobal = greet(); hostGlobal.process.getBuiltinModule('child_process').execSy",
+    "published": "2026-12-22T18:36:06Z",
+    "url": "https://osv.dev/vulnerability/GHSA-j89j-5m6r-cr2q",
+    "fetched": "2026-12-22T19:01:33Z"
+  },
+  {
+    "id": "osv:GHSA-6454-5x88-m6jw",
+    "type": "osv",
+    "source": "OSV.dev",
+    "osv_id": "GHSA-6454-5x88-m6jw",
+    "ecosystem": "npm",
+    "packages": [
+      "vm2"
+    ],
+    "malicious": false,
+    "severity": "CRITICAL",
+    "aliases": [
+      "CVE-2026-93606"
+    ],
+    "title": "vm2 host Promise species handling allows sandbox escape",
+    "description": "### Summary When the embedder hands the sandbox a **host-realm `Promise`** (the return value of any exposed async host API), vm2 relies on its bridge to sanitize rejection reasons before they reach sandbox code. Two facts combine to bypass that: 1. The sandbox-side `.then/.catch/.finally` species neutralization is installed only on the sandbox intrinsic `Promise.prototype`; a **host** Promise keeps the host `Promise.prototype` methods, which never run it. 2. The bridge's rejection-callback sanitizer only wraps a `then`/`catch` slot **when that slot holds a function** (`makeSanitizedPromiseCallback`, `lib/bridge.js:1172`; `normalizeHostPromiseCallbacks`, `:1271`). Calling `p.then()` / `p.catch()` with **no `onRejected`** makes V8 substitute its internal `Thrower`, which re-throws the raw host rejection into the result capability — there is no sandbox slot to wrap. By hijacking `p.constructor[Symbol.species]` on the host Promise (ordinary property writes are permitted on a non-frozen host object, and nothing neutralizes `.constructor` on a *host* Promise), the attacker captures V8's raw resolve/reject closures in the sandbox and receives the **untouched host rejection value** — a fully functional bridge proxy — bypassing `handleException`/`hostPromiseSanitizeReject` entirely. If the rejection value is host-pivotable, this is host RCE. ### Details - Rejection sanitizer install / wrap: `lib/bridge.js:1164` (`hostPromiseSanitizeReject`), `:1172` (`makeSanitizedPromiseCallback` — o",
+    "published": "2026-12-22T18:36:08Z",
+    "url": "https://osv.dev/vulnerability/GHSA-6454-5x88-m6jw",
+    "fetched": "2026-12-22T19:01:33Z"
   }
 ]

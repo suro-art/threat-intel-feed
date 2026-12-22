@@ -8420,5 +8420,141 @@
     "description": "Apple iOS and iPadOS contain a SQL injection vulnerability in MobileBackup in which processing a maliciously crafted SQLite database during backup may lead to arbitrary code execution.",
     "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
     "fetched": "2026-12-22T18:46:05Z"
+  },
+  {
+    "id": "cve:CVE-2026-125600",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-125600",
+    "status": "Analyzed",
+    "published": "2026-12-08T18:20:40.227",
+    "last_modified": "2026-12-22T18:58:15.547",
+    "cvss": 7.5,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-362"
+    ],
+    "cpes": [
+      "microsoft:windows_10_1607",
+      "microsoft:windows_10_1809",
+      "microsoft:windows_10_21h2",
+      "microsoft:windows_10_22h2",
+      "microsoft:windows_11_24h2",
+      "microsoft:windows_11_25h2",
+      "microsoft:windows_11_26h1",
+      "microsoft:windows_11_26h2",
+      "microsoft:windows_server_2016",
+      "microsoft:windows_server_2019",
+      "microsoft:windows_server_2022",
+      "microsoft:windows_server_2025"
+    ],
+    "description": "Concurrent execution using shared resource with improper synchronization ('race condition') in Windows TCP/IP allows an authorized attacker to elevate privileges over a network.",
+    "exploited": [],
+    "references": [
+      "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125600"
+    ],
+    "fetched": "2026-12-22T19:01:33Z",
+    "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-148703",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-148703",
+    "status": "Analyzed",
+    "published": "2026-12-09T15:18:59.083",
+    "last_modified": "2026-12-22T18:57:01.063",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-89"
+    ],
+    "cpes": [
+      "n-able:n-central"
+    ],
+    "description": "The device filter import function in N-able N-central before 2026.4.1 HF5 does not validate filter column names against the set of known filter fields before using them in database queries. An authenticated attacker with low privileges can import a crafted filter to execute arbitrary SQL statements against the N-central database.",
+    "exploited": [],
+    "references": [
+      "https://me.n-able.com/s/security-advisory/aArVy0000002tTRKAY"
+    ],
+    "fetched": "2026-12-22T19:01:33Z",
+    "changes": "NVD Initial Analysis: added CVSS V3.1 score, affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-148704",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-148704",
+    "status": "Analyzed",
+    "published": "2026-12-09T15:18:59.220",
+    "last_modified": "2026-12-22T18:56:11.620",
+    "cvss": 8.6,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-78"
+    ],
+    "cpes": [
+      "n-able:n-central"
+    ],
+    "description": "System scripts in N-able N-central before 2026.4.1 HF5 that run as root use the stored UI Port setting without validating that it is a port number. An attacker who can modify the stored setting can execute arbitrary operating system commands as root on the N-central server.",
+    "exploited": [],
+    "references": [
+      "https://me.n-able.com/s/security-advisory/aArVy0000002tV3KAI"
+    ],
+    "fetched": "2026-12-22T19:01:33Z",
+    "changes": "NVD Initial Analysis: added CVSS V3.1 score, affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-148705",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-148705",
+    "status": "Analyzed",
+    "published": "2026-12-09T15:18:59.370",
+    "last_modified": "2026-12-22T18:47:30.447",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-917"
+    ],
+    "cpes": [
+      "n-able:n-central"
+    ],
+    "description": "Multiple web interface functions in N-able N-central before 2026.4.1 HF5, including the page title, branding custom text and report category handling, evaluate user-supplied text as OGNL expressions. An authenticated attacker can use this to write files to the server and execute arbitrary code as the N-central service account.",
+    "exploited": [],
+    "references": [
+      "https://me.n-able.com/s/security-advisory/aArVy0000002tWfKAI"
+    ],
+    "fetched": "2026-12-22T19:01:33Z",
+    "changes": "NVD Initial Analysis: added CVSS V3.1 score, affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-148706",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-148706",
+    "status": "Analyzed",
+    "published": "2026-12-09T15:18:59.523",
+    "last_modified": "2026-12-22T18:46:55.163",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-470"
+    ],
+    "cpes": [
+      "n-able:n-central"
+    ],
+    "description": "N-able N-central before 2026.4.1 HF5 loads a Java class named by the stored value type of a profile setting, and request parameter binding allows a user to change that value type. An authenticated attacker with low privileges can cause the server to load a class of their choosing and execute arbitrary code as the N-central service account.",
+    "exploited": [],
+    "references": [
+      "https://me.n-able.com/s/security-advisory/aArVy0000002tYHKAY"
+    ],
+    "fetched": "2026-12-22T19:01:33Z",
+    "changes": "NVD Initial Analysis: added CVSS V3.1 score, affected products (CPE), reference tags"
   }
 ]
