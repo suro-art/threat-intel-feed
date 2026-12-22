@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T23:01:31Z",
+  "generated": "2026-12-22T23:16:02Z",
   "window_hours": 24,
   "news": [
     {
@@ -1145,18 +1145,22 @@
       "fetched": "2026-12-22T23:01:31Z"
     },
     {
-      "id": "news:c5e761caf55380e2",
+      "id": "news:592c03abac4225eb",
       "type": "news",
-      "source": "BleepingComputer",
-      "title": "Yazio data breach exposes personal data of 26.5 million users",
-      "url": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
-      "published": "2026-12-21T23:00:16Z",
-      "summary": "Calorie-tracking app Yazio has suffered a data breach in an internal data analytics environment, exposing the personal information of more than 26 million users. [...]",
+      "source": "Palo Alto Unit 42",
+      "title": "A Valid Signature in the Wrong Zone: DNSSEC Insights From ACM CCS 2026, DNS-OARC 47 and IETF 127",
+      "url": "https://unit42.paloaltonetworks.com/dnssec-insights-acm-ccs-2026/",
+      "published": "2026-12-22T23:00:48Z",
+      "summary": "Analyzing DNSSEC RFCs together reveals hidden cache flaws that let attackers forge validated DNS answers, prompting fixes across major resolvers. The post A Valid Signature in the Wrong Zone: DNSSEC Insights From ACM CCS 2026, DNS-OARC 47 and IETF 127 appeared first on Unit 42 .",
       "exploited": [],
       "tags": [
-        "Security"
+        "Conference",
+        "Insights",
+        "DNS",
+        "DNS cache poisoning",
+        "Vulnerabilities"
       ],
-      "fetched": "2026-12-21T23:01:34Z"
+      "fetched": "2026-12-22T23:16:02Z"
     }
   ],
   "cve": [
@@ -13752,25 +13756,24 @@
       "fetched": "2026-12-22T20:16:02Z"
     },
     {
-      "id": "osv:GHSA-7cfq-22r6-qp73",
+      "id": "osv:GHSA-4pqj-3c56-5fqq",
       "type": "osv",
       "source": "OSV.dev",
-      "osv_id": "GHSA-7cfq-22r6-qp73",
-      "ecosystem": "Go",
+      "osv_id": "GHSA-4pqj-3c56-5fqq",
+      "ecosystem": "npm",
       "packages": [
-        "github.com/docker/docker",
-        "github.com/moby/moby/v2"
+        "openclaw"
       ],
       "malicious": false,
       "severity": "HIGH",
       "aliases": [
-        "CVE-2026-92543"
+        "CVE-2026-59261"
       ],
-      "title": "Docker Engine insecure-registry fallback via malicious DNS responses",
-      "description": "Docker Engine classifies a registry hostname as insecure using a DNS check that matches if any resolved address is insecure. `loadInsecureRegistries()` injects `127.0.0.0/8` and `::1/128` as insecure CIDRs by default. `isCIDRMatch` resolves all of the hostname's addresses and returns true if a single address is in the insecure CIDR list. Because the transport re-dials the hostname rather than the CIDR-matching address, a DNS answer set of one loopback IP plus a non-loopback attacker IP disables certificate verification and enables HTTP fallback for the registry connection. ### Impact Disclosure of registry credentials sent via `X-Registry-Auth` to an attacker-controlled host with an invalid certificate, or substitution of a trusted image tag with attacker-controlled manifest and layers in image store. ### Patches The issue is fixed in Docker Engine v29.8.2. Users should upgrade to v29.8.2 or later (as per Repo-tag view). Package level impacted versions and patch are mentioned in the advisory. ### Workarounds If upgrading is not immediately possible, ensure that registry hostnames resolve only to trusted, non-loopback IP addresses. For example, administrators can use a trusted DNS configuration or a local hosts-file entry to pin the registry hostname to its expected address. Alternatively, restrict outbound network access from the Docker daemon so that registry connections can only reach trusted registry endpoints. Removing entries from the `insecure-registries` configuration ",
-      "published": "2026-12-21T22:36:26Z",
-      "url": "https://osv.dev/vulnerability/GHSA-7cfq-22r6-qp73",
-      "fetched": "2026-12-21T23:01:34Z"
+      "title": "OpenClaw : Workspace dotenv files could override provider credentials",
+      "description": "### Summary Workspace dotenv files could override provider credentials. In affected versions, a lower-trust caller or configured input path could expose data or credentials that should have remained within the trusted boundary. This advisory is scoped to the named feature and configuration. It does not change OpenClaw's trusted-operator model: authenticated Gateway operators, installed plugins, and intentional local execution surfaces remain trusted unless a separate policy, approval, allowlist, sandbox, or auth boundary is crossed. ### Impact When the affected feature is enabled and reachable, this could expose data or credentials that should have remained within the trusted boundary. Practical impact depends on the operator's configuration and whether lower-trust input can reach that path. ### Patched Versions The first stable patched version is `2026.5.28`. ### Mitigations Upgrade to OpenClaw `2026.5.28` or later. Before upgrading, restrict the affected feature to trusted operators or disable it when it is not needed. As general hardening, keep channel and tool allowlists narrow, avoid sharing one Gateway between mutually untrusted users, and disable the affected feature when it is not needed.",
+      "published": "2026-12-22T22:46:54Z",
+      "url": "https://osv.dev/vulnerability/GHSA-4pqj-3c56-5fqq",
+      "fetched": "2026-12-22T23:16:02Z"
     },
     {
       "id": "osv:GHSA-jqc8-qjfv-5m6r",
