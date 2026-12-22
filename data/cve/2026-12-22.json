@@ -10208,5 +10208,584 @@
     ],
     "fetched": "2026-12-22T21:16:01Z",
     "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-115422",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-115422",
+    "status": "Awaiting Analysis",
+    "published": "2026-11-30T23:17:22.990",
+    "last_modified": "2026-12-22T21:18:04.037",
+    "cvss": 9.8,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-863"
+    ],
+    "cpes": [],
+    "description": "A flaw was found in 389 Directory Server. The Virtual List View (VLV) candidate-list construction evaluates LDAP search filters without enforcing attribute access controls, then publishes the resulting candidate count in the VLV response control. A client permitted to issue VLV requests can submit chosen ordering assertions against protected attributes and observe changes in contentCount, disclosing protected attribute values without read or search permission on those attributes.",
+    "exploited": [],
+    "references": [
+      "https://access.redhat.com/errata/RHSA-2026:105331",
+      "https://access.redhat.com/errata/RHSA-2026:105332",
+      "https://access.redhat.com/errata/RHSA-2026:105333",
+      "https://access.redhat.com/errata/RHSA-2026:105334",
+      "https://access.redhat.com/errata/RHSA-2026:105335",
+      "https://access.redhat.com/errata/RHSA-2026:105336",
+      "https://access.redhat.com/errata/RHSA-2026:105337",
+      "https://access.redhat.com/errata/RHSA-2026:105338",
+      "https://access.redhat.com/errata/RHSA-2026:105339",
+      "https://access.redhat.com/errata/RHSA-2026:105340"
+    ],
+    "fetched": "2026-12-22T21:31:18Z",
+    "changes": "secalert CVE Modified: added Affected"
+  },
+  {
+    "id": "cve:CVE-2026-127971",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-127971",
+    "status": "Analyzed",
+    "published": "2026-12-08T18:20:50.977",
+    "last_modified": "2026-12-22T21:26:34.717",
+    "cvss": 7.0,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [
+      "microsoft:windows_10_1607",
+      "microsoft:windows_10_1809",
+      "microsoft:windows_10_21h2",
+      "microsoft:windows_10_22h2",
+      "microsoft:windows_11_24h2",
+      "microsoft:windows_11_25h2",
+      "microsoft:windows_11_26h1",
+      "microsoft:windows_11_26h2",
+      "microsoft:windows_server_2016",
+      "microsoft:windows_server_2019",
+      "microsoft:windows_server_2022",
+      "microsoft:windows_server_2025"
+    ],
+    "description": "Use after free in Windows Kernel allows an authorized attacker to elevate privileges locally.",
+    "exploited": [],
+    "references": [
+      "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-127971"
+    ],
+    "fetched": "2026-12-22T21:31:18Z",
+    "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-127972",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-127972",
+    "status": "Analyzed",
+    "published": "2026-12-08T18:20:51.193",
+    "last_modified": "2026-12-22T21:26:07.117",
+    "cvss": 7.0,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [
+      "microsoft:windows_10_1607",
+      "microsoft:windows_10_1809",
+      "microsoft:windows_10_21h2",
+      "microsoft:windows_10_22h2",
+      "microsoft:windows_11_24h2",
+      "microsoft:windows_11_25h2",
+      "microsoft:windows_11_26h1",
+      "microsoft:windows_11_26h2",
+      "microsoft:windows_server_2016",
+      "microsoft:windows_server_2019",
+      "microsoft:windows_server_2022",
+      "microsoft:windows_server_2025"
+    ],
+    "description": "Use after free in Windows Kernel allows an authorized attacker to elevate privileges locally.",
+    "exploited": [],
+    "references": [
+      "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-127972"
+    ],
+    "fetched": "2026-12-22T21:31:18Z",
+    "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-127976",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-127976",
+    "status": "Analyzed",
+    "published": "2026-12-08T18:20:51.637",
+    "last_modified": "2026-12-22T21:23:23.263",
+    "cvss": 7.0,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [
+      "microsoft:windows_11_24h2",
+      "microsoft:windows_11_25h2",
+      "microsoft:windows_11_26h1",
+      "microsoft:windows_11_26h2",
+      "microsoft:windows_server_2025"
+    ],
+    "description": "Use after free in Windows Kernel allows an authorized attacker to elevate privileges locally.",
+    "exploited": [],
+    "references": [
+      "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-127976"
+    ],
+    "fetched": "2026-12-22T21:31:18Z",
+    "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-127980",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-127980",
+    "status": "Analyzed",
+    "published": "2026-12-08T18:20:51.817",
+    "last_modified": "2026-12-22T21:22:42.393",
+    "cvss": 7.1,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:A/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-122"
+    ],
+    "cpes": [
+      "microsoft:windows_10_1607",
+      "microsoft:windows_10_1809",
+      "microsoft:windows_10_21h2",
+      "microsoft:windows_10_22h2",
+      "microsoft:windows_11_24h2",
+      "microsoft:windows_11_25h2",
+      "microsoft:windows_11_26h1",
+      "microsoft:windows_11_26h2",
+      "microsoft:windows_server_2016",
+      "microsoft:windows_server_2019",
+      "microsoft:windows_server_2022",
+      "microsoft:windows_server_2025"
+    ],
+    "description": "Heap-based buffer overflow in Windows NFC Class Extension allows an authorized attacker to elevate privileges over an adjacent network.",
+    "exploited": [],
+    "references": [
+      "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-127980"
+    ],
+    "fetched": "2026-12-22T21:31:18Z",
+    "changes": "NVD Initial Analysis: added CVSS V3.1 score, affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-134083",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-134083",
+    "status": "Analyzed",
+    "published": "2026-12-08T18:22:16.650",
+    "last_modified": "2026-12-22T21:19:15.153",
+    "cvss": 7.5,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-191",
+      "CWE-362"
+    ],
+    "cpes": [
+      "microsoft:sql_server_2017",
+      "microsoft:sql_server_2019",
+      "microsoft:sql_server_2022",
+      "microsoft:sql_server_2025"
+    ],
+    "description": "Concurrent execution using shared resource with improper synchronization ('race condition') in SQL Server allows an authorized attacker to execute code over a network.",
+    "exploited": [],
+    "references": [
+      "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134083"
+    ],
+    "fetched": "2026-12-22T21:31:18Z",
+    "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-134158",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-134158",
+    "status": "Analyzed",
+    "published": "2026-12-08T18:22:26.850",
+    "last_modified": "2026-12-22T21:17:51.717",
+    "cvss": 7.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [
+      "microsoft:windows_10_1607",
+      "microsoft:windows_10_1809",
+      "microsoft:windows_10_21h2",
+      "microsoft:windows_10_22h2",
+      "microsoft:windows_11_24h2",
+      "microsoft:windows_11_25h2",
+      "microsoft:windows_11_26h1",
+      "microsoft:windows_11_26h2",
+      "microsoft:windows_server_2016",
+      "microsoft:windows_server_2019",
+      "microsoft:windows_server_2022",
+      "microsoft:windows_server_2025"
+    ],
+    "description": "Use after free in Windows Routing and Remote Access Service (RRAS) allows an authorized attacker to elevate privileges locally.",
+    "exploited": [],
+    "references": [
+      "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134158"
+    ],
+    "fetched": "2026-12-22T21:31:18Z",
+    "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-134160",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-134160",
+    "status": "Analyzed",
+    "published": "2026-12-08T18:22:27.050",
+    "last_modified": "2026-12-22T21:17:15.440",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [
+      "microsoft:windows_11_24h2",
+      "microsoft:windows_11_25h2",
+      "microsoft:windows_11_26h1",
+      "microsoft:windows_11_26h2",
+      "microsoft:windows_server_2025"
+    ],
+    "description": "Use after free in Windows Storage Spaces Controller allows an unauthorized attacker to elevate privileges over a network.",
+    "exploited": [],
+    "references": [
+      "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134160"
+    ],
+    "fetched": "2026-12-22T21:31:18Z",
+    "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-132360",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-132360",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-14T22:18:24.460",
+    "last_modified": "2026-12-22T21:18:07.027",
+    "cvss": 7.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-22"
+    ],
+    "cpes": [],
+    "description": "A parsing issue in the handling of directory paths was addressed with improved path validation. This issue is fixed in macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. An app may be able to gain root privileges.",
+    "exploited": [],
+    "references": [
+      "https://support.apple.com/en-us/150143",
+      "https://support.apple.com/en-us/150144",
+      "https://support.apple.com/en-us/150145"
+    ],
+    "fetched": "2026-12-22T21:31:18Z",
+    "changes": "134c704f-9b21-4f2e-91b3-4a467353bcc0 CVE Modified: added CVSS V3.1 score, weakness (CWE), SSVC; removed SSVC"
+  },
+  {
+    "id": "cve:CVE-2026-132429",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-132429",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-14T22:18:29.467",
+    "last_modified": "2026-12-22T21:18:07.397",
+    "cvss": 7.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-59"
+    ],
+    "cpes": [],
+    "description": "This issue was addressed with improved validation of symlinks. This issue is fixed in macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. An app may be able to gain root privileges.",
+    "exploited": [],
+    "references": [
+      "https://support.apple.com/en-us/150143",
+      "https://support.apple.com/en-us/150144",
+      "https://support.apple.com/en-us/150145"
+    ],
+    "fetched": "2026-12-22T21:31:18Z",
+    "changes": "134c704f-9b21-4f2e-91b3-4a467353bcc0 CVE Modified: added CVSS V3.1 score, weakness (CWE), SSVC; removed SSVC"
+  },
+  {
+    "id": "cve:CVE-2026-132464",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-132464",
+    "status": "Undergoing Analysis",
+    "published": "2026-12-14T22:18:32.430",
+    "last_modified": "2026-12-22T21:18:07.570",
+    "cvss": 7.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-863"
+    ],
+    "cpes": [],
+    "description": "This issue was addressed with additional entitlement checks. This issue is fixed in macOS Golden Gate 27.3, macOS Tahoe 26.7.4. An app may be able to gain root privileges.",
+    "exploited": [],
+    "references": [
+      "https://support.apple.com/en-us/150143",
+      "https://support.apple.com/en-us/150144"
+    ],
+    "fetched": "2026-12-22T21:31:18Z",
+    "changes": "134c704f-9b21-4f2e-91b3-4a467353bcc0 CVE Modified: added CVSS V3.1 score, weakness (CWE), SSVC; removed SSVC"
+  },
+  {
+    "id": "cve:CVE-2026-132554",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-132554",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-14T22:18:39.333",
+    "last_modified": "2026-12-22T21:18:07.857",
+    "cvss": 7.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-693"
+    ],
+    "cpes": [],
+    "description": "A logic issue was addressed with improved checks. This issue is fixed in macOS Golden Gate 27.3, macOS Tahoe 26.7.4. An app may be able to elevate privileges.",
+    "exploited": [],
+    "references": [
+      "https://support.apple.com/en-us/150143",
+      "https://support.apple.com/en-us/150144"
+    ],
+    "fetched": "2026-12-22T21:31:18Z",
+    "changes": "134c704f-9b21-4f2e-91b3-4a467353bcc0 CVE Modified: added CVSS V3.1 score, weakness (CWE), SSVC; removed SSVC"
+  },
+  {
+    "id": "cve:CVE-2026-102691",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-102691",
+    "status": "Received",
+    "published": "2026-12-22T21:18:01.597",
+    "last_modified": "2026-12-22T21:18:01.597",
+    "cvss": 7.5,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+    "cwe": [
+      "CWE-190"
+    ],
+    "cpes": [],
+    "description": "nfdump is a suite of tools for collecting, processing, and analyzing NetFlow, IPFIX, and sFlow data from network devices. In versions 1.7.8 and earlier, the nfdump suite's nfcapd collector can wrap a record-size counter while processing NBAR or interface/VRF option data from NetFlow v9 or IPFIX traffic. An unauthenticated sender who can reach the collector can corrupt an array record's header, disrupting processing and the integrity of resulting flow data. Array construction advances a fixed-width size field without checking for overflow. Version 1.7.9 fixes the issue.",
+    "exploited": [],
+    "references": [
+      "https://github.com/phaag/nfdump/commit/2022a246ad749b9e7b2bc73e607f36142e72a785",
+      "https://github.com/phaag/nfdump/releases/tag/v1.7.9",
+      "https://github.com/phaag/nfdump/security/advisories/GHSA-2783-9jcw-7973"
+    ],
+    "fetched": "2026-12-22T21:31:18Z"
+  },
+  {
+    "id": "cve:CVE-2026-102694",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-102694",
+    "status": "Received",
+    "published": "2026-12-22T21:18:01.787",
+    "last_modified": "2026-12-22T21:18:01.787",
+    "cvss": 7.5,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+    "cwe": [
+      "CWE-476"
+    ],
+    "cpes": [],
+    "description": "nfdump is a suite of tools for collecting, processing, and analyzing NetFlow, IPFIX, and sFlow data from network devices. In versions 1.7.8 and earlier, the nfdump suite's nfcapd collector accepts IPFIX sub-template field types in NetFlow v9 templates and dispatches them to a sequencer that expects links NetFlow v9 does not initialize. An unauthenticated sender who can reach the collector can cause a null-pointer dereference and stop flow collection. The circular sequencer list is initialized only on the IPFIX path. Version 1.7.9 fixes the issue.",
+    "exploited": [],
+    "references": [
+      "https://github.com/phaag/nfdump/commit/2022a246ad749b9e7b2bc73e607f36142e72a785",
+      "https://github.com/phaag/nfdump/releases#release-v1.7.9",
+      "https://github.com/phaag/nfdump/security/advisories/GHSA-hrq2-gcm6-vcqg"
+    ],
+    "fetched": "2026-12-22T21:31:18Z"
+  },
+  {
+    "id": "cve:CVE-2026-102733",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-102733",
+    "status": "Received",
+    "published": "2026-12-22T21:18:02.140",
+    "last_modified": "2026-12-22T21:18:02.140",
+    "cvss": 7.5,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+    "cwe": [
+      "CWE-190"
+    ],
+    "cpes": [],
+    "description": "nfdump is a suite of tools for collecting, processing, and analyzing NetFlow, IPFIX, and sFlow data from network devices. In versions 1.7.8 and earlier, the nfdump suite's nfcapd collector can overflow a field-length accumulator while parsing NetFlow v9 option templates, leaving record strides inconsistent with stored field offsets. An unauthenticated sender who can reach the collector can cause heap out-of-bounds reads that can crash the collector or persist unintended memory contents in flow records. The vulnerable option-data paths include NBAR and interface/VRF records. Version 1.7.9 fixes the issue.",
+    "exploited": [],
+    "references": [
+      "https://github.com/phaag/nfdump/commit/051340edbcb49cc03f49e7d615bf2874cf3c8aea",
+      "https://github.com/phaag/nfdump/releases#release-v1.7.9",
+      "https://github.com/phaag/nfdump/security/advisories/GHSA-592f-cqf5-25gj"
+    ],
+    "fetched": "2026-12-22T21:31:18Z"
+  },
+  {
+    "id": "cve:CVE-2026-102738",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-102738",
+    "status": "Received",
+    "published": "2026-12-22T21:18:02.463",
+    "last_modified": "2026-12-22T21:18:02.463",
+    "cvss": 10.0,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:N",
+    "cwe": [
+      "CWE-22"
+    ],
+    "cpes": [],
+    "description": "NPMplus is a fork of Nginx Proxy Manager with expanded features. In versions 2025-12-29-b1 up to but not including 2026-07-23-r1, inconsistent trailing slashes in the nginx alias for the local avatar cache allow an unauthenticated remote attacker to read files outside the cache but within its parent directory tree. These files can include JWT signing keys, the user database, and DNS provider credentials, if present. Version 2026-07-23-r1 fixes the issue.",
+    "exploited": [],
+    "references": [
+      "https://github.com/ZoeyVid/NPMplus/commit/a52d1eb278f34fc37dee89c3d17eac929b45ffde",
+      "https://github.com/ZoeyVid/NPMplus/releases/tag/2026-07-23-r1",
+      "https://github.com/ZoeyVid/NPMplus/security/advisories/GHSA-wj85-328x-ww6r"
+    ],
+    "fetched": "2026-12-22T21:31:18Z"
+  },
+  {
+    "id": "cve:CVE-2026-102744",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-102744",
+    "status": "Received",
+    "published": "2026-12-22T21:18:02.657",
+    "last_modified": "2026-12-22T21:18:02.657",
+    "cvss": 8.0,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:L/I:H/A:H",
+    "cwe": [
+      "CWE-193",
+      "CWE-787"
+    ],
+    "cpes": [],
+    "description": "Tcpreplay is a suite of pcap tools for *NIX and Windows. In versions 4.5.4 and earlier, and version 4.6.0-beta1, when tcprewrite processes IPv4 traffic with its ip_chaff Fragroute module enabled, the module passes a length one byte larger than the duplicated packet buffer to a fill routine. The resulting heap out-of-bounds write can crash tcprewrite. The write occurs before module subtype handling and does not require specially crafted packet content. Versions 4.5.5 and 4.6.0-beta2 fix the issue.",
+    "exploited": [],
+    "references": [
+      "https://github.com/appneta/tcpreplay/commit/7f614de219029daaf00cf597c2127f6d5a751b3e",
+      "https://github.com/appneta/tcpreplay/commit/bea131873c3884f7706a39b4a902d2e3a8a1a5c7",
+      "https://github.com/appneta/tcpreplay/releases/tag/v4.5.5",
+      "https://github.com/appneta/tcpreplay/releases/tag/v4.6.0-beta2",
+      "https://github.com/appneta/tcpreplay/security/advisories/GHSA-m655-53p4-6qm8"
+    ],
+    "fetched": "2026-12-22T21:31:18Z"
+  },
+  {
+    "id": "cve:CVE-2026-130388",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-130388",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-22T21:18:05.060",
+    "last_modified": "2026-12-22T21:18:05.217",
+    "cvss": 7.1,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:H/A:N",
+    "cwe": [
+      "CWE-269",
+      "CWE-863"
+    ],
+    "cpes": [],
+    "description": "A user with the Editor role who can edit a dashboard can move it into a folder they administer, gain Admin on it and grant themselves lasting permission to manage it, even after moving it back (improper privilege management).",
+    "exploited": [],
+    "references": [
+      "https://grafana.com/security/security-advisories/cve-2026-130388"
+    ],
+    "fetched": "2026-12-22T21:31:18Z"
+  },
+  {
+    "id": "cve:CVE-2026-130389",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-130389",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-22T21:18:05.247",
+    "last_modified": "2026-12-22T21:18:05.407",
+    "cvss": 7.6,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:L/A:L",
+    "cwe": [
+      "CWE-116",
+      "CWE-20",
+      "CWE-79"
+    ],
+    "cpes": [],
+    "description": "An attacker without a Grafana account can craft an Explore link that runs JavaScript in the browser session of any signed-in user with Explore access who opens it, by placing markup in a Node Graph node icon (cross-site scripting).",
+    "exploited": [],
+    "references": [
+      "https://grafana.com/security/security-advisories/cve-2026-130389"
+    ],
+    "fetched": "2026-12-22T21:31:18Z"
+  },
+  {
+    "id": "cve:CVE-2026-142621",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-142621",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-22T21:18:08.613",
+    "last_modified": "2026-12-22T21:18:08.730",
+    "cvss": 9.2,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-362"
+    ],
+    "cpes": [],
+    "description": "A race condition in Grafana's SQL expressions feature could corrupt memory in the Grafana server. A user with the Viewer role, or an anonymous visitor where anonymous access with the Viewer role is enabled, could submit a crafted SQL expression using a recursive common table expression in a grouped query, which could crash the Grafana server and could be used to execute arbitrary code as the Grafana process.\n\nSQL expressions are enabled by default from Grafana 13.1.0. Earlier affected versions are vulnerable only when the sqlExpressions feature toggle is enabled. Disabling the sqlExpressions feature toggle prevents the issue.",
+    "exploited": [],
+    "references": [
+      "https://grafana.com/security/security-advisories/cve-2026-142621"
+    ],
+    "fetched": "2026-12-22T21:31:18Z"
+  },
+  {
+    "id": "cve:CVE-2026-158192",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-158192",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-22T21:18:10.877",
+    "last_modified": "2026-12-22T21:18:11.030",
+    "cvss": 9.9,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-269"
+    ],
+    "cpes": [],
+    "description": "Source review identified potential unauthenticated cross-namespace access through Agent Sandbox's router. In the reviewed allow-all configuration, a caller able to reach the router can name another tenant's sandbox and proxy requests into it, including sandbox process-execution requests. This may bypass the sandbox network isolation that trusts the router as an authorized ingress source.",
+    "exploited": [],
+    "references": [
+      "https://access.redhat.com/kb/7151687",
+      "https://access.redhat.com/security/cve/CVE-2026-133354",
+      "https://access.redhat.com/security/cve/CVE-2026-158192",
+      "https://access.redhat.com/security/vulnerabilities/RHSB-2026-022",
+      "https://bugzilla.redhat.com/show_bug.cgi?id=2596833"
+    ],
+    "fetched": "2026-12-22T21:31:18Z"
   }
 ]
