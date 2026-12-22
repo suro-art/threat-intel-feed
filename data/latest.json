@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T20:16:02Z",
+  "generated": "2026-12-22T20:31:17Z",
   "window_hours": 24,
   "news": [
     {
@@ -1052,28 +1052,6 @@
       "fetched": "2026-12-22T20:16:02Z"
     },
     {
-      "id": "news:97ccb726163f4bc3",
-      "type": "news",
-      "source": "Sonatype",
-      "title": "LiteLLM Proxy Vulnerabilities Put AI Credentials at Risk",
-      "url": "https://www.sonatype.com/blog/litellm-proxy-vulnerabilities-put-ai-credentials-at-risk",
-      "published": "2026-12-21T20:12:27Z",
-      "summary": "TL;DR BerriAI published five security advisories for LiteLLM's proxy. They describe four distinct issues, including a Critical-severity flaw that could let a caller with a valid virtual key expose provider credentials and other proxy secrets. Upgrade to the patched release for your LiteLLM version branch: 1.108.33, 1.112.9, 1.113.7, or 1.114.1. Inventory deployments, review relevant configurations, and investigate possible exposure. Rotate credentials if compromise is suspected. The December 2026 advisories reflect a broader trend of LiteLLM security disclosures this year, spanning both malicious PyPI releases and vulnerabilities in the proxy. On December 18, 2026, Berr iAI published five security advisories affec ting the LiteLLM proxy. Two are rated critical, including a critical 9.9-rated flaw that could expose credentials stored by the proxy. The issues affect different request-handling and proxy features, so the impact depends in part on how LiteLLM is deployed and configured. LiteLLM acts as a gateway between applications and model providers. It can hold provider API keys, a master key, database credentials, and cloud credentials in its environment. That position makes the proxy an important system to identify and secure when assessing exposure. These findings are vulnerabilities in the proxy, not another known malicious LiteLLM package release. Earlier this year, w e analyzed malicious LiteLLM PyPI versions th at delivered a credential stealer and additional payloads. That incident involved compromised package releases, while these December advisories concern flaws in the proxy itself. A Request-Parsing Flaw Could Expose Credentials The most severe issue involves a mismatch in how the proxy reads request bodies. LiteLLM checked a request body during authentication, then read it again in the route handler. For a form Content-Type written with mixed case, the authentication check could see an empty body while the handler later read the body as JSON. As a result",
-      "exploited": [],
-      "tags": [
-        "vulnerability",
-        "vulnerabilities",
-        "open source risk",
-        "security vulnerabilities",
-        "security advisory",
-        "security research",
-        "artificial intelligence",
-        "AI",
-        "Sonatype Guide"
-      ],
-      "fetched": "2026-12-21T20:16:34Z"
-    },
-    {
       "id": "news:6bbd18f9053e9eff",
       "type": "news",
       "source": "BleepingComputer",
@@ -1360,6 +1338,32 @@
         "https://www.adobe.com/trust/security/products/aem-forms/apsb26-240.html"
       ],
       "fetched": "2026-12-22T19:31:24Z"
+    },
+    {
+      "id": "cve:CVE-2026-158189",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-158189",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-22T20:19:33.263",
+      "last_modified": "2026-12-22T20:19:33.437",
+      "cvss": 9.9,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-269"
+      ],
+      "cpes": [],
+      "description": "Source review identified potential privilege escalation during Multicluster Global Hub initialization. A tenant-created MulticlusterGlobalHub or MulticlusterGlobalHubAgent can be selected as the singleton instance and cause ServiceAccounts in the tenant's namespace to receive broad cluster permissions. Additional resources can also disrupt reconciliation of an existing instance. The escalation path can expose Secrets or RBAC authority if the generated identities are usable by the tenant.",
+      "exploited": [],
+      "references": [
+        "https://access.redhat.com/kb/7151620",
+        "https://access.redhat.com/security/cve/CVE-2026-133354",
+        "https://access.redhat.com/security/cve/CVE-2026-158189",
+        "https://access.redhat.com/security/vulnerabilities/RHSB-2026-022",
+        "https://bugzilla.redhat.com/show_bug.cgi?id=2596782"
+      ],
+      "fetched": "2026-12-22T20:31:17Z"
     },
     {
       "id": "cve:CVE-2026-147724",
@@ -1814,6 +1818,54 @@
         "http://www.openwall.com/lists/oss-security/2026/12/22/7"
       ],
       "fetched": "2026-12-22T19:31:24Z"
+    },
+    {
+      "id": "cve:CVE-2026-132325",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-132325",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-14T22:18:21.483",
+      "last_modified": "2026-12-22T20:19:12.437",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-787"
+      ],
+      "cpes": [],
+      "description": "An out-of-bounds write issue was addressed with improved bounds checking. This issue is fixed in macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. An app may be able to cause unexpected system termination or write kernel memory.",
+      "exploited": [],
+      "references": [
+        "https://support.apple.com/en-us/150143",
+        "https://support.apple.com/en-us/150144",
+        "https://support.apple.com/en-us/150145"
+      ],
+      "fetched": "2026-12-22T20:31:17Z",
+      "changes": "134c704f-9b21-4f2e-91b3-4a467353bcc0 CVE Modified: added CVSS V3.1 score, weakness (CWE), SSVC"
+    },
+    {
+      "id": "cve:CVE-2026-132364",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-132364",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-14T22:18:24.783",
+      "last_modified": "2026-12-22T20:19:14.213",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-787"
+      ],
+      "cpes": [],
+      "description": "An out-of-bounds write issue was addressed with improved bounds checking. This issue is fixed in macOS Golden Gate 27.3. Mounting a malicious disk image may cause unexpected system termination.",
+      "exploited": [],
+      "references": [
+        "https://support.apple.com/en-us/150143"
+      ],
+      "fetched": "2026-12-22T20:31:17Z",
+      "changes": "134c704f-9b21-4f2e-91b3-4a467353bcc0 CVE Modified: added CVSS V3.1 score, weakness (CWE), SSVC"
     },
     {
       "id": "cve:CVE-2026-155035",
@@ -3214,6 +3266,81 @@
       "fetched": "2026-12-22T18:31:23Z"
     },
     {
+      "id": "cve:CVE-2026-149110",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-149110",
+      "status": "Received",
+      "published": "2026-12-22T20:19:18.120",
+      "last_modified": "2026-12-22T20:19:18.120",
+      "cvss": 9.3,
+      "severity": "CRITICAL",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-1188",
+        "CWE-1394"
+      ],
+      "cpes": [],
+      "description": "Perforce Helix Authentication Service (HAS) 2021.2 through 2026.1 uses a sample private key that ships with the product and is publicly available as its default SAML identity provider signing key. This applies when SAML_CERT_FILE is not set and CERT_FILE still points to the bundled sample certificate. This allows an unauthenticated remote attacker to forge signed SAML assertions for any application which uses HAS as a SAML identity provider.",
+      "exploited": [],
+      "references": [
+        "https://portal.perforce.com/s/cve/a91Qi000003N8mLIAS/has-saml-assertion-forgery-through-default-certificate"
+      ],
+      "fetched": "2026-12-22T20:31:17Z"
+    },
+    {
+      "id": "cve:CVE-2026-157089",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-157089",
+      "status": "Deferred",
+      "published": "2026-12-22T20:19:25.900",
+      "last_modified": "2026-12-22T20:19:27.683",
+      "cvss": 9.3,
+      "severity": "CRITICAL",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-259",
+        "CWE-798"
+      ],
+      "cpes": [],
+      "description": "A vulnerability was identified in Four-Faith F-NR100 2.0. This issue affects some unknown processing. Such manipulation leads to hard-coded credentials. The attack can be executed remotely. The exploit is publicly available and might be used. The vendor was contacted early about this disclosure but did not respond in any way.",
+      "exploited": [],
+      "references": [
+        "https://share.note.youdao.com/s/SOYsh8lt",
+        "https://vuldb.com/cve/CVE-2026-157089",
+        "https://vuldb.com/submit/1118020",
+        "https://vuldb.com/vuln/463017",
+        "https://vuldb.com/vuln/463017/cti"
+      ],
+      "fetched": "2026-12-22T20:31:17Z"
+    },
+    {
+      "id": "cve:CVE-2026-158040",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-158040",
+      "status": "Received",
+      "published": "2026-12-22T20:19:32.890",
+      "last_modified": "2026-12-22T20:19:32.890",
+      "cvss": 9.3,
+      "severity": "CRITICAL",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-470",
+        "CWE-829"
+      ],
+      "cpes": [],
+      "description": "Inclusion of functionality from an untrusted control sphere in the model loading component in Amazon Deep Java Library before 0.39.0 might allow a context-dependent actor to execute arbitrary code in the process that loads the model via a model package that bundles precompiled Java classes or JAR files.\n\n\n\nTo remediate this issue, users should upgrade to version 0.39.0 or later. In 0.39.0 and later, classes bundled in a model package are loaded only when DJL_LOAD_BUNDLED_CLASSES or -Dai.djl.load_bundled_classes is set, which should be enabled only for models from trusted sources.",
+      "exploited": [],
+      "references": [
+        "https://aws.amazon.com/security/security-bulletins/2026-238-aws/",
+        "https://github.com/deepjavalibrary/djl/releases/tag/v0.39.0",
+        "https://github.com/deepjavalibrary/djl/security/advisories/GHSA-22vv-96cp-pw5j"
+      ],
+      "fetched": "2026-12-22T20:31:17Z"
+    },
+    {
       "id": "cve:CVE-2026-115899",
       "type": "cve",
       "source": "NVD",
@@ -3368,6 +3495,35 @@
         "https://github.com/bpatrik/pigallery2/security/advisories/GHSA-9h9r-9997-89pw"
       ],
       "fetched": "2026-12-22T16:31:23Z"
+    },
+    {
+      "id": "cve:CVE-2026-77229",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-77229",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-22T20:19:35.260",
+      "last_modified": "2026-12-22T20:19:35.420",
+      "cvss": 9.2,
+      "severity": "CRITICAL",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-502"
+      ],
+      "cpes": [],
+      "description": "Camunda 8.9.0 before 8.9.18 and 8.10.0-alpha4 through 8.10.0-alpha5 contain an insecure deserialization vulnerability in the Zeebe cluster transport, where Namespaces.BASIC registers Kryo's JavaSerializer for the map entry type returned by Guava's Maps.immutableEntry. JavaSerializer delegates to java.io.ObjectInputStream, which ignores Kryo's registration allowlist, so any object graph nested in a map entry key or value is reconstructed despite setRegistrationRequired(true) on the SWIM gossip, cluster event, unicast and Raft paths. Attackers able to reach the unauthenticated cluster ports can send a crafted message that deserializes arbitrary classes and, combined with a gadget chain such as the bundled Commons Collections 3.1-RC1 library, can lead to code execution as the broker service account.",
+      "exploited": [],
+      "references": [
+        "https://codeant.ai/security-research/cve-2026-77229-camunda-zeebe-kryo-deserialization",
+        "https://github.com/camunda/camunda/commit/ddff64a6a5c52ebffe2333ab359363fac6034f57",
+        "https://github.com/camunda/camunda/pull/61280",
+        "https://github.com/camunda/camunda/pull/61312",
+        "https://github.com/camunda/camunda/pull/61313",
+        "https://github.com/camunda/camunda/releases/tag/8.10.0",
+        "https://github.com/camunda/camunda/releases/tag/8.9.18",
+        "https://www.vulncheck.com/advisories/camunda-8-insecure-deserialization-via-cluster-transport-kryo-javaserializer"
+      ],
+      "fetched": "2026-12-22T20:31:17Z"
     },
     {
       "id": "cve:CVE-2026-77230",
@@ -3747,6 +3903,31 @@
         "http://www.openwall.com/lists/oss-security/2026/12/22/16"
       ],
       "fetched": "2026-12-22T19:31:24Z"
+    },
+    {
+      "id": "cve:CVE-2026-132337",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-132337",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-14T22:18:22.520",
+      "last_modified": "2026-12-22T20:19:12.780",
+      "cvss": 9.1,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+      "cwe": [
+        "CWE-59"
+      ],
+      "cpes": [],
+      "description": "An issue existed within the path validation logic for symlinks. This issue was addressed with improved path sanitization. This issue is fixed in macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. An app may be able to break out of its sandbox.",
+      "exploited": [],
+      "references": [
+        "https://support.apple.com/en-us/150143",
+        "https://support.apple.com/en-us/150144",
+        "https://support.apple.com/en-us/150145"
+      ],
+      "fetched": "2026-12-22T20:31:17Z",
+      "changes": "134c704f-9b21-4f2e-91b3-4a467353bcc0 CVE Modified: added CVSS V3.1 score, weakness (CWE), SSVC"
     },
     {
       "id": "cve:CVE-2026-155034",
@@ -4671,58 +4852,6 @@
         "https://www.yealink.com/en/trust-center/security-bulletins/command-injection-vulnerability-caused-by-insufficient-input-validation-on-yealink-meetingbar-a40"
       ],
       "fetched": "2026-12-22T18:31:23Z"
-    },
-    {
-      "id": "cve:CVE-2026-122732",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-122732",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:19:28.703",
-      "last_modified": "2026-12-21T20:03:18.147",
-      "cvss": 8.8,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-23"
-      ],
-      "cpes": [
-        "microsoft:visual_studio_2017",
-        "microsoft:visual_studio_2019",
-        "microsoft:visual_studio_2022"
-      ],
-      "description": "Relative path traversal in Visual Studio allows an unauthorized attacker to execute code over a network.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122732"
-      ],
-      "fetched": "2026-12-21T20:16:34Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
-    },
-    {
-      "id": "cve:CVE-2026-122789",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-122789",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:19:37.040",
-      "last_modified": "2026-12-21T20:02:13.547",
-      "cvss": 8.8,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-94"
-      ],
-      "cpes": [
-        "microsoft:visual_studio_code"
-      ],
-      "description": "Improper control of generation of code ('code injection') in Visual Studio Code allows an unauthorized attacker to execute code over a network.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122789"
-      ],
-      "fetched": "2026-12-21T20:16:34Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
       "id": "cve:CVE-2026-155412",
@@ -6155,6 +6284,54 @@
       "changes": "NVD Initial Analysis: added CVSS V3.1 score, affected products (CPE), reference tags"
     },
     {
+      "id": "cve:CVE-2026-77208",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-77208",
+      "status": "Received",
+      "published": "2026-12-22T20:19:34.370",
+      "last_modified": "2026-12-22T20:19:34.370",
+      "cvss": 8.7,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-502"
+      ],
+      "cpes": [],
+      "description": "Flowable through 8.0.0 contains an insecure deserialization vulnerability in the process, case, and task variable REST endpoints that deserialize uploaded serializable variables with ObjectInputStream without a class allow-list. Authenticated attackers holding the access-rest-api privilege can upload a crafted serialized Java object as a variable of type serializable to execute arbitrary operating system commands as the application user.",
+      "exploited": [],
+      "references": [
+        "https://codeant.ai/security-research/cve-2026-77208-flowable-rest-serializable-variable-deserialization",
+        "https://github.com/flowable/flowable-engine/commit/1c9e84d311f9c542faf8560462d1cc87f207e8e8",
+        "https://www.vulncheck.com/advisories/flowable-through-8.0.0-authenticated-rce-via-rest-variable-deserialization"
+      ],
+      "fetched": "2026-12-22T20:31:17Z"
+    },
+    {
+      "id": "cve:CVE-2026-77209",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-77209",
+      "status": "Received",
+      "published": "2026-12-22T20:19:34.557",
+      "last_modified": "2026-12-22T20:19:34.557",
+      "cvss": 8.7,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-89"
+      ],
+      "cpes": [],
+      "description": "Flowable through 8.0.0 contains a SQL injection vulnerability in the management table data REST endpoint that concatenates the orderAscendingColumn and orderDescendingColumn parameters into the ORDER BY clause without validation. Authenticated attackers holding the access-rest-api privilege can execute arbitrary SQL against the engine database, which allows operating system command execution as the application user on the default H2 database.",
+      "exploited": [],
+      "references": [
+        "https://codeant.ai/security-research/cve-2026-77209-flowable-rest-sql-injection-table-sort",
+        "https://github.com/flowable/flowable-engine/commit/6c72a380a248d33fa6c69af7c15830b07782dd27",
+        "https://www.vulncheck.com/advisories/flowable-through-8.0.0-authenticated-sql-injection-via-tabledataresource-sort-column"
+      ],
+      "fetched": "2026-12-22T20:31:17Z"
+    },
+    {
       "id": "cve:CVE-2026-146849",
       "type": "cve",
       "source": "NVD",
@@ -7083,6 +7260,33 @@
       "fetched": "2026-12-22T19:31:24Z"
     },
     {
+      "id": "cve:CVE-2026-157088",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-157088",
+      "status": "Deferred",
+      "published": "2026-12-22T20:19:25.643",
+      "last_modified": "2026-12-22T20:19:25.857",
+      "cvss": 8.5,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-287",
+        "CWE-306"
+      ],
+      "cpes": [],
+      "description": "A vulnerability was determined in Four-Faith F2A16 V4. This vulnerability affects unknown code of the component Serial AT Command Configuration Interface. This manipulation causes missing authentication. The attack needs to be launched locally. The exploit has been publicly disclosed and may be utilized. The vendor was contacted early about this disclosure but did not respond in any way.",
+      "exploited": [],
+      "references": [
+        "https://share.note.youdao.com/s/TWYVlqhY",
+        "https://vuldb.com/cve/CVE-2026-157088",
+        "https://vuldb.com/submit/1118018",
+        "https://vuldb.com/vuln/463016",
+        "https://vuldb.com/vuln/463016/cti"
+      ],
+      "fetched": "2026-12-22T20:31:17Z"
+    },
+    {
       "id": "cve:CVE-2026-115901",
       "type": "cve",
       "source": "NVD",
@@ -7811,6 +8015,31 @@
       "fetched": "2026-12-22T19:31:24Z"
     },
     {
+      "id": "cve:CVE-2026-132362",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-132362",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-14T22:18:24.677",
+      "last_modified": "2026-12-22T20:19:14.050",
+      "cvss": 8.2,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:N",
+      "cwe": [
+        "CWE-693"
+      ],
+      "cpes": [],
+      "description": "A logic issue was addressed with improved validation. This issue is fixed in macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. An app may be able to break out of its sandbox.",
+      "exploited": [],
+      "references": [
+        "https://support.apple.com/en-us/150143",
+        "https://support.apple.com/en-us/150144",
+        "https://support.apple.com/en-us/150145"
+      ],
+      "fetched": "2026-12-22T20:31:17Z",
+      "changes": "134c704f-9b21-4f2e-91b3-4a467353bcc0 CVE Modified: added CVSS V3.1 score, weakness (CWE), SSVC"
+    },
+    {
       "id": "cve:CVE-2026-119752",
       "type": "cve",
       "source": "NVD",
@@ -8349,6 +8578,61 @@
         "http://www.openwall.com/lists/oss-security/2026/12/22/15"
       ],
       "fetched": "2026-12-22T19:31:24Z"
+    },
+    {
+      "id": "cve:CVE-2026-71496",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-71496",
+      "status": "Received",
+      "published": "2026-12-22T20:19:34.097",
+      "last_modified": "2026-12-22T20:19:34.097",
+      "cvss": 8.1,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:H",
+      "cwe": [
+        "CWE-284",
+        "CWE-639"
+      ],
+      "cpes": [],
+      "description": "Poweradmin is a web-based DNS administration tool for PowerDNS server. In affected versions across release lines (from 3.0.0 to before 3.9.11; from 4.0.0 to before 4.2.5; from 4.3.0 to before 4.3.4), Poweradmin's web record editor checks permission against a submitted zone identifier but does not verify that the separately identified DNS record belongs to that zone. An authenticated editor with write access to one zone can modify records in zones they are not authorized to edit. The authorization check and the update identify different objects from the submitted form. Versions 3.9.11, 4.2.5, and 4.3.4 fix the issue.",
+      "exploited": [],
+      "references": [
+        "https://github.com/poweradmin/poweradmin/commit/12651facf49a6d9ebeb38f01e65f4aa5bfbc4da0",
+        "https://github.com/poweradmin/poweradmin/commit/88f443d0bde9812ff8d00c094882c8b8e7303c49",
+        "https://github.com/poweradmin/poweradmin/commit/e021067157491ea70b8e333dc3f6a1ddf7e8e746",
+        "https://github.com/poweradmin/poweradmin/releases/tag/v3.9.11",
+        "https://github.com/poweradmin/poweradmin/releases/tag/v4.2.5",
+        "https://github.com/poweradmin/poweradmin/releases/tag/v4.3.4",
+        "https://github.com/poweradmin/poweradmin/security/advisories/GHSA-rm67-g9ch-vxff"
+      ],
+      "fetched": "2026-12-22T20:31:17Z"
+    },
+    {
+      "id": "cve:CVE-2026-77319",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-77319",
+      "status": "Received",
+      "published": "2026-12-22T20:19:35.847",
+      "last_modified": "2026-12-22T20:19:35.847",
+      "cvss": 8.1,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
+      "cwe": [
+        "CWE-287"
+      ],
+      "cpes": [],
+      "description": "Poweradmin is a web-based DNS administration tool for PowerDNS server. In versions 4.1.0 to before 4.2.5 and from 4.3.0 to before 4.3.4, MySQL-backed OIDC account linking compares subject identifiers using a case- and accent-insensitive collation. A user who can authenticate to a connected provider with a distinct but collation-equivalent subject can be matched to another user's existing link and take over that local account. The reported bypass uses a valid OIDC login; it does not require forging an identity token. Versions 4.2.5 and 4.3.4 fix the issue.",
+      "exploited": [],
+      "references": [
+        "http://github.com/poweradmin/poweradmin/commit/f814f9e241a7af742193cb68f80b19867c24ba69",
+        "https://github.com/poweradmin/poweradmin/commit/cbb78f401a9cc77c976939e93b558f39cb738965",
+        "https://github.com/poweradmin/poweradmin/releases/tag/v4.2.5",
+        "https://github.com/poweradmin/poweradmin/releases/tag/v4.3.4",
+        "https://github.com/poweradmin/poweradmin/security/advisories/GHSA-cmwh-g2h8-c222"
+      ],
+      "fetched": "2026-12-22T20:31:17Z"
     },
     {
       "id": "cve:CVE-2026-114015",
@@ -9738,6 +10022,30 @@
         "https://www.adobe.com/trust/security/products/aem-forms/apsb26-240.html"
       ],
       "fetched": "2026-12-22T19:31:24Z"
+    },
+    {
+      "id": "cve:CVE-2026-132361",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-132361",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-14T22:18:24.563",
+      "last_modified": "2026-12-22T20:19:13.873",
+      "cvss": 7.7,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+      "cwe": [
+        "CWE-125"
+      ],
+      "cpes": [],
+      "description": "The issue was addressed with improved memory protection. This issue is fixed in Safari 27.3, macOS Golden Gate 27.3. An attacker with arbitrary read and write capability may be able to bypass Pointer Authentication.",
+      "exploited": [],
+      "references": [
+        "https://support.apple.com/en-us/150143",
+        "https://support.apple.com/en-us/150149"
+      ],
+      "fetched": "2026-12-22T20:31:17Z",
+      "changes": "134c704f-9b21-4f2e-91b3-4a467353bcc0 CVE Modified: added CVSS V3.1 score, weakness (CWE), SSVC"
     },
     {
       "id": "cve:CVE-2026-156644",
@@ -12356,6 +12664,207 @@
       "fetched": "2026-12-22T17:31:18Z"
     },
     {
+      "id": "cve:CVE-2026-132335",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-132335",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-14T22:18:22.287",
+      "last_modified": "2026-12-22T20:19:12.617",
+      "cvss": 7.1,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:N",
+      "cwe": [
+        "CWE-22"
+      ],
+      "cpes": [],
+      "description": "A parsing issue in the handling of directory paths was addressed with improved path validation. This issue is fixed in macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. A malicious app may be able to break out of its sandbox.",
+      "exploited": [],
+      "references": [
+        "https://support.apple.com/en-us/150143",
+        "https://support.apple.com/en-us/150144",
+        "https://support.apple.com/en-us/150145"
+      ],
+      "fetched": "2026-12-22T20:31:17Z",
+      "changes": "134c704f-9b21-4f2e-91b3-4a467353bcc0 CVE Modified: added CVSS V3.1 score, weakness (CWE), SSVC"
+    },
+    {
+      "id": "cve:CVE-2026-132342",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-132342",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-14T22:18:22.923",
+      "last_modified": "2026-12-22T20:19:12.950",
+      "cvss": 7.1,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:N",
+      "cwe": [
+        "CWE-284"
+      ],
+      "cpes": [],
+      "description": "A logic issue was addressed with improved state management. This issue is fixed in macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. An app may be able to read and write files outside of its sandbox.",
+      "exploited": [],
+      "references": [
+        "https://support.apple.com/en-us/150143",
+        "https://support.apple.com/en-us/150144",
+        "https://support.apple.com/en-us/150145"
+      ],
+      "fetched": "2026-12-22T20:31:17Z",
+      "changes": "134c704f-9b21-4f2e-91b3-4a467353bcc0 CVE Modified: added CVSS V3.1 score, weakness (CWE), SSVC"
+    },
+    {
+      "id": "cve:CVE-2026-132344",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-132344",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-14T22:18:23.190",
+      "last_modified": "2026-12-22T20:19:13.117",
+      "cvss": 7.1,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:H",
+      "cwe": [
+        "CWE-125"
+      ],
+      "cpes": [],
+      "description": "An out-of-bounds read was addressed with improved bounds checking. This issue is fixed in macOS Golden Gate 27.3, macOS Tahoe 26.7.4. An app may be able to cause unexpected system termination.",
+      "exploited": [],
+      "references": [
+        "https://support.apple.com/en-us/150143",
+        "https://support.apple.com/en-us/150144"
+      ],
+      "fetched": "2026-12-22T20:31:17Z",
+      "changes": "134c704f-9b21-4f2e-91b3-4a467353bcc0 CVE Modified: added CVSS V3.1 score, weakness (CWE), SSVC"
+    },
+    {
+      "id": "cve:CVE-2026-132355",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-132355",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-14T22:18:24.050",
+      "last_modified": "2026-12-22T20:19:13.703",
+      "cvss": 7.1,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:H",
+      "cwe": [
+        "CWE-125"
+      ],
+      "cpes": [],
+      "description": "An out-of-bounds read was addressed with improved bounds checking. This issue is fixed in macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. An app may be able to cause unexpected system termination.",
+      "exploited": [],
+      "references": [
+        "https://support.apple.com/en-us/150143",
+        "https://support.apple.com/en-us/150144",
+        "https://support.apple.com/en-us/150145"
+      ],
+      "fetched": "2026-12-22T20:31:17Z",
+      "changes": "134c704f-9b21-4f2e-91b3-4a467353bcc0 CVE Modified: added CVSS V3.1 score, weakness (CWE), SSVC"
+    },
+    {
+      "id": "cve:CVE-2026-158224",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-158224",
+      "status": "Deferred",
+      "published": "2026-12-22T20:19:33.710",
+      "last_modified": "2026-12-22T20:19:33.893",
+      "cvss": 7.1,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-639"
+      ],
+      "cpes": [],
+      "description": "AFFiNE through 0.27.4 contains an authorization bypass vulnerability in the REST document and history endpoints that allows workspace members to read restricted documents by supplying prefixed document IDs. Attackers can request a guid prefixed with page: or space: so the Doc.Read check falls back to workspace defaults, exposing restricted document content and edit history.",
+      "exploited": [],
+      "references": [
+        "https://github.com/toeverything/AFFiNE/blob/v0.27.4/packages/backend/server/src/core/workspaces/controller.ts#L184-L197",
+        "https://github.com/toeverything/AFFiNE/blob/v0.27.4/packages/backend/server/src/core/workspaces/controller.ts#L345-L356",
+        "https://github.com/toeverything/AFFiNE/commit/8c5937111b931ea5ea6eddb96968de9b549c50d0",
+        "https://github.com/toeverything/AFFiNE/pull/15571",
+        "https://github.com/toeverything/AFFiNE/releases/tag/v0.27.5-beta.2",
+        "https://www.vulncheck.com/advisories/affine-through-0.27.4-authorization-bypass-via-prefixed-document-id"
+      ],
+      "fetched": "2026-12-22T20:31:17Z"
+    },
+    {
+      "id": "cve:CVE-2026-77210",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-77210",
+      "status": "Received",
+      "published": "2026-12-22T20:19:34.730",
+      "last_modified": "2026-12-22T20:19:34.730",
+      "cvss": 7.1,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-522"
+      ],
+      "cpes": [],
+      "description": "Flowable through 8.0.0 contains a credential disclosure vulnerability in the management table data REST endpoint that returns raw rows of the ACT_ID_USER table, including the password column that the identity REST API withholds. Authenticated attackers holding the access-rest-api privilege can read the stored password of every user, which is stored in cleartext under the default password encoder, and authenticate as an administrator.",
+      "exploited": [],
+      "references": [
+        "https://codeant.ai/security-research/cve-2026-77210-flowable-rest-password-disclosure",
+        "https://github.com/flowable/flowable-engine/commit/6c72a380a248d33fa6c69af7c15830b07782dd27",
+        "https://www.vulncheck.com/advisories/flowable-through-8.0.0-authenticated-password-disclosure-via-tabledataresource"
+      ],
+      "fetched": "2026-12-22T20:31:17Z"
+    },
+    {
+      "id": "cve:CVE-2026-77211",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-77211",
+      "status": "Received",
+      "published": "2026-12-22T20:19:34.910",
+      "last_modified": "2026-12-22T20:19:34.910",
+      "cvss": 7.1,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-862"
+      ],
+      "cpes": [],
+      "description": "Flowable through 8.0.0 contains a missing authorization vulnerability in the management table data REST endpoint that only checks whether the requested table exists in the database rather than whether it belongs to Flowable. Authenticated attackers holding the access-rest-api privilege can read the contents of any table the datasource connection can select, including other applications' tables and database catalog tables such as pg_shadow on PostgreSQL.",
+      "exploited": [],
+      "references": [
+        "https://codeant.ai/security-research/cve-2026-77211-flowable-rest-table-missing-authorization",
+        "https://github.com/flowable/flowable-engine/commit/6c72a380a248d33fa6c69af7c15830b07782dd27",
+        "https://www.vulncheck.com/advisories/flowable-through-8.0.0-authenticated-arbitrary-table-read-via-tabledataresource"
+      ],
+      "fetched": "2026-12-22T20:31:17Z"
+    },
+    {
+      "id": "cve:CVE-2026-77231",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-77231",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-22T20:19:35.460",
+      "last_modified": "2026-12-22T20:19:35.617",
+      "cvss": 7.1,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-863"
+      ],
+      "cpes": [],
+      "description": "Camunda 8.10.0 before 8.10.11, 8.11.0-alpha1, and 8.11.0-alpha2 contain an authorization bypass vulnerability in job streaming, where the PROVIDED tenant filter branch of BpmnJobActivationBehavior only checks that a job's tenant appears in the client-supplied tenantIds list without verifying the caller's tenant memberships. Authenticated workers with multi-tenancy checks enabled can open a StreamActivatedJobs stream listing another tenant's ID to receive that tenant's jobs, including process variables, and hold those jobs locked from the victim tenant's own workers until the lock times out.",
+      "exploited": [],
+      "references": [
+        "https://codeant.ai/security-research/cve-2026-77231-camunda-cross-tenant-job-streaming",
+        "https://github.com/camunda/camunda/commit/083921fc831493a2b58aacc90b83e65870ec47c9",
+        "https://github.com/camunda/camunda/pull/70735",
+        "https://github.com/camunda/camunda/pull/70736",
+        "https://github.com/camunda/camunda/releases/tag/8.10.11",
+        "https://www.vulncheck.com/advisories/camunda-8-cross-tenant-job-access-via-streamactivatedjobs-tenantids"
+      ],
+      "fetched": "2026-12-22T20:31:17Z"
+    },
+    {
       "id": "cve:CVE-2026-115903",
       "type": "cve",
       "source": "NVD",
@@ -13672,8 +14181,8 @@
     }
   ],
   "counts": {
-    "news": 79,
-    "cve": 468,
+    "news": 78,
+    "cve": 489,
     "osv": 21
   },
   "briefings": []
