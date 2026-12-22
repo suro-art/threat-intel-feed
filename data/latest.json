@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T06:16:03Z",
+  "generated": "2026-12-22T06:31:18Z",
   "window_hours": 24,
   "news": [
     {
@@ -741,6 +741,169 @@
         "https://www.wordfence.com/threat-intel/vulnerabilities/id/5bd39b84-0798-4b15-93fa-701bcaa99dac?source=cve"
       ],
       "fetched": "2026-12-22T05:31:14Z"
+    },
+    {
+      "id": "cve:CVE-2026-86329",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-86329",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-09T09:18:19.270",
+      "last_modified": "2026-12-22T06:19:40.407",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-287"
+      ],
+      "cpes": [],
+      "description": "A flaw was found in the account_api.create_account endpoint of NooBaa, the Multi-Cloud Object Gateway used in OpenShift Data Foundation. The management API fails to require authentication or verify existing administrative state before allowing the creation of new accounts. An unauthenticated remote attacker can exploit this to create a new account with administrative privileges, obtaining a valid JSON Web Token (JWT) that grants full control over the NooBaa management interface and its data.",
+      "exploited": [],
+      "references": [
+        "https://access.redhat.com/errata/RHSA-2026:120516",
+        "https://access.redhat.com/errata/RHSA-2026:120543",
+        "https://access.redhat.com/errata/RHSA-2026:120561",
+        "https://access.redhat.com/errata/RHSA-2026:120593",
+        "https://access.redhat.com/errata/RHSA-2026:120606",
+        "https://access.redhat.com/errata/RHSA-2026:120613",
+        "https://access.redhat.com/errata/RHSA-2026:120666",
+        "https://access.redhat.com/security/cve/CVE-2026-86329",
+        "https://bugzilla.redhat.com/show_bug.cgi?id=2529294"
+      ],
+      "fetched": "2026-12-22T06:31:18Z",
+      "changes": "secalert CVE Modified: added Affected, Reference"
+    },
+    {
+      "id": "cve:CVE-2026-140450",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-140450",
+      "status": "Received",
+      "published": "2026-12-22T06:19:37.047",
+      "last_modified": "2026-12-22T06:19:37.047",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-22"
+      ],
+      "cpes": [],
+      "description": "Improper Limitation of a Pathname to a Restricted Directory Vulnerability in Hitachi Replication Manager.\n\nThis issue affects Hitachi Replication Manager: before 9.0.3-00.",
+      "exploited": [],
+      "references": [
+        "https://www.hitachi.com/products/it/software/security/info/vuls/hitachi-sec-2026-1151/index.html"
+      ],
+      "fetched": "2026-12-22T06:31:18Z"
+    },
+    {
+      "id": "cve:CVE-2026-140453",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-140453",
+      "status": "Received",
+      "published": "2026-12-22T06:19:37.550",
+      "last_modified": "2026-12-22T06:19:37.550",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-73"
+      ],
+      "cpes": [],
+      "description": "External Control of File Name Vulnerability in Hitachi Replication Manager.\n\nThis issue affects Hitachi Replication Manager: before 9.0.3-00.",
+      "exploited": [],
+      "references": [
+        "https://www.hitachi.com/products/it/software/security/info/vuls/hitachi-sec-2026-1151/index.html"
+      ],
+      "fetched": "2026-12-22T06:31:18Z"
+    },
+    {
+      "id": "cve:CVE-2026-140454",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-140454",
+      "status": "Received",
+      "published": "2026-12-22T06:19:37.753",
+      "last_modified": "2026-12-22T06:19:37.753",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-78"
+      ],
+      "cpes": [],
+      "description": "Improper Neutralization of Special Elements used in an OS Command Vulnerability in Hitachi Replication Manager.\n\nThis issue affects Hitachi Replication Manager: before 9.0.3-00.",
+      "exploited": [],
+      "references": [
+        "https://www.hitachi.com/products/it/software/security/info/vuls/hitachi-sec-2026-1151/index.html"
+      ],
+      "fetched": "2026-12-22T06:31:18Z"
+    },
+    {
+      "id": "cve:CVE-2026-140455",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-140455",
+      "status": "Received",
+      "published": "2026-12-22T06:19:37.930",
+      "last_modified": "2026-12-22T06:19:37.930",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-121"
+      ],
+      "cpes": [],
+      "description": "Stack-based Buffer Overflow Vulnerability in Hitachi Replication Manager.\n\nThis issue affects Hitachi Replication Manager: before 9.0.3-00.",
+      "exploited": [],
+      "references": [
+        "https://www.hitachi.com/products/it/software/security/info/vuls/hitachi-sec-2026-1151/index.html"
+      ],
+      "fetched": "2026-12-22T06:31:18Z"
+    },
+    {
+      "id": "cve:CVE-2026-140456",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-140456",
+      "status": "Received",
+      "published": "2026-12-22T06:19:38.103",
+      "last_modified": "2026-12-22T06:19:38.103",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-122"
+      ],
+      "cpes": [],
+      "description": "Heap-based Buffer Overflow Vulnerability in Hitachi Replication Manager.\n\nThis issue affects Hitachi Replication Manager: before 9.0.3-00.",
+      "exploited": [],
+      "references": [
+        "https://www.hitachi.com/products/it/software/security/info/vuls/hitachi-sec-2026-1151/index.html"
+      ],
+      "fetched": "2026-12-22T06:31:18Z"
+    },
+    {
+      "id": "cve:CVE-2026-140457",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-140457",
+      "status": "Received",
+      "published": "2026-12-22T06:19:38.277",
+      "last_modified": "2026-12-22T06:19:38.277",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-306"
+      ],
+      "cpes": [],
+      "description": "Missing Authentication for Critical Functionality Vulnerability in Hitachi Replication Manager.\n\nThis issue affects Hitachi Replication Manager: before 9.0.3-00.",
+      "exploited": [],
+      "references": [
+        "https://www.hitachi.com/products/it/software/security/info/vuls/hitachi-sec-2026-1151/index.html"
+      ],
+      "fetched": "2026-12-22T06:31:18Z"
     },
     {
       "id": "cve:CVE-2026-115234",
@@ -1749,6 +1912,28 @@
         "https://www.vulncheck.com/advisories/openpanel-before-3.16.2-unauthenticated-rce-via-misc-og-and-misc-favicon"
       ],
       "fetched": "2026-12-21T15:46:08Z"
+    },
+    {
+      "id": "cve:CVE-2026-140452",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-140452",
+      "status": "Received",
+      "published": "2026-12-22T06:19:37.380",
+      "last_modified": "2026-12-22T06:19:37.380",
+      "cvss": 9.4,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:H/A:H",
+      "cwe": [
+        "CWE-73"
+      ],
+      "cpes": [],
+      "description": "External Control of File Name Vulnerability in Hitachi Replication Manager.\n\nThis issue affects Hitachi Replication Manager: before 9.0.3-00.",
+      "exploited": [],
+      "references": [
+        "https://www.hitachi.com/products/it/software/security/info/vuls/hitachi-sec-2026-1151/index.html"
+      ],
+      "fetched": "2026-12-22T06:31:18Z"
     },
     {
       "id": "cve:CVE-2026-156530",
@@ -3092,6 +3277,28 @@
       ],
       "fetched": "2026-12-22T02:31:14Z",
       "changes": "security CVE Modified: changed description; added Affected"
+    },
+    {
+      "id": "cve:CVE-2026-140451",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-140451",
+      "status": "Received",
+      "published": "2026-12-22T06:19:37.213",
+      "last_modified": "2026-12-22T06:19:37.213",
+      "cvss": 9.1,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H",
+      "cwe": [
+        "CWE-73"
+      ],
+      "cpes": [],
+      "description": "External Control of File Name Vulnerability in Hitachi Replication Manager.\n\nThis issue affects Hitachi Replication Manager: before 9.0.3-00.",
+      "exploited": [],
+      "references": [
+        "https://www.hitachi.com/products/it/software/security/info/vuls/hitachi-sec-2026-1151/index.html"
+      ],
+      "fetched": "2026-12-22T06:31:18Z"
     },
     {
       "id": "cve:CVE-2026-156441",
@@ -10207,6 +10414,28 @@
       "fetched": "2026-12-21T22:31:21Z"
     },
     {
+      "id": "cve:CVE-2026-140449",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-140449",
+      "status": "Received",
+      "published": "2026-12-22T06:19:36.870",
+      "last_modified": "2026-12-22T06:19:36.870",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "cwe": [
+        "CWE-22"
+      ],
+      "cpes": [],
+      "description": "Improper Limitation of a Pathname to a Restricted Directory Vulnerability in Hitachi Replication Manager.\n\nThis issue affects Hitachi Replication Manager: before 9.0.3-00.",
+      "exploited": [],
+      "references": [
+        "https://www.hitachi.com/products/it/software/security/info/vuls/hitachi-sec-2026-1151/index.html"
+      ],
+      "fetched": "2026-12-22T06:31:18Z"
+    },
+    {
       "id": "cve:CVE-2026-107499",
       "type": "cve",
       "source": "NVD",
@@ -11199,6 +11428,72 @@
         "https://bugzilla.redhat.com/show_bug.cgi?id=2528215"
       ],
       "fetched": "2026-12-21T15:46:08Z"
+    },
+    {
+      "id": "cve:CVE-2026-135764",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-135764",
+      "status": "Received",
+      "published": "2026-12-22T06:19:36.663",
+      "last_modified": "2026-12-22T06:19:36.663",
+      "cvss": 7.3,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-427"
+      ],
+      "cpes": [],
+      "description": "Uncontrolled Search Path Element Vulnerability in COBOL2002 Developer Professional(64).\n\n\nThis issue affects COBOL2002 Developer Professional(64): from 04-41 before 05-10-02.",
+      "exploited": [],
+      "references": [
+        "https://www.hitachi.com/products/it/software/security/info/vuls/hitachi-sec-2026-1163/index.html"
+      ],
+      "fetched": "2026-12-22T06:31:18Z"
+    },
+    {
+      "id": "cve:CVE-2026-86570",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-86570",
+      "status": "Received",
+      "published": "2026-12-22T06:19:40.617",
+      "last_modified": "2026-12-22T06:19:40.617",
+      "cvss": 7.3,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:L/I:H/A:H",
+      "cwe": [
+        "CWE-862"
+      ],
+      "cpes": [],
+      "description": "Missing Authorization Vulnerability in Hitachi Volume Replication Driver for Linux.\n\nThis issue affects Hitachi Volume Replication Driver for Linux: from 01-01 before 01-03.",
+      "exploited": [],
+      "references": [
+        "https://www.hitachi.com/products/it/software/security/info/vuls/hitachi-sec-2026-159/index.html"
+      ],
+      "fetched": "2026-12-22T06:31:18Z"
+    },
+    {
+      "id": "cve:CVE-2026-86571",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-86571",
+      "status": "Received",
+      "published": "2026-12-22T06:19:40.787",
+      "last_modified": "2026-12-22T06:19:40.787",
+      "cvss": 7.3,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:L/I:H/A:H",
+      "cwe": [
+        "CWE-190"
+      ],
+      "cpes": [],
+      "description": "Integer Overflow Vulnerability in Hitachi Volume Replication Driver for Linux.\n\nThis issue affects Hitachi Volume Replication Driver for Linux: from 01-01 before 01-03.",
+      "exploited": [],
+      "references": [
+        "https://www.hitachi.com/products/it/software/security/info/vuls/hitachi-sec-2026-159/index.html"
+      ],
+      "fetched": "2026-12-22T06:31:18Z"
     },
     {
       "id": "cve:CVE-2026-156392",
@@ -13146,6 +13441,28 @@
       "fetched": "2026-12-21T23:31:16Z"
     },
     {
+      "id": "cve:CVE-2026-86572",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-86572",
+      "status": "Received",
+      "published": "2026-12-22T06:19:40.950",
+      "last_modified": "2026-12-22T06:19:40.950",
+      "cvss": 7.0,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-415"
+      ],
+      "cpes": [],
+      "description": "Double Free Vulnerability in Hitachi Volume Replication Driver for Linux.\n\nThis issue affects Hitachi Volume Replication Driver for Linux: from 01-01 before 01-03.",
+      "exploited": [],
+      "references": [
+        "https://www.hitachi.com/products/it/software/security/info/vuls/hitachi-sec-2026-159/index.html"
+      ],
+      "fetched": "2026-12-22T06:31:18Z"
+    },
+    {
       "id": "cve:CVE-2026-124110",
       "type": "cve",
       "source": "NVD",
@@ -13937,7 +14254,7 @@
   ],
   "counts": {
     "news": 37,
-    "cve": 520,
+    "cve": 534,
     "osv": 7
   },
   "briefings": []
