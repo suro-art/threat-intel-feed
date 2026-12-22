@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T09:16:00Z",
+  "generated": "2026-12-22T09:31:31Z",
   "window_hours": 24,
   "news": [
     {
@@ -99,6 +99,18 @@
         "Security"
       ],
       "fetched": "2026-12-22T09:01:32Z"
+    },
+    {
+      "id": "news:de1dae7d9b243592",
+      "type": "news",
+      "source": "Aikido",
+      "title": "Swing and miss, twice: the official Milvus SDK ships a broken stealer",
+      "url": "https://www.aikido.dev/blog/pymilvus-compromised",
+      "published": "2026-12-22T09:19:00Z",
+      "summary": "pymilvus 3.0.6, the official Milvus Python SDK, shipped a credential stealer via its own release pipeline. What happened, why it failed, and the IOCs. Category: Vulnerabilities & Threats",
+      "exploited": [],
+      "tags": [],
+      "fetched": "2026-12-22T09:31:31Z"
     },
     {
       "id": "news:48b4ec2038e6c692",
@@ -892,28 +904,6 @@
         "https://www.hitachi.com/products/it/software/security/info/vuls/hitachi-sec-2026-1151/index.html"
       ],
       "fetched": "2026-12-22T06:31:18Z"
-    },
-    {
-      "id": "cve:CVE-2026-128900",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-128900",
-      "status": "Received",
-      "published": "2026-12-20T20:43:39.017",
-      "last_modified": "2026-12-21T09:15:58.590",
-      "cvss": 9.8,
-      "severity": "CRITICAL",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-434"
-      ],
-      "cpes": [],
-      "description": "The Photo & Video Reviews for WooCommerce — PVR Media Reviews WordPress plugin before 1.3.8 does not properly validate the type of files uploaded with reviews, allowing unauthenticated users to upload arbitrary files, including PHP files, and achieve remote code execution.",
-      "exploited": [],
-      "references": [
-        "https://wpscan.com/vulnerability/4ccf8efe-14bf-486f-b463-92184a44c743/"
-      ],
-      "fetched": "2026-12-21T09:16:02Z"
     },
     {
       "id": "cve:CVE-2026-134176",
@@ -3833,72 +3823,6 @@
       "fetched": "2026-12-22T07:31:17Z"
     },
     {
-      "id": "cve:CVE-2026-121488",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-121488",
-      "status": "Received",
-      "published": "2026-12-20T20:35:03.717",
-      "last_modified": "2026-12-21T09:07:04.647",
-      "cvss": 8.8,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-79"
-      ],
-      "cpes": [],
-      "description": "The Ninja Job Board WordPress plugin before 2.0.0 does not validate that file names submitted with an application belong to files it uploaded, and does not escape them when displaying the application to administrators, allowing unauthenticated users to perform Stored Cross-Site Scripting attacks against administrators.",
-      "exploited": [],
-      "references": [
-        "https://wpscan.com/vulnerability/14d9a826-bbb5-476a-aca8-497292483fc7/"
-      ],
-      "fetched": "2026-12-21T09:16:02Z"
-    },
-    {
-      "id": "cve:CVE-2026-121490",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-121490",
-      "status": "Received",
-      "published": "2026-12-20T20:35:03.870",
-      "last_modified": "2026-12-21T09:07:04.860",
-      "cvss": 8.8,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-79"
-      ],
-      "cpes": [],
-      "description": "The Ninja Job Board WordPress plugin before 2.0.0 does not sanitise and escape job application field values before storing them and displaying them in the admin dashboard, allowing unauthenticated users to perform Stored Cross-Site Scripting attacks against administrators.",
-      "exploited": [],
-      "references": [
-        "https://wpscan.com/vulnerability/5b418bd0-4d17-4ad3-88d4-2071aa4ca221/"
-      ],
-      "fetched": "2026-12-21T09:16:02Z"
-    },
-    {
-      "id": "cve:CVE-2026-123048",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-123048",
-      "status": "Received",
-      "published": "2026-12-20T20:36:53.910",
-      "last_modified": "2026-12-21T09:08:57.837",
-      "cvss": 8.8,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-79"
-      ],
-      "cpes": [],
-      "description": "The Webcake  WordPress plugin before 1.3 does not properly restrict access to one of its page-management endpoints, relying only on a loose comparison of an attacker-supplied API key, allowing unauthenticated users to create, delete and replace published pages and to store arbitrary JavaScript that executes in the sessions of visitors and administrators.",
-      "exploited": [],
-      "references": [
-        "https://wpscan.com/vulnerability/ca652fce-9afd-4409-a9d8-d9a3d0f48827/"
-      ],
-      "fetched": "2026-12-21T09:16:02Z"
-    },
-    {
       "id": "cve:CVE-2026-142181",
       "type": "cve",
       "source": "NVD",
@@ -6445,50 +6369,6 @@
       "fetched": "2026-12-22T02:31:14Z"
     },
     {
-      "id": "cve:CVE-2026-127001",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-127001",
-      "status": "Received",
-      "published": "2026-12-20T20:42:14.660",
-      "last_modified": "2026-12-21T09:14:03.283",
-      "cvss": 8.6,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:N",
-      "cwe": [
-        "CWE-89"
-      ],
-      "cpes": [],
-      "description": "The Court Reservation  WordPress plugin before 1.12.5 does not properly sanitize and escape a parameter before using it in a SQL statement, allowing unauthenticated users to perform SQL injection attacks and read arbitrary data from the database.",
-      "exploited": [],
-      "references": [
-        "https://wpscan.com/vulnerability/56f2784f-fb17-418d-91aa-39eff23ead69/"
-      ],
-      "fetched": "2026-12-21T09:16:02Z"
-    },
-    {
-      "id": "cve:CVE-2026-127049",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-127049",
-      "status": "Received",
-      "published": "2026-12-20T20:42:16.937",
-      "last_modified": "2026-12-21T09:14:05.883",
-      "cvss": 8.6,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:N",
-      "cwe": [
-        "CWE-22"
-      ],
-      "cpes": [],
-      "description": "The Library Viewer WordPress plugin before 3.3.2 does not prevent path traversal in its front-end file viewer, allowing unauthenticated users to download arbitrary files from the server, including files outside the WordPress directory, when the viewer is in use on a page. Files whose names contain .php or .ini are refused by default.",
-      "exploited": [],
-      "references": [
-        "https://wpscan.com/vulnerability/1521f2ab-258d-4c92-af0c-dfb946babab2/"
-      ],
-      "fetched": "2026-12-21T09:16:02Z"
-    },
-    {
       "id": "cve:CVE-2026-156197",
       "type": "cve",
       "source": "NVD",
@@ -8693,50 +8573,6 @@
       "fetched": "2026-12-22T07:31:17Z"
     },
     {
-      "id": "cve:CVE-2026-124640",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-124640",
-      "status": "Received",
-      "published": "2026-12-20T20:38:52.560",
-      "last_modified": "2026-12-21T09:10:59.267",
-      "cvss": 8.1,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-94"
-      ],
-      "cpes": [],
-      "description": "The Backup and Staging by WP Time Capsule WordPress plugin before 1.22.30 does not escape the database connection details it writes into a PHP configuration file generated by a restore helper it copies into the web root during a restore, and that helper requires no authentication, allowing unauthenticated attackers who can make the site connect to a database server they control to execute arbitrary code on sites where a restore has been performed.",
-      "exploited": [],
-      "references": [
-        "https://wpscan.com/vulnerability/52cfcf78-a88b-4bb1-9b38-ff75abb18ebd/"
-      ],
-      "fetched": "2026-12-21T09:16:02Z"
-    },
-    {
-      "id": "cve:CVE-2026-129439",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-129439",
-      "status": "Received",
-      "published": "2026-12-20T20:44:18.987",
-      "last_modified": "2026-12-21T09:16:41.697",
-      "cvss": 8.1,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-287"
-      ],
-      "cpes": [],
-      "description": "The WP SAML Auth WordPress plugin before 2.3.5 does not ensure the signature validated on a SAML response covers the element the user identity is read from, allowing unauthenticated attackers to forge a response via signature wrapping and log in as any user, including administrators, when they can supply a single artifact signed by the configured identity provider.",
-      "exploited": [],
-      "references": [
-        "https://wpscan.com/vulnerability/934fa5f1-551d-47c5-9d56-8ba63502bf48/"
-      ],
-      "fetched": "2026-12-21T09:31:18Z"
-    },
-    {
       "id": "cve:CVE-2026-129145",
       "type": "cve",
       "source": "NVD",
@@ -10437,116 +10273,6 @@
       "fetched": "2026-12-22T06:31:18Z"
     },
     {
-      "id": "cve:CVE-2026-121634",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-121634",
-      "status": "Received",
-      "published": "2026-12-20T20:35:17.383",
-      "last_modified": "2026-12-21T09:07:18.660",
-      "cvss": 7.5,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N",
-      "cwe": [
-        "CWE-22"
-      ],
-      "cpes": [],
-      "description": "The Send PDF for Contact Form 7 WordPress plugin before 1.0.3.12 does not sanitise a value submitted with Contact Form 7 forms before using it to build the path of the PDF and CSV files it generates, which could allow unauthenticated attackers to write or overwrite PDF and CSV files in any directory the web server can write to.",
-      "exploited": [],
-      "references": [
-        "https://wpscan.com/vulnerability/ae38cd98-3022-4b90-930f-36239392d296/"
-      ],
-      "fetched": "2026-12-21T09:16:02Z"
-    },
-    {
-      "id": "cve:CVE-2026-121859",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-121859",
-      "status": "Received",
-      "published": "2026-12-20T20:35:32.020",
-      "last_modified": "2026-12-21T09:07:34.090",
-      "cvss": 7.5,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-79"
-      ],
-      "cpes": [],
-      "description": "The Event Tickets with Ticket Scanner WordPress plugin before 3.5.0 does not sanitise and escape per-ticket attendee details supplied during checkout before displaying them on the public ticket page, the ticket scanner and the admin ticket view, allowing unauthenticated users to perform Stored Cross-Site Scripting attacks against administrators and ticket holders.",
-      "exploited": [],
-      "references": [
-        "https://wpscan.com/vulnerability/82f19be6-83b8-4658-8b68-c97b76290e00/"
-      ],
-      "fetched": "2026-12-21T09:16:02Z"
-    },
-    {
-      "id": "cve:CVE-2026-121867",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-121867",
-      "status": "Received",
-      "published": "2026-12-20T20:35:32.680",
-      "last_modified": "2026-12-21T09:07:34.720",
-      "cvss": 7.5,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-79"
-      ],
-      "cpes": [],
-      "description": "The GIGA Slider WordPress plugin before 1.0.1 does not check authorization on, sanitise, or escape the video slide thumbnail URLs it accepts from any visitor, allowing unauthenticated attackers to store arbitrary JavaScript in a slider that executes for every visitor viewing it, including administrators.",
-      "exploited": [],
-      "references": [
-        "https://wpscan.com/vulnerability/67464c7e-bfc1-4f30-b72c-3b8c14dbdeb9/"
-      ],
-      "fetched": "2026-12-21T09:16:02Z"
-    },
-    {
-      "id": "cve:CVE-2026-135447",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-135447",
-      "status": "Received",
-      "published": "2026-12-20T20:52:23.123",
-      "last_modified": "2026-12-21T09:25:13.773",
-      "cvss": 7.5,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-287"
-      ],
-      "cpes": [],
-      "description": "The AJAX Auth  WordPress plugin before 4.6.2 does not limit, throttle or invalidate failed attempts at its emailed two-factor verification code, allowing an attacker who already knows a user's password to brute-force the six-digit code and log in as that user, including administrators, bypassing two-factor authentication.",
-      "exploited": [],
-      "references": [
-        "https://wpscan.com/vulnerability/a854c5b3-e826-4938-be98-f884632411ef/"
-      ],
-      "fetched": "2026-12-21T09:31:18Z"
-    },
-    {
-      "id": "cve:CVE-2026-135448",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-135448",
-      "status": "Received",
-      "published": "2026-12-20T20:52:23.220",
-      "last_modified": "2026-12-21T09:25:13.920",
-      "cvss": 7.5,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-287"
-      ],
-      "cpes": [],
-      "description": "The AJAX Auth  WordPress plugin before 4.6.2 does not require the pending second factor to be completed before letting the account holder register a new passkey during a two-factor login, allowing an attacker who knows a user's password to add their own passkey to that account and then log in with it, bypassing the user's existing second factor (up to administrator account takeover), when passkeys are enabled as a two-factor method, which is not the default.",
-      "exploited": [],
-      "references": [
-        "https://wpscan.com/vulnerability/4acc492a-f4dd-4b30-ab44-386849bc868c/"
-      ],
-      "fetched": "2026-12-21T09:31:18Z"
-    },
-    {
       "id": "cve:CVE-2026-134184",
       "type": "cve",
       "source": "NVD",
@@ -11804,50 +11530,6 @@
       "fetched": "2026-12-22T03:31:21Z"
     },
     {
-      "id": "cve:CVE-2026-132076",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-132076",
-      "status": "Received",
-      "published": "2026-12-20T20:48:21.733",
-      "last_modified": "2026-12-21T09:21:00.573",
-      "cvss": 7.2,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-94"
-      ],
-      "cpes": [],
-      "description": "The JetHost Total Care  WordPress plugin before 2.5.2 does not properly sanitise and escape some of its settings before writing them to the wp-config.php file, allowing users with the administrator role on a site of a multisite network to inject arbitrary PHP code that is executed across the whole network.",
-      "exploited": [],
-      "references": [
-        "https://wpscan.com/vulnerability/09080a46-db40-4b47-a9cf-d89aba592b2a/"
-      ],
-      "fetched": "2026-12-21T09:31:18Z"
-    },
-    {
-      "id": "cve:CVE-2026-136709",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-136709",
-      "status": "Received",
-      "published": "2026-12-20T20:53:55.260",
-      "last_modified": "2026-12-21T09:26:48.523",
-      "cvss": 7.2,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-94"
-      ],
-      "cpes": [],
-      "description": "The Ajax Load More  WordPress plugin before 8.0.3 does not restrict the saving of repeater templates, which are written as PHP files to a publicly reachable directory, to users who are allowed to edit code, and does not honour its own option for disabling template editing when saving, allowing an administrator of a single subsite on a multisite network to execute arbitrary code on the server and take over the whole network.",
-      "exploited": [],
-      "references": [
-        "https://wpscan.com/vulnerability/2c042b0f-176d-43cc-b0f0-03b067ec9dd7/"
-      ],
-      "fetched": "2026-12-21T09:31:18Z"
-    },
-    {
       "id": "cve:CVE-2026-20961",
       "type": "cve",
       "source": "NVD",
@@ -12320,26 +12002,29 @@
       "fetched": "2026-12-22T03:31:21Z"
     },
     {
-      "id": "cve:CVE-2026-121487",
+      "id": "cve:CVE-2026-157106",
       "type": "cve",
       "source": "NVD",
-      "cve_id": "CVE-2026-121487",
+      "cve_id": "CVE-2026-157106",
       "status": "Received",
-      "published": "2026-12-20T20:35:03.613",
-      "last_modified": "2026-12-21T09:07:04.433",
+      "published": "2026-12-22T09:18:04.683",
+      "last_modified": "2026-12-22T09:18:04.683",
       "cvss": 7.1,
       "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:H/A:N",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
       "cwe": [
-        "CWE-352"
+        "CWE-200",
+        "CWE-862"
       ],
       "cpes": [],
-      "description": "The Ninja Job Board WordPress plugin before 2.0.0 does not have CSRF checks in its administrative actions, which could allow attackers to make logged in admins permanently delete, overwrite or publish arbitrary posts and pages, as well as change Ninja Job Board WordPress plugin before 2.0.0 forms, applications and settings, via a CSRF attack.",
+      "description": "In the Ultimate Member WordPress plugin, administrators can restrict a profile field to its owner using the Privacy options \"profile owner plus users who can edit members\" or \"profile owner plus specific roles\". The file download endpoint (/um-download/... or ?um_action=download) does not enforce these restrictions. Any authenticated user with the Subscriber role can therefore download files that other members uploaded to such fields, such as ID scans or contracts.\n\nNo fix is currently available.",
       "exploited": [],
       "references": [
-        "https://wpscan.com/vulnerability/e868e4d7-0280-4069-8764-2066b2ae7f09/"
+        "https://ultimatemember.com/",
+        "https://wordpress.org/plugins/ultimate-member/",
+        "https://www.tenable.com/security/research/tra-2026-77"
       ],
-      "fetched": "2026-12-21T09:16:02Z"
+      "fetched": "2026-12-22T09:31:31Z"
     },
     {
       "id": "cve:CVE-2026-142001",
@@ -14034,8 +13719,8 @@
     }
   ],
   "counts": {
-    "news": 38,
-    "cve": 523,
+    "news": 39,
+    "cve": 508,
     "osv": 7
   },
   "briefings": []
