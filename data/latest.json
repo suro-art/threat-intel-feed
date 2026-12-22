@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T07:16:01Z",
+  "generated": "2026-12-22T07:31:17Z",
   "window_hours": 24,
   "news": [
     {
@@ -3883,6 +3883,31 @@
         "https://www.vulncheck.com/advisories/opensign-before-3.3.0-missing-authentication-via-addadmin-cloud-function"
       ],
       "fetched": "2026-12-22T03:31:21Z"
+    },
+    {
+      "id": "cve:CVE-2026-135115",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-135115",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-22T07:18:15.970",
+      "last_modified": "2026-12-22T07:18:16.633",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-287"
+      ],
+      "cpes": [],
+      "description": "An **authentication bypass** issue has been found in the gensec_ncalrpc_update_internal function in auth/gensec/ncalrpc.c of the local RPC authentication in the **Samba** package. Samba grants NT AUTHORITY\\SYSTEM when the caller’s Unix socket path is /root/ncalrpc_as_system. It records that path for a peer whose user id is the server’s own, and it leaves every other peer’s bind path unchanged. A low-privileged local attacker or user who can create a private mount namespace binds a socket at that path and connects to Samba’s local RPC socket. On an Active Directory domain controller, the directory then accepts that session’s reads, changes, and deletes. On a file server, the session can read local account password hashes and change local accounts, the registry, and share configuration. This discloses directory data and local account password hashes. The attacker can change or delete directory objects and, on a file server, local accounts, the registry, and share configuration. The attacker can make the directory unavailable, and can end current file-service client connections.",
+      "exploited": [],
+      "references": [
+        "https://access.redhat.com/security/cve/CVE-2026-135115",
+        "https://bugzilla.redhat.com/show_bug.cgi?id=2583118",
+        "https://bugzilla.samba.org/show_bug.cgi?id=16505",
+        "https://www.samba.org/samba/security/CVE-2026-135115.html"
+      ],
+      "fetched": "2026-12-22T07:31:17Z"
     },
     {
       "id": "cve:CVE-2026-121488",
@@ -8667,6 +8692,29 @@
       ],
       "fetched": "2026-12-22T00:45:59Z",
       "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-156494",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-156494",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-22T07:18:20.027",
+      "last_modified": "2026-12-22T07:18:20.513",
+      "cvss": 8.1,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H",
+      "cwe": [
+        "CWE-787"
+      ],
+      "cpes": [],
+      "description": "A flaw was found in bluez. An attacker within Bluetooth range can trigger a heap-based buffer overflow during Audio/Video Remote Control Profile (AVRCP) browsing response processing due to missing buffer size validation. Successful exploitation can crash the Bluetooth service, leading to a denial of service, or potentially allow arbitrary code execution.",
+      "exploited": [],
+      "references": [
+        "https://access.redhat.com/security/cve/CVE-2026-156494",
+        "https://bugzilla.redhat.com/show_bug.cgi?id=2604055"
+      ],
+      "fetched": "2026-12-22T07:31:17Z"
     },
     {
       "id": "cve:CVE-2026-100742",
@@ -14275,7 +14323,7 @@
   ],
   "counts": {
     "news": 38,
-    "cve": 534,
+    "cve": 536,
     "osv": 7
   },
   "briefings": []
