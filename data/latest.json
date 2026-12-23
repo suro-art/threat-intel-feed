@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T16:46:04Z",
+  "generated": "2026-12-23T17:01:39Z",
   "window_hours": 24,
   "news": [
     {
@@ -313,35 +313,40 @@
       "fetched": "2026-12-23T15:46:00Z"
     },
     {
-      "id": "news:bf5cae539fd59ecf",
+      "id": "news:b3c8df720cee7c15",
       "type": "news",
-      "source": "BleepingComputer",
-      "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
-      "url": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
-      "published": "2026-12-22T16:32:08Z",
-      "summary": "Threat actors flooded the top of Vercel's skills.sh rankings with thousands of malicious AI agent skills designed to deliver Windows malware that steals browser data, cryptocurrency wallets, and Steam and Roblox sessions. [...]",
+      "source": "The Hacker News",
+      "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
+      "url": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
+      "published": "2026-12-23T16:50:51Z",
+      "summary": "Cybersecurity researchers have disclosed details of a large WhatsApp account-theft operation targeting small and medium businesses in the Asia-Pacific region, particularly in Southeast Asia. \"Via a single corrupted agent, a single or small group of threat actors are taking over corporate WhatsApp accounts, sending fake invoices to customers and stealing further email, cloud and bank account",
       "exploited": [],
-      "tags": [
-        "Security",
-        "Artificial Intelligence"
-      ],
-      "fetched": "2026-12-22T16:46:23Z"
+      "tags": [],
+      "fetched": "2026-12-23T17:01:39Z"
     },
     {
-      "id": "news:808ad79b14a0c0f7",
+      "id": "news:a4d4fba3af4d839c",
       "type": "news",
-      "source": "SecurityWeek",
-      "title": "Hackers Accessed Data of 26.5 Million Yazio Users",
-      "url": "https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users/",
-      "published": "2026-12-22T16:33:51Z",
-      "summary": "Hackers breached the company’s internal systems and accessed names, email addresses, and nutrition and fitness profile information. The post Hackers Accessed Data of 26.5 Million Yazio Users appeared first on SecurityWeek .",
+      "source": "The Hacker News",
+      "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
+      "url": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
+      "published": "2026-12-23T16:09:00Z",
+      "summary": "A critical flaw in MongoDB Ops Manager lets an attacker without a login set the password of another local user account, including the Global Owner, the management console's most privileged account. MongoDB disclosed the flaw, tracked as CVE-2026-155101, yesterday and says it affects installations that let new users register themselves, a setting the company calls the default. Ops Manager is",
       "exploited": [],
-      "tags": [
-        "Data Breaches",
-        "data breach",
-        "Yazio"
-      ],
-      "fetched": "2026-12-22T16:46:23Z"
+      "tags": [],
+      "fetched": "2026-12-23T17:01:39Z"
+    },
+    {
+      "id": "news:d78b3bbefb5efd4d",
+      "type": "news",
+      "source": "Wiz",
+      "title": "Cyber Incident Velocity in the Age of AI-Enabled Attackers",
+      "url": "https://www.wiz.io/blog/ai-cyber-incident-trends-data",
+      "published": "2026-12-23T16:46:14Z",
+      "summary": "Vetting the AI-powered attack surge with Wiz Research & CIRT telemetry, public data, and AI capability release timelines.",
+      "exploited": [],
+      "tags": [],
+      "fetched": "2026-12-23T17:01:39Z"
     },
     {
       "id": "news:35e1cd5d2b594720",
@@ -3042,40 +3047,6 @@
         "https://lists.libreplanet.org/archive/html/emacs-diffs/2026-05/msg00314.html"
       ],
       "fetched": "2026-12-23T16:31:36Z"
-    },
-    {
-      "id": "cve:CVE-2026-135314",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-135314",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:22:29.687",
-      "last_modified": "2026-12-22T16:38:15.917",
-      "cvss": 8.8,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-822"
-      ],
-      "cpes": [
-        "microsoft:windows_10_1809",
-        "microsoft:windows_10_21h2",
-        "microsoft:windows_10_22h2",
-        "microsoft:windows_11_24h2",
-        "microsoft:windows_11_25h2",
-        "microsoft:windows_11_26h1",
-        "microsoft:windows_11_26h2",
-        "microsoft:windows_server_2019",
-        "microsoft:windows_server_2022",
-        "microsoft:windows_server_2025"
-      ],
-      "description": "Untrusted pointer dereference in Windows Storage Spaces Controller allows an unauthorized attacker to execute code over a network.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135314"
-      ],
-      "fetched": "2026-12-22T16:46:23Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
       "id": "cve:CVE-2026-116655",
@@ -6140,34 +6111,6 @@
       "fetched": "2026-12-23T16:31:36Z"
     },
     {
-      "id": "cve:CVE-2026-124137",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-124137",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:20:11.557",
-      "last_modified": "2026-12-22T16:32:04.517",
-      "cvss": 8.1,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-416"
-      ],
-      "cpes": [
-        "microsoft:windows_server_2016",
-        "microsoft:windows_server_2019",
-        "microsoft:windows_server_2022",
-        "microsoft:windows_server_2025"
-      ],
-      "description": "Use after free in Windows Deployment Services allows an unauthorized attacker to execute code over a network.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124137"
-      ],
-      "fetched": "2026-12-22T16:46:23Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
-    },
-    {
       "id": "cve:CVE-2026-128005",
       "type": "cve",
       "source": "NVD",
@@ -6842,71 +6785,6 @@
         "https://github.com/rsyslog/rsyslog/security/advisories/GHSA-2vfx-pj53-8x2c"
       ],
       "fetched": "2026-12-23T16:31:36Z"
-    },
-    {
-      "id": "cve:CVE-2026-125557",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-125557",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:20:34.533",
-      "last_modified": "2026-12-22T16:31:26.753",
-      "cvss": 7.8,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-122"
-      ],
-      "cpes": [
-        "microsoft:windows_10_1607",
-        "microsoft:windows_10_1809",
-        "microsoft:windows_10_21h2",
-        "microsoft:windows_10_22h2",
-        "microsoft:windows_11_24h2",
-        "microsoft:windows_11_25h2",
-        "microsoft:windows_11_26h1",
-        "microsoft:windows_11_26h2",
-        "microsoft:windows_server_2016",
-        "microsoft:windows_server_2019",
-        "microsoft:windows_server_2022",
-        "microsoft:windows_server_2025"
-      ],
-      "description": "Heap-based buffer overflow in Windows Installer allows an authorized attacker to elevate privileges locally.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125557"
-      ],
-      "fetched": "2026-12-22T16:46:23Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
-    },
-    {
-      "id": "cve:CVE-2026-135315",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-135315",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:22:29.883",
-      "last_modified": "2026-12-22T16:32:32.657",
-      "cvss": 7.8,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-125"
-      ],
-      "cpes": [
-        "microsoft:windows_11_24h2",
-        "microsoft:windows_11_25h2",
-        "microsoft:windows_11_26h1",
-        "microsoft:windows_11_26h2",
-        "microsoft:windows_server_2025"
-      ],
-      "description": "Out-of-bounds read in Windows Storage Port Driver allows an authorized attacker to elevate privileges locally.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135315"
-      ],
-      "fetched": "2026-12-22T16:46:23Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
       "id": "cve:CVE-2026-151779",
@@ -10012,42 +9890,6 @@
         "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135309"
       ],
       "fetched": "2026-12-23T16:15:59Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
-    },
-    {
-      "id": "cve:CVE-2026-135313",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-135313",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:22:29.463",
-      "last_modified": "2026-12-22T16:39:06.733",
-      "cvss": 7.5,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
-      "cwe": [
-        "CWE-125"
-      ],
-      "cpes": [
-        "microsoft:windows_10_1607",
-        "microsoft:windows_10_1809",
-        "microsoft:windows_10_21h2",
-        "microsoft:windows_10_22h2",
-        "microsoft:windows_11_24h2",
-        "microsoft:windows_11_25h2",
-        "microsoft:windows_11_26h1",
-        "microsoft:windows_11_26h2",
-        "microsoft:windows_server_2016",
-        "microsoft:windows_server_2019",
-        "microsoft:windows_server_2022",
-        "microsoft:windows_server_2025"
-      ],
-      "description": "Out-of-bounds read in Windows Message Queuing allows an unauthorized attacker to deny service over a network.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135313"
-      ],
-      "fetched": "2026-12-22T16:46:23Z",
       "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
@@ -14073,8 +13915,8 @@
     }
   ],
   "counts": {
-    "news": 37,
-    "cve": 509,
+    "news": 38,
+    "cve": 504,
     "osv": 18
   },
   "briefings": []
