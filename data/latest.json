@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T10:16:06Z",
+  "generated": "2026-12-23T10:31:24Z",
   "window_hours": 24,
   "news": [
     {
@@ -7171,6 +7171,28 @@
       "fetched": "2026-12-23T06:31:19Z"
     },
     {
+      "id": "cve:CVE-2026-126058",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-126058",
+      "status": "Received",
+      "published": "2026-12-23T10:18:28.953",
+      "last_modified": "2026-12-23T10:18:28.953",
+      "cvss": 8.3,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:H/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:Clear",
+      "cwe": [
+        "CWE-862"
+      ],
+      "cpes": [],
+      "description": "A Missing Authorization vulnerability in Google Cloud Managed Service for Apache Spark prior to 2026-10-24 on Google Cloud Platform allows an authenticated attacker to read unauthorized session template configurations, including sensitive runtime properties, from other projects via a crafted session creation request.\n\n\nThis vulnerability was patched on 24 October 2026, and no customer action is needed.",
+      "exploited": [],
+      "references": [
+        "https://docs.cloud.google.com/managed-spark/docs/release-notes#December_07_2026"
+      ],
+      "fetched": "2026-12-23T10:31:24Z"
+    },
+    {
       "id": "cve:CVE-2026-154712",
       "type": "cve",
       "source": "NVD",
@@ -8117,6 +8139,29 @@
       "fetched": "2026-12-22T20:31:17Z"
     },
     {
+      "id": "cve:CVE-2026-139082",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-139082",
+      "status": "Received",
+      "published": "2026-11-30T14:18:15.883",
+      "last_modified": "2026-12-23T10:18:30.087",
+      "cvss": 8.0,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:A/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [],
+      "cpes": [],
+      "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nBluetooth: L2CAP: hold conn->lock for __l2cap_ecred_conn_rsp_defer\n\n__l2cap_ecred_conn_rsp_defer() > __l2cap_chan_list_id() accesses\nconn->chan_l which is guarded by conn->lock. The lock fails to be held\nwhen calling from l2cap_sock.c.\n\nFix by using l2cap_chan_conn_lock(), and taking the locks in required\norder l2cap_conn::lock > l2cap_chan::lock > sk.  Leave fast path with\nsk->sk_state precheck.  Move the L2CAP defer handling to\nl2cap_sock_defer().\n\nThe code should also take l2cap_chan_lock() for sibling channels, but\nthat needs separate fix due to lock nesting.",
+      "exploited": [],
+      "references": [
+        "https://git.kernel.org/stable/c/32d86e048d8efedb7aa6cbbd3c36c3c435401c92",
+        "https://git.kernel.org/stable/c/878dd63b28288fb36acc187e27b7d4f86ffdaac7",
+        "https://git.kernel.org/stable/c/920983ddbb607445e1b5730229f1ab66d9ec7c83"
+      ],
+      "fetched": "2026-12-23T10:31:24Z",
+      "changes": "416baaa9-dc9f-4396-8d5f-8c081fb06d67 CVE Modified: added Affected, Reference"
+    },
+    {
       "id": "cve:CVE-2026-47608",
       "type": "cve",
       "source": "NVD",
@@ -8325,6 +8370,29 @@
         "https://git.kernel.org/stable/c/a91d60d1dd521b905130b7d9a1cc1c2a581c02d3"
       ],
       "fetched": "2026-12-23T06:31:19Z"
+    },
+    {
+      "id": "cve:CVE-2026-139085",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-139085",
+      "status": "Received",
+      "published": "2026-11-30T14:18:16.300",
+      "last_modified": "2026-12-23T10:18:30.503",
+      "cvss": 7.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [],
+      "cpes": [],
+      "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nBluetooth: L2CAP: fix race condition in l2cap_sock_shutdown()\n\nl2cap_sock_shutdown() has the race condition\n\n    [Task 1]                      [Task 2]\n    l2cap_sock_shutdown           l2cap_sock_connect\n      l2cap_chan_lock               l2cap_chan_connect\n      conn = ... /* == NULL*/\n      l2cap_chan_unlock ------------> l2cap_chan_lock\n      if (conn) /* false */\n                                      __l2cap_chan_add(conn, chan)\n      l2cap_chan_lock <-------------- l2cap_chan_unlock\n      l2cap_chan_close /* chan->conn->lock not held! */\n\nconn->lock protects conn->chan_l and is not properly held here.\n\nUse the l2cap_chan_close_unlocked() helper that ensures conn->lock is\nheld for l2cap_chan_close().",
+      "exploited": [],
+      "references": [
+        "https://git.kernel.org/stable/c/6dbe2ac00eb330be99898cd390be883221d6d156",
+        "https://git.kernel.org/stable/c/79ff49a72c06abdf76872dccc687e2a83c4f407f",
+        "https://git.kernel.org/stable/c/d087cfe0c3896c092dc88d95b6512f368dac8888"
+      ],
+      "fetched": "2026-12-23T10:31:24Z",
+      "changes": "416baaa9-dc9f-4396-8d5f-8c081fb06d67 CVE Modified: added Affected, Reference"
     },
     {
       "id": "cve:CVE-2026-85041",
@@ -15546,7 +15614,7 @@
   ],
   "counts": {
     "news": 76,
-    "cve": 536,
+    "cve": 539,
     "osv": 18
   },
   "briefings": []
