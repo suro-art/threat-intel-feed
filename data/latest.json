@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T18:16:03Z",
+  "generated": "2026-12-23T18:31:36Z",
   "window_hours": 24,
   "news": [
     {
@@ -363,30 +363,6 @@
       "fetched": "2026-12-23T17:46:06Z"
     },
     {
-      "id": "news:103d800d193f97bd",
-      "type": "news",
-      "source": "The Hacker News",
-      "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
-      "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
-      "published": "2026-12-22T17:42:41Z",
-      "summary": "The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of hashed account passwords, the organization said yesterday. The attacker got in late last week and moved through internal systems for 32 hours before being cut off. The attacker also read or",
-      "exploited": [],
-      "tags": [],
-      "fetched": "2026-12-22T18:31:23Z"
-    },
-    {
-      "id": "news:4ec7d1bac5d1045a",
-      "type": "news",
-      "source": "The Hacker News",
-      "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
-      "url": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
-      "published": "2026-12-22T17:31:20Z",
-      "summary": "Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even with multi-factor authentication (MFA) enabled. The discovery, reported by ZeroBEC, comes after it identified a phishing campaign on December 11, 2026, disguised as an Adobe Sign request lure",
-      "exploited": [],
-      "tags": [],
-      "fetched": "2026-12-22T18:31:23Z"
-    },
-    {
       "id": "news:93602a7abf7a5d91",
       "type": "news",
       "source": "BleepingComputer",
@@ -527,6 +503,66 @@
   ],
   "cve": [
     {
+      "id": "kev:CVE-2026-156442",
+      "type": "kev",
+      "source": "CISA KEV",
+      "cve_id": "CVE-2026-156442",
+      "vendor": "Quantum",
+      "product": "CatDV",
+      "title": "Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
+      "date_added": "2026-12-23",
+      "due_date": "2026-12-26",
+      "ransomware_use": "Unknown",
+      "description": "Quantum CatDV Server contains an improper neutralization of special elements used in an SQL command vulnerability that allows a highly privileged authenticated user to impact application confidentiality and integrity over the network.",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "fetched": "2026-12-23T18:31:36Z"
+    },
+    {
+      "id": "kev:CVE-2026-156441",
+      "type": "kev",
+      "source": "CISA KEV",
+      "cve_id": "CVE-2026-156441",
+      "vendor": "Quantum",
+      "product": "CatDV",
+      "title": "Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
+      "date_added": "2026-12-23",
+      "due_date": "2026-12-26",
+      "ransomware_use": "Unknown",
+      "description": "Quantum CatDV Server contains a missing authentication for critical function vulnerability that allows a remote unauthenticated attacker to create a user account, including an administrator account, and use the account to obtain authenticated access to the application.",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "fetched": "2026-12-23T18:31:36Z"
+    },
+    {
+      "id": "kev:CVE-2026-125615",
+      "type": "kev",
+      "source": "CISA KEV",
+      "cve_id": "CVE-2026-125615",
+      "vendor": "Six Apart",
+      "product": "Movable Type",
+      "title": "Six Apart Movable Type OS Command Injection Vulnerability",
+      "date_added": "2026-12-23",
+      "due_date": "2026-12-26",
+      "ransomware_use": "Unknown",
+      "description": "Six Apart Movable Type contains an OS command injection vulnerability in mt-wizard.cgi that allows an unauthenticated remote attacker to execute arbitrary operating system commands by sending a specially crafted request.",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "fetched": "2026-12-23T18:31:36Z"
+    },
+    {
+      "id": "kev:CVE-2026-144980",
+      "type": "kev",
+      "source": "CISA KEV",
+      "cve_id": "CVE-2026-144980",
+      "vendor": "Six Apart",
+      "product": "Movable Type",
+      "title": "Six Apart Movable Type Observable Discrepancy Vulnerability",
+      "date_added": "2026-12-23",
+      "due_date": "2026-12-26",
+      "ransomware_use": "Unknown",
+      "description": "Six Apart Movable Type contains an observable discrepancy vulnerability in its Data API that allows a remote, unauthenticated attacker to obtain sensitive information through list endpoints.",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "fetched": "2026-12-23T18:31:36Z"
+    },
+    {
       "id": "kev:CVE-2026-138442",
       "type": "kev",
       "source": "CISA KEV",
@@ -623,30 +659,6 @@
       "fetched": "2026-12-23T16:31:36Z"
     },
     {
-      "id": "cve:CVE-2026-102659",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-102659",
-      "status": "Deferred",
-      "published": "2026-12-22T18:19:21.147",
-      "last_modified": "2026-12-22T18:19:21.580",
-      "cvss": 10.0,
-      "severity": "CRITICAL",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-1392"
-      ],
-      "cpes": [],
-      "description": "Pheditor is a single-file editor and file manager written in PHP. In versions 2.0.1 and earlier, Pheditor's forced password-change flow checks whether the stored administrator password is still the default but does not verify the current password supplied by the requester. On an instance still using the default, an unauthenticated attacker can replace the administrator password and obtain an authenticated session without knowing the existing password. Instances no longer using the default do not meet the stated prerequisite. Version 2.0.8 fixes the issue.",
-      "exploited": [],
-      "references": [
-        "https://github.com/pheditor/pheditor/commit/0978bcda644832b67357340e2f271e32d86fdf86",
-        "https://github.com/pheditor/pheditor/releases/tag/2.0.8",
-        "https://github.com/pheditor/pheditor/security/advisories/GHSA-f25v-x6vr-962g"
-      ],
-      "fetched": "2026-12-22T18:31:23Z"
-    },
-    {
       "id": "cve:CVE-2026-102738",
       "type": "cve",
       "source": "NVD",
@@ -669,28 +681,6 @@
         "https://github.com/ZoeyVid/NPMplus/security/advisories/GHSA-wj85-328x-ww6r"
       ],
       "fetched": "2026-12-22T21:31:18Z"
-    },
-    {
-      "id": "cve:CVE-2026-121278",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-121278",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-22T18:19:26.053",
-      "last_modified": "2026-12-22T18:19:26.220",
-      "cvss": 9.9,
-      "severity": "CRITICAL",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-22"
-      ],
-      "cpes": [],
-      "description": "Adobe Experience Manager is affected by an Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') vulnerability that could result in arbitrary code execution in the context of the current user. A low-privileged attacker could exploit this vulnerability to execute arbitrary code. Exploitation of this issue does not require user interaction. Scope is changed.",
-      "exploited": [],
-      "references": [
-        "https://www.adobe.com/trust/security/products/experience-manager/apsb26-199.html"
-      ],
-      "fetched": "2026-12-22T18:31:23Z"
     },
     {
       "id": "cve:CVE-2026-119015",
@@ -943,51 +933,6 @@
       "fetched": "2026-12-23T16:31:36Z"
     },
     {
-      "id": "cve:CVE-2026-127107",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-127107",
-      "status": "Deferred",
-      "published": "2026-12-22T18:19:26.377",
-      "last_modified": "2026-12-22T18:19:26.527",
-      "cvss": 9.8,
-      "severity": "CRITICAL",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-653",
-        "CWE-917"
-      ],
-      "cpes": [],
-      "description": "Improper isolation or compartmentalization, Improper neutralization of special elements used in an expression language statement ('expression language injection') vulnerability in Apache Syncope.\n\n\n\nAn administrator with adequate entitlements can import arbitrary BPMN process definitions via the REST API and then start the process. When a BPMN process containing a malicious delegate expression is imported and started, the expression is executed directly on the server, with no sandbox.\n\nThis issue affects Apache Syncope: from 4.0.0-M0 through 4.0.9, from 4.1.0-M0 through 4.1.4.\n\n\n\nUsers are recommended to upgrade to version 4.1.5, which fix this issue by rejecting BPMN definitions including invalid UEL expressions.",
-      "exploited": [],
-      "references": [
-        "https://lists.apache.org/thread.html/2spjtdbx3otgx0cnf2hc160c55509f5b"
-      ],
-      "fetched": "2026-12-22T18:31:23Z"
-    },
-    {
-      "id": "cve:CVE-2026-135104",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-135104",
-      "status": "Deferred",
-      "published": "2026-12-22T18:19:29.683",
-      "last_modified": "2026-12-22T18:19:29.863",
-      "cvss": 9.8,
-      "severity": "CRITICAL",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-89"
-      ],
-      "cpes": [],
-      "description": "Improper neutralization of special elements used in a Cypher query vulnerability in Apache Syncope with Neo4j persistence.\n\n\n\nWhen a search value ends with a backslash, the character escapes the closing double quote in the generated Cypher query, resulting in an unterminated string literal. This vulnerability can lead to query corruption or potential Cypher injection in Neo4j-backed persistence layers.\n\nThis issue affects Apache Syncope: from 4.0.8 through 4.0.9, from 4.1.3 through 4.1.4.\n\n\n\nUsers are recommended to upgrade to version 4.1.5, which fixes the issue.",
-      "exploited": [],
-      "references": [
-        "https://lists.apache.org/thread.html/mxwxw5pl1tmskq1x5wpt5jt6yr8q70od"
-      ],
-      "fetched": "2026-12-22T18:31:23Z"
-    },
-    {
       "id": "cve:CVE-2026-107233",
       "type": "cve",
       "source": "NVD",
@@ -1206,28 +1151,6 @@
       ],
       "fetched": "2026-12-22T21:31:18Z",
       "changes": "secalert CVE Modified: added Affected"
-    },
-    {
-      "id": "cve:CVE-2026-156447",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-156447",
-      "status": "Received",
-      "published": "2026-12-22T18:19:41.573",
-      "last_modified": "2026-12-22T18:19:41.573",
-      "cvss": 9.6,
-      "severity": "CRITICAL",
-      "vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-22"
-      ],
-      "cpes": [],
-      "description": "The file transfer service of Yealink Devices does not enforce path scope restrictions. An actor with valid credentials may read sensitive device information or overwrite files accessible within the privilege scope of the service process.",
-      "exploited": [],
-      "references": [
-        "https://www.yealink.com/en/trust-center/security-bulletins/arbitrary-file-read-and-write-vulnerability-in-file-transfer-of-yealink-devices"
-      ],
-      "fetched": "2026-12-22T18:31:23Z"
     },
     {
       "id": "cve:CVE-2026-19180",
@@ -1679,26 +1602,32 @@
       "fetched": "2026-12-23T17:31:17Z"
     },
     {
-      "id": "cve:CVE-2026-155101",
+      "id": "cve:CVE-2026-158987",
       "type": "cve",
       "source": "NVD",
-      "cve_id": "CVE-2026-155101",
-      "status": "Received",
-      "published": "2026-12-22T18:19:39.103",
-      "last_modified": "2026-12-22T18:19:39.103",
+      "cve_id": "CVE-2026-158987",
+      "status": "Deferred",
+      "published": "2026-12-23T18:19:26.753",
+      "last_modified": "2026-12-23T18:19:26.917",
       "cvss": 9.3,
       "severity": "CRITICAL",
       "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
       "cwe": [
-        "CWE-178"
+        "CWE-306"
       ],
       "cpes": [],
-      "description": "A Unicode case-handling mismatch in the password reset feature of MongoDB Ops Manager lets an unauthenticated party, on installations where self-registration is enabled (the default), set the password of another local user account, including the Global Owner. This may result in full administrative access to the Ops Manager installation, unauthorized reading and changing of data in every organization and project, and loss of access for the affected user.",
+      "description": "goshs 2.0.0 before 2.1.9 contains a missing authentication vulnerability in the Check() startup guard that allows unauthenticated attackers to reach command execution and catcher modes when basic auth credentials are empty. Attackers can target servers configured with a -b value of ':' or empty config credentials, sending command messages over the /?ws websocket to execute commands as the goshs user.",
       "exploited": [],
       "references": [
-        "https://jira.mongodb.org/browse/CLOUDP-483114"
+        "https://github.com/goshs-labs/goshs/blob/v2.1.8/config/config.go#L139",
+        "https://github.com/goshs-labs/goshs/blob/v2.1.8/httpserver/server.go#L128",
+        "https://github.com/goshs-labs/goshs/blob/v2.1.8/sanity/checks.go#L87-L99",
+        "https://github.com/goshs-labs/goshs/commit/73f99da3ada0533b51f9a95c2367e9d44725b1f8",
+        "https://github.com/goshs-labs/goshs/releases/tag/v2.1.9",
+        "https://github.com/goshs-labs/goshs/security/advisories/GHSA-q8c9-w8wx-m36c",
+        "https://www.vulncheck.com/advisories/goshs-2.0.0-before-2.1.9-missing-authentication-via-empty-basic-auth-credentials"
       ],
-      "fetched": "2026-12-22T18:31:23Z"
+      "fetched": "2026-12-23T18:31:36Z"
     },
     {
       "id": "cve:CVE-2026-149110",
@@ -2200,70 +2129,55 @@
       "fetched": "2026-12-23T16:31:36Z"
     },
     {
-      "id": "cve:CVE-2026-143863",
+      "id": "cve:CVE-2026-140326",
       "type": "cve",
       "source": "NVD",
-      "cve_id": "CVE-2026-143863",
+      "cve_id": "CVE-2026-140326",
       "status": "Deferred",
-      "published": "2026-12-22T18:19:35.030",
-      "last_modified": "2026-12-22T18:19:35.160",
+      "published": "2026-12-23T01:18:04.623",
+      "last_modified": "2026-12-23T18:19:16.887",
       "cvss": 9.1,
       "severity": "CRITICAL",
       "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
       "cwe": [
-        "CWE-863"
+        "CWE-176"
       ],
       "cpes": [],
-      "description": "Incorrect Authorization vulnerability in Apache Syncope.\n\n\n\nIt was found that, when updating a client application, Syncope did not verify that the item being changed already belonged to a realm the user was allowed to manage.\nA delegated administrator could therefore move such an item from a realm they do not control into their own realm and then reconfigure it. This could allow unauthorized access to sensitive setting.\nThis issue affects Apache Syncope: from 3.0.0-M0 through 3.0.16, from 4.0.0-M0 through 4.0.9, from 4.1.0-M0 through 4.1.4.\n\n\n\nUsers are recommended to upgrade to version 4.1.5 / 4.2.0, which fix the issue.",
+      "description": "CHI::Driver versions before 0.63 for Perl allow different keys to share a cache entry via inconsistent UTF-8 encoding in transform_key.\n\nCHI::Driver is the base class for all CHI cache drivers.\n\nA key is encoded as UTF-8 only when it contains a character above 0xFF, and any other string is used unchanged. A key with such a character therefore maps to the same entry as the Latin-1 string made of its UTF-8 bytes. For example, U+0121 and the two-character string U+00C4 U+00A1 are the same key.\n\nWhere keys are built from user-chosen strings such as account names, an attacker who picks a colliding name can read or overwrite another user's cached data.",
       "exploited": [],
       "references": [
-        "https://lists.apache.org/thread.html/63znrj9lc3v4mx99ldrw5zrszjs36rtt"
+        "https://github.com/jonswar/perl-chi/commit/8c988a9da5a62db9c64c9cd9ef57f751560ec941.patch",
+        "https://metacpan.org/release/ASB/CHI-0.63/changes"
       ],
-      "fetched": "2026-12-22T18:31:23Z"
+      "fetched": "2026-12-23T18:31:36Z"
     },
     {
-      "id": "cve:CVE-2026-152139",
+      "id": "cve:CVE-2026-158986",
       "type": "cve",
       "source": "NVD",
-      "cve_id": "CVE-2026-152139",
+      "cve_id": "CVE-2026-158986",
       "status": "Deferred",
-      "published": "2026-12-22T18:19:37.370",
-      "last_modified": "2026-12-22T18:19:37.533",
+      "published": "2026-12-23T18:19:26.550",
+      "last_modified": "2026-12-23T18:19:26.720",
       "cvss": 9.1,
       "severity": "CRITICAL",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+      "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
       "cwe": [
-        "CWE-347"
+        "CWE-836"
       ],
       "cpes": [],
-      "description": "Improper verification of cryptographic signature vulnerability in Apache Syncope.\n\n\n\nApache Syncope's MSEntraJWTSSOProvider resolves a JWT to the configured internal user even when the token's audience does not include the configured Microsoft Entra application ID or when its iat, nbf, or exp claims are missing or outside the permitted validity period. An attacker possessing a valid Microsoft Entra token issued for another application in the same tenant can authenticate to Syncope as the configured user, access or modify their own account resources, and exercise any delegated entitlements.\nThis issue affects Apache Syncope: from 3.0.0-M0 through 3.0.16, from 4.0.0-M0 through 4.0.9, from 4.1.0-M0 through 4.1.4.\n\n\n\nUsers are recommended to upgrade to versions 4.1.5 / 4.2.0, which fix the issue.",
+      "description": "goshs 2.0.0 before 2.1.9 contains an authentication bypass vulnerability that allows unauthenticated attackers to log in by supplying the stored bcrypt hash as the password. Attackers who obtain the hash from startup logs, process command lines, or config files can authenticate over FTP, SFTP or SMB to read and write files in the served directory.",
       "exploited": [],
       "references": [
-        "https://lists.apache.org/thread.html/o1cx9pyt58vb3x8krzy9by77x5onqr8p"
+        "https://github.com/goshs-labs/goshs/blob/v2.1.8/ftpserver/ftpserver.go#L123-L132",
+        "https://github.com/goshs-labs/goshs/blob/v2.1.8/sftpserver/sftpserver.go#L116",
+        "https://github.com/goshs-labs/goshs/blob/v2.1.8/smbserver/server.go#L720-L730",
+        "https://github.com/goshs-labs/goshs/commit/e661f878e6be31dbdbdcd4405332e882eff330fc",
+        "https://github.com/goshs-labs/goshs/releases/tag/v2.1.9",
+        "https://github.com/goshs-labs/goshs/security/advisories/GHSA-qjjr-pc25-pj69",
+        "https://www.vulncheck.com/advisories/goshs-2.0.0-before-2.1.9-authentication-bypass-via-bcrypt-hash-on-ftp-sftp-smb"
       ],
-      "fetched": "2026-12-22T18:31:23Z"
-    },
-    {
-      "id": "cve:CVE-2026-154895",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-154895",
-      "status": "Deferred",
-      "published": "2026-12-22T18:19:38.490",
-      "last_modified": "2026-12-22T18:19:38.653",
-      "cvss": 9.1,
-      "severity": "CRITICAL",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
-      "cwe": [
-        "CWE-639"
-      ],
-      "cpes": [],
-      "description": "Authorization bypass through User-Controlled key vulnerability in Apache Syncope.\n\n\n\nA delegated administrator with adequate entitlement for a realm can submit an External Resource update request that references a Connector belonging to another realm. The update request could reassign an ExternalResource to a foreign-realm connector, bypassing Realm-based delegated administration restrictions.\nThis issue affects Apache Syncope: from 3.0.0-M0 through 3.0.16, from 4.0.0-M0 through 4.0.9, from 4.1.0-M0mod through 4.1.4.\n\n\n\nUsers are recommended to upgrade to versions 4.1.5 / 4.2.0, which fix the issue.",
-      "exploited": [],
-      "references": [
-        "https://lists.apache.org/thread.html/xmf8szk77ro4qzw9rrdzpcv8nyrpm0b8"
-      ],
-      "fetched": "2026-12-22T18:31:23Z"
+      "fetched": "2026-12-23T18:31:36Z"
     },
     {
       "id": "cve:CVE-2026-107760",
@@ -3160,13 +3074,35 @@
       "fetched": "2026-12-23T17:31:17Z"
     },
     {
-      "id": "cve:CVE-2026-150494",
+      "id": "cve:CVE-2026-104482",
       "type": "cve",
       "source": "NVD",
-      "cve_id": "CVE-2026-150494",
+      "cve_id": "CVE-2026-104482",
+      "status": "Deferred",
+      "published": "2026-12-23T04:17:50.007",
+      "last_modified": "2026-12-23T18:19:15.377",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-787"
+      ],
+      "cpes": [],
+      "description": "A web page that contains unusual WebGL content loaded into the GPU GLES render process can trigger an out-of-bounds write in the GPU DDK GLES user-space shared library.\n\n\n\nThe product writes data past the end, or before the beginning, of the intended buffer. This can result in corruption of data, a crash, or code execution.",
+      "exploited": [],
+      "references": [
+        "https://www.imaginationtech.com/gpu-driver-vulnerabilities/"
+      ],
+      "fetched": "2026-12-23T18:31:36Z"
+    },
+    {
+      "id": "cve:CVE-2026-158196",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-158196",
       "status": "Awaiting Analysis",
-      "published": "2026-12-12T00:17:53.923",
-      "last_modified": "2026-12-22T18:19:37.177",
+      "published": "2026-12-23T17:18:15.123",
+      "last_modified": "2026-12-23T18:19:23.750",
       "cvss": 8.8,
       "severity": "HIGH",
       "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
@@ -3174,83 +3110,41 @@
         "CWE-269"
       ],
       "cpes": [],
-      "description": "Source review identified potential unauthorized OAuthClient lifecycle operations in the reviewed RHODS/OpenDataHub Operator. An annotated Secret in a tenant namespace can cause its SecretGenerator to create an OAuthClient with tenant-controlled redirect behavior or delete a selected client. A namespace user may thereby influence cluster-wide authentication configuration through an ordinary Secret.",
+      "description": "A flaw was found in the OpenPERouter operator. Due to improper authorization controls in Custom Resource Definitions (CRDs) aggregated by the Operator Lifecycle Manager (OLM), namespace-level users are automatically granted permissions over privileged cluster resources. An authenticated user with namespace editing privileges can exploit this flaw to trigger privileged node-level controller actions. This allows the attacker to escalate privileges, manipulate host network interface bindings, and execute arbitrary code on cluster nodes.",
       "exploited": [],
       "references": [
-        "https://access.redhat.com/errata/RHSA-2026:121471",
         "https://access.redhat.com/security/cve/CVE-2026-133354",
-        "https://access.redhat.com/security/cve/CVE-2026-150494",
+        "https://access.redhat.com/security/cve/CVE-2026-158196",
         "https://access.redhat.com/security/vulnerabilities/RHSB-2026-022",
-        "https://bugzilla.redhat.com/show_bug.cgi?id=2596840"
+        "https://bugzilla.redhat.com/show_bug.cgi?id=2596812"
       ],
-      "fetched": "2026-12-22T18:31:23Z",
-      "changes": "secalert CVE Modified: added Affected, Reference"
+      "fetched": "2026-12-23T18:31:36Z"
     },
     {
-      "id": "cve:CVE-2026-135903",
+      "id": "cve:CVE-2026-158985",
       "type": "cve",
       "source": "NVD",
-      "cve_id": "CVE-2026-135903",
-      "status": "Deferred",
-      "published": "2026-12-22T18:19:30.093",
-      "last_modified": "2026-12-22T18:19:30.240",
-      "cvss": 8.8,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-269"
-      ],
-      "cpes": [],
-      "description": "Improper Privilege Management vulnerability in Apache Syncope.\n\n\n\nSelf-update endpoint allows any authenticated user to move their identity to an arbitrary Realm without administrative approval.\n\nThis issue affects Apache Syncope: from 4.0.7 through 4.0.9, from 4.1.2 through 4.1.4.\n\n\n\nUsers are recommended to upgrade to version 4.1.5, which fixes the issue.",
-      "exploited": [],
-      "references": [
-        "https://lists.apache.org/thread.html/26h3zvtdgm9krrjzlhtvtj14s21g32bg"
-      ],
-      "fetched": "2026-12-22T18:31:23Z"
-    },
-    {
-      "id": "cve:CVE-2026-136896",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-136896",
-      "status": "Deferred",
-      "published": "2026-12-22T18:19:30.273",
-      "last_modified": "2026-12-22T18:19:30.443",
-      "cvss": 8.8,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-281"
-      ],
-      "cpes": [],
-      "description": "Improper preservation of permissions vulnerability in Apache Syncope.\n\n\n\nThe Apache Syncope JWT authentication system maintains inconsistent authorization states where role revocations do not propagate to existing tokens, allowing users to retain elevated privileges indefinitely through new login or token refresh operations.\nThis issue affects Apache Syncope: from 4.0.0-M0 through 4.0.9, from 4.1.0-M0 through 4.1.4.\n\n\n\nUsers are recommended to upgrade to version 4.1.5 / 4.2.0, which fix the issue.",
-      "exploited": [],
-      "references": [
-        "https://lists.apache.org/thread.html/n5tb0jndd7gvb0gonzxvz5gw39vcfphn"
-      ],
-      "fetched": "2026-12-22T18:31:23Z"
-    },
-    {
-      "id": "cve:CVE-2026-156448",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-156448",
+      "cve_id": "CVE-2026-158985",
       "status": "Received",
-      "published": "2026-12-22T18:19:41.730",
-      "last_modified": "2026-12-22T18:19:41.730",
+      "published": "2026-12-23T18:19:26.363",
+      "last_modified": "2026-12-23T18:19:26.363",
       "cvss": 8.8,
       "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
       "cwe": [
-        "CWE-78"
+        "CWE-640"
       ],
       "cpes": [],
-      "description": "The devctlserver service of Yealink MeetingBar A40 performs insufficient validation and escaping on request content. If the built-in wireless access point is enabled and an actor has access to the wireless network and related services, unexpected command execution may occur. Combined with other security issues, privilege escalation and retrieval of device configuration information may be possible. The impact is primarily limited to the coverage area of the wireless access point.",
+      "description": "AnQiCMS 3.5.2 before 3.8.1 contains a weak password recovery vulnerability in ApiResetUserPassword that allows unauthenticated attackers to reset passwords by forging reset tokens. Attackers who know the email of a Google sign-in account can compute the token as Md5 of the email, set a new password via POST /api/password/reset, and log in as the victim.",
       "exploited": [],
       "references": [
-        "https://www.yealink.com/en/trust-center/security-bulletins/command-injection-vulnerability-caused-by-insufficient-input-validation-on-yealink-meetingbar-a40"
+        "https://github.com/fesiong/anqicms/blob/v3.6.6/controller/apiUser.go#L651-L673",
+        "https://github.com/fesiong/anqicms/blob/v3.6.6/provider/user.go#L737-L746",
+        "https://github.com/fesiong/anqicms/commit/817a2059b6660f3662c5c1a5f824def51e56df94",
+        "https://github.com/fesiong/anqicms/releases/tag/v3.8.1",
+        "https://www.vulncheck.com/advisories/anqicms-3.5.2-before-3.8.1-account-takeover-via-apiresetuserpassword"
       ],
-      "fetched": "2026-12-22T18:31:23Z"
+      "fetched": "2026-12-23T18:31:36Z"
     },
     {
       "id": "cve:CVE-2026-134160",
@@ -3941,56 +3835,31 @@
       "fetched": "2026-12-23T17:31:17Z"
     },
     {
-      "id": "cve:CVE-2026-155750",
+      "id": "cve:CVE-2026-158983",
       "type": "cve",
       "source": "NVD",
-      "cve_id": "CVE-2026-155750",
+      "cve_id": "CVE-2026-158983",
       "status": "Deferred",
-      "published": "2026-12-22T18:19:39.800",
-      "last_modified": "2026-12-22T18:19:39.933",
+      "published": "2026-12-23T18:19:25.960",
+      "last_modified": "2026-12-23T18:19:26.137",
       "cvss": 8.7,
       "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:L/SI:L/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
       "cwe": [
-        "CWE-79"
+        "CWE-863"
       ],
       "cpes": [],
-      "description": "XWiki Platform is a generic wiki platform. The Live Data macro is bundled with XWiki Standard by default. By writing the HTML that the Live Data macro would produce, it is possible to set the data-config-content-trusted attribute to true without script rights. That way, the attacker is able to inject untrusted content in the Live Data HTML, leading to a stored cross-site scripting (XSS) vulnerability.\n\n\n\nThe vulnerability has been patched in XWiki 16.10.18, 17.10.10, 18.4.1 and 18.5.0-rc-1. The producer now passes the content-trusted flag inside a JSON script element that the HTML sanitizer strips from untrusted markup.\n\n\n\nAs a workaround, it is possible to add data-config-content-trusted to the xml.htmlElementSanitizer.forbidAttributes property. See https://extensions.xwiki.org/xwiki/bin/view/Extension/XML%20Module#HHTMLCleaning for the corresponding documentation.",
+      "description": "Webmin through 2.680 contains an incorrect authorization vulnerability in miniserv that allows local Unix users without sudo rights to obtain a root Webmin session by bypassing the sudo-rights check. Attackers can log in through /pam_login.cgi with their own password or through localauth without a password to run commands as root.",
       "exploited": [],
       "references": [
-        "https://github.com/xwiki/xwiki-platform/commit/5db8bc9b2c8897f36ebcc9f13703d209e046eda2",
-        "https://github.com/xwiki/xwiki-platform/security/advisories/GHSA-g885-2vv5-38gf",
-        "https://jira.xwiki.org/browse/XWIKI-24302",
-        "https://www.xwiki.org/xwiki/bin/view/SecurityAdvisoryApplication/DisclosedEntries/723cf673-2a78-4808-a04c-369b49784b65"
+        "https://github.com/webmin/webmin/blob/2.680/miniserv-lib.pl#L2870-L2874",
+        "https://github.com/webmin/webmin/blob/2.680/miniserv-lib.pl#L884-L891",
+        "https://github.com/webmin/webmin/blob/2.680/miniserv.pl#L1190-L1210",
+        "https://github.com/webmin/webmin/commit/cef86072a9c02267da9af46ce5f1178b543ee362",
+        "https://github.com/webmin/webmin/commit/dfa148b8647451e03828da2f3e0dc3207786d028",
+        "https://www.vulncheck.com/advisories/webmin-through-2.680-incorrect-authorization-via-missing-sudo-check-in-miniserv"
       ],
-      "fetched": "2026-12-22T18:31:23Z"
-    },
-    {
-      "id": "cve:CVE-2026-157075",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-157075",
-      "status": "Deferred",
-      "published": "2026-12-22T18:19:42.683",
-      "last_modified": "2026-12-22T18:19:43.090",
-      "cvss": 8.7,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-404",
-        "CWE-476"
-      ],
-      "cpes": [],
-      "description": "A vulnerability has been found in Mercury MAX1500G 1.0_1.0.3_Build_20240624_Rel.41062. This vulnerability affects unknown code of the component dms Service. Such manipulation of the argument Password as part of JSON leads to null pointer dereference. The attack may be launched remotely. The vendor was contacted early about this disclosure but did not respond in any way.",
-      "exploited": [],
-      "references": [
-        "https://github.com/xiaobai718-ab/CVE-2026-157075",
-        "https://vuldb.com/cve/CVE-2026-157075",
-        "https://vuldb.com/submit/1114458",
-        "https://vuldb.com/vuln/463005",
-        "https://vuldb.com/vuln/463005/cti"
-      ],
-      "fetched": "2026-12-22T18:31:23Z"
+      "fetched": "2026-12-23T18:31:36Z"
     },
     {
       "id": "cve:CVE-2026-148703",
@@ -4777,6 +4646,34 @@
         "https://www.vulncheck.com/advisories/odysseus-through-1.0.3-incorrect-authorization-via-api-email-token-scope-bypass"
       ],
       "fetched": "2026-12-23T17:31:17Z"
+    },
+    {
+      "id": "cve:CVE-2026-158545",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-158545",
+      "status": "Deferred",
+      "published": "2026-12-23T18:19:24.157",
+      "last_modified": "2026-12-23T18:19:24.433",
+      "cvss": 8.6,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-77",
+        "CWE-78"
+      ],
+      "cpes": [],
+      "description": "A vulnerability was identified in TOTOLINK A950RG up to 4.1.2cu.5268_B20221104. This affects the function parse_upgserver_info of the file /bin/cloudupdate_check of the component Cloud Updater. The manipulation of the argument magicid/url leads to os command injection. Remote exploitation of the attack is possible. The exploit is publicly available and might be used.",
+      "exploited": [],
+      "references": [
+        "https://hackmd.io/iC8Tl3htSXWakVKp6LXFKA",
+        "https://vuldb.com/cve/CVE-2026-158545",
+        "https://vuldb.com/submit/1143742",
+        "https://vuldb.com/vuln/464286",
+        "https://vuldb.com/vuln/464286/cti",
+        "https://www.totolink.net/"
+      ],
+      "fetched": "2026-12-23T18:31:36Z"
     },
     {
       "id": "cve:CVE-2026-148707",
@@ -5570,6 +5467,58 @@
       "fetched": "2026-12-22T23:31:31Z"
     },
     {
+      "id": "cve:CVE-2026-102614",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-102614",
+      "status": "Received",
+      "published": "2026-12-23T18:19:14.853",
+      "last_modified": "2026-12-23T18:19:14.853",
+      "cvss": 8.4,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-787"
+      ],
+      "cpes": [],
+      "description": "Tcpreplay is a suite of pcap tools for *NIX and Windows. In versions 4.5.3 and earlier, and version 4.6.0-beta1, Tcprewrite's tcp_opt Fragroute module uses the size of a pointer instead of the packet buffer's capacity when calculating space for TCP options. In a Fragroute-enabled build using that module, the calculation can underflow and defeat the bounds check, allowing a heap out-of-bounds write and process crash. The overwrite occurs when the packet's actual buffer has too little space for the added options. Versions 4.5.4 and 4.6.0-beta2 fix the issue.",
+      "exploited": [],
+      "references": [
+        "https://github.com/appneta/tcpreplay/commit/80262a8bc23ad37024f41d4e68d5cbbaf6fb1fcf",
+        "https://github.com/appneta/tcpreplay/commit/c87e796a2a3a0743d332624861fb6c6b42dffce1",
+        "https://github.com/appneta/tcpreplay/releases/tag/v4.5.4",
+        "https://github.com/appneta/tcpreplay/releases/tag/v4.6.0-beta2",
+        "https://github.com/appneta/tcpreplay/security/advisories/GHSA-pfqg-243f-8q25"
+      ],
+      "fetched": "2026-12-23T18:31:36Z"
+    },
+    {
+      "id": "cve:CVE-2026-102749",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-102749",
+      "status": "Received",
+      "published": "2026-12-23T18:19:15.053",
+      "last_modified": "2026-12-23T18:19:15.053",
+      "cvss": 8.4,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-787"
+      ],
+      "cpes": [],
+      "description": "Tcpreplay is a suite of pcap tools for *NIX and Windows. In versions 4.5.3 and earlier, and version 4.6.0-beta1, the ip6_opt Fragroute module grows IPv6 packets to insert extension headers without checking the packet buffer's remaining capacity. A Fragroute-enabled build processing IPv6 input under an affected rule can write past the heap allocation, corrupting process memory and potentially crashing. The packet may have insufficient spare capacity even when it fits the interface MTU before rewriting. Versions 4.5.4 and 4.6.0-beta2 fix the issue.",
+      "exploited": [],
+      "references": [
+        "https://github.com/appneta/tcpreplay/commit/80262a8bc23ad37024f41d4e68d5cbbaf6fb1fcf",
+        "https://github.com/appneta/tcpreplay/commit/c87e796a2a3a0743d332624861fb6c6b42dffce1",
+        "https://github.com/appneta/tcpreplay/releases/tag/v4.5.4",
+        "https://github.com/appneta/tcpreplay/releases/tag/v4.6.0-beta2",
+        "https://github.com/appneta/tcpreplay/security/advisories/GHSA-2wmf-4p77-784q"
+      ],
+      "fetched": "2026-12-23T18:31:36Z"
+    },
+    {
       "id": "cve:CVE-2026-157961",
       "type": "cve",
       "source": "NVD",
@@ -5664,6 +5613,33 @@
       "fetched": "2026-12-23T10:31:24Z"
     },
     {
+      "id": "cve:CVE-2026-158991",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-158991",
+      "status": "Received",
+      "published": "2026-12-23T18:19:27.527",
+      "last_modified": "2026-12-23T18:19:27.527",
+      "cvss": 8.3,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:H/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-918"
+      ],
+      "cpes": [],
+      "description": "PriceBuddy 1.0.50 before 1.1.2 contains a server-side request forgery vulnerability in POST /api/meta-extraction that allows authenticated token holders to reach internal hosts. Attackers can submit a public URL that redirects or DNS-rebinds to loopback, internal services, or cloud metadata, reading responses via caller-supplied regex, xpath, or json scrape strategies.",
+      "exploited": [],
+      "references": [
+        "https://github.com/jez500/pricebuddy/blob/v1.1.1/app/Http/Requests/MetaExtractionRequest.php#L21",
+        "https://github.com/jez500/pricebuddy/blob/v1.1.1/app/Services/Scrapers/Utf8WebScraperHttp.php#L26-L31",
+        "https://github.com/jez500/pricebuddy/commit/e0c4523d76091d01332dc638b07528efedc08ee2",
+        "https://github.com/jez500/pricebuddy/releases/tag/v1.1.2",
+        "https://github.com/jez500/pricebuddy/security/advisories/GHSA-c8hc-gpm6-fx5g",
+        "https://www.vulncheck.com/advisories/pricebuddy-1.0.50-before-1.1.2-ssrf-via-redirect-in-api-meta-extraction"
+      ],
+      "fetched": "2026-12-23T18:31:36Z"
+    },
+    {
       "id": "cve:CVE-2026-133614",
       "type": "cve",
       "source": "NVD",
@@ -5733,53 +5709,6 @@
         "https://www.vulncheck.com/advisories/dlt-through-1.34.0-credential-leak-and-ssrf-via-rest-client-paginators"
       ],
       "fetched": "2026-12-23T15:46:00Z"
-    },
-    {
-      "id": "cve:CVE-2026-132410",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-132410",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-14T22:18:27.817",
-      "last_modified": "2026-12-22T18:19:27.420",
-      "cvss": 8.2,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:N",
-      "cwe": [
-        "CWE-22"
-      ],
-      "cpes": [],
-      "description": "A parsing issue in the handling of directory paths was addressed with improved path validation. This issue is fixed in macOS Golden Gate 27.3. A malicious app may be able to break out of its sandbox.",
-      "exploited": [],
-      "references": [
-        "https://support.apple.com/en-us/150143"
-      ],
-      "fetched": "2026-12-22T18:31:23Z",
-      "changes": "134c704f-9b21-4f2e-91b3-4a467353bcc0 CVE Modified: added CVSS V3.1 score, weakness (CWE), SSVC"
-    },
-    {
-      "id": "cve:CVE-2026-102651",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-102651",
-      "status": "Received",
-      "published": "2026-12-22T18:19:20.570",
-      "last_modified": "2026-12-22T18:19:20.570",
-      "cvss": 8.2,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:L/A:N",
-      "cwe": [
-        "CWE-798"
-      ],
-      "cpes": [],
-      "description": "DelphiMVCFramework is an open-source framework for building RESTful services, JSON-RPC APIs, web applications and MCP servers with Delphi. In versions 3.5.0-silicon-rc4 and earlier, the JWT middleware uses a publicly known signing secret when an application enables it without providing its own secret. An unauthenticated remote attacker can forge a token accepted by those deployments and impersonate users or assume their roles. The default is present in the middleware's convenience API as well as constructors. Version 3.5.0-silicon-rc5 fixes the issue.",
-      "exploited": [],
-      "references": [
-        "https://github.com/danieleteti/delphimvcframework/commit/cbed45f579699c05a209d3f6fe5617f50de64c57",
-        "https://github.com/danieleteti/delphimvcframework/releases/tag/v3.5.0-silicon",
-        "https://github.com/danieleteti/delphimvcframework/security/advisories/GHSA-hgv7-ch4w-2f47"
-      ],
-      "fetched": "2026-12-22T18:31:23Z"
     },
     {
       "id": "cve:CVE-2026-155823",
@@ -6217,63 +6146,29 @@
       "fetched": "2026-12-23T16:31:36Z"
     },
     {
-      "id": "cve:CVE-2026-125602",
+      "id": "cve:CVE-2026-158195",
       "type": "cve",
       "source": "NVD",
-      "cve_id": "CVE-2026-125602",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:20:40.747",
-      "last_modified": "2026-12-22T18:21:22.740",
-      "cvss": 8.1,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-416"
-      ],
-      "cpes": [
-        "microsoft:windows_10_1607",
-        "microsoft:windows_10_1809",
-        "microsoft:windows_10_21h2",
-        "microsoft:windows_10_22h2",
-        "microsoft:windows_11_24h2",
-        "microsoft:windows_11_25h2",
-        "microsoft:windows_11_26h1",
-        "microsoft:windows_11_26h2",
-        "microsoft:windows_server_2016",
-        "microsoft:windows_server_2019",
-        "microsoft:windows_server_2022",
-        "microsoft:windows_server_2025"
-      ],
-      "description": "Remote Code Execution in Windows Routing and Remote Access Service (RRAS) allows attacker to gain an unauthorized access to victim's machine",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125602"
-      ],
-      "fetched": "2026-12-22T18:31:23Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
-    },
-    {
-      "id": "cve:CVE-2026-155942",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-155942",
+      "cve_id": "CVE-2026-158195",
       "status": "Awaiting Analysis",
-      "published": "2026-12-22T18:19:40.183",
-      "last_modified": "2026-12-22T18:19:40.340",
+      "published": "2026-12-23T17:18:14.997",
+      "last_modified": "2026-12-23T18:19:23.583",
       "cvss": 8.1,
       "severity": "HIGH",
       "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
       "cwe": [
-        "CWE-266"
+        "CWE-269"
       ],
       "cpes": [],
-      "description": "A flaw was found in kuadrant-operator. Improper role aggregation rules within the Operator Lifecycle Manager (OLM) grant namespace-scoped users unintended Role-Based Access Control (RBAC) privileges through custom resources. An authenticated user with limited namespace access can exploit this issue to achieve privilege escalation. This allows the attacker to access resources beyond their assigned scope, including reading sensitive secrets across namespaces.",
+      "description": "Source review identified potential cross-namespace restore access in the VM File Restore component deployed by OADP Operator. Its APIs describe foreign Secret copying and selected destination namespaces that a privileged external controller may honor. A tenant able to submit these resources could obtain restored data or credentials beyond their own authority if the controller does not enforce the intended administrative trust boundary.",
       "exploited": [],
       "references": [
-        "https://access.redhat.com/security/cve/CVE-2026-155942",
-        "https://bugzilla.redhat.com/show_bug.cgi?id=2604523"
+        "https://access.redhat.com/security/cve/CVE-2026-133354",
+        "https://access.redhat.com/security/cve/CVE-2026-158195",
+        "https://access.redhat.com/security/vulnerabilities/RHSB-2026-022",
+        "https://bugzilla.redhat.com/show_bug.cgi?id=2596874"
       ],
-      "fetched": "2026-12-22T18:31:23Z"
+      "fetched": "2026-12-23T18:31:36Z"
     },
     {
       "id": "cve:CVE-2026-125425",
@@ -6793,48 +6688,27 @@
       "fetched": "2026-12-23T16:31:36Z"
     },
     {
-      "id": "cve:CVE-2026-140227",
+      "id": "cve:CVE-2026-158641",
       "type": "cve",
       "source": "NVD",
-      "cve_id": "CVE-2026-140227",
-      "status": "Received",
-      "published": "2026-12-22T18:19:32.887",
-      "last_modified": "2026-12-22T18:19:32.887",
+      "cve_id": "CVE-2026-158641",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-23T18:19:25.310",
+      "last_modified": "2026-12-23T18:19:25.457",
       "cvss": 7.8,
       "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
       "cwe": [
-        "CWE-787"
+        "CWE-807"
       ],
       "cpes": [],
-      "description": "Photoshop Desktop is affected by an out-of-bounds write vulnerability that could result in arbitrary code execution in the context of the current user. Exploitation of this issue requires user interaction in that a victim must open a malicious file.",
+      "description": "A flaw was found in insights-core due to an incomplete fix for CVE-2026-85041. The validation of executable paths derived from running processes relies on file ownership and permission information that can be manipulated through a user-controlled FUSE filesystem. On systems configured to permit access to such filesystems by privileged processes, an unprivileged local user could execute arbitrary code as root during data collection.",
       "exploited": [],
       "references": [
-        "https://www.adobe.com/trust/security/products/photoshop/apsb26-200.html"
+        "https://access.redhat.com/security/cve/CVE-2026-158641",
+        "https://bugzilla.redhat.com/show_bug.cgi?id=2605543"
       ],
-      "fetched": "2026-12-22T18:31:23Z"
-    },
-    {
-      "id": "cve:CVE-2026-140228",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-140228",
-      "status": "Received",
-      "published": "2026-12-22T18:19:33.040",
-      "last_modified": "2026-12-22T18:19:33.040",
-      "cvss": 7.8,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-121"
-      ],
-      "cpes": [],
-      "description": "Photoshop Desktop is affected by a Stack-based Buffer Overflow vulnerability that could result in arbitrary code execution in the context of the current user. Exploitation of this issue requires user interaction in that a victim must open a malicious file.",
-      "exploited": [],
-      "references": [
-        "https://www.adobe.com/trust/security/products/photoshop/apsb26-200.html"
-      ],
-      "fetched": "2026-12-22T18:31:23Z"
+      "fetched": "2026-12-23T18:31:36Z"
     },
     {
       "id": "cve:CVE-2026-124127",
@@ -7752,53 +7626,6 @@
       "fetched": "2026-12-23T17:31:17Z"
     },
     {
-      "id": "cve:CVE-2026-116450",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-116450",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-22T18:19:25.860",
-      "last_modified": "2026-12-22T18:19:26.020",
-      "cvss": 7.7,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:L",
-      "cwe": [
-        "CWE-22"
-      ],
-      "cpes": [],
-      "description": "Dell iDRAC Service Module (iSM), versions prior to 6.2.0.0, contains an Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') vulnerability. An unauthenticated attacker with remote access could potentially exploit this vulnerability, leading to Script injection.",
-      "exploited": [],
-      "references": [
-        "https://www.dell.com/support/kbdoc/en-us/000540878/dsa-2026-535-security-update-for-dell-idrac-service-module-vulnerabilities"
-      ],
-      "fetched": "2026-12-22T18:31:23Z"
-    },
-    {
-      "id": "cve:CVE-2026-156287",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-156287",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-22T18:19:41.023",
-      "last_modified": "2026-12-22T18:19:41.140",
-      "cvss": 7.7,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-362",
-        "CWE-693"
-      ],
-      "cpes": [],
-      "description": "The deprecated sandbox tag and the deprecated sandboxed argument of the include() function enabled the sandbox with a single flag. Every render of the environment shared that flag, and leaving the tag or the function cleared it.\n\nTwo renders of the same environment can run interleaved in one process. In that case, the render that entered its sandboxed section first disabled the sandbox when leaving the section. The other render was still in its own sandboxed section, but then included untrusted templates without any check. These templates could call any PHP function, for example with {{ [\"id\"]|map(\"system\")|join }}.\n\nRenders run interleaved when templates are rendered in fibers or coroutines, like in servers based on AMPHP, Revolt, ReactPHP with react/async, or Swoole. There, any I/O done by a function, a method or a getter called by a template suspends the render. Iterating several generators returned by stream() at the same time has the same effect. An asynchronous server that sends the chunks to slow clients with backpressure does that. The attacker needs to write the included templates and to make two renders overlap, for example with two requests.\n\nThe Twig\\Sandbox\\Sandbox class, the render_sandboxed() function and environments sandboxed globally are not affected. Apps that render one template at a time per process, like with PHP-FPM, FrankenPHP or RoadRunner workers, are not affected either.\n\nThe sandboxed sections are now counted, and the sandbox stays enabled until every render has left its sections. While a render is in such a section, every other render of the environment is sandboxed too, so trusted templates can fail with security errors. Apps that render templates concurrently should render untrusted templates with the Twig\\Sandbox\\Sandbox class.",
-      "exploited": [],
-      "references": [
-        "https://github.com/twigphp/Twig/commit/c421ceaf433c8c593c127ee0afe09df874ea5e58",
-        "https://github.com/twigphp/Twig/security/advisories/GHSA-v723-v5xg-mfw4",
-        "https://symfony.com/cve-2026-156287"
-      ],
-      "fetched": "2026-12-22T18:31:23Z"
-    },
-    {
       "id": "cve:CVE-2026-132867",
       "type": "cve",
       "source": "NVD",
@@ -7990,50 +7817,6 @@
         "https://github.com/gravitee-io/gravitee-api-management/releases/tag/4.12.24"
       ],
       "fetched": "2026-12-23T17:31:17Z"
-    },
-    {
-      "id": "cve:CVE-2026-156446",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-156446",
-      "status": "Received",
-      "published": "2026-12-22T18:19:41.340",
-      "last_modified": "2026-12-22T18:19:41.340",
-      "cvss": 7.6,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-20"
-      ],
-      "cpes": [],
-      "description": "The USB HID interface of Yealink PA20 lacks complete input parameter validation. An actor with USB host-side access may trigger unexpected command execution, which may impair device functionality.",
-      "exploited": [],
-      "references": [
-        "https://www.yealink.com/en/trust-center/security-bulletins/improper-input-validation-vulnerability-in-usb-hid-of-yealink-pa20"
-      ],
-      "fetched": "2026-12-22T18:31:23Z"
-    },
-    {
-      "id": "cve:CVE-2026-156449",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-156449",
-      "status": "Received",
-      "published": "2026-12-22T18:19:41.900",
-      "last_modified": "2026-12-22T18:19:41.900",
-      "cvss": 7.6,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-347"
-      ],
-      "cpes": [],
-      "description": "The USB HID firmware update mechanism of Yealink VCM36-W lacks firmware digital signature verification. An actor with physical access to the device may write tampered firmware, causing the device to persistently run unintended code and compromising device integrity and security.",
-      "exploited": [],
-      "references": [
-        "https://www.yealink.com/en/trust-center/security-bulletins/missing-firmware-authenticity-verification-vulnerability-on-yealink-vcm36w-wireless-microphone"
-      ],
-      "fetched": "2026-12-22T18:31:23Z"
     },
     {
       "id": "cve:CVE-2026-130389",
@@ -9768,26 +9551,193 @@
       "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
-      "id": "cve:CVE-2026-141352",
+      "id": "cve:CVE-2026-158194",
       "type": "cve",
       "source": "NVD",
-      "cve_id": "CVE-2026-141352",
-      "status": "Deferred",
-      "published": "2026-12-22T18:19:34.740",
-      "last_modified": "2026-12-22T18:19:34.880",
+      "cve_id": "CVE-2026-158194",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-22T21:18:11.067",
+      "last_modified": "2026-12-23T18:19:23.430",
       "cvss": 7.5,
       "severity": "HIGH",
       "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
       "cwe": [
-        "CWE-321"
+        "CWE-269"
       ],
       "cpes": [],
-      "description": "Use of hard-coded cryptographic key vulnerability in Apache Syncope.\n\n\n\nAn administrator with adequate entitlements could retrieve propagation data containing encrypted passwords. Because the encryption used a publicly known, fixed key from one of third party dependencies, those passwords could be decrypted.\nThis issue affects Apache Syncope: from 3.0.0-M0 through 3.0.16, from 4.0.0-M0 through 4.0.9, from 4.1.0-M0 through 4.1.4.\n\n\n\nUsers are recommended to upgrade to version 4.1.5 / 4.2.0, which fix the issue.\n\nAfter upgrading, administrators are strongly suggested to purge all existing propagation tasks.",
+      "description": "Source review identified potential credential disclosure through Kuadrant AuthPolicy reconciliation. Policy-supplied authentication rules are copied into AuthConfig resources in the installation namespace, where Secret references and outbound URLs can be resolved with Authorino's broader permissions. A tenant who can attach an applicable policy may cause credentials outside their namespace to be sent to a selected endpoint. Additional findings involve singleton selection, certificate references and shared Gateway configuration.",
       "exploited": [],
       "references": [
-        "https://lists.apache.org/thread.html/60smlbgn1mn6omy3lgtv5otqs7p69cst"
+        "https://access.redhat.com/kb/7151380",
+        "https://access.redhat.com/security/cve/CVE-2026-133354",
+        "https://access.redhat.com/security/cve/CVE-2026-158194",
+        "https://access.redhat.com/security/vulnerabilities/RHSB-2026-022",
+        "https://bugzilla.redhat.com/show_bug.cgi?id=2596787"
       ],
-      "fetched": "2026-12-22T18:31:23Z"
+      "fetched": "2026-12-23T18:31:36Z"
+    },
+    {
+      "id": "cve:CVE-2026-140323",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-140323",
+      "status": "Deferred",
+      "published": "2026-12-23T01:18:04.307",
+      "last_modified": "2026-12-23T18:19:16.443",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "cwe": [
+        "CWE-672"
+      ],
+      "cpes": [],
+      "description": "CHI::Driver versions before 0.62 for Perl leave cache entries valid after expire when the key is a reference, contains wide characters or is too long.\n\nCHI::Driver is the base class for all CHI cache drivers.\n\nEntries are stored under a transformed key: references are serialized, strings with characters above 0xFF are encoded as UTF-8, and keys longer than max_key_length (248 for the File driver) are digested. expire() finds the entry by its transformed key but writes the new expiration time back under the original key, so the stored entry is unchanged. By default a failed write is only logged. The busy_lock option of get() has the same fault. The RawMemory driver is not affected, because it updates the stored object directly.\n\nAn application that revokes a cached session or permission with expire() continues to accept it until its original expiration time.",
+      "exploited": [],
+      "references": [
+        "https://github.com/jonswar/perl-chi/commit/d25d57a10831b18b0f3a3f29c9117f351119f01a.patch",
+        "https://metacpan.org/release/ASB/CHI-0.62/changes"
+      ],
+      "fetched": "2026-12-23T18:31:36Z"
+    },
+    {
+      "id": "cve:CVE-2026-140324",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-140324",
+      "status": "Deferred",
+      "published": "2026-12-23T01:18:04.413",
+      "last_modified": "2026-12-23T18:19:16.590",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "cwe": [
+        "CWE-770"
+      ],
+      "cpes": [],
+      "description": "CHI::Driver::Memory versions before 0.62 for Perl allow memory exhaustion via lookups of missing keys in a size-limited cache.\n\nCHI::Driver::Memory is the in-process memory cache driver for the CHI caching interface.\n\nWhen max_size or is_size_aware is set, fetch() records a last-used time for every key looked up, whether or not the key is in the cache. The record holds the full key, does not count towards max_size, and is not deleted by clear(). The RawMemory driver inherits the same code.\n\nAn attacker who can choose the keys that an application looks up, such as session identifiers or URLs, can grow the memory of the process without limit.",
+      "exploited": [],
+      "references": [
+        "https://github.com/jonswar/perl-chi/commit/0a0cfc752e8e9a405aeda5fecf0bd9564fa1eabf.patch",
+        "https://metacpan.org/release/ASB/CHI-0.62/changes"
+      ],
+      "fetched": "2026-12-23T18:31:36Z"
+    },
+    {
+      "id": "cve:CVE-2026-149785",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-149785",
+      "status": "Deferred",
+      "published": "2026-12-23T01:18:06.097",
+      "last_modified": "2026-12-23T18:19:17.320",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "cwe": [
+        "CWE-436"
+      ],
+      "cpes": [],
+      "description": "Mail::Make versions before 0.24.0 for Perl send mail to addresses hidden in a display name in smtpsend.\n\nMail::Make is a strict, fluent MIME email builder.\n\nsmtpsend takes the envelope recipients from every <...> in the To, Cc and Bcc headers, and the envelope sender from the first <...> in From, without parsing the addresses. A header such as \"Alice <attacker@example.com>\" <alice@example.org> names one mailbox, but smtpsend sends the message to both addresses.\n\nAn attacker who chooses the display name of an address, such as in a sign-up or contact form, can receive copies of mail sent to someone else and set the envelope sender that receives bounces. Mail clients show only the intended recipient.",
+      "exploited": [],
+      "references": [
+        "https://metacpan.org/release/JDEGUEST/Mail-Make-v0.24.0/changes"
+      ],
+      "fetched": "2026-12-23T18:31:36Z"
+    },
+    {
+      "id": "cve:CVE-2026-149786",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-149786",
+      "status": "Deferred",
+      "published": "2026-12-23T01:18:06.200",
+      "last_modified": "2026-12-23T18:19:17.460",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "cwe": [
+        "CWE-212"
+      ],
+      "cpes": [],
+      "description": "Mail::Make versions before 0.24.0 for Perl disclose the Bcc list to all recipients of mail signed or encrypted with smime_sign, smime_encrypt or smime_sign_encrypt.\n\nMail::Make is a strict, fluent MIME email builder.\n\nThe S/MIME methods serialise the whole message, Bcc header included, before signing or encrypting it. smtpsend removes Bcc before sending, but for S/MIME output this changes only a parsed copy of the headers, and the original bytes are sent.",
+      "exploited": [],
+      "references": [
+        "https://metacpan.org/release/JDEGUEST/Mail-Make-v0.24.0/changes"
+      ],
+      "fetched": "2026-12-23T18:31:36Z"
+    },
+    {
+      "id": "cve:CVE-2026-149788",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-149788",
+      "status": "Deferred",
+      "published": "2026-12-23T01:18:06.410",
+      "last_modified": "2026-12-23T18:19:17.740",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "cwe": [
+        "CWE-212"
+      ],
+      "cpes": [],
+      "description": "Mail::Make versions before 0.24.0 for Perl disclose the Bcc list in a nested MIME part when a single-part message is rendered before another part is added.\n\nMail::Make is a strict, fluent MIME email builder.\n\nFor a message with one part, as_entity uses the stored part as the top entity and adds every message header to it, Bcc included. A part added later, such as with attach, wraps the stored part in a new multipart entity, and smtpsend removes Bcc only from the new top entity.",
+      "exploited": [],
+      "references": [
+        "https://metacpan.org/release/JDEGUEST/Mail-Make-v0.24.0/changes"
+      ],
+      "fetched": "2026-12-23T18:31:36Z"
+    },
+    {
+      "id": "cve:CVE-2026-151777",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-151777",
+      "status": "Deferred",
+      "published": "2026-12-23T01:18:06.713",
+      "last_modified": "2026-12-23T18:19:18.617",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "cwe": [
+        "CWE-407"
+      ],
+      "cpes": [],
+      "description": "CryptX versions before 0.092_001 for Perl allow CPU exhaustion via an RSA public key modulus with all-ones low digits in Crypt::PK::RSA verify_message.\n\nCrypt::PK::RSA provides RSA public key cryptography.\n\nThe bundled libtommath picks a reduction method for modular exponentiation from the form of the modulus. The method meant for a modulus just below a power of two is picked whenever at least half of the modulus digits are all ones, wherever they sit. When they are the low digits, each pass of that reduction removes about one bit, so a reduction takes about as many multiplications as the modulus has bits. Nothing checks the form of an imported modulus.\n\nAn attacker who can supply an RSA public key, even one with a 4096-bit modulus, can make each signature verification with it take seconds of CPU time.",
+      "exploited": [],
+      "references": [
+        "https://github.com/DCIT/perl-CryptX/commit/2e10f81c31e9286847ed868c63925102f1a0a133.patch",
+        "https://github.com/DCIT/perl-CryptX/security/advisories/GHSA-6m3v-rfwh-943h",
+        "https://github.com/libtom/libtommath/pull/628",
+        "https://metacpan.org/release/MIK/CryptX-0.093/changes",
+        "https://github.com/DCIT/perl-CryptX/security/advisories/GHSA-6m3v-rfwh-943h"
+      ],
+      "fetched": "2026-12-23T18:31:36Z"
+    },
+    {
+      "id": "cve:CVE-2026-156512",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-156512",
+      "status": "Deferred",
+      "published": "2026-12-23T01:18:06.833",
+      "last_modified": "2026-12-23T18:19:21.670",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "cwe": [
+        "CWE-770"
+      ],
+      "cpes": [],
+      "description": "CryptX versions before 0.092_001 for Perl allow CPU exhaustion via an oversized RSA modulus in a DER, PEM or certificate key in Crypt::PK::RSA import_key.\n\nCrypt::PK::RSA provides RSA public key cryptography.\n\nA key given as a hash of hex strings or a JWK has its modulus limited to 1024 bytes. A key imported from DER, PEM or an X.509 certificate has no limit on its modulus. It is accepted, and each later public key operation takes time that grows with the modulus size.\n\nAn attacker who can supply an RSA public key in one of these formats can make each signature verification with it take seconds of CPU time.",
+      "exploited": [],
+      "references": [
+        "https://github.com/DCIT/perl-CryptX/commit/547897d754f0561ac073c7c72d92d03af96bddd8.patch",
+        "https://github.com/DCIT/perl-CryptX/security/advisories/GHSA-9cj3-4h27-hvjx",
+        "https://metacpan.org/release/MIK/CryptX-0.093/changes",
+        "https://github.com/DCIT/perl-CryptX/security/advisories/GHSA-9cj3-4h27-hvjx"
+      ],
+      "fetched": "2026-12-23T18:31:36Z"
     },
     {
       "id": "cve:CVE-2026-125601",
@@ -10322,28 +10272,6 @@
       ],
       "fetched": "2026-12-23T18:01:27Z",
       "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
-    },
-    {
-      "id": "cve:CVE-2026-111523",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-111523",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-22T18:19:23.663",
-      "last_modified": "2026-12-22T18:19:23.830",
-      "cvss": 7.4,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:H/A:H",
-      "cwe": [
-        "CWE-122"
-      ],
-      "cpes": [],
-      "description": "Dell iDRAC Service Module (iSM), versions prior to 6.2.0.0, contains a Heap-based Buffer Overflow vulnerability. An unauthenticated attacker with remote access could potentially exploit this vulnerability, leading to Script injection.",
-      "exploited": [],
-      "references": [
-        "https://www.dell.com/support/kbdoc/en-us/000540878/dsa-2026-535-security-update-for-dell-idrac-service-module-vulnerabilities"
-      ],
-      "fetched": "2026-12-22T18:31:23Z"
     },
     {
       "id": "cve:CVE-2026-156665",
@@ -11145,50 +11073,6 @@
       "fetched": "2026-12-23T17:31:17Z"
     },
     {
-      "id": "cve:CVE-2026-143950",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-143950",
-      "status": "Deferred",
-      "published": "2026-12-22T18:19:35.333",
-      "last_modified": "2026-12-22T18:19:35.487",
-      "cvss": 7.2,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-863"
-      ],
-      "cpes": [],
-      "description": "Incorrect Authorization vulnerability in Apache Syncope.\n\n\n\nA delegated administrator whose authority is limited to one realm could assign users to groups, or set managers, belonging to another realm.\nThis could allow the administrator to gain or grant administrative control over users outside the realm they are allowed to manage.\nThis issue affects Apache Syncope: from 3.0.0-M0 through 3.0.16, from 4.0.0-M0 through 4.0.9, from 4.1.0-M0 through 4.1.4.\n\n\n\nUsers are recommended to upgrade to version 4.1.5 / 4.2.0, which fix the issue.",
-      "exploited": [],
-      "references": [
-        "https://lists.apache.org/thread.html/ck0927lyl0wsr0swdzdg7mgom6n7lb0t"
-      ],
-      "fetched": "2026-12-22T18:31:23Z"
-    },
-    {
-      "id": "cve:CVE-2026-152296",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-152296",
-      "status": "Deferred",
-      "published": "2026-12-22T18:19:37.763",
-      "last_modified": "2026-12-22T18:19:37.933",
-      "cvss": 7.2,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-863"
-      ],
-      "cpes": [],
-      "description": "Incorrect Authorization vulnerability in Apache Syncope.\n\n\n\nA delegated administrator with adequate entitlements for a given Realm could create, modify, read or delete a delegation involving a User outside that Realm. By delegating a higher-privileged user's authorities to an account under their control, a lower-privileged administrator could gain permissions they were never meant to have.\nThis issue affects Apache Syncope: from 3.0.0-M0 through 3.0.16, from 4.0.0-M0 through 4.0.9, from 4.1.0-M0 through 4.1.4.\n\n\n\nUsers are recommended to upgrade to versions 4.1.5 / 4.2.0, which fix the issue.",
-      "exploited": [],
-      "references": [
-        "https://lists.apache.org/thread.html/3m4wxxymjqcsk00bw4pfqtpkpltw4365"
-      ],
-      "fetched": "2026-12-22T18:31:23Z"
-    },
-    {
       "id": "cve:CVE-2026-158355",
       "type": "cve",
       "source": "NVD",
@@ -11864,6 +11748,56 @@
         "https://www.vulncheck.com/advisories/ruview-wifi-densepose-sensing-server-before-0.3.1-dns-rebinding-via-missing-host-validation"
       ],
       "fetched": "2026-12-23T17:31:17Z"
+    },
+    {
+      "id": "cve:CVE-2026-156610",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-156610",
+      "status": "Received",
+      "published": "2026-12-23T18:19:21.877",
+      "last_modified": "2026-12-23T18:19:21.877",
+      "cvss": 7.1,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-639"
+      ],
+      "cpes": [],
+      "description": "SolDevelo Worklogs 1.6.9-jira11 for Jira Data Center allows an authenticated user to request worklogs by issue ID through POST /rest/com.soldevelo.apps.worklogs/1.0/issue/worklogs without a per-issue Browse Projects authorization check. Worklogs from restricted projects may be returned, including comments and author information.",
+      "exploited": [],
+      "references": [
+        "https://fluidattacks.com/advisories/space",
+        "https://marketplace.atlassian.com/download/apps/1219004/version/2005070",
+        "https://soldevelo.atlassian.net/wiki/spaces/WA/pages/7127007233/1.6.10+-+Release+notes+23-11-2026"
+      ],
+      "fetched": "2026-12-23T18:31:36Z"
+    },
+    {
+      "id": "cve:CVE-2026-158981",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-158981",
+      "status": "Deferred",
+      "published": "2026-12-23T18:19:25.513",
+      "last_modified": "2026-12-23T18:19:25.690",
+      "cvss": 7.1,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:L/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-863"
+      ],
+      "cpes": [],
+      "description": "Apollo apollo-portal 3.0.0 through 3.1.0 contains an incorrect authorization vulnerability in UserTokenPermissionValidator that ignores user access token environment and namespace scope restrictions. Attackers holding a token limited to one namespace can delete other app namespaces via the appnamespaces endpoint or assign themselves the app-wide Master role, gaining control of every namespace.",
+      "exploited": [],
+      "references": [
+        "https://github.com/apolloconfig/apollo/blob/v3.1.0/apollo-portal/src/main/java/com/ctrip/framework/apollo/openapi/v1/controller/NamespaceController.java#L128-L141",
+        "https://github.com/apolloconfig/apollo/blob/v3.1.0/apollo-portal/src/main/java/com/ctrip/framework/apollo/openapi/v1/controller/PermissionController.java#L77-L81",
+        "https://github.com/apolloconfig/apollo/blob/v3.1.0/apollo-portal/src/main/java/com/ctrip/framework/apollo/portal/component/UserTokenPermissionValidator.java#L179-L196",
+        "https://github.com/apolloconfig/apollo/commit/4f8545fcf865b189efda6707efd0a9e4c8b5c82d",
+        "https://www.vulncheck.com/advisories/apollo-3.0.0-through-3.1.0-incorrect-authorization-via-user-access-token-namespace-scope"
+      ],
+      "fetched": "2026-12-23T18:31:36Z"
     },
     {
       "id": "cve:CVE-2026-132335",
@@ -13499,8 +13433,8 @@
     }
   ],
   "counts": {
-    "news": 38,
-    "cve": 489,
+    "news": 36,
+    "cve": 487,
     "osv": 18
   },
   "briefings": []

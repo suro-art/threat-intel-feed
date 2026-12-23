@@ -7709,5 +7709,638 @@
     ],
     "fetched": "2026-12-23T18:01:27Z",
     "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-158194",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-158194",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-22T21:18:11.067",
+    "last_modified": "2026-12-23T18:19:23.430",
+    "cvss": 7.5,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+    "cwe": [
+      "CWE-269"
+    ],
+    "cpes": [],
+    "description": "Source review identified potential credential disclosure through Kuadrant AuthPolicy reconciliation. Policy-supplied authentication rules are copied into AuthConfig resources in the installation namespace, where Secret references and outbound URLs can be resolved with Authorino's broader permissions. A tenant who can attach an applicable policy may cause credentials outside their namespace to be sent to a selected endpoint. Additional findings involve singleton selection, certificate references and shared Gateway configuration.",
+    "exploited": [],
+    "references": [
+      "https://access.redhat.com/kb/7151380",
+      "https://access.redhat.com/security/cve/CVE-2026-133354",
+      "https://access.redhat.com/security/cve/CVE-2026-158194",
+      "https://access.redhat.com/security/vulnerabilities/RHSB-2026-022",
+      "https://bugzilla.redhat.com/show_bug.cgi?id=2596787"
+    ],
+    "fetched": "2026-12-23T18:31:36Z"
+  },
+  {
+    "id": "cve:CVE-2026-140323",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-140323",
+    "status": "Deferred",
+    "published": "2026-12-23T01:18:04.307",
+    "last_modified": "2026-12-23T18:19:16.443",
+    "cvss": 7.5,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+    "cwe": [
+      "CWE-672"
+    ],
+    "cpes": [],
+    "description": "CHI::Driver versions before 0.62 for Perl leave cache entries valid after expire when the key is a reference, contains wide characters or is too long.\n\nCHI::Driver is the base class for all CHI cache drivers.\n\nEntries are stored under a transformed key: references are serialized, strings with characters above 0xFF are encoded as UTF-8, and keys longer than max_key_length (248 for the File driver) are digested. expire() finds the entry by its transformed key but writes the new expiration time back under the original key, so the stored entry is unchanged. By default a failed write is only logged. The busy_lock option of get() has the same fault. The RawMemory driver is not affected, because it updates the stored object directly.\n\nAn application that revokes a cached session or permission with expire() continues to accept it until its original expiration time.",
+    "exploited": [],
+    "references": [
+      "https://github.com/jonswar/perl-chi/commit/d25d57a10831b18b0f3a3f29c9117f351119f01a.patch",
+      "https://metacpan.org/release/ASB/CHI-0.62/changes"
+    ],
+    "fetched": "2026-12-23T18:31:36Z"
+  },
+  {
+    "id": "cve:CVE-2026-140324",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-140324",
+    "status": "Deferred",
+    "published": "2026-12-23T01:18:04.413",
+    "last_modified": "2026-12-23T18:19:16.590",
+    "cvss": 7.5,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+    "cwe": [
+      "CWE-770"
+    ],
+    "cpes": [],
+    "description": "CHI::Driver::Memory versions before 0.62 for Perl allow memory exhaustion via lookups of missing keys in a size-limited cache.\n\nCHI::Driver::Memory is the in-process memory cache driver for the CHI caching interface.\n\nWhen max_size or is_size_aware is set, fetch() records a last-used time for every key looked up, whether or not the key is in the cache. The record holds the full key, does not count towards max_size, and is not deleted by clear(). The RawMemory driver inherits the same code.\n\nAn attacker who can choose the keys that an application looks up, such as session identifiers or URLs, can grow the memory of the process without limit.",
+    "exploited": [],
+    "references": [
+      "https://github.com/jonswar/perl-chi/commit/0a0cfc752e8e9a405aeda5fecf0bd9564fa1eabf.patch",
+      "https://metacpan.org/release/ASB/CHI-0.62/changes"
+    ],
+    "fetched": "2026-12-23T18:31:36Z"
+  },
+  {
+    "id": "cve:CVE-2026-140326",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-140326",
+    "status": "Deferred",
+    "published": "2026-12-23T01:18:04.623",
+    "last_modified": "2026-12-23T18:19:16.887",
+    "cvss": 9.1,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+    "cwe": [
+      "CWE-176"
+    ],
+    "cpes": [],
+    "description": "CHI::Driver versions before 0.63 for Perl allow different keys to share a cache entry via inconsistent UTF-8 encoding in transform_key.\n\nCHI::Driver is the base class for all CHI cache drivers.\n\nA key is encoded as UTF-8 only when it contains a character above 0xFF, and any other string is used unchanged. A key with such a character therefore maps to the same entry as the Latin-1 string made of its UTF-8 bytes. For example, U+0121 and the two-character string U+00C4 U+00A1 are the same key.\n\nWhere keys are built from user-chosen strings such as account names, an attacker who picks a colliding name can read or overwrite another user's cached data.",
+    "exploited": [],
+    "references": [
+      "https://github.com/jonswar/perl-chi/commit/8c988a9da5a62db9c64c9cd9ef57f751560ec941.patch",
+      "https://metacpan.org/release/ASB/CHI-0.63/changes"
+    ],
+    "fetched": "2026-12-23T18:31:36Z"
+  },
+  {
+    "id": "cve:CVE-2026-149785",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-149785",
+    "status": "Deferred",
+    "published": "2026-12-23T01:18:06.097",
+    "last_modified": "2026-12-23T18:19:17.320",
+    "cvss": 7.5,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+    "cwe": [
+      "CWE-436"
+    ],
+    "cpes": [],
+    "description": "Mail::Make versions before 0.24.0 for Perl send mail to addresses hidden in a display name in smtpsend.\n\nMail::Make is a strict, fluent MIME email builder.\n\nsmtpsend takes the envelope recipients from every <...> in the To, Cc and Bcc headers, and the envelope sender from the first <...> in From, without parsing the addresses. A header such as \"Alice <attacker@example.com>\" <alice@example.org> names one mailbox, but smtpsend sends the message to both addresses.\n\nAn attacker who chooses the display name of an address, such as in a sign-up or contact form, can receive copies of mail sent to someone else and set the envelope sender that receives bounces. Mail clients show only the intended recipient.",
+    "exploited": [],
+    "references": [
+      "https://metacpan.org/release/JDEGUEST/Mail-Make-v0.24.0/changes"
+    ],
+    "fetched": "2026-12-23T18:31:36Z"
+  },
+  {
+    "id": "cve:CVE-2026-149786",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-149786",
+    "status": "Deferred",
+    "published": "2026-12-23T01:18:06.200",
+    "last_modified": "2026-12-23T18:19:17.460",
+    "cvss": 7.5,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+    "cwe": [
+      "CWE-212"
+    ],
+    "cpes": [],
+    "description": "Mail::Make versions before 0.24.0 for Perl disclose the Bcc list to all recipients of mail signed or encrypted with smime_sign, smime_encrypt or smime_sign_encrypt.\n\nMail::Make is a strict, fluent MIME email builder.\n\nThe S/MIME methods serialise the whole message, Bcc header included, before signing or encrypting it. smtpsend removes Bcc before sending, but for S/MIME output this changes only a parsed copy of the headers, and the original bytes are sent.",
+    "exploited": [],
+    "references": [
+      "https://metacpan.org/release/JDEGUEST/Mail-Make-v0.24.0/changes"
+    ],
+    "fetched": "2026-12-23T18:31:36Z"
+  },
+  {
+    "id": "cve:CVE-2026-149788",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-149788",
+    "status": "Deferred",
+    "published": "2026-12-23T01:18:06.410",
+    "last_modified": "2026-12-23T18:19:17.740",
+    "cvss": 7.5,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+    "cwe": [
+      "CWE-212"
+    ],
+    "cpes": [],
+    "description": "Mail::Make versions before 0.24.0 for Perl disclose the Bcc list in a nested MIME part when a single-part message is rendered before another part is added.\n\nMail::Make is a strict, fluent MIME email builder.\n\nFor a message with one part, as_entity uses the stored part as the top entity and adds every message header to it, Bcc included. A part added later, such as with attach, wraps the stored part in a new multipart entity, and smtpsend removes Bcc only from the new top entity.",
+    "exploited": [],
+    "references": [
+      "https://metacpan.org/release/JDEGUEST/Mail-Make-v0.24.0/changes"
+    ],
+    "fetched": "2026-12-23T18:31:36Z"
+  },
+  {
+    "id": "cve:CVE-2026-151777",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-151777",
+    "status": "Deferred",
+    "published": "2026-12-23T01:18:06.713",
+    "last_modified": "2026-12-23T18:19:18.617",
+    "cvss": 7.5,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+    "cwe": [
+      "CWE-407"
+    ],
+    "cpes": [],
+    "description": "CryptX versions before 0.092_001 for Perl allow CPU exhaustion via an RSA public key modulus with all-ones low digits in Crypt::PK::RSA verify_message.\n\nCrypt::PK::RSA provides RSA public key cryptography.\n\nThe bundled libtommath picks a reduction method for modular exponentiation from the form of the modulus. The method meant for a modulus just below a power of two is picked whenever at least half of the modulus digits are all ones, wherever they sit. When they are the low digits, each pass of that reduction removes about one bit, so a reduction takes about as many multiplications as the modulus has bits. Nothing checks the form of an imported modulus.\n\nAn attacker who can supply an RSA public key, even one with a 4096-bit modulus, can make each signature verification with it take seconds of CPU time.",
+    "exploited": [],
+    "references": [
+      "https://github.com/DCIT/perl-CryptX/commit/2e10f81c31e9286847ed868c63925102f1a0a133.patch",
+      "https://github.com/DCIT/perl-CryptX/security/advisories/GHSA-6m3v-rfwh-943h",
+      "https://github.com/libtom/libtommath/pull/628",
+      "https://metacpan.org/release/MIK/CryptX-0.093/changes",
+      "https://github.com/DCIT/perl-CryptX/security/advisories/GHSA-6m3v-rfwh-943h"
+    ],
+    "fetched": "2026-12-23T18:31:36Z"
+  },
+  {
+    "id": "cve:CVE-2026-156512",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-156512",
+    "status": "Deferred",
+    "published": "2026-12-23T01:18:06.833",
+    "last_modified": "2026-12-23T18:19:21.670",
+    "cvss": 7.5,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+    "cwe": [
+      "CWE-770"
+    ],
+    "cpes": [],
+    "description": "CryptX versions before 0.092_001 for Perl allow CPU exhaustion via an oversized RSA modulus in a DER, PEM or certificate key in Crypt::PK::RSA import_key.\n\nCrypt::PK::RSA provides RSA public key cryptography.\n\nA key given as a hash of hex strings or a JWK has its modulus limited to 1024 bytes. A key imported from DER, PEM or an X.509 certificate has no limit on its modulus. It is accepted, and each later public key operation takes time that grows with the modulus size.\n\nAn attacker who can supply an RSA public key in one of these formats can make each signature verification with it take seconds of CPU time.",
+    "exploited": [],
+    "references": [
+      "https://github.com/DCIT/perl-CryptX/commit/547897d754f0561ac073c7c72d92d03af96bddd8.patch",
+      "https://github.com/DCIT/perl-CryptX/security/advisories/GHSA-9cj3-4h27-hvjx",
+      "https://metacpan.org/release/MIK/CryptX-0.093/changes",
+      "https://github.com/DCIT/perl-CryptX/security/advisories/GHSA-9cj3-4h27-hvjx"
+    ],
+    "fetched": "2026-12-23T18:31:36Z"
+  },
+  {
+    "id": "cve:CVE-2026-104482",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-104482",
+    "status": "Deferred",
+    "published": "2026-12-23T04:17:50.007",
+    "last_modified": "2026-12-23T18:19:15.377",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-787"
+    ],
+    "cpes": [],
+    "description": "A web page that contains unusual WebGL content loaded into the GPU GLES render process can trigger an out-of-bounds write in the GPU DDK GLES user-space shared library.\n\n\n\nThe product writes data past the end, or before the beginning, of the intended buffer. This can result in corruption of data, a crash, or code execution.",
+    "exploited": [],
+    "references": [
+      "https://www.imaginationtech.com/gpu-driver-vulnerabilities/"
+    ],
+    "fetched": "2026-12-23T18:31:36Z"
+  },
+  {
+    "id": "cve:CVE-2026-158195",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-158195",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-23T17:18:14.997",
+    "last_modified": "2026-12-23T18:19:23.583",
+    "cvss": 8.1,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
+    "cwe": [
+      "CWE-269"
+    ],
+    "cpes": [],
+    "description": "Source review identified potential cross-namespace restore access in the VM File Restore component deployed by OADP Operator. Its APIs describe foreign Secret copying and selected destination namespaces that a privileged external controller may honor. A tenant able to submit these resources could obtain restored data or credentials beyond their own authority if the controller does not enforce the intended administrative trust boundary.",
+    "exploited": [],
+    "references": [
+      "https://access.redhat.com/security/cve/CVE-2026-133354",
+      "https://access.redhat.com/security/cve/CVE-2026-158195",
+      "https://access.redhat.com/security/vulnerabilities/RHSB-2026-022",
+      "https://bugzilla.redhat.com/show_bug.cgi?id=2596874"
+    ],
+    "fetched": "2026-12-23T18:31:36Z"
+  },
+  {
+    "id": "cve:CVE-2026-158196",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-158196",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-23T17:18:15.123",
+    "last_modified": "2026-12-23T18:19:23.750",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-269"
+    ],
+    "cpes": [],
+    "description": "A flaw was found in the OpenPERouter operator. Due to improper authorization controls in Custom Resource Definitions (CRDs) aggregated by the Operator Lifecycle Manager (OLM), namespace-level users are automatically granted permissions over privileged cluster resources. An authenticated user with namespace editing privileges can exploit this flaw to trigger privileged node-level controller actions. This allows the attacker to escalate privileges, manipulate host network interface bindings, and execute arbitrary code on cluster nodes.",
+    "exploited": [],
+    "references": [
+      "https://access.redhat.com/security/cve/CVE-2026-133354",
+      "https://access.redhat.com/security/cve/CVE-2026-158196",
+      "https://access.redhat.com/security/vulnerabilities/RHSB-2026-022",
+      "https://bugzilla.redhat.com/show_bug.cgi?id=2596812"
+    ],
+    "fetched": "2026-12-23T18:31:36Z"
+  },
+  {
+    "id": "cve:CVE-2026-102614",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-102614",
+    "status": "Received",
+    "published": "2026-12-23T18:19:14.853",
+    "last_modified": "2026-12-23T18:19:14.853",
+    "cvss": 8.4,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-787"
+    ],
+    "cpes": [],
+    "description": "Tcpreplay is a suite of pcap tools for *NIX and Windows. In versions 4.5.3 and earlier, and version 4.6.0-beta1, Tcprewrite's tcp_opt Fragroute module uses the size of a pointer instead of the packet buffer's capacity when calculating space for TCP options. In a Fragroute-enabled build using that module, the calculation can underflow and defeat the bounds check, allowing a heap out-of-bounds write and process crash. The overwrite occurs when the packet's actual buffer has too little space for the added options. Versions 4.5.4 and 4.6.0-beta2 fix the issue.",
+    "exploited": [],
+    "references": [
+      "https://github.com/appneta/tcpreplay/commit/80262a8bc23ad37024f41d4e68d5cbbaf6fb1fcf",
+      "https://github.com/appneta/tcpreplay/commit/c87e796a2a3a0743d332624861fb6c6b42dffce1",
+      "https://github.com/appneta/tcpreplay/releases/tag/v4.5.4",
+      "https://github.com/appneta/tcpreplay/releases/tag/v4.6.0-beta2",
+      "https://github.com/appneta/tcpreplay/security/advisories/GHSA-pfqg-243f-8q25"
+    ],
+    "fetched": "2026-12-23T18:31:36Z"
+  },
+  {
+    "id": "cve:CVE-2026-102749",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-102749",
+    "status": "Received",
+    "published": "2026-12-23T18:19:15.053",
+    "last_modified": "2026-12-23T18:19:15.053",
+    "cvss": 8.4,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-787"
+    ],
+    "cpes": [],
+    "description": "Tcpreplay is a suite of pcap tools for *NIX and Windows. In versions 4.5.3 and earlier, and version 4.6.0-beta1, the ip6_opt Fragroute module grows IPv6 packets to insert extension headers without checking the packet buffer's remaining capacity. A Fragroute-enabled build processing IPv6 input under an affected rule can write past the heap allocation, corrupting process memory and potentially crashing. The packet may have insufficient spare capacity even when it fits the interface MTU before rewriting. Versions 4.5.4 and 4.6.0-beta2 fix the issue.",
+    "exploited": [],
+    "references": [
+      "https://github.com/appneta/tcpreplay/commit/80262a8bc23ad37024f41d4e68d5cbbaf6fb1fcf",
+      "https://github.com/appneta/tcpreplay/commit/c87e796a2a3a0743d332624861fb6c6b42dffce1",
+      "https://github.com/appneta/tcpreplay/releases/tag/v4.5.4",
+      "https://github.com/appneta/tcpreplay/releases/tag/v4.6.0-beta2",
+      "https://github.com/appneta/tcpreplay/security/advisories/GHSA-2wmf-4p77-784q"
+    ],
+    "fetched": "2026-12-23T18:31:36Z"
+  },
+  {
+    "id": "cve:CVE-2026-156610",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-156610",
+    "status": "Received",
+    "published": "2026-12-23T18:19:21.877",
+    "last_modified": "2026-12-23T18:19:21.877",
+    "cvss": 7.1,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-639"
+    ],
+    "cpes": [],
+    "description": "SolDevelo Worklogs 1.6.9-jira11 for Jira Data Center allows an authenticated user to request worklogs by issue ID through POST /rest/com.soldevelo.apps.worklogs/1.0/issue/worklogs without a per-issue Browse Projects authorization check. Worklogs from restricted projects may be returned, including comments and author information.",
+    "exploited": [],
+    "references": [
+      "https://fluidattacks.com/advisories/space",
+      "https://marketplace.atlassian.com/download/apps/1219004/version/2005070",
+      "https://soldevelo.atlassian.net/wiki/spaces/WA/pages/7127007233/1.6.10+-+Release+notes+23-11-2026"
+    ],
+    "fetched": "2026-12-23T18:31:36Z"
+  },
+  {
+    "id": "cve:CVE-2026-158545",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-158545",
+    "status": "Deferred",
+    "published": "2026-12-23T18:19:24.157",
+    "last_modified": "2026-12-23T18:19:24.433",
+    "cvss": 8.6,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-77",
+      "CWE-78"
+    ],
+    "cpes": [],
+    "description": "A vulnerability was identified in TOTOLINK A950RG up to 4.1.2cu.5268_B20221104. This affects the function parse_upgserver_info of the file /bin/cloudupdate_check of the component Cloud Updater. The manipulation of the argument magicid/url leads to os command injection. Remote exploitation of the attack is possible. The exploit is publicly available and might be used.",
+    "exploited": [],
+    "references": [
+      "https://hackmd.io/iC8Tl3htSXWakVKp6LXFKA",
+      "https://vuldb.com/cve/CVE-2026-158545",
+      "https://vuldb.com/submit/1143742",
+      "https://vuldb.com/vuln/464286",
+      "https://vuldb.com/vuln/464286/cti",
+      "https://www.totolink.net/"
+    ],
+    "fetched": "2026-12-23T18:31:36Z"
+  },
+  {
+    "id": "cve:CVE-2026-158641",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-158641",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-23T18:19:25.310",
+    "last_modified": "2026-12-23T18:19:25.457",
+    "cvss": 7.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-807"
+    ],
+    "cpes": [],
+    "description": "A flaw was found in insights-core due to an incomplete fix for CVE-2026-85041. The validation of executable paths derived from running processes relies on file ownership and permission information that can be manipulated through a user-controlled FUSE filesystem. On systems configured to permit access to such filesystems by privileged processes, an unprivileged local user could execute arbitrary code as root during data collection.",
+    "exploited": [],
+    "references": [
+      "https://access.redhat.com/security/cve/CVE-2026-158641",
+      "https://bugzilla.redhat.com/show_bug.cgi?id=2605543"
+    ],
+    "fetched": "2026-12-23T18:31:36Z"
+  },
+  {
+    "id": "cve:CVE-2026-158981",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-158981",
+    "status": "Deferred",
+    "published": "2026-12-23T18:19:25.513",
+    "last_modified": "2026-12-23T18:19:25.690",
+    "cvss": 7.1,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:L/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-863"
+    ],
+    "cpes": [],
+    "description": "Apollo apollo-portal 3.0.0 through 3.1.0 contains an incorrect authorization vulnerability in UserTokenPermissionValidator that ignores user access token environment and namespace scope restrictions. Attackers holding a token limited to one namespace can delete other app namespaces via the appnamespaces endpoint or assign themselves the app-wide Master role, gaining control of every namespace.",
+    "exploited": [],
+    "references": [
+      "https://github.com/apolloconfig/apollo/blob/v3.1.0/apollo-portal/src/main/java/com/ctrip/framework/apollo/openapi/v1/controller/NamespaceController.java#L128-L141",
+      "https://github.com/apolloconfig/apollo/blob/v3.1.0/apollo-portal/src/main/java/com/ctrip/framework/apollo/openapi/v1/controller/PermissionController.java#L77-L81",
+      "https://github.com/apolloconfig/apollo/blob/v3.1.0/apollo-portal/src/main/java/com/ctrip/framework/apollo/portal/component/UserTokenPermissionValidator.java#L179-L196",
+      "https://github.com/apolloconfig/apollo/commit/4f8545fcf865b189efda6707efd0a9e4c8b5c82d",
+      "https://www.vulncheck.com/advisories/apollo-3.0.0-through-3.1.0-incorrect-authorization-via-user-access-token-namespace-scope"
+    ],
+    "fetched": "2026-12-23T18:31:36Z"
+  },
+  {
+    "id": "cve:CVE-2026-158983",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-158983",
+    "status": "Deferred",
+    "published": "2026-12-23T18:19:25.960",
+    "last_modified": "2026-12-23T18:19:26.137",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-863"
+    ],
+    "cpes": [],
+    "description": "Webmin through 2.680 contains an incorrect authorization vulnerability in miniserv that allows local Unix users without sudo rights to obtain a root Webmin session by bypassing the sudo-rights check. Attackers can log in through /pam_login.cgi with their own password or through localauth without a password to run commands as root.",
+    "exploited": [],
+    "references": [
+      "https://github.com/webmin/webmin/blob/2.680/miniserv-lib.pl#L2870-L2874",
+      "https://github.com/webmin/webmin/blob/2.680/miniserv-lib.pl#L884-L891",
+      "https://github.com/webmin/webmin/blob/2.680/miniserv.pl#L1190-L1210",
+      "https://github.com/webmin/webmin/commit/cef86072a9c02267da9af46ce5f1178b543ee362",
+      "https://github.com/webmin/webmin/commit/dfa148b8647451e03828da2f3e0dc3207786d028",
+      "https://www.vulncheck.com/advisories/webmin-through-2.680-incorrect-authorization-via-missing-sudo-check-in-miniserv"
+    ],
+    "fetched": "2026-12-23T18:31:36Z"
+  },
+  {
+    "id": "cve:CVE-2026-158985",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-158985",
+    "status": "Received",
+    "published": "2026-12-23T18:19:26.363",
+    "last_modified": "2026-12-23T18:19:26.363",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-640"
+    ],
+    "cpes": [],
+    "description": "AnQiCMS 3.5.2 before 3.8.1 contains a weak password recovery vulnerability in ApiResetUserPassword that allows unauthenticated attackers to reset passwords by forging reset tokens. Attackers who know the email of a Google sign-in account can compute the token as Md5 of the email, set a new password via POST /api/password/reset, and log in as the victim.",
+    "exploited": [],
+    "references": [
+      "https://github.com/fesiong/anqicms/blob/v3.6.6/controller/apiUser.go#L651-L673",
+      "https://github.com/fesiong/anqicms/blob/v3.6.6/provider/user.go#L737-L746",
+      "https://github.com/fesiong/anqicms/commit/817a2059b6660f3662c5c1a5f824def51e56df94",
+      "https://github.com/fesiong/anqicms/releases/tag/v3.8.1",
+      "https://www.vulncheck.com/advisories/anqicms-3.5.2-before-3.8.1-account-takeover-via-apiresetuserpassword"
+    ],
+    "fetched": "2026-12-23T18:31:36Z"
+  },
+  {
+    "id": "cve:CVE-2026-158986",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-158986",
+    "status": "Deferred",
+    "published": "2026-12-23T18:19:26.550",
+    "last_modified": "2026-12-23T18:19:26.720",
+    "cvss": 9.1,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-836"
+    ],
+    "cpes": [],
+    "description": "goshs 2.0.0 before 2.1.9 contains an authentication bypass vulnerability that allows unauthenticated attackers to log in by supplying the stored bcrypt hash as the password. Attackers who obtain the hash from startup logs, process command lines, or config files can authenticate over FTP, SFTP or SMB to read and write files in the served directory.",
+    "exploited": [],
+    "references": [
+      "https://github.com/goshs-labs/goshs/blob/v2.1.8/ftpserver/ftpserver.go#L123-L132",
+      "https://github.com/goshs-labs/goshs/blob/v2.1.8/sftpserver/sftpserver.go#L116",
+      "https://github.com/goshs-labs/goshs/blob/v2.1.8/smbserver/server.go#L720-L730",
+      "https://github.com/goshs-labs/goshs/commit/e661f878e6be31dbdbdcd4405332e882eff330fc",
+      "https://github.com/goshs-labs/goshs/releases/tag/v2.1.9",
+      "https://github.com/goshs-labs/goshs/security/advisories/GHSA-qjjr-pc25-pj69",
+      "https://www.vulncheck.com/advisories/goshs-2.0.0-before-2.1.9-authentication-bypass-via-bcrypt-hash-on-ftp-sftp-smb"
+    ],
+    "fetched": "2026-12-23T18:31:36Z"
+  },
+  {
+    "id": "cve:CVE-2026-158987",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-158987",
+    "status": "Deferred",
+    "published": "2026-12-23T18:19:26.753",
+    "last_modified": "2026-12-23T18:19:26.917",
+    "cvss": 9.3,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-306"
+    ],
+    "cpes": [],
+    "description": "goshs 2.0.0 before 2.1.9 contains a missing authentication vulnerability in the Check() startup guard that allows unauthenticated attackers to reach command execution and catcher modes when basic auth credentials are empty. Attackers can target servers configured with a -b value of ':' or empty config credentials, sending command messages over the /?ws websocket to execute commands as the goshs user.",
+    "exploited": [],
+    "references": [
+      "https://github.com/goshs-labs/goshs/blob/v2.1.8/config/config.go#L139",
+      "https://github.com/goshs-labs/goshs/blob/v2.1.8/httpserver/server.go#L128",
+      "https://github.com/goshs-labs/goshs/blob/v2.1.8/sanity/checks.go#L87-L99",
+      "https://github.com/goshs-labs/goshs/commit/73f99da3ada0533b51f9a95c2367e9d44725b1f8",
+      "https://github.com/goshs-labs/goshs/releases/tag/v2.1.9",
+      "https://github.com/goshs-labs/goshs/security/advisories/GHSA-q8c9-w8wx-m36c",
+      "https://www.vulncheck.com/advisories/goshs-2.0.0-before-2.1.9-missing-authentication-via-empty-basic-auth-credentials"
+    ],
+    "fetched": "2026-12-23T18:31:36Z"
+  },
+  {
+    "id": "cve:CVE-2026-158991",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-158991",
+    "status": "Received",
+    "published": "2026-12-23T18:19:27.527",
+    "last_modified": "2026-12-23T18:19:27.527",
+    "cvss": 8.3,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:H/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-918"
+    ],
+    "cpes": [],
+    "description": "PriceBuddy 1.0.50 before 1.1.2 contains a server-side request forgery vulnerability in POST /api/meta-extraction that allows authenticated token holders to reach internal hosts. Attackers can submit a public URL that redirects or DNS-rebinds to loopback, internal services, or cloud metadata, reading responses via caller-supplied regex, xpath, or json scrape strategies.",
+    "exploited": [],
+    "references": [
+      "https://github.com/jez500/pricebuddy/blob/v1.1.1/app/Http/Requests/MetaExtractionRequest.php#L21",
+      "https://github.com/jez500/pricebuddy/blob/v1.1.1/app/Services/Scrapers/Utf8WebScraperHttp.php#L26-L31",
+      "https://github.com/jez500/pricebuddy/commit/e0c4523d76091d01332dc638b07528efedc08ee2",
+      "https://github.com/jez500/pricebuddy/releases/tag/v1.1.2",
+      "https://github.com/jez500/pricebuddy/security/advisories/GHSA-c8hc-gpm6-fx5g",
+      "https://www.vulncheck.com/advisories/pricebuddy-1.0.50-before-1.1.2-ssrf-via-redirect-in-api-meta-extraction"
+    ],
+    "fetched": "2026-12-23T18:31:36Z"
+  },
+  {
+    "id": "kev:CVE-2026-156442",
+    "type": "kev",
+    "source": "CISA KEV",
+    "cve_id": "CVE-2026-156442",
+    "vendor": "Quantum",
+    "product": "CatDV",
+    "title": "Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
+    "date_added": "2026-12-23",
+    "due_date": "2026-12-26",
+    "ransomware_use": "Unknown",
+    "description": "Quantum CatDV Server contains an improper neutralization of special elements used in an SQL command vulnerability that allows a highly privileged authenticated user to impact application confidentiality and integrity over the network.",
+    "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "fetched": "2026-12-23T18:31:36Z"
+  },
+  {
+    "id": "kev:CVE-2026-156441",
+    "type": "kev",
+    "source": "CISA KEV",
+    "cve_id": "CVE-2026-156441",
+    "vendor": "Quantum",
+    "product": "CatDV",
+    "title": "Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
+    "date_added": "2026-12-23",
+    "due_date": "2026-12-26",
+    "ransomware_use": "Unknown",
+    "description": "Quantum CatDV Server contains a missing authentication for critical function vulnerability that allows a remote unauthenticated attacker to create a user account, including an administrator account, and use the account to obtain authenticated access to the application.",
+    "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "fetched": "2026-12-23T18:31:36Z"
+  },
+  {
+    "id": "kev:CVE-2026-125615",
+    "type": "kev",
+    "source": "CISA KEV",
+    "cve_id": "CVE-2026-125615",
+    "vendor": "Six Apart",
+    "product": "Movable Type",
+    "title": "Six Apart Movable Type OS Command Injection Vulnerability",
+    "date_added": "2026-12-23",
+    "due_date": "2026-12-26",
+    "ransomware_use": "Unknown",
+    "description": "Six Apart Movable Type contains an OS command injection vulnerability in mt-wizard.cgi that allows an unauthenticated remote attacker to execute arbitrary operating system commands by sending a specially crafted request.",
+    "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "fetched": "2026-12-23T18:31:36Z"
+  },
+  {
+    "id": "kev:CVE-2026-144980",
+    "type": "kev",
+    "source": "CISA KEV",
+    "cve_id": "CVE-2026-144980",
+    "vendor": "Six Apart",
+    "product": "Movable Type",
+    "title": "Six Apart Movable Type Observable Discrepancy Vulnerability",
+    "date_added": "2026-12-23",
+    "due_date": "2026-12-26",
+    "ransomware_use": "Unknown",
+    "description": "Six Apart Movable Type contains an observable discrepancy vulnerability in its Data API that allows a remote, unauthenticated attacker to obtain sensitive information through list endpoints.",
+    "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "fetched": "2026-12-23T18:31:36Z"
   }
 ]
