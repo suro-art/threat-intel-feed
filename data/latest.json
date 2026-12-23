@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T04:31:17Z",
+  "generated": "2026-12-23T04:45:58Z",
   "window_hours": 24,
   "news": [
     {
@@ -2073,61 +2073,6 @@
         "https://www.vulncheck.com/advisories/proxmox-ve-libpve-network-api-perl-before-1.6.16-os-command-injection-via-sdn-subnet"
       ],
       "fetched": "2026-12-22T23:31:31Z"
-    },
-    {
-      "id": "cve:CVE-2026-156603",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-156603",
-      "status": "Deferred",
-      "published": "2026-12-22T04:18:00.973",
-      "last_modified": "2026-12-22T04:18:01.197",
-      "cvss": 9.3,
-      "severity": "CRITICAL",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-77",
-        "CWE-78"
-      ],
-      "cpes": [],
-      "description": "A security vulnerability has been detected in TOTOLINK X6000R 9.4.0cu.1360_B20241207. Affected is an unknown function of the file /usr/sbin/cloudupdate_check. Such manipulation leads to os command injection. It is possible to launch the attack remotely. The exploit has been disclosed publicly and may be used.",
-      "exploited": [],
-      "references": [
-        "https://hackmd.io/QLNWEETwQWun-jwpAey-4A",
-        "https://vuldb.com/cve/CVE-2026-156603",
-        "https://vuldb.com/submit/1143185",
-        "https://vuldb.com/vuln/462561",
-        "https://vuldb.com/vuln/462561/cti",
-        "https://www.totolink.net/"
-      ],
-      "fetched": "2026-12-22T04:31:35Z"
-    },
-    {
-      "id": "cve:CVE-2026-156605",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-156605",
-      "status": "Deferred",
-      "published": "2026-12-22T04:18:01.547",
-      "last_modified": "2026-12-22T04:18:01.807",
-      "cvss": 9.3,
-      "severity": "CRITICAL",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-912"
-      ],
-      "cpes": [],
-      "description": "A flaw has been found in TOTOLINK A3700R 9.1.2u.6322_20220609. Affected by this issue is some unknown functionality of the file /cgi-bin/cstecgi.cgi of the component Web Management Interface. Executing a manipulation can lead to backdoor. The attack can be launched remotely. The exploit has been published and may be used.",
-      "exploited": [],
-      "references": [
-        "https://hackmd.io/3KIqxxewQSeF9JNKjOlxRg",
-        "https://vuldb.com/cve/CVE-2026-156605",
-        "https://vuldb.com/submit/1143192",
-        "https://vuldb.com/vuln/462563",
-        "https://vuldb.com/vuln/462563/cti",
-        "https://www.totolink.net/"
-      ],
-      "fetched": "2026-12-22T04:31:35Z"
     },
     {
       "id": "cve:CVE-2026-156833",
@@ -9387,34 +9332,6 @@
       "fetched": "2026-12-22T22:31:18Z"
     },
     {
-      "id": "cve:CVE-2026-156604",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-156604",
-      "status": "Deferred",
-      "published": "2026-12-22T04:18:01.240",
-      "last_modified": "2026-12-22T04:18:01.507",
-      "cvss": 7.7,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-119",
-        "CWE-121"
-      ],
-      "cpes": [],
-      "description": "A vulnerability was detected in TOTOLINK X6000R 9.4.0cu.1360_B20241207. Affected by this vulnerability is the function delVpnAccountCfg of the file /usr/sbin/shttpd. Performing a manipulation of the argument delRuleN results in stack-based buffer overflow. The attack can be initiated remotely. The exploit is now public and may be used.",
-      "exploited": [],
-      "references": [
-        "https://hackmd.io/be1b71HYTPq_BGs25Wm7tw",
-        "https://vuldb.com/cve/CVE-2026-156604",
-        "https://vuldb.com/submit/1143191",
-        "https://vuldb.com/vuln/462562",
-        "https://vuldb.com/vuln/462562/cti",
-        "https://www.totolink.net/"
-      ],
-      "fetched": "2026-12-22T04:31:35Z"
-    },
-    {
       "id": "cve:CVE-2026-151211",
       "type": "cve",
       "source": "NVD",
@@ -14106,24 +14023,6 @@
   ],
   "osv": [
     {
-      "id": "osv:MAL-2026-22216",
-      "type": "osv",
-      "source": "OSV.dev",
-      "osv_id": "MAL-2026-22216",
-      "ecosystem": "npm",
-      "packages": [
-        "@bebiks-npmreg-org/test-tarlink-4b00a3"
-      ],
-      "malicious": true,
-      "severity": "MALICIOUS",
-      "aliases": [],
-      "title": "Malicious code in @bebiks-npmreg-org/test-tarlink-4b00a3 (npm)",
-      "description": "--- _-= Per source details. Do not edit below this line.=-_ ## Source: amazon-inspector (1c549ad1483b5dc5f3b80fe52a7ca8ec1cb2303963135cc3b0840644da888cc5) The distribution archive includes an entry whose stored path resolves outside the extraction directory: `package/../../../../tmp/tarlink-4b00a3-probe-1.1.35`. Build tooling does not emit such paths, so the entry is deliberately constructed; the package description field also carries the marker string `TEST_TRICKS_1.1.35_PAX_GLOBAL_TRAVERSAL_4b00a3`. npm itself rejects escaping entries, but any mirror, scanner, CI job or script that unpacks the archive without validating member paths would write to the referenced `/tmp` location instead of the install directory. No content is stored for the entry (directory/link entry) and it lands in a location where nothing is executed; the shipped JavaScript is an inert string export with no lifecycle scripts, so no code runs at install, import or use.",
-      "published": "2026-12-22T04:06:12Z",
-      "url": "https://osv.dev/vulnerability/MAL-2026-22216",
-      "fetched": "2026-12-22T04:31:35Z"
-    },
-    {
       "id": "osv:MAL-2026-22219",
       "type": "osv",
       "source": "OSV.dev",
@@ -14485,8 +14384,8 @@
   ],
   "counts": {
     "news": 78,
-    "cve": 490,
-    "osv": 19
+    "cve": 487,
+    "osv": 18
   },
   "briefings": []
 }
