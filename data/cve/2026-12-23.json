@@ -3643,5 +3643,169 @@
       "https://www.vulncheck.com/advisories/nasa-cryptolib-1.2.2-through-1.5.2-out-of-bounds-read-via-kmc-metadata-buffer"
     ],
     "fetched": "2026-12-23T13:31:23Z"
+  },
+  {
+    "id": "cve:CVE-2026-126511",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-126511",
+    "status": "Analyzed",
+    "published": "2026-12-08T18:20:42.747",
+    "last_modified": "2026-12-23T14:01:20.470",
+    "cvss": 7.0,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-122"
+    ],
+    "cpes": [
+      "microsoft:windows_10_1607",
+      "microsoft:windows_10_1809",
+      "microsoft:windows_10_21h2",
+      "microsoft:windows_10_22h2",
+      "microsoft:windows_11_24h2",
+      "microsoft:windows_11_25h2",
+      "microsoft:windows_11_26h1",
+      "microsoft:windows_11_26h2",
+      "microsoft:windows_server_2016",
+      "microsoft:windows_server_2019",
+      "microsoft:windows_server_2022",
+      "microsoft:windows_server_2025"
+    ],
+    "description": "Heap-based buffer overflow in Windows Workstation Service allows an authorized attacker to elevate privileges locally.",
+    "exploited": [],
+    "references": [
+      "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-126511"
+    ],
+    "fetched": "2026-12-23T14:01:31Z",
+    "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-126516",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-126516",
+    "status": "Analyzed",
+    "published": "2026-12-08T18:20:43.850",
+    "last_modified": "2026-12-23T13:59:17.503",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-122"
+    ],
+    "cpes": [
+      "microsoft:windows_10_1607",
+      "microsoft:windows_10_1809",
+      "microsoft:windows_10_21h2",
+      "microsoft:windows_10_22h2",
+      "microsoft:windows_11_24h2",
+      "microsoft:windows_11_25h2",
+      "microsoft:windows_11_26h1",
+      "microsoft:windows_11_26h2",
+      "microsoft:windows_server_2016",
+      "microsoft:windows_server_2019",
+      "microsoft:windows_server_2022",
+      "microsoft:windows_server_2025"
+    ],
+    "description": "Heap-based buffer overflow in Microsoft Graphics Component allows an unauthorized attacker to execute code over a network.",
+    "exploited": [],
+    "references": [
+      "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-126516"
+    ],
+    "fetched": "2026-12-23T14:01:31Z",
+    "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-126517",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-126517",
+    "status": "Analyzed",
+    "published": "2026-12-08T18:20:44.073",
+    "last_modified": "2026-12-23T13:58:11.123",
+    "cvss": 7.5,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:C/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [
+      "microsoft:windows_10_1607",
+      "microsoft:windows_10_1809",
+      "microsoft:windows_10_21h2",
+      "microsoft:windows_10_22h2",
+      "microsoft:windows_11_24h2",
+      "microsoft:windows_11_25h2",
+      "microsoft:windows_11_26h1",
+      "microsoft:windows_11_26h2",
+      "microsoft:windows_server_2016",
+      "microsoft:windows_server_2019",
+      "microsoft:windows_server_2022",
+      "microsoft:windows_server_2025"
+    ],
+    "description": "Use after free in Windows Hyper-V allows an authorized attacker to elevate privileges locally.",
+    "exploited": [],
+    "references": [
+      "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-126517"
+    ],
+    "fetched": "2026-12-23T14:01:31Z",
+    "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-126520",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-126520",
+    "status": "Analyzed",
+    "published": "2026-12-08T18:20:44.310",
+    "last_modified": "2026-12-23T13:56:52.773",
+    "cvss": 7.5,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:C/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [
+      "microsoft:windows_11_24h2",
+      "microsoft:windows_11_25h2",
+      "microsoft:windows_11_26h2",
+      "microsoft:windows_server_2025"
+    ],
+    "description": "Use after free in Windows Hyper-V allows an authorized attacker to execute code locally.",
+    "exploited": [],
+    "references": [
+      "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-126520"
+    ],
+    "fetched": "2026-12-23T14:01:31Z",
+    "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-131672",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-131672",
+    "status": "Analyzed",
+    "published": "2026-12-08T18:22:00.213",
+    "last_modified": "2026-12-23T14:01:18.823",
+    "cvss": 7.0,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-416",
+      "CWE-822"
+    ],
+    "cpes": [
+      "microsoft:windows_server_2019",
+      "microsoft:windows_server_2022",
+      "microsoft:windows_server_2025"
+    ],
+    "description": "Use after free in Windows Resilient File System (ReFS) Deduplication Service allows an authorized attacker to elevate privileges locally.",
+    "exploited": [],
+    "references": [
+      "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-131672"
+    ],
+    "fetched": "2026-12-23T14:01:31Z",
+    "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
   }
 ]
