@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T05:16:19Z",
+  "generated": "2026-12-23T05:31:17Z",
   "window_hours": 24,
   "news": [
     {
@@ -1416,29 +1416,6 @@
         "https://bugzilla.redhat.com/show_bug.cgi?id=2596833"
       ],
       "fetched": "2026-12-22T21:31:18Z"
-    },
-    {
-      "id": "cve:CVE-2026-147724",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-147724",
-      "status": "Deferred",
-      "published": "2026-12-22T05:20:04.503",
-      "last_modified": "2026-12-22T05:20:04.707",
-      "cvss": 9.8,
-      "severity": "CRITICAL",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-434"
-      ],
-      "cpes": [],
-      "description": "The Bricksforge plugin for WordPress is vulnerable to Unauthenticated Arbitrary File Upload leading to Remote Code Execution in all versions up to, and including, 4.1.0. Bricksforge's 3D Model element registers an 'add_attachment' hook that, for any newly created attachment ending in .zip, extracts the archive server-side with ZipArchive::extractTo() into the web-served directory wp-content/uploads/bricksforge/models/{attachment_id}/ (which has no .htaccess or index.php guard). The plugin only CHECKS that one archive entry name contains '.glb'/'.gltf'; it then extracts ALL entries - arbitrary .php files included - without validating entry names or extensions. Separately, the Pro Forms upload routes /wp-json/bricksforge/v1/form_file_upload and /form_submit are gated only by a wp_rest nonce, which is exposed to unauthenticated visitors. Chaining both, an unauthenticated attacker submits a crafted ZIP (a dummy .glb plus a PHP webshell) through a public Pro Form whose file field accepts the 'zip' type; the file is added to the Media Library, add_attachment fires, unzip_model() extracts the webshell to a publicly reachable path, and requesting it yields remote code execution in the web-server context.",
-      "exploited": [],
-      "references": [
-        "https://github.com/NhatVD1311/WordPressPlugin/blob/main/bricksforge_v4.0.1.zip",
-        "https://www.wordfence.com/threat-intel/vulnerabilities/id/5bd39b84-0798-4b15-93fa-701bcaa99dac?source=cve"
-      ],
-      "fetched": "2026-12-22T05:31:14Z"
     },
     {
       "id": "cve:CVE-2026-86329",
@@ -3828,6 +3805,68 @@
       "fetched": "2026-12-23T03:31:14Z"
     },
     {
+      "id": "cve:CVE-2026-109451",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-109451",
+      "status": "Deferred",
+      "published": "2026-12-23T05:19:42.300",
+      "last_modified": "2026-12-23T05:19:42.823",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-269"
+      ],
+      "cpes": [],
+      "description": "The WP EasyCart: Shopping Cart and eCommerce Store plugin for WordPress is vulnerable to Privilege Escalation in all versions up to, and including, 6.0.9 via the `ecv2_role_assign`, `ecv2_role_toggle_access`, and `ecv2_role_save` AJAX endpoints. This is due to the role-editor handlers authorizing solely on the plugin-defined `wpec_users` capability — without replicating the `admin_access` guard that the sibling user editor enforces in `wp_easycart_admin_user_table.php` — making `manage_options` or any equivalent administrative check entirely absent from these mutation paths. This makes it possible for authenticated attackers with WP EasyCart Store Manager-level access (a plugin-defined custom role that holds `wpec_users` but explicitly not `manage_options`) and above to escalate their privileges to EasyCart administrator by using `ecv2_role_assign` to move any user account into the built-in admin role (`role_id=1`, `admin_access=1`), or by using `ecv2_role_toggle_access` / `ecv2_role_save` to flip `admin_access` on any existing role. Exploitation is trivial for any Store Manager: the Users ▸ Roles screen is reachable with the `wpec_users` capability, and the required `wp-easycart-rolev2` nonce is emitted directly in the page HTML, meaning a single crafted POST request to `ecv2_role_assign` is sufficient to complete the escalation.",
+      "exploited": [],
+      "references": [
+        "https://plugins.trac.wordpress.org/browser/wp-easycart/tags/6.0.4/admin/inc/wp_easycart_admin.php#L265",
+        "https://plugins.trac.wordpress.org/browser/wp-easycart/tags/6.0.4/admin/inc/wp_easycart_admin_user_role_table.php#L218",
+        "https://plugins.trac.wordpress.org/browser/wp-easycart/tags/6.0.4/admin/inc/wp_easycart_admin_user_role_table.php#L252",
+        "https://plugins.trac.wordpress.org/browser/wp-easycart/tags/6.0.4/admin/inc/wp_easycart_admin_user_role_table.php#L283",
+        "https://plugins.trac.wordpress.org/browser/wp-easycart/tags/6.0.4/admin/inc/wp_easycart_admin_user_role_table.php#L432",
+        "https://plugins.trac.wordpress.org/browser/wp-easycart/tags/6.0.4/admin/inc/wp_easycart_admin_user_table.php#L789",
+        "https://plugins.trac.wordpress.org/browser/wp-easycart/tags/6.0.4/inc/classes/core/ec_db_manager.php#L6957",
+        "https://plugins.trac.wordpress.org/browser/wp-easycart/tags/6.0.4/wpeasycart.php#L667",
+        "https://plugins.trac.wordpress.org/changeset?old_path=/wp-easycart/tags/6.0.9&new_path=/wp-easycart/tags/6.0.10",
+        "https://www.wordfence.com/threat-intel/vulnerabilities/id/e5f66027-d0f9-4d3a-b43f-aa9e1b82be6d?source=cve"
+      ],
+      "fetched": "2026-12-23T05:31:17Z"
+    },
+    {
+      "id": "cve:CVE-2026-147763",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-147763",
+      "status": "Deferred",
+      "published": "2026-12-23T05:19:53.020",
+      "last_modified": "2026-12-23T05:19:53.193",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-269"
+      ],
+      "cpes": [],
+      "description": "The GiveWP – Donation Plugin and Fundraising Platform plugin for WordPress is vulnerable to Privilege Escalation via Administrator Account Takeover in all versions up to, and including, 4.21.1 This is due to the `give_action=preview_email` endpoint reading the target `user_id` directly from the GET parameter in `Give_Email_Notification::preview_email_template_tags()` and passing it to `give_get_reset_password_url()` — which calls WordPress core's `get_password_reset_key()` for any user the requester names and echoes the resulting `wp-login.php?action=rp&key=...&login=<victim>` URL back in the preview HTML response — without any ownership or authorization check verifying that the requesting user has rights over the targeted account; `absint()` is applied to the parameter but only coerces it to an integer and does not restrict which user ID may be targeted. This makes it possible for authenticated attackers with GiveWP Manager-level access (the `manage_give_settings` capability) and above to supply an arbitrary `user_id` — such as `1` for an administrator — receive a cryptographically valid password reset URL in the response, and use it to set a new password and take over that administrator account. The endpoint is gated by the `manage_give_settings` capability and a `give-preview-email` nonce, but both are freely available to the GiveWP Manager custom role via the Give email settings page; that role intentionally lacks the `edit_users` and `promote_users` capabilities WordPress would normally require to act on another user's account. Successful exploitation gives the attacker control of a distinct, already-privileged administrator account; it does not promote the attacker's original account.",
+      "exploited": [],
+      "references": [
+        "https://plugins.trac.wordpress.org/browser/give/tags/4.20.0.1/includes/admin/emails/abstract-email-notification.php#L873",
+        "https://plugins.trac.wordpress.org/browser/give/tags/4.20.0.1/includes/admin/emails/abstract-email-notification.php#L939",
+        "https://plugins.trac.wordpress.org/browser/give/tags/4.20.0.1/includes/admin/emails/class-email-notification-util.php#L216",
+        "https://plugins.trac.wordpress.org/browser/give/tags/4.20.0.1/includes/admin/emails/class-email-notifications.php#L313",
+        "https://plugins.trac.wordpress.org/browser/give/tags/4.20.0.1/includes/emails/class-give-email-tags.php#L1490",
+        "https://plugins.trac.wordpress.org/browser/give/tags/4.20.0.1/includes/emails/class-give-email-tags.php#L1624",
+        "https://plugins.trac.wordpress.org/browser/give/tags/4.20.0/includes/admin/emails/abstract-email-notification.php#L873",
+        "https://plugins.trac.wordpress.org/browser/give/tags/4.20.0/includes/admin/emails/abstract-email-notification.php#L939",
+        "https://plugins.trac.wordpress.org/browser/give/tags/4.20.0/includes/admin/emails/class-email-notifications.php#L313",
+        "https://plugins.trac.wordpress.org/browser/give/tags/4.20.0/includes/emails/class-give-email-tags.php#L1490"
+      ],
+      "fetched": "2026-12-23T05:31:17Z"
+    },
+    {
       "id": "cve:CVE-2026-135115",
       "type": "cve",
       "source": "NVD",
@@ -6071,6 +6110,33 @@
       "fetched": "2026-12-22T23:31:31Z"
     },
     {
+      "id": "cve:CVE-2026-158145",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-158145",
+      "status": "Deferred",
+      "published": "2026-12-23T05:19:59.060",
+      "last_modified": "2026-12-23T05:19:59.387",
+      "cvss": 8.6,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-77",
+        "CWE-78"
+      ],
+      "cpes": [],
+      "description": "A vulnerability was identified in Panabit Smart Application Gateway TANGr7p10. Affected by this vulnerability is an unknown functionality of the file admin/cgi-bin/system/ajax_terminal. The manipulation of the argument cmd leads to os command injection. Remote exploitation of the attack is possible. The exploit is publicly available and might be used. The vendor was contacted early about this disclosure but did not respond in any way.",
+      "exploited": [],
+      "references": [
+        "https://github.com/nenghun/IoT/blob/main/Panabit/WRITE/Panabit_ajax_terminal_runcmd_rce.md",
+        "https://vuldb.com/cve/CVE-2026-158145",
+        "https://vuldb.com/submit/1122157",
+        "https://vuldb.com/vuln/463926",
+        "https://vuldb.com/vuln/463926/cti"
+      ],
+      "fetched": "2026-12-23T05:31:17Z"
+    },
+    {
       "id": "cve:CVE-2026-157300",
       "type": "cve",
       "source": "NVD",
@@ -7393,6 +7459,122 @@
         "https://www.wordfence.com/threat-intel/vulnerabilities/id/2afc7b35-5b34-4896-9f85-474234ab5b4f?source=cve"
       ],
       "fetched": "2026-12-23T04:31:17Z"
+    },
+    {
+      "id": "cve:CVE-2026-126718",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-126718",
+      "status": "Deferred",
+      "published": "2026-12-23T05:19:45.470",
+      "last_modified": "2026-12-23T05:19:45.670",
+      "cvss": 8.1,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-269"
+      ],
+      "cpes": [],
+      "description": "The Tablesome Table – Contact Form DB – WPForms, CF7, Gravity, Forminator, Fluent plugin for WordPress is vulnerable to Privilege Escalation in all versions up to, and including, 1.3.0 This is due to the WP_User_Creation workflow action retrieving the role value directly from the attacker-controlled `wpforms[fields][<role_field_id>]` POST parameter and validating it only with `get_role()` — which merely confirms the role name exists on the site rather than restricting it to safe self-registration roles — before passing it to `wp_insert_user()`, with no `current_user_can()` check anywhere in the chain because the action is triggered from the public WPForms frontend submission hook `wpforms_process_entry_save`. This makes it possible for unauthenticated attackers to register a new account bearing the Administrator role, granting full site control including the `manage_options`, `edit_users`, `install_plugins`, and `unfiltered_html` capabilities. Exploitation requires a site administrator to have configured a Tablesome workflow with an 'Add New WP User' action where the role property mapping uses `source_type='trigger_source'` pointing to a field on a publicly accessible WPForms form. Successful exploitation causes the attacker's own account to receive the complete Administrator role.",
+      "exploited": [],
+      "references": [
+        "https://plugins.trac.wordpress.org/browser/tablesome/tags/1.2.16/workflow-library/actions/wp-user-creation.php#L135",
+        "https://plugins.trac.wordpress.org/browser/tablesome/tags/1.2.16/workflow-library/actions/wp-user-creation.php#L47",
+        "https://plugins.trac.wordpress.org/browser/tablesome/tags/1.2.16/workflow-library/triggers/wp-forms.php#L143",
+        "https://plugins.trac.wordpress.org/changeset/3842386/tablesome/trunk/workflow-library/actions/wp-user-creation.php",
+        "https://www.wordfence.com/threat-intel/vulnerabilities/id/bdb22172-108b-4277-b87e-444fce322361?source=cve"
+      ],
+      "fetched": "2026-12-23T05:31:17Z"
+    },
+    {
+      "id": "cve:CVE-2026-147727",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-147727",
+      "status": "Deferred",
+      "published": "2026-12-23T05:19:52.587",
+      "last_modified": "2026-12-23T05:19:52.770",
+      "cvss": 8.1,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:H",
+      "cwe": [
+        "CWE-22"
+      ],
+      "cpes": [],
+      "description": "The Modula Image Gallery – Photo Grid & Video Gallery plugin for WordPress is vulnerable to unauthorized file deletion in all versions up to, and including, 3.0.22 The vulnerability exists because the `maybe_delete_folder_import_source()` function's authorization gate — `Modula_Folder_Import_Path::authorize_import()` — fails to perform any ownership check on the user-supplied `file` parameter when the path resolves to NULL (an \"orphan\"), returning `true` unconditionally; this occurs because Modula crop derivatives recorded in `image_meta.resized_images` and image-optimizer derivatives such as `.webp` siblings are absent from the attachment catalog built by `resolve_folder_import_attachment()`, causing them to always resolve as orphans. This makes it possible for authenticated attackers with Author-level access and above to delete valid-image files under `wp-content/uploads` that belong to other users — specifically Modula crop derivatives and optimizer derivative files whose URLs are publicly advertised in srcset output — causing cross-user integrity and availability loss of site imagery. Exploitation requires the attacker to own or convert a gallery to Beta status to satisfy the `is_beta_gallery` permission callback on the `/modula/v2/gallery/{id}/upload/import-media-file` REST endpoint; files outside `wp-content/uploads`, including `wp-config.php`, and non-image files cannot be deleted due to the realpath confinement and `media_handle_sideload` image-validation check.",
+      "exploited": [],
+      "references": [
+        "https://plugins.trac.wordpress.org/browser/modula-best-grid-gallery/",
+        "https://plugins.trac.wordpress.org/browser/modula-best-grid-gallery/tags/3.0.22/includes/admin/helpers/class-modula-folder-import-path.php#L180",
+        "https://plugins.trac.wordpress.org/browser/modula-best-grid-gallery/tags/3.0.22/includes/admin/helpers/class-modula-gallery-upload.php#L2099",
+        "https://plugins.trac.wordpress.org/browser/modula-best-grid-gallery/tags/3.0.22/includes/admin/helpers/class-modula-gallery-upload.php#L287",
+        "https://plugins.trac.wordpress.org/browser/modula-best-grid-gallery/tags/3.0.22/includes/v2/rest/class-gallery-upload-controller.php#L600",
+        "https://plugins.trac.wordpress.org/changeset/3873002/modula-best-grid-gallery/trunk/includes/admin/helpers/class-modula-gallery-upload.php",
+        "https://www.wordfence.com/threat-intel/vulnerabilities/id/00864706-c4f8-4b17-b027-726a39b235d4?source=cve"
+      ],
+      "fetched": "2026-12-23T05:31:17Z"
+    },
+    {
+      "id": "cve:CVE-2026-147759",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-147759",
+      "status": "Deferred",
+      "published": "2026-12-23T05:19:52.810",
+      "last_modified": "2026-12-23T05:19:52.977",
+      "cvss": 8.1,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:H",
+      "cwe": [
+        "CWE-862"
+      ],
+      "cpes": [],
+      "description": "The Post to Google My Business (Google Business Profile) plugin for WordPress is vulnerable to Missing Authorization in versions up to, and including, 3.6.4 This is due to the process_bulk_action() function in the SubPostListAjaxSubscriber class not restricting deletions to subposts the user is authorized to delete — the handler's verify_request() gate only confirms the user can edit some attacker-supplied parent_id, but the loop then force-deletes every ID in post_ids[] without checking that each targeted subpost's post_parent matches that parent_id or that the user otherwise owns the subpost. This makes it possible for authenticated attackers, with contributor-level access and above, to delete arbitrary mbp-google-subposts records, including those belonging to administrators and other higher-privileged users.",
+      "exploited": [],
+      "references": [
+        "https://plugins.trac.wordpress.org/browser/post-to-google-my-business/tags/3.5.8/src/PostTypes/AbstractRepository.php#L77",
+        "https://plugins.trac.wordpress.org/browser/post-to-google-my-business/tags/3.5.8/src/Subscriber/SubPostListAjaxSubscriber.php#L37",
+        "https://plugins.trac.wordpress.org/browser/post-to-google-my-business/tags/3.5.8/src/Subscriber/SubPostListAjaxSubscriber.php#L42",
+        "https://plugins.trac.wordpress.org/browser/post-to-google-my-business/tags/3.5.8/templates/metabox.php#L43",
+        "https://plugins.trac.wordpress.org/browser/post-to-google-my-business/tags/3.6.2/src/PostTypes/AbstractRepository.php#L77",
+        "https://plugins.trac.wordpress.org/browser/post-to-google-my-business/tags/3.6.2/src/Subscriber/AbstractListSubscriber.php#L25",
+        "https://plugins.trac.wordpress.org/browser/post-to-google-my-business/tags/3.6.2/src/Subscriber/AbstractListSubscriber.php#L46",
+        "https://plugins.trac.wordpress.org/browser/post-to-google-my-business/tags/3.6.2/src/Subscriber/SubPostListAjaxSubscriber.php#L42",
+        "https://plugins.trac.wordpress.org/browser/post-to-google-my-business/tags/3.6.2/src/Subscriber/SubPostListAjaxSubscriber.php#L44",
+        "https://plugins.trac.wordpress.org/changeset/3873625/post-to-google-my-business/trunk/src/Subscriber/SubPostListAjaxSubscriber.php"
+      ],
+      "fetched": "2026-12-23T05:31:17Z"
+    },
+    {
+      "id": "cve:CVE-2026-149718",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-149718",
+      "status": "Deferred",
+      "published": "2026-12-23T05:19:55.737",
+      "last_modified": "2026-12-23T05:19:55.920",
+      "cvss": 8.1,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-502"
+      ],
+      "cpes": [],
+      "description": "The Activity Logs, User Activity Tracking, Multisite Activity Log from PublishPress plugin for WordPress is vulnerable to PHP Object Injection in all versions up to, and including, 3.3.15 via deserialization of untrusted input . This makes it possible for unauthenticated attackers to inject a PHP Object. No known POP chain is present in the vulnerable software, which means this vulnerability has no impact unless another plugin or theme containing a POP chain is installed on the site. If a POP chain is present via an additional plugin or theme installed on the target system, it may allow the attacker to perform actions like delete arbitrary files, retrieve sensitive data, or execute code depending on the POP chain present. The comment_post hook fires unconditionally after comment insertion regardless of moderation status, and the core comment logger is active by default, meaning any site with at least one post open to public comments is reachable without authentication.",
+      "exploited": [],
+      "references": [
+        "https://plugins.trac.wordpress.org/browser/logtivity/tags/3.3.14/Core/Services/Logtivity_Logger.php#L179",
+        "https://plugins.trac.wordpress.org/browser/logtivity/tags/3.3.14/Loggers/Core/Logtivity_Comment.php#L151",
+        "https://plugins.trac.wordpress.org/browser/logtivity/tags/3.3.14/Loggers/Core/Logtivity_Comment.php#L55",
+        "https://plugins.trac.wordpress.org/browser/logtivity/tags/3.3.14/Loggers/Core/Logtivity_Comment.php#L78",
+        "https://plugins.trac.wordpress.org/browser/logtivity/tags/3.3.14/functions/functions.php#L241",
+        "https://plugins.trac.wordpress.org/browser/logtivity/tags/3.3.15/Core/Services/Logtivity_Logger.php#L179",
+        "https://plugins.trac.wordpress.org/browser/logtivity/tags/3.3.15/Loggers/Core/Logtivity_Comment.php#L55",
+        "https://plugins.trac.wordpress.org/browser/logtivity/tags/3.3.15/Loggers/Core/Logtivity_Comment.php#L72",
+        "https://plugins.trac.wordpress.org/browser/logtivity/tags/3.3.15/functions/functions.php#L244",
+        "https://plugins.trac.wordpress.org/changeset/3873850/logtivity/trunk/functions/functions.php"
+      ],
+      "fetched": "2026-12-23T05:31:17Z"
     },
     {
       "id": "cve:CVE-2026-156494",
@@ -10032,6 +10214,63 @@
       "fetched": "2026-12-23T04:31:17Z"
     },
     {
+      "id": "cve:CVE-2026-149806",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-149806",
+      "status": "Deferred",
+      "published": "2026-12-23T05:19:55.953",
+      "last_modified": "2026-12-23T05:19:56.127",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-502"
+      ],
+      "cpes": [],
+      "description": "The Activity Logs, User Activity Tracking, Multisite Activity Log from PublishPress plugin for WordPress is vulnerable to PHP Object Injection in all versions up to, and including, 3.3.15 via deserialization of untrusted input . This makes it possible for authenticated attackers, with subscriber-level access and above, to inject a PHP Object. No known POP chain is present in the vulnerable software, which means this vulnerability has no impact unless another plugin or theme containing a POP chain is installed on the site. If a POP chain is present via an additional plugin or theme installed on the target system, it may allow the attacker to perform actions like delete arbitrary files, retrieve sensitive data, or execute code depending on the POP chain present.",
+      "exploited": [],
+      "references": [
+        "https://plugins.trac.wordpress.org/browser/logtivity/tags/3.3.14/functions/functions.php#L292",
+        "https://plugins.trac.wordpress.org/browser/logtivity/tags/3.3.15/Base/Logtivity_Abstract_Logger.php#L124",
+        "https://plugins.trac.wordpress.org/browser/logtivity/tags/3.3.15/Loggers/Core/Logtivity_User.php#L115",
+        "https://plugins.trac.wordpress.org/browser/logtivity/tags/3.3.15/Loggers/Core/Logtivity_User.php#L296",
+        "https://plugins.trac.wordpress.org/browser/logtivity/tags/3.3.15/functions/functions.php#L301",
+        "https://plugins.trac.wordpress.org/browser/logtivity/tags/3.3.15/functions/functions.php#L397",
+        "https://plugins.trac.wordpress.org/browser/logtivity/tags/3.3.15/functions/functions.php#L398",
+        "https://plugins.trac.wordpress.org/changeset/3873850/logtivity/trunk/functions/functions.php",
+        "https://www.wordfence.com/threat-intel/vulnerabilities/id/65ad3f73-8b6d-4454-afc4-578e510ae276?source=cve"
+      ],
+      "fetched": "2026-12-23T05:31:17Z"
+    },
+    {
+      "id": "cve:CVE-2026-151988",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-151988",
+      "status": "Deferred",
+      "published": "2026-12-23T05:19:57.290",
+      "last_modified": "2026-12-23T05:19:57.460",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "cwe": [
+        "CWE-89"
+      ],
+      "cpes": [],
+      "description": "The Essential Addons for Elementor – Popular Elementor Templates & Widgets plugin for WordPress is vulnerable to time-based SQL Injection via the 'args' parameter in all versions up to, and including, 6.8.12 due to insufficient escaping on the user supplied parameter and lack of sufficient preparation on the existing SQL query. This makes it possible for unauthenticated attackers to append additional SQL queries into already existing queries that can be used to extract sensitive information from the database. The nonce verification gate is rendered ineffective because the plugin publicly dispenses a valid nonce to unauthenticated visitors via its own wp_ajax_nopriv_eael_get_token endpoint and localizes it on every Elementor-built page, meaning no credentials or prior access are required to satisfy the nonce check.",
+      "exploited": [],
+      "references": [
+        "https://plugins.trac.wordpress.org/browser/essential-addons-for-elementor-lite/tags/6.8.11/includes/Traits/Ajax_Handler.php#L124",
+        "https://plugins.trac.wordpress.org/browser/essential-addons-for-elementor-lite/tags/6.8.11/includes/Traits/Ajax_Handler.php#L151",
+        "https://plugins.trac.wordpress.org/browser/essential-addons-for-elementor-lite/tags/6.8.11/includes/Traits/Ajax_Handler.php#L1921",
+        "https://plugins.trac.wordpress.org/browser/essential-addons-for-elementor-lite/tags/6.8.11/includes/Traits/Ajax_Handler.php#L336",
+        "https://plugins.trac.wordpress.org/changeset?reponame=&old=3875116%40essential-addons-for-elementor-lite&new=3875116%40essential-addons-for-elementor-lite",
+        "https://www.wordfence.com/threat-intel/vulnerabilities/id/652d1439-d88c-4b9f-a686-e74e41787720?source=cve"
+      ],
+      "fetched": "2026-12-23T05:31:17Z"
+    },
+    {
       "id": "cve:CVE-2026-140449",
       "type": "cve",
       "source": "NVD",
@@ -12161,6 +12400,139 @@
         "https://www.wordfence.com/threat-intel/vulnerabilities/id/84060b27-c020-4582-9c3b-dfd669d89e8b?source=cve"
       ],
       "fetched": "2026-12-23T04:31:17Z"
+    },
+    {
+      "id": "cve:CVE-2026-141541",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-141541",
+      "status": "Deferred",
+      "published": "2026-12-23T05:19:48.353",
+      "last_modified": "2026-12-23T05:19:48.617",
+      "cvss": 7.2,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
+      "cwe": [
+        "CWE-79"
+      ],
+      "cpes": [],
+      "description": "The ProfilePress – Paid Membership, Online Courses (LMS), Ecommerce, User Registration & Login Form, User Profile & Restrict Content plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'ppress_billing_address' parameter in all versions up to, and including, 4.18.2 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. Execution of the stored payload requires an administrator to open the auto-created customer entry under ProfilePress > Customers, which is part of the normal order-review workflow.",
+      "exploited": [],
+      "references": [
+        "https://pastebin.com/raw/LtEDNYQL",
+        "https://plugins.trac.wordpress.org/browser/wp-user-avatar/tags/4.18.1/assets/js/admin.js#L154",
+        "https://plugins.trac.wordpress.org/browser/wp-user-avatar/tags/4.18.1/src/Admin/SettingsPages/Membership/views/customers/data-metabox.php#L108",
+        "https://plugins.trac.wordpress.org/browser/wp-user-avatar/tags/4.18.1/src/Functions/GlobalFunctions.php#L2136",
+        "https://plugins.trac.wordpress.org/browser/wp-user-avatar/tags/4.18.1/src/Membership/Controllers/CheckoutController.php#L37",
+        "https://plugins.trac.wordpress.org/browser/wp-user-avatar/tags/4.18.1/src/Membership/Controllers/CheckoutTrait.php#L378",
+        "https://plugins.trac.wordpress.org/changeset/3875857/wp-user-avatar/trunk/src/Admin/SettingsPages/Membership/views/customers/data-metabox.php",
+        "https://www.wordfence.com/threat-intel/vulnerabilities/id/47f25d57-6531-4197-8801-720f3b4f1b4f?source=cve"
+      ],
+      "fetched": "2026-12-23T05:31:17Z"
+    },
+    {
+      "id": "cve:CVE-2026-142460",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-142460",
+      "status": "Deferred",
+      "published": "2026-12-23T05:19:48.693",
+      "last_modified": "2026-12-23T05:19:48.863",
+      "cvss": 7.2,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
+      "cwe": [
+        "CWE-79"
+      ],
+      "cpes": [],
+      "description": "The VikRentItems Flexible Rental Management System plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'optionals[]' parameter in all versions up to, and including, 1.2.9 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. The exploit is fully unauthenticated because the required session token and viktoken are freely obtainable by any visitor walking through the public booking flow; no further interaction beyond an administrator viewing the injected order is needed to trigger execution.",
+      "exploited": [],
+      "references": [
+        "https://plugins.trac.wordpress.org/browser/vikrentitems/tags/1.2.10/site/controller.php#L604",
+        "https://plugins.trac.wordpress.org/browser/vikrentitems/tags/1.2.9/admin/views/editorder/tmpl/default.php#L599",
+        "https://plugins.trac.wordpress.org/browser/vikrentitems/tags/1.2.9/admin/views/editorder/tmpl/default.php#L634",
+        "https://plugins.trac.wordpress.org/browser/vikrentitems/tags/1.2.9/site/controller.php#L301",
+        "https://plugins.trac.wordpress.org/browser/vikrentitems/tags/1.2.9/site/controller.php#L605",
+        "https://www.wordfence.com/threat-intel/vulnerabilities/id/51aed7c3-d246-4d5c-8831-aaa7fa82a5d1?source=cve"
+      ],
+      "fetched": "2026-12-23T05:31:17Z"
+    },
+    {
+      "id": "cve:CVE-2026-144347",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-144347",
+      "status": "Deferred",
+      "published": "2026-12-23T05:19:51.367",
+      "last_modified": "2026-12-23T05:19:51.680",
+      "cvss": 7.2,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
+      "cwe": [
+        "CWE-79"
+      ],
+      "cpes": [],
+      "description": "The Translate and boost SEO – Automatic AI translation – wpLingua plugin for WordPress is vulnerable to Stored DOM-Based Cross-Site Scripting via the 'wplng_translation_original (post meta)' parameter in all versions up to, and including, 3.3.3 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. The payload is introduced by an unauthenticated visitor — for example, by submitting a comment on a translated URL — which causes the comment text to be stored verbatim as wplng_translation_original post meta; execution is deferred until an administrator opens the translation editor modal for that entry.",
+      "exploited": [],
+      "references": [
+        "https://plugins.trac.wordpress.org/browser/wplingua/tags/3.3.2/assets/js/admin/edit-translation.js#L17",
+        "https://plugins.trac.wordpress.org/browser/wplingua/tags/3.3.2/inc/admin/translation-meta.php#L109",
+        "https://plugins.trac.wordpress.org/browser/wplingua/tags/3.3.2/inc/translation.php#L396",
+        "https://plugins.trac.wordpress.org/changeset/3876314/wplingua/trunk/assets/js/admin/edit-translation.js",
+        "https://www.wordfence.com/threat-intel/vulnerabilities/id/a6f3c31d-d111-4cc5-a209-82992f2f7f81?source=cve"
+      ],
+      "fetched": "2026-12-23T05:31:17Z"
+    },
+    {
+      "id": "cve:CVE-2026-146734",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-146734",
+      "status": "Deferred",
+      "published": "2026-12-23T05:19:52.147",
+      "last_modified": "2026-12-23T05:19:52.337",
+      "cvss": 7.2,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
+      "cwe": [
+        "CWE-79"
+      ],
+      "cpes": [],
+      "description": "The VikRentCar Car Rental Management System plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'docsupload[files]' parameter in all versions up to, and including, 1.4.12 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. The only server-side guard on the submitted value is a strpos() check requiring it to begin with 'http', which an attribute-breakout payload trivially satisfies; exploitation requires only a valid sid+ts booking confirmation pair obtainable through the normal checkout workflow.",
+      "exploited": [],
+      "references": [
+        "https://plugins.trac.wordpress.org/browser/vikrentcar/tags/1.4.12/site/controller.php#L1865",
+        "https://plugins.trac.wordpress.org/browser/vikrentcar/tags/1.4.12/site/controller.php#L1932",
+        "https://plugins.trac.wordpress.org/browser/vikrentcar/tags/1.4.12/site/views/docsupload/tmpl/default.php#L106",
+        "https://plugins.trac.wordpress.org/browser/vikrentcar/tags/1.4.13/site/views/docsupload/tmpl/default.php#L331",
+        "https://www.wordfence.com/threat-intel/vulnerabilities/id/6dc97376-c074-43df-b626-0324e5356e0d?source=cve"
+      ],
+      "fetched": "2026-12-23T05:31:17Z"
+    },
+    {
+      "id": "cve:CVE-2026-147384",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-147384",
+      "status": "Deferred",
+      "published": "2026-12-23T05:19:52.383",
+      "last_modified": "2026-12-23T05:19:52.553",
+      "cvss": 7.2,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
+      "cwe": [
+        "CWE-79"
+      ],
+      "cpes": [],
+      "description": "The ElementsKit Elementor Addons – Advanced Widgets & Templates Addons for Elementor plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'your-message (or any CF7 field reflected on validation failure)' parameter in all versions up to, and including, 4.4.0 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. The exploit abuses an mXSS pattern in which shortcodes smuggled through the CF7 textarea field are re-executed by do_shortcode() on cache retrieval; a nested [contact-form-7] shortcode breaks out of the enclosing textarea and a [video] shortcode emits an entity-encoded onerror handler that MediaElement decodes via innerHTML, triggering script execution for every visitor served the poisoned cache entry for up to 24 hours.",
+      "exploited": [],
+      "references": [
+        "https://plugins.trac.wordpress.org/browser/elementskit-lite/tags/4.3.0/widgets/contact-form7/contact-form7.php#L38",
+        "https://plugins.trac.wordpress.org/browser/elementskit-lite/tags/4.3.0/widgets/contact-form7/contact-form7.php#L874",
+        "https://plugins.trac.wordpress.org/browser/elementskit-lite/tags/4.3.0/widgets/contact-form7/contact-form7.php#L885",
+        "https://www.wordfence.com/threat-intel/vulnerabilities/id/dcf0904e-6a9f-406c-a0ab-67879e17b689?source=cve"
+      ],
+      "fetched": "2026-12-23T05:31:17Z"
     },
     {
       "id": "cve:CVE-2026-157266",
@@ -14366,7 +14738,7 @@
   ],
   "counts": {
     "news": 78,
-    "cve": 487,
+    "cve": 500,
     "osv": 17
   },
   "briefings": []
