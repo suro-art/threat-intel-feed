@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T21:01:30Z",
+  "generated": "2026-12-23T21:16:01Z",
   "window_hours": 24,
   "news": [
     {
@@ -446,44 +446,16 @@
       "fetched": "2026-12-23T21:01:30Z"
     },
     {
-      "id": "news:adbbcc69c2d9c881",
+      "id": "news:a4aa28437a63c871",
       "type": "news",
-      "source": "MSRC Security Update Guide",
-      "title": "CVE-2026-96321 Remote Desktop Display Driver Information Disclosure Vulnerability",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-96321",
-      "published": "2026-12-22T16:00:00Z",
-      "summary": "Updated an acknowledgement. This is an informational change only.",
-      "exploited": [],
-      "tags": [
-        "CVE"
-      ],
-      "fetched": "2026-12-22T21:01:31Z"
-    },
-    {
-      "id": "news:afbeb6dd67582987",
-      "type": "news",
-      "source": "MSRC Security Update Guide",
-      "title": "CVE-2026-105537 Mailslot File System Information Disclosure Vulnerability",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105537",
-      "published": "2026-12-22T16:00:00Z",
-      "summary": "Updated an acknowledgement. This is an informational change only.",
-      "exploited": [],
-      "tags": [
-        "CVE"
-      ],
-      "fetched": "2026-12-22T21:01:31Z"
-    },
-    {
-      "id": "news:758e7b0a8c2a4e95",
-      "type": "news",
-      "source": "Aikido",
-      "title": "Unauthenticated remote code execution in self-hosted eve, Vercel’s AI agent framework",
-      "url": "https://www.aikido.dev/blog/vercel-eve-rce-vulnerability",
-      "published": "2026-12-22T20:47:00Z",
-      "summary": "Self-hosted eve 0.7.0 to 0.82.0 lets unauthenticated attackers forge workflow messages that can lead to RCE. See who is affected and how to fix it. Category: Vulnerabilities & Threats",
+      "source": "Kevin Beaumont (Mastodon)",
+      "title": "RE: https:// infosec.exchange/@jordinki/117 837505405366100 “Somewhere claiming to be Redwire” 🤣",
+      "url": "https://cyberplace.social/@GossiTheDog/117837663486440800",
+      "published": "2026-12-23T21:07:30Z",
+      "summary": "RE: https:// infosec.exchange/@jordinki/117 837505405366100 “Somewhere claiming to be Redwire” 🤣",
       "exploited": [],
       "tags": [],
-      "fetched": "2026-12-22T21:16:01Z"
+      "fetched": "2026-12-23T21:16:01Z"
     },
     {
       "id": "news:f3f81b378d71d086",
@@ -6154,50 +6126,18 @@
       "fetched": "2026-12-23T18:31:36Z"
     },
     {
-      "id": "cve:CVE-2026-124124",
+      "id": "cve:CVE-2026-145326",
       "type": "cve",
       "source": "NVD",
-      "cve_id": "CVE-2026-124124",
+      "cve_id": "CVE-2026-145326",
       "status": "Analyzed",
-      "published": "2026-12-08T18:20:10.667",
-      "last_modified": "2026-12-22T20:58:18.443",
+      "published": "2026-12-08T18:24:00.033",
+      "last_modified": "2026-12-23T21:13:46.670",
       "cvss": 7.8,
       "severity": "HIGH",
       "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
       "cwe": [
-        "CWE-843"
-      ],
-      "cpes": [
-        "microsoft:windows_10_21h2",
-        "microsoft:windows_10_22h2",
-        "microsoft:windows_11_24h2",
-        "microsoft:windows_11_25h2",
-        "microsoft:windows_11_26h1",
-        "microsoft:windows_11_26h2",
-        "microsoft:windows_server_2022",
-        "microsoft:windows_server_2025"
-      ],
-      "description": "Access of resource using incompatible type ('type confusion') in Windows Frame Server Network Camera Source allows an authorized attacker to elevate privileges locally.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124124"
-      ],
-      "fetched": "2026-12-22T21:01:31Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
-    },
-    {
-      "id": "cve:CVE-2026-135306",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-135306",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:22:28.440",
-      "last_modified": "2026-12-22T20:46:28.187",
-      "cvss": 7.8,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-843"
+        "CWE-285"
       ],
       "cpes": [
         "microsoft:windows_10_1607",
@@ -6213,84 +6153,12 @@
         "microsoft:windows_server_2022",
         "microsoft:windows_server_2025"
       ],
-      "description": "Access of resource using incompatible type ('type confusion') in Windows iSCSI allows an authorized attacker to elevate privileges locally.",
+      "description": "Improper authorization in Windows Error Reporting allows an authorized attacker to elevate privileges locally.",
       "exploited": [],
       "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135306"
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145326"
       ],
-      "fetched": "2026-12-22T21:01:31Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
-    },
-    {
-      "id": "cve:CVE-2026-135304",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-135304",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:22:28.023",
-      "last_modified": "2026-12-22T21:12:19.160",
-      "cvss": 7.8,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-122"
-      ],
-      "cpes": [
-        "microsoft:windows_10_1607",
-        "microsoft:windows_10_1809",
-        "microsoft:windows_10_21h2",
-        "microsoft:windows_10_22h2",
-        "microsoft:windows_11_24h2",
-        "microsoft:windows_11_25h2",
-        "microsoft:windows_11_26h1",
-        "microsoft:windows_11_26h2",
-        "microsoft:windows_server_2016",
-        "microsoft:windows_server_2019",
-        "microsoft:windows_server_2022",
-        "microsoft:windows_server_2025"
-      ],
-      "description": "Heap-based buffer overflow in Windows iSCSI allows an authorized attacker to elevate privileges locally.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135304"
-      ],
-      "fetched": "2026-12-22T21:16:01Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
-    },
-    {
-      "id": "cve:CVE-2026-135305",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-135305",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:22:28.237",
-      "last_modified": "2026-12-22T21:11:35.297",
-      "cvss": 7.8,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-416"
-      ],
-      "cpes": [
-        "microsoft:windows_10_1607",
-        "microsoft:windows_10_1809",
-        "microsoft:windows_10_21h2",
-        "microsoft:windows_10_22h2",
-        "microsoft:windows_11_24h2",
-        "microsoft:windows_11_25h2",
-        "microsoft:windows_11_26h1",
-        "microsoft:windows_11_26h2",
-        "microsoft:windows_server_2016",
-        "microsoft:windows_server_2019",
-        "microsoft:windows_server_2022",
-        "microsoft:windows_server_2025"
-      ],
-      "description": "Use after free in Windows Fax and Scan Service allows an authorized attacker to elevate privileges locally.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135305"
-      ],
-      "fetched": "2026-12-22T21:16:01Z",
+      "fetched": "2026-12-23T21:16:01Z",
       "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
@@ -9184,6 +9052,42 @@
         "https://www.ibm.com/support/pages/node/7299870"
       ],
       "fetched": "2026-12-23T20:31:20Z"
+    },
+    {
+      "id": "cve:CVE-2026-145327",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-145327",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:24:00.270",
+      "last_modified": "2026-12-23T21:07:13.370",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "cwe": [
+        "CWE-125"
+      ],
+      "cpes": [
+        "microsoft:windows_10_1607",
+        "microsoft:windows_10_1809",
+        "microsoft:windows_10_21h2",
+        "microsoft:windows_10_22h2",
+        "microsoft:windows_11_24h2",
+        "microsoft:windows_11_25h2",
+        "microsoft:windows_11_26h1",
+        "microsoft:windows_11_26h2",
+        "microsoft:windows_server_2016",
+        "microsoft:windows_server_2019",
+        "microsoft:windows_server_2022",
+        "microsoft:windows_server_2025"
+      ],
+      "description": "Out-of-bounds read in Windows Fax and Scan Service allows an unauthorized attacker to disclose information over a network.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145327"
+      ],
+      "fetched": "2026-12-23T21:16:01Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
       "id": "cve:CVE-2026-134083",
@@ -12102,39 +12006,32 @@
       "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
-      "id": "cve:CVE-2026-135303",
+      "id": "cve:CVE-2026-127962",
       "type": "cve",
       "source": "NVD",
-      "cve_id": "CVE-2026-135303",
+      "cve_id": "CVE-2026-127962",
       "status": "Analyzed",
-      "published": "2026-12-08T18:22:27.817",
-      "last_modified": "2026-12-22T21:14:10.200",
+      "published": "2026-12-08T18:20:49.570",
+      "last_modified": "2026-12-23T21:03:46.673",
       "cvss": 7.0,
       "severity": "HIGH",
       "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
       "cwe": [
-        "CWE-416"
+        "CWE-362"
       ],
       "cpes": [
-        "microsoft:windows_10_1607",
-        "microsoft:windows_10_1809",
-        "microsoft:windows_10_21h2",
-        "microsoft:windows_10_22h2",
         "microsoft:windows_11_24h2",
         "microsoft:windows_11_25h2",
         "microsoft:windows_11_26h1",
         "microsoft:windows_11_26h2",
-        "microsoft:windows_server_2016",
-        "microsoft:windows_server_2019",
-        "microsoft:windows_server_2022",
         "microsoft:windows_server_2025"
       ],
-      "description": "Use after free in Windows Universal Plug and Play (UPnP) Device Host allows an authorized attacker to elevate privileges locally.",
+      "description": "Concurrent execution using shared resource with improper synchronization ('race condition') in Windows Kernel allows an authorized attacker to elevate privileges locally.",
       "exploited": [],
       "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135303"
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-127962"
       ],
-      "fetched": "2026-12-22T21:16:01Z",
+      "fetched": "2026-12-23T21:16:01Z",
       "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
@@ -12385,8 +12282,8 @@
     }
   ],
   "counts": {
-    "news": 40,
-    "cve": 459,
+    "news": 38,
+    "cve": 457,
     "osv": 2
   },
   "briefings": []
