@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T20:31:20Z",
+  "generated": "2026-12-23T20:46:04Z",
   "window_hours": 24,
   "news": [
     {
@@ -418,6 +418,18 @@
         "Government"
       ],
       "fetched": "2026-12-23T20:31:20Z"
+    },
+    {
+      "id": "news:97dd3880847afd9a",
+      "type": "news",
+      "source": "The Hacker News",
+      "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
+      "url": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
+      "published": "2026-12-23T19:36:16Z",
+      "summary": "Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October 2026. In total, OSS Scanner is estimated to have sent 85,077 vulnerability reports as of December 15, 2026. Across all patches, the median time to fix was 6.6 days across all",
+      "exploited": [],
+      "tags": [],
+      "fetched": "2026-12-23T20:46:04Z"
     },
     {
       "id": "news:adbbcc69c2d9c881",
@@ -12022,6 +12034,78 @@
       "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
+      "id": "cve:CVE-2026-131673",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-131673",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:22:00.410",
+      "last_modified": "2026-12-23T20:38:19.540",
+      "cvss": 7.0,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-416"
+      ],
+      "cpes": [
+        "microsoft:windows_10_1607",
+        "microsoft:windows_10_1809",
+        "microsoft:windows_10_21h2",
+        "microsoft:windows_10_22h2",
+        "microsoft:windows_11_24h2",
+        "microsoft:windows_11_25h2",
+        "microsoft:windows_11_26h1",
+        "microsoft:windows_11_26h2",
+        "microsoft:windows_server_2016",
+        "microsoft:windows_server_2019",
+        "microsoft:windows_server_2022",
+        "microsoft:windows_server_2025"
+      ],
+      "description": "Use after free in Quality Windows Audio/Video Experience (QWAVE) service allows an authorized attacker to elevate privileges locally.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-131673"
+      ],
+      "fetched": "2026-12-23T20:46:04Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-131681",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-131681",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:22:01.717",
+      "last_modified": "2026-12-23T20:44:20.983",
+      "cvss": 7.0,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-416"
+      ],
+      "cpes": [
+        "microsoft:windows_10_1607",
+        "microsoft:windows_10_1809",
+        "microsoft:windows_10_21h2",
+        "microsoft:windows_10_22h2",
+        "microsoft:windows_11_24h2",
+        "microsoft:windows_11_25h2",
+        "microsoft:windows_11_26h1",
+        "microsoft:windows_11_26h2",
+        "microsoft:windows_server_2016",
+        "microsoft:windows_server_2019",
+        "microsoft:windows_server_2022",
+        "microsoft:windows_server_2025"
+      ],
+      "description": "Use after free in Quality Windows Audio/Video Experience (QWAVE) service allows an authorized attacker to elevate privileges locally.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-131681"
+      ],
+      "fetched": "2026-12-23T20:46:04Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
       "id": "cve:CVE-2026-124128",
       "type": "cve",
       "source": "NVD",
@@ -12372,8 +12456,8 @@
     }
   ],
   "counts": {
-    "news": 38,
-    "cve": 460,
+    "news": 39,
+    "cve": 462,
     "osv": 2
   },
   "briefings": []

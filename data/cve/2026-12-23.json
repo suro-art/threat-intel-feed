@@ -9143,5 +9143,77 @@
       "https://www.ibm.com/support/pages/node/7299870"
     ],
     "fetched": "2026-12-23T20:31:20Z"
+  },
+  {
+    "id": "cve:CVE-2026-131673",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-131673",
+    "status": "Analyzed",
+    "published": "2026-12-08T18:22:00.410",
+    "last_modified": "2026-12-23T20:38:19.540",
+    "cvss": 7.0,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [
+      "microsoft:windows_10_1607",
+      "microsoft:windows_10_1809",
+      "microsoft:windows_10_21h2",
+      "microsoft:windows_10_22h2",
+      "microsoft:windows_11_24h2",
+      "microsoft:windows_11_25h2",
+      "microsoft:windows_11_26h1",
+      "microsoft:windows_11_26h2",
+      "microsoft:windows_server_2016",
+      "microsoft:windows_server_2019",
+      "microsoft:windows_server_2022",
+      "microsoft:windows_server_2025"
+    ],
+    "description": "Use after free in Quality Windows Audio/Video Experience (QWAVE) service allows an authorized attacker to elevate privileges locally.",
+    "exploited": [],
+    "references": [
+      "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-131673"
+    ],
+    "fetched": "2026-12-23T20:46:04Z",
+    "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-131681",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-131681",
+    "status": "Analyzed",
+    "published": "2026-12-08T18:22:01.717",
+    "last_modified": "2026-12-23T20:44:20.983",
+    "cvss": 7.0,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [
+      "microsoft:windows_10_1607",
+      "microsoft:windows_10_1809",
+      "microsoft:windows_10_21h2",
+      "microsoft:windows_10_22h2",
+      "microsoft:windows_11_24h2",
+      "microsoft:windows_11_25h2",
+      "microsoft:windows_11_26h1",
+      "microsoft:windows_11_26h2",
+      "microsoft:windows_server_2016",
+      "microsoft:windows_server_2019",
+      "microsoft:windows_server_2022",
+      "microsoft:windows_server_2025"
+    ],
+    "description": "Use after free in Quality Windows Audio/Video Experience (QWAVE) service allows an authorized attacker to elevate privileges locally.",
+    "exploited": [],
+    "references": [
+      "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-131681"
+    ],
+    "fetched": "2026-12-23T20:46:04Z",
+    "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
   }
 ]
