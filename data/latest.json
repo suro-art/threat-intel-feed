@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T01:46:04Z",
+  "generated": "2026-12-23T02:01:25Z",
   "window_hours": 24,
   "news": [
     {
@@ -3938,6 +3938,57 @@
         "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134081"
       ],
       "fetched": "2026-12-23T01:31:42Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-134096",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-134096",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:22:18.577",
+      "last_modified": "2026-12-23T01:53:00.267",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-122"
+      ],
+      "cpes": [
+        "microsoft:sql_server_2025"
+      ],
+      "description": "Heap-based buffer overflow in SQL Server allows an authorized attacker to elevate privileges over a network.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134096"
+      ],
+      "fetched": "2026-12-23T02:01:25Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-134100",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-134100",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:22:19.273",
+      "last_modified": "2026-12-23T02:01:22.117",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-122"
+      ],
+      "cpes": [
+        "microsoft:sql_server_2022",
+        "microsoft:sql_server_2025"
+      ],
+      "description": "Heap-based buffer overflow in SQL Server allows an authorized attacker to execute code over a network.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134100"
+      ],
+      "fetched": "2026-12-23T02:01:25Z",
       "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
@@ -11746,6 +11797,32 @@
       "fetched": "2026-12-22T06:31:18Z"
     },
     {
+      "id": "cve:CVE-2026-134095",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-134095",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:22:18.410",
+      "last_modified": "2026-12-23T01:47:11.460",
+      "cvss": 7.2,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-89"
+      ],
+      "cpes": [
+        "microsoft:sql_server_2019",
+        "microsoft:sql_server_2022"
+      ],
+      "description": "Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an authorized attacker to elevate privileges over a network.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134095"
+      ],
+      "fetched": "2026-12-23T02:01:25Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
       "id": "cve:CVE-2026-157030",
       "type": "cve",
       "source": "NVD",
@@ -14110,7 +14187,7 @@
   ],
   "counts": {
     "news": 81,
-    "cve": 476,
+    "cve": 479,
     "osv": 19
   },
   "briefings": []
