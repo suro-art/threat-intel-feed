@@ -7673,5 +7673,41 @@
       "https://www.vulncheck.com/advisories/pinry-before-2.1.17-stored-xss-via-image-html-polyglot-in-create-for-url"
     ],
     "fetched": "2026-12-23T17:31:17Z"
+  },
+  {
+    "id": "cve:CVE-2026-127963",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-127963",
+    "status": "Analyzed",
+    "published": "2026-12-08T18:20:49.743",
+    "last_modified": "2026-12-23T17:51:38.050",
+    "cvss": 7.4,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:A/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-787"
+    ],
+    "cpes": [
+      "microsoft:windows_10_1607",
+      "microsoft:windows_10_1809",
+      "microsoft:windows_10_21h2",
+      "microsoft:windows_10_22h2",
+      "microsoft:windows_11_24h2",
+      "microsoft:windows_11_25h2",
+      "microsoft:windows_11_26h1",
+      "microsoft:windows_11_26h2",
+      "microsoft:windows_server_2016",
+      "microsoft:windows_server_2019",
+      "microsoft:windows_server_2022",
+      "microsoft:windows_server_2025"
+    ],
+    "description": "Out-of-bounds write in Windows Failover Cluster allows an authorized attacker to elevate privileges over an adjacent network.",
+    "exploited": [],
+    "references": [
+      "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-127963"
+    ],
+    "fetched": "2026-12-23T18:01:27Z",
+    "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
   }
 ]
