@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T09:31:21Z",
+  "generated": "2026-12-23T09:46:17Z",
   "window_hours": 24,
   "news": [
     {
@@ -98,18 +98,6 @@
         "Zero-Day"
       ],
       "fetched": "2026-12-23T09:31:21Z"
-    },
-    {
-      "id": "news:de1dae7d9b243592",
-      "type": "news",
-      "source": "Aikido",
-      "title": "Swing and miss, twice: the official Milvus SDK ships a broken stealer",
-      "url": "https://www.aikido.dev/blog/pymilvus-compromised",
-      "published": "2026-12-22T09:19:00Z",
-      "summary": "pymilvus 3.0.6, the official Milvus Python SDK, shipped a credential stealer via its own release pipeline. What happened, why it failed, and the IOCs. Category: Vulnerabilities & Threats",
-      "exploited": [],
-      "tags": [],
-      "fetched": "2026-12-22T09:31:31Z"
     },
     {
       "id": "news:c4bc1b79084600fa",
@@ -13634,31 +13622,6 @@
       "fetched": "2026-12-23T06:31:19Z"
     },
     {
-      "id": "cve:CVE-2026-157106",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-157106",
-      "status": "Received",
-      "published": "2026-12-22T09:18:04.683",
-      "last_modified": "2026-12-22T09:18:04.683",
-      "cvss": 7.1,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-200",
-        "CWE-862"
-      ],
-      "cpes": [],
-      "description": "In the Ultimate Member WordPress plugin, administrators can restrict a profile field to its owner using the Privacy options \"profile owner plus users who can edit members\" or \"profile owner plus specific roles\". The file download endpoint (/um-download/... or ?um_action=download) does not enforce these restrictions. Any authenticated user with the Subscriber role can therefore download files that other members uploaded to such fields, such as ID scans or contracts.\n\nNo fix is currently available.",
-      "exploited": [],
-      "references": [
-        "https://ultimatemember.com/",
-        "https://wordpress.org/plugins/ultimate-member/",
-        "https://www.tenable.com/security/research/tra-2026-77"
-      ],
-      "fetched": "2026-12-22T09:31:31Z"
-    },
-    {
       "id": "cve:CVE-2026-157267",
       "type": "cve",
       "source": "NVD",
@@ -15633,8 +15596,8 @@
     }
   ],
   "counts": {
-    "news": 80,
-    "cve": 537,
+    "news": 79,
+    "cve": 536,
     "osv": 18
   },
   "briefings": []
