@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T00:16:17Z",
+  "generated": "2026-12-23T00:31:19Z",
   "window_hours": 24,
   "news": [
     {
@@ -3485,29 +3485,31 @@
       "fetched": "2026-12-22T21:31:18Z"
     },
     {
-      "id": "cve:CVE-2026-138114",
+      "id": "cve:CVE-2026-158336",
       "type": "cve",
       "source": "NVD",
-      "cve_id": "CVE-2026-138114",
-      "status": "Analyzed",
-      "published": "2026-12-02T21:18:06.900",
-      "last_modified": "2026-12-22T00:30:05.080",
+      "cve_id": "CVE-2026-158336",
+      "status": "Deferred",
+      "published": "2026-12-23T00:19:03.670",
+      "last_modified": "2026-12-23T00:19:03.833",
       "cvss": 9.1,
       "severity": "CRITICAL",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+      "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
       "cwe": [
         "CWE-287"
       ],
-      "cpes": [
-        "devolutions:devolutions_server"
-      ],
-      "description": "Improper authentication in the login feature in Devolutions Server 2026.3.15.0 and earlier allows an unauthenticated attacker to log in as a domain user via an invalid password.",
+      "cpes": [],
+      "description": "Twenty before 2.74.0 contains an improper authentication vulnerability in workspace invitation handling that allows unauthenticated attackers to claim pending invitations by registering the invitee's email when email verification is not required. Attackers can obtain the personalInviteToken from signUp, signIn or currentUser responses and redeem it via signUpInWorkspace or password sign-in to join the workspace with the invitation's role.",
       "exploited": [],
       "references": [
-        "https://devolutions.net/security/advisories/DEVO-2026-0048/"
+        "https://github.com/twentyhq/twenty/blob/twenty/v2.73.0/packages/twenty-server/src/engine/core-modules/auth/services/auth.service.ts#L219-L253",
+        "https://github.com/twentyhq/twenty/blob/twenty/v2.73.0/packages/twenty-server/src/engine/core-modules/user-workspace/user-workspace.service.ts#L766-L800",
+        "https://github.com/twentyhq/twenty/commit/6963cc1629e6e66703b8940eda18935d990c6f48",
+        "https://github.com/twentyhq/twenty/pull/33682",
+        "https://github.com/twentyhq/twenty/releases/tag/twenty/v2.74.0",
+        "https://www.vulncheck.com/advisories/twenty-before-2.74.0-invitation-takeover-via-unverified-email-registration"
       ],
-      "fetched": "2026-12-22T00:31:17Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+      "fetched": "2026-12-23T00:31:19Z"
     },
     {
       "id": "cve:CVE-2026-118856",
@@ -3934,6 +3936,34 @@
         "https://www.vulncheck.com/advisories/metaharness-darwin-0.13.0-before-0.16.1-tier-2-sandbox-network-bypass-via-console"
       ],
       "fetched": "2026-12-22T23:31:31Z"
+    },
+    {
+      "id": "cve:CVE-2026-158339",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-158339",
+      "status": "Received",
+      "published": "2026-12-23T00:19:04.230",
+      "last_modified": "2026-12-23T00:19:04.230",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-22"
+      ],
+      "cpes": [],
+      "description": "NASA F Prime 4.3.0 through 4.4.2 contains a path traversal vulnerability in the Svc::Ccsds::CfdpManager receive path that allows attackers to write files outside intended directories by supplying crafted destination filenames. Attackers able to send CFDP PDUs on the uplink can include '../' sequences or absolute paths in Metadata PDU destination filenames to create or overwrite arbitrary files writable by the flight software process.",
+      "exploited": [],
+      "references": [
+        "https://github.com/nasa/fprime/blob/v4.4.2/Svc/Ccsds/CfdpManager/Engine.cpp#L400-L406",
+        "https://github.com/nasa/fprime/blob/v4.4.2/Svc/Ccsds/CfdpManager/TransactionRx.cpp#L1098",
+        "https://github.com/nasa/fprime/blob/v4.4.2/Svc/Ccsds/CfdpManager/TransactionRx.cpp#L368",
+        "https://github.com/nasa/fprime/blob/v4.4.2/Svc/Ccsds/CfdpManager/Types/MetadataPdu.cpp#L218-L246",
+        "https://github.com/nasa/fprime/issues/5510",
+        "https://github.com/nasa/fprime/issues/5583",
+        "https://www.vulncheck.com/advisories/f-prime-4.3.0-through-4.4.2-path-traversal-via-cfdp-metadata-pdu-filename"
+      ],
+      "fetched": "2026-12-23T00:31:19Z"
     },
     {
       "id": "cve:CVE-2026-157033",
@@ -4574,6 +4604,60 @@
         "https://www.vulncheck.com/advisories/opendeepwiki-before-2.0.7-missing-authorization-in-repository-tree-docs-and-list-endpoints"
       ],
       "fetched": "2026-12-22T23:31:31Z"
+    },
+    {
+      "id": "cve:CVE-2026-158335",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-158335",
+      "status": "Received",
+      "published": "2026-12-23T00:19:03.473",
+      "last_modified": "2026-12-23T00:19:03.473",
+      "cvss": 8.7,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-917"
+      ],
+      "cpes": [],
+      "description": "Gravitee API Management before 4.10.35, 4.11.x before 4.11.32, 4.12.x before 4.12.26, and 4.13.x before 4.13.2 contains an expression language injection vulnerability in PlanBasedAuthenticationHandler.canHandleSelectionRule() allowing plan managers to execute code. Users with API OWNER plan management rights can store SpEL selection rules invoking T(java.lang.Runtime).getRuntime().exec(), which the Gateway evaluates on any request, executing OS commands as the Gateway service account.",
+      "exploited": [],
+      "references": [
+        "https://github.com/gravitee-io/gravitee-api-management/blob/4.12.20/gravitee-apim-gateway/gravitee-apim-gateway-handlers/gravitee-apim-gateway-handlers-api/src/main/java/io/gravitee/gateway/handlers/api/security/PlanBasedAuthenticationHandler.java#L67-L98",
+        "https://github.com/gravitee-io/gravitee-api-management/commit/3101593815dc6c85afd4b65748b0ef324eedfba9",
+        "https://github.com/gravitee-io/gravitee-api-management/commit/7467617f4ce19a5d6170b21c16dcfd1f03fa243c",
+        "https://github.com/gravitee-io/gravitee-api-management/commit/9ef85d5e64b7a17a457aae99f4037c867329f193",
+        "https://github.com/gravitee-io/gravitee-api-management/commit/ba0c09fa875c86552e67098e74eb0fccdd033cba",
+        "https://github.com/gravitee-io/gravitee-api-management/commit/f49712d4b690bac8229cf5c596ced274ab2a569e",
+        "https://github.com/gravitee-io/gravitee-api-management/pull/21997",
+        "https://www.vulncheck.com/advisories/gravitee-api-management-before-4.10.35-4.11.32-4.12.26-and-4.13.2-rce-via-spel-injection"
+      ],
+      "fetched": "2026-12-23T00:31:19Z"
+    },
+    {
+      "id": "cve:CVE-2026-158338",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-158338",
+      "status": "Received",
+      "published": "2026-12-23T00:19:04.047",
+      "last_modified": "2026-12-23T00:19:04.047",
+      "cvss": 8.7,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-22"
+      ],
+      "cpes": [],
+      "description": "zip-a-folder 2.0.0 before 7.0.1 contains a path traversal vulnerability in collectGlobEntries() that allows attackers controlling the source argument to package files outside the working directory. Attackers can supply absolute or '..' glob patterns to zip(), tar() or sevenZip() to disclose any file readable by the Node.js process.",
+      "exploited": [],
+      "references": [
+        "https://github.com/maugenst/zip-a-folder/blob/5533c5550339a0998cf65ee3123db19863eefc6d/lib/core/FileCollector.ts#L87-L150",
+        "https://github.com/maugenst/zip-a-folder/commit/ac12a45d30cfc5f1040699c95c5f3b8773345094",
+        "https://github.com/maugenst/zip-a-folder/security/advisories/GHSA-68qf-qhjq-cqqv",
+        "https://www.vulncheck.com/advisories/zip-a-folder-2.0.0-before-7.0.1-path-traversal-via-collectglobentries-glob-pattern"
+      ],
+      "fetched": "2026-12-23T00:31:19Z"
     },
     {
       "id": "cve:CVE-2026-138610",
@@ -6257,62 +6341,6 @@
       "fetched": "2026-12-22T23:31:31Z"
     },
     {
-      "id": "cve:CVE-2026-156581",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-156581",
-      "status": "Deferred",
-      "published": "2026-12-22T00:20:13.233",
-      "last_modified": "2026-12-22T00:20:13.453",
-      "cvss": 8.6,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-119",
-        "CWE-121"
-      ],
-      "cpes": [],
-      "description": "A vulnerability was detected in TOTOLINK A3700R 9.1.2u.6322_20220609. This issue affects the function main of the file infostat.cgi. Performing a manipulation results in stack-based buffer overflow. The attack may be initiated remotely. The exploit is now public and may be used.",
-      "exploited": [],
-      "references": [
-        "https://hackmd.io/4EsG11U6RaSRQ78oIWnIsQ",
-        "https://vuldb.com/cve/CVE-2026-156581",
-        "https://vuldb.com/submit/1143180",
-        "https://vuldb.com/vuln/462544",
-        "https://vuldb.com/vuln/462544/cti",
-        "https://www.totolink.net/"
-      ],
-      "fetched": "2026-12-22T00:31:17Z"
-    },
-    {
-      "id": "cve:CVE-2026-156584",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-156584",
-      "status": "Deferred",
-      "published": "2026-12-22T00:20:13.757",
-      "last_modified": "2026-12-22T00:20:14.137",
-      "cvss": 8.6,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-119",
-        "CWE-787"
-      ],
-      "cpes": [],
-      "description": "A vulnerability has been found in TOTOLINK A3700R 9.1.2u.6322_20220609. The affected element is the function mac_del_split of the file /www/cgi-bin/cstecgi.cgi. The manipulation leads to out-of-bounds write. Remote exploitation of the attack is possible. The exploit has been disclosed to the public and may be used.",
-      "exploited": [],
-      "references": [
-        "https://hackmd.io/gHDvo4JITzubiwHsBoi5Ng",
-        "https://vuldb.com/cve/CVE-2026-156584",
-        "https://vuldb.com/submit/1143182",
-        "https://vuldb.com/vuln/462546",
-        "https://vuldb.com/vuln/462546/cti",
-        "https://www.totolink.net/"
-      ],
-      "fetched": "2026-12-22T00:31:17Z"
-    },
-    {
       "id": "cve:CVE-2026-156586",
       "type": "cve",
       "source": "NVD",
@@ -6645,34 +6673,6 @@
         "https://www.vulncheck.com/advisories/alerta-6.0.0-before-9.1.2-weak-password-recovery-via-referer-header"
       ],
       "fetched": "2026-12-22T23:31:31Z"
-    },
-    {
-      "id": "cve:CVE-2026-156583",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-156583",
-      "status": "Deferred",
-      "published": "2026-12-22T00:20:13.480",
-      "last_modified": "2026-12-22T00:20:13.720",
-      "cvss": 8.5,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-77",
-        "CWE-78"
-      ],
-      "cpes": [],
-      "description": "A flaw has been found in TOTOLINK A3700R 9.1.2u.6322_20220609. Impacted is the function setStaticDhcpRules of the file /www/cgi-bin/cstecgi.cgi. Executing a manipulation of the argument mac can lead to os command injection. The attack may be launched remotely. The exploit has been published and may be used.",
-      "exploited": [],
-      "references": [
-        "https://hackmd.io/RatEQrZ3RNixYRpp8OwNfQ",
-        "https://vuldb.com/cve/CVE-2026-156583",
-        "https://vuldb.com/submit/1143181",
-        "https://vuldb.com/vuln/462545",
-        "https://vuldb.com/vuln/462545/cti",
-        "https://www.totolink.net/"
-      ],
-      "fetched": "2026-12-22T00:31:17Z"
     },
     {
       "id": "cve:CVE-2026-155128",
@@ -7666,6 +7666,33 @@
         "https://www.vulncheck.com/advisories/dify-before-1.17.0-missing-authentication-via-console-api-test-retrieval"
       ],
       "fetched": "2026-12-22T23:31:31Z"
+    },
+    {
+      "id": "cve:CVE-2026-158315",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-158315",
+      "status": "Received",
+      "published": "2026-12-23T00:19:03.290",
+      "last_modified": "2026-12-23T00:19:03.290",
+      "cvss": 8.1,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:H",
+      "cwe": [
+        "CWE-20",
+        "CWE-89"
+      ],
+      "cpes": [],
+      "description": "Cube is a semantic layer for building data applications. The legacy SQL planner in versions prior to 1.4.5, 1.6.73, and 1.7.24 does not adequately validate query time-zone values before using them to generate SQL. An authenticated user can alter the generated SQL, potentially reading unauthorized data or disrupting service, depending on the data source and its permissions. Tesseract is not affected by this flaw. Version 1.4.5, 1.6.73, and 1.7.24 contain a fix.",
+      "exploited": [],
+      "references": [
+        "https://github.com/cube-js/cube/blob/v1.4.5/CHANGELOG.md",
+        "https://github.com/cube-js/cube/blob/v1.6.73/CHANGELOG.md",
+        "https://github.com/cube-js/cube/blob/v1.7.24/CHANGELOG.md",
+        "https://github.com/cube-js/cube/pull/11575",
+        "https://github.com/cube-js/cube/security/advisories/GHSA-cfx6-94gc-h774"
+      ],
+      "fetched": "2026-12-23T00:31:19Z"
     },
     {
       "id": "cve:CVE-2026-137601",
@@ -10163,6 +10190,29 @@
       "fetched": "2026-12-22T21:31:18Z"
     },
     {
+      "id": "cve:CVE-2026-158314",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-158314",
+      "status": "Received",
+      "published": "2026-12-23T00:19:03.110",
+      "last_modified": "2026-12-23T00:19:03.110",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "cwe": [
+        "CWE-789"
+      ],
+      "cpes": [],
+      "description": "Cube is a semantic layer for building data applications. Prior to versions 1.4.4, 1.6.70, and 1.7.11, when its PostgreSQL-compatible SQL API is enabled and reachable, Cube can allocate excessive memory while processing network messages. An unauthenticated remote client can make the service unavailable. The extent of the disruption depends on deployment resource limits. Versions 1.4.4, 1.6.70, and 1.7.11 contain a fix.",
+      "exploited": [],
+      "references": [
+        "https://github.com/cube-js/cube/pull/11339",
+        "https://github.com/cube-js/cube/security/advisories/GHSA-mrw5-538h-3298"
+      ],
+      "fetched": "2026-12-23T00:31:19Z"
+    },
+    {
       "id": "cve:CVE-2026-140449",
       "type": "cve",
       "source": "NVD",
@@ -11963,6 +12013,36 @@
         "https://lists.apache.org/thread.html/3m4wxxymjqcsk00bw4pfqtpkpltw4365"
       ],
       "fetched": "2026-12-22T18:31:23Z"
+    },
+    {
+      "id": "cve:CVE-2026-158355",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-158355",
+      "status": "Deferred",
+      "published": "2026-12-23T00:19:04.420",
+      "last_modified": "2026-12-23T00:19:04.587",
+      "cvss": 7.1,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-863"
+      ],
+      "cpes": [],
+      "description": "Forgejo before 15.0.14, through 16.0.7, and before 17.0.4 contains an incorrect authorization vulnerability in GetAffectedFiles() that returns C-quoted paths which CheckFileProtection() fails to match against protected file patterns. Collaborators with write access can push or merge commits with filenames containing double quotes, backslashes, or control bytes to modify protected files such as CI workflows on protected branches.",
+      "exploited": [],
+      "references": [
+        "https://codeberg.org/forgejo/forgejo/commit/333382bb904f8f15c276d4299f263d91563d595b",
+        "https://codeberg.org/forgejo/forgejo/commit/b52991d2531882580a0b18cd7b78839136910ed7",
+        "https://codeberg.org/forgejo/forgejo/commit/fc49f004797fb5179e393b54a6670f23266b6f64",
+        "https://codeberg.org/forgejo/forgejo/pulls/15690",
+        "https://codeberg.org/forgejo/forgejo/releases/tag/v15.0.14",
+        "https://codeberg.org/forgejo/forgejo/releases/tag/v17.0.4",
+        "https://codeberg.org/forgejo/forgejo/src/tag/v17.0.3/modules/git/diff.go#L430-L452",
+        "https://codeberg.org/forgejo/forgejo/src/tag/v17.0.3/services/pull/patch.go#L502-L506",
+        "https://www.vulncheck.com/advisories/forgejo-before-15.0.14-through-16.0.7-and-before-17.0.4-branch-protection-bypass-via-quoted-filenames"
+      ],
+      "fetched": "2026-12-23T00:31:19Z"
     },
     {
       "id": "cve:CVE-2026-137266",
@@ -14076,7 +14156,7 @@
   ],
   "counts": {
     "news": 81,
-    "cve": 475,
+    "cve": 478,
     "osv": 19
   },
   "briefings": []
