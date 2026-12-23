@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T03:31:14Z",
+  "generated": "2026-12-23T03:45:59Z",
   "window_hours": 24,
   "news": [
     {
@@ -2075,107 +2075,6 @@
       "fetched": "2026-12-22T23:31:31Z"
     },
     {
-      "id": "cve:CVE-2026-157031",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-157031",
-      "status": "Received",
-      "published": "2026-12-22T03:18:02.717",
-      "last_modified": "2026-12-22T03:18:02.717",
-      "cvss": 9.3,
-      "severity": "CRITICAL",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-306"
-      ],
-      "cpes": [],
-      "description": "Redis-commander 0.7.0 before 1.0.2 contains a missing authentication vulnerability in createApp() that disables authentication when only SSO JWT sign-in is configured without static HTTP Basic credentials. Unauthenticated attackers can call API v3 and legacy routes directly or obtain session tokens via /api/v3/auth/sso or empty-credential signin to read, modify, delete keys and run Redis commands.",
-      "exploited": [],
-      "references": [
-        "https://github.com/joeferner/redis-commander/blob/v1.0.1/packages/server/lib/app.ts#L52-L54",
-        "https://github.com/joeferner/redis-commander/blob/v1.0.1/packages/server/lib/services/auth.ts#L44-L52",
-        "https://github.com/joeferner/redis-commander/commit/4c6b2c7903207462e4c70cc3f2633c3b50cb3792",
-        "https://github.com/joeferner/redis-commander/releases/tag/v1.0.2",
-        "https://github.com/joeferner/redis-commander/security/advisories/GHSA-ffqj-cp2f-gx9w",
-        "https://www.vulncheck.com/advisories/redis-commander-0.7.0-before-1.0.2-missing-authentication-via-sso-only-configuration"
-      ],
-      "fetched": "2026-12-22T03:31:21Z"
-    },
-    {
-      "id": "cve:CVE-2026-157032",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-157032",
-      "status": "Deferred",
-      "published": "2026-12-22T03:18:02.900",
-      "last_modified": "2026-12-22T03:18:03.070",
-      "cvss": 9.3,
-      "severity": "CRITICAL",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-307"
-      ],
-      "cpes": [],
-      "description": "OpenSign before 3.3.1 contains an improper restriction of excessive authentication attempts vulnerability in the AuthLoginAsMail cloud function that allows unauthenticated attackers to obtain session tokens. Attackers who know a victim's email can request an OTP via SendOTPMailV1 and brute-force the 4-digit code to take over any account, including administrators.",
-      "exploited": [],
-      "references": [
-        "https://github.com/OpenSignLabs/OpenSign/blob/v2.37.0/apps/OpenSignServer/cloud/main.js#L88-L89",
-        "https://github.com/OpenSignLabs/OpenSign/blob/v2.37.0/apps/OpenSignServer/cloud/parsefunction/AuthLoginAsMail.js#L10-L23",
-        "https://github.com/OpenSignLabs/OpenSign/blob/v2.37.0/apps/OpenSignServer/cloud/parsefunction/SendMailOTPv1.js#L22",
-        "https://github.com/OpenSignLabs/OpenSign/commit/602c05caba444664b5978154afceadfbdca134a1",
-        "https://github.com/OpenSignLabs/OpenSign/issues/2271",
-        "https://github.com/OpenSignLabs/OpenSign/releases/tag/v3.3.1",
-        "https://www.vulncheck.com/advisories/opensign-before-3.3.1-account-takeover-via-brute-forceable-otp-in-authloginasmail"
-      ],
-      "fetched": "2026-12-22T03:31:21Z"
-    },
-    {
-      "id": "cve:CVE-2026-157037",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-157037",
-      "status": "Received",
-      "published": "2026-12-22T03:18:03.877",
-      "last_modified": "2026-12-22T03:18:03.877",
-      "cvss": 9.3,
-      "severity": "CRITICAL",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-862"
-      ],
-      "cpes": [],
-      "description": "The Zone Wallet App developed by ZONE Wallet has a Missing Authorization vulnerability. Unauthenticated remote attackers can forge identity credentials and invoke functions not intended for them to change account binding information and take over accounts.",
-      "exploited": [],
-      "references": [
-        "https://www.twcert.org.tw/en/cp-139-11610-6f174-2.html",
-        "https://www.twcert.org.tw/tw/cp-132-11609-8cdb1-1.html"
-      ],
-      "fetched": "2026-12-22T03:31:21Z"
-    },
-    {
-      "id": "cve:CVE-2026-157039",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-157039",
-      "status": "Received",
-      "published": "2026-12-22T03:18:04.220",
-      "last_modified": "2026-12-22T03:18:04.220",
-      "cvss": 9.3,
-      "severity": "CRITICAL",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-1391"
-      ],
-      "cpes": [],
-      "description": "The Zone Wallet App developed by ZONE Wallet has a Use of Weak Credentials vulnerability. Unauthenticated remote attackers can forge user identity credentials to replace a target user's biometric verification data, obtain a valid access token for that user and take over the account.",
-      "exploited": [],
-      "references": [
-        "https://www.twcert.org.tw/en/cp-139-11610-6f174-2.html",
-        "https://www.twcert.org.tw/tw/cp-132-11609-8cdb1-1.html"
-      ],
-      "fetched": "2026-12-22T03:31:21Z"
-    },
-    {
       "id": "cve:CVE-2026-156603",
       "type": "cve",
       "source": "NVD",
@@ -3984,34 +3883,6 @@
       "fetched": "2026-12-23T03:31:14Z"
     },
     {
-      "id": "cve:CVE-2026-157033",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-157033",
-      "status": "Deferred",
-      "published": "2026-12-22T03:18:03.103",
-      "last_modified": "2026-12-22T03:18:03.273",
-      "cvss": 8.8,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-306"
-      ],
-      "cpes": [],
-      "description": "OpenSign before 3.3.0 contains a missing authentication vulnerability in the addadmin cloud function that allows unauthenticated attackers to obtain session tokens and create administrator accounts. Attackers can supply an existing user's email to receive a master-key loginAs session token for accounts lacking a contracts_Users profile, or create new contracts_Admin users and organizations.",
-      "exploited": [],
-      "references": [
-        "https://github.com/OpenSignLabs/OpenSign/blob/v2.37.0/apps/OpenSignServer/cloud/main.js#L102",
-        "https://github.com/OpenSignLabs/OpenSign/blob/v2.37.0/apps/OpenSignServer/cloud/parsefunction/AddAdmin.js#L62-L84",
-        "https://github.com/OpenSignLabs/OpenSign/blob/v2.37.0/apps/OpenSignServer/cloud/parsefunction/AddAdmin.js#L99-L113",
-        "https://github.com/OpenSignLabs/OpenSign/commit/27ecf3f7a0ed1af36d704943829c2d29b8bd5d32",
-        "https://github.com/OpenSignLabs/OpenSign/pull/2251",
-        "https://github.com/OpenSignLabs/OpenSign/releases/tag/v3.3.0",
-        "https://www.vulncheck.com/advisories/opensign-before-3.3.0-missing-authentication-via-addadmin-cloud-function"
-      ],
-      "fetched": "2026-12-22T03:31:21Z"
-    },
-    {
       "id": "cve:CVE-2026-135115",
       "type": "cve",
       "source": "NVD",
@@ -4698,108 +4569,6 @@
         "https://www.asus.com/security-advisory"
       ],
       "fetched": "2026-12-23T02:31:15Z"
-    },
-    {
-      "id": "cve:CVE-2026-157026",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-157026",
-      "status": "Received",
-      "published": "2026-12-22T03:18:01.790",
-      "last_modified": "2026-12-22T03:18:01.790",
-      "cvss": 8.7,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-184"
-      ],
-      "cpes": [],
-      "description": "ReportLab before 5.1.0 contains a sandbox bypass vulnerability in rl_safe_eval that allows attackers to access restricted attributes by calling str.format_map or format on the str type. Attackers controlling expressions evaluated by rl_safe_eval, rl_safe_exec, or colors.toColor can craft format string replacement fields to read __globals__, modules, and environment variables.",
-      "exploited": [],
-      "references": [
-        "https://docs.reportlab.com/releases/notes/whats-new-51/",
-        "https://github.com/rptlab/reportlab/blob/551602f5bacaa95cae73539539019bda0bacbf15/src/reportlab/lib/rl_safe_eval.py#L1160-L1164",
-        "https://github.com/rptlab/reportlab/commit/276a62f2485815384c7f297ae701676e1a7a80ab",
-        "https://pypi.org/project/reportlab/5.1.0/",
-        "https://www.vulncheck.com/advisories/reportlab-before-5.1.0-sandbox-bypass-via-str-format-map-in-rl-safe-eval"
-      ],
-      "fetched": "2026-12-22T03:31:21Z"
-    },
-    {
-      "id": "cve:CVE-2026-157027",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-157027",
-      "status": "Received",
-      "published": "2026-12-22T03:18:01.967",
-      "last_modified": "2026-12-22T03:18:01.967",
-      "cvss": 8.7,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-78"
-      ],
-      "cpes": [],
-      "description": "ViniPlay before 0.12.0 contains an OS command injection vulnerability in the GET /api/vod/duration route that allows authenticated non-admin users to execute commands by injecting shell syntax into the url parameter. Attackers can supply $(...) or backtick command substitution that is interpolated into an ffprobe command run via child_process.exec() to execute OS commands as the ViniPlay server process.",
-      "exploited": [],
-      "references": [
-        "https://github.com/ardoviniandrea/ViniPlay/blob/549c60a96e8ea49ad3f27e5a5b034ba60416aa9b/server.js#L2519-L2527",
-        "https://github.com/ardoviniandrea/ViniPlay/blob/549c60a96e8ea49ad3f27e5a5b034ba60416aa9b/server.js#L2547-L2556",
-        "https://github.com/ardoviniandrea/ViniPlay/commit/d2945ceac2b8d8ccfe44c8bdf17718ccd0495977",
-        "https://github.com/ardoviniandrea/ViniPlay/releases/tag/v0.12.0",
-        "https://github.com/ardoviniandrea/ViniPlay/security/advisories/GHSA-xvhh-w5pr-jqc5",
-        "https://www.vulncheck.com/advisories/viniplay-before-0.12.0-os-command-injection-via-api-vod-duration"
-      ],
-      "fetched": "2026-12-22T03:31:21Z"
-    },
-    {
-      "id": "cve:CVE-2026-157034",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-157034",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-22T03:18:03.313",
-      "last_modified": "2026-12-22T03:18:03.483",
-      "cvss": 8.7,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-22"
-      ],
-      "cpes": [],
-      "description": "MailEnable Standard, Professional, Enterprise and Enterprise Premium before 10.63 contain a path traversal vulnerability in the Mondo WebMail interface allowing arbitrary file writes. Authenticated mailbox users can write files outside the intended directory on the server, which can lead to remote code execution.",
-      "exploited": [],
-      "references": [
-        "https://www.mailenable.com/Enterprise-ReleaseNotes.txt",
-        "https://www.mailenable.com/Premium-ReleaseNotes.txt",
-        "https://www.mailenable.com/Professional-ReleaseNotes.txt",
-        "https://www.mailenable.com/Standard-ReleaseNotes.txt",
-        "https://www.vulncheck.com/advisories/mailenable-before-10.63-path-traversal-arbitrary-file-write-via-mondo-webmail"
-      ],
-      "fetched": "2026-12-22T03:31:21Z"
-    },
-    {
-      "id": "cve:CVE-2026-157036",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-157036",
-      "status": "Received",
-      "published": "2026-12-22T03:18:03.710",
-      "last_modified": "2026-12-22T03:18:03.710",
-      "cvss": 8.7,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-770"
-      ],
-      "cpes": [],
-      "description": "The Zone Wallet App developed by ZONE Wallet has an Allocation of Resources Without Limits or Throttling vulnerability. Unauthenticated remote attackers can send a large number of requests to a service endpoint that has no request limits, causing delayed responses or resource exhaustion.",
-      "exploited": [],
-      "references": [
-        "https://www.twcert.org.tw/en/cp-139-11610-6f174-2.html",
-        "https://www.twcert.org.tw/tw/cp-132-11609-8cdb1-1.html"
-      ],
-      "fetched": "2026-12-22T03:31:21Z"
     },
     {
       "id": "cve:CVE-2018-25446",
@@ -11917,32 +11686,6 @@
       "fetched": "2026-12-23T03:31:14Z"
     },
     {
-      "id": "cve:CVE-2026-157030",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-157030",
-      "status": "Received",
-      "published": "2026-12-22T03:18:02.533",
-      "last_modified": "2026-12-22T03:18:02.533",
-      "cvss": 7.2,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-22"
-      ],
-      "cpes": [],
-      "description": "OrchardCore through 3.0.1 contains a path traversal vulnerability in ManageMediaFolderAuthorizationHandler that allows users with ManageOwnMedia to escape their own media folder by using unresolved dot segments. Attackers can send DeleteMedia, DeleteFolder, or Upload requests with paths traversing out of their _Users folder to delete other users' media, upload into the media root, or delete it.",
-      "exploited": [],
-      "references": [
-        "https://github.com/OrchardCMS/OrchardCore/blob/v3.0.1/src/OrchardCore.Modules/OrchardCore.Media/Services/ManageMediaFolderAuthorizationHandler.cs#L72-L113",
-        "https://github.com/OrchardCMS/OrchardCore/commit/42659d33c389d6703729d5fdf12a2f38bfcf9953",
-        "https://github.com/OrchardCMS/OrchardCore/commit/94d4ff1458b312cb1b2ad3f7b42ddc60f3adac5a",
-        "https://github.com/OrchardCMS/OrchardCore/pull/19653",
-        "https://www.vulncheck.com/advisories/orchardcore-through-3.0.1-path-traversal-via-managemediafolderauthorizationhandler"
-      ],
-      "fetched": "2026-12-22T03:31:21Z"
-    },
-    {
       "id": "cve:CVE-2026-157266",
       "type": "cve",
       "source": "NVD",
@@ -12140,59 +11883,6 @@
         "https://www.vulncheck.com/advisories/forgejo-before-15.0.14-through-16.0.7-and-before-17.0.4-branch-protection-bypass-via-quoted-filenames"
       ],
       "fetched": "2026-12-23T00:31:19Z"
-    },
-    {
-      "id": "cve:CVE-2026-156967",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-156967",
-      "status": "Received",
-      "published": "2026-12-22T03:18:01.587",
-      "last_modified": "2026-12-22T03:18:01.587",
-      "cvss": 7.1,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-863"
-      ],
-      "cpes": [],
-      "description": "Open Zaak 1.11.0 before 1.32.0 contains an incorrect authorization vulnerability in ExpandAuthRequired that lets authenticated API clients bypass zaaktype and confidentiality restrictions via the expand parameter. Attackers can request expanded relations like deelzaken.rollen on list, detail or _zoek endpoints to read restricted zaken, documenten, besluiten and citizens' BSN numbers.",
-      "exploited": [],
-      "references": [
-        "https://github.com/open-zaak/open-zaak/blob/1.31.2/src/openzaak/utils/permissions.py#L334-L354",
-        "https://github.com/open-zaak/open-zaak/blob/1.32.0/CHANGELOG.rst",
-        "https://github.com/open-zaak/open-zaak/commit/6c1755a91c8116cde6c82d5b770b98483549cdaa",
-        "https://github.com/open-zaak/open-zaak/commit/7dd912b411fecf3e6eeff5d5208d994b9a744ea9",
-        "https://github.com/open-zaak/open-zaak/security/advisories/GHSA-3f54-3jhw-7477",
-        "https://www.vulncheck.com/advisories/open-zaak-1.11.0-before-1.32.0-incorrect-authorization-via-expand-query-parameter"
-      ],
-      "fetched": "2026-12-22T03:31:21Z"
-    },
-    {
-      "id": "cve:CVE-2026-157029",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-157029",
-      "status": "Deferred",
-      "published": "2026-12-22T03:18:02.340",
-      "last_modified": "2026-12-22T03:18:02.500",
-      "cvss": 7.1,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-863"
-      ],
-      "cpes": [],
-      "description": "Part-DB before 2.22.2 contains an incorrect authorization vulnerability in UserSettingsController that lets READ_ONLY API token holders access 2FA and user settings actions. Attackers with a victim's READ_ONLY token can read backup codes, disable Google Authenticator, and enroll their own TOTP secret to take over 2FA.",
-      "exploited": [],
-      "references": [
-        "https://github.com/Part-DB/Part-DB-server/blob/v2.22.0/config/packages/security.yaml#L19-L30",
-        "https://github.com/Part-DB/Part-DB-server/blob/v2.22.0/src/Controller/UserSettingsController.php#L74-L80",
-        "https://github.com/Part-DB/Part-DB-server/commit/0e4a63d9016802b4212d3ea96570a8441690ea4d",
-        "https://github.com/Part-DB/Part-DB-server/releases/tag/v2.22.2",
-        "https://www.vulncheck.com/advisories/part-db-before-2.22.2-incorrect-authorization-via-read-only-api-token-in-usersettingscontroller"
-      ],
-      "fetched": "2026-12-22T03:31:21Z"
     },
     {
       "id": "cve:CVE-2026-157106",
@@ -14235,7 +13925,7 @@
   ],
   "counts": {
     "news": 78,
-    "cve": 482,
+    "cve": 470,
     "osv": 19
   },
   "briefings": []
