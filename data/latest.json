@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T15:01:54Z",
+  "generated": "2026-12-23T15:16:07Z",
   "window_hours": 24,
   "news": [
     {
@@ -273,6 +273,20 @@
         "defense"
       ],
       "fetched": "2026-12-23T14:01:31Z"
+    },
+    {
+      "id": "news:4458228db7165350",
+      "type": "news",
+      "source": "BleepingComputer",
+      "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
+      "published": "2026-12-23T15:00:10Z",
+      "summary": "Eclypsium's December InfraTrust report warns of attacks targeting network appliances from Fortinet, F5, Cisco, and Palo Alto Networks, as threat actors increasingly use AI agents to exploit vulnerabilities. [...]",
+      "exploited": [],
+      "tags": [
+        "Security"
+      ],
+      "fetched": "2026-12-23T15:16:07Z"
     },
     {
       "id": "news:2b58a55869d5c2f8",
@@ -7012,42 +7026,6 @@
       "fetched": "2026-12-23T14:31:42Z"
     },
     {
-      "id": "cve:CVE-2026-125579",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-125579",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:20:36.837",
-      "last_modified": "2026-12-22T15:04:36.637",
-      "cvss": 7.8,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-122"
-      ],
-      "cpes": [
-        "microsoft:windows_10_1607",
-        "microsoft:windows_10_1809",
-        "microsoft:windows_10_21h2",
-        "microsoft:windows_10_22h2",
-        "microsoft:windows_11_24h2",
-        "microsoft:windows_11_25h2",
-        "microsoft:windows_11_26h1",
-        "microsoft:windows_11_26h2",
-        "microsoft:windows_server_2016",
-        "microsoft:windows_server_2019",
-        "microsoft:windows_server_2022",
-        "microsoft:windows_server_2025"
-      ],
-      "description": "Heap-based buffer overflow in Windows Event Logging Service allows an authorized attacker to elevate privileges locally.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125579"
-      ],
-      "fetched": "2026-12-22T15:16:03Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
-    },
-    {
       "id": "cve:CVE-2026-124154",
       "type": "cve",
       "source": "NVD",
@@ -10043,42 +10021,6 @@
         "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-131670"
       ],
       "fetched": "2026-12-23T15:01:54Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
-    },
-    {
-      "id": "cve:CVE-2026-125475",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-125475",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:20:24.173",
-      "last_modified": "2026-12-22T15:10:12.403",
-      "cvss": 7.5,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:A/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-122"
-      ],
-      "cpes": [
-        "microsoft:windows_10_1607",
-        "microsoft:windows_10_1809",
-        "microsoft:windows_10_21h2",
-        "microsoft:windows_10_22h2",
-        "microsoft:windows_11_24h2",
-        "microsoft:windows_11_25h2",
-        "microsoft:windows_11_26h1",
-        "microsoft:windows_11_26h2",
-        "microsoft:windows_server_2016",
-        "microsoft:windows_server_2019",
-        "microsoft:windows_server_2022",
-        "microsoft:windows_server_2025"
-      ],
-      "description": "Heap-based buffer overflow in Windows Link Layer Topology Discovery Protocol allows an unauthorized attacker to execute code over an adjacent network.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125475"
-      ],
-      "fetched": "2026-12-22T15:16:03Z",
       "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
@@ -14504,8 +14446,8 @@
     }
   ],
   "counts": {
-    "news": 76,
-    "cve": 504,
+    "news": 77,
+    "cve": 502,
     "osv": 18
   },
   "briefings": []
