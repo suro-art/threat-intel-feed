@@ -4949,5 +4949,37 @@
       "https://siberguvenlik.gov.tr/guvenlik-bildirimleri/detay/tr-26-1808"
     ],
     "fetched": "2026-12-23T14:31:42Z"
+  },
+  {
+    "id": "cve:CVE-2026-131670",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-131670",
+    "status": "Analyzed",
+    "published": "2026-12-08T18:22:00.030",
+    "last_modified": "2026-12-23T14:53:59.993",
+    "cvss": 7.5,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:C/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-122"
+    ],
+    "cpes": [
+      "microsoft:windows_10_21h2",
+      "microsoft:windows_10_22h2",
+      "microsoft:windows_11_24h2",
+      "microsoft:windows_11_25h2",
+      "microsoft:windows_11_26h1",
+      "microsoft:windows_11_26h2",
+      "microsoft:windows_server_2022",
+      "microsoft:windows_server_2025"
+    ],
+    "description": "Heap-based buffer overflow in Windows Graphics Kernel allows an authorized attacker to elevate privileges locally.",
+    "exploited": [],
+    "references": [
+      "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-131670"
+    ],
+    "fetched": "2026-12-23T15:01:54Z",
+    "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
   }
 ]

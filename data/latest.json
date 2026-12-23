@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T14:46:17Z",
+  "generated": "2026-12-23T15:01:54Z",
   "window_hours": 24,
   "news": [
     {
@@ -3407,42 +3407,6 @@
       "fetched": "2026-12-23T14:31:42Z"
     },
     {
-      "id": "cve:CVE-2026-124189",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-124189",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:20:15.043",
-      "last_modified": "2026-12-22T14:47:58.270",
-      "cvss": 8.8,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-862"
-      ],
-      "cpes": [
-        "microsoft:windows_10_1607",
-        "microsoft:windows_10_1809",
-        "microsoft:windows_10_21h2",
-        "microsoft:windows_10_22h2",
-        "microsoft:windows_11_24h2",
-        "microsoft:windows_11_25h2",
-        "microsoft:windows_11_26h1",
-        "microsoft:windows_11_26h2",
-        "microsoft:windows_server_2016",
-        "microsoft:windows_server_2019",
-        "microsoft:windows_server_2022",
-        "microsoft:windows_server_2025"
-      ],
-      "description": "Missing authorization in Windows Web Account Manager allows an authorized attacker to elevate privileges locally.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124189"
-      ],
-      "fetched": "2026-12-22T15:01:38Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
-    },
-    {
       "id": "cve:CVE-2026-125567",
       "type": "cve",
       "source": "NVD",
@@ -6416,42 +6380,6 @@
       "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
-      "id": "cve:CVE-2026-125548",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-125548",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:20:33.370",
-      "last_modified": "2026-12-22T14:58:55.007",
-      "cvss": 8.1,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-416"
-      ],
-      "cpes": [
-        "microsoft:windows_10_1607",
-        "microsoft:windows_10_1809",
-        "microsoft:windows_10_21h2",
-        "microsoft:windows_10_22h2",
-        "microsoft:windows_11_24h2",
-        "microsoft:windows_11_25h2",
-        "microsoft:windows_11_26h1",
-        "microsoft:windows_11_26h2",
-        "microsoft:windows_server_2016",
-        "microsoft:windows_server_2019",
-        "microsoft:windows_server_2022",
-        "microsoft:windows_server_2025"
-      ],
-      "description": "Use after free in Windows Point of Service allows an unauthorized attacker to execute code over a network.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125548"
-      ],
-      "fetched": "2026-12-22T15:01:38Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
-    },
-    {
       "id": "cve:CVE-2026-157213",
       "type": "cve",
       "source": "NVD",
@@ -7082,114 +7010,6 @@
         "https://huntr.com/bounties/015d6744-3c7c-4a91-987c-90d8c1bec943"
       ],
       "fetched": "2026-12-23T14:31:42Z"
-    },
-    {
-      "id": "cve:CVE-2026-125483",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-125483",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:20:25.083",
-      "last_modified": "2026-12-22T14:57:55.683",
-      "cvss": 7.8,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-843"
-      ],
-      "cpes": [
-        "microsoft:windows_10_1607",
-        "microsoft:windows_10_1809",
-        "microsoft:windows_10_21h2",
-        "microsoft:windows_10_22h2",
-        "microsoft:windows_11_24h2",
-        "microsoft:windows_11_25h2",
-        "microsoft:windows_11_26h1",
-        "microsoft:windows_11_26h2",
-        "microsoft:windows_server_2016",
-        "microsoft:windows_server_2019",
-        "microsoft:windows_server_2022",
-        "microsoft:windows_server_2025"
-      ],
-      "description": "Access of resource using incompatible type ('type confusion') in Windows Management Instrumentation allows an authorized attacker to elevate privileges locally.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125483"
-      ],
-      "fetched": "2026-12-22T15:01:38Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
-    },
-    {
-      "id": "cve:CVE-2026-125529",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-125529",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:20:30.860",
-      "last_modified": "2026-12-22T15:01:28.210",
-      "cvss": 7.8,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-122"
-      ],
-      "cpes": [
-        "microsoft:windows_10_1607",
-        "microsoft:windows_10_1809",
-        "microsoft:windows_10_21h2",
-        "microsoft:windows_10_22h2",
-        "microsoft:windows_11_24h2",
-        "microsoft:windows_11_25h2",
-        "microsoft:windows_11_26h1",
-        "microsoft:windows_11_26h2",
-        "microsoft:windows_server_2016",
-        "microsoft:windows_server_2019",
-        "microsoft:windows_server_2022",
-        "microsoft:windows_server_2025"
-      ],
-      "description": "Heap-based buffer overflow in Windows Management Instrumentation allows an authorized attacker to elevate privileges locally.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125529"
-      ],
-      "fetched": "2026-12-22T15:01:38Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
-    },
-    {
-      "id": "cve:CVE-2026-125553",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-125553",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:20:33.833",
-      "last_modified": "2026-12-22T14:57:44.567",
-      "cvss": 7.8,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-122"
-      ],
-      "cpes": [
-        "microsoft:windows_10_1607",
-        "microsoft:windows_10_1809",
-        "microsoft:windows_10_21h2",
-        "microsoft:windows_10_22h2",
-        "microsoft:windows_11_24h2",
-        "microsoft:windows_11_25h2",
-        "microsoft:windows_11_26h1",
-        "microsoft:windows_11_26h2",
-        "microsoft:windows_server_2016",
-        "microsoft:windows_server_2019",
-        "microsoft:windows_server_2022",
-        "microsoft:windows_server_2025"
-      ],
-      "description": "Heap-based buffer overflow in Windows NTFS allows an authorized attacker to execute code locally.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125553"
-      ],
-      "fetched": "2026-12-22T15:01:38Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
       "id": "cve:CVE-2026-125579",
@@ -10192,6 +10012,38 @@
         "https://huntr.com/bounties/5a3d0510-186e-4793-b274-7f052b0e2f59"
       ],
       "fetched": "2026-12-23T14:31:42Z"
+    },
+    {
+      "id": "cve:CVE-2026-131670",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-131670",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:22:00.030",
+      "last_modified": "2026-12-23T14:53:59.993",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:C/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-122"
+      ],
+      "cpes": [
+        "microsoft:windows_10_21h2",
+        "microsoft:windows_10_22h2",
+        "microsoft:windows_11_24h2",
+        "microsoft:windows_11_25h2",
+        "microsoft:windows_11_26h1",
+        "microsoft:windows_11_26h2",
+        "microsoft:windows_server_2022",
+        "microsoft:windows_server_2025"
+      ],
+      "description": "Heap-based buffer overflow in Windows Graphics Kernel allows an authorized attacker to elevate privileges locally.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-131670"
+      ],
+      "fetched": "2026-12-23T15:01:54Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
       "id": "cve:CVE-2026-125475",
@@ -13615,150 +13467,6 @@
       "fetched": "2026-12-23T14:31:42Z"
     },
     {
-      "id": "cve:CVE-2026-124169",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-124169",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:20:14.353",
-      "last_modified": "2026-12-22T14:54:18.413",
-      "cvss": 7.0,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-362",
-        "CWE-416"
-      ],
-      "cpes": [
-        "microsoft:windows_10_1809",
-        "microsoft:windows_10_21h2",
-        "microsoft:windows_10_22h2",
-        "microsoft:windows_11_24h2",
-        "microsoft:windows_11_25h2",
-        "microsoft:windows_11_26h1",
-        "microsoft:windows_11_26h2",
-        "microsoft:windows_server_2019",
-        "microsoft:windows_server_2022",
-        "microsoft:windows_server_2025"
-      ],
-      "description": "Concurrent execution using shared resource with improper synchronization ('race condition') in Windows Sensor Data Service allows an authorized attacker to elevate privileges locally.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124169"
-      ],
-      "fetched": "2026-12-22T15:01:38Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
-    },
-    {
-      "id": "cve:CVE-2026-124186",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-124186",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:20:14.813",
-      "last_modified": "2026-12-22T14:52:09.083",
-      "cvss": 7.0,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-923"
-      ],
-      "cpes": [
-        "microsoft:windows_10_1607",
-        "microsoft:windows_10_1809",
-        "microsoft:windows_10_21h2",
-        "microsoft:windows_10_22h2",
-        "microsoft:windows_11_24h2",
-        "microsoft:windows_11_25h2",
-        "microsoft:windows_11_26h1",
-        "microsoft:windows_11_26h2",
-        "microsoft:windows_server_2016",
-        "microsoft:windows_server_2019",
-        "microsoft:windows_server_2022",
-        "microsoft:windows_server_2025"
-      ],
-      "description": "Improper restriction of communication channel to intended endpoints in Windows Performance Logs and Alerts Service allows an authorized attacker to elevate privileges locally.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124186"
-      ],
-      "fetched": "2026-12-22T15:01:38Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
-    },
-    {
-      "id": "cve:CVE-2026-124193",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-124193",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:20:15.270",
-      "last_modified": "2026-12-22T14:46:24.467",
-      "cvss": 7.0,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-416"
-      ],
-      "cpes": [
-        "microsoft:windows_10_1607",
-        "microsoft:windows_10_1809",
-        "microsoft:windows_10_21h2",
-        "microsoft:windows_10_22h2",
-        "microsoft:windows_11_24h2",
-        "microsoft:windows_11_25h2",
-        "microsoft:windows_11_26h1",
-        "microsoft:windows_11_26h2",
-        "microsoft:windows_server_2016",
-        "microsoft:windows_server_2019",
-        "microsoft:windows_server_2022",
-        "microsoft:windows_server_2025"
-      ],
-      "description": "Use after free in Windows Task Scheduler allows an authorized attacker to elevate privileges locally.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124193"
-      ],
-      "fetched": "2026-12-22T15:01:38Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
-    },
-    {
-      "id": "cve:CVE-2026-125532",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-125532",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:20:31.320",
-      "last_modified": "2026-12-22T14:59:57.200",
-      "cvss": 7.0,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-362",
-        "CWE-416"
-      ],
-      "cpes": [
-        "microsoft:windows_10_1607",
-        "microsoft:windows_10_1809",
-        "microsoft:windows_10_21h2",
-        "microsoft:windows_10_22h2",
-        "microsoft:windows_11_24h2",
-        "microsoft:windows_11_25h2",
-        "microsoft:windows_11_26h1",
-        "microsoft:windows_11_26h2",
-        "microsoft:windows_server_2016",
-        "microsoft:windows_server_2019",
-        "microsoft:windows_server_2022",
-        "microsoft:windows_server_2025"
-      ],
-      "description": "Concurrent execution using shared resource with improper synchronization ('race condition') in Windows User Manager Service allows an authorized attacker to elevate privileges locally.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125532"
-      ],
-      "fetched": "2026-12-22T15:01:38Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
-    },
-    {
       "id": "cve:CVE-2026-124203",
       "type": "cve",
       "source": "NVD",
@@ -14797,7 +14505,7 @@
   ],
   "counts": {
     "news": 76,
-    "cve": 512,
+    "cve": 504,
     "osv": 18
   },
   "briefings": []
