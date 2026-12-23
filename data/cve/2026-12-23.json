@@ -10470,5 +10470,445 @@
     ],
     "fetched": "2026-12-23T22:16:12Z",
     "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-126530",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-126530",
+    "status": "Analyzed",
+    "published": "2026-12-08T18:20:45.843",
+    "last_modified": "2026-12-23T22:20:17.003",
+    "cvss": 7.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-122"
+    ],
+    "cpes": [
+      "microsoft:windows_10_1607",
+      "microsoft:windows_10_1809",
+      "microsoft:windows_10_21h2",
+      "microsoft:windows_10_22h2",
+      "microsoft:windows_11_24h2",
+      "microsoft:windows_11_25h2",
+      "microsoft:windows_11_26h1",
+      "microsoft:windows_11_26h2",
+      "microsoft:windows_server_2016",
+      "microsoft:windows_server_2019",
+      "microsoft:windows_server_2022",
+      "microsoft:windows_server_2025"
+    ],
+    "description": "Heap-based buffer overflow in Windows Smart Card allows an authorized attacker to execute code locally.",
+    "exploited": [],
+    "references": [
+      "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-126530"
+    ],
+    "fetched": "2026-12-23T22:31:16Z",
+    "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-128008",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-128008",
+    "status": "Analyzed",
+    "published": "2026-12-08T18:20:56.040",
+    "last_modified": "2026-12-23T22:26:52.873",
+    "cvss": 8.1,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-125"
+    ],
+    "cpes": [
+      "microsoft:windows_10_1607",
+      "microsoft:windows_10_1809",
+      "microsoft:windows_10_21h2",
+      "microsoft:windows_10_22h2",
+      "microsoft:windows_11_24h2",
+      "microsoft:windows_11_25h2",
+      "microsoft:windows_11_26h1",
+      "microsoft:windows_11_26h2",
+      "microsoft:windows_server_2016",
+      "microsoft:windows_server_2019",
+      "microsoft:windows_server_2022",
+      "microsoft:windows_server_2025"
+    ],
+    "description": "Out-of-bounds read in Windows Internet Information Services allows an unauthorized attacker to execute code over a network.",
+    "exploited": [],
+    "references": [
+      "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-128008"
+    ],
+    "fetched": "2026-12-23T22:31:16Z",
+    "changes": "NVD Initial Analysis: added CVSS V3.1 score, affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-128142",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-128142",
+    "status": "Analyzed",
+    "published": "2026-12-08T18:20:56.257",
+    "last_modified": "2026-12-23T22:23:50.583",
+    "cvss": 8.1,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-122"
+    ],
+    "cpes": [
+      "microsoft:windows_10_1607",
+      "microsoft:windows_10_1809",
+      "microsoft:windows_10_21h2",
+      "microsoft:windows_10_22h2",
+      "microsoft:windows_11_24h2",
+      "microsoft:windows_11_25h2",
+      "microsoft:windows_11_26h1",
+      "microsoft:windows_11_26h2",
+      "microsoft:windows_server_2016",
+      "microsoft:windows_server_2019",
+      "microsoft:windows_server_2022",
+      "microsoft:windows_server_2025"
+    ],
+    "description": "Heap-based buffer overflow in Windows Internet Information Services allows an unauthorized attacker to execute code over a network.",
+    "exploited": [],
+    "references": [
+      "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-128142"
+    ],
+    "fetched": "2026-12-23T22:31:16Z",
+    "changes": "NVD Initial Analysis: added CVSS V3.1 score, affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-128149",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-128149",
+    "status": "Analyzed",
+    "published": "2026-12-08T18:20:56.710",
+    "last_modified": "2026-12-23T22:22:58.590",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-122"
+    ],
+    "cpes": [
+      "microsoft:windows_10_1607",
+      "microsoft:windows_10_1809",
+      "microsoft:windows_10_21h2",
+      "microsoft:windows_10_22h2",
+      "microsoft:windows_11_24h2",
+      "microsoft:windows_11_25h2",
+      "microsoft:windows_11_26h1",
+      "microsoft:windows_11_26h2",
+      "microsoft:windows_server_2016",
+      "microsoft:windows_server_2019",
+      "microsoft:windows_server_2022",
+      "microsoft:windows_server_2025"
+    ],
+    "description": "Heap-based buffer overflow in Windows Storage Spaces Controller allows an unauthorized attacker to execute code over a network.",
+    "exploited": [],
+    "references": [
+      "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-128149"
+    ],
+    "fetched": "2026-12-23T22:31:16Z",
+    "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-128163",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-128163",
+    "status": "Analyzed",
+    "published": "2026-12-08T18:20:58.537",
+    "last_modified": "2026-12-23T22:31:04.350",
+    "cvss": 7.0,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-367"
+    ],
+    "cpes": [
+      "microsoft:windows_10_1607",
+      "microsoft:windows_10_1809",
+      "microsoft:windows_10_21h2",
+      "microsoft:windows_10_22h2",
+      "microsoft:windows_11_24h2",
+      "microsoft:windows_11_25h2",
+      "microsoft:windows_11_26h1",
+      "microsoft:windows_11_26h2",
+      "microsoft:windows_server_2016",
+      "microsoft:windows_server_2019",
+      "microsoft:windows_server_2022",
+      "microsoft:windows_server_2025"
+    ],
+    "description": "Time-of-check time-of-use (toctou) race condition in Windows Encrypting File System (EFS) allows an authorized attacker to elevate privileges locally.",
+    "exploited": [],
+    "references": [
+      "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-128163"
+    ],
+    "fetched": "2026-12-23T22:31:16Z",
+    "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-131679",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-131679",
+    "status": "Analyzed",
+    "published": "2026-12-08T18:22:01.500",
+    "last_modified": "2026-12-23T22:29:04.150",
+    "cvss": 7.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-829"
+    ],
+    "cpes": [
+      "microsoft:windows_10_1607",
+      "microsoft:windows_10_1809",
+      "microsoft:windows_10_21h2",
+      "microsoft:windows_10_22h2",
+      "microsoft:windows_11_24h2",
+      "microsoft:windows_11_25h2",
+      "microsoft:windows_11_26h1",
+      "microsoft:windows_11_26h2",
+      "microsoft:windows_server_2016",
+      "microsoft:windows_server_2019",
+      "microsoft:windows_server_2022",
+      "microsoft:windows_server_2025"
+    ],
+    "description": "Improper access control in Windows Print Spooler Components allows an authorized attacker to elevate privileges locally.",
+    "exploited": [],
+    "references": [
+      "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-131679"
+    ],
+    "fetched": "2026-12-23T22:31:16Z",
+    "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-131683",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-131683",
+    "status": "Analyzed",
+    "published": "2026-12-08T18:22:02.180",
+    "last_modified": "2026-12-23T22:28:23.970",
+    "cvss": 7.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:C/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-416",
+      "CWE-822"
+    ],
+    "cpes": [
+      "microsoft:windows_10_1607",
+      "microsoft:windows_10_1809",
+      "microsoft:windows_10_21h2",
+      "microsoft:windows_10_22h2",
+      "microsoft:windows_11_24h2",
+      "microsoft:windows_11_25h2",
+      "microsoft:windows_11_26h1",
+      "microsoft:windows_11_26h2",
+      "microsoft:windows_server_2016",
+      "microsoft:windows_server_2019",
+      "microsoft:windows_server_2022",
+      "microsoft:windows_server_2025"
+    ],
+    "description": "Use after free in Windows Print Spooler Components allows an authorized attacker to elevate privileges locally.",
+    "exploited": [],
+    "references": [
+      "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-131683"
+    ],
+    "fetched": "2026-12-23T22:31:16Z",
+    "changes": "NVD Initial Analysis: added CVSS V3.1 score, affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2025-13517",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2025-13517",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-23T22:19:17.407",
+    "last_modified": "2026-12-23T22:19:18.490",
+    "cvss": 7.5,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+    "cwe": [
+      "CWE-760"
+    ],
+    "cpes": [],
+    "description": "IBM CPDS 2.0.0.0 through 2.0.2.1 Interim Fix 003 IBM Cloud Pak for Data System could allow an attacker to brute-force or compromise sensitive credentials due to a predictable salt being used as part of the input.",
+    "exploited": [],
+    "references": [
+      "https://www.ibm.com/support/pages/node/7301467"
+    ],
+    "fetched": "2026-12-23T22:31:16Z"
+  },
+  {
+    "id": "cve:CVE-2026-102840",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-102840",
+    "status": "Received",
+    "published": "2026-12-23T22:19:18.553",
+    "last_modified": "2026-12-23T22:19:18.553",
+    "cvss": 7.1,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-125",
+      "CWE-190"
+    ],
+    "cpes": [],
+    "description": "mediasoup is a WebRTC video conferencing system. In the npm package mediasoup 3.20.0 up to but not including 3.23.0, the Rust crate mediasoup 0.22.0 up to but not including 0.24.0, and the Rust crate mediasoup-sys 0.12.0 up to but not including 0.14.0, a peer with an established WebRTC DataChannel can crash a mediasoup worker with a malformed SCTP error cause. An integer overflow in the length check for a MISSING-MANDATORY-PARAMETER cause lets a parameter count from the network pass validation even though it doesn't match the cause's length. Formatting the error cause for logging then reads beyond the received packet, crashing the worker and interrupting other sessions on it. Versions 3.23.0 of the npm package, 0.24.0 of the mediasoup crate, and 0.14.0 of the mediasoup-sys crate fix the issue.",
+    "exploited": [],
+    "references": [
+      "https://github.com/versatica/mediasoup/commit/e9ab26f16876a4766d1b4e6af2c52acfa771d97f",
+      "https://github.com/versatica/mediasoup/pull/1869",
+      "https://github.com/versatica/mediasoup/releases/tag/3.23.0",
+      "https://github.com/versatica/mediasoup/releases/tag/rust-0.24.0",
+      "https://github.com/versatica/mediasoup/security/advisories/GHSA-p9cq-fqxc-987w"
+    ],
+    "fetched": "2026-12-23T22:31:16Z"
+  },
+  {
+    "id": "cve:CVE-2026-155723",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-155723",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-23T22:19:19.203",
+    "last_modified": "2026-12-23T22:19:19.350",
+    "cvss": 9.1,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-94"
+    ],
+    "cpes": [],
+    "description": "IBM Cloud Pak for Data 5.4.0 is vulnerable to code injection and enables an advisory with platform admin privilege to achieve complete compromise of the Cloud Pak for Data platform through multiple attack vectors.",
+    "exploited": [],
+    "references": [
+      "https://www.ibm.com/support/pages/node/7301955"
+    ],
+    "fetched": "2026-12-23T22:31:16Z"
+  },
+  {
+    "id": "cve:CVE-2026-159031",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-159031",
+    "status": "Received",
+    "published": "2026-12-23T22:19:19.530",
+    "last_modified": "2026-12-23T22:19:19.530",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-770"
+    ],
+    "cpes": [],
+    "description": "Ops Manager's HTTP Digest authentication code records a client-supplied value in an in-memory metric before checking credentials, with no limit on how many distinct values it keeps (uncontrolled resource consumption). An unauthenticated party with network access to the Ops Manager application server can make its memory use grow until restart. This may slow the server down or make the UI and API unavailable to all users.",
+    "exploited": [],
+    "references": [
+      "https://www.mongodb.com/docs/ops-manager/current/release-notes/application/#ops-manager-server-900",
+      "https://www.mongodb.com/docs/ops-manager/v8.0/release-notes/application/#ops-manager-server-8027"
+    ],
+    "fetched": "2026-12-23T22:31:16Z"
+  },
+  {
+    "id": "cve:CVE-2026-159088",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-159088",
+    "status": "Received",
+    "published": "2026-12-23T22:19:20.103",
+    "last_modified": "2026-12-23T22:19:20.103",
+    "cvss": 7.1,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-1333"
+    ],
+    "cpes": [],
+    "description": "An inefficient regular expression complexity issue in the monitoring data ingestion component of Ops Manager allows an authenticated user with monitoring administration rights on a project, including a project they create for themselves, to store a pattern that makes shared processing threads run indefinitely. This can stop monitoring and host discovery for all projects on the server, and the condition persists across restarts until an administrator removes the stored setting.",
+    "exploited": [],
+    "references": [
+      "https://www.mongodb.com/docs/ops-manager/current/release-notes/application/#ops-manager-server-903",
+      "https://www.mongodb.com/docs/ops-manager/v8.0/release-notes/application/#ops-manager-server-8029"
+    ],
+    "fetched": "2026-12-23T22:31:16Z"
+  },
+  {
+    "id": "cve:CVE-2026-159120",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-159120",
+    "status": "Received",
+    "published": "2026-12-23T22:19:20.443",
+    "last_modified": "2026-12-23T22:19:20.443",
+    "cvss": 9.2,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-640"
+    ],
+    "cpes": [],
+    "description": "A flaw in password reset handling in the Ops Manager login service can expose a valid password reset credential to an unauthenticated party. This affects user accounts that have no local password stored, which can happen after an instance moves from external authentication (LDAP, SAML or OIDC) to local authentication. An unauthenticated party could then set a new password on such an account and gain access with all of that user's privileges.",
+    "exploited": [],
+    "references": [
+      "https://www.mongodb.com/docs/ops-manager/current/release-notes/application/#ops-manager-server-900",
+      "https://www.mongodb.com/docs/ops-manager/v8.0/release-notes/application/#ops-manager-server-8027"
+    ],
+    "fetched": "2026-12-23T22:31:16Z"
+  },
+  {
+    "id": "cve:CVE-2026-159121",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-159121",
+    "status": "Received",
+    "published": "2026-12-23T22:19:20.627",
+    "last_modified": "2026-12-23T22:19:20.627",
+    "cvss": 8.6,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-532"
+    ],
+    "cpes": [],
+    "description": "An exposure of sensitive information in the audit log of MongoDB Ops Manager allows a user who holds a global read-only or other limited global role to obtain password reset credentials for other local accounts, including global owners. This can result in privilege escalation to full administrative control of the Ops Manager installation.",
+    "exploited": [],
+    "references": [
+      "https://www.mongodb.com/docs/ops-manager/current/release-notes/application/#ops-manager-server-900",
+      "https://www.mongodb.com/docs/ops-manager/v8.0/release-notes/application/#ops-manager-server-8027"
+    ],
+    "fetched": "2026-12-23T22:31:16Z"
+  },
+  {
+    "id": "cve:CVE-2026-55560",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-55560",
+    "status": "Received",
+    "published": "2026-12-23T22:19:21.340",
+    "last_modified": "2026-12-23T22:19:21.340",
+    "cvss": 7.4,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
+    "cwe": [
+      "CWE-59"
+    ],
+    "cpes": [],
+    "description": "WsgiDAV is a generic and extendable WebDAV server based on WSGI. Prior to 4.3.5, FilesystemProvider in wsgidav/fs_dav_provider.py performs a lexical root-containment check with os.path.abspath and, when follow_symlinks is false, checks only whether the leaf path component is a symbolic link. If the shared tree already contains an intermediate directory symlink that points outside the configured root, a WebDAV client can request a non-link descendant so the leaf-only guard and lexical containment check both pass, allowing the client to read, write, or delete files outside the share according to its WebDAV permissions. This issue is fixed in version 4.3.5.",
+    "exploited": [],
+    "references": [
+      "https://github.com/mar10/wsgidav/commit/12380f3134491707ffa3431cfe45105c7c89998b",
+      "https://github.com/mar10/wsgidav/releases/tag/v4.3.5",
+      "https://github.com/mar10/wsgidav/security/advisories/GHSA-wm65-64rq-rh8r"
+    ],
+    "fetched": "2026-12-23T22:31:16Z"
   }
 ]
