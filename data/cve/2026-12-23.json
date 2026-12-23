@@ -9388,5 +9388,799 @@
     ],
     "fetched": "2026-12-23T21:16:01Z",
     "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-125464",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-125464",
+    "status": "Analyzed",
+    "published": "2026-12-08T18:20:23.017",
+    "last_modified": "2026-12-23T21:25:40.643",
+    "cvss": 7.5,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-122"
+    ],
+    "cpes": [
+      "microsoft:windows_10_1607",
+      "microsoft:windows_10_1809",
+      "microsoft:windows_10_21h2",
+      "microsoft:windows_10_22h2",
+      "microsoft:windows_11_24h2",
+      "microsoft:windows_11_25h2",
+      "microsoft:windows_11_26h1",
+      "microsoft:windows_11_26h2",
+      "microsoft:windows_server_2016",
+      "microsoft:windows_server_2019",
+      "microsoft:windows_server_2022",
+      "microsoft:windows_server_2025"
+    ],
+    "description": "Heap-based buffer overflow in Windows Performance Counters allows an unauthorized attacker to execute code over a network.",
+    "exploited": [],
+    "references": [
+      "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125464"
+    ],
+    "fetched": "2026-12-23T21:31:17Z",
+    "changes": "NVD Initial Analysis: added CVSS V3.1 score, affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-127953",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-127953",
+    "status": "Analyzed",
+    "published": "2026-12-08T18:20:48.667",
+    "last_modified": "2026-12-23T21:25:38.840",
+    "cvss": 7.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-122",
+      "CWE-20"
+    ],
+    "cpes": [
+      "microsoft:windows_10_1607",
+      "microsoft:windows_10_1809",
+      "microsoft:windows_10_21h2",
+      "microsoft:windows_10_22h2",
+      "microsoft:windows_11_24h2",
+      "microsoft:windows_11_25h2",
+      "microsoft:windows_11_26h1",
+      "microsoft:windows_11_26h2",
+      "microsoft:windows_server_2016",
+      "microsoft:windows_server_2019",
+      "microsoft:windows_server_2022",
+      "microsoft:windows_server_2025"
+    ],
+    "description": "Heap-based buffer overflow in Windows iSCSI allows an authorized attacker to elevate privileges locally.",
+    "exploited": [],
+    "references": [
+      "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-127953"
+    ],
+    "fetched": "2026-12-23T21:31:17Z",
+    "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-127954",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-127954",
+    "status": "Analyzed",
+    "published": "2026-12-08T18:20:48.913",
+    "last_modified": "2026-12-23T21:25:07.310",
+    "cvss": 7.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-822"
+    ],
+    "cpes": [
+      "microsoft:windows_10_1607",
+      "microsoft:windows_10_1809",
+      "microsoft:windows_10_21h2",
+      "microsoft:windows_10_22h2",
+      "microsoft:windows_11_24h2",
+      "microsoft:windows_11_25h2",
+      "microsoft:windows_11_26h1",
+      "microsoft:windows_11_26h2",
+      "microsoft:windows_server_2016",
+      "microsoft:windows_server_2019",
+      "microsoft:windows_server_2022",
+      "microsoft:windows_server_2025"
+    ],
+    "description": "Untrusted pointer dereference in Windows NTFS allows an unauthorized attacker to elevate privileges locally.",
+    "exploited": [],
+    "references": [
+      "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-127954"
+    ],
+    "fetched": "2026-12-23T21:31:17Z",
+    "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-127956",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-127956",
+    "status": "Analyzed",
+    "published": "2026-12-08T18:20:49.120",
+    "last_modified": "2026-12-23T21:23:28.410",
+    "cvss": 7.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [
+      "microsoft:windows_10_1607",
+      "microsoft:windows_10_1809",
+      "microsoft:windows_10_21h2",
+      "microsoft:windows_10_22h2",
+      "microsoft:windows_11_24h2",
+      "microsoft:windows_11_25h2",
+      "microsoft:windows_11_26h1",
+      "microsoft:windows_11_26h2",
+      "microsoft:windows_server_2016",
+      "microsoft:windows_server_2019",
+      "microsoft:windows_server_2022",
+      "microsoft:windows_server_2025"
+    ],
+    "description": "Use after free in Windows TCP/IP allows an authorized attacker to elevate privileges locally.",
+    "exploited": [],
+    "references": [
+      "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-127956"
+    ],
+    "fetched": "2026-12-23T21:31:17Z",
+    "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-127961",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-127961",
+    "status": "Analyzed",
+    "published": "2026-12-08T18:20:49.357",
+    "last_modified": "2026-12-23T21:22:06.307",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-122"
+    ],
+    "cpes": [
+      "microsoft:windows_10_1607",
+      "microsoft:windows_10_1809",
+      "microsoft:windows_10_21h2",
+      "microsoft:windows_10_22h2",
+      "microsoft:windows_11_24h2",
+      "microsoft:windows_11_25h2",
+      "microsoft:windows_11_26h1",
+      "microsoft:windows_11_26h2",
+      "microsoft:windows_server_2016",
+      "microsoft:windows_server_2019",
+      "microsoft:windows_server_2022",
+      "microsoft:windows_server_2025"
+    ],
+    "description": "Heap-based buffer overflow in Windows SMB Client allows an unauthorized attacker to elevate privileges over a network.",
+    "exploited": [],
+    "references": [
+      "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-127961"
+    ],
+    "fetched": "2026-12-23T21:31:17Z",
+    "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-127984",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-127984",
+    "status": "Analyzed",
+    "published": "2026-12-08T18:20:52.203",
+    "last_modified": "2026-12-23T21:30:39.867",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-843"
+    ],
+    "cpes": [
+      "microsoft:windows_10_1607",
+      "microsoft:windows_10_1809",
+      "microsoft:windows_10_21h2",
+      "microsoft:windows_10_22h2",
+      "microsoft:windows_11_24h2",
+      "microsoft:windows_11_25h2",
+      "microsoft:windows_11_26h1",
+      "microsoft:windows_11_26h2",
+      "microsoft:windows_server_2016",
+      "microsoft:windows_server_2019",
+      "microsoft:windows_server_2022",
+      "microsoft:windows_server_2025"
+    ],
+    "description": "Access of resource using incompatible type ('type confusion') in Windows Remote Desktop Services allows an authorized attacker to elevate privileges over a network.",
+    "exploited": [],
+    "references": [
+      "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-127984"
+    ],
+    "fetched": "2026-12-23T21:31:17Z",
+    "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-102838",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-102838",
+    "status": "Received",
+    "published": "2026-12-23T21:18:36.270",
+    "last_modified": "2026-12-23T21:18:36.270",
+    "cvss": 7.1,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:L/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-1284",
+      "CWE-787"
+    ],
+    "cpes": [],
+    "description": "mediasoup is a WebRTC video conferencing system. In the npm package mediasoup before 3.23.0, the Rust crate mediasoup before 0.24.0, and the Rust crate mediasoup-sys before 0.14.0, a Producer publishing AV1 scalable video can cause an out-of-bounds write when mediasoup updates an RTP dependency descriptor. Rewriting a delta frame's descriptor can make it larger than the one received, and the worker copies it into the original extension slot without checking its capacity. This can corrupt forwarded packet data or crash the worker, interrupting other sessions on it. Versions 3.23.0 of the npm package, 0.24.0 of the mediasoup crate, and 0.14.0 of the mediasoup-sys crate fix the issue.",
+    "exploited": [],
+    "references": [
+      "https://github.com/versatica/mediasoup/commit/6f478f140ccf",
+      "https://github.com/versatica/mediasoup/issues/1868",
+      "https://github.com/versatica/mediasoup/security/advisories/GHSA-jhm4-v227-4375"
+    ],
+    "fetched": "2026-12-23T21:31:17Z"
+  },
+  {
+    "id": "cve:CVE-2026-102839",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-102839",
+    "status": "Received",
+    "published": "2026-12-23T21:18:36.427",
+    "last_modified": "2026-12-23T21:18:36.427",
+    "cvss": 8.3,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:H/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-918"
+    ],
+    "cpes": [],
+    "description": "vutuv is a social network featuring profiles of individuals and organizations. In versions before 7.141.2, when link screenshots are enabled, a member who controls a linked site can cause the screenshot browser to reach internal HTTP services. The application validates only the initial link, not the browser's subsequent navigation or address resolution, and can publish captured internal content on the member's profile or post. Profile links and single-link posts share the screenshot path. Version 7.141.2 fixes the issue.",
+    "exploited": [],
+    "references": [
+      "https://github.com/wintermeyer/vutuv/commit/6f62cb946d038156b88eee6a161df63adfb13f10",
+      "https://github.com/wintermeyer/vutuv/pull/1044",
+      "https://github.com/wintermeyer/vutuv/security/advisories/GHSA-mmjf-8cwc-6vwv"
+    ],
+    "fetched": "2026-12-23T21:31:17Z"
+  },
+  {
+    "id": "cve:CVE-2026-107344",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-107344",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-23T21:18:36.570",
+    "last_modified": "2026-12-23T21:18:36.720",
+    "cvss": 7.5,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:A/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-787"
+    ],
+    "cpes": [],
+    "description": "IBM Power Systems Firmware FW1120.00 through FW1120.02, and FW1110.00 through FW1110.32 is affected by a vulnerability in the IBMi partition boot loader. An attacker who can supply or modify a partition boot image can bypass secure boot verification, allowing arbitrary code execution within the affected partition, resulting in a confidentiality, integrity, and availability impact. Other partitions and system firmware are not affected.",
+    "exploited": [],
+    "references": [
+      "https://www.ibm.com/support/pages/node/7300777"
+    ],
+    "fetched": "2026-12-23T21:31:17Z"
+  },
+  {
+    "id": "cve:CVE-2026-118361",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-118361",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-23T21:18:37.647",
+    "last_modified": "2026-12-23T21:18:37.800",
+    "cvss": 8.0,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-295"
+    ],
+    "cpes": [],
+    "description": "IBM Power Systems Firemware FW1120.00 through FW1120.02, FW1110.00 through FW1110.32, and FW1060.00 through FW1060.82  is affected by a vulnerability in the partition firmware's Linux image verification. Under specific conditions, an attacker who can influence an administrator to load an attacker chosen OS image can bypass partition secure boot, allowing the image to boot and compromising everything subsequently loaded by that partition. This vulnerability only affects partitions where Linux dynamic key secure boot has been explicitly enabled; partitions using the default configuration are not affected. Other partitions running on the system are not affected. Successful exploitation results in a confidentiality, integrity, and availability impact to the affected partition.",
+    "exploited": [],
+    "references": [
+      "https://www.ibm.com/support/pages/node/7300771"
+    ],
+    "fetched": "2026-12-23T21:31:17Z"
+  },
+  {
+    "id": "cve:CVE-2026-120760",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-120760",
+    "status": "Received",
+    "published": "2026-12-23T21:18:38.483",
+    "last_modified": "2026-12-23T21:18:38.483",
+    "cvss": 8.5,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-190"
+    ],
+    "cpes": [],
+    "description": "An integer overflow in the virtual dataset (VDS) layout decoder of HDF5 1.10.0 through 2.3.0 lets an attacker cause a heap buffer overflow, and possibly execute arbitrary code, via a crafted HDF5 file. The affected function is H5D__virtual_load_layout() in src/H5Dvirtual.c (H5O__layout_decode() in src/H5Olayout.c in 1.14.x and earlier). The mapping count read from the VDS global heap block is multiplied by sizeof(H5O_storage_virtual_ent_t) without an overflow check, so the entry list is allocated too small while the loop bound keeps the full count. The decode loop then writes entries past the end of the buffer. On error, the cleanup in H5D__virtual_free_layout_mappings() walks the same count and calls free() and H5D_close() on pointers read from adjacent heap memory. Opening the dataset with H5Dopen2() is enough to trigger it; no data read is needed. This includes running h5dump or h5ls on the file. The global heap checksum is verified only after decoding, so it does not stop the attack.",
+    "exploited": [],
+    "references": [
+      "https://github.com/HDFGroup/hdf5/pull/6947",
+      "https://github.com/HDFGroup/hdf5/security/advisories/GHSA-42gm-fv8w-8jg6",
+      "https://github.com/HDFGroup/hdf5/security/advisories/GHSA-4vgg-853h-fcm9",
+      "https://github.com/HDFGroup/hdf5/security/advisories/GHSA-827w-33vm-83p2",
+      "https://github.com/HDFGroup/hdf5/security/advisories/GHSA-chw2-2q35-fm5r",
+      "https://github.com/HDFGroup/hdf5/security/advisories/GHSA-cqj6-3x6m-235g",
+      "https://github.com/HDFGroup/hdf5/security/advisories/GHSA-g44w-cp7w-234r",
+      "https://github.com/HDFGroup/hdf5/security/advisories/GHSA-ghc4-42fg-x58r",
+      "https://github.com/HDFGroup/hdf5/security/advisories/GHSA-hgx9-866v-mvfh",
+      "https://github.com/HDFGroup/hdf5/security/advisories/GHSA-v8r8-grg7-844v"
+    ],
+    "fetched": "2026-12-23T21:31:17Z"
+  },
+  {
+    "id": "cve:CVE-2026-127068",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-127068",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-23T21:18:39.033",
+    "last_modified": "2026-12-23T21:18:39.220",
+    "cvss": 8.5,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:N/I:H/A:L",
+    "cwe": [
+      "CWE-862"
+    ],
+    "cpes": [],
+    "description": "IBM ContextForge MCP Gateway 1.0.0 through 1.1.1 could allow a remote authenticated attacker to bypass security restrictions due to missing authorization.",
+    "exploited": [],
+    "references": [
+      "https://www.ibm.com/support/pages/node/7300250"
+    ],
+    "fetched": "2026-12-23T21:31:17Z"
+  },
+  {
+    "id": "cve:CVE-2026-128883",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-128883",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-23T21:18:39.410",
+    "last_modified": "2026-12-23T21:18:39.610",
+    "cvss": 8.1,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
+    "cwe": [
+      "CWE-639"
+    ],
+    "cpes": [],
+    "description": "IBM ContextForge MCP Gateway 1.0.0 through 1.1.1 could allow a remote authenticated attacker to obtain sensitive information due to improper authorization.",
+    "exploited": [],
+    "references": [
+      "https://www.ibm.com/support/pages/node/7300252"
+    ],
+    "fetched": "2026-12-23T21:31:17Z"
+  },
+  {
+    "id": "cve:CVE-2026-130564",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-130564",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-23T21:18:39.643",
+    "last_modified": "2026-12-23T21:18:39.813",
+    "cvss": 7.4,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
+    "cwe": [
+      "CWE-287"
+    ],
+    "cpes": [],
+    "description": "IBM ContextForge MCP Gateway 1.0.0 through 1.1.1 could allow a remote attacker to take over an existing user account due to improper authentication.",
+    "exploited": [],
+    "references": [
+      "https://www.ibm.com/support/pages/node/7300255"
+    ],
+    "fetched": "2026-12-23T21:31:17Z"
+  },
+  {
+    "id": "cve:CVE-2026-155831",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-155831",
+    "status": "Received",
+    "published": "2026-12-23T21:18:40.777",
+    "last_modified": "2026-12-23T21:18:40.777",
+    "cvss": 8.3,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-295"
+    ],
+    "cpes": [],
+    "description": "WebP Convert prior to 2.10.3 contains an improper certificate validation vulnerability in the Wpc and Ewww converters, where Wpc::doActualConvert in src/Convert/Converters/Wpc.php and two requests in src/Convert/Converters/Ewww.php set CURLOPT_SSL_VERIFYPEER to false. Attackers with an on-path network position between a site using either converter and its conversion API can present any certificate to read the API key, which is sent in plaintext by default, and every image submitted for conversion, and return forged conversion results. Exploitation requires that the Wpc or Ewww converter is configured, which is not part of the default converter stack.",
+    "exploited": [],
+    "references": [
+      "https://github.com/rosell-dk/webp-convert/commit/fe2a53ca23560302fc06354c6183e68dfc9bdd6b",
+      "https://github.com/rosell-dk/webp-convert/issues/374",
+      "https://github.com/rosell-dk/webp-convert/releases/tag/2.10.3",
+      "https://www.vulncheck.com/advisories/webp-convert-prior-to-2.10.3-improper-certificate-validation-in-wpc-and-ewww-converters"
+    ],
+    "fetched": "2026-12-23T21:31:17Z"
+  },
+  {
+    "id": "cve:CVE-2026-155832",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-155832",
+    "status": "Deferred",
+    "published": "2026-12-23T21:18:40.977",
+    "last_modified": "2026-12-23T21:18:41.167",
+    "cvss": 9.3,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-862",
+      "CWE-915"
+    ],
+    "cpes": [],
+    "description": "NocoBase @nocobase/plugin-block-template from 1.7.0 prior to 2.2.59 contains a privilege escalation vulnerability in the blockTemplates:link action, which any signed-in user may call because the plugin grants every blockTemplates action to the loggedIn role and passes the request values unfiltered to repository.create() on the blockTemplateLinks collection. Attackers with an account holding the default member role, which open sign-up grants by default, can send nested association values through uiSchemas to roles and users to create a role with permission on rolesUsers and assign their own account the built-in admin role.",
+    "exploited": [],
+    "references": [
+      "https://github.com/nocobase/nocobase/commit/16abf07ae18ec581be15ce7b58a66de313ebccc4",
+      "https://github.com/nocobase/nocobase/pull/11993",
+      "https://github.com/nocobase/nocobase/releases/tag/v2.2.59",
+      "https://www.vulncheck.com/advisories/nocobase-plugin-block-template-prior-to-2.2.59-privilege-escalation-via-blocktemplates-link"
+    ],
+    "fetched": "2026-12-23T21:31:17Z"
+  },
+  {
+    "id": "cve:CVE-2026-155833",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-155833",
+    "status": "Deferred",
+    "published": "2026-12-23T21:18:41.200",
+    "last_modified": "2026-12-23T21:18:41.380",
+    "cvss": 8.6,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-829"
+    ],
+    "cpes": [],
+    "description": "NocoBase @nocobase/plugin-collection-fdw 2.0.3 through 2.2.64 contains a code execution vulnerability in the databaseServers:testConnection action, which spreads the request values unfiltered into the Database constructor, where Sequelize loads the dialectModulePath option with require(). Attackers whose role holds the pm.data-source-manager.collection-fdw snippet can upload a file containing JavaScript through attachments:create and point dialectModulePath at its stored path to execute arbitrary code in the NocoBase server process. Exploitation requires that the collection-fdw plugin is enabled, which is not the default. NocoBase deprecated the plugin in 2.2 and will not release a fix; users should migrate to the Sync from database data source.",
+    "exploited": [],
+    "references": [
+      "https://github.com/nocobase/nocobase/pull/11974",
+      "https://www.nocobase.com/blog/2.2.0/",
+      "https://www.vulncheck.com/advisories/nocobase-plugin-collection-fdw-code-execution-via-sequelize-dialectmodulepath-in-databaseservers-testconnection"
+    ],
+    "fetched": "2026-12-23T21:31:17Z"
+  },
+  {
+    "id": "cve:CVE-2026-156869",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-156869",
+    "status": "Received",
+    "published": "2026-12-23T21:18:41.640",
+    "last_modified": "2026-12-23T21:18:41.640",
+    "cvss": 8.4,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:A/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-78"
+    ],
+    "cpes": [],
+    "description": "Chainguard melange through version 0.59.0 allows an attacker to execute arbitrary commands on the host when a user or automated job runs melange license-check on a crafted .melange.yaml file or an APK containing one. During source extraction, melange inserts unescaped values from fetch and git-checkout steps into a shell script and executes it outside the build sandbox. The commands run with the privileges of the account invoking melange. Version 0.59.1 fixes this issue.",
+    "exploited": [],
+    "references": [
+      "https://github.com/chainguard-dev/melange/security/advisories/GHSA-w4g6-4fqv-mh9x"
+    ],
+    "fetched": "2026-12-23T21:31:17Z"
+  },
+  {
+    "id": "cve:CVE-2026-158188",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-158188",
+    "status": "Received",
+    "published": "2026-12-23T21:18:41.907",
+    "last_modified": "2026-12-23T21:18:41.907",
+    "cvss": 7.6,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-287"
+    ],
+    "cpes": [],
+    "description": "Improper Authentication and issuer confusion vulnerability in the Generic Toolbox Auth provider (internal/auth/generic, AuthService.GetClaimsFromHeader) in Google MCP Toolbox for Databases (googleapis/mcp-toolbox) versions 0.31.0 through 1.14.0 (fixed in 1.15.0). When a generic authService is configured in standard tool-level mode (mcpEnabled: false), AuthService.GetClaimsFromHeader verifies the JWT signature against the configured JWKS and validates the aud (audience) claim, but fails to validate the iss (issuer) claim against the configured OIDC discovery issuer (unlike the mcpEnabled: true path in validateJwtToken). In deployments where the configured JWKS trusts signing keys shared across multiple issuers or tenants, an attacker with a valid JWT from a different issuer that shares the same audience can bypass authentication on both /mcp (tools/call) and /api endpoints to invoke tools protected by authRequired. Fixed in v1.15.0 (PR #4296, commit e0d655a223cb6d3334ccf00012ef66675634b552).",
+    "exploited": [],
+    "references": [
+      "https://github.com/googleapis/mcp-toolbox/commit/e0d655a223cb6d3334ccf00012ef66675634b552",
+      "https://github.com/googleapis/mcp-toolbox/pull/4296",
+      "https://github.com/googleapis/mcp-toolbox/releases/tag/v1.15.0"
+    ],
+    "fetched": "2026-12-23T21:31:17Z"
+  },
+  {
+    "id": "cve:CVE-2026-158226",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-158226",
+    "status": "Received",
+    "published": "2026-12-23T21:18:42.047",
+    "last_modified": "2026-12-23T21:18:42.047",
+    "cvss": 8.6,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-290",
+      "CWE-807"
+    ],
+    "cpes": [],
+    "description": "Authentication Bypass by Spoofing and Reliance on Untrusted Inputs in Envoy ext_authz and ext_proc policy enforcement points (internal/envoy/server.go) in Google Agent Mesh (github.com/google/agentmesh) versions v0.1.0-rc.9 through v0.2.0 (fixed in v0.3.0). If a request includes a non-empty X-Mesh-Mcp-Tool HTTP header, the node skips inspecting the JSON-RPC request body and evaluates allowed_tools against the header value. Because the node did not strip or authenticate this header on Envoy endpoints, a caller holding a task-attenuated Biscuit restricted by allowed_tools can set X-Mesh-Mcp-Tool to an allowed tool while invoking a disallowed tool in the JSON-RPC body. An ext_authz check without a request body also bypassed allowed_tools enforcement. Fixed in v0.3.0 by ignoring X-Mesh-Mcp-Tool, reading the MCP tool exclusively from the request body, and denying POST requests to MCP services when no body is provided under an allowed_tools task rule.",
+    "exploited": [],
+    "references": [
+      "https://github.com/google/agentmesh/commit/b99139647852d013fe91a7b83653978264fb15d8",
+      "https://github.com/google/agentmesh/releases/tag/v0.3.0",
+      "https://github.com/google/agentmesh/security/advisories/GHSA-qp8f-gxq7-x6h9"
+    ],
+    "fetched": "2026-12-23T21:31:17Z"
+  },
+  {
+    "id": "cve:CVE-2026-158227",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-158227",
+    "status": "Received",
+    "published": "2026-12-23T21:18:42.190",
+    "last_modified": "2026-12-23T21:18:42.190",
+    "cvss": 7.6,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-436"
+    ],
+    "cpes": [],
+    "description": "Interpretation Conflict in InspectJSONRPCMCPBody (api/mcp.go) in Google Agent Mesh (github.com/google/agentmesh) versions v0.1.0-rc.9 through v0.2.0 (fixed in v0.3.0). Agent Mesh parsed MCP JSON-RPC request bodies with Go's encoding/json (which matches object keys case-insensitively and lets the last duplicate key win) and forwarded the raw unmodified bytes to the backend MCP server. Case-sensitive backends (such as Python or TypeScript MCP servers) can parse the forwarded payload differently from the policy enforcement point. A caller holding a task-attenuated Biscuit restricted by allowed_tools can send duplicate or differently cased method, params, or name keys so the policy enforcement point authorizes a session handshake or allowed tool while the backend executes a disallowed tool. Fixed in v0.3.0 by enforcing strict, case-sensitive JSON-RPC parsing that rejects duplicate or ambiguously cased keys and drops non-notification requests without an id.",
+    "exploited": [],
+    "references": [
+      "https://github.com/google/agentmesh/commit/845ac59668de224b81055b52b1ae3dd24987e01e",
+      "https://github.com/google/agentmesh/commit/c84d3f2face10e3a80e52472b4ab0faa3f518b8a",
+      "https://github.com/google/agentmesh/commit/e1ae661cea5d8a1726f269531f3ebbcdfe7f32d5",
+      "https://github.com/google/agentmesh/releases/tag/v0.3.0",
+      "https://github.com/google/agentmesh/security/advisories/GHSA-g9hr-vm84-pjjr"
+    ],
+    "fetched": "2026-12-23T21:31:17Z"
+  },
+  {
+    "id": "cve:CVE-2026-158228",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-158228",
+    "status": "Received",
+    "published": "2026-12-23T21:18:42.357",
+    "last_modified": "2026-12-23T21:18:42.357",
+    "cvss": 7.1,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-306",
+      "CWE-522"
+    ],
+    "cpes": [],
+    "description": "Missing Authentication for Critical Function and Insufficiently Protected Credentials in the agentmesh-node sidecar in Google Agent Mesh (github.com/google/agentmesh) versions v0.1.0-rc.9 through v0.2.0 (fixed in v0.3.0). The sidecar exposed HTTP /ext_authz, gRPC Envoy Authorization.Check / ext_proc, and /oauth/token endpoints without authenticating the caller as a trusted gateway. For an egress destination, these endpoints returned the brokered upstream credential (a static secret from the node secrets directory or a minted cloud/border token) in the Authorization response header (or token response) to any caller presenting a Biscuit authorized for that egress destination. Any reachable local process or in-cluster peer could call these endpoints directly to extract raw upstream credentials and bypass node-side egress constraints and inspection. Fixed in v0.3.0 by returning upstream credentials and border JWTs only over the Unix domain socket (--socket-path) or to a verified mTLS client certificate (--tls-ca), and returning HTTP 403 on all other transports.",
+    "exploited": [],
+    "references": [
+      "https://github.com/google/agentmesh/commit/2bd0e754d2e2b49b4a81b767a53d34aaf97bd9c4",
+      "https://github.com/google/agentmesh/commit/65aaf3583a905cc7937445ab71bbb8d11ecf1116",
+      "https://github.com/google/agentmesh/releases/tag/v0.3.0",
+      "https://github.com/google/agentmesh/security/advisories/GHSA-2g97-3v45-p9f4"
+    ],
+    "fetched": "2026-12-23T21:31:17Z"
+  },
+  {
+    "id": "cve:CVE-2026-158229",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-158229",
+    "status": "Received",
+    "published": "2026-12-23T21:18:42.513",
+    "last_modified": "2026-12-23T21:18:42.513",
+    "cvss": 8.6,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-863"
+    ],
+    "cpes": [],
+    "description": "Incorrect Authorization in the control plane POST /sts/token handler (HandleSTSToken and resolveEgressAudience in internal/controlplane/sts.go) in Google Agent Mesh (github.com/google/agentmesh) versions v0.1.0-rc.9 through v0.2.0 (fixed in v0.3.0). When an egress destination pinned no audience, resolveEgressAudience accepted the caller-supplied audience verbatim, including an audience pinned for a different brokered destination (such as a GCP Workload Identity Pool provider or sts.amazonaws.com). An enrolled node authorized for a broker-less destination could mint a signed border JWT accepted by another destination's cloud IAM trust policy, bypassing served_by, task attenuation, and standing policy for that destination. Fixed in v0.3.0 by deriving the border JWT audience exclusively from egress policy and rejecting any request whose requested or default audience conflicts with another destination's pinned audience.",
+    "exploited": [],
+    "references": [
+      "https://github.com/google/agentmesh/commit/3e0ef50f74d088dbc4f787948a1ca08beec8a252",
+      "https://github.com/google/agentmesh/releases/tag/v0.3.0",
+      "https://github.com/google/agentmesh/security/advisories/GHSA-gwq9-733j-cg85"
+    ],
+    "fetched": "2026-12-23T21:31:17Z"
+  },
+  {
+    "id": "cve:CVE-2026-158230",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-158230",
+    "status": "Received",
+    "published": "2026-12-23T21:18:42.653",
+    "last_modified": "2026-12-23T21:18:42.653",
+    "cvss": 7.6,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-636"
+    ],
+    "cpes": [],
+    "description": "Not Failing Securely ('Failing Open') in the control plane POST /sts/token handler (HandleSTSToken and resolveEgressAudience in internal/controlplane/sts.go) in Google Agent Mesh (github.com/google/agentmesh) versions v0.1.0-rc.9 through v0.2.0 (fixed in v0.3.0). Both the served_by check and the audience lookup ignored storage errors when reading egress destinations, failing open and skipping both checks on transient store read errors. Fixed in v0.3.0 by reading the egress policy once and failing closed with HTTP 500 on any storage error other than ErrNotFound.",
+    "exploited": [],
+    "references": [
+      "https://github.com/google/agentmesh/commit/3e0ef50f74d088dbc4f787948a1ca08beec8a252",
+      "https://github.com/google/agentmesh/releases/tag/v0.3.0",
+      "https://github.com/google/agentmesh/security/advisories/GHSA-g2j8-hmvc-5r3x",
+      "https://github.com/google/agentmesh/security/advisories/GHSA-gwq9-733j-cg85"
+    ],
+    "fetched": "2026-12-23T21:31:17Z"
+  },
+  {
+    "id": "cve:CVE-2026-158231",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-158231",
+    "status": "Deferred",
+    "published": "2026-12-23T21:18:42.780",
+    "last_modified": "2026-12-23T21:18:42.903",
+    "cvss": 7.5,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:L/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-416",
+      "CWE-665",
+      "CWE-787"
+    ],
+    "cpes": [],
+    "description": "In libjxl versions 0.7.0 through 0.12.0 (fixed in 0.13.0), per-frame and per-decode output buffers, callbacks, and JPEG reconstruction state in lib/jxl/decode.cc and lib/jxl/decode_to_jpeg.h were not completely reset across frame completions, frame skips (JxlDecoderSkipCurrentFrame), decoder rewinds (JxlDecoderRewind), or decoder resets (JxlDecoderReset): (1) Per-frame image output callbacks (JxlDecoderSetImageOutCallback / JxlDecoderSetMultithreadedImageOutCallback) and init_opaque were not cleared when a frame finished or was skipped, allowing a stale callback with dangling opaque state (heap use-after-free) in WriteToOutputStage, and lacking mutual exclusion between preview and full-image output buffers (#5128); (2) JxlDecoderSkipCurrentFrame() reset image_out_buffer_set but retained extra_channel_output, causing subsequent frames to write extra channels into a skipped frame's buffer (heap use-after-free write or heap-buffer-overflow write, #5026); (3) JxlDecoderRewind() and JxlDecoderReset() did not reset JxlDecoder::jpeg_decoder (jxl::JxlToJpegDecoder), causing heap-buffer-overflow writes in DecodeGroupImpl (lib/jxl/dec_group.cc) from stale JPEG component geometry or heap-use-after-free writes in JxlToJpegDecoder::WriteOutput after freeing the JxlDecoderSetJPEGBuffer() buffer (#5029, #5126).",
+    "exploited": [],
+    "references": [
+      "https://github.com/libjxl/libjxl/commit/153aa4adf1f25a3373aa9324885c777aca8f0904",
+      "https://github.com/libjxl/libjxl/commit/5a7da83447212fe4900fc29ce97430b881caa67e",
+      "https://github.com/libjxl/libjxl/commit/ee558e954094079fdac63c96cde6f11b962dfde1",
+      "https://github.com/libjxl/libjxl/commit/f23e813be793fa5cd15c0eeca4ae32c2ed7c6add",
+      "https://github.com/libjxl/libjxl/pull/5026",
+      "https://github.com/libjxl/libjxl/pull/5029",
+      "https://github.com/libjxl/libjxl/pull/5126",
+      "https://github.com/libjxl/libjxl/pull/5128"
+    ],
+    "fetched": "2026-12-23T21:31:17Z"
+  },
+  {
+    "id": "cve:CVE-2026-159041",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-159041",
+    "status": "Received",
+    "published": "2026-12-23T21:18:44.070",
+    "last_modified": "2026-12-23T21:18:44.070",
+    "cvss": 8.5,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-125",
+      "CWE-1284",
+      "CWE-787"
+    ],
+    "cpes": [],
+    "description": "An out-of-bounds read and write in the version 2 B-tree node cache callbacks H5B2__cache_leaf_verify_chksum(), H5B2__cache_int_verify_chksum(), H5B2__cache_leaf_deserialize() and H5B2__cache_int_deserialize() in src/H5B2cache.c in HDF5 through 2.3.0 allows attackers to cause a denial of service, and possibly to corrupt heap memory or disclose memory, via a crafted HDF5 file. The vulnerable file contains a v2 B-tree whose node record count is larger than the node's capacity. The record count is taken from the B-tree header (for the root node) or from the parent node's child pointer, and is never compared with the capacity derived from the node and record sizes. The count sizes the checksum span, so the checksum reads past the node buffer by up to about 4 GB. It also bounds the decode loops, which write records and child pointers past buffers allocated for the node's capacity. The checksum is computed over the attacker-chosen span, so a crafted file passes it. The affected structures include dense link and attribute storage, v2 B-tree chunk indexes and fractal-heap huge-object indexes.",
+    "exploited": [],
+    "references": [
+      "https://github.com/HDFGroup/hdf5/commit/32ef22e1d2",
+      "https://github.com/HDFGroup/hdf5/commit/6ce446909857bf73a5e3f695523fbd17a93aae65",
+      "https://github.com/HDFGroup/hdf5/issues/6768",
+      "https://github.com/HDFGroup/hdf5/pull/6707",
+      "https://github.com/HDFGroup/hdf5/pull/6935",
+      "https://github.com/HDFGroup/hdf5/security/advisories/GHSA-35vc-j393-6r4w",
+      "https://github.com/HDFGroup/hdf5/security/advisories/GHSA-79pc-6c3v-2cp3",
+      "https://github.com/HDFGroup/hdf5/security/advisories/GHSA-997j-pwvc-rjcp",
+      "https://github.com/HDFGroup/hdf5/security/advisories/GHSA-gmwc-v6f7-qwqx",
+      "https://github.com/HDFGroup/hdf5/security/advisories/GHSA-h9m7-g793-c22g"
+    ],
+    "fetched": "2026-12-23T21:31:17Z"
+  },
+  {
+    "id": "cve:CVE-2026-159042",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-159042",
+    "status": "Received",
+    "published": "2026-12-23T21:18:44.230",
+    "last_modified": "2026-12-23T21:18:44.230",
+    "cvss": 8.5,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-1284",
+      "CWE-190",
+      "CWE-787"
+    ],
+    "cpes": [],
+    "description": "A heap buffer overflow in H5G__dense_build_table() in src/H5Gdense.c and H5A__dense_build_table() in src/H5Aint.c in HDF5 through 2.3.0 allows attackers to cause a denial of service, and possibly to execute arbitrary code, via a crafted HDF5 file whose version 2 B-tree header records a total record count that does not match the records in the tree. The total is read from the file in H5B2__cache_hdr_deserialize(), and nothing checks it against the root node's record count, the tree's maximum capacity, or the totals in the child nodes. It sizes the link or attribute table built when a dense group's links or a dense object's attributes are iterated or accessed by index. A total smaller than the actual number of records makes the build callbacks write pointers past the end of the table. A large total makes the size calculation wrap or request an excessive allocation. Index lookups based on the total also read past the end of a node's records.",
+    "exploited": [],
+    "references": [
+      "https://github.com/HDFGroup/hdf5/commit/6ce446909857bf73a5e3f695523fbd17a93aae65",
+      "https://github.com/HDFGroup/hdf5/pull/6935",
+      "https://github.com/HDFGroup/hdf5/security/advisories/GHSA-568g-43wh-xm7g",
+      "https://github.com/HDFGroup/hdf5/security/advisories/GHSA-qpf2-q3g7-qxh3",
+      "https://github.com/HDFGroup/hdf5/security/advisories/GHSA-wv3h-fwx2-9qcr"
+    ],
+    "fetched": "2026-12-23T21:31:17Z"
+  },
+  {
+    "id": "cve:CVE-2026-46422",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-46422",
+    "status": "Received",
+    "published": "2026-12-23T21:18:44.897",
+    "last_modified": "2026-12-23T21:18:44.897",
+    "cvss": 7.3,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:H/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-79",
+      "CWE-80"
+    ],
+    "cpes": [],
+    "description": "Formcreator is a GLPI plugin that facilitates creation of custom forms and tickets. In versions 2.9.0 up to but not including 2.13.11, the GLPI Formcreator plugin passes stored form metadata through its homepage wizard JSON and renders it without safe escaping. A user who can edit form metadata can store JavaScript that executes in the browser session of users who open the wizard, including Self-Service users. Write access comes from the form administration surface; viewing the wizard does not require administrator privileges. Version 2.13.11 fixes the issue.",
+    "exploited": [],
+    "references": [
+      "https://github.com/pluginsGLPI/formcreator/commit/4818ffd04565aac651e04299feae041c4beeb9fc",
+      "https://github.com/pluginsGLPI/formcreator/commit/95cee633582b0ec588e7abc85c0d1db52e8c1e0d",
+      "https://github.com/pluginsGLPI/formcreator/security/advisories/GHSA-vcvr-2r7j-p76h"
+    ],
+    "fetched": "2026-12-23T21:31:17Z"
+  },
+  {
+    "id": "cve:CVE-2026-61796",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-61796",
+    "status": "Received",
+    "published": "2026-12-23T21:18:45.613",
+    "last_modified": "2026-12-23T21:18:45.613",
+    "cvss": 7.3,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:H/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-79"
+    ],
+    "cpes": [],
+    "description": "In versions 1.5.0 through 1.5.2, the GLPI Oauthimap plugin renders a stored OAuth authorization email field without HTML escaping. A privileged user who can edit the field can store JavaScript that executes in a viewer's browser when the authorization information is displayed. The affected value is the Email field on the authorization form. Version 1.5.3 fixes the issue.",
+    "exploited": [],
+    "references": [
+      "https://github.com/pluginsGLPI/oauthimap/commit/208a2832db47dedd2f28ac872c1526613aee727e",
+      "https://github.com/pluginsGLPI/oauthimap/security/advisories/GHSA-8cmh-mcmg-vmm4"
+    ],
+    "fetched": "2026-12-23T21:31:17Z"
   }
 ]
