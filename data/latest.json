@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T20:16:13Z",
+  "generated": "2026-12-23T20:31:20Z",
   "window_hours": 24,
   "news": [
     {
@@ -405,6 +405,21 @@
       "fetched": "2026-12-23T20:01:47Z"
     },
     {
+      "id": "news:fbf40d3e5166d55d",
+      "type": "news",
+      "source": "BleepingComputer",
+      "title": "Australian agencies pause online services over holidays to thwart hackers",
+      "url": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
+      "published": "2026-12-23T20:19:22Z",
+      "summary": "Several Australian federal agencies are taking some online services offline over the Christmas and New Year holidays as a cybersecurity precaution. [...]",
+      "exploited": [],
+      "tags": [
+        "Security",
+        "Government"
+      ],
+      "fetched": "2026-12-23T20:31:20Z"
+    },
+    {
       "id": "news:adbbcc69c2d9c881",
       "type": "news",
       "source": "MSRC Security Update Guide",
@@ -668,32 +683,6 @@
       "fetched": "2026-12-22T21:31:18Z"
     },
     {
-      "id": "cve:CVE-2026-158189",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-158189",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-22T20:19:33.263",
-      "last_modified": "2026-12-22T20:19:33.437",
-      "cvss": 9.9,
-      "severity": "CRITICAL",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-269"
-      ],
-      "cpes": [],
-      "description": "Source review identified potential privilege escalation during Multicluster Global Hub initialization. A tenant-created MulticlusterGlobalHub or MulticlusterGlobalHubAgent can be selected as the singleton instance and cause ServiceAccounts in the tenant's namespace to receive broad cluster permissions. Additional resources can also disrupt reconciliation of an existing instance. The escalation path can expose Secrets or RBAC authority if the generated identities are usable by the tenant.",
-      "exploited": [],
-      "references": [
-        "https://access.redhat.com/kb/7151620",
-        "https://access.redhat.com/security/cve/CVE-2026-133354",
-        "https://access.redhat.com/security/cve/CVE-2026-158189",
-        "https://access.redhat.com/security/vulnerabilities/RHSB-2026-022",
-        "https://bugzilla.redhat.com/show_bug.cgi?id=2596782"
-      ],
-      "fetched": "2026-12-22T20:31:17Z"
-    },
-    {
       "id": "cve:CVE-2026-158192",
       "type": "cve",
       "source": "NVD",
@@ -872,54 +861,6 @@
         "https://www.ibm.com/support/pages/node/7301977"
       ],
       "fetched": "2026-12-23T16:31:36Z"
-    },
-    {
-      "id": "cve:CVE-2026-132325",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-132325",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-14T22:18:21.483",
-      "last_modified": "2026-12-22T20:19:12.437",
-      "cvss": 9.8,
-      "severity": "CRITICAL",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-787"
-      ],
-      "cpes": [],
-      "description": "An out-of-bounds write issue was addressed with improved bounds checking. This issue is fixed in macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. An app may be able to cause unexpected system termination or write kernel memory.",
-      "exploited": [],
-      "references": [
-        "https://support.apple.com/en-us/150143",
-        "https://support.apple.com/en-us/150144",
-        "https://support.apple.com/en-us/150145"
-      ],
-      "fetched": "2026-12-22T20:31:17Z",
-      "changes": "134c704f-9b21-4f2e-91b3-4a467353bcc0 CVE Modified: added CVSS V3.1 score, weakness (CWE), SSVC"
-    },
-    {
-      "id": "cve:CVE-2026-132364",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-132364",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-14T22:18:24.783",
-      "last_modified": "2026-12-22T20:19:14.213",
-      "cvss": 9.8,
-      "severity": "CRITICAL",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-787"
-      ],
-      "cpes": [],
-      "description": "An out-of-bounds write issue was addressed with improved bounds checking. This issue is fixed in macOS Golden Gate 27.3. Mounting a malicious disk image may cause unexpected system termination.",
-      "exploited": [],
-      "references": [
-        "https://support.apple.com/en-us/150143"
-      ],
-      "fetched": "2026-12-22T20:31:17Z",
-      "changes": "134c704f-9b21-4f2e-91b3-4a467353bcc0 CVE Modified: added CVSS V3.1 score, weakness (CWE), SSVC"
     },
     {
       "id": "cve:CVE-2026-115422",
@@ -1482,81 +1423,6 @@
       "fetched": "2026-12-23T19:31:15Z"
     },
     {
-      "id": "cve:CVE-2026-149110",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-149110",
-      "status": "Received",
-      "published": "2026-12-22T20:19:18.120",
-      "last_modified": "2026-12-22T20:19:18.120",
-      "cvss": 9.3,
-      "severity": "CRITICAL",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-1188",
-        "CWE-1394"
-      ],
-      "cpes": [],
-      "description": "Perforce Helix Authentication Service (HAS) 2021.2 through 2026.1 uses a sample private key that ships with the product and is publicly available as its default SAML identity provider signing key. This applies when SAML_CERT_FILE is not set and CERT_FILE still points to the bundled sample certificate. This allows an unauthenticated remote attacker to forge signed SAML assertions for any application which uses HAS as a SAML identity provider.",
-      "exploited": [],
-      "references": [
-        "https://portal.perforce.com/s/cve/a91Qi000003N8mLIAS/has-saml-assertion-forgery-through-default-certificate"
-      ],
-      "fetched": "2026-12-22T20:31:17Z"
-    },
-    {
-      "id": "cve:CVE-2026-157089",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-157089",
-      "status": "Deferred",
-      "published": "2026-12-22T20:19:25.900",
-      "last_modified": "2026-12-22T20:19:27.683",
-      "cvss": 9.3,
-      "severity": "CRITICAL",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-259",
-        "CWE-798"
-      ],
-      "cpes": [],
-      "description": "A vulnerability was identified in Four-Faith F-NR100 2.0. This issue affects some unknown processing. Such manipulation leads to hard-coded credentials. The attack can be executed remotely. The exploit is publicly available and might be used. The vendor was contacted early about this disclosure but did not respond in any way.",
-      "exploited": [],
-      "references": [
-        "https://share.note.youdao.com/s/SOYsh8lt",
-        "https://vuldb.com/cve/CVE-2026-157089",
-        "https://vuldb.com/submit/1118020",
-        "https://vuldb.com/vuln/463017",
-        "https://vuldb.com/vuln/463017/cti"
-      ],
-      "fetched": "2026-12-22T20:31:17Z"
-    },
-    {
-      "id": "cve:CVE-2026-158040",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-158040",
-      "status": "Received",
-      "published": "2026-12-22T20:19:32.890",
-      "last_modified": "2026-12-22T20:19:32.890",
-      "cvss": 9.3,
-      "severity": "CRITICAL",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-470",
-        "CWE-829"
-      ],
-      "cpes": [],
-      "description": "Inclusion of functionality from an untrusted control sphere in the model loading component in Amazon Deep Java Library before 0.39.0 might allow a context-dependent actor to execute arbitrary code in the process that loads the model via a model package that bundles precompiled Java classes or JAR files.\n\n\n\nTo remediate this issue, users should upgrade to version 0.39.0 or later. In 0.39.0 and later, classes bundled in a model package are loaded only when DJL_LOAD_BUNDLED_CLASSES or -Dai.djl.load_bundled_classes is set, which should be enabled only for models from trusted sources.",
-      "exploited": [],
-      "references": [
-        "https://aws.amazon.com/security/security-bulletins/2026-238-aws/",
-        "https://github.com/deepjavalibrary/djl/releases/tag/v0.39.0",
-        "https://github.com/deepjavalibrary/djl/security/advisories/GHSA-22vv-96cp-pw5j"
-      ],
-      "fetched": "2026-12-22T20:31:17Z"
-    },
-    {
       "id": "cve:CVE-2026-113805",
       "type": "cve",
       "source": "NVD",
@@ -1758,35 +1624,6 @@
         "https://www.vulncheck.com/advisories/cocoindex-1.0.0-alpha.7-before-1.0.4-sql-injection-via-postgres-and-sqlite-connectors"
       ],
       "fetched": "2026-12-23T17:31:17Z"
-    },
-    {
-      "id": "cve:CVE-2026-77229",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-77229",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-22T20:19:35.260",
-      "last_modified": "2026-12-22T20:19:35.420",
-      "cvss": 9.2,
-      "severity": "CRITICAL",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-502"
-      ],
-      "cpes": [],
-      "description": "Camunda 8.9.0 before 8.9.18 and 8.10.0-alpha4 through 8.10.0-alpha5 contain an insecure deserialization vulnerability in the Zeebe cluster transport, where Namespaces.BASIC registers Kryo's JavaSerializer for the map entry type returned by Guava's Maps.immutableEntry. JavaSerializer delegates to java.io.ObjectInputStream, which ignores Kryo's registration allowlist, so any object graph nested in a map entry key or value is reconstructed despite setRegistrationRequired(true) on the SWIM gossip, cluster event, unicast and Raft paths. Attackers able to reach the unauthenticated cluster ports can send a crafted message that deserializes arbitrary classes and, combined with a gadget chain such as the bundled Commons Collections 3.1-RC1 library, can lead to code execution as the broker service account.",
-      "exploited": [],
-      "references": [
-        "https://codeant.ai/security-research/cve-2026-77229-camunda-zeebe-kryo-deserialization",
-        "https://github.com/camunda/camunda/commit/ddff64a6a5c52ebffe2333ab359363fac6034f57",
-        "https://github.com/camunda/camunda/pull/61280",
-        "https://github.com/camunda/camunda/pull/61312",
-        "https://github.com/camunda/camunda/pull/61313",
-        "https://github.com/camunda/camunda/releases/tag/8.10.0",
-        "https://github.com/camunda/camunda/releases/tag/8.9.18",
-        "https://www.vulncheck.com/advisories/camunda-8-insecure-deserialization-via-cluster-transport-kryo-javaserializer"
-      ],
-      "fetched": "2026-12-22T20:31:17Z"
     },
     {
       "id": "cve:CVE-2026-142621",
@@ -2030,31 +1867,6 @@
         "https://www.vulncheck.com/advisories/goshs-2.0.0-before-2.1.9-authentication-bypass-via-bcrypt-hash-on-ftp-sftp-smb"
       ],
       "fetched": "2026-12-23T18:31:36Z"
-    },
-    {
-      "id": "cve:CVE-2026-132337",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-132337",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-14T22:18:22.520",
-      "last_modified": "2026-12-22T20:19:12.780",
-      "cvss": 9.1,
-      "severity": "CRITICAL",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
-      "cwe": [
-        "CWE-59"
-      ],
-      "cpes": [],
-      "description": "An issue existed within the path validation logic for symlinks. This issue was addressed with improved path sanitization. This issue is fixed in macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. An app may be able to break out of its sandbox.",
-      "exploited": [],
-      "references": [
-        "https://support.apple.com/en-us/150143",
-        "https://support.apple.com/en-us/150144",
-        "https://support.apple.com/en-us/150145"
-      ],
-      "fetched": "2026-12-22T20:31:17Z",
-      "changes": "134c704f-9b21-4f2e-91b3-4a467353bcc0 CVE Modified: added CVSS V3.1 score, weakness (CWE), SSVC"
     },
     {
       "id": "cve:CVE-2026-158270",
@@ -3711,52 +3523,73 @@
       "fetched": "2026-12-23T19:31:15Z"
     },
     {
-      "id": "cve:CVE-2026-77208",
+      "id": "cve:CVE-2026-155829",
       "type": "cve",
       "source": "NVD",
-      "cve_id": "CVE-2026-77208",
+      "cve_id": "CVE-2026-155829",
       "status": "Received",
-      "published": "2026-12-22T20:19:34.370",
-      "last_modified": "2026-12-22T20:19:34.370",
+      "published": "2026-12-23T20:19:37.230",
+      "last_modified": "2026-12-23T20:19:37.230",
       "cvss": 8.7,
       "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
       "cwe": [
-        "CWE-502"
+        "CWE-306"
       ],
       "cpes": [],
-      "description": "Flowable through 8.0.0 contains an insecure deserialization vulnerability in the process, case, and task variable REST endpoints that deserialize uploaded serializable variables with ObjectInputStream without a class allow-list. Authenticated attackers holding the access-rest-api privilege can upload a crafted serialized Java object as a variable of type serializable to execute arbitrary operating system commands as the application user.",
+      "description": "homelab-diagram prior to 0.6.1 contains a missing authentication vulnerability in the /ws/lifetime WebSocket endpoint, which exists for the local-mode auto-stop feature but is also mapped in hosted mode, where UseMcpGuard applies no Host, Origin or token check to it. Opening and closing a single WebSocket connection to this endpoint arms TabTracker, whose last-tab-closed timer calls IHostApplicationLifetime.StopApplication(), so unauthenticated remote attackers who can reach a hosted instance, including the default Docker deployment, can stop the server and repeat the attack after each restart.",
       "exploited": [],
       "references": [
-        "https://codeant.ai/security-research/cve-2026-77208-flowable-rest-serializable-variable-deserialization",
-        "https://github.com/flowable/flowable-engine/commit/1c9e84d311f9c542faf8560462d1cc87f207e8e8",
-        "https://www.vulncheck.com/advisories/flowable-through-8.0.0-authenticated-rce-via-rest-variable-deserialization"
+        "https://github.com/Goblinmine/homelab-diagram/commit/fc5bd4126e479445efae9c741c80752b6519c8bd",
+        "https://github.com/Goblinmine/homelab-diagram/releases/tag/v0.6.1",
+        "https://github.com/Goblinmine/homelab-diagram/security/advisories/GHSA-g894-f4p4-jvx5",
+        "https://www.vulncheck.com/advisories/homelab-diagram-prior-to-0.6.1-missing-authentication-on-ws-lifetime-websocket-endpoint-allows-unauthenticated-shutdown"
       ],
-      "fetched": "2026-12-22T20:31:17Z"
+      "fetched": "2026-12-23T20:31:20Z"
     },
     {
-      "id": "cve:CVE-2026-77209",
+      "id": "cve:CVE-2026-157200",
       "type": "cve",
       "source": "NVD",
-      "cve_id": "CVE-2026-77209",
+      "cve_id": "CVE-2026-157200",
       "status": "Received",
-      "published": "2026-12-22T20:19:34.557",
-      "last_modified": "2026-12-22T20:19:34.557",
+      "published": "2026-12-23T20:19:39.087",
+      "last_modified": "2026-12-23T20:19:39.087",
       "cvss": 8.7,
       "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "vector": "CVSS:4.0/AV:L/AC:L/AT:P/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
       "cwe": [
-        "CWE-89"
+        "CWE-863"
       ],
       "cpes": [],
-      "description": "Flowable through 8.0.0 contains a SQL injection vulnerability in the management table data REST endpoint that concatenates the orderAscendingColumn and orderDescendingColumn parameters into the ORDER BY clause without validation. Authenticated attackers holding the access-rest-api privilege can execute arbitrary SQL against the engine database, which allows operating system command execution as the application user on the default H2 database.",
+      "description": "In the N-able MailAssure ProSpamFilter add-on for cPanel from v3.0.1797600620 and before v3.0.1798026582, the setuid-root getconfig helper verifies only that it was started beneath the cPanel service daemon and does not verify which account is calling it. Code running as an unprivileged cPanel account within a cPanel session can obtain the root WHM API token and the add-on's mail filtering cluster API credentials, resulting in root access to the server.",
       "exploited": [],
       "references": [
-        "https://codeant.ai/security-research/cve-2026-77209-flowable-rest-sql-injection-table-sort",
-        "https://github.com/flowable/flowable-engine/commit/6c72a380a248d33fa6c69af7c15830b07782dd27",
-        "https://www.vulncheck.com/advisories/flowable-through-8.0.0-authenticated-sql-injection-via-tabledataresource-sort-column"
+        "https://me.n-able.com/s/security-advisory/aArVy0000002z4DKAQ"
       ],
-      "fetched": "2026-12-22T20:31:17Z"
+      "fetched": "2026-12-23T20:31:20Z"
+    },
+    {
+      "id": "cve:CVE-2026-157201",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-157201",
+      "status": "Received",
+      "published": "2026-12-23T20:19:39.230",
+      "last_modified": "2026-12-23T20:19:39.230",
+      "cvss": 8.7,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:L/AC:L/AT:P/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-863"
+      ],
+      "cpes": [],
+      "description": "In the N-able MailAssure ProSpamFilter add-on for DirectAdmin from 4.0.1797661647 and before 4.0.1798041393, the setuid-root getconfig helper verifies only that it was started beneath the DirectAdmin service daemon and does not verify which account is calling it. Code running as an unprivileged DirectAdmin account within a DirectAdmin session can obtain the add-on's DirectAdmin API credentials and its mail filtering cluster API credentials.",
+      "exploited": [],
+      "references": [
+        "https://me.n-able.com/s/security-advisory/aArVy0000002z5pKAA"
+      ],
+      "fetched": "2026-12-23T20:31:20Z"
     },
     {
       "id": "cve:CVE-2026-113806",
@@ -4763,31 +4596,26 @@
       "fetched": "2026-12-23T19:31:15Z"
     },
     {
-      "id": "cve:CVE-2026-157088",
+      "id": "cve:CVE-2026-17127",
       "type": "cve",
       "source": "NVD",
-      "cve_id": "CVE-2026-157088",
-      "status": "Deferred",
-      "published": "2026-12-22T20:19:25.643",
-      "last_modified": "2026-12-22T20:19:25.857",
+      "cve_id": "CVE-2026-17127",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-23T20:19:41.070",
+      "last_modified": "2026-12-23T20:19:41.210",
       "cvss": 8.5,
       "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:L/A:N",
       "cwe": [
-        "CWE-287",
-        "CWE-306"
+        "CWE-918"
       ],
       "cpes": [],
-      "description": "A vulnerability was determined in Four-Faith F2A16 V4. This vulnerability affects unknown code of the component Serial AT Command Configuration Interface. This manipulation causes missing authentication. The attack needs to be launched locally. The exploit has been publicly disclosed and may be utilized. The vendor was contacted early about this disclosure but did not respond in any way.",
+      "description": "IBM API Connect 12.1.0.0 through 12.1.1.4 could allow a remote authenticated attacker to obtain sensitive information from internal network services due to improper validation of user-supplied URLs.",
       "exploited": [],
       "references": [
-        "https://share.note.youdao.com/s/TWYVlqhY",
-        "https://vuldb.com/cve/CVE-2026-157088",
-        "https://vuldb.com/submit/1118018",
-        "https://vuldb.com/vuln/463016",
-        "https://vuldb.com/vuln/463016/cti"
+        "https://www.ibm.com/support/pages/node/7302243"
       ],
-      "fetched": "2026-12-22T20:31:17Z"
+      "fetched": "2026-12-23T20:31:20Z"
     },
     {
       "id": "cve:CVE-2026-144576",
@@ -5353,29 +5181,26 @@
       "changes": "NVD Initial Analysis: added CVSS V3.1 score, affected products (CPE), reference tags"
     },
     {
-      "id": "cve:CVE-2026-132362",
+      "id": "cve:CVE-2026-133123",
       "type": "cve",
       "source": "NVD",
-      "cve_id": "CVE-2026-132362",
+      "cve_id": "CVE-2026-133123",
       "status": "Awaiting Analysis",
-      "published": "2026-12-14T22:18:24.677",
-      "last_modified": "2026-12-22T20:19:14.050",
+      "published": "2026-12-23T20:19:35.363",
+      "last_modified": "2026-12-23T20:19:35.503",
       "cvss": 8.2,
       "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:N",
+      "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:C/C:H/I:H/A:N",
       "cwe": [
-        "CWE-693"
+        "CWE-639"
       ],
       "cpes": [],
-      "description": "A logic issue was addressed with improved validation. This issue is fixed in macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. An app may be able to break out of its sandbox.",
+      "description": "IBM ContextForge MCP Gateway 1.0.0 through 1.1.2 could allow an authenticated user to invoke another tenant's private A2A agent with that tenant's stored credential, caused by a missing authorization check on the agent referenced by an A2A tool. An attacker could exploit this vulnerability to read agent responses and perform agent actions as the victim.",
       "exploited": [],
       "references": [
-        "https://support.apple.com/en-us/150143",
-        "https://support.apple.com/en-us/150144",
-        "https://support.apple.com/en-us/150145"
+        "https://www.ibm.com/support/pages/node/7302182"
       ],
-      "fetched": "2026-12-22T20:31:17Z",
-      "changes": "134c704f-9b21-4f2e-91b3-4a467353bcc0 CVE Modified: added CVSS V3.1 score, weakness (CWE), SSVC"
+      "fetched": "2026-12-23T20:31:20Z"
     },
     {
       "id": "cve:CVE-2026-158233",
@@ -5789,59 +5614,26 @@
       "fetched": "2026-12-23T18:31:36Z"
     },
     {
-      "id": "cve:CVE-2026-71496",
+      "id": "cve:CVE-2026-128880",
       "type": "cve",
       "source": "NVD",
-      "cve_id": "CVE-2026-71496",
-      "status": "Received",
-      "published": "2026-12-22T20:19:34.097",
-      "last_modified": "2026-12-22T20:19:34.097",
-      "cvss": 8.1,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:H",
-      "cwe": [
-        "CWE-284",
-        "CWE-639"
-      ],
-      "cpes": [],
-      "description": "Poweradmin is a web-based DNS administration tool for PowerDNS server. In affected versions across release lines (from 3.0.0 to before 3.9.11; from 4.0.0 to before 4.2.5; from 4.3.0 to before 4.3.4), Poweradmin's web record editor checks permission against a submitted zone identifier but does not verify that the separately identified DNS record belongs to that zone. An authenticated editor with write access to one zone can modify records in zones they are not authorized to edit. The authorization check and the update identify different objects from the submitted form. Versions 3.9.11, 4.2.5, and 4.3.4 fix the issue.",
-      "exploited": [],
-      "references": [
-        "https://github.com/poweradmin/poweradmin/commit/12651facf49a6d9ebeb38f01e65f4aa5bfbc4da0",
-        "https://github.com/poweradmin/poweradmin/commit/88f443d0bde9812ff8d00c094882c8b8e7303c49",
-        "https://github.com/poweradmin/poweradmin/commit/e021067157491ea70b8e333dc3f6a1ddf7e8e746",
-        "https://github.com/poweradmin/poweradmin/releases/tag/v3.9.11",
-        "https://github.com/poweradmin/poweradmin/releases/tag/v4.2.5",
-        "https://github.com/poweradmin/poweradmin/releases/tag/v4.3.4",
-        "https://github.com/poweradmin/poweradmin/security/advisories/GHSA-rm67-g9ch-vxff"
-      ],
-      "fetched": "2026-12-22T20:31:17Z"
-    },
-    {
-      "id": "cve:CVE-2026-77319",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-77319",
-      "status": "Received",
-      "published": "2026-12-22T20:19:35.847",
-      "last_modified": "2026-12-22T20:19:35.847",
+      "cve_id": "CVE-2026-128880",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-23T20:19:33.887",
+      "last_modified": "2026-12-23T20:19:34.030",
       "cvss": 8.1,
       "severity": "HIGH",
       "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
       "cwe": [
-        "CWE-287"
+        "CWE-639"
       ],
       "cpes": [],
-      "description": "Poweradmin is a web-based DNS administration tool for PowerDNS server. In versions 4.1.0 to before 4.2.5 and from 4.3.0 to before 4.3.4, MySQL-backed OIDC account linking compares subject identifiers using a case- and accent-insensitive collation. A user who can authenticate to a connected provider with a distinct but collation-equivalent subject can be matched to another user's existing link and take over that local account. The reported bypass uses a valid OIDC login; it does not require forging an identity token. Versions 4.2.5 and 4.3.4 fix the issue.",
+      "description": "IBM ContextForge MCP Gateway 1.0.0 through 1.1.2 could allow an authenticated user holding a team-scoped API token to modify, disable, or delete an A2A agent belonging to another team, caused by improper enforcement of token team scoping on A2A agent routes. A remote attacker could exploit this vulnerability to redirect the agent to an attacker-controlled endpoint and obtain the agent's stored upstream credentials.",
       "exploited": [],
       "references": [
-        "http://github.com/poweradmin/poweradmin/commit/f814f9e241a7af742193cb68f80b19867c24ba69",
-        "https://github.com/poweradmin/poweradmin/commit/cbb78f401a9cc77c976939e93b558f39cb738965",
-        "https://github.com/poweradmin/poweradmin/releases/tag/v4.2.5",
-        "https://github.com/poweradmin/poweradmin/releases/tag/v4.3.4",
-        "https://github.com/poweradmin/poweradmin/security/advisories/GHSA-cmwh-g2h8-c222"
+        "https://www.ibm.com/support/pages/node/7302156"
       ],
-      "fetched": "2026-12-22T20:31:17Z"
+      "fetched": "2026-12-23T20:31:20Z"
     },
     {
       "id": "cve:CVE-2026-139082",
@@ -7243,28 +7035,33 @@
       "fetched": "2026-12-23T19:31:15Z"
     },
     {
-      "id": "cve:CVE-2026-132361",
+      "id": "cve:CVE-2026-50531",
       "type": "cve",
       "source": "NVD",
-      "cve_id": "CVE-2026-132361",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-14T22:18:24.563",
-      "last_modified": "2026-12-22T20:19:13.873",
+      "cve_id": "CVE-2026-50531",
+      "status": "Received",
+      "published": "2026-12-23T20:19:42.127",
+      "last_modified": "2026-12-23T20:19:42.127",
       "cvss": 7.7,
       "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
       "cwe": [
-        "CWE-125"
+        "CWE-285",
+        "CWE-862"
       ],
       "cpes": [],
-      "description": "The issue was addressed with improved memory protection. This issue is fixed in Safari 27.3, macOS Golden Gate 27.3. An attacker with arbitrary read and write capability may be able to bypass Pointer Authentication.",
+      "description": "Escalade GLPI plugin is a ticket escalation process helper for GLPI. In versions prior to 2.9.19 and 2.10.0 through 2.10.3, the GLPI Escalade plugin does not enforce sufficient permissions in its ticket cloning and linking handler. A signed-in user with limited access to a ticket can clone or link tickets and add actors without the required privileges. The authorization failure affects both ticket relationships and actor assignment. Versions 2.10.4 and 2.9.20 fix the issue.",
       "exploited": [],
       "references": [
-        "https://support.apple.com/en-us/150143",
-        "https://support.apple.com/en-us/150149"
+        "https://github.com/pluginsGLPI/escalade/blob/2.10.4/CHANGELOG.md",
+        "https://github.com/pluginsGLPI/escalade/blob/2.9.20/CHANGELOG.md",
+        "https://github.com/pluginsGLPI/escalade/commit/9fcaef56246720864e953a531791fa18c6ff1d15",
+        "https://github.com/pluginsGLPI/escalade/commit/c80aaa7561a83393611b5324b5d722634a8a86be",
+        "https://github.com/pluginsGLPI/escalade/releases/tag/2.10.4",
+        "https://github.com/pluginsGLPI/escalade/releases/tag/2.9.20",
+        "https://github.com/pluginsGLPI/escalade/security/advisories/GHSA-wmvj-p56r-vqfv"
       ],
-      "fetched": "2026-12-22T20:31:17Z",
-      "changes": "134c704f-9b21-4f2e-91b3-4a467353bcc0 CVE Modified: added CVSS V3.1 score, weakness (CWE), SSVC"
+      "fetched": "2026-12-23T20:31:20Z"
     },
     {
       "id": "cve:CVE-2026-158269",
@@ -9371,6 +9168,28 @@
       "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
+      "id": "cve:CVE-2026-6054",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-6054",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-23T20:19:42.543",
+      "last_modified": "2026-12-23T20:19:42.767",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N",
+      "cwe": [
+        "CWE-94"
+      ],
+      "cpes": [],
+      "description": "IBM Concert 1.0 through 3.0.0 constructs all or part of a code segment using externally-influenced input from an upstream component, but it does not neutralize or incorrectly neutralizes special elements that could modify the syntax or behavior of the intended code segment.",
+      "exploited": [],
+      "references": [
+        "https://www.ibm.com/support/pages/node/7299870"
+      ],
+      "fetched": "2026-12-23T20:31:20Z"
+    },
+    {
       "id": "cve:CVE-2026-137227",
       "type": "cve",
       "source": "NVD",
@@ -9646,6 +9465,50 @@
       "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
+      "id": "cve:CVE-2026-128882",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-128882",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-23T20:19:34.063",
+      "last_modified": "2026-12-23T20:19:34.207",
+      "cvss": 7.4,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
+      "cwe": [
+        "CWE-613"
+      ],
+      "cpes": [],
+      "description": "IBM ContextForge MCP Gateway 1.0.0 through 1.1.1 could allow an authenticated attacker with a pre-existing session token to maintain unauthorized access after a password reset. Due to insufficient session invalidation, JWTs issued prior to account recovery remain authorized until their natural expiration. A remote attacker with access to a pre-reset session could exploit this vulnerability to perform actions and mint persistent credentials under the victim's account.",
+      "exploited": [],
+      "references": [
+        "https://www.ibm.com/support/pages/node/7300251"
+      ],
+      "fetched": "2026-12-23T20:31:20Z"
+    },
+    {
+      "id": "cve:CVE-2026-130570",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-130570",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-23T20:19:34.990",
+      "last_modified": "2026-12-23T20:19:35.130",
+      "cvss": 7.4,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
+      "cwe": [
+        "CWE-347"
+      ],
+      "cpes": [],
+      "description": "IBM ContextForge MCP Gateway 1.0.0 through 1.1.1 IBM ContextForge MCP Gateway could allow an attacker to forge or replay user identity and privilege claims sent to upstream servers, caused by an incomplete claims signature that omits role, team and administrator fields and has no expiry. When a dedicated signing secret is not configured, the gateway's token signing key is reused for this signature.",
+      "exploited": [],
+      "references": [
+        "https://www.ibm.com/support/pages/node/7300257"
+      ],
+      "fetched": "2026-12-23T20:31:20Z"
+    },
+    {
       "id": "cve:CVE-2026-156665",
       "type": "cve",
       "source": "NVD",
@@ -9714,6 +9577,76 @@
         "https://github.com/pluginsGLPI/fields/security/advisories/GHSA-p3pf-5cr4-wrmr"
       ],
       "fetched": "2026-12-23T19:31:15Z"
+    },
+    {
+      "id": "cve:CVE-2026-154976",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-154976",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-23T20:19:36.707",
+      "last_modified": "2026-12-23T20:19:36.860",
+      "cvss": 7.3,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-79"
+      ],
+      "cpes": [],
+      "description": "IBM Db2 Developer Extension 1.1.2 is impacted by Stored XSS in IBM Db2 Developer Extension Schema Tables view via unescaped table name.",
+      "exploited": [],
+      "references": [
+        "https://www.ibm.com/support/pages/node/7301505"
+      ],
+      "fetched": "2026-12-23T20:31:20Z"
+    },
+    {
+      "id": "cve:CVE-2026-48730",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-48730",
+      "status": "Received",
+      "published": "2026-12-23T20:19:41.753",
+      "last_modified": "2026-12-23T20:19:41.753",
+      "cvss": 7.3,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:H/UI:P/VC:H/VI:H/VA:H/SC:L/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-79"
+      ],
+      "cpes": [],
+      "description": "The GLPI Inventory Plugin handles network discovery, inventory, software deployment, and data collection for GLPI agents. In versions 1.6.7 and earlier, the plugin reflects an unescaped parameter from an AJAX request. A crafted request can cause script execution in the browser of a user who receives the affected response. Version 1.6.8 fixes the issue.",
+      "exploited": [],
+      "references": [
+        "https://github.com/glpi-project/glpi-inventory-plugin/blob/1.6.8/CHANGELOG.md",
+        "https://github.com/glpi-project/glpi-inventory-plugin/commit/23a0e812e358f672528fbc74cd18b308c1c420e6",
+        "https://github.com/glpi-project/glpi-inventory-plugin/releases/tag/1.6.8",
+        "https://github.com/glpi-project/glpi-inventory-plugin/security/advisories/GHSA-97vv-hxvv-9rw8"
+      ],
+      "fetched": "2026-12-23T20:31:20Z"
+    },
+    {
+      "id": "cve:CVE-2026-50535",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-50535",
+      "status": "Received",
+      "published": "2026-12-23T20:19:42.280",
+      "last_modified": "2026-12-23T20:19:42.280",
+      "cvss": 7.3,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:H/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-79"
+      ],
+      "cpes": [],
+      "description": "The Order GLPI plugin allows users to manage order management within GLPI. In version 2.12.7 and prior, the GLPI Orders Management plugin renders the stored Delivery Form field without HTML escaping. A privileged user who can edit the field can store JavaScript that runs in the browser of a user viewing the affected delivery information. Version 2.12.8 fixes the issue.",
+      "exploited": [],
+      "references": [
+        "https://github.com/pluginsGLPI/order/commit/842f1c62f08d279dd8923e531dea60cdc37359f7",
+        "https://github.com/pluginsGLPI/order/security/advisories/GHSA-3w5w-pp6p-wwjh"
+      ],
+      "fetched": "2026-12-23T20:31:20Z"
     },
     {
       "id": "cve:CVE-2026-134095",
@@ -10521,6 +10454,28 @@
         "https://bugzilla.redhat.com/show_bug.cgi?id=2596863"
       ],
       "fetched": "2026-12-23T19:31:15Z"
+    },
+    {
+      "id": "cve:CVE-2026-130559",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-130559",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-23T20:19:34.640",
+      "last_modified": "2026-12-23T20:19:34.767",
+      "cvss": 7.2,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-269"
+      ],
+      "cpes": [],
+      "description": "IBM ContextForge MCP Gateway 1.0.0 through 1.1.1 IBM ContextForge MCP Gateway could allow an authenticated user with team-scoped user management permission to gain platform administrator privileges, caused by missing authorization checks when assigning roles.",
+      "exploited": [],
+      "references": [
+        "https://www.ibm.com/support/pages/node/7300254"
+      ],
+      "fetched": "2026-12-23T20:31:20Z"
     },
     {
       "id": "cve:CVE-2026-158355",
@@ -11348,112 +11303,57 @@
       "fetched": "2026-12-23T19:31:15Z"
     },
     {
-      "id": "cve:CVE-2026-132335",
+      "id": "cve:CVE-2026-130558",
       "type": "cve",
       "source": "NVD",
-      "cve_id": "CVE-2026-132335",
+      "cve_id": "CVE-2026-130558",
       "status": "Awaiting Analysis",
-      "published": "2026-12-14T22:18:22.287",
-      "last_modified": "2026-12-22T20:19:12.617",
+      "published": "2026-12-23T20:19:34.450",
+      "last_modified": "2026-12-23T20:19:34.597",
       "cvss": 7.1,
       "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:N",
+      "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:C/C:H/I:L/A:N",
       "cwe": [
-        "CWE-22"
+        "CWE-863"
       ],
       "cpes": [],
-      "description": "A parsing issue in the handling of directory paths was addressed with improved path validation. This issue is fixed in macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. A malicious app may be able to break out of its sandbox.",
+      "description": "IBM ContextForge MCP Gateway 1.0.0 through 1.1.2 could allow an authenticated user with gateway management permission to use a TLS client certificate stored on the gateway host to access certificate-protected upstream services, caused by accepting server file paths for gateway client certificates without administrator authorization.",
       "exploited": [],
       "references": [
-        "https://support.apple.com/en-us/150143",
-        "https://support.apple.com/en-us/150144",
-        "https://support.apple.com/en-us/150145"
+        "https://www.ibm.com/support/pages/node/7302175"
       ],
-      "fetched": "2026-12-22T20:31:17Z",
-      "changes": "134c704f-9b21-4f2e-91b3-4a467353bcc0 CVE Modified: added CVSS V3.1 score, weakness (CWE), SSVC"
+      "fetched": "2026-12-23T20:31:20Z"
     },
     {
-      "id": "cve:CVE-2026-132342",
+      "id": "cve:CVE-2026-130568",
       "type": "cve",
       "source": "NVD",
-      "cve_id": "CVE-2026-132342",
+      "cve_id": "CVE-2026-130568",
       "status": "Awaiting Analysis",
-      "published": "2026-12-14T22:18:22.923",
-      "last_modified": "2026-12-22T20:19:12.950",
+      "published": "2026-12-23T20:19:34.803",
+      "last_modified": "2026-12-23T20:19:34.950",
       "cvss": 7.1,
       "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:N",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:L/A:N",
       "cwe": [
-        "CWE-284"
+        "CWE-287"
       ],
       "cpes": [],
-      "description": "A logic issue was addressed with improved state management. This issue is fixed in macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. An app may be able to read and write files outside of its sandbox.",
+      "description": "IBM ContextForge MCP Gateway 1.0.0 through 1.1.1 IBM ContextForge MCP Gateway could allow an authenticated user to impersonate other users, including the platform administrator, on virtual server endpoints that the user configures, caused by improper validation of which OAuth token issuers a virtual server may trust. An attacker could exploit this vulnerability to run administrative operations and use another user's stored upstream credentials.",
       "exploited": [],
       "references": [
-        "https://support.apple.com/en-us/150143",
-        "https://support.apple.com/en-us/150144",
-        "https://support.apple.com/en-us/150145"
+        "https://www.ibm.com/support/pages/node/7300253"
       ],
-      "fetched": "2026-12-22T20:31:17Z",
-      "changes": "134c704f-9b21-4f2e-91b3-4a467353bcc0 CVE Modified: added CVSS V3.1 score, weakness (CWE), SSVC"
+      "fetched": "2026-12-23T20:31:20Z"
     },
     {
-      "id": "cve:CVE-2026-132344",
+      "id": "cve:CVE-2026-159017",
       "type": "cve",
       "source": "NVD",
-      "cve_id": "CVE-2026-132344",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-14T22:18:23.190",
-      "last_modified": "2026-12-22T20:19:13.117",
-      "cvss": 7.1,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:H",
-      "cwe": [
-        "CWE-125"
-      ],
-      "cpes": [],
-      "description": "An out-of-bounds read was addressed with improved bounds checking. This issue is fixed in macOS Golden Gate 27.3, macOS Tahoe 26.7.4. An app may be able to cause unexpected system termination.",
-      "exploited": [],
-      "references": [
-        "https://support.apple.com/en-us/150143",
-        "https://support.apple.com/en-us/150144"
-      ],
-      "fetched": "2026-12-22T20:31:17Z",
-      "changes": "134c704f-9b21-4f2e-91b3-4a467353bcc0 CVE Modified: added CVSS V3.1 score, weakness (CWE), SSVC"
-    },
-    {
-      "id": "cve:CVE-2026-132355",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-132355",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-14T22:18:24.050",
-      "last_modified": "2026-12-22T20:19:13.703",
-      "cvss": 7.1,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:H",
-      "cwe": [
-        "CWE-125"
-      ],
-      "cpes": [],
-      "description": "An out-of-bounds read was addressed with improved bounds checking. This issue is fixed in macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. An app may be able to cause unexpected system termination.",
-      "exploited": [],
-      "references": [
-        "https://support.apple.com/en-us/150143",
-        "https://support.apple.com/en-us/150144",
-        "https://support.apple.com/en-us/150145"
-      ],
-      "fetched": "2026-12-22T20:31:17Z",
-      "changes": "134c704f-9b21-4f2e-91b3-4a467353bcc0 CVE Modified: added CVSS V3.1 score, weakness (CWE), SSVC"
-    },
-    {
-      "id": "cve:CVE-2026-158224",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-158224",
-      "status": "Deferred",
-      "published": "2026-12-22T20:19:33.710",
-      "last_modified": "2026-12-22T20:19:33.893",
+      "cve_id": "CVE-2026-159017",
+      "status": "Received",
+      "published": "2026-12-23T20:19:40.773",
+      "last_modified": "2026-12-23T20:19:40.773",
       "cvss": 7.1,
       "severity": "HIGH",
       "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
@@ -11461,92 +11361,12 @@
         "CWE-639"
       ],
       "cpes": [],
-      "description": "AFFiNE through 0.27.4 contains an authorization bypass vulnerability in the REST document and history endpoints that allows workspace members to read restricted documents by supplying prefixed document IDs. Attackers can request a guid prefixed with page: or space: so the Doc.Read check falls back to workspace defaults, exposing restricted document content and edit history.",
+      "description": "A missing authorization check in the MongoDB MCP Server HTTP transport lets one user read data that another user exported, on a server instance they share. Any user with basic access to a multi-user deployment can list and read other users' exported database contents. This may result in unintended disclosure of data.",
       "exploited": [],
       "references": [
-        "https://github.com/toeverything/AFFiNE/blob/v0.27.4/packages/backend/server/src/core/workspaces/controller.ts#L184-L197",
-        "https://github.com/toeverything/AFFiNE/blob/v0.27.4/packages/backend/server/src/core/workspaces/controller.ts#L345-L356",
-        "https://github.com/toeverything/AFFiNE/commit/8c5937111b931ea5ea6eddb96968de9b549c50d0",
-        "https://github.com/toeverything/AFFiNE/pull/15571",
-        "https://github.com/toeverything/AFFiNE/releases/tag/v0.27.5-beta.2",
-        "https://www.vulncheck.com/advisories/affine-through-0.27.4-authorization-bypass-via-prefixed-document-id"
+        "https://github.com/mongodb-js/mongodb-mcp-server/releases/tag/v3.6.0"
       ],
-      "fetched": "2026-12-22T20:31:17Z"
-    },
-    {
-      "id": "cve:CVE-2026-77210",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-77210",
-      "status": "Received",
-      "published": "2026-12-22T20:19:34.730",
-      "last_modified": "2026-12-22T20:19:34.730",
-      "cvss": 7.1,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-522"
-      ],
-      "cpes": [],
-      "description": "Flowable through 8.0.0 contains a credential disclosure vulnerability in the management table data REST endpoint that returns raw rows of the ACT_ID_USER table, including the password column that the identity REST API withholds. Authenticated attackers holding the access-rest-api privilege can read the stored password of every user, which is stored in cleartext under the default password encoder, and authenticate as an administrator.",
-      "exploited": [],
-      "references": [
-        "https://codeant.ai/security-research/cve-2026-77210-flowable-rest-password-disclosure",
-        "https://github.com/flowable/flowable-engine/commit/6c72a380a248d33fa6c69af7c15830b07782dd27",
-        "https://www.vulncheck.com/advisories/flowable-through-8.0.0-authenticated-password-disclosure-via-tabledataresource"
-      ],
-      "fetched": "2026-12-22T20:31:17Z"
-    },
-    {
-      "id": "cve:CVE-2026-77211",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-77211",
-      "status": "Received",
-      "published": "2026-12-22T20:19:34.910",
-      "last_modified": "2026-12-22T20:19:34.910",
-      "cvss": 7.1,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-862"
-      ],
-      "cpes": [],
-      "description": "Flowable through 8.0.0 contains a missing authorization vulnerability in the management table data REST endpoint that only checks whether the requested table exists in the database rather than whether it belongs to Flowable. Authenticated attackers holding the access-rest-api privilege can read the contents of any table the datasource connection can select, including other applications' tables and database catalog tables such as pg_shadow on PostgreSQL.",
-      "exploited": [],
-      "references": [
-        "https://codeant.ai/security-research/cve-2026-77211-flowable-rest-table-missing-authorization",
-        "https://github.com/flowable/flowable-engine/commit/6c72a380a248d33fa6c69af7c15830b07782dd27",
-        "https://www.vulncheck.com/advisories/flowable-through-8.0.0-authenticated-arbitrary-table-read-via-tabledataresource"
-      ],
-      "fetched": "2026-12-22T20:31:17Z"
-    },
-    {
-      "id": "cve:CVE-2026-77231",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-77231",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-22T20:19:35.460",
-      "last_modified": "2026-12-22T20:19:35.617",
-      "cvss": 7.1,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-863"
-      ],
-      "cpes": [],
-      "description": "Camunda 8.10.0 before 8.10.11, 8.11.0-alpha1, and 8.11.0-alpha2 contain an authorization bypass vulnerability in job streaming, where the PROVIDED tenant filter branch of BpmnJobActivationBehavior only checks that a job's tenant appears in the client-supplied tenantIds list without verifying the caller's tenant memberships. Authenticated workers with multi-tenancy checks enabled can open a StreamActivatedJobs stream listing another tenant's ID to receive that tenant's jobs, including process variables, and hold those jobs locked from the victim tenant's own workers until the lock times out.",
-      "exploited": [],
-      "references": [
-        "https://codeant.ai/security-research/cve-2026-77231-camunda-cross-tenant-job-streaming",
-        "https://github.com/camunda/camunda/commit/083921fc831493a2b58aacc90b83e65870ec47c9",
-        "https://github.com/camunda/camunda/pull/70735",
-        "https://github.com/camunda/camunda/pull/70736",
-        "https://github.com/camunda/camunda/releases/tag/8.10.11",
-        "https://www.vulncheck.com/advisories/camunda-8-cross-tenant-job-access-via-streamactivatedjobs-tenantids"
-      ],
-      "fetched": "2026-12-22T20:31:17Z"
+      "fetched": "2026-12-23T20:31:20Z"
     },
     {
       "id": "cve:CVE-2026-127980",
@@ -12552,8 +12372,8 @@
     }
   ],
   "counts": {
-    "news": 37,
-    "cve": 466,
+    "news": 38,
+    "cve": 460,
     "osv": 2
   },
   "briefings": []

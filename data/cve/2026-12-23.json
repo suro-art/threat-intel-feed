@@ -8755,5 +8755,393 @@
     ],
     "fetched": "2026-12-23T19:46:19Z",
     "changes": "NVD Initial Analysis: added CVSS V3.1 score, affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-128880",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-128880",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-23T20:19:33.887",
+    "last_modified": "2026-12-23T20:19:34.030",
+    "cvss": 8.1,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
+    "cwe": [
+      "CWE-639"
+    ],
+    "cpes": [],
+    "description": "IBM ContextForge MCP Gateway 1.0.0 through 1.1.2 could allow an authenticated user holding a team-scoped API token to modify, disable, or delete an A2A agent belonging to another team, caused by improper enforcement of token team scoping on A2A agent routes. A remote attacker could exploit this vulnerability to redirect the agent to an attacker-controlled endpoint and obtain the agent's stored upstream credentials.",
+    "exploited": [],
+    "references": [
+      "https://www.ibm.com/support/pages/node/7302156"
+    ],
+    "fetched": "2026-12-23T20:31:20Z"
+  },
+  {
+    "id": "cve:CVE-2026-128882",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-128882",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-23T20:19:34.063",
+    "last_modified": "2026-12-23T20:19:34.207",
+    "cvss": 7.4,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
+    "cwe": [
+      "CWE-613"
+    ],
+    "cpes": [],
+    "description": "IBM ContextForge MCP Gateway 1.0.0 through 1.1.1 could allow an authenticated attacker with a pre-existing session token to maintain unauthorized access after a password reset. Due to insufficient session invalidation, JWTs issued prior to account recovery remain authorized until their natural expiration. A remote attacker with access to a pre-reset session could exploit this vulnerability to perform actions and mint persistent credentials under the victim's account.",
+    "exploited": [],
+    "references": [
+      "https://www.ibm.com/support/pages/node/7300251"
+    ],
+    "fetched": "2026-12-23T20:31:20Z"
+  },
+  {
+    "id": "cve:CVE-2026-130558",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-130558",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-23T20:19:34.450",
+    "last_modified": "2026-12-23T20:19:34.597",
+    "cvss": 7.1,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:C/C:H/I:L/A:N",
+    "cwe": [
+      "CWE-863"
+    ],
+    "cpes": [],
+    "description": "IBM ContextForge MCP Gateway 1.0.0 through 1.1.2 could allow an authenticated user with gateway management permission to use a TLS client certificate stored on the gateway host to access certificate-protected upstream services, caused by accepting server file paths for gateway client certificates without administrator authorization.",
+    "exploited": [],
+    "references": [
+      "https://www.ibm.com/support/pages/node/7302175"
+    ],
+    "fetched": "2026-12-23T20:31:20Z"
+  },
+  {
+    "id": "cve:CVE-2026-130559",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-130559",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-23T20:19:34.640",
+    "last_modified": "2026-12-23T20:19:34.767",
+    "cvss": 7.2,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-269"
+    ],
+    "cpes": [],
+    "description": "IBM ContextForge MCP Gateway 1.0.0 through 1.1.1 IBM ContextForge MCP Gateway could allow an authenticated user with team-scoped user management permission to gain platform administrator privileges, caused by missing authorization checks when assigning roles.",
+    "exploited": [],
+    "references": [
+      "https://www.ibm.com/support/pages/node/7300254"
+    ],
+    "fetched": "2026-12-23T20:31:20Z"
+  },
+  {
+    "id": "cve:CVE-2026-130568",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-130568",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-23T20:19:34.803",
+    "last_modified": "2026-12-23T20:19:34.950",
+    "cvss": 7.1,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:L/A:N",
+    "cwe": [
+      "CWE-287"
+    ],
+    "cpes": [],
+    "description": "IBM ContextForge MCP Gateway 1.0.0 through 1.1.1 IBM ContextForge MCP Gateway could allow an authenticated user to impersonate other users, including the platform administrator, on virtual server endpoints that the user configures, caused by improper validation of which OAuth token issuers a virtual server may trust. An attacker could exploit this vulnerability to run administrative operations and use another user's stored upstream credentials.",
+    "exploited": [],
+    "references": [
+      "https://www.ibm.com/support/pages/node/7300253"
+    ],
+    "fetched": "2026-12-23T20:31:20Z"
+  },
+  {
+    "id": "cve:CVE-2026-130570",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-130570",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-23T20:19:34.990",
+    "last_modified": "2026-12-23T20:19:35.130",
+    "cvss": 7.4,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
+    "cwe": [
+      "CWE-347"
+    ],
+    "cpes": [],
+    "description": "IBM ContextForge MCP Gateway 1.0.0 through 1.1.1 IBM ContextForge MCP Gateway could allow an attacker to forge or replay user identity and privilege claims sent to upstream servers, caused by an incomplete claims signature that omits role, team and administrator fields and has no expiry. When a dedicated signing secret is not configured, the gateway's token signing key is reused for this signature.",
+    "exploited": [],
+    "references": [
+      "https://www.ibm.com/support/pages/node/7300257"
+    ],
+    "fetched": "2026-12-23T20:31:20Z"
+  },
+  {
+    "id": "cve:CVE-2026-133123",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-133123",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-23T20:19:35.363",
+    "last_modified": "2026-12-23T20:19:35.503",
+    "cvss": 8.2,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:C/C:H/I:H/A:N",
+    "cwe": [
+      "CWE-639"
+    ],
+    "cpes": [],
+    "description": "IBM ContextForge MCP Gateway 1.0.0 through 1.1.2 could allow an authenticated user to invoke another tenant's private A2A agent with that tenant's stored credential, caused by a missing authorization check on the agent referenced by an A2A tool. An attacker could exploit this vulnerability to read agent responses and perform agent actions as the victim.",
+    "exploited": [],
+    "references": [
+      "https://www.ibm.com/support/pages/node/7302182"
+    ],
+    "fetched": "2026-12-23T20:31:20Z"
+  },
+  {
+    "id": "cve:CVE-2026-154976",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-154976",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-23T20:19:36.707",
+    "last_modified": "2026-12-23T20:19:36.860",
+    "cvss": 7.3,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-79"
+    ],
+    "cpes": [],
+    "description": "IBM Db2 Developer Extension 1.1.2 is impacted by Stored XSS in IBM Db2 Developer Extension Schema Tables view via unescaped table name.",
+    "exploited": [],
+    "references": [
+      "https://www.ibm.com/support/pages/node/7301505"
+    ],
+    "fetched": "2026-12-23T20:31:20Z"
+  },
+  {
+    "id": "cve:CVE-2026-155829",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-155829",
+    "status": "Received",
+    "published": "2026-12-23T20:19:37.230",
+    "last_modified": "2026-12-23T20:19:37.230",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-306"
+    ],
+    "cpes": [],
+    "description": "homelab-diagram prior to 0.6.1 contains a missing authentication vulnerability in the /ws/lifetime WebSocket endpoint, which exists for the local-mode auto-stop feature but is also mapped in hosted mode, where UseMcpGuard applies no Host, Origin or token check to it. Opening and closing a single WebSocket connection to this endpoint arms TabTracker, whose last-tab-closed timer calls IHostApplicationLifetime.StopApplication(), so unauthenticated remote attackers who can reach a hosted instance, including the default Docker deployment, can stop the server and repeat the attack after each restart.",
+    "exploited": [],
+    "references": [
+      "https://github.com/Goblinmine/homelab-diagram/commit/fc5bd4126e479445efae9c741c80752b6519c8bd",
+      "https://github.com/Goblinmine/homelab-diagram/releases/tag/v0.6.1",
+      "https://github.com/Goblinmine/homelab-diagram/security/advisories/GHSA-g894-f4p4-jvx5",
+      "https://www.vulncheck.com/advisories/homelab-diagram-prior-to-0.6.1-missing-authentication-on-ws-lifetime-websocket-endpoint-allows-unauthenticated-shutdown"
+    ],
+    "fetched": "2026-12-23T20:31:20Z"
+  },
+  {
+    "id": "cve:CVE-2026-157200",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-157200",
+    "status": "Received",
+    "published": "2026-12-23T20:19:39.087",
+    "last_modified": "2026-12-23T20:19:39.087",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:L/AC:L/AT:P/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-863"
+    ],
+    "cpes": [],
+    "description": "In the N-able MailAssure ProSpamFilter add-on for cPanel from v3.0.1797600620 and before v3.0.1798026582, the setuid-root getconfig helper verifies only that it was started beneath the cPanel service daemon and does not verify which account is calling it. Code running as an unprivileged cPanel account within a cPanel session can obtain the root WHM API token and the add-on's mail filtering cluster API credentials, resulting in root access to the server.",
+    "exploited": [],
+    "references": [
+      "https://me.n-able.com/s/security-advisory/aArVy0000002z4DKAQ"
+    ],
+    "fetched": "2026-12-23T20:31:20Z"
+  },
+  {
+    "id": "cve:CVE-2026-157201",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-157201",
+    "status": "Received",
+    "published": "2026-12-23T20:19:39.230",
+    "last_modified": "2026-12-23T20:19:39.230",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:L/AC:L/AT:P/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-863"
+    ],
+    "cpes": [],
+    "description": "In the N-able MailAssure ProSpamFilter add-on for DirectAdmin from 4.0.1797661647 and before 4.0.1798041393, the setuid-root getconfig helper verifies only that it was started beneath the DirectAdmin service daemon and does not verify which account is calling it. Code running as an unprivileged DirectAdmin account within a DirectAdmin session can obtain the add-on's DirectAdmin API credentials and its mail filtering cluster API credentials.",
+    "exploited": [],
+    "references": [
+      "https://me.n-able.com/s/security-advisory/aArVy0000002z5pKAA"
+    ],
+    "fetched": "2026-12-23T20:31:20Z"
+  },
+  {
+    "id": "cve:CVE-2026-159017",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-159017",
+    "status": "Received",
+    "published": "2026-12-23T20:19:40.773",
+    "last_modified": "2026-12-23T20:19:40.773",
+    "cvss": 7.1,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-639"
+    ],
+    "cpes": [],
+    "description": "A missing authorization check in the MongoDB MCP Server HTTP transport lets one user read data that another user exported, on a server instance they share. Any user with basic access to a multi-user deployment can list and read other users' exported database contents. This may result in unintended disclosure of data.",
+    "exploited": [],
+    "references": [
+      "https://github.com/mongodb-js/mongodb-mcp-server/releases/tag/v3.6.0"
+    ],
+    "fetched": "2026-12-23T20:31:20Z"
+  },
+  {
+    "id": "cve:CVE-2026-17127",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-17127",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-23T20:19:41.070",
+    "last_modified": "2026-12-23T20:19:41.210",
+    "cvss": 8.5,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:L/A:N",
+    "cwe": [
+      "CWE-918"
+    ],
+    "cpes": [],
+    "description": "IBM API Connect 12.1.0.0 through 12.1.1.4 could allow a remote authenticated attacker to obtain sensitive information from internal network services due to improper validation of user-supplied URLs.",
+    "exploited": [],
+    "references": [
+      "https://www.ibm.com/support/pages/node/7302243"
+    ],
+    "fetched": "2026-12-23T20:31:20Z"
+  },
+  {
+    "id": "cve:CVE-2026-48730",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-48730",
+    "status": "Received",
+    "published": "2026-12-23T20:19:41.753",
+    "last_modified": "2026-12-23T20:19:41.753",
+    "cvss": 7.3,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:H/UI:P/VC:H/VI:H/VA:H/SC:L/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-79"
+    ],
+    "cpes": [],
+    "description": "The GLPI Inventory Plugin handles network discovery, inventory, software deployment, and data collection for GLPI agents. In versions 1.6.7 and earlier, the plugin reflects an unescaped parameter from an AJAX request. A crafted request can cause script execution in the browser of a user who receives the affected response. Version 1.6.8 fixes the issue.",
+    "exploited": [],
+    "references": [
+      "https://github.com/glpi-project/glpi-inventory-plugin/blob/1.6.8/CHANGELOG.md",
+      "https://github.com/glpi-project/glpi-inventory-plugin/commit/23a0e812e358f672528fbc74cd18b308c1c420e6",
+      "https://github.com/glpi-project/glpi-inventory-plugin/releases/tag/1.6.8",
+      "https://github.com/glpi-project/glpi-inventory-plugin/security/advisories/GHSA-97vv-hxvv-9rw8"
+    ],
+    "fetched": "2026-12-23T20:31:20Z"
+  },
+  {
+    "id": "cve:CVE-2026-50531",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-50531",
+    "status": "Received",
+    "published": "2026-12-23T20:19:42.127",
+    "last_modified": "2026-12-23T20:19:42.127",
+    "cvss": 7.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-285",
+      "CWE-862"
+    ],
+    "cpes": [],
+    "description": "Escalade GLPI plugin is a ticket escalation process helper for GLPI. In versions prior to 2.9.19 and 2.10.0 through 2.10.3, the GLPI Escalade plugin does not enforce sufficient permissions in its ticket cloning and linking handler. A signed-in user with limited access to a ticket can clone or link tickets and add actors without the required privileges. The authorization failure affects both ticket relationships and actor assignment. Versions 2.10.4 and 2.9.20 fix the issue.",
+    "exploited": [],
+    "references": [
+      "https://github.com/pluginsGLPI/escalade/blob/2.10.4/CHANGELOG.md",
+      "https://github.com/pluginsGLPI/escalade/blob/2.9.20/CHANGELOG.md",
+      "https://github.com/pluginsGLPI/escalade/commit/9fcaef56246720864e953a531791fa18c6ff1d15",
+      "https://github.com/pluginsGLPI/escalade/commit/c80aaa7561a83393611b5324b5d722634a8a86be",
+      "https://github.com/pluginsGLPI/escalade/releases/tag/2.10.4",
+      "https://github.com/pluginsGLPI/escalade/releases/tag/2.9.20",
+      "https://github.com/pluginsGLPI/escalade/security/advisories/GHSA-wmvj-p56r-vqfv"
+    ],
+    "fetched": "2026-12-23T20:31:20Z"
+  },
+  {
+    "id": "cve:CVE-2026-50535",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-50535",
+    "status": "Received",
+    "published": "2026-12-23T20:19:42.280",
+    "last_modified": "2026-12-23T20:19:42.280",
+    "cvss": 7.3,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:H/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-79"
+    ],
+    "cpes": [],
+    "description": "The Order GLPI plugin allows users to manage order management within GLPI. In version 2.12.7 and prior, the GLPI Orders Management plugin renders the stored Delivery Form field without HTML escaping. A privileged user who can edit the field can store JavaScript that runs in the browser of a user viewing the affected delivery information. Version 2.12.8 fixes the issue.",
+    "exploited": [],
+    "references": [
+      "https://github.com/pluginsGLPI/order/commit/842f1c62f08d279dd8923e531dea60cdc37359f7",
+      "https://github.com/pluginsGLPI/order/security/advisories/GHSA-3w5w-pp6p-wwjh"
+    ],
+    "fetched": "2026-12-23T20:31:20Z"
+  },
+  {
+    "id": "cve:CVE-2026-6054",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-6054",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-23T20:19:42.543",
+    "last_modified": "2026-12-23T20:19:42.767",
+    "cvss": 7.5,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N",
+    "cwe": [
+      "CWE-94"
+    ],
+    "cpes": [],
+    "description": "IBM Concert 1.0 through 3.0.0 constructs all or part of a code segment using externally-influenced input from an upstream component, but it does not neutralize or incorrectly neutralizes special elements that could modify the syntax or behavior of the intended code segment.",
+    "exploited": [],
+    "references": [
+      "https://www.ibm.com/support/pages/node/7299870"
+    ],
+    "fetched": "2026-12-23T20:31:20Z"
   }
 ]
