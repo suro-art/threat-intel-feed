@@ -4981,5 +4981,691 @@
     ],
     "fetched": "2026-12-23T15:01:54Z",
     "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-129200",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-129200",
+    "status": "Analyzed",
+    "published": "2026-12-08T18:21:12.847",
+    "last_modified": "2026-12-23T15:29:04.070",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-822"
+    ],
+    "cpes": [
+      "microsoft:windows_10_1809",
+      "microsoft:windows_10_21h2",
+      "microsoft:windows_10_22h2",
+      "microsoft:windows_11_24h2",
+      "microsoft:windows_11_25h2",
+      "microsoft:windows_11_26h1",
+      "microsoft:windows_11_26h2",
+      "microsoft:windows_server_2019",
+      "microsoft:windows_server_2022",
+      "microsoft:windows_server_2025"
+    ],
+    "description": "Untrusted pointer dereference in Windows CNG Key Isolation Service allows an authorized attacker to elevate privileges locally.",
+    "exploited": [],
+    "references": [
+      "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-129200"
+    ],
+    "fetched": "2026-12-23T15:31:32Z",
+    "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-130297",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-130297",
+    "status": "Analyzed",
+    "published": "2026-12-08T18:21:57.733",
+    "last_modified": "2026-12-23T15:25:39.997",
+    "cvss": 7.5,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:C/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-122",
+      "CWE-843"
+    ],
+    "cpes": [
+      "microsoft:windows_10_1607",
+      "microsoft:windows_10_1809",
+      "microsoft:windows_10_21h2",
+      "microsoft:windows_10_22h2",
+      "microsoft:windows_11_24h2",
+      "microsoft:windows_11_25h2",
+      "microsoft:windows_11_26h1",
+      "microsoft:windows_11_26h2",
+      "microsoft:windows_server_2016",
+      "microsoft:windows_server_2019",
+      "microsoft:windows_server_2022",
+      "microsoft:windows_server_2025"
+    ],
+    "description": "Heap-based buffer overflow in Windows TCP/IP allows an authorized attacker to execute code locally.",
+    "exploited": [],
+    "references": [
+      "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130297"
+    ],
+    "fetched": "2026-12-23T15:31:32Z",
+    "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-130298",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-130298",
+    "status": "Analyzed",
+    "published": "2026-12-08T18:21:57.943",
+    "last_modified": "2026-12-23T15:24:10.783",
+    "cvss": 7.6,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:A/AC:H/PR:H/UI:N/S:C/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [
+      "microsoft:windows_10_1607",
+      "microsoft:windows_10_1809",
+      "microsoft:windows_10_21h2",
+      "microsoft:windows_10_22h2",
+      "microsoft:windows_11_24h2",
+      "microsoft:windows_11_25h2",
+      "microsoft:windows_11_26h1",
+      "microsoft:windows_11_26h2",
+      "microsoft:windows_server_2016",
+      "microsoft:windows_server_2019",
+      "microsoft:windows_server_2022",
+      "microsoft:windows_server_2025"
+    ],
+    "description": "Use after free in Windows Network Address Translation (NAT) allows an authorized attacker to elevate privileges over an adjacent network.",
+    "exploited": [],
+    "references": [
+      "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130298"
+    ],
+    "fetched": "2026-12-23T15:31:32Z",
+    "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-158536",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-158536",
+    "status": "Deferred",
+    "published": "2026-12-23T15:18:45.590",
+    "last_modified": "2026-12-23T15:18:45.823",
+    "cvss": 8.6,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-77",
+      "CWE-78"
+    ],
+    "cpes": [],
+    "description": "A security vulnerability has been detected in TOTOLINK N300RT V3.4.0-B20201026.2033/V3.4.0-B20250430.1049. The affected element is the function formSiteSurveyProfile of the component Boa Web Server. The manipulation of the argument ssid0 leads to os command injection. The attack can be initiated remotely. The exploit has been disclosed publicly and may be used.",
+    "exploited": [],
+    "references": [
+      "https://gist.github.com/wyxstarry/1166af7326a1a3762a9c2c87901432db",
+      "https://vuldb.com/cve/CVE-2026-158536",
+      "https://vuldb.com/submit/1143906",
+      "https://vuldb.com/vuln/464262",
+      "https://vuldb.com/vuln/464262/cti",
+      "https://www.totolink.net/"
+    ],
+    "fetched": "2026-12-23T15:31:32Z"
+  },
+  {
+    "id": "cve:CVE-2026-158804",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-158804",
+    "status": "Deferred",
+    "published": "2026-12-23T15:18:47.950",
+    "last_modified": "2026-12-23T15:18:48.110",
+    "cvss": 7.0,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:L/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-639"
+    ],
+    "cpes": [],
+    "description": "Chatwoot before 4.21.0 contains an authorization bypass vulnerability that allows authenticated account administrators to access other accounts' Help Center portals by spoofing the Host header. Attackers can set the Host header to another account's portal custom domain, which SwitchLocale resolves without account scoping, to read, create, modify, and delete articles and categories including drafts.",
+    "exploited": [],
+    "references": [
+      "https://github.com/chatwoot/chatwoot/blob/v4.20.1/app/controllers/api/v1/accounts/articles_controller.rb#L91-L93",
+      "https://github.com/chatwoot/chatwoot/blob/v4.20.1/app/controllers/concerns/switch_locale.rb#L34-L44",
+      "https://github.com/chatwoot/chatwoot/commit/6b099ddc5d58ae2cd8a46ccfa1a8cf447d1dfa17",
+      "https://github.com/chatwoot/chatwoot/pull/16923",
+      "https://github.com/chatwoot/chatwoot/releases/tag/v4.21.0",
+      "https://www.vulncheck.com/advisories/chatwoot-before-4.21.0-cross-account-help-center-access-via-host-header"
+    ],
+    "fetched": "2026-12-23T15:31:32Z"
+  },
+  {
+    "id": "cve:CVE-2026-158806",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-158806",
+    "status": "Deferred",
+    "published": "2026-12-23T15:18:48.360",
+    "last_modified": "2026-12-23T15:18:48.517",
+    "cvss": 7.1,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-862"
+    ],
+    "cpes": [],
+    "description": "Windmill 1.733.1 before 1.899.0 contains a missing authorization vulnerability in the get_approval_info and resume_suspended handlers that lets authenticated workspace members access other users' suspended flow runs. Attackers can use the returned view_token to read arguments, results and logs of private flow runs, and approve or reject suspended steps.",
+    "exploited": [],
+    "references": [
+      "https://github.com/windmill-labs/windmill/blob/v1.898.1/backend/windmill-api/src/jobs.rs#L5485-L5782",
+      "https://github.com/windmill-labs/windmill/commit/b3182562d08c4d05245d69e806303ceaf4701423",
+      "https://github.com/windmill-labs/windmill/pull/12874",
+      "https://github.com/windmill-labs/windmill/releases/tag/v1.899.0",
+      "https://www.vulncheck.com/advisories/windmill-1.733.1-before-1.899.0-missing-authorization-via-get-approval-info-and-resume-suspended"
+    ],
+    "fetched": "2026-12-23T15:31:32Z"
+  },
+  {
+    "id": "cve:CVE-2026-158811",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-158811",
+    "status": "Received",
+    "published": "2026-12-23T15:18:49.307",
+    "last_modified": "2026-12-23T15:18:49.307",
+    "cvss": 7.1,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-863"
+    ],
+    "cpes": [],
+    "description": "Archestra Platform 1.0.48 before 1.3.73 contains an incorrect authorization vulnerability in ToolInvocationPolicyModel.checkApprovalRequired() that skips require_approval policies due to unordered policy evaluation. Users or prompts triggering a tool call matching both an allow_when_context_is_untrusted and require_approval policy can run the tool without operator-configured human approval.",
+    "exploited": [],
+    "references": [
+      "https://github.com/archestra-ai/archestra/blob/platform-v1.3.72/platform/backend/src/models/tool-invocation-policy.ts#L264-L323",
+      "https://github.com/archestra-ai/archestra/commit/4455598396dfae3cb6e9cb363a08aaa7a890de7e",
+      "https://github.com/archestra-ai/archestra/releases/tag/platform-v1.3.73",
+      "https://github.com/archestra-ai/archestra/security/advisories/GHSA-mr62-rhg7-9m4v",
+      "https://www.vulncheck.com/advisories/archestra-platform-1.0.48-before-1.3.73-authorization-bypass-via-checkapprovalrequired-policy-order"
+    ],
+    "fetched": "2026-12-23T15:31:32Z"
+  },
+  {
+    "id": "cve:CVE-2026-158812",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-158812",
+    "status": "Received",
+    "published": "2026-12-23T15:18:49.490",
+    "last_modified": "2026-12-23T15:18:49.490",
+    "cvss": 8.5,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-22"
+    ],
+    "cpes": [],
+    "description": "mcp-workspace before 0.1.13 contains a path traversal vulnerability in normalize_path() that allows attackers to escape the project directory by supplying absolute paths with .. segments or symlinks. Attackers controlling the file_path argument of read_file, save_file or delete_this_file can read, create, overwrite and delete files outside the project directory with server process privileges.",
+    "exploited": [],
+    "references": [
+      "https://github.com/MarcusJellinghaus/mcp-workspace/blob/0.1.12/src/mcp_workspace/file_tools/path_utils.py#L37-L47",
+      "https://github.com/MarcusJellinghaus/mcp-workspace/commit/5e270c29f81d4916ed30758b2cfcb3db93a97cff",
+      "https://github.com/MarcusJellinghaus/mcp-workspace/releases/tag/0.1.13",
+      "https://github.com/MarcusJellinghaus/mcp-workspace/security/advisories/GHSA-rxhw-rjp6-53vj",
+      "https://www.vulncheck.com/advisories/mcp-workspace-before-0.1.13-path-traversal-via-normalize-path-absolute-paths"
+    ],
+    "fetched": "2026-12-23T15:31:32Z"
+  },
+  {
+    "id": "cve:CVE-2026-158819",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-158819",
+    "status": "Received",
+    "published": "2026-12-23T15:18:50.913",
+    "last_modified": "2026-12-23T15:18:50.913",
+    "cvss": 8.6,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-862"
+    ],
+    "cpes": [],
+    "description": "W (wcms) before 3.21.0 contains a missing authorization vulnerability in Controllerpage::upload() that allows unauthenticated attackers to import pages by uploading JSON files to the POST /upload route. Attackers can create pages with arbitrary HTML, JavaScript and author lists that execute when an administrator views them, creating administrator accounts through /!user/add.",
+    "exploited": [],
+    "references": [
+      "https://github.com/vincent-peugnet/wcms/blob/v3.20.0/app/class/Controllerpage.php#L401-L440",
+      "https://github.com/vincent-peugnet/wcms/blob/v3.20.0/app/class/Routes.php#L52",
+      "https://github.com/vincent-peugnet/wcms/commit/bdee5ee0cbf48f38ee47ee6e09486a75ae47fdcd",
+      "https://github.com/vincent-peugnet/wcms/releases/tag/v3.21.0",
+      "https://www.vulncheck.com/advisories/w-wcms-before-3.21.0-missing-authorization-via-post-upload-page-import"
+    ],
+    "fetched": "2026-12-23T15:31:32Z"
+  },
+  {
+    "id": "cve:CVE-2026-158821",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-158821",
+    "status": "Received",
+    "published": "2026-12-23T15:18:51.317",
+    "last_modified": "2026-12-23T15:18:51.317",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-89"
+    ],
+    "cpes": [],
+    "description": "web2Project before 5.0.0 contains an sql injection vulnerability in the do_user_aed.php sign-up handler that allows unauthenticated attackers to inject SQL through the contact_email POST parameter. When self-registration is enabled, attackers can perform boolean-based injection by observing sign-up redirects to extract database contents including user password hashes.",
+    "exploited": [],
+    "references": [
+      "https://github.com/web2project/web2project/blob/version4.0.2/do_user_aed.php#L16-L30",
+      "https://github.com/web2project/web2project/commit/014e9ae0c6ec33691ef87f698f7d034cacf2896a",
+      "https://github.com/web2project/web2project/releases/tag/version5.0.0",
+      "https://www.vulncheck.com/advisories/web2project-before-5.0.0-unauthenticated-sql-injection-via-contact-email-in-do-user-aed-php"
+    ],
+    "fetched": "2026-12-23T15:31:32Z"
+  },
+  {
+    "id": "cve:CVE-2026-158822",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-158822",
+    "status": "Received",
+    "published": "2026-12-23T15:18:51.510",
+    "last_modified": "2026-12-23T15:18:51.510",
+    "cvss": 7.1,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-22"
+    ],
+    "cpes": [],
+    "description": "MediKeep 0.20.0 before 0.73.0 contains a path traversal vulnerability that allows authenticated attackers to read arbitrary files by supplying unvalidated actual_file_path values. Attackers can send PUT requests to the entity-files status endpoint to repoint their file record, then download any file readable by the application process.",
+    "exploited": [],
+    "references": [
+      "https://github.com/afairgiant/MediKeep/blob/v0.72.0/app/api/v1/endpoints/entity_file.py#L359-L420",
+      "https://github.com/afairgiant/MediKeep/blob/v0.72.0/app/services/generic_entity_file_service.py#L450-L485",
+      "https://github.com/afairgiant/MediKeep/commit/d1bdee64b133cbbb40109c95f1373a17ce86bbd0",
+      "https://github.com/afairgiant/MediKeep/releases/tag/v0.73.0",
+      "https://github.com/afairgiant/MediKeep/security/advisories/GHSA-876g-4mgh-cqhf",
+      "https://www.vulncheck.com/advisories/medikeep-0.20.0-before-0.73.0-path-traversal-via-actual-file-path-in-entity-file-status"
+    ],
+    "fetched": "2026-12-23T15:31:32Z"
+  },
+  {
+    "id": "cve:CVE-2026-158827",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-158827",
+    "status": "Deferred",
+    "published": "2026-12-23T15:18:52.467",
+    "last_modified": "2026-12-23T15:18:52.623",
+    "cvss": 9.1,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-304"
+    ],
+    "cpes": [],
+    "description": "Komodo 2.0.0 before 2.4.0 contains an authentication bypass vulnerability that allows unauthenticated attackers to act as an API key owner by supplying any X-API-SECRET value. Attackers knowing a key value can call UpdatePassword or CreateApiKey on /auth/manage because the secret, expiry, and enabled state are not verified, enabling account takeover.",
+    "exploited": [],
+    "references": [
+      "https://github.com/moghtech/komodo/blob/v2.3.4/bin/core/src/auth/middleware.rs#L46-L73",
+      "https://github.com/moghtech/komodo/blob/v2.3.4/bin/core/src/auth/mod.rs#L786-L800",
+      "https://github.com/moghtech/komodo/commit/92fd75dedf355ed0f92bfcdcb8e3fa32ce869451",
+      "https://github.com/moghtech/komodo/releases/tag/v2.4.0",
+      "https://www.vulncheck.com/advisories/komodo-2.0.0-before-2.4.0-authentication-bypass-via-auth-manage-api-key"
+    ],
+    "fetched": "2026-12-23T15:31:32Z"
+  },
+  {
+    "id": "cve:CVE-2026-158828",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-158828",
+    "status": "Received",
+    "published": "2026-12-23T15:18:52.660",
+    "last_modified": "2026-12-23T15:18:52.660",
+    "cvss": 7.1,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-639"
+    ],
+    "cpes": [],
+    "description": "Blackboard LMS from commit bb385c2 through commit 9fe7d64 contains an authorization bypass vulnerability in ReportsController#show that allows privileged users to access other tenants' reports by supplying a foreign report id. A manager, owner or support user of one learning partner can request another tenant's report id to download its team report document via the ActiveStorage link.",
+    "exploited": [],
+    "references": [
+      "https://github.com/openvitae-tech/blackboard-lms/blob/9fe7d648a2e20bcfab88222b78f45b9798b68f6c/app/controllers/reports_controller.rb#L28-L31",
+      "https://github.com/openvitae-tech/blackboard-lms/blob/9fe7d648a2e20bcfab88222b78f45b9798b68f6c/app/policies/report_policy.rb#L19-L21",
+      "https://github.com/openvitae-tech/blackboard-lms/issues/1487",
+      "https://www.vulncheck.com/advisories/blackboard-lms-through-commit-9fe7d64-cross-tenant-report-disclosure-via-reportscontroller-show"
+    ],
+    "fetched": "2026-12-23T15:31:32Z"
+  },
+  {
+    "id": "cve:CVE-2026-158829",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-158829",
+    "status": "Received",
+    "published": "2026-12-23T15:18:52.847",
+    "last_modified": "2026-12-23T15:18:52.847",
+    "cvss": 7.1,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-862"
+    ],
+    "cpes": [],
+    "description": "Blackboard LMS through 0.1.15 contains a missing authorization vulnerability in TeamsController#all_users and UserSearchesController#load_users that allows authenticated users to view other tenants' team members. Any authenticated user, including a learner, can request the all_users or user_searches endpoints with another learning partner's team ID to read member names, phone numbers and roles.",
+    "exploited": [],
+    "references": [
+      "https://github.com/openvitae-tech/blackboard-lms/blob/9fe7d648a2e20bcfab88222b78f45b9798b68f6c/app/controllers/teams_controller.rb#L18-L21",
+      "https://github.com/openvitae-tech/blackboard-lms/blob/9fe7d648a2e20bcfab88222b78f45b9798b68f6c/app/controllers/user_searches_controller.rb#L14-L21",
+      "https://github.com/openvitae-tech/blackboard-lms/blob/Version-0.1.15/app/controllers/teams_controller.rb#L18-L21",
+      "https://github.com/openvitae-tech/blackboard-lms/issues/1486",
+      "https://www.vulncheck.com/advisories/blackboard-lms-through-0.1.15-cross-tenant-team-member-disclosure-via-teamscontroller"
+    ],
+    "fetched": "2026-12-23T15:31:32Z"
+  },
+  {
+    "id": "cve:CVE-2026-158876",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-158876",
+    "status": "Received",
+    "published": "2026-12-23T15:18:53.960",
+    "last_modified": "2026-12-23T15:18:53.960",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-476"
+    ],
+    "cpes": [],
+    "description": "Goccy go-json 0.10.0 before 0.12.0 contains a NULL pointer dereference vulnerability in the JSON Path Get methods in internal/decoder/path.go that allows attackers to crash applications. Attackers can supply a null value at a queried path position, causing (*json.Path).Get to panic without recovery and terminate the process.",
+    "exploited": [],
+    "references": [
+      "https://github.com/goccy/go-json/blob/v0.11.2/internal/decoder/path.go#L393-L432",
+      "https://github.com/goccy/go-json/commit/1b0ea329f1dcf5074d259181a2cb36d6663c179c",
+      "https://github.com/goccy/go-json/issues/774",
+      "https://github.com/goccy/go-json/releases/tag/v0.12.0",
+      "https://www.vulncheck.com/advisories/goccy-go-json-0.10.0-before-0.12.0-denial-of-service-via-json-path-get"
+    ],
+    "fetched": "2026-12-23T15:31:32Z"
+  },
+  {
+    "id": "cve:CVE-2026-158879",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-158879",
+    "status": "Deferred",
+    "published": "2026-12-23T15:18:54.533",
+    "last_modified": "2026-12-23T15:18:54.700",
+    "cvss": 9.3,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-287"
+    ],
+    "cpes": [],
+    "description": "InsForge through 2.3.5 contains an authentication bypass vulnerability in findOrCreateThirdPartyUser() that links OAuth identities to existing accounts by unverified provider email. Unauthenticated attackers can register a victim's email on Discord or GitHub without verification, sign in, and obtain a persistent session for the victim's account.",
+    "exploited": [],
+    "references": [
+      "https://github.com/InsForge/InsForge/blob/v2.3.5/backend/src/providers/oauth/discord.provider.ts#L180-L190",
+      "https://github.com/InsForge/InsForge/blob/v2.3.5/backend/src/providers/oauth/github.provider.ts#L155-L166",
+      "https://github.com/InsForge/InsForge/blob/v2.3.5/backend/src/services/auth/auth.service.ts#L924-L967",
+      "https://github.com/InsForge/InsForge/issues/2175",
+      "https://www.vulncheck.com/advisories/insforge-through-2.3.5-account-takeover-via-unverified-oauth-email-linking"
+    ],
+    "fetched": "2026-12-23T15:31:32Z"
+  },
+  {
+    "id": "cve:CVE-2026-158881",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-158881",
+    "status": "Received",
+    "published": "2026-12-23T15:18:54.923",
+    "last_modified": "2026-12-23T15:18:54.923",
+    "cvss": 8.5,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-502"
+    ],
+    "cpes": [],
+    "description": "ngboost 0.5.10 before 0.7.0 contains a deserialization of untrusted data vulnerability in load_ngboost_model() in ngboost/helpers.py that passes file paths to joblib.load(). Attackers can supply a crafted pickled model file that, when loaded by a user, executes arbitrary code with the privileges of the user's Python process.",
+    "exploited": [],
+    "references": [
+      "https://github.com/stanfordmlgroup/ngboost/blob/v0.6.2/ngboost/helpers.py#L79-L119",
+      "https://github.com/stanfordmlgroup/ngboost/commit/4b069517ac5c4b2bad7fb05f49e7838b12ca4608",
+      "https://github.com/stanfordmlgroup/ngboost/issues/466",
+      "https://github.com/stanfordmlgroup/ngboost/releases/tag/v0.7.0",
+      "https://github.com/stanfordmlgroup/ngboost/security/advisories/GHSA-pccf-fh22-g7j2",
+      "https://www.vulncheck.com/advisories/ngboost-0.5.10-before-0.7.0-unsafe-deserialization-via-load-ngboost-model"
+    ],
+    "fetched": "2026-12-23T15:31:32Z"
+  },
+  {
+    "id": "cve:CVE-2026-158885",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-158885",
+    "status": "Received",
+    "published": "2026-12-23T15:18:55.773",
+    "last_modified": "2026-12-23T15:18:55.773",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-131"
+    ],
+    "cpes": [],
+    "description": "Osmocom libosmo-sigtran through 2.3.0 contains a denial of service vulnerability in xua_to_msg() that allocates a fixed 2048-octet buffer and appends parameters without checking tailroom. Remote attackers registering dynamically as an ASP can route an M3UA DATA message with a large valid SCCP payload to abort osmo-stp and deny signalling transfer.",
+    "exploited": [],
+    "references": [
+      "https://github.com/osmocom/libosmo-sigtran/blob/2.3.0/src/xua_msg.c#L250-L288",
+      "https://github.com/osmocom/libosmo-sigtran/commit/27d167eba390daf7eda3d481f9ae45a47a1948ce",
+      "https://github.com/osmocom/libosmo-sigtran/commit/2d8caabe6a6b056f539beab4c3302b4332a2c53f",
+      "https://github.com/osmocom/libosmo-sigtran/commit/bfe56caa99dfd7aace7a376a5f41d83c085c84ca",
+      "https://osmocom.org/issues/7147",
+      "https://www.vulncheck.com/advisories/osmocom-libosmo-sigtran-through-2.3.0-denial-of-service-via-xua-to-msg"
+    ],
+    "fetched": "2026-12-23T15:31:32Z"
+  },
+  {
+    "id": "cve:CVE-2026-158886",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-158886",
+    "status": "Received",
+    "published": "2026-12-23T15:18:55.967",
+    "last_modified": "2026-12-23T15:18:55.967",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-476"
+    ],
+    "cpes": [],
+    "description": "Osmocom libosmocore 1.13.0 through 1.14.2 contains a NULL pointer dereference vulnerability in iofd_handle_segmented_read() in src/core/osmo_io.c that passes a NULL message buffer to read callbacks. Remote unauthenticated attackers can crash osmo-bsc by sending a 3-octet IPA header declaring an oversized payload to its Abis/IP OML or RSL port.",
+    "exploited": [],
+    "references": [
+      "https://github.com/osmocom/libosmocore/blob/1.14.2/src/core/osmo_io.c#L465-L472",
+      "https://github.com/osmocom/libosmocore/commit/ef43797722b4e3c436502e0d663e593d1b9da3bc",
+      "https://osmocom.org/issues/7144",
+      "https://www.vulncheck.com/advisories/osmocom-libosmocore-1.13.0-through-1.14.2-null-pointer-dereference-via-iofd-handle-segmented-read"
+    ],
+    "fetched": "2026-12-23T15:31:32Z"
+  },
+  {
+    "id": "cve:CVE-2026-158887",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-158887",
+    "status": "Received",
+    "published": "2026-12-23T15:18:56.163",
+    "last_modified": "2026-12-23T15:18:56.163",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-130"
+    ],
+    "cpes": [],
+    "description": "Osmocom libosmo-netif 1.4.0 through 1.8.0 contains a denial of service vulnerability in osmo_ipa_segmentation_cb() in src/ipa.c that fails to validate IPA OSMO frame payload length. Remote unauthenticated attackers can send a 3-octet IPA frame with length 0 and protocol 0xEE, triggering an out-of-bounds read and msgb_pull() underflow that aborts the process via osmo_panic().",
+    "exploited": [],
+    "references": [
+      "https://github.com/osmocom/libosmo-netif/blob/1.8.0/src/ipa.c#L380-L440",
+      "https://github.com/osmocom/libosmo-netif/commit/ff98a38d58b17ae20918dac730538fb6bec0f77f",
+      "https://osmocom.org/issues/7145",
+      "https://osmocom.org/issues/7168",
+      "https://www.vulncheck.com/advisories/osmocom-libosmo-netif-1.4.0-through-1.8.0-denial-of-service-via-ipa-osmo-header"
+    ],
+    "fetched": "2026-12-23T15:31:32Z"
+  },
+  {
+    "id": "cve:CVE-2026-158888",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-158888",
+    "status": "Received",
+    "published": "2026-12-23T15:18:56.357",
+    "last_modified": "2026-12-23T15:18:56.357",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-346"
+    ],
+    "cpes": [],
+    "description": "Mirage before 0.0.2 contains an origin validation error in its local daemon that allows remote attackers to access the daemon API by exploiting missing Host header checks, CORS policy, and server-side authentication. Attackers can lure a user to a malicious page and use DNS rebinding to list, download, or delete workspaces and run commands via the /v1/workspaces/{id}/execute endpoint.",
+    "exploited": [],
+    "references": [
+      "https://github.com/strukto-ai/mirage/blob/v0.0.1/python/mirage/server/app.py#L93-L131",
+      "https://github.com/strukto-ai/mirage/blob/v0.0.1/typescript/packages/server/src/app.ts#L39-L62",
+      "https://github.com/strukto-ai/mirage/commit/37f6cf6ef2b48d4bbd1ee54afecd15b2c99368bc",
+      "https://github.com/strukto-ai/mirage/pull/58",
+      "https://github.com/strukto-ai/mirage/releases/tag/v0.0.2",
+      "https://www.vulncheck.com/advisories/mirage-before-0.0.2-dns-rebinding-via-missing-host-validation-in-local-daemon"
+    ],
+    "fetched": "2026-12-23T15:31:32Z"
+  },
+  {
+    "id": "cve:CVE-2026-158889",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-158889",
+    "status": "Deferred",
+    "published": "2026-12-23T15:18:56.560",
+    "last_modified": "2026-12-23T15:18:56.753",
+    "cvss": 7.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-347"
+    ],
+    "cpes": [],
+    "description": "Ruflo before 3.7.0-alpha.70 contains an improper signature verification vulnerability in PluginDiscoveryService where verifyRegistrySignature() never checks the Ed25519 signature and discoverRegistry() keeps using unverified registries. Attackers controlling a malicious IPFS gateway or the network path can serve a forged registry pointing to attacker-controlled tarballs that users install with default network, filesystem, memory and hooks permissions.",
+    "exploited": [],
+    "references": [
+      "https://github.com/ruvnet/ruflo/blob/37b3760b2a4f8700d8681c424c5ed335369cbf72/v3/@claude-flow/cli/src/plugins/store/discovery.ts#L1202-L1209",
+      "https://github.com/ruvnet/ruflo/blob/37b3760b2a4f8700d8681c424c5ed335369cbf72/v3/@claude-flow/cli/src/plugins/store/discovery.ts#L182-L188",
+      "https://github.com/ruvnet/ruflo/commit/d2a103f445f05f4b4b4c264d6c04e6014797af34",
+      "https://github.com/ruvnet/ruflo/pull/1922",
+      "https://github.com/ruvnet/ruflo/pull/2060",
+      "https://www.vulncheck.com/advisories/ruflo-before-3.7.0-alpha.70-improper-signature-verification-in-plugin-registry-discovery"
+    ],
+    "fetched": "2026-12-23T15:31:32Z"
+  },
+  {
+    "id": "cve:CVE-2026-158891",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-158891",
+    "status": "Received",
+    "published": "2026-12-23T15:18:57.010",
+    "last_modified": "2026-12-23T15:18:57.010",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-79"
+    ],
+    "cpes": [],
+    "description": "Atlas before alpha-0.3.1 contains a cross-site scripting vulnerability in the reader view because sanitize_html in knowledge.rs strips script elements but keeps on* event-handler attributes. Attackers controlling a page opened in the reader view can run JavaScript in the CSP-less Tauri webview and invoke IPC commands like read_file_content and byok_env_reveal to access local files and stored API keys.",
+    "exploited": [],
+    "references": [
+      "https://github.com/tryatlas/atlas/blob/alpha-0.3.0/src-tauri/src/commands/knowledge.rs#L498-L517",
+      "https://github.com/tryatlas/atlas/blob/alpha-0.3.0/src/features/browser/components/browser-panel.tsx#L832-L837",
+      "https://github.com/tryatlas/atlas/commit/b1852ced98f1a4c4228986811aa12c3c27169d8b",
+      "https://github.com/tryatlas/atlas/pull/233",
+      "https://github.com/tryatlas/atlas/releases/tag/alpha-0.3.1",
+      "https://www.vulncheck.com/advisories/atlas-before-alpha-0.3.1-xss-via-event-handler-attributes-in-reader-view"
+    ],
+    "fetched": "2026-12-23T15:31:32Z"
+  },
+  {
+    "id": "cve:CVE-2026-158897",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-158897",
+    "status": "Received",
+    "published": "2026-12-23T15:18:57.410",
+    "last_modified": "2026-12-23T15:18:57.410",
+    "cvss": 9.3,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-94"
+    ],
+    "cpes": [],
+    "description": "tick-stock-panel before 0.1.86 contains a code injection vulnerability that allows unauthenticated attackers to bypass strategy code safety checks by sending a client-controlled strict flag set to false. Attackers can save Python strategies through POST /api/strategies/code/save, or use dunder attribute chains to evade the AST denylist, and the code runs via exec_module on the host.",
+    "exploited": [],
+    "references": [
+      "https://github.com/shy3130/tick-stock-panel/blob/v0.1.85/backend/app/api/strategy.py#L428-L448",
+      "https://github.com/shy3130/tick-stock-panel/blob/v0.1.85/backend/app/api/strategy.py#L665-L670",
+      "https://github.com/shy3130/tick-stock-panel/blob/v0.1.85/backend/app/strategy/ai_generator.py#L123-L144",
+      "https://github.com/shy3130/tick-stock-panel/blob/v0.1.85/backend/app/strategy/engine.py#L171-L178",
+      "https://github.com/shy3130/tick-stock-panel/commit/f470e46f2b1097bf5e8af999d06d9f1a360a2458",
+      "https://github.com/shy3130/tick-stock-panel/pull/122",
+      "https://www.vulncheck.com/advisories/tick-stock-panel-before-0.1.86-code-injection-via-strategy-code-save-endpoint"
+    ],
+    "fetched": "2026-12-23T15:31:32Z"
+  },
+  {
+    "id": "cve:CVE-2026-158902",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-158902",
+    "status": "Received",
+    "published": "2026-12-23T15:18:58.403",
+    "last_modified": "2026-12-23T15:18:58.403",
+    "cvss": 7.1,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:A/AC:L/AT:N/PR:N/UI:N/VC:H/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-306"
+    ],
+    "cpes": [],
+    "description": "Earendil-works Absurd through 0.5.1 contains a missing authentication vulnerability in the Habitat dashboard that allows unauthenticated attackers to access API routes registered in server.go. Attackers can reach the API on the default all-interfaces listener or via DNS rebinding to read task secrets and re-enqueue tasks through POST /api/tasks/retry.",
+    "exploited": [],
+    "references": [
+      "https://github.com/earendil-works/absurd/blob/0.5.1/habitat/internal/config/config.go#L15",
+      "https://github.com/earendil-works/absurd/blob/0.5.1/habitat/internal/server/server.go#L66-L130",
+      "https://www.aeon.fun/security/advisories/absurd-habitat-dashboard-unauthenticated-dns-rebinding",
+      "https://www.vulncheck.com/advisories/absurd-habitat-dashboard-through-0.5.1-missing-authentication-via-habitat-api-routes"
+    ],
+    "fetched": "2026-12-23T15:31:32Z"
   }
 ]
