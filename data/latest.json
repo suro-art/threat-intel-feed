@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T02:15:59Z",
+  "generated": "2026-12-23T02:31:15Z",
   "window_hours": 24,
   "news": [
     {
@@ -2114,34 +2114,6 @@
       "fetched": "2026-12-22T23:31:31Z"
     },
     {
-      "id": "cve:CVE-2026-156590",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-156590",
-      "status": "Deferred",
-      "published": "2026-12-22T02:19:13.243",
-      "last_modified": "2026-12-22T02:19:13.470",
-      "cvss": 9.3,
-      "severity": "CRITICAL",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-77",
-        "CWE-78"
-      ],
-      "cpes": [],
-      "description": "A security vulnerability has been detected in D-Link DIR-868L 2.03B01/2.05B02. Affected by this issue is some unknown functionality of the file IPV4.DSLITE.php of the component DS-Lite DHCPv6 AFTR Configuration Scripts. The manipulation leads to os command injection. The attack can be initiated remotely. The exploit has been disclosed publicly and may be used.",
-      "exploited": [],
-      "references": [
-        "https://github.com/Zimo-666/cves/tree/main/d-link-dir-868l/01-dhcpv6-aftr-name-command-injection",
-        "https://vuldb.com/cve/CVE-2026-156590",
-        "https://vuldb.com/submit/1143733",
-        "https://vuldb.com/vuln/462552",
-        "https://vuldb.com/vuln/462552/cti",
-        "https://www.dlink.com/"
-      ],
-      "fetched": "2026-12-22T02:31:14Z"
-    },
-    {
       "id": "cve:CVE-2026-157031",
       "type": "cve",
       "source": "NVD",
@@ -3459,29 +3431,6 @@
       "changes": "disclosure CVE Modified: changed description; added Affected, Reference"
     },
     {
-      "id": "cve:CVE-2026-118856",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-118856",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-01T23:17:38.810",
-      "last_modified": "2026-12-22T02:19:11.950",
-      "cvss": 9.1,
-      "severity": "CRITICAL",
-      "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:L/VI:L/VA:H/SC:L/SI:L/SA:H/E:A/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:H/U:X",
-      "cwe": [
-        "CWE-299"
-      ],
-      "cpes": [],
-      "description": "Semtech\nAOS trusts root certificates that chain to eight eMudhra intermediate\ncertificate authority (CA) certificates whose private keys were generated with\ninsufficient entropy and are publicly recoverable.  An attacker able to intercept or redirect the\nrouter’s network traffic could impersonate servers used for software updates,\ntelemetry, downloads, and container registry pulls, and interfere with those\nconnections; on routers in AMM mode, the attacker could also access the router’s\nconfiguration.  Software update packages\nare signed independently of the TLS connection, so an attacker impersonating an\nupdate server could block updates but could not install malicious software.  Exploitation requires an adversary in the\nmiddle network position.  The issue is fixed in AirLink OS 6.2.0 and backported to 6.1.0.41, which removes the root from the AMM CA bundle.",
-      "exploited": [],
-      "references": [
-        "https://www.semtech.com/company/security/security-bulletins/sem-psa-2026-003-aos-security-advisory"
-      ],
-      "fetched": "2026-12-22T02:31:14Z",
-      "changes": "security CVE Modified: changed description; added Affected"
-    },
-    {
       "id": "cve:CVE-2026-140451",
       "type": "cve",
       "source": "NVD",
@@ -4713,6 +4662,28 @@
         "https://www.vulncheck.com/advisories/zip-a-folder-2.0.0-before-7.0.1-path-traversal-via-collectglobentries-glob-pattern"
       ],
       "fetched": "2026-12-23T00:31:19Z"
+    },
+    {
+      "id": "cve:CVE-2026-153412",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-153412",
+      "status": "Received",
+      "published": "2026-12-23T02:19:13.910",
+      "last_modified": "2026-12-23T02:19:13.910",
+      "cvss": 8.7,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-321"
+      ],
+      "cpes": [],
+      "description": "Use of hard-coded cryptographic key in ASUS ProArt PA32UCX allows remote users to obtain an HDCP 2.x receiver private key from the publicly available firmware update image. \nRefer to the 'Security Update for ASUS ProArt PA32UCX ' section on the ASUS Security Advisory for more information.",
+      "exploited": [],
+      "references": [
+        "https://www.asus.com/security-advisory"
+      ],
+      "fetched": "2026-12-23T02:31:15Z"
     },
     {
       "id": "cve:CVE-2026-157026",
@@ -6370,34 +6341,6 @@
         "https://www.vulncheck.com/advisories/sglang-through-1.0.1-denial-of-service-via-input-embeds-on-qwen3-vl-models"
       ],
       "fetched": "2026-12-22T23:31:31Z"
-    },
-    {
-      "id": "cve:CVE-2026-156591",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-156591",
-      "status": "Deferred",
-      "published": "2026-12-22T02:19:13.507",
-      "last_modified": "2026-12-22T02:19:13.753",
-      "cvss": 8.6,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-77",
-        "CWE-78"
-      ],
-      "cpes": [],
-      "description": "A vulnerability was detected in D-Link DCS-1100 and DCS-1130L 1.08.8707. This affects the function doIt of the file /var/www/infMain.sh of the component Web Interface. The manipulation of the argument QUERY_STRING results in os command injection. The attack can be launched remotely. The exploit is now public and may be used.",
-      "exploited": [],
-      "references": [
-        "https://github.com/Zimo-666/cves/tree/main/d-link-dcs-1100/01-shell-cgi-eval-command-injection",
-        "https://vuldb.com/cve/CVE-2026-156591",
-        "https://vuldb.com/submit/1143735",
-        "https://vuldb.com/vuln/462553",
-        "https://vuldb.com/vuln/462553/cti",
-        "https://www.dlink.com/"
-      ],
-      "fetched": "2026-12-22T02:31:14Z"
     },
     {
       "id": "cve:CVE-2026-157300",
@@ -12077,52 +12020,6 @@
       "fetched": "2026-12-23T00:31:19Z"
     },
     {
-      "id": "cve:CVE-2026-137266",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-137266",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-01T23:17:39.667",
-      "last_modified": "2026-12-22T02:19:12.793",
-      "cvss": 7.1,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:L/AC:H/AT:N/PR:H/UI:N/VC:N/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-61"
-      ],
-      "cpes": [],
-      "description": "A symbolic link following vulnerability in the ctrmgr container manager of Semtech AirLink OS (AOS) versions 5.0.0 and later but before 6.1.0.41 allows an authenticated administrator to create or replace files as root on the /mnt/user partition, outside the container's assigned volume.  Exploitation requires two sequential volume archive uploads; the first plants a symbolic link that the second follows.  This can be used to gain root access on the device.  The issue is fixed in AOS 6.2.0 and backported to 6.1.0.41; restricting administrative access to trusted users reduces exposure.",
-      "exploited": [],
-      "references": [
-        "https://www.semtech.com/company/security/security-bulletins/sem-psa-2026-003-aos-security-advisory"
-      ],
-      "fetched": "2026-12-22T02:31:14Z",
-      "changes": "security CVE Modified: changed description; added Affected"
-    },
-    {
-      "id": "cve:CVE-2026-138115",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-138115",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-01T23:17:39.803",
-      "last_modified": "2026-12-22T02:19:12.927",
-      "cvss": 7.1,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:A/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-306"
-      ],
-      "cpes": [],
-      "description": "Semtech AOS in AMM mode allows LAN clients and the AMM tunnel peer to by-pass the UI/RestAPIs authentication checks.  \nLAN clients and the AMM tunnel peer can then read and write router configurations which can be used to disable WAN firewalls.  An attacker would need to either have access to the LAN or compromise the AMM server.  \nThe issue is fixed in AOS 6.2.0 and backported to 6.1.0.41.",
-      "exploited": [],
-      "references": [
-        "https://www.semtech.com/company/security/security-bulletins/sem-psa-2026-003-aos-security-advisory"
-      ],
-      "fetched": "2026-12-22T02:31:14Z",
-      "changes": "security CVE Modified: changed description; added Affected"
-    },
-    {
       "id": "cve:CVE-2026-156967",
       "type": "cve",
       "source": "NVD",
@@ -14216,7 +14113,7 @@
   ],
   "counts": {
     "news": 81,
-    "cve": 480,
+    "cve": 476,
     "osv": 19
   },
   "briefings": []

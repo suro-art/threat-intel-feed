@@ -405,5 +405,27 @@
     ],
     "fetched": "2026-12-23T02:15:59Z",
     "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-153412",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-153412",
+    "status": "Received",
+    "published": "2026-12-23T02:19:13.910",
+    "last_modified": "2026-12-23T02:19:13.910",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-321"
+    ],
+    "cpes": [],
+    "description": "Use of hard-coded cryptographic key in ASUS ProArt PA32UCX allows remote users to obtain an HDCP 2.x receiver private key from the publicly available firmware update image. \nRefer to the 'Security Update for ASUS ProArt PA32UCX ' section on the ASUS Security Advisory for more information.",
+    "exploited": [],
+    "references": [
+      "https://www.asus.com/security-advisory"
+    ],
+    "fetched": "2026-12-23T02:31:15Z"
   }
 ]
