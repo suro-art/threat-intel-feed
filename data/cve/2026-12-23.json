@@ -2913,5 +2913,129 @@
       "https://docs.cloud.google.com/managed-spark/docs/release-notes#December_07_2026"
     ],
     "fetched": "2026-12-23T10:31:24Z"
+  },
+  {
+    "id": "cve:CVE-2026-123821",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-123821",
+    "status": "Received",
+    "published": "2026-12-23T12:18:17.457",
+    "last_modified": "2026-12-23T12:18:17.457",
+    "cvss": 9.2,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-259",
+      "CWE-912"
+    ],
+    "cpes": [],
+    "description": "DRIMO CMS provides an alternative method of gaining access to the system. The functionality is executed every time a login attempt fails. It takes the form of a hard-coded login and password that always grant access to the system. A remote unauthenticated attacker who obtains or guesses these credentials can log in, take full control of the system and access all data stored on it.\n\n\nProduct is in End Of Life phase and will not receive any updates.",
+    "exploited": [],
+    "references": [
+      "https://cert.pl/posts/2026/12/CVE-2026-123821"
+    ],
+    "fetched": "2026-12-23T12:31:21Z"
+  },
+  {
+    "id": "cve:CVE-2026-123822",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-123822",
+    "status": "Received",
+    "published": "2026-12-23T12:18:18.287",
+    "last_modified": "2026-12-23T12:18:18.287",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-209"
+    ],
+    "cpes": [],
+    "description": "DRIMO CMS is vulnerable to SQL injection in the admin panel endpoint. Due to lack of proper input neutralization, the application returns detailed information when it encounters an SQL error. An unauthenticated remote attacker can abuse this mechanism to perform error-based SQL injection by deliberately crafting erroneous SQL queries so that the server returns the desired information in the error message (e.g., the database server version).\n\n\n\nProduct is in End Of Life phase and will not receive any updates.",
+    "exploited": [],
+    "references": [
+      "https://cert.pl/posts/2026/12/CVE-2026-123821"
+    ],
+    "fetched": "2026-12-23T12:31:21Z"
+  },
+  {
+    "id": "cve:CVE-2026-158713",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-158713",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-23T12:18:19.533",
+    "last_modified": "2026-12-23T12:18:19.700",
+    "cvss": 7.1,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-863"
+    ],
+    "cpes": [],
+    "description": "SeaweedFS through 4.59 contains an incorrect authorization vulnerability in S3 object retention and legal hold that accepts COMPLIANCE retention on versioned buckets lacking Object Lock configuration. Authenticated S3 identities with bucket write access can delete object versions reported as under COMPLIANCE retention or legal hold because enforceObjectLockProtections() skips checks.",
+    "exploited": [],
+    "references": [
+      "https://github.com/seaweedfs/seaweedfs/blob/4.59/weed/s3api/s3api_object_retention.go#L612-L627",
+      "https://github.com/seaweedfs/seaweedfs/blob/4.59/weed/s3api/s3api_object_retention.go#L706-L737",
+      "https://github.com/seaweedfs/seaweedfs/commit/5f2f5477bf27eac1c26f44ae5a0c61ad7c0f8fcc",
+      "https://github.com/seaweedfs/seaweedfs/pull/14140",
+      "https://www.vulncheck.com/advisories/seaweedfs-through-4.59-unenforced-retention-and-legal-hold-on-versioning-only-buckets"
+    ],
+    "fetched": "2026-12-23T12:31:21Z"
+  },
+  {
+    "id": "cve:CVE-2026-158714",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-158714",
+    "status": "Received",
+    "published": "2026-12-23T12:18:19.740",
+    "last_modified": "2026-12-23T12:18:19.740",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-863"
+    ],
+    "cpes": [],
+    "description": "Magic before 24.5.15 contains an incorrect authorization vulnerability in the Hyperlambda sandbox whitelist that allows authenticated users to reach the magic system database through database connect slots. Attackers can rewrite a row in the scheduler's tasks table, which Scheduler.ExecuteTaskAsync() later evaluates with the whitelist skipped, executing unrestricted Hyperlambda with server authority.",
+    "exploited": [],
+    "references": [
+      "https://github.com/polterguy/magic/blob/v24.5.11/plugins/magic.lambda.scheduler/magic.lambda.scheduler/services/Scheduler.cs#L433-L449",
+      "https://github.com/polterguy/magic/commit/b338bcedc4f9e32fcf9a6c57b177239c8c16b9e7",
+      "https://github.com/polterguy/magic/commit/e5e2ce09240a2de2926ccc1f386072416d15c25a",
+      "https://github.com/polterguy/magic/pull/504",
+      "https://github.com/polterguy/magic/releases/tag/v24.5.15",
+      "https://www.vulncheck.com/advisories/magic-before-24.5.15-sandbox-escape-via-scheduler-tasks-table"
+    ],
+    "fetched": "2026-12-23T12:31:21Z"
+  },
+  {
+    "id": "cve:CVE-2026-158720",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-158720",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-23T12:18:20.703",
+    "last_modified": "2026-12-23T12:18:20.867",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-674"
+    ],
+    "cpes": [],
+    "description": "valkey-search 1.1.0 through 1.3.0 contains an uncontrolled recursion vulnerability in src/expr/expr.cc that allows clients to crash valkey-server by sending long operator chains. Attackers can submit FT.AGGREGATE APPLY or FILTER expressions with many chained additions, bypassing the search.query-string-depth limit and exhausting the stack to cause a segmentation fault.",
+    "exploited": [],
+    "references": [
+      "https://github.com/valkey-io/valkey-search/blob/1.3.0/src/expr/expr.cc#L385-L425",
+      "https://github.com/valkey-io/valkey-search/blob/1.3.0/src/expr/expr.cc#L516-L563",
+      "https://github.com/valkey-io/valkey-search/blob/1.3.0/src/expr/expr.cc#L597-L601",
+      "https://github.com/valkey-io/valkey-search/pull/1833",
+      "https://www.vulncheck.com/advisories/valkey-search-1.1.0-through-1.3.0-denial-of-service-via-expression-operator-recursion"
+    ],
+    "fetched": "2026-12-23T12:31:21Z"
   }
 ]

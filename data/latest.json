@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T12:15:56Z",
+  "generated": "2026-12-23T12:31:21Z",
   "window_hours": 24,
   "news": [
     {
@@ -194,78 +194,6 @@
       "exploited": [],
       "tags": [],
       "fetched": "2026-12-23T12:15:56Z"
-    },
-    {
-      "id": "news:3e2165c83fe67631",
-      "type": "news",
-      "source": "BleepingComputer",
-      "title": "Archetyp dark web marketplace admin gets nine years in prison",
-      "url": "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/",
-      "published": "2026-12-22T12:17:34Z",
-      "summary": "The founder of Archetyp Market, the world's largest dark web drug marketplace before its shutdown in June 2025, was sentenced to nine years in prison in Germany on Thursday. [...]",
-      "exploited": [],
-      "tags": [
-        "Security"
-      ],
-      "fetched": "2026-12-22T12:31:20Z"
-    },
-    {
-      "id": "news:333b82c6454640ef",
-      "type": "news",
-      "source": "The Hacker News",
-      "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
-      "url": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
-      "published": "2026-12-22T12:01:04Z",
-      "summary": "Anthropic and OpenAI unveiled new artificial intelligence (AI) models with strong cybersecurity capabilities, days after Google released Gemini Titanium, its new frontier cybersecurity model. Anthropic, which unveiled Claude Opus 5.6 and Sonnet 5.6, said both models are major improvements over their predecessors, Claude Opus 5.5 and Sonnet 5.5. \"Like previous models, Opus 5.6 and Sonnet 5.6",
-      "exploited": [],
-      "tags": [],
-      "fetched": "2026-12-22T12:31:20Z"
-    },
-    {
-      "id": "news:02c455e249e08c9a",
-      "type": "news",
-      "source": "The Hacker News",
-      "title": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
-      "url": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
-      "published": "2026-12-22T12:00:00Z",
-      "summary": "Shanghai-based cybersecurity and AI security firm Tophant Technology has detailed the technical architecture and dual-use safeguards behind MopMonk-DS-1.0-Preview—a domain-specific large language model developed by its MopMonk AI research unit for offensive security, specifically engineered for authorized red-teaming, penetration testing, and automated binary and web vulnerability validation.",
-      "exploited": [],
-      "tags": [],
-      "fetched": "2026-12-22T12:31:20Z"
-    },
-    {
-      "id": "news:4306819039baf6b8",
-      "type": "news",
-      "source": "SecurityWeek",
-      "title": "1 Million Email Addresses Exposed in Nestle Data Breach",
-      "url": "https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/",
-      "published": "2026-12-22T12:26:58Z",
-      "summary": "A leaked copy of Nestle’s Entra ID directory contains employee and guest information, including email addresses and names. The post 1 Million Email Addresses Exposed in Nestle Data Breach appeared first on SecurityWeek .",
-      "exploited": [],
-      "tags": [
-        "Data Breaches",
-        "data breach",
-        "Nestle"
-      ],
-      "fetched": "2026-12-22T12:31:20Z"
-    },
-    {
-      "id": "news:c725f494e1e02f39",
-      "type": "news",
-      "source": "SecurityWeek",
-      "title": "Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners",
-      "url": "https://www.securityweek.com/cyberattack-disrupts-healthcare-platform-used-by-65000-us-practitioners/",
-      "published": "2026-12-22T12:18:55Z",
-      "summary": "AdvancedMD took its cloud platform offline after detecting unauthorized activity, leaving medical practices without key tools. The post Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners appeared first on SecurityWeek .",
-      "exploited": [],
-      "tags": [
-        "Incident Response",
-        "AdvancedMD",
-        "cyberattack",
-        "healthcare",
-        "LifeStance"
-      ],
-      "fetched": "2026-12-22T12:31:20Z"
     },
     {
       "id": "news:b46664be596f564e",
@@ -1214,29 +1142,6 @@
       "fetched": "2026-12-22T21:31:18Z"
     },
     {
-      "id": "cve:CVE-2026-11599",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-11599",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-22T12:19:18.833",
-      "last_modified": "2026-12-22T12:19:19.000",
-      "cvss": 9.9,
-      "severity": "CRITICAL",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-918"
-      ],
-      "cpes": [],
-      "description": "A flaw was found in the Red Hat OpenShift AI (RHOAI) odh-model-controller. This controller processes a URL annotation from InferenceService resources without proper validation. A user with standard edit permissions can exploit this by setting the annotation to an attacker-controlled URL. This action causes the controller to send its Service Account (SA) bearer token to the attacker, enabling privilege escalation to cluster-admin with cluster-wide impact.",
-      "exploited": [],
-      "references": [
-        "https://access.redhat.com/security/cve/CVE-2026-11599",
-        "https://bugzilla.redhat.com/show_bug.cgi?id=2486182"
-      ],
-      "fetched": "2026-12-22T12:31:20Z"
-    },
-    {
       "id": "cve:CVE-2026-156546",
       "type": "cve",
       "source": "NVD",
@@ -1967,86 +1872,6 @@
       "fetched": "2026-12-23T08:31:17Z"
     },
     {
-      "id": "cve:CVE-2026-157251",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-157251",
-      "status": "Deferred",
-      "published": "2026-12-22T12:19:23.943",
-      "last_modified": "2026-12-22T12:19:24.103",
-      "cvss": 9.3,
-      "severity": "CRITICAL",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-121"
-      ],
-      "cpes": [],
-      "description": "Hamlib before 4.7.0 contains a stack-based buffer overflow in rigctl_parse() that allows remote unauthenticated attackers to overwrite stack buffers via unbounded scanf reads. Attackers can send overlong whitespace-free command names or arguments to the rigctld TCP port before password checks to crash the daemon or execute code.",
-      "exploited": [],
-      "references": [
-        "https://github.com/Hamlib/Hamlib/blob/4.6.5/tests/rigctl_parse.c#L815-L827",
-        "https://github.com/Hamlib/Hamlib/blob/4.6.5/tests/rigctl_parse.c#L950-L956",
-        "https://github.com/Hamlib/Hamlib/commit/9d40f9f180ee3a6a9e36149288e7b1dc87854154",
-        "https://github.com/Hamlib/Hamlib/commit/f6734ad832e63f8dfb7d7167721532bec1f492f6",
-        "https://github.com/Hamlib/Hamlib/pull/1984",
-        "https://github.com/Hamlib/Hamlib/releases/tag/4.7.0",
-        "https://www.vulncheck.com/advisories/hamlib-before-4.7.0-stack-based-buffer-overflow-via-rigctld-rigctl-parse"
-      ],
-      "fetched": "2026-12-22T12:31:20Z"
-    },
-    {
-      "id": "cve:CVE-2026-157252",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-157252",
-      "status": "Deferred",
-      "published": "2026-12-22T12:19:24.143",
-      "last_modified": "2026-12-22T12:19:24.303",
-      "cvss": 9.3,
-      "severity": "CRITICAL",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-121"
-      ],
-      "cpes": [],
-      "description": "Hamlib before 4.7.0 contains a stack-based buffer overflow vulnerability in rotctl_parse() that allows remote unauthenticated attackers to overwrite the rotctld stack via unbounded scanf reads. Attackers can send an overlong whitespace-free command argument to the rotctld TCP port, overflowing 128-byte buffers to crash the daemon or potentially execute code.",
-      "exploited": [],
-      "references": [
-        "https://github.com/Hamlib/Hamlib/blob/4.6.5/tests/rotctl_parse.c#L782-L786",
-        "https://github.com/Hamlib/Hamlib/commit/330b7912167497a92e5db0ca89080be30a5be7e3",
-        "https://github.com/Hamlib/Hamlib/pull/1984",
-        "https://github.com/Hamlib/Hamlib/releases/tag/4.7.0",
-        "https://www.vulncheck.com/advisories/hamlib-before-4.7.0-stack-based-buffer-overflow-via-rotctld-rotctl-parse"
-      ],
-      "fetched": "2026-12-22T12:31:20Z"
-    },
-    {
-      "id": "cve:CVE-2026-157253",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-157253",
-      "status": "Deferred",
-      "published": "2026-12-22T12:19:24.340",
-      "last_modified": "2026-12-22T12:19:24.507",
-      "cvss": 9.3,
-      "severity": "CRITICAL",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-121"
-      ],
-      "cpes": [],
-      "description": "Hamlib before 4.7.0 contains a stack-based buffer overflow vulnerability in ampctl_parse() that allows remote unauthenticated attackers to overwrite stack memory via unbounded scanf reads. Attackers connected to the ampctld TCP port can send overlong whitespace-free arguments exceeding the 128-byte arg buffers to crash the daemon or potentially execute code.",
-      "exploited": [],
-      "references": [
-        "https://github.com/Hamlib/Hamlib/blob/4.6.5/tests/ampctl_parse.c#L706-L710",
-        "https://github.com/Hamlib/Hamlib/commit/de5087f57a715b75cb9f4131e9321ae2709218d3",
-        "https://github.com/Hamlib/Hamlib/pull/1984",
-        "https://github.com/Hamlib/Hamlib/releases/tag/4.7.0",
-        "https://www.vulncheck.com/advisories/hamlib-before-4.7.0-stack-based-buffer-overflow-via-ampctl-parse-in-ampctld"
-      ],
-      "fetched": "2026-12-22T12:31:20Z"
-    },
-    {
       "id": "cve:CVE-2026-156354",
       "type": "cve",
       "source": "NVD",
@@ -2729,6 +2554,29 @@
         "https://www.vulncheck.com/advisories/ovos-tts-plugin-cotovia-before-0.5-1a1-os-command-injection-via-get-tts"
       ],
       "fetched": "2026-12-22T23:31:31Z"
+    },
+    {
+      "id": "cve:CVE-2026-123821",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-123821",
+      "status": "Received",
+      "published": "2026-12-23T12:18:17.457",
+      "last_modified": "2026-12-23T12:18:17.457",
+      "cvss": 9.2,
+      "severity": "CRITICAL",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-259",
+        "CWE-912"
+      ],
+      "cpes": [],
+      "description": "DRIMO CMS provides an alternative method of gaining access to the system. The functionality is executed every time a login attempt fails. It takes the form of a hard-coded login and password that always grant access to the system. A remote unauthenticated attacker who obtains or guesses these credentials can log in, take full control of the system and access all data stored on it.\n\n\nProduct is in End Of Life phase and will not receive any updates.",
+      "exploited": [],
+      "references": [
+        "https://cert.pl/posts/2026/12/CVE-2026-123821"
+      ],
+      "fetched": "2026-12-23T12:31:21Z"
     },
     {
       "id": "cve:CVE-2026-154499",
@@ -3670,28 +3518,6 @@
       "fetched": "2026-12-23T07:31:34Z"
     },
     {
-      "id": "cve:CVE-2026-95466",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-95466",
-      "status": "Received",
-      "published": "2026-12-22T05:20:10.250",
-      "last_modified": "2026-12-22T12:19:25.600",
-      "cvss": 8.8,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-1188"
-      ],
-      "cpes": [],
-      "description": "In ProcessReceiveSecurity of src/core/mac/mac.cpp, there is a possible authentication bypass due to an insecure default all-zero Key Encryption Key (KEK) accepted for IEEE 802.15.4 KeyIdMode0 frames without checking whether commissioning is active or the KEK is set. This could lead to adjacent network escalation of privilege onto the Thread mesh with no additional execution privileges needed. User interaction is not needed for exploitation.",
-      "exploited": [],
-      "references": [
-        "https://support.google.com/product-documentation/answer/19043319"
-      ],
-      "fetched": "2026-12-22T12:31:20Z"
-    },
-    {
       "id": "cve:CVE-2026-67470",
       "type": "cve",
       "source": "NVD",
@@ -4357,111 +4183,79 @@
       "fetched": "2026-12-23T08:31:17Z"
     },
     {
-      "id": "cve:CVE-2025-71487",
+      "id": "cve:CVE-2026-123822",
       "type": "cve",
       "source": "NVD",
-      "cve_id": "CVE-2025-71487",
+      "cve_id": "CVE-2026-123822",
       "status": "Received",
-      "published": "2026-12-22T12:19:16.647",
-      "last_modified": "2026-12-22T12:19:16.647",
+      "published": "2026-12-23T12:18:18.287",
+      "last_modified": "2026-12-23T12:18:18.287",
       "cvss": 8.7,
       "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
       "cwe": [
-        "CWE-125"
+        "CWE-209"
       ],
       "cpes": [],
-      "description": "Qicosmos iguana before 1.2.0 contains an out-of-bounds read vulnerability in can_follow_number() and is_numeric() caused by sign-extending signed char lookup table indexes. Attackers can supply JSON with a byte of 0x80 or above following a number, parsed via iguana::from_json(), to trigger a wild read that crashes the application.",
+      "description": "DRIMO CMS is vulnerable to SQL injection in the admin panel endpoint. Due to lack of proper input neutralization, the application returns detailed information when it encounters an SQL error. An unauthenticated remote attacker can abuse this mechanism to perform error-based SQL injection by deliberately crafting erroneous SQL queries so that the server returns the desired information in the error message (e.g., the database server version).\n\n\n\nProduct is in End Of Life phase and will not receive any updates.",
       "exploited": [],
       "references": [
-        "https://github.com/qicosmos/iguana/blob/1.1.0/iguana/json_reader.hpp#L81-L92",
-        "https://github.com/qicosmos/iguana/blob/1.1.0/iguana/json_util.hpp#L193-L238",
-        "https://github.com/qicosmos/iguana/commit/4d0fe86add0783b9edaaaa5b645d5d35ad8bf949",
-        "https://github.com/qicosmos/iguana/issues/368",
-        "https://github.com/qicosmos/iguana/releases/tag/1.2.0",
-        "https://www.vulncheck.com/advisories/iguana-before-1.2.0-out-of-bounds-read-via-can-follow-number"
+        "https://cert.pl/posts/2026/12/CVE-2026-123821"
       ],
-      "fetched": "2026-12-22T12:31:20Z"
+      "fetched": "2026-12-23T12:31:21Z"
     },
     {
-      "id": "cve:CVE-2025-71504",
+      "id": "cve:CVE-2026-158714",
       "type": "cve",
       "source": "NVD",
-      "cve_id": "CVE-2025-71504",
+      "cve_id": "CVE-2026-158714",
       "status": "Received",
-      "published": "2026-12-22T12:19:17.767",
-      "last_modified": "2026-12-22T12:19:17.767",
+      "published": "2026-12-23T12:18:19.740",
+      "last_modified": "2026-12-23T12:18:19.740",
       "cvss": 8.7,
       "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
       "cwe": [
-        "CWE-127"
+        "CWE-863"
       ],
       "cpes": [],
-      "description": "Qicosmos iguana before 1.2.0 contains a buffer under-read vulnerability in yaml_skip_till() in iguana/yaml_util.hpp that reads *(it - 2) without bounds checking. Attackers can supply a YAML document with ':' at the first key position to iguana::from_yaml() to trigger a heap read before the buffer, crashing the application.",
+      "description": "Magic before 24.5.15 contains an incorrect authorization vulnerability in the Hyperlambda sandbox whitelist that allows authenticated users to reach the magic system database through database connect slots. Attackers can rewrite a row in the scheduler's tasks table, which Scheduler.ExecuteTaskAsync() later evaluates with the whitelist skipped, executing unrestricted Hyperlambda with server authority.",
       "exploited": [],
       "references": [
-        "https://github.com/qicosmos/iguana/blob/1.1.0/iguana/yaml_reader.hpp#L549-L554",
-        "https://github.com/qicosmos/iguana/blob/1.1.0/iguana/yaml_util.hpp#L50-L86",
-        "https://github.com/qicosmos/iguana/commit/4d0fe86add0783b9edaaaa5b645d5d35ad8bf949",
-        "https://github.com/qicosmos/iguana/issues/370",
-        "https://github.com/qicosmos/iguana/releases/tag/1.2.0",
-        "https://www.vulncheck.com/advisories/qicosmos-iguana-before-1.2.0-buffer-under-read-via-yaml-skip-till"
+        "https://github.com/polterguy/magic/blob/v24.5.11/plugins/magic.lambda.scheduler/magic.lambda.scheduler/services/Scheduler.cs#L433-L449",
+        "https://github.com/polterguy/magic/commit/b338bcedc4f9e32fcf9a6c57b177239c8c16b9e7",
+        "https://github.com/polterguy/magic/commit/e5e2ce09240a2de2926ccc1f386072416d15c25a",
+        "https://github.com/polterguy/magic/pull/504",
+        "https://github.com/polterguy/magic/releases/tag/v24.5.15",
+        "https://www.vulncheck.com/advisories/magic-before-24.5.15-sandbox-escape-via-scheduler-tasks-table"
       ],
-      "fetched": "2026-12-22T12:31:20Z"
+      "fetched": "2026-12-23T12:31:21Z"
     },
     {
-      "id": "cve:CVE-2025-71505",
+      "id": "cve:CVE-2026-158720",
       "type": "cve",
       "source": "NVD",
-      "cve_id": "CVE-2025-71505",
-      "status": "Received",
-      "published": "2026-12-22T12:19:17.967",
-      "last_modified": "2026-12-22T12:19:17.967",
+      "cve_id": "CVE-2026-158720",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-23T12:18:20.703",
+      "last_modified": "2026-12-23T12:18:20.867",
       "cvss": 8.7,
       "severity": "HIGH",
       "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
       "cwe": [
-        "CWE-125"
+        "CWE-674"
       ],
       "cpes": [],
-      "description": "iguana before 1.2.0 contains an out-of-bounds read vulnerability in parse_escape_str() and yaml_parse_value() in iguana/yaml_reader.hpp that fail to check iterator bounds and quoted scalar length. Attackers can supply a YAML document with a crafted quoted string, such as a lone double quote, to iguana::from_yaml() to trigger a heap read past the input buffer and crash the application.",
+      "description": "valkey-search 1.1.0 through 1.3.0 contains an uncontrolled recursion vulnerability in src/expr/expr.cc that allows clients to crash valkey-server by sending long operator chains. Attackers can submit FT.AGGREGATE APPLY or FILTER expressions with many chained additions, bypassing the search.query-string-depth limit and exhausting the stack to cause a segmentation fault.",
       "exploited": [],
       "references": [
-        "https://github.com/qicosmos/iguana/blob/1.1.0/iguana/yaml_reader.hpp#L146-L180",
-        "https://github.com/qicosmos/iguana/blob/1.1.0/iguana/yaml_reader.hpp#L32-L83",
-        "https://github.com/qicosmos/iguana/commit/4d0fe86add0783b9edaaaa5b645d5d35ad8bf949",
-        "https://github.com/qicosmos/iguana/issues/371",
-        "https://github.com/qicosmos/iguana/releases/tag/1.2.0",
-        "https://www.vulncheck.com/advisories/iguana-before-1.2.0-out-of-bounds-read-via-parse-escape-str-in-yaml-reader-hpp"
+        "https://github.com/valkey-io/valkey-search/blob/1.3.0/src/expr/expr.cc#L385-L425",
+        "https://github.com/valkey-io/valkey-search/blob/1.3.0/src/expr/expr.cc#L516-L563",
+        "https://github.com/valkey-io/valkey-search/blob/1.3.0/src/expr/expr.cc#L597-L601",
+        "https://github.com/valkey-io/valkey-search/pull/1833",
+        "https://www.vulncheck.com/advisories/valkey-search-1.1.0-through-1.3.0-denial-of-service-via-expression-operator-recursion"
       ],
-      "fetched": "2026-12-22T12:31:20Z"
-    },
-    {
-      "id": "cve:CVE-2026-157255",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-157255",
-      "status": "Received",
-      "published": "2026-12-22T12:19:25.047",
-      "last_modified": "2026-12-22T12:19:25.047",
-      "cvss": 8.7,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-835"
-      ],
-      "cpes": [],
-      "description": "Iguana before 1.2.0 contains an infinite loop vulnerability in yaml_skip_till() that allows remote attackers to hang parsing by supplying a '#' not preceded by a space. Attackers can submit crafted YAML such as 'm#sg: 1' to applications using iguana::from_yaml() to spin the parsing thread at 100% CPU, causing denial of service.",
-      "exploited": [],
-      "references": [
-        "https://github.com/qicosmos/iguana/blob/1.1.0/iguana/yaml_util.hpp#L51-L77",
-        "https://github.com/qicosmos/iguana/commit/4d0fe86add0783b9edaaaa5b645d5d35ad8bf949",
-        "https://github.com/qicosmos/iguana/pull/378",
-        "https://github.com/qicosmos/iguana/releases/tag/1.2.0",
-        "https://www.vulncheck.com/advisories/iguana-before-1.2.0-infinite-loop-via-in-yaml-skip-till"
-      ],
-      "fetched": "2026-12-22T12:31:20Z"
+      "fetched": "2026-12-23T12:31:21Z"
     },
     {
       "id": "cve:CVE-2026-130409",
@@ -6865,28 +6659,6 @@
       "fetched": "2026-12-23T10:31:24Z"
     },
     {
-      "id": "cve:CVE-2026-154712",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-154712",
-      "status": "Received",
-      "published": "2026-12-22T12:19:20.983",
-      "last_modified": "2026-12-22T12:19:20.983",
-      "cvss": 8.3,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-23"
-      ],
-      "cpes": [],
-      "description": "Joomla Extension - kubik-rubik.de - Path traversal in image deletion allows unauthenticated file deletion in EBR - Easybook Reloaded extension 6.1.0.0-6.1.1.0 - The entry save deleted the file named in a request parameter below the image folder of the extension without restricting the path and without comparing it with the image stored for the entry. On sites where the image folder exists, this allowed users who may add entries, by default unauthenticated visitors, to delete files outside that folder. Fixed in version 6.1.1.1.",
-      "exploited": [],
-      "references": [
-        "https://kubik-rubik.de/ebr-easybook-reloaded"
-      ],
-      "fetched": "2026-12-22T12:31:20Z"
-    },
-    {
       "id": "cve:CVE-2026-157324",
       "type": "cve",
       "source": "NVD",
@@ -8019,29 +7791,6 @@
       ],
       "fetched": "2026-12-23T10:31:24Z",
       "changes": "416baaa9-dc9f-4396-8d5f-8c081fb06d67 CVE Modified: added Affected, Reference"
-    },
-    {
-      "id": "cve:CVE-2026-157208",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-157208",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-22T12:19:23.253",
-      "last_modified": "2026-12-22T12:19:23.410",
-      "cvss": 7.8,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-119"
-      ],
-      "cpes": [],
-      "description": "A flaw was found in ImageMagick. This issue is an incomplete fix for CVE-2026-116149. A prior remediation for a stack-based buffer overflow in the handling of bzip2 compressed images did not include the prerequisite error-recording logic required for the status guard to take effect. As a result, crafted bzip2-compressed images can still overwrite stack memory during decoding, leading to memory corruption or a Denial of Service (DoS).",
-      "exploited": [],
-      "references": [
-        "https://access.redhat.com/security/cve/CVE-2026-157208",
-        "https://bugzilla.redhat.com/show_bug.cgi?id=2604747"
-      ],
-      "fetched": "2026-12-22T12:31:20Z"
     },
     {
       "id": "cve:CVE-2026-132203",
@@ -13219,6 +12968,32 @@
       "fetched": "2026-12-23T06:31:19Z"
     },
     {
+      "id": "cve:CVE-2026-158713",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-158713",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-23T12:18:19.533",
+      "last_modified": "2026-12-23T12:18:19.700",
+      "cvss": 7.1,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-863"
+      ],
+      "cpes": [],
+      "description": "SeaweedFS through 4.59 contains an incorrect authorization vulnerability in S3 object retention and legal hold that accepts COMPLIANCE retention on versioned buckets lacking Object Lock configuration. Authenticated S3 identities with bucket write access can delete object versions reported as under COMPLIANCE retention or legal hold because enforceObjectLockProtections() skips checks.",
+      "exploited": [],
+      "references": [
+        "https://github.com/seaweedfs/seaweedfs/blob/4.59/weed/s3api/s3api_object_retention.go#L612-L627",
+        "https://github.com/seaweedfs/seaweedfs/blob/4.59/weed/s3api/s3api_object_retention.go#L706-L737",
+        "https://github.com/seaweedfs/seaweedfs/commit/5f2f5477bf27eac1c26f44ae5a0c61ad7c0f8fcc",
+        "https://github.com/seaweedfs/seaweedfs/pull/14140",
+        "https://www.vulncheck.com/advisories/seaweedfs-through-4.59-unenforced-retention-and-legal-hold-on-versioning-only-buckets"
+      ],
+      "fetched": "2026-12-23T12:31:21Z"
+    },
+    {
       "id": "cve:CVE-2026-157267",
       "type": "cve",
       "source": "NVD",
@@ -15193,8 +14968,8 @@
     }
   ],
   "counts": {
-    "news": 79,
-    "cve": 521,
+    "news": 74,
+    "cve": 515,
     "osv": 18
   },
   "briefings": []
