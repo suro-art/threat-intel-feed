@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T01:16:03Z",
+  "generated": "2026-12-23T01:31:42Z",
   "window_hours": 24,
   "news": [
     {
@@ -2114,87 +2114,6 @@
       "fetched": "2026-12-22T23:31:31Z"
     },
     {
-      "id": "cve:CVE-2026-156587",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-156587",
-      "status": "Deferred",
-      "published": "2026-12-22T01:18:08.230",
-      "last_modified": "2026-12-22T01:18:08.457",
-      "cvss": 9.3,
-      "severity": "CRITICAL",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-259",
-        "CWE-798"
-      ],
-      "cpes": [],
-      "description": "A vulnerability was identified in TRENDnet TV-IP121W 1.1.1 Build 36. This impacts an unknown function. Such manipulation leads to hard-coded credentials. The attack may be performed from remote. The exploit is publicly available and might be used.",
-      "exploited": [],
-      "references": [
-        "https://github.com/Zimo-666/cves/tree/main/trendnet-tv-ip121w/01-hardcoded-maker-account",
-        "https://vuldb.com/cve/CVE-2026-156587",
-        "https://vuldb.com/submit/1143723",
-        "https://vuldb.com/vuln/462549",
-        "https://vuldb.com/vuln/462549/cti"
-      ],
-      "fetched": "2026-12-22T01:31:14Z"
-    },
-    {
-      "id": "cve:CVE-2026-156588",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-156588",
-      "status": "Deferred",
-      "published": "2026-12-22T01:18:08.493",
-      "last_modified": "2026-12-22T01:18:08.720",
-      "cvss": 9.3,
-      "severity": "CRITICAL",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-77",
-        "CWE-78"
-      ],
-      "cpes": [],
-      "description": "A security flaw has been discovered in TRENDnet TEW-751DR 1.03B03. Affected is the function genacgi_main of the file /htdocs/cgibin of the component UPnP Event Handler. Performing a manipulation of the argument service results in os command injection. It is possible to initiate the attack remotely. The exploit has been released to the public and may be used for attacks.",
-      "exploited": [],
-      "references": [
-        "https://github.com/Zimo-666/cves/tree/main/trendnet-tew-751dr/01-upnp-gena-cgi-command-injection",
-        "https://vuldb.com/cve/CVE-2026-156588",
-        "https://vuldb.com/submit/1143731",
-        "https://vuldb.com/vuln/462550",
-        "https://vuldb.com/vuln/462550/cti"
-      ],
-      "fetched": "2026-12-22T01:31:14Z"
-    },
-    {
-      "id": "cve:CVE-2026-156589",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-156589",
-      "status": "Deferred",
-      "published": "2026-12-22T01:18:08.760",
-      "last_modified": "2026-12-22T01:18:09.083",
-      "cvss": 9.3,
-      "severity": "CRITICAL",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-119",
-        "CWE-121"
-      ],
-      "cpes": [],
-      "description": "A weakness has been identified in TRENDnet TV-IP751WIC 1.03.03. Affected by this vulnerability is the function landap_authentication of the file /bin/lanconfig. Executing a manipulation can lead to stack-based buffer overflow. It is possible to launch the attack remotely. The exploit has been made available to the public and could be used for attacks.",
-      "exploited": [],
-      "references": [
-        "https://github.com/Zimo-666/cves/tree/main/trendnet-tv-ip751wic/01-landap-auth-base64-stack-overflow",
-        "https://vuldb.com/cve/CVE-2026-156589",
-        "https://vuldb.com/submit/1143734",
-        "https://vuldb.com/vuln/462551",
-        "https://vuldb.com/vuln/462551/cti"
-      ],
-      "fetched": "2026-12-22T01:31:14Z"
-    },
-    {
       "id": "cve:CVE-2026-156590",
       "type": "cve",
       "source": "NVD",
@@ -3512,6 +3431,34 @@
       "fetched": "2026-12-23T00:31:19Z"
     },
     {
+      "id": "cve:CVE-2026-137584",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-137584",
+      "status": "Deferred",
+      "published": "2026-11-26T14:17:27.067",
+      "last_modified": "2026-12-23T01:18:04.013",
+      "cvss": 9.1,
+      "severity": "CRITICAL",
+      "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-287"
+      ],
+      "cpes": [],
+      "description": "Twenty before 2.50.0 in multi-workspace mode contains an authentication bypass vulnerability in the signUp GraphQL mutation that leaks plaintext personalInviteToken values for pending invitations. Unauthenticated attackers can register a known invitee's email, take the leaked token, and submit it to signUpInWorkspace to join workspaces with the invited role, including Admin.",
+      "exploited": [],
+      "references": [
+        "https://github.com/twentyhq/twenty/blob/5d39928bbfdca0f14b369c6a1db33118151b1074/packages/twenty-server/src/engine/core-modules/auth/auth.resolver.ts#L511-L575",
+        "https://github.com/twentyhq/twenty/blob/5d39928bbfdca0f14b369c6a1db33118151b1074/packages/twenty-server/src/engine/core-modules/user-workspace/user-workspace.service.ts#L437-L463",
+        "https://github.com/twentyhq/twenty/commit/2ec0a84dfe83d73885eb915a2585b409346974d5",
+        "https://github.com/twentyhq/twenty/releases/tag/twenty/v2.50.0",
+        "https://github.com/twentyhq/twenty/security/advisories/GHSA-m4vm-35cw-44rq",
+        "https://www.vulncheck.com/advisories/twenty-through-2.63.0-invitation-takeover-via-unauthenticated-signup-mutation"
+      ],
+      "fetched": "2026-12-23T01:31:42Z",
+      "changes": "disclosure CVE Modified: changed description; added Affected, Reference"
+    },
+    {
       "id": "cve:CVE-2026-118856",
       "type": "cve",
       "source": "NVD",
@@ -3964,6 +3911,34 @@
         "https://www.vulncheck.com/advisories/f-prime-4.3.0-through-4.4.2-path-traversal-via-cfdp-metadata-pdu-filename"
       ],
       "fetched": "2026-12-23T00:31:19Z"
+    },
+    {
+      "id": "cve:CVE-2026-134081",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-134081",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:22:16.307",
+      "last_modified": "2026-12-23T01:21:42.630",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-89"
+      ],
+      "cpes": [
+        "microsoft:sql_server_2017",
+        "microsoft:sql_server_2019",
+        "microsoft:sql_server_2022",
+        "microsoft:sql_server_2025"
+      ],
+      "description": "Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an authorized attacker to elevate privileges over a network.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134081"
+      ],
+      "fetched": "2026-12-23T01:31:42Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
       "id": "cve:CVE-2026-157033",
@@ -4658,30 +4633,6 @@
         "https://www.vulncheck.com/advisories/zip-a-folder-2.0.0-before-7.0.1-path-traversal-via-collectglobentries-glob-pattern"
       ],
       "fetched": "2026-12-23T00:31:19Z"
-    },
-    {
-      "id": "cve:CVE-2026-138610",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-138610",
-      "status": "Deferred",
-      "published": "2026-12-22T01:18:07.603",
-      "last_modified": "2026-12-22T01:18:07.710",
-      "cvss": 8.7,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-36",
-        "CWE-73"
-      ],
-      "cpes": [],
-      "description": "An arbitrary file read vulnerability in the resource-serving servlets of openEQUELLA before 2026.2.0 allows unauthenticated remote attackers to read any file accessible to the openEQUELLA service account, including database credentials and filestore contents. The attack uses a request path containing an absolute URL, such as a file: URL, sent to the /p/r/ resource endpoint or the /icons/ endpoint.",
-      "exploited": [],
-      "references": [
-        "https://github.com/openequella/openEQUELLA/security/advisories/GHSA-rh4q-96rx-w55f",
-        "https://openequella.github.io/guides/"
-      ],
-      "fetched": "2026-12-22T01:31:14Z"
     },
     {
       "id": "cve:CVE-2026-157026",
@@ -6339,34 +6290,6 @@
         "https://www.vulncheck.com/advisories/sglang-through-1.0.1-denial-of-service-via-input-embeds-on-qwen3-vl-models"
       ],
       "fetched": "2026-12-22T23:31:31Z"
-    },
-    {
-      "id": "cve:CVE-2026-156586",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-156586",
-      "status": "Deferred",
-      "published": "2026-12-22T01:18:07.983",
-      "last_modified": "2026-12-22T01:18:08.200",
-      "cvss": 8.6,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-119",
-        "CWE-121"
-      ],
-      "cpes": [],
-      "description": "A vulnerability was determined in TOTOLINK A3700R 9.1.2u.6322_20220609. This affects the function setWiFiScheduleCfg of the file /www/cgi-bin/cstecgi.cgi. This manipulation causes stack-based buffer overflow. The attack is possible to be carried out remotely. The exploit has been publicly disclosed and may be utilized.",
-      "exploited": [],
-      "references": [
-        "https://hackmd.io/3GCsP6nHSgq6LoB66epw8w",
-        "https://vuldb.com/cve/CVE-2026-156586",
-        "https://vuldb.com/submit/1143184",
-        "https://vuldb.com/vuln/462548",
-        "https://vuldb.com/vuln/462548/cti",
-        "https://www.totolink.net/"
-      ],
-      "fetched": "2026-12-22T01:31:14Z"
     },
     {
       "id": "cve:CVE-2026-156591",
@@ -14131,7 +14054,7 @@
   ],
   "counts": {
     "news": 81,
-    "cve": 477,
+    "cve": 474,
     "osv": 19
   },
   "briefings": []
