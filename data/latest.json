@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T13:01:31Z",
+  "generated": "2026-12-23T13:15:59Z",
   "window_hours": 24,
   "news": [
     {
@@ -230,20 +230,6 @@
       "exploited": [],
       "tags": [],
       "fetched": "2026-12-23T13:01:31Z"
-    },
-    {
-      "id": "news:b46664be596f564e",
-      "type": "news",
-      "source": "ReversingLabs",
-      "title": "Threat Hunters Notebook: How ‘Stack Strings’ Work",
-      "url": "https://www.reversinglabs.com/blog/threat-hunters-notebook-how-stack-strings-work",
-      "published": "2026-12-31T16:00:00Z",
-      "summary": "A common defense evasion technique known as “stack strings” obfuscates the characters of a string the malware needs to use. Here’s how it works.",
-      "exploited": [],
-      "tags": [
-        "Threat Research"
-      ],
-      "fetched": "2026-12-22T13:01:47Z"
     },
     {
       "id": "news:78e706891e97a516",
@@ -3552,6 +3538,36 @@
         "https://www.wordfence.com/threat-intel/vulnerabilities/id/0cd9c6ba-606a-4337-b1e0-5dd95c67b1c5?source=cve"
       ],
       "fetched": "2026-12-23T07:31:34Z"
+    },
+    {
+      "id": "cve:CVE-2026-129193",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-129193",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:21:11.460",
+      "last_modified": "2026-12-23T13:15:05.947",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-122",
+        "CWE-822"
+      ],
+      "cpes": [
+        "microsoft:windows_11_24h2",
+        "microsoft:windows_11_25h2",
+        "microsoft:windows_11_26h1",
+        "microsoft:windows_11_26h2",
+        "microsoft:windows_server_2025"
+      ],
+      "description": "Heap-based buffer overflow in Console Window Host allows an authorized attacker to elevate privileges locally.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-129193"
+      ],
+      "fetched": "2026-12-23T13:15:59Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
       "id": "cve:CVE-2026-67470",
@@ -10417,6 +10433,42 @@
       "fetched": "2026-12-23T09:31:21Z"
     },
     {
+      "id": "cve:CVE-2026-129197",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-129197",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:21:12.233",
+      "last_modified": "2026-12-23T13:11:16.480",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:C/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-416"
+      ],
+      "cpes": [
+        "microsoft:windows_10_1607",
+        "microsoft:windows_10_1809",
+        "microsoft:windows_10_21h2",
+        "microsoft:windows_10_22h2",
+        "microsoft:windows_11_24h2",
+        "microsoft:windows_11_25h2",
+        "microsoft:windows_11_26h1",
+        "microsoft:windows_11_26h2",
+        "microsoft:windows_server_2016",
+        "microsoft:windows_server_2019",
+        "microsoft:windows_server_2022",
+        "microsoft:windows_server_2025"
+      ],
+      "description": "No cwe for this issue in Windows Hyper-V allows an authorized attacker to execute code locally.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-129197"
+      ],
+      "fetched": "2026-12-23T13:15:59Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
       "id": "cve:CVE-2026-125632",
       "type": "cve",
       "source": "NVD",
@@ -13729,6 +13781,38 @@
       "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
+      "id": "cve:CVE-2026-129194",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-129194",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:21:11.637",
+      "last_modified": "2026-12-23T13:12:59.423",
+      "cvss": 7.0,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-122"
+      ],
+      "cpes": [
+        "microsoft:windows_10_1607",
+        "microsoft:windows_10_1809",
+        "microsoft:windows_10_21h2",
+        "microsoft:windows_10_22h2",
+        "microsoft:windows_11_24h2",
+        "microsoft:windows_11_25h2",
+        "microsoft:windows_11_26h1",
+        "microsoft:windows_11_26h2"
+      ],
+      "description": "Heap-based buffer overflow in Windows Mobile Broadband allows an authorized attacker to elevate privileges locally.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-129194"
+      ],
+      "fetched": "2026-12-23T13:15:59Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
       "id": "cve:CVE-2026-154958",
       "type": "cve",
       "source": "NVD",
@@ -15004,8 +15088,8 @@
     }
   ],
   "counts": {
-    "news": 77,
-    "cve": 515,
+    "news": 76,
+    "cve": 518,
     "osv": 18
   },
   "briefings": []
