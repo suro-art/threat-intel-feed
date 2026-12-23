@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T01:31:42Z",
+  "generated": "2026-12-23T01:46:04Z",
   "window_hours": 24,
   "news": [
     {
@@ -10111,6 +10111,34 @@
       "fetched": "2026-12-23T00:31:19Z"
     },
     {
+      "id": "cve:CVE-2026-134093",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-134093",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:22:18.237",
+      "last_modified": "2026-12-23T01:40:39.880",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-89"
+      ],
+      "cpes": [
+        "microsoft:sql_server_2017",
+        "microsoft:sql_server_2019",
+        "microsoft:sql_server_2022",
+        "microsoft:sql_server_2025"
+      ],
+      "description": "Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an authorized attacker to elevate privileges over a network.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134093"
+      ],
+      "fetched": "2026-12-23T01:46:04Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
       "id": "cve:CVE-2026-140449",
       "type": "cve",
       "source": "NVD",
@@ -12738,6 +12766,34 @@
       "fetched": "2026-12-22T23:31:31Z"
     },
     {
+      "id": "cve:CVE-2026-134091",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-134091",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:22:17.883",
+      "last_modified": "2026-12-23T01:33:01.770",
+      "cvss": 7.0,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-379"
+      ],
+      "cpes": [
+        "microsoft:sql_server_2017",
+        "microsoft:sql_server_2019",
+        "microsoft:sql_server_2022",
+        "microsoft:sql_server_2025"
+      ],
+      "description": "Creation of temporary file in directory with insecure permissions in SQL Server allows an authorized attacker to elevate privileges locally.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134091"
+      ],
+      "fetched": "2026-12-23T01:46:04Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
       "id": "cve:CVE-2026-86572",
       "type": "cve",
       "source": "NVD",
@@ -14054,7 +14110,7 @@
   ],
   "counts": {
     "news": 81,
-    "cve": 474,
+    "cve": 476,
     "osv": 19
   },
   "briefings": []
