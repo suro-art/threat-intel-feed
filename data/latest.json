@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T20:46:04Z",
+  "generated": "2026-12-23T21:01:30Z",
   "window_hours": 24,
   "news": [
     {
@@ -430,6 +430,20 @@
       "exploited": [],
       "tags": [],
       "fetched": "2026-12-23T20:46:04Z"
+    },
+    {
+      "id": "news:8d6fb431b6771e50",
+      "type": "news",
+      "source": "BleepingComputer",
+      "title": "Casio says Yotpo breach exposed 1.35 million customer records",
+      "url": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
+      "published": "2026-12-23T20:56:29Z",
+      "summary": "Casio confirmed that a data breach at its third-party service provider Yotpo exposed information belonging to its customers. [...]",
+      "exploited": [],
+      "tags": [
+        "Security"
+      ],
+      "fetched": "2026-12-23T21:01:30Z"
     },
     {
       "id": "news:adbbcc69c2d9c881",
@@ -5215,6 +5229,42 @@
       "fetched": "2026-12-23T20:31:20Z"
     },
     {
+      "id": "cve:CVE-2026-145330",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-145330",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:24:00.920",
+      "last_modified": "2026-12-23T21:01:16.747",
+      "cvss": 8.2,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-416"
+      ],
+      "cpes": [
+        "microsoft:windows_10_1607",
+        "microsoft:windows_10_1809",
+        "microsoft:windows_10_21h2",
+        "microsoft:windows_10_22h2",
+        "microsoft:windows_11_24h2",
+        "microsoft:windows_11_25h2",
+        "microsoft:windows_11_26h1",
+        "microsoft:windows_11_26h2",
+        "microsoft:windows_server_2016",
+        "microsoft:windows_server_2019",
+        "microsoft:windows_server_2022",
+        "microsoft:windows_server_2025"
+      ],
+      "description": "Use after free in Windows Hyper-V allows an authorized attacker to elevate privileges locally.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145330"
+      ],
+      "fetched": "2026-12-23T21:01:30Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
       "id": "cve:CVE-2026-158233",
       "type": "cve",
       "source": "NVD",
@@ -6102,72 +6152,6 @@
         "https://bugzilla.redhat.com/show_bug.cgi?id=2605543"
       ],
       "fetched": "2026-12-23T18:31:36Z"
-    },
-    {
-      "id": "cve:CVE-2026-124127",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-124127",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:20:10.870",
-      "last_modified": "2026-12-22T20:35:11.810",
-      "cvss": 7.8,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-122"
-      ],
-      "cpes": [
-        "microsoft:windows_10_1809",
-        "microsoft:windows_10_21h2",
-        "microsoft:windows_10_22h2",
-        "microsoft:windows_11_24h2",
-        "microsoft:windows_11_25h2",
-        "microsoft:windows_11_26h1",
-        "microsoft:windows_11_26h2",
-        "microsoft:windows_server_2019",
-        "microsoft:windows_server_2022",
-        "microsoft:windows_server_2025"
-      ],
-      "description": "Heap-based buffer overflow in Windows Connected Devices Platform Service allows an authorized attacker to elevate privileges locally.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124127"
-      ],
-      "fetched": "2026-12-22T20:46:09Z"
-    },
-    {
-      "id": "cve:CVE-2026-137226",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-137226",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:23:06.920",
-      "last_modified": "2026-12-22T20:44:26.790",
-      "cvss": 7.8,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-285"
-      ],
-      "cpes": [
-        "microsoft:windows_10_1809",
-        "microsoft:windows_10_21h2",
-        "microsoft:windows_10_22h2",
-        "microsoft:windows_11_24h2",
-        "microsoft:windows_11_25h2",
-        "microsoft:windows_11_26h1",
-        "microsoft:windows_11_26h2",
-        "microsoft:windows_server_2019",
-        "microsoft:windows_server_2022",
-        "microsoft:windows_server_2025"
-      ],
-      "description": "Incorrect check of function return value in Windows Storage allows an authorized attacker to elevate privileges locally.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-137226"
-      ],
-      "fetched": "2026-12-22T20:46:09Z"
     },
     {
       "id": "cve:CVE-2026-124124",
@@ -9202,30 +9186,6 @@
       "fetched": "2026-12-23T20:31:20Z"
     },
     {
-      "id": "cve:CVE-2026-137227",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-137227",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:23:07.110",
-      "last_modified": "2026-12-22T20:43:35.813",
-      "cvss": 7.5,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-416"
-      ],
-      "cpes": [
-        "microsoft:windows_server_2025"
-      ],
-      "description": "Use after free in Windows NVMe over Fabrics allows an unauthorized attacker to execute code over a network.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-137227"
-      ],
-      "fetched": "2026-12-22T20:46:09Z"
-    },
-    {
       "id": "cve:CVE-2026-134083",
       "type": "cve",
       "source": "NVD",
@@ -12106,19 +12066,18 @@
       "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
-      "id": "cve:CVE-2026-124128",
+      "id": "cve:CVE-2026-132563",
       "type": "cve",
       "source": "NVD",
-      "cve_id": "CVE-2026-124128",
+      "cve_id": "CVE-2026-132563",
       "status": "Analyzed",
-      "published": "2026-12-08T18:20:11.093",
-      "last_modified": "2026-12-22T20:33:59.260",
+      "published": "2026-12-08T18:22:02.537",
+      "last_modified": "2026-12-23T20:46:16.420",
       "cvss": 7.0,
       "severity": "HIGH",
       "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
       "cwe": [
-        "CWE-122",
-        "CWE-197"
+        "CWE-416"
       ],
       "cpes": [
         "microsoft:windows_10_1607",
@@ -12134,43 +12093,13 @@
         "microsoft:windows_server_2022",
         "microsoft:windows_server_2025"
       ],
-      "description": "Heap-based buffer overflow in Application Virtualization allows an authorized attacker to elevate privileges locally.",
+      "description": "Use after free in Windows Quality of Service (QoS) Packet Scheduler allows an authorized attacker to elevate privileges locally.",
       "exploited": [],
       "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124128"
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132563"
       ],
-      "fetched": "2026-12-22T20:46:09Z"
-    },
-    {
-      "id": "cve:CVE-2026-137225",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-137225",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:23:06.740",
-      "last_modified": "2026-12-22T20:45:42.183",
-      "cvss": 7.0,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-416"
-      ],
-      "cpes": [
-        "microsoft:windows_10_21h2",
-        "microsoft:windows_10_22h2",
-        "microsoft:windows_11_24h2",
-        "microsoft:windows_11_25h2",
-        "microsoft:windows_11_26h1",
-        "microsoft:windows_11_26h2",
-        "microsoft:windows_server_2022",
-        "microsoft:windows_server_2025"
-      ],
-      "description": "Use after free in Windows Background Intelligent Transfer Service (BITS) allows an authorized attacker to elevate privileges locally.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-137225"
-      ],
-      "fetched": "2026-12-22T20:46:09Z"
+      "fetched": "2026-12-23T21:01:30Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
       "id": "cve:CVE-2026-135303",
@@ -12456,8 +12385,8 @@
     }
   ],
   "counts": {
-    "news": 39,
-    "cve": 462,
+    "news": 40,
+    "cve": 459,
     "osv": 2
   },
   "briefings": []
