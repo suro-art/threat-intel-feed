@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T14:16:02Z",
+  "generated": "2026-12-23T14:31:42Z",
   "window_hours": 24,
   "news": [
     {
@@ -273,23 +273,6 @@
         "defense"
       ],
       "fetched": "2026-12-23T14:01:31Z"
-    },
-    {
-      "id": "news:346254593f63f78f",
-      "type": "news",
-      "source": "SecurityWeek",
-      "title": "Game Over: Continue?",
-      "url": "https://www.securityweek.com/game-over-continue/",
-      "published": "2026-12-22T14:30:00Z",
-      "summary": "Vulnerability discovery got cheap. Figuring out which bugs matter is pricier than ever. The post Game Over: Continue? appeared first on SecurityWeek .",
-      "exploited": [],
-      "tags": [
-        "Incident Response",
-        "Vulnerabilities",
-        "Patch",
-        "vulnerabiliites"
-      ],
-      "fetched": "2026-12-22T14:31:23Z"
     },
     {
       "id": "news:2b58a55869d5c2f8",
@@ -1385,28 +1368,49 @@
       "fetched": "2026-12-23T09:31:21Z"
     },
     {
-      "id": "cve:CVE-2026-67467",
+      "id": "cve:CVE-2026-14284",
       "type": "cve",
       "source": "NVD",
-      "cve_id": "CVE-2026-67467",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-22T14:21:18.843",
-      "last_modified": "2026-12-22T14:21:18.990",
+      "cve_id": "CVE-2026-14284",
+      "status": "Received",
+      "published": "2026-12-23T14:19:28.467",
+      "last_modified": "2026-12-23T14:19:28.467",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-94"
+      ],
+      "cpes": [],
+      "description": "A vulnerability in keras-team/keras versions prior to 3.12.3 and 3.15.0 allows for arbitrary code execution when deserializing attacker-controlled configurations using keras.Model.from_config() or keras.Sequential.from_config(). Specifically, a Lambda layer configuration that omits the 'module' key is routed to a legacy deserializer, which fails to enforce safe-mode protections. This results in the execution of marshalled Python bytecode during model graph construction. The issue arises because the safe_mode parameter defaults to None, which is treated as falsy, allowing the deserialization to proceed without safeguards. Other deserialization methods, such as keras.saving.load_model() and keras.models.model_from_json(), are not affected as they establish a SafeModeScope(True).",
+      "exploited": [],
+      "references": [
+        "https://github.com/keras-team/keras/commit/55888d3becbdbb45dc16a55b489900f911e2dde5",
+        "https://huntr.com/bounties/98fde685-0b1d-47d0-a477-805715c3de62"
+      ],
+      "fetched": "2026-12-23T14:31:42Z"
+    },
+    {
+      "id": "cve:CVE-2026-19235",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-19235",
+      "status": "Received",
+      "published": "2026-12-23T14:19:45.507",
+      "last_modified": "2026-12-23T14:19:45.507",
       "cvss": 9.8,
       "severity": "CRITICAL",
       "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
       "cwe": [
-        "CWE-502"
+        "CWE-89"
       ],
       "cpes": [],
-      "description": "NVIDIA Dynamo for Linux contains a vulnerability where an unauthenticated network attacker could cause deserialization of untrusted data. A successful exploit of this vulnerability might lead to code execution, data tampering, denial of service, and information disclosure.",
+      "description": "Improper neutralization of special elements used in an SQL command ('SQL injection') vulnerability in Mysoft Dijital Dönüşüm A.Ş. Kargo CRM allows SQL Injection.\n\nThis issue affects Kargo CRM: from 03.045 before 04.0268.",
       "exploited": [],
       "references": [
-        "https://github.com/NVIDIA/product-security/tree/main/2026/5916",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-67467",
-        "https://www.cve.org/CVERecord?id=CVE-2026-67467"
+        "https://siberguvenlik.gov.tr/guvenlik-bildirimleri/detay/tr-26-1808"
       ],
-      "fetched": "2026-12-22T14:31:23Z"
+      "fetched": "2026-12-23T14:31:42Z"
     },
     {
       "id": "cve:CVE-2026-153640",
@@ -1755,33 +1759,6 @@
       "fetched": "2026-12-22T18:31:23Z"
     },
     {
-      "id": "cve:CVE-2026-157312",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-157312",
-      "status": "Received",
-      "published": "2026-12-22T14:20:25.067",
-      "last_modified": "2026-12-22T14:20:25.067",
-      "cvss": 9.4,
-      "severity": "CRITICAL",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-190"
-      ],
-      "cpes": [],
-      "description": "Proxmox VE spiceterm before 3.4.3 contains an integer overflow in init_spiceterm() that allows users with VM.Console permission to overflow the heap by sending unclamped terminal dimensions. Attackers can send a crafted VD_AGENT_MONITORS_CONFIG message over a SPICE console to wrap the cell buffer size and execute commands as root on the host.",
-      "exploited": [],
-      "references": [
-        "https://git.proxmox.com/?p=spiceterm.git;a=blob;f=src/input.c;hb=a9c0304fa79204b0b3656a1595e947ccfce5bcb1#l644",
-        "https://git.proxmox.com/?p=spiceterm.git;a=blob;f=src/spiceterm.c;hb=a9c0304fa79204b0b3656a1595e947ccfce5bcb1#l1466",
-        "https://git.proxmox.com/?p=spiceterm.git;a=commit;h=1a4035ceb72160e2fe305219873e62e66bad511f",
-        "https://git.proxmox.com/?p=spiceterm.git;a=commit;h=e67ba3d9c8dd4e178f3c372665f53440c0c9eb0c",
-        "https://johnjean.io/advisories/proxmox-ve-hypervisor-takeover-from-console/",
-        "https://www.vulncheck.com/advisories/proxmox-ve-spiceterm-before-3.4.3-heap-overflow-via-vd-agent-monitors-config-resize"
-      ],
-      "fetched": "2026-12-22T14:31:23Z"
-    },
-    {
       "id": "cve:CVE-2026-157999",
       "type": "cve",
       "source": "NVD",
@@ -1929,244 +1906,32 @@
       "fetched": "2026-12-23T13:31:23Z"
     },
     {
-      "id": "cve:CVE-2026-157272",
+      "id": "cve:CVE-2026-158535",
       "type": "cve",
       "source": "NVD",
-      "cve_id": "CVE-2026-157272",
-      "status": "Received",
-      "published": "2026-12-22T14:20:17.270",
-      "last_modified": "2026-12-22T14:20:17.270",
-      "cvss": 9.3,
-      "severity": "CRITICAL",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-78"
-      ],
-      "cpes": [],
-      "description": "CMSSW through CMSSW_20_0_0_patch2 contains an OS command injection vulnerability in the ECAL CondDB web application's plot.php via the run parameter. Unauthenticated attackers can inject shell metacharacters that reach popen() through get_rootplot_handle() unquoted, executing commands with web server privileges.",
-      "exploited": [],
-      "references": [
-        "https://github.com/cms-sw/cmssw/blob/CMSSW_20_0_0_patch2/OnlineDB/EcalCondDB/webapp/common.php#L87-L93",
-        "https://github.com/cms-sw/cmssw/blob/CMSSW_20_0_0_patch2/OnlineDB/EcalCondDB/webapp/db_functions.php#L650-L677",
-        "https://github.com/cms-sw/cmssw/blob/CMSSW_20_0_0_patch2/OnlineDB/EcalCondDB/webapp/plot.php#L97-L109",
-        "https://github.com/cms-sw/cmssw/issues/52093",
-        "https://www.vulncheck.com/advisories/cmssw-through-cmssw-20-0-0-patch2-os-command-injection-via-ecal-conddb-plot-php"
-      ],
-      "fetched": "2026-12-22T14:31:23Z"
-    },
-    {
-      "id": "cve:CVE-2026-157275",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-157275",
+      "cve_id": "CVE-2026-158535",
       "status": "Deferred",
-      "published": "2026-12-22T14:20:17.857",
-      "last_modified": "2026-12-22T14:20:18.030",
+      "published": "2026-12-23T14:19:43.660",
+      "last_modified": "2026-12-23T14:19:43.947",
       "cvss": 9.3,
       "severity": "CRITICAL",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
       "cwe": [
-        "CWE-863"
-      ],
-      "cpes": [],
-      "description": "mcp-memory-service 10.20.0 before 11.8.2 contains an incorrect authorization vulnerability in _handle_client_credentials_grant() that issues read write tokens without validating client grant types. Unauthenticated attackers can register a client via open Dynamic Client Registration, exchange its credentials for a bearer token, and read, modify, or delete stored memories.",
-      "exploited": [],
-      "references": [
-        "https://github.com/doobidoo/mcp-memory-service/blob/v11.8.1/src/mcp_memory_service/web/oauth/authorization.py#L816-L842",
-        "https://github.com/doobidoo/mcp-memory-service/commit/abfadad4e8da99ed83afb61cf28426cd68d40a76",
-        "https://github.com/doobidoo/mcp-memory-service/releases/tag/v11.8.2",
-        "https://github.com/doobidoo/mcp-memory-service/security/advisories/GHSA-5p27-64mv-pr73",
-        "https://www.vulncheck.com/advisories/mcp-memory-service-10.20.0-before-11.8.2-authorization-bypass-via-oauth-client-credentials-grant"
-      ],
-      "fetched": "2026-12-22T14:31:23Z"
-    },
-    {
-      "id": "cve:CVE-2026-157276",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-157276",
-      "status": "Deferred",
-      "published": "2026-12-22T14:20:18.063",
-      "last_modified": "2026-12-22T14:20:18.223",
-      "cvss": 9.3,
-      "severity": "CRITICAL",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
+        "CWE-287",
         "CWE-306"
       ],
       "cpes": [],
-      "description": "mcp-memory-service before 11.11.0 contains a missing authentication vulnerability in the SSE transport started by run_sse() that serves /sse and /messages/ without API key or OAuth checks. When MCP_SSE_HOST binds to a non-loopback address, unauthenticated network attackers can call every MCP tool, including memory_harvest and memory_ingest, to read, store, delete memories and read host files.",
+      "description": "A weakness has been identified in TOTOLINK N350RT 9.3.5u.6466_B20250825/9.3.5u.6468_84ad6c0_B20250827. Impacted is an unknown function of the file cstecgi.cgi. Executing a manipulation of the argument topicurl can lead to missing authentication. It is possible to launch the attack remotely. The exploit has been made available to the public and could be used for attacks.",
       "exploited": [],
       "references": [
-        "https://github.com/doobidoo/mcp-memory-service/blob/v11.10.0/src/mcp_memory_service/utils/startup_orchestrator.py#L217-L287",
-        "https://github.com/doobidoo/mcp-memory-service/commit/34c91781c5700af4371bb038f640764cfc7bd24a",
-        "https://github.com/doobidoo/mcp-memory-service/releases/tag/v11.11.0",
-        "https://github.com/doobidoo/mcp-memory-service/security/advisories/GHSA-2hh8-qjxc-43x3",
-        "https://www.vulncheck.com/advisories/mcp-memory-service-before-11.11.0-missing-authentication-via-sse-transport-sse-and-messages"
+        "https://gist.github.com/wyxstarry/0316e3cc68609015726e905ca721296b",
+        "https://vuldb.com/cve/CVE-2026-158535",
+        "https://vuldb.com/submit/1143773",
+        "https://vuldb.com/vuln/464261",
+        "https://vuldb.com/vuln/464261/cti",
+        "https://www.totolink.net/"
       ],
-      "fetched": "2026-12-22T14:31:23Z"
-    },
-    {
-      "id": "cve:CVE-2026-157277",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-157277",
-      "status": "Deferred",
-      "published": "2026-12-22T14:20:18.257",
-      "last_modified": "2026-12-22T14:20:18.413",
-      "cvss": 9.3,
-      "severity": "CRITICAL",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-306"
-      ],
-      "cpes": [],
-      "description": "mcp-memory-service before 11.11.0 contains a missing authentication vulnerability in _handle_client_credentials_grant() that issues read-write tokens to any registered confidential client without the owner's API key. Unauthenticated attackers can register a client_credentials client via /oauth/register when MCP_DCR_REGISTRATION_KEY is unset, then obtain tokens to read, modify and delete stored memories.",
-      "exploited": [],
-      "references": [
-        "https://github.com/doobidoo/mcp-memory-service/blob/v11.10.0/src/mcp_memory_service/web/oauth/authorization.py#L816-L877",
-        "https://github.com/doobidoo/mcp-memory-service/commit/34c91781c5700af4371bb038f640764cfc7bd24a",
-        "https://github.com/doobidoo/mcp-memory-service/releases/tag/v11.11.0",
-        "https://github.com/doobidoo/mcp-memory-service/security/advisories/GHSA-6mvm-q4j3-27qg",
-        "https://www.vulncheck.com/advisories/mcp-memory-service-before-11.11.0-missing-authentication-via-client-credentials-grant"
-      ],
-      "fetched": "2026-12-22T14:31:23Z"
-    },
-    {
-      "id": "cve:CVE-2026-157278",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-157278",
-      "status": "Deferred",
-      "published": "2026-12-22T14:20:18.447",
-      "last_modified": "2026-12-22T14:20:18.610",
-      "cvss": 9.3,
-      "severity": "CRITICAL",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-1392"
-      ],
-      "cpes": [],
-      "description": "mcp-memory-service 5.0.4 before 13.0.0 contains a use of default credentials vulnerability in tools/docker/docker-compose.http.yml that sets MCP_API_KEY to a documented placeholder value. Unauthenticated network attackers can present the documented key to the HTTP API exposed on port 8000 to read, modify, and delete stored memories.",
-      "exploited": [],
-      "references": [
-        "https://github.com/doobidoo/mcp-memory-service/blob/v12.11.0/tools/docker/README.md#L196",
-        "https://github.com/doobidoo/mcp-memory-service/blob/v12.11.0/tools/docker/docker-compose.http.yml#L11-L35",
-        "https://github.com/doobidoo/mcp-memory-service/commit/6d949726128ae024ff566bc5d4f580acf9d1b969",
-        "https://github.com/doobidoo/mcp-memory-service/releases/tag/v13.0.0",
-        "https://github.com/doobidoo/mcp-memory-service/security/advisories/GHSA-xv2j-8j5x-m228",
-        "https://www.vulncheck.com/advisories/mcp-memory-service-5.0.4-before-13.0.0-default-api-key-via-docker-compose-http-yml"
-      ],
-      "fetched": "2026-12-22T14:31:23Z"
-    },
-    {
-      "id": "cve:CVE-2026-157279",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-157279",
-      "status": "Deferred",
-      "published": "2026-12-22T14:20:18.640",
-      "last_modified": "2026-12-22T14:20:18.793",
-      "cvss": 9.3,
-      "severity": "CRITICAL",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-306"
-      ],
-      "cpes": [],
-      "description": "mcp-memory-service before 11.15.0 contains a missing authentication vulnerability in the mcp-memory-server streamable HTTP entry point that ignores configured API key or OAuth settings. When bound to a non-loopback address via MCP_HTTP_HOST, unauthenticated network attackers can call store_memory, retrieve_memory, list_memories and delete_memory to read, plant and delete memories.",
-      "exploited": [],
-      "references": [
-        "https://github.com/doobidoo/mcp-memory-service/blob/v11.14.0/src/mcp_memory_service/mcp_server.py#L306-L312",
-        "https://github.com/doobidoo/mcp-memory-service/blob/v11.14.0/src/mcp_memory_service/mcp_server.py#L878-L908",
-        "https://github.com/doobidoo/mcp-memory-service/commit/b6ca78fcb49b90afeae9aedbf52f787c8f0e4b4a",
-        "https://github.com/doobidoo/mcp-memory-service/releases/tag/v11.15.0",
-        "https://github.com/doobidoo/mcp-memory-service/security/advisories/GHSA-26rx-6fvr-qjqg",
-        "https://www.vulncheck.com/advisories/mcp-memory-service-before-11.15.0-missing-authentication-via-streamable-http-entry-point"
-      ],
-      "fetched": "2026-12-22T14:31:23Z"
-    },
-    {
-      "id": "cve:CVE-2026-157280",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-157280",
-      "status": "Deferred",
-      "published": "2026-12-22T14:20:18.830",
-      "last_modified": "2026-12-22T14:20:18.993",
-      "cvss": 9.3,
-      "severity": "CRITICAL",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:P/VC:H/VI:H/VA:N/SC:H/SI:H/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-79"
-      ],
-      "cpes": [],
-      "description": "mcp-memory-service 7.2.1 before 12.1.0 contains a stored cross-site scripting vulnerability in the web dashboard app.js because escapeHtml() does not encode quote characters. Attackers with memory store write access can save tags that break out of data-tag attributes and inject event handlers, stealing API keys or OAuth tokens from localStorage.",
-      "exploited": [],
-      "references": [
-        "https://github.com/doobidoo/mcp-memory-service/blob/v12.0.1/src/mcp_memory_service/web/static/app.js#L2034",
-        "https://github.com/doobidoo/mcp-memory-service/blob/v12.0.1/src/mcp_memory_service/web/static/app.js#L2087-L2091",
-        "https://github.com/doobidoo/mcp-memory-service/commit/494b5feb4031d4d4ac599a0b823f10374275026f",
-        "https://github.com/doobidoo/mcp-memory-service/releases/tag/v12.1.0",
-        "https://github.com/doobidoo/mcp-memory-service/security/advisories/GHSA-j664-v823-6p9f",
-        "https://www.vulncheck.com/advisories/mcp-memory-service-7.2.1-before-12.1.0-stored-xss-via-memory-tags-in-dashboard"
-      ],
-      "fetched": "2026-12-22T14:31:23Z"
-    },
-    {
-      "id": "cve:CVE-2026-157281",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-157281",
-      "status": "Deferred",
-      "published": "2026-12-22T14:20:19.027",
-      "last_modified": "2026-12-22T14:20:19.187",
-      "cvss": 9.3,
-      "severity": "CRITICAL",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:P/VC:H/VI:H/VA:N/SC:H/SI:H/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-79"
-      ],
-      "cpes": [],
-      "description": "mcp-memory-service 8.5.7 before 12.1.1 contains a stored cross-site scripting vulnerability in the web dashboard app.js that inserts memory tags and types without encoding. Attackers with write access to the memory store can save memories with HTML-laden tags that execute script in Tag Management or Analytics views, exposing API keys or OAuth tokens in localStorage.",
-      "exploited": [],
-      "references": [
-        "https://github.com/doobidoo/mcp-memory-service/blob/v12.1.0/src/mcp_memory_service/web/static/app.js#L4951",
-        "https://github.com/doobidoo/mcp-memory-service/blob/v12.1.0/src/mcp_memory_service/web/static/app.js#L5288",
-        "https://github.com/doobidoo/mcp-memory-service/blob/v12.1.0/src/mcp_memory_service/web/static/app.js#L5400-L5405",
-        "https://github.com/doobidoo/mcp-memory-service/commit/c5796d8907ceeb1040e5506ec96e43c211069908",
-        "https://github.com/doobidoo/mcp-memory-service/releases/tag/v12.1.1",
-        "https://github.com/doobidoo/mcp-memory-service/security/advisories/GHSA-6q59-m6vq-x65x",
-        "https://www.vulncheck.com/advisories/mcp-memory-service-8.5.7-before-12.1.1-stored-xss-via-dashboard-memory-tags"
-      ],
-      "fetched": "2026-12-22T14:31:23Z"
-    },
-    {
-      "id": "cve:CVE-2026-157283",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-157283",
-      "status": "Received",
-      "published": "2026-12-22T14:20:19.417",
-      "last_modified": "2026-12-22T14:20:19.417",
-      "cvss": 9.3,
-      "severity": "CRITICAL",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:P/VC:H/VI:H/VA:N/SC:H/SI:H/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-79"
-      ],
-      "cpes": [],
-      "description": "mcp-memory-service before 13.6.0 contains a stored cross-site scripting vulnerability in the web dashboard app.js, where showDocumentChunks() and viewDocumentMemory() insert page labels without encoding. Attackers with write access to the memory store can save memories with HTML in page labels to execute script when users open document views, exposing API keys or OAuth tokens in localStorage.",
-      "exploited": [],
-      "references": [
-        "https://github.com/doobidoo/mcp-memory-service/blob/v13.5.0/src/mcp_memory_service/web/static/app.js#L4200",
-        "https://github.com/doobidoo/mcp-memory-service/blob/v13.5.0/src/mcp_memory_service/web/static/app.js#L5142-L5143",
-        "https://github.com/doobidoo/mcp-memory-service/commit/0e0db8fb58661866c0ef906c260a836739b9a1ef",
-        "https://github.com/doobidoo/mcp-memory-service/releases/tag/v13.6.0",
-        "https://github.com/doobidoo/mcp-memory-service/security/advisories/GHSA-89fp-vjff-8j6v",
-        "https://www.vulncheck.com/advisories/mcp-memory-service-before-13.6.0-stored-xss-via-dashboard-document-page-labels"
-      ],
-      "fetched": "2026-12-22T14:31:23Z"
+      "fetched": "2026-12-23T14:31:42Z"
     },
     {
       "id": "cve:CVE-2026-156901",
@@ -2787,58 +2552,6 @@
       "fetched": "2026-12-23T07:31:34Z"
     },
     {
-      "id": "cve:CVE-2026-121844",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-121844",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-11T17:20:33.433",
-      "last_modified": "2026-12-22T14:19:25.440",
-      "cvss": 9.1,
-      "severity": "CRITICAL",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
-      "cwe": [
-        "CWE-436"
-      ],
-      "cpes": [],
-      "description": "A flaw was found in the Quarkus HTTP security component, which is used to protect web applications and services. The issue occurs because the security layer and the web router handle special characters in web addresses differently. An attacker can use specially crafted addresses with encoded slashes and matrix parameters to trick the security system into allowing access to protected parts of the application without authentication.",
-      "exploited": [],
-      "references": [
-        "https://access.redhat.com/errata/RHSA-2026:112792",
-        "https://access.redhat.com/errata/RHSA-2026:112897",
-        "https://access.redhat.com/errata/RHSA-2026:121513",
-        "https://access.redhat.com/security/cve/CVE-2026-121844",
-        "https://bugzilla.redhat.com/show_bug.cgi?id=2566750"
-      ],
-      "fetched": "2026-12-22T14:31:23Z",
-      "changes": "secalert CVE Modified: added Affected, Reference"
-    },
-    {
-      "id": "cve:CVE-2026-157298",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-157298",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-22T14:20:22.360",
-      "last_modified": "2026-12-22T14:20:22.523",
-      "cvss": 9.1,
-      "severity": "CRITICAL",
-      "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-338"
-      ],
-      "cpes": [],
-      "description": "Axigen Mail Server before 10.6.43 and 10.7.6 contains a weak pseudo-random number generator vulnerability that exposes generator output used for security tokens to unauthenticated clients. Remote unauthenticated attackers can observe the exposed output to predict future password recovery tokens and take over accounts with a recovery method configured.",
-      "exploited": [],
-      "references": [
-        "https://www.axigen.com/kb/show/422",
-        "https://www.axigen.com/updates/axigen-10.6.43",
-        "https://www.axigen.com/updates/axigen-10.7.6",
-        "https://www.vulncheck.com/advisories/axigen-mail-server-before-10.6.43-and-10.7.6-predictable-security-tokens-via-weak-prng"
-      ],
-      "fetched": "2026-12-22T14:31:23Z"
-    },
-    {
       "id": "cve:CVE-2026-157894",
       "type": "cve",
       "source": "NVD",
@@ -3036,58 +2749,6 @@
         "https://www.vulncheck.com/advisories/rconfig-core-8.0.0-before-8.3.9-improper-certificate-validation-in-saml2-metadata-retrieval"
       ],
       "fetched": "2026-12-22T23:31:31Z"
-    },
-    {
-      "id": "cve:CVE-2026-156898",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-156898",
-      "status": "Deferred",
-      "published": "2026-12-22T14:20:11.770",
-      "last_modified": "2026-12-22T14:20:12.060",
-      "cvss": 9.0,
-      "severity": "CRITICAL",
-      "vector": "CVSS:4.0/AV:N/AC:H/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:A/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-285",
-        "CWE-863"
-      ],
-      "cpes": [],
-      "description": "A vulnerability was identified in GL.iNet GL-MT3000, GL-MT6000, GL-MG1300, GL-E5800, GL-BE3600, GL-BE9300, GL-BE14000, GL-BE6500, GL-MT3600BE, GL-MT5000, GL-BE10000, GL-AX1800, GL-SFT1200, GL-X3000, GL-XE3000, GL-AXT1800, GL-X2000, GL-MT2500, GL-MT2500A, GL-A1300, GL-X300B, GL-AR750, GL-AR300M, GL-AR300M16, GL-E750, GL-E750V2, GL-MT300N-V2, GL-XE300, GL-AR750S-EXT, GL-B1300, GL-MT1300, GL-X750, GL-AP1300, RM1, RM1V2, RM10, RM10RC, RM1PE, RM4PE and RMQ1. This affects an unknown part of the component EMQX MQTT Message Handler. The manipulation leads to incorrect authorization. The attack is possible to be carried out remotely. The attack is considered to have high complexity. It is indicated that the exploitability is difficult. Upgrading to version 3.19.14 is able to mitigate this issue. It is advisable to upgrade the affected component.",
-      "exploited": [],
-      "references": [
-        "https://github.com/gl-inet/CVE-issues/blob/main/GoodCloud/EMQX%20Authorization%20Bypass%20Leading%20to%20Remote%20Code%20Execution.md",
-        "https://vuldb.com/cve/CVE-2026-156898",
-        "https://vuldb.com/submit/1112985",
-        "https://vuldb.com/vuln/462828",
-        "https://vuldb.com/vuln/462828/cti",
-        "https://www.gl-inet.com/blogs/blog/glinet-security-notice-2026-11-20"
-      ],
-      "fetched": "2026-12-22T14:31:23Z"
-    },
-    {
-      "id": "cve:CVE-2026-47607",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-47607",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-22T14:21:17.243",
-      "last_modified": "2026-12-22T14:21:17.400",
-      "cvss": 9.0,
-      "severity": "CRITICAL",
-      "vector": "CVSS:3.1/AV:A/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-121"
-      ],
-      "cpes": [],
-      "description": "NVIDIA UFM Enterprise for InfiniBand platforms contains a vulnerability in the SHARP_AM component, where a user on the compute node could cause a stack-based buffer overflow by sending crafted messages. A successful exploit of this vulnerability might lead to code execution.",
-      "exploited": [],
-      "references": [
-        "https://github.com/NVIDIA/product-security/tree/main/2026/5864",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-47607",
-        "https://www.cve.org/CVERecord?id=CVE-2026-47607"
-      ],
-      "fetched": "2026-12-22T14:31:23Z"
     },
     {
       "id": "cve:CVE-2026-1956",
@@ -3701,28 +3362,49 @@
       "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
-      "id": "cve:CVE-2026-67470",
+      "id": "cve:CVE-2026-13123",
       "type": "cve",
       "source": "NVD",
-      "cve_id": "CVE-2026-67470",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-22T14:21:19.380",
-      "last_modified": "2026-12-22T14:21:19.517",
+      "cve_id": "CVE-2026-13123",
+      "status": "Received",
+      "published": "2026-12-23T14:19:27.673",
+      "last_modified": "2026-12-23T14:19:27.673",
       "cvss": 8.8,
       "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
       "cwe": [
-        "CWE-306"
+        "CWE-59"
       ],
       "cpes": [],
-      "description": "NVIDIA Dynamo ModelExpress for Linux contains a vulnerability where an attacker could cause a missing authentication issue. A successful exploit of this vulnerability might lead to data tampering, denial of service, and information disclosure.",
+      "description": "In keras 3.15.0, the functions keras.utils.get_file with extract=True and keras.utils.extract_archive are vulnerable to a symlink directory traversal issue. The containment check for extracted files is implemented incorrectly, allowing an attacker to craft a malicious TAR archive containing a symlink and a file path that traverses outside the intended extraction directory. This vulnerability can be exploited to write files to arbitrary locations, potentially leading to remote code execution by placing files in auto-executed locations such as Python .pth files, shell rc files, or autostart entries.",
       "exploited": [],
       "references": [
-        "https://github.com/NVIDIA/product-security/tree/main/2026/5916",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-67470",
-        "https://www.cve.org/CVERecord?id=CVE-2026-67470"
+        "https://github.com/keras-team/keras/commit/9867df45c456dd1077a6243bb56219f66e288150",
+        "https://huntr.com/bounties/4315b670-239b-40ce-b6fa-5d78e95d7b1c"
       ],
-      "fetched": "2026-12-22T14:31:23Z"
+      "fetched": "2026-12-23T14:31:42Z"
+    },
+    {
+      "id": "cve:CVE-2026-158760",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-158760",
+      "status": "Deferred",
+      "published": "2026-12-23T14:19:44.010",
+      "last_modified": "2026-12-23T14:19:44.240",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-98"
+      ],
+      "cpes": [],
+      "description": "Improper Control of Filename for Include/Require Statement in PHP Program ('PHP Remote File Inclusion') vulnerability in e4jvikwp VikBooking Hotel Booking Engine & PMS vikbooking allows PHP Local File Inclusion.This issue affects VikBooking Hotel Booking Engine & PMS: from n/a before 1.8.25.",
+      "exploited": [],
+      "references": [
+        "https://patchstack.com/database/wordpress/plugin/vikbooking/vulnerability/wordpress-vikbooking-hotel-booking-engine-pms-plugin-1-8-25-local-file-inclusion-vulnerability?_s_id=cve"
+      ],
+      "fetched": "2026-12-23T14:31:42Z"
     },
     {
       "id": "cve:CVE-2026-124189",
@@ -4485,498 +4167,6 @@
         "https://www.vulncheck.com/advisories/d-link-dir-819-1-06b05-through-1-06b06-missing-authentication-via-start-telnet"
       ],
       "fetched": "2026-12-23T13:31:23Z"
-    },
-    {
-      "id": "cve:CVE-2026-130409",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-130409",
-      "status": "Received",
-      "published": "2026-12-22T14:19:26.973",
-      "last_modified": "2026-12-22T14:19:26.973",
-      "cvss": 8.7,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-770"
-      ],
-      "cpes": [],
-      "description": "Allocation of Resources Without Limits or Throttling vulnerability in Plug.Conn.Query in elixir-plug plug allows an unauthenticated remote attacker to exhaust memory via a single request with many short, deeply nested parameter keys. The decoder allocates memory in proportion to the number of key segments in the input, not its size in bytes, and it does not limit the total number of parameters. A 1 MB urlencoded body of 10,000 keys with 32 nesting levels each, which is within the default :length limit, peaks at 217 MB of process heap.\n\nIn lib/plug/conn/query.ex, Plug.Conn.Query.decode_each/2 stores every prefix of each key as its own entry in one intermediate map, and Plug.Conn.Query.decode_done/2 builds the result while that map is still live. Plug.Parsers.URLENCODED, Plug.Parsers.MULTIPART and Plug.Conn.fetch_query_params/2 pass request data to this decoder.\n\nThis issue affects plug: from 1.15.0 before 1.20.5.",
-      "exploited": [],
-      "references": [
-        "https://cna.erlef.org/cves/CVE-2026-130409.html",
-        "https://github.com/elixir-plug/plug/commit/3138b43e40960afdaacfe8ffdb5b1bb4db22f5aa",
-        "https://github.com/elixir-plug/plug/commit/712b875d3442c765d8d37e546ffd5ad9f8afcc55",
-        "https://github.com/elixir-plug/plug/commit/b7ffb6b916a0b405abd4f19009b6ff2d215d9abc",
-        "https://github.com/elixir-plug/plug/security/advisories/GHSA-5jv6-8w5h-28gw",
-        "https://osv.dev/vulnerability/EEF-CVE-2026-130409"
-      ],
-      "fetched": "2026-12-22T14:31:23Z"
-    },
-    {
-      "id": "cve:CVE-2026-135639",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-135639",
-      "status": "Received",
-      "published": "2026-12-22T14:19:28.637",
-      "last_modified": "2026-12-22T14:19:28.637",
-      "cvss": 8.7,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-770"
-      ],
-      "cpes": [],
-      "description": "Allocation of Resources Without Limits or Throttling vulnerability in plug_multipart in elixir-plug plug allows an unauthenticated remote attacker to exhaust memory via a multipart request whose parts carry many short header lines. Plug.Conn.read_part_headers/2 limits the header block of a part in bytes and does not limit its number of lines. Each parsed header holds more memory than its line occupies in the request.\n\nIn src/plug_multipart.erl, :plug_multipart.parse_headers/2 builds each header name and value by appending to an empty binary, which allocates at least 256 bytes for each. Plug.Parsers.MULTIPART charges each header against its :length limit at less than the memory the header holds, and subtracts the charge only after the whole block is parsed. Any endpoint that uses Plug.Parsers with the :multipart parser is reachable.\n\nThis issue affects plug: from 1.4.0-rc.0 before 1.20.5.",
-      "exploited": [],
-      "references": [
-        "https://cna.erlef.org/cves/CVE-2026-135639.html",
-        "https://github.com/elixir-plug/plug/commit/3f8fea107409fac6d7570c2d0f5818324848c60b",
-        "https://github.com/elixir-plug/plug/commit/c52b2f32c90bccd718202bafccb5f95594e30183",
-        "https://github.com/elixir-plug/plug/commit/fbcb81ba95d2f36716bbff0b93da0a87c927ef1b",
-        "https://github.com/elixir-plug/plug/security/advisories/GHSA-6r8m-cqfq-8qpg",
-        "https://osv.dev/vulnerability/EEF-CVE-2026-135639"
-      ],
-      "fetched": "2026-12-22T14:31:23Z"
-    },
-    {
-      "id": "cve:CVE-2026-157268",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-157268",
-      "status": "Received",
-      "published": "2026-12-22T14:20:16.530",
-      "last_modified": "2026-12-22T14:20:16.530",
-      "cvss": 8.7,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-287"
-      ],
-      "cpes": [],
-      "description": "rConfig Core 8.0.0 before 8.3.7 and Pro 8.0.0 before 8.5.1 contain an improper authentication vulnerability in SSO register() handlers that links new SSO identities to existing accounts by email. Attackers who sign in at the configured identity provider with an unverified victim email can take over SSO-approved accounts, including administrators, persisting after password changes.",
-      "exploited": [],
-      "references": [
-        "https://github.com/rconfig/rconfig/blob/core-8.3.6/app/Http/Controllers/SocialiteController.php#L40-L91",
-        "https://github.com/rconfig/rconfig/blob/core-8.3.6/app/Services/SocialAuth/Saml2Auth.php#L24-L49",
-        "https://github.com/rconfig/rconfig/commit/2fd13d9c6db836e3bf0a044f62e27f7715dcb42e",
-        "https://github.com/rconfig/rconfig/releases/tag/core-8.3.7",
-        "https://github.com/rconfig/rconfig/security/advisories/GHSA-97fw-9hq8-gp54",
-        "https://www.rconfig.com/security-advisories",
-        "https://www.vulncheck.com/advisories/rconfig-core-8.0.0-before-8.3.7-and-pro-before-8.5.1-sso-account-takeover"
-      ],
-      "fetched": "2026-12-22T14:31:23Z"
-    },
-    {
-      "id": "cve:CVE-2026-157271",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-157271",
-      "status": "Received",
-      "published": "2026-12-22T14:20:17.073",
-      "last_modified": "2026-12-22T14:20:17.073",
-      "cvss": 8.7,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-89"
-      ],
-      "cpes": [],
-      "description": "CMSSW through CMSSW_20_0_0_patch2 contains an sql injection vulnerability in the ECAL CondDB web application's build_runselect_sql() function in db_functions.php. Unauthenticated attackers can inject SQL expressions into the run_order parameter of list_runs.php, which is concatenated into the ORDER BY clause, to extract data readable by the Oracle database account.",
-      "exploited": [],
-      "references": [
-        "https://github.com/cms-sw/cmssw/blob/CMSSW_20_0_0_patch2/OnlineDB/EcalCondDB/webapp/db_functions.php#L191-L194",
-        "https://github.com/cms-sw/cmssw/blob/CMSSW_20_0_0_patch2/OnlineDB/EcalCondDB/webapp/list_runs.php#L298",
-        "https://github.com/cms-sw/cmssw/issues/52094",
-        "https://www.vulncheck.com/advisories/cmssw-through-cmssw-20-0-0-patch2-sql-injection-via-run-order-in-list-runs-php"
-      ],
-      "fetched": "2026-12-22T14:31:23Z"
-    },
-    {
-      "id": "cve:CVE-2026-157282",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-157282",
-      "status": "Deferred",
-      "published": "2026-12-22T14:20:19.220",
-      "last_modified": "2026-12-22T14:20:19.383",
-      "cvss": 8.7,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-451"
-      ],
-      "cpes": [],
-      "description": "mcp-memory-service before 12.10.0 contains a user interface misrepresentation vulnerability in the OAuth authorize page that hides the requesting client, redirect URI and scope. Unauthenticated attackers can register a client via open Dynamic Client Registration and phish the owner's API key consent to obtain admin-scoped tokens that read, modify and delete memories.",
-      "exploited": [],
-      "references": [
-        "https://github.com/doobidoo/mcp-memory-service/blob/v12.9.0/src/mcp_memory_service/web/oauth/authorization.py#L320",
-        "https://github.com/doobidoo/mcp-memory-service/blob/v12.9.0/src/mcp_memory_service/web/oauth/authorization.py#L386-L466",
-        "https://github.com/doobidoo/mcp-memory-service/commit/19940279877a6bfc587a99570aaafbad09be5cf6",
-        "https://github.com/doobidoo/mcp-memory-service/releases/tag/v12.10.0",
-        "https://github.com/doobidoo/mcp-memory-service/security/advisories/GHSA-w8p9-5v6q-h9ch",
-        "https://www.vulncheck.com/advisories/mcp-memory-service-before-12.10.0-oauth-consent-bypass-via-unidentified-client"
-      ],
-      "fetched": "2026-12-22T14:31:23Z"
-    },
-    {
-      "id": "cve:CVE-2026-157289",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-157289",
-      "status": "Deferred",
-      "published": "2026-12-22T14:20:20.580",
-      "last_modified": "2026-12-22T14:20:20.747",
-      "cvss": 8.7,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-352"
-      ],
-      "cpes": [],
-      "description": "mcp-memory-service before 12.6.0 contains a cross-site request forgery vulnerability in its loopback Streamable HTTP and SSE transports, which lack authentication, use wildcard CORS, and skip Host/Origin validation. Attackers can lure local users to malicious pages sending JSON-RPC tools/call requests to store or delete memories, and use DNS rebinding to exfiltrate stored memories.",
-      "exploited": [],
-      "references": [
-        "https://github.com/doobidoo/mcp-memory-service/blob/v12.5.0/src/mcp_memory_service/utils/startup_orchestrator.py#L445-L449",
-        "https://github.com/doobidoo/mcp-memory-service/blob/v12.5.0/src/mcp_memory_service/utils/startup_orchestrator.py#L508-L535",
-        "https://github.com/doobidoo/mcp-memory-service/commit/3c67ff07e039f0d1c5edeccc0e8f85f096eab5f6",
-        "https://github.com/doobidoo/mcp-memory-service/releases/tag/v12.6.0",
-        "https://github.com/doobidoo/mcp-memory-service/security/advisories/GHSA-8p26-g7wp-65jw",
-        "https://www.vulncheck.com/advisories/mcp-memory-service-before-12.6.0-csrf-via-streamable-http-and-sse-transports"
-      ],
-      "fetched": "2026-12-22T14:31:23Z"
-    },
-    {
-      "id": "cve:CVE-2026-157296",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-157296",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-22T14:20:21.970",
-      "last_modified": "2026-12-22T14:20:22.140",
-      "cvss": 8.7,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-79"
-      ],
-      "cpes": [],
-      "description": "Axigen Mail Server before 10.6.43 and 10.7.x before 10.7.6 contains a stored cross-site scripting vulnerability in the WebAdmin mail queue viewer that displays recipient addresses and folder names unencoded. Unauthenticated attackers can keep crafted messages queued, such as by triggering undeliverable vacation replies, executing script with the session of administrators viewing the queue.",
-      "exploited": [],
-      "references": [
-        "https://www.axigen.com/kb/show/417",
-        "https://www.axigen.com/updates/axigen-10.6.43",
-        "https://www.axigen.com/updates/axigen-10.7.6",
-        "https://www.vulncheck.com/advisories/axigen-mail-server-before-10.6.43-and-10.7.6-stored-xss-via-webadmin-mail-queue"
-      ],
-      "fetched": "2026-12-22T14:31:23Z"
-    },
-    {
-      "id": "cve:CVE-2026-157297",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-157297",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-22T14:20:22.170",
-      "last_modified": "2026-12-22T14:20:22.323",
-      "cvss": 8.7,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-352"
-      ],
-      "cpes": [],
-      "description": "Axigen Mail Server before 10.6.43 and 10.7.6 contains a cross-site request forgery vulnerability in WebAdmin due to an incomplete fix for CVE-2025-68722 in deep-link context handling. Attackers can craft a WebAdmin link that, once opened by an administrator, creates administrative accounts or changes administrator passwords without confirmation.",
-      "exploited": [],
-      "references": [
-        "https://www.axigen.com/kb/show/415",
-        "https://www.axigen.com/updates/axigen-10.6.43",
-        "https://www.axigen.com/updates/axigen-10.7.6",
-        "https://www.vulncheck.com/advisories/axigen-mail-server-before-10.6.43-and-10.7.6-csrf-via-webadmin-deep-link-context"
-      ],
-      "fetched": "2026-12-22T14:31:23Z"
-    },
-    {
-      "id": "cve:CVE-2026-157299",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-157299",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-22T14:20:22.557",
-      "last_modified": "2026-12-22T14:20:22.710",
-      "cvss": 8.7,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-79"
-      ],
-      "cpes": [],
-      "description": "Axigen Mail Server before 10.6.43 and 10.7.x before 10.7.6 contains a reflected cross-site scripting vulnerability in WebAdmin that restores deep-link parameters without encoding. Unauthenticated attackers can craft a WebAdmin link that executes script after administrator login, allowing creation of administrative accounts and server setting changes.",
-      "exploited": [],
-      "references": [
-        "https://www.axigen.com/kb/show/414",
-        "https://www.axigen.com/updates/axigen-10.6.43",
-        "https://www.axigen.com/updates/axigen-10.7.6",
-        "https://www.vulncheck.com/advisories/axigen-mail-server-before-10.6.43-and-10.7.6-reflected-xss-via-webadmin-deep-link"
-      ],
-      "fetched": "2026-12-22T14:31:23Z"
-    },
-    {
-      "id": "cve:CVE-2026-157302",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-157302",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-22T14:20:23.180",
-      "last_modified": "2026-12-22T14:20:23.340",
-      "cvss": 8.7,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-190"
-      ],
-      "cpes": [],
-      "description": "Axigen Mail Server before 10.6.43 and 10.7.6 contains an integer overflow vulnerability that allows remote unauthenticated attackers to crash the server by sending invitations with out-of-range alarm values. Attackers can send a single crafted calendar invitation to a local recipient that remains queued and retried, stopping the server after every restart until manually removed.",
-      "exploited": [],
-      "references": [
-        "https://www.axigen.com/kb/show/416",
-        "https://www.axigen.com/updates/axigen-10.6.43",
-        "https://www.axigen.com/updates/axigen-10.7.6",
-        "https://www.vulncheck.com/advisories/axigen-mail-server-before-10.6.43-and-10.7.6-dos-via-calendar-invitation-alarms"
-      ],
-      "fetched": "2026-12-22T14:31:23Z"
-    },
-    {
-      "id": "cve:CVE-2026-157308",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-157308",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-22T14:20:24.313",
-      "last_modified": "2026-12-22T14:20:24.470",
-      "cvss": 8.7,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-190"
-      ],
-      "cpes": [],
-      "description": "Axigen Mail Server before 10.6.43 and 10.7.6 contains an integer overflow vulnerability in calendar invitation processing that allows unauthenticated attackers to crash the server. Attackers can email a local recipient an iTIP invitation carrying the maximum event sequence number, causing an unchecked increment that terminates the server process.",
-      "exploited": [],
-      "references": [
-        "https://www.axigen.com/kb/show/426",
-        "https://www.axigen.com/updates/axigen-10.6.43",
-        "https://www.axigen.com/updates/axigen-10.7.6",
-        "https://www.vulncheck.com/advisories/axigen-mail-server-before-10.6.43-and-10.7.6-dos-via-calendar-sequence-overflow"
-      ],
-      "fetched": "2026-12-22T14:31:23Z"
-    },
-    {
-      "id": "cve:CVE-2026-157314",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-157314",
-      "status": "Received",
-      "published": "2026-12-22T14:20:25.440",
-      "last_modified": "2026-12-22T14:20:25.440",
-      "cvss": 8.7,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-22"
-      ],
-      "cpes": [],
-      "description": "Leemons through 1.23.0 contains a path traversal vulnerability in the leebrary plugin's unauthenticated publicFolderRest action that allows remote attackers to read arbitrary server files. Attackers who know a public file id can append traversal sequences to the file route, which handleReadStream() passes unnormalized to fs.createReadStream(), reading files with Node.js process privileges.",
-      "exploited": [],
-      "references": [
-        "https://github.com/leemonade/leemons/blob/1.23.0/plugins/leemons-plugin-leebrary/backend/core/files/dataForReturnFile/handleReadStream.js#L30",
-        "https://github.com/leemonade/leemons/blob/1.23.0/plugins/leemons-plugin-leebrary/backend/services/rest/files.rest.js#L204-L215",
-        "https://github.com/leemonade/leemons/issues/754",
-        "https://www.vulncheck.com/advisories/leemons-through-1.23.0-path-traversal-via-leebrary-public-folder-file-route"
-      ],
-      "fetched": "2026-12-22T14:31:23Z"
-    },
-    {
-      "id": "cve:CVE-2026-157326",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-157326",
-      "status": "Received",
-      "published": "2026-12-22T14:20:31.633",
-      "last_modified": "2026-12-22T14:20:31.633",
-      "cvss": 8.7,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-121"
-      ],
-      "cpes": [],
-      "description": "Peafowl before commit dedf264 contains a stack-based buffer overflow vulnerability in check_tls13() and tls13_parse_extensions() in src/inspectors/quic_tls13.c that allows remote attackers to write past a 1024-byte JA3 buffer via unbounded sprintf() appends. Attackers can send a QUIC Initial packet with a long TLS 1.3 ClientHello cipher suite or extension list through inspected traffic to crash the process.",
-      "exploited": [],
-      "references": [
-        "https://github.com/DanieleDeSensi/peafowl/blob/7c22c40b22a9564ee76764d335dfbd4fa394abcc/src/inspectors/quic_tls13.c#L172-L217",
-        "https://github.com/DanieleDeSensi/peafowl/commit/dedf26446fd8f700e7dd407b6210e6737dea4302",
-        "https://github.com/DanieleDeSensi/peafowl/commit/e25f6ecbbed0a269460baba895f82880742c82a0",
-        "https://github.com/DanieleDeSensi/peafowl/pull/48",
-        "https://www.vulncheck.com/advisories/peafowl-before-commit-dedf264-stack-based-buffer-overflow-via-check-tls13-ja3-string"
-      ],
-      "fetched": "2026-12-22T14:31:23Z"
-    },
-    {
-      "id": "cve:CVE-2026-157327",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-157327",
-      "status": "Received",
-      "published": "2026-12-22T14:20:32.157",
-      "last_modified": "2026-12-22T14:20:32.157",
-      "cvss": 8.7,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-121"
-      ],
-      "cpes": [],
-      "description": "Peafowl before commit dedf264 contains a stack-based buffer overflow in check_quic5() in src/inspectors/quic5.c that allows remote attackers to overwrite stack memory via unchecked QUIC connection ID lengths. Attackers can send a QUIC long header packet with a connection ID length above 20 through inspected traffic to overflow dst_conn_id or src_conn_id and crash the process.",
-      "exploited": [],
-      "references": [
-        "https://github.com/DanieleDeSensi/peafowl/blob/7c22c40b22a9564ee76764d335dfbd4fa394abcc/src/inspectors/quic5.c#L417-L427",
-        "https://github.com/DanieleDeSensi/peafowl/commit/9a8f090387be617bc82a2451f6ae72a251c68aab",
-        "https://github.com/DanieleDeSensi/peafowl/commit/dedf26446fd8f700e7dd407b6210e6737dea4302",
-        "https://github.com/DanieleDeSensi/peafowl/pull/48",
-        "https://www.vulncheck.com/advisories/peafowl-before-commit-dedf264-stack-buffer-overflow-via-check-quic5-connection-id-length"
-      ],
-      "fetched": "2026-12-22T14:31:23Z"
-    },
-    {
-      "id": "cve:CVE-2026-157328",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-157328",
-      "status": "Received",
-      "published": "2026-12-22T14:20:32.530",
-      "last_modified": "2026-12-22T14:20:32.530",
-      "cvss": 8.7,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-191"
-      ],
-      "cpes": [],
-      "description": "Peafowl through 1.0.0 and master before commit dedf264 contains an integer underflow vulnerability in TCP stream reordering in src/tcp_stream_management.c that allows remote attackers to crash the process. Attackers can send crafted TCP segment sequences with zero-length FIN or RST segments, causing pkt_length to wrap to about 4 GiB before memcpy(), crashing applications using TCP reordering.",
-      "exploited": [],
-      "references": [
-        "https://github.com/DanieleDeSensi/peafowl/blob/7c22c40b22a9564ee76764d335dfbd4fa394abcc/src/tcp_stream_management.c#L296-L312",
-        "https://github.com/DanieleDeSensi/peafowl/commit/6a1f2a8be3fe4feb2ea50761fc4254f55d22081f",
-        "https://github.com/DanieleDeSensi/peafowl/commit/dedf26446fd8f700e7dd407b6210e6737dea4302",
-        "https://github.com/DanieleDeSensi/peafowl/pull/48",
-        "https://www.vulncheck.com/advisories/peafowl-through-1.0.0-integer-underflow-via-tcp-stream-reordering"
-      ],
-      "fetched": "2026-12-22T14:31:23Z"
-    },
-    {
-      "id": "cve:CVE-2026-157329",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-157329",
-      "status": "Received",
-      "published": "2026-12-22T14:20:32.943",
-      "last_modified": "2026-12-22T14:20:32.943",
-      "cvss": 8.7,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-122"
-      ],
-      "cpes": [],
-      "description": "Peafowl before commit dedf264 contains a heap-based buffer overflow vulnerability in processExtensions() in src/inspectors/ssl.c that allows remote attackers to write past the scratchpad buffer. Attackers can send a crafted TLS ClientHello with a malicious elliptic curve list length, wrapping a 16-bit counter during sprintf() appends, to crash applications using JA3 or elliptic curve fields.",
-      "exploited": [],
-      "references": [
-        "https://github.com/DanieleDeSensi/peafowl/blob/7c22c40b22a9564ee76764d335dfbd4fa394abcc/src/inspectors/ssl.c#L242-L256",
-        "https://github.com/DanieleDeSensi/peafowl/commit/0f967c8a9d1048ffb211e895f4a353352bb5ac7e",
-        "https://github.com/DanieleDeSensi/peafowl/commit/dedf26446fd8f700e7dd407b6210e6737dea4302",
-        "https://github.com/DanieleDeSensi/peafowl/pull/48",
-        "https://www.vulncheck.com/advisories/peafowl-before-commit-dedf264-heap-based-buffer-overflow-via-processextensions"
-      ],
-      "fetched": "2026-12-22T14:31:23Z"
-    },
-    {
-      "id": "cve:CVE-2026-157333",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-157333",
-      "status": "Received",
-      "published": "2026-12-22T14:20:33.697",
-      "last_modified": "2026-12-22T14:20:33.697",
-      "cvss": 8.7,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-125"
-      ],
-      "cpes": [],
-      "description": "Peafowl before commit dedf264 contains an out-of-bounds read vulnerability in getSSLcertificate() in src/inspectors/ssl.c that validates TLS field lengths against the record length rather than data_length. Remote attackers can send a crafted TLS handshake through inspected traffic with SSL fields enabled to read past the packet buffer and crash the process.",
-      "exploited": [],
-      "references": [
-        "https://github.com/DanieleDeSensi/peafowl/blob/7c22c40b22a9564ee76764d335dfbd4fa394abcc/src/inspectors/ssl.c#L398-L408",
-        "https://github.com/DanieleDeSensi/peafowl/blob/7c22c40b22a9564ee76764d335dfbd4fa394abcc/src/inspectors/ssl.c#L460-L470",
-        "https://github.com/DanieleDeSensi/peafowl/commit/ca2d5cef5a1f24dc5b202478cb9be3641d34767f",
-        "https://github.com/DanieleDeSensi/peafowl/commit/dedf26446fd8f700e7dd407b6210e6737dea4302",
-        "https://github.com/DanieleDeSensi/peafowl/pull/48",
-        "https://www.vulncheck.com/advisories/peafowl-before-commit-dedf264-out-of-bounds-read-via-getsslcertificate"
-      ],
-      "fetched": "2026-12-22T14:31:23Z"
-    },
-    {
-      "id": "cve:CVE-2026-157334",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-157334",
-      "status": "Received",
-      "published": "2026-12-22T14:20:33.863",
-      "last_modified": "2026-12-22T14:20:33.863",
-      "cvss": 8.7,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-125"
-      ],
-      "cpes": [],
-      "description": "Peafowl through 1.0.0 and master before commit dedf264 contains an out-of-bounds read vulnerability in the SIP inspector in src/inspectors/sip.c that allows remote attackers to read past the packet buffer. Attackers can send crafted SIP messages that trigger unterminated string parsing and negative length calculations in parseSdp() and set_hname(), crashing the inspecting process.",
-      "exploited": [],
-      "references": [
-        "https://github.com/DanieleDeSensi/peafowl/blob/7c22c40b22a9564ee76764d335dfbd4fa394abcc/src/inspectors/sip.c#L570-L630",
-        "https://github.com/DanieleDeSensi/peafowl/commit/8ae4e8ddd43b66de334a541102b054745df1d30a",
-        "https://github.com/DanieleDeSensi/peafowl/commit/dedf26446fd8f700e7dd407b6210e6737dea4302",
-        "https://github.com/DanieleDeSensi/peafowl/pull/48",
-        "https://www.vulncheck.com/advisories/peafowl-through-1.0.0-out-of-bounds-read-via-sip-parser"
-      ],
-      "fetched": "2026-12-22T14:31:23Z"
-    },
-    {
-      "id": "cve:CVE-2026-67463",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-67463",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-22T14:21:18.680",
-      "last_modified": "2026-12-22T14:21:18.810",
-      "cvss": 8.7,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:N",
-      "cwe": [
-        "CWE-829"
-      ],
-      "cpes": [],
-      "description": "NVIDIA Dynamo contains a vulnerability in third-party workflow action references where an attacker could cause supply-chain code injection. A successful exploit of this vulnerability might lead to code execution, escalation of privileges, and data tampering.",
-      "exploited": [],
-      "references": [
-        "https://github.com/NVIDIA/product-security/tree/main/2026/5916",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-67463",
-        "https://www.cve.org/CVERecord?id=CVE-2026-67463"
-      ],
-      "fetched": "2026-12-22T14:31:23Z"
     },
     {
       "id": "cve:CVE-2026-152291",
@@ -5987,79 +5177,32 @@
       "fetched": "2026-12-23T13:31:23Z"
     },
     {
-      "id": "cve:CVE-2026-157300",
+      "id": "cve:CVE-2026-158534",
       "type": "cve",
       "source": "NVD",
-      "cve_id": "CVE-2026-157300",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-22T14:20:22.757",
-      "last_modified": "2026-12-22T14:20:22.947",
+      "cve_id": "CVE-2026-158534",
+      "status": "Deferred",
+      "published": "2026-12-23T14:19:43.393",
+      "last_modified": "2026-12-23T14:19:43.627",
       "cvss": 8.6,
       "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
       "cwe": [
-        "CWE-79"
+        "CWE-119",
+        "CWE-787"
       ],
       "cpes": [],
-      "description": "Axigen Mail Server before 10.6.43 and 10.7.6 contains a stored cross-site scripting vulnerability in the WebAdmin account message filter view, which renders filter action text without escaping. Authenticated mail users can create a message filter with crafted action text that executes script in an administrator's WebAdmin session, performing any action available to that administrator.",
+      "description": "A security flaw has been discovered in TOTOLINK N350RT 9.3.5u.6466_B20250825. This issue affects the function getNtpCfg of the file /cgi-bin/cstecgi.cgi of the component NTP Configuration. Performing a manipulation of the argument server results in out-of-bounds write. It is possible to initiate the attack remotely. The exploit has been released to the public and may be used for attacks.",
       "exploited": [],
       "references": [
-        "https://www.axigen.com/kb/show/420",
-        "https://www.axigen.com/updates/axigen-10.6.43",
-        "https://www.axigen.com/updates/axigen-10.7.6",
-        "https://www.vulncheck.com/advisories/axigen-mail-server-before-10.6.43-and-10.7.6-stored-xss-via-webadmin-message-filters"
+        "https://gist.github.com/wyxstarry/de288e93534b7aa78ec50dd2e8031ef0",
+        "https://vuldb.com/cve/CVE-2026-158534",
+        "https://vuldb.com/submit/1143769",
+        "https://vuldb.com/vuln/464260",
+        "https://vuldb.com/vuln/464260/cti",
+        "https://www.totolink.net/"
       ],
-      "fetched": "2026-12-22T14:31:23Z"
-    },
-    {
-      "id": "cve:CVE-2026-157303",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-157303",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-22T14:20:23.377",
-      "last_modified": "2026-12-22T14:20:23.530",
-      "cvss": 8.6,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-269"
-      ],
-      "cpes": [],
-      "description": "Axigen Mail Server before 10.6.43 and 10.7.6 contains a privilege escalation vulnerability that allows delegated administrators to set the server's automatic migration command. Attackers with domain configuration and automatic migration privileges can set an arbitrary OS command executing as the mail service account to read or change mail server-wide.",
-      "exploited": [],
-      "references": [
-        "https://www.axigen.com/kb/show/418",
-        "https://www.axigen.com/updates/axigen-10.6.43",
-        "https://www.axigen.com/updates/axigen-10.7.6",
-        "https://www.vulncheck.com/advisories/axigen-mail-server-before-10.6.43-and-10.7.6-privilege-escalation-via-automatic-migration"
-      ],
-      "fetched": "2026-12-22T14:31:23Z"
-    },
-    {
-      "id": "cve:CVE-2026-157307",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-157307",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-22T14:20:24.127",
-      "last_modified": "2026-12-22T14:20:24.280",
-      "cvss": 8.6,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-79"
-      ],
-      "cpes": [],
-      "description": "Axigen Mail Server before 10.6.43 and 10.7.6 contains a stored cross-site scripting vulnerability in the WebAdmin object search that renders user-editable account names without escaping. Authenticated mail users can inject script into their first or last name, which executes with administrator sessions when found via object search, enabling any administrative action.",
-      "exploited": [],
-      "references": [
-        "https://www.axigen.com/kb/show/428",
-        "https://www.axigen.com/updates/axigen-10.6.43",
-        "https://www.axigen.com/updates/axigen-10.7.6",
-        "https://www.vulncheck.com/advisories/axigen-mail-server-before-10.6.43-and-10.7.6-stored-xss-via-webadmin-object-search"
-      ],
-      "fetched": "2026-12-22T14:31:23Z"
+      "fetched": "2026-12-23T14:31:42Z"
     },
     {
       "id": "cve:CVE-2026-156910",
@@ -6285,86 +5428,6 @@
         "https://lists.apache.org/thread.html/417vqkhwn3689o99dk28yscyyobkzw62"
       ],
       "fetched": "2026-12-23T09:31:21Z"
-    },
-    {
-      "id": "cve:CVE-2026-156254",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-156254",
-      "status": "Deferred",
-      "published": "2026-12-22T14:20:02.710",
-      "last_modified": "2026-12-22T14:20:02.940",
-      "cvss": 8.5,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-77",
-        "CWE-78"
-      ],
-      "cpes": [],
-      "description": "A weakness has been identified in Linksys Velop LN1100 1.0.9.216616. This affects the function ExecSysCommand of the component JNAP Diagnostics. This manipulation of the argument cmd/param causes os command injection. It is possible to initiate the attack remotely. The exploit has been made available to the public and could be used for attacks. The vendor was contacted early about this disclosure but did not respond in any way.",
-      "exploited": [],
-      "references": [
-        "https://github.com/jackkkk0112/vuls/blob/main/Linksys/Velop_LN11_1.0.9.216616/6_execsyscommand_bypass/report-6.md",
-        "https://vuldb.com/cve/CVE-2026-156254",
-        "https://vuldb.com/submit/1112069",
-        "https://vuldb.com/vuln/462020",
-        "https://vuldb.com/vuln/462020/cti",
-        "https://www.linksys.com/"
-      ],
-      "fetched": "2026-12-22T14:31:23Z"
-    },
-    {
-      "id": "cve:CVE-2026-157310",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-157310",
-      "status": "Received",
-      "published": "2026-12-22T14:20:24.690",
-      "last_modified": "2026-12-22T14:20:24.690",
-      "cvss": 8.5,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:L/VA:H/SC:L/SI:L/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-787"
-      ],
-      "cpes": [],
-      "description": "Proxmox VE vncterm before 1.9.3 contains an out-of-bounds write vulnerability in its CSI escape sequence parser that allows guest or console users to corrupt heap memory by sending unbounded parameters. Attackers can print crafted DCH or ICH escape sequences to a VM or container console to read and write heap memory of the root vncterm process, crashing or corrupting it.",
-      "exploited": [],
-      "references": [
-        "https://git.proxmox.com/?p=vncterm.git;a=blob;f=vncterm.c;hb=b8d28ad764934edf3f32721dcbbcfc301a5ded93#l1395",
-        "https://git.proxmox.com/?p=vncterm.git;a=commit;h=5d5fc5a3289cf04b6e6888f8dbb3df66f9f664db",
-        "https://git.proxmox.com/?p=vncterm.git;a=commit;h=7a23095b4f93a31987d71fc337dcf09affe155de",
-        "https://johnjean.io/advisories/proxmox-ve-hypervisor-takeover-from-console/",
-        "https://www.vulncheck.com/advisories/proxmox-ve-vncterm-before-1.9.3-out-of-bounds-write-via-csi-escape-sequences"
-      ],
-      "fetched": "2026-12-22T14:31:23Z"
-    },
-    {
-      "id": "cve:CVE-2026-157311",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-157311",
-      "status": "Received",
-      "published": "2026-12-22T14:20:24.873",
-      "last_modified": "2026-12-22T14:20:24.873",
-      "cvss": 8.5,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:L/VA:H/SC:L/SI:L/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-787"
-      ],
-      "cpes": [],
-      "description": "Proxmox VE spiceterm before 3.4.3 contains an out-of-bounds write vulnerability in its CSI escape sequence parser that allows guest or console users to corrupt heap memory via unbounded parameters. Attackers can print crafted DCH or ICH escape sequences to a VM or container console to read and write heap memory of the root-owned spiceterm process, crashing or corrupting it.",
-      "exploited": [],
-      "references": [
-        "https://git.proxmox.com/?p=spiceterm.git;a=blob;f=src/spiceterm.c;hb=a9c0304fa79204b0b3656a1595e947ccfce5bcb1#l804",
-        "https://git.proxmox.com/?p=spiceterm.git;a=commit;h=4b2420685fd5a414a60185aaaf7702c1aa3a4dc2",
-        "https://git.proxmox.com/?p=spiceterm.git;a=commit;h=e67ba3d9c8dd4e178f3c372665f53440c0c9eb0c",
-        "https://johnjean.io/advisories/proxmox-ve-hypervisor-takeover-from-console/",
-        "https://www.vulncheck.com/advisories/proxmox-ve-spiceterm-before-3.4.3-out-of-bounds-write-via-csi-escape-sequences"
-      ],
-      "fetched": "2026-12-22T14:31:23Z"
     },
     {
       "id": "cve:CVE-2026-156903",
@@ -6888,30 +5951,6 @@
       "fetched": "2026-12-23T10:31:24Z"
     },
     {
-      "id": "cve:CVE-2026-157324",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-157324",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-22T14:20:30.657",
-      "last_modified": "2026-12-22T14:20:31.083",
-      "cvss": 8.3,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-15"
-      ],
-      "cpes": [],
-      "description": "BusyBox httpd 1.31.0 through 1.38.0 contains an environment variable injection vulnerability that allows unauthenticated remote attackers to set HTTP_PROXY for CGI scripts via a Proxy request header. Attackers can send a Proxy header to CGI endpoints whose scripts make outbound HTTP requests, redirecting those requests and their credentials to an attacker-controlled proxy.",
-      "exploited": [],
-      "references": [
-        "https://github.com/vda-linux/busybox_mirror/blob/1_38_0/networking/httpd.c#L2719-L2744",
-        "https://github.com/vda-linux/busybox_mirror/issues/70",
-        "https://www.vulncheck.com/advisories/busybox-httpd-1.31.0-through-1.38.0-http-proxy-injection-via-proxy-header"
-      ],
-      "fetched": "2026-12-22T14:31:23Z"
-    },
-    {
       "id": "cve:CVE-2026-133614",
       "type": "cve",
       "source": "NVD",
@@ -7377,54 +6416,6 @@
       "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
-      "id": "cve:CVE-2026-47474",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-47474",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-22T14:21:17.063",
-      "last_modified": "2026-12-22T14:21:17.210",
-      "cvss": 8.1,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-787"
-      ],
-      "cpes": [],
-      "description": "NVIDIA Dynamo for Linux contains a vulnerability where an attacker may cause an out of bounds write issue. A successful exploit of this vulnerability may lead to code execution, escalation of privileges, data tampering, and information disclosure.",
-      "exploited": [],
-      "references": [
-        "https://github.com/NVIDIA/product-security/tree/main/2026/5916",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-47474",
-        "https://www.cve.org/CVERecord?id=CVE-2026-47474"
-      ],
-      "fetched": "2026-12-22T14:31:23Z"
-    },
-    {
-      "id": "cve:CVE-2026-65146",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-65146",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-22T14:21:17.610",
-      "last_modified": "2026-12-22T14:21:17.767",
-      "cvss": 8.1,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-502"
-      ],
-      "cpes": [],
-      "description": "NVIDIA Dynamo contains a vulnerability where an attacker may cause a deserialization of untrusted data. A successful exploit of this vulnerability may lead to code execution, data tampering, information disclosure, and denial of service.",
-      "exploited": [],
-      "references": [
-        "https://github.com/NVIDIA/product-security/tree/main/2026/5916",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-65146",
-        "https://www.cve.org/CVERecord?id=CVE-2026-65146"
-      ],
-      "fetched": "2026-12-22T14:31:23Z"
-    },
-    {
       "id": "cve:CVE-2026-125548",
       "type": "cve",
       "source": "NVD",
@@ -7779,30 +6770,6 @@
       "changes": "416baaa9-dc9f-4396-8d5f-8c081fb06d67 CVE Modified: added Affected, Reference"
     },
     {
-      "id": "cve:CVE-2026-47608",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-47608",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-22T14:21:17.433",
-      "last_modified": "2026-12-22T14:21:17.577",
-      "cvss": 8.0,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:A/AC:H/PR:L/UI:N/S:C/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-122"
-      ],
-      "cpes": [],
-      "description": "NVIDIA UFM Enterprise for InfiniBand platforms contains a vulnerability in the SHARP_AM component, where a user on the compute node could cause memory corruption by sending crafted messages. A successful exploit of this vulnerability might lead to data tampering and code execution.",
-      "exploited": [],
-      "references": [
-        "https://github.com/NVIDIA/product-security/tree/main/2026/5864",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-47608",
-        "https://www.cve.org/CVERecord?id=CVE-2026-47608"
-      ],
-      "fetched": "2026-12-22T14:31:23Z"
-    },
-    {
       "id": "cve:CVE-2026-102744",
       "type": "cve",
       "source": "NVD",
@@ -8071,89 +7038,50 @@
       "fetched": "2026-12-23T13:31:23Z"
     },
     {
-      "id": "cve:CVE-2026-125527",
+      "id": "cve:CVE-2026-10614",
       "type": "cve",
       "source": "NVD",
-      "cve_id": "CVE-2026-125527",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:20:30.390",
-      "last_modified": "2026-12-22T14:11:16.753",
+      "cve_id": "CVE-2026-10614",
+      "status": "Received",
+      "published": "2026-12-23T14:19:17.440",
+      "last_modified": "2026-12-23T14:19:17.440",
       "cvss": 7.8,
       "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "vector": "CVSS:3.0/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
       "cwe": [
-        "CWE-122"
-      ],
-      "cpes": [
-        "microsoft:windows_10_1607",
-        "microsoft:windows_10_1809",
-        "microsoft:windows_10_21h2",
-        "microsoft:windows_10_22h2",
-        "microsoft:windows_11_24h2",
-        "microsoft:windows_11_25h2",
-        "microsoft:windows_11_26h1",
-        "microsoft:windows_11_26h2",
-        "microsoft:windows_server_2016",
-        "microsoft:windows_server_2019",
-        "microsoft:windows_server_2022",
-        "microsoft:windows_server_2025"
-      ],
-      "description": "Heap-based buffer overflow in Windows Win32K allows an authorized attacker to elevate privileges locally.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125527"
-      ],
-      "fetched": "2026-12-22T14:16:04Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
-    },
-    {
-      "id": "cve:CVE-2026-132413",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-132413",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-14T22:18:28.167",
-      "last_modified": "2026-12-22T14:19:28.310",
-      "cvss": 7.8,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:C/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-362"
+        "CWE-94"
       ],
       "cpes": [],
-      "description": "A race condition was addressed with additional validation. This issue is fixed in iOS 27.3 and iPadOS 27.3, iPadOS 26.7.4, visionOS 27.3. An app may be able to break out of its sandbox.",
+      "description": "huggingface/transformers v5.9.0 contains a vulnerability in the `compressed-tensors` quantization configuration. Specifically, the `sparsity_config.format` field in `config.json` is attacker-controlled and passed without validation to the `compressed_tensors` registry. This allows an attacker to specify a `\"<file_path>:<attribute>\"` plugin spec, leading to arbitrary file execution via the `exec_module` function during quantizer setup. This vulnerability enables remote code execution in the victim's process when loading a model repository using the `AutoModelForCausalLM.from_pretrained` API, even with `trust_remote_code` set to False. No valid model weights are required for exploitation, as the attack occurs before weights are loaded.",
       "exploited": [],
       "references": [
-        "https://support.apple.com/en-us/150141",
-        "https://support.apple.com/en-us/150142",
-        "https://support.apple.com/en-us/150148"
+        "https://github.com/huggingface/transformers/commit/17e9aeb3a4b6f296d19c9adcbeda591ba2b32f4b",
+        "https://huntr.com/bounties/cc142528-7ec0-4979-8951-525317f45285"
       ],
-      "fetched": "2026-12-22T14:31:23Z",
-      "changes": "134c704f-9b21-4f2e-91b3-4a467353bcc0 CVE Modified: added CVSS V3.1 score, weakness (CWE), SSVC"
+      "fetched": "2026-12-23T14:31:42Z"
     },
     {
-      "id": "cve:CVE-2026-128868",
+      "id": "cve:CVE-2026-12499",
       "type": "cve",
       "source": "NVD",
-      "cve_id": "CVE-2026-128868",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-22T14:19:26.553",
-      "last_modified": "2026-12-22T14:19:26.727",
+      "cve_id": "CVE-2026-12499",
+      "status": "Received",
+      "published": "2026-12-23T14:19:19.823",
+      "last_modified": "2026-12-23T14:19:19.823",
       "cvss": 7.8,
       "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:C/C:H/I:H/A:H",
+      "vector": "CVSS:3.0/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
       "cwe": [
-        "CWE-416"
+        "CWE-829"
       ],
       "cpes": [],
-      "description": "A flaw was found in QEMU's rtl8139 network device. In C+ mode with the loopback path enabled, a transmitted frame is written back to guest-chosen addresses during receive processing. A privileged guest can point the transmit descriptors at the PCIe root port's Slot Control register, which unplugs and frees the rtl8139 device while the device is still executing, resulting in a use-after-free. This defect class has been used in a publicly demonstrated guest-to-host escape.",
+      "description": "In huggingface/transformers versions prior to 5.12.0, a vulnerability in the `generate()` function allows arbitrary code execution when the `custom_generate` parameter is set to a local directory. The function imports and executes the `custom_generate/generate.py` file from the specified directory without requiring the `trust_remote_code` flag to be set to `True`. This bypasses the documented security control that is intended to prevent execution of untrusted code. The issue arises due to a combination of defects in the `load_custom_generate` function, including improper handling of local paths, a trust resolver that does not raise errors for local code, and the discarding of the resolver's return value. An attacker with control over the directory content can exploit this vulnerability to execute arbitrary OS commands, access in-process secrets, and perform other malicious actions within the victim's process.",
       "exploited": [],
       "references": [
-        "https://access.redhat.com/security/cve/CVE-2026-128868",
-        "https://bugzilla.redhat.com/show_bug.cgi?id=2604838",
-        "https://gitlab.com/qemu-project/qemu/-/issues/4854"
+        "https://github.com/huggingface/transformers/commit/e249605df845dc43fa446485b800fdc0b73755cb",
+        "https://huntr.com/bounties/015d6744-3c7c-4a91-987c-90d8c1bec943"
       ],
-      "fetched": "2026-12-22T14:31:23Z"
+      "fetched": "2026-12-23T14:31:42Z"
     },
     {
       "id": "cve:CVE-2026-124202",
@@ -9470,57 +8398,6 @@
       "fetched": "2026-12-23T06:31:19Z"
     },
     {
-      "id": "cve:CVE-2026-157291",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-157291",
-      "status": "Deferred",
-      "published": "2026-12-22T14:20:20.980",
-      "last_modified": "2026-12-22T14:20:21.157",
-      "cvss": 7.7,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-346"
-      ],
-      "cpes": [],
-      "description": "mcp-memory-service before 13.2.1 contains an origin validation error in the mcp-memory-server entry point that skips Host and Origin validation when bound to 127.0.0.0/8 addresses other than 127.0.0.1. Attackers can use DNS rebinding from a malicious web page to send unauthenticated JSON-RPC requests and call memory tools to read, store, and delete memories.",
-      "exploited": [],
-      "references": [
-        "https://github.com/doobidoo/mcp-memory-service/blob/v13.2.0/src/mcp_memory_service/mcp_server.py#L314-L322",
-        "https://github.com/doobidoo/mcp-memory-service/blob/v13.2.0/src/mcp_memory_service/mcp_server.py#L996-L1008",
-        "https://github.com/doobidoo/mcp-memory-service/commit/57a6281a8f370d4669f0bffe21ddf21114915116",
-        "https://github.com/doobidoo/mcp-memory-service/releases/tag/v13.2.1",
-        "https://github.com/doobidoo/mcp-memory-service/security/advisories/GHSA-w5c8-7f4v-22fv",
-        "https://www.vulncheck.com/advisories/mcp-memory-service-before-13.2.1-origin-validation-error-via-non-127.0.0.1-loopback-bind"
-      ],
-      "fetched": "2026-12-22T14:31:23Z"
-    },
-    {
-      "id": "cve:CVE-2026-47457",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-47457",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-22T14:21:16.700",
-      "last_modified": "2026-12-22T14:21:16.863",
-      "cvss": 7.7,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:L/AC:H/PR:N/UI:R/S:C/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-502"
-      ],
-      "cpes": [],
-      "description": "NVIDIA Nemo labs-OO-Agents for Linux and macOS contains a vulnerability where an attacker could cause deserialization of untrusted data. A successful exploit of this vulnerability might lead to code execution, escalation of privileges, data tampering, and information disclosure.",
-      "exploited": [],
-      "references": [
-        "https://github.com/NVIDIA/product-security/tree/main/2026/5913",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-47457",
-        "https://www.cve.org/CVERecord?id=CVE-2026-47457"
-      ],
-      "fetched": "2026-12-22T14:31:23Z"
-    },
-    {
       "id": "cve:CVE-2020-37294",
       "type": "cve",
       "source": "NVD",
@@ -10608,78 +9485,749 @@
       "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
-      "id": "cve:CVE-2026-111483",
+      "id": "cve:CVE-2026-12637",
       "type": "cve",
       "source": "NVD",
-      "cve_id": "CVE-2026-111483",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-20T20:20:32.000",
-      "last_modified": "2026-12-22T14:19:24.297",
+      "cve_id": "CVE-2026-12637",
+      "status": "Received",
+      "published": "2026-12-23T14:19:19.990",
+      "last_modified": "2026-12-23T14:19:19.990",
       "cvss": 7.5,
       "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
       "cwe": [
-        "CWE-295"
+        "CWE-1333"
       ],
       "cpes": [],
-      "description": "curl built with GnuTLS, `--cert-status` (`CURLOPT_SSL_VERIFYSTATUS`) only\nchecks that some stapled OCSP response was received. It no longer checks the\nresponse status or the certificate status inside it. A server presenting a\nrevoked certificate can staple a bogus, unsigned 5-byte OCSP response and curl\ncompletes the transfer.",
+      "description": "A Regular Expression Denial of Service (ReDoS) vulnerability exists in the TextTilingTokenizer component of nltk version 3.10.0. The tokenize() method of TextTilingTokenizer uses a paragraph-break regex to identify paragraph breaks in input text. When processing input containing a long run of horizontal whitespace without a blank line, the regex's finditer function exhibits quadratic backtracking behavior. This results in O(n^2) complexity, where n is the length of the input. An attacker can exploit this vulnerability by providing specially crafted input, causing significant CPU exhaustion and denial of service. This issue affects applications that use TextTilingTokenizer for topic segmentation on untrusted input.",
       "exploited": [],
       "references": [
-        "https://curl.se/docs/CVE-2026-111483.html",
-        "https://curl.se/docs/CVE-2026-111483.json",
-        "https://hackerone.com/reports/4116076",
-        "https://hackerone.com/reports/4116076"
+        "https://huntr.com/bounties/44716ac7-9630-4c89-b1c1-92532c3cf072"
       ],
-      "fetched": "2026-12-22T14:31:23Z"
+      "fetched": "2026-12-23T14:31:42Z"
     },
     {
-      "id": "cve:CVE-2026-111484",
+      "id": "cve:CVE-2026-12674",
       "type": "cve",
       "source": "NVD",
-      "cve_id": "CVE-2026-111484",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-20T20:20:32.103",
-      "last_modified": "2026-12-22T14:19:24.450",
+      "cve_id": "CVE-2026-12674",
+      "status": "Received",
+      "published": "2026-12-23T14:19:20.943",
+      "last_modified": "2026-12-23T14:19:20.943",
       "cvss": 7.5,
       "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "vector": "CVSS:3.0/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H",
       "cwe": [
-        "CWE-295"
+        "CWE-59"
       ],
       "cpes": [],
-      "description": "When Apple SecTrust handles certificate chain verification during OCSP\nstapling, curl skips its internal check and defers staple evaluation entirely\nto SecTrust. A staple it cannot validate counts as 'no information' and the\nhandshake succeeds. This makes curl wrongly accept a staple with a forged\nsignature, a stale 'good' staple and an 'unknown' staple.",
+      "description": "NLTK version 3.10.0-rc1 contains a vulnerability in its downloader module where a lexical containment check fails to resolve symbolic links. This allows an attacker to create a symlink within the download directory that points outside of it, enabling arbitrary file writes with attacker-controlled content. The vulnerability can lead to remote code execution by writing malicious content to sensitive files such as shell startup files, SSH authorized-keys files, cron files, or autostart entries. The issue arises because the lexical check does not use realpath to resolve symlinks, unlike the ZIP extraction path, which is hardened against such attacks.",
       "exploited": [],
       "references": [
-        "https://curl.se/docs/CVE-2026-111484.html",
-        "https://curl.se/docs/CVE-2026-111484.json",
-        "https://hackerone.com/reports/4118610",
-        "https://hackerone.com/reports/4118610"
+        "https://huntr.com/bounties/eb4077a8-62d8-442b-8207-7883a5623d69"
       ],
-      "fetched": "2026-12-22T14:31:23Z"
+      "fetched": "2026-12-23T14:31:42Z"
     },
     {
-      "id": "cve:CVE-2026-67468",
+      "id": "cve:CVE-2026-12829",
       "type": "cve",
       "source": "NVD",
-      "cve_id": "CVE-2026-67468",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-22T14:21:19.020",
-      "last_modified": "2026-12-22T14:21:19.170",
+      "cve_id": "CVE-2026-12829",
+      "status": "Received",
+      "published": "2026-12-23T14:19:22.350",
+      "last_modified": "2026-12-23T14:19:22.350",
       "cvss": 7.5,
       "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
       "cwe": [
-        "CWE-789"
+        "CWE-828"
       ],
       "cpes": [],
-      "description": "NVIDIA NIXL contains a vulnerability where an attacker could cause memory allocation with excessive size value if the metadata listener is enabled. A successful exploit of this vulnerability might lead to denial of service.",
+      "description": "A vulnerability in the VADER sentiment analyzer of nltk/nltk version 3.10.0-rc1 allows for a remote denial of service (DoS) attack. The issue arises from the algorithmic complexity of the scoring function, which processes user-supplied text. The function's core loop performs a linear index lookup for each token in a token list, resulting in quadratic time complexity. An attacker can exploit this by sending a moderate-sized HTTP request containing a few hundred kilobytes of distinct words, which ties up a CPU core for several seconds. Multiple concurrent requests can exhaust the worker pool, rendering the service offline. This vulnerability does not require authentication, user interaction, or non-default configurations.",
       "exploited": [],
       "references": [
-        "https://github.com/NVIDIA/product-security/tree/main/2026/5916",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-67468",
-        "https://www.cve.org/CVERecord?id=CVE-2026-67468"
+        "https://huntr.com/bounties/a054cbf1-dcae-464e-bc3c-9ef1d5aa2478"
       ],
-      "fetched": "2026-12-22T14:31:23Z"
+      "fetched": "2026-12-23T14:31:42Z"
+    },
+    {
+      "id": "cve:CVE-2026-12830",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-12830",
+      "status": "Received",
+      "published": "2026-12-23T14:19:22.513",
+      "last_modified": "2026-12-23T14:19:22.513",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "cwe": [
+        "CWE-408"
+      ],
+      "cpes": [],
+      "description": "NLTK version 3.10.0-rc1 is vulnerable to a Denial of Service (DoS) attack due to an inefficient algorithmic complexity in the RIBES machine-translation metric. The vulnerability arises from the eager materialization of n-grams and subsequent operations that result in a worst-case quartic time complexity. This allows an attacker to send a small, unauthenticated request to any RIBES-scoring endpoint, consuming significant CPU resources and exhausting memory. This can lead to service unavailability or worker crashes. No authentication, user interaction, or non-default configuration is required to exploit this vulnerability.",
+      "exploited": [],
+      "references": [
+        "https://huntr.com/bounties/6e5fc021-8e04-44a4-9ef7-c729c4db48a7"
+      ],
+      "fetched": "2026-12-23T14:31:42Z"
+    },
+    {
+      "id": "cve:CVE-2026-12833",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-12833",
+      "status": "Received",
+      "published": "2026-12-23T14:19:22.833",
+      "last_modified": "2026-12-23T14:19:22.833",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "cwe": [
+        "CWE-1333"
+      ],
+      "cpes": [],
+      "description": "NLTK versions up to 3.10.0-rc1 are vulnerable to a Regular Expression Denial of Service (ReDoS) in the CCG lexicon parser. The parser processes combinatory categorial grammar lexicons and uses a module-level regular expression that exhibits quadratic complexity when parsing lines containing long runs of equals or dash characters without a closing arrow character. This results in excessive backtracking, causing significant CPU consumption. An attacker can exploit this vulnerability by supplying a specially crafted CCG lexicon, leading to a denial of service condition. No authentication, user interaction, or non-default configuration is required to exploit this issue.",
+      "exploited": [],
+      "references": [
+        "https://huntr.com/bounties/732f9c37-6075-46aa-a3b7-edf6b4c0a6b0"
+      ],
+      "fetched": "2026-12-23T14:31:42Z"
+    },
+    {
+      "id": "cve:CVE-2026-12836",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-12836",
+      "status": "Received",
+      "published": "2026-12-23T14:19:23.157",
+      "last_modified": "2026-12-23T14:19:23.157",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "cwe": [
+        "CWE-1333"
+      ],
+      "cpes": [],
+      "description": "NLTK versions up to 3.10.0-rc1 are vulnerable to an exponential Regular Expression Denial of Service (ReDoS) in the XMLCorpusView module. The vulnerability arises from the use of a regular expression with catastrophic backtracking in the `_VALID_XML_RE` pattern. This pattern is used to validate fragments of XML corpus files read by the engine. An attacker can exploit this by providing a maliciously crafted corpus file, causing the validation process to consume excessive CPU resources. A single 250-byte malicious file can monopolize a CPU core indefinitely, leading to a denial of service. This issue affects applications that process untrusted corpora using the standard reader API, without requiring authentication, user interaction, or non-default configurations.",
+      "exploited": [],
+      "references": [
+        "https://huntr.com/bounties/6e003e32-df08-4d28-a504-28be7ad3450e"
+      ],
+      "fetched": "2026-12-23T14:31:42Z"
+    },
+    {
+      "id": "cve:CVE-2026-12837",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-12837",
+      "status": "Received",
+      "published": "2026-12-23T14:19:23.317",
+      "last_modified": "2026-12-23T14:19:23.317",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "cwe": [
+        "CWE-770"
+      ],
+      "cpes": [],
+      "description": "A vulnerability in the alignment type parsing of word-alignment strings in the GIZA interchange format in nltk/nltk version 3.10.0-rc1 allows for unbounded memory allocation. The left index of each pair is converted with an unbounded integer conversion, and the maximum left index is used as the size of a dense list. This can result in a multi-gigabyte allocation from a single crafted pair with a large left index, leading to a denial of service. The issue is caused by the allocation of dense lists sized by the largest left index rather than the number of pairs, resulting in significant memory amplification. This vulnerability can be exploited without authentication, user interaction, or non-default configuration.",
+      "exploited": [],
+      "references": [
+        "https://huntr.com/bounties/ed3fc61d-5c78-4150-9be2-d4175eb3a6f9"
+      ],
+      "fetched": "2026-12-23T14:31:42Z"
+    },
+    {
+      "id": "cve:CVE-2026-12838",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-12838",
+      "status": "Received",
+      "published": "2026-12-23T14:19:23.490",
+      "last_modified": "2026-12-23T14:19:23.490",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "cwe": [
+        "CWE-770"
+      ],
+      "cpes": [],
+      "description": "NLTK version 3.10.0-rc1 is vulnerable to a quadratic-memory denial-of-service (DoS) in the `edit_distance` function. The function allocates a dynamic-programming matrix proportional to the product of the lengths of the two input strings, leading to excessive memory consumption. This vulnerability can be exploited by providing two moderately-long attacker-controlled strings, resulting in memory exhaustion and a denial-of-service condition. The issue arises because the function unnecessarily materializes the full matrix instead of using a more memory-efficient approach, such as two rolling rows. No authentication, user interaction, or non-default configuration is required to exploit this vulnerability.",
+      "exploited": [],
+      "references": [
+        "https://huntr.com/bounties/f0543250-3799-44ec-9ebf-19eb32f1dc5b"
+      ],
+      "fetched": "2026-12-23T14:31:42Z"
+    },
+    {
+      "id": "cve:CVE-2026-12839",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-12839",
+      "status": "Received",
+      "published": "2026-12-23T14:19:23.653",
+      "last_modified": "2026-12-23T14:19:23.653",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "cwe": [
+        "CWE-770"
+      ],
+      "cpes": [],
+      "description": "NLTK version 3.10.0-rc1 contains a vulnerability in the ConfusionMatrix type where a short input sequence with all-distinct values can cause a quadratic memory allocation. The ConfusionMatrix constructor builds and retains a dense matrix whose dimensions are determined by the number of distinct values across the reference and test sequences. This results in memory exhaustion and a denial of service (DoS) when the number of distinct values is large, as the memory usage grows quadratically with the distinct-value count. This issue can be triggered without authentication, user interaction, or non-default configuration.",
+      "exploited": [],
+      "references": [
+        "https://huntr.com/bounties/9cf226b1-5735-46cd-87c2-2570c4b778ed"
+      ],
+      "fetched": "2026-12-23T14:31:42Z"
+    },
+    {
+      "id": "cve:CVE-2026-12840",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-12840",
+      "status": "Received",
+      "published": "2026-12-23T14:19:23.827",
+      "last_modified": "2026-12-23T14:19:23.827",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "cwe": [
+        "CWE-770"
+      ],
+      "cpes": [],
+      "description": "NLTK version 3.10.0-rc1 is vulnerable to a denial-of-service (DoS) attack due to inefficient algorithmic complexity in its semantic model evaluation. The evaluate method processes logic formulas with recursive satisfaction checking, where nested quantifiers iterate over the entire domain and recurse into sub-formulas. This results in computational work proportional to the domain size raised to the power of the nesting depth. An attacker can craft a small formula with deeply nested quantifiers to exhaust CPU resources, causing unbounded computation. This vulnerability is exploitable without authentication, user interaction, or non-default configurations.",
+      "exploited": [],
+      "references": [
+        "https://huntr.com/bounties/09a3ad34-973d-47e6-bd0a-cdae68cd8f6d"
+      ],
+      "fetched": "2026-12-23T14:31:42Z"
+    },
+    {
+      "id": "cve:CVE-2026-12861",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-12861",
+      "status": "Received",
+      "published": "2026-12-23T14:19:23.990",
+      "last_modified": "2026-12-23T14:19:23.990",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "cwe": [
+        "CWE-770"
+      ],
+      "cpes": [],
+      "description": "In NLTK version 3.10.0-rc1, the `everygrams` utility in the `nltk.util` module is vulnerable to a denial of service due to improper validation of the default `max_len` parameter. By default, the `max_len` parameter expands to the full sequence length, causing the utility to generate all n-grams of every length up to the input length. Materializing the output results in memory allocation proportional to the cube of the input length. A small input of a few thousand tokens can exhaust system memory, leading to a denial of service. This vulnerability can be triggered without authentication, user interaction, or non-default configuration.",
+      "exploited": [],
+      "references": [
+        "https://huntr.com/bounties/9b31a022-2ff8-46ec-babb-a18cd3df9c96"
+      ],
+      "fetched": "2026-12-23T14:31:42Z"
+    },
+    {
+      "id": "cve:CVE-2026-12870",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-12870",
+      "status": "Received",
+      "published": "2026-12-23T14:19:24.640",
+      "last_modified": "2026-12-23T14:19:24.640",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "cwe": [
+        "CWE-770"
+      ],
+      "cpes": [],
+      "description": "A vulnerability in the `phrase_extraction` function of NLTK versions up to 3.10.0-rc1 allows for a denial of service (DoS) attack due to inefficient algorithmic complexity. The function extracts all consistent phrase pairs from a source and target sentence and a word alignment, with the maximum phrase length defaulting to the full sentence length. This results in a quadratic number of phrase pairs being enumerated, each storing a phrase string proportional to the sentence length, leading to cubic total work and memory usage. A modest sentence pair (a few hundred to a thousand words) can consume significant CPU time and memory, potentially causing the process to be pinned or terminated due to out-of-memory conditions. This vulnerability requires no authentication, user interaction, or non-default configuration to exploit.",
+      "exploited": [],
+      "references": [
+        "https://huntr.com/bounties/b81801fe-0c51-4bd9-aea9-5b5f8727d78d"
+      ],
+      "fetched": "2026-12-23T14:31:42Z"
+    },
+    {
+      "id": "cve:CVE-2026-12873",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-12873",
+      "status": "Received",
+      "published": "2026-12-23T14:19:24.963",
+      "last_modified": "2026-12-23T14:19:24.963",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "cwe": [
+        "CWE-770"
+      ],
+      "cpes": [],
+      "description": "NLTK version 3.10.0-rc1 is vulnerable to a quadratic time and memory Denial of Service (DoS) in the `resolve_anaphora` function of the Discourse Representation Theory (DRT) module. The vulnerability arises from the function's inefficient handling of pronoun conditions and discourse referents, where each pronoun condition scans all referents and builds a candidate list, leading to time and memory usage proportional to the square of the number of referents. This allows a small structured input string to consume excessive CPU and memory resources, potentially causing out-of-memory errors or process pinning. The issue can be exploited through the public parse-and-resolve interface without requiring authentication, user interaction, or non-default configurations.",
+      "exploited": [],
+      "references": [
+        "https://huntr.com/bounties/cdc27c8e-5280-462f-9ab5-2a5ad6e5e63a"
+      ],
+      "fetched": "2026-12-23T14:31:42Z"
+    },
+    {
+      "id": "cve:CVE-2026-12886",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-12886",
+      "status": "Received",
+      "published": "2026-12-23T14:19:25.123",
+      "last_modified": "2026-12-23T14:19:25.123",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "cwe": [
+        "CWE-770"
+      ],
+      "cpes": [],
+      "description": "NLTK version 3.10.0-rc1 is vulnerable to uncontrolled resource consumption in its ChartParser and its subclasses. When parsing a token sequence against a context-free grammar, a highly ambiguous grammar can cause the number of parses to grow exponentially with the sentence length. This results in unbounded runtime or memory exhaustion, leading to a denial of service. The vulnerability can be exploited by providing a tiny, untrusted grammar and a short sentence as input. This issue affects any endpoint that parses user-supplied sentences with user-supplied grammars, requiring no authentication, user interaction, or non-default configuration.",
+      "exploited": [],
+      "references": [
+        "https://huntr.com/bounties/ece6edfa-16a3-4b2e-a5a0-8c40da70598a"
+      ],
+      "fetched": "2026-12-23T14:31:42Z"
+    },
+    {
+      "id": "cve:CVE-2026-12928",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-12928",
+      "status": "Received",
+      "published": "2026-12-23T14:19:25.890",
+      "last_modified": "2026-12-23T14:19:25.890",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "cwe": [
+        "CWE-770"
+      ],
+      "cpes": [],
+      "description": "NLTK version 3.10.0-rc1 contains a vulnerability in the NgramCounter component where memory allocation is unbounded during the training of a language model on attacker-controlled corpora. The n-gram counter stores every n-gram of every order in a nested dictionary tree without a cap on the number of entries. This allows an attacker to supply a corpus with a high number of distinct tokens, causing memory allocation proportional to the number of distinct n-grams. This can lead to memory exhaustion, triggering the out-of-memory killer and potentially taking down the worker and co-located processes on the host. The vulnerability requires no authentication or user interaction and is triggered when the model's fit method is called on the attacker-supplied corpus.",
+      "exploited": [],
+      "references": [
+        "https://github.com/nltk/nltk/commit/70a8b0560e12a1d638d97dabdf3845e58c153259",
+        "https://huntr.com/bounties/4c02ba15-7554-4de2-98f4-2e3bea6b500c"
+      ],
+      "fetched": "2026-12-23T14:31:42Z"
+    },
+    {
+      "id": "cve:CVE-2026-12929",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-12929",
+      "status": "Received",
+      "published": "2026-12-23T14:19:26.063",
+      "last_modified": "2026-12-23T14:19:26.063",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "cwe": [
+        "CWE-770"
+      ],
+      "cpes": [],
+      "description": "NLTK version 3.10.0-rc1 contains a vulnerability in the METEOR scoring implementation. The word aligner compares every hypothesis token against every reference token, and when the hypothesis and reference share no tokens, the shrink step does not execute. This results in a nested loop running the full product of the hypothesis length and the reference length. Additionally, two subsequent stages rerun the same full scan over the leftover lists, with one stage also performing synonym lookups. This inefficient algorithmic complexity (CWE-407) allows an attacker to cause a denial of service (DoS) by submitting low-overlap text, which ties up a worker core for tens of seconds per scoring request. Repeated requests can exhaust the worker pool. No authentication or user interaction is required to exploit this vulnerability.",
+      "exploited": [],
+      "references": [
+        "https://github.com/nltk/nltk/commit/0624fecd45e48337a1f070856bdbcb10643e48c2",
+        "https://huntr.com/bounties/fda05392-2e40-476c-9675-feae5c9df6e2"
+      ],
+      "fetched": "2026-12-23T14:31:42Z"
+    },
+    {
+      "id": "cve:CVE-2026-14576",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-14576",
+      "status": "Received",
+      "published": "2026-12-23T14:19:28.633",
+      "last_modified": "2026-12-23T14:19:28.633",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "cwe": [
+        "CWE-674"
+      ],
+      "cpes": [],
+      "description": "NLTK version 3.10.0-rc1 contains a vulnerability in its first-order theorem provers, specifically in the `prove` method of the resolution and tableau provers. The `prove` method lacks iteration caps, clause or branch limits, and timeouts, allowing attacker-supplied formulas to drive unbounded proof searches. This results in a denial-of-service condition: the resolution prover saturates an ever-growing clause list, pinning a CPU core indefinitely, while the tableau prover either crashes with an uncaught recursion error or hangs indefinitely depending on the stack size. This vulnerability can be exploited in services that process untrusted logical input, such as natural-language-inference back-ends or semantic search systems, where a single malicious request can stall or crash the worker. No authentication or user interaction is required to exploit this issue.",
+      "exploited": [],
+      "references": [
+        "https://github.com/nltk/nltk/commit/709162f52b3317575b87cf59d96a1e9bbccf4cb7",
+        "https://huntr.com/bounties/e3d81576-ea2a-4107-aa09-c035c9672306"
+      ],
+      "fetched": "2026-12-23T14:31:42Z"
+    },
+    {
+      "id": "cve:CVE-2026-14577",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-14577",
+      "status": "Received",
+      "published": "2026-12-23T14:19:28.797",
+      "last_modified": "2026-12-23T14:19:28.797",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "cwe": [
+        "CWE-674"
+      ],
+      "cpes": [],
+      "description": "A vulnerability in the phonetic alignment function of nltk/nltk version 3.10.0-rc1 allows for a denial of service (DoS) attack. The function uses a similarity matrix with quadratic complexity relative to the input length and a recursive helper function without a depth bound. An attacker can exploit this by providing long input strings, causing excessive CPU consumption and eventually triggering an uncaught recursion error that crashes the application. This issue requires no authentication or user interaction and is classified as a secondary-severity vulnerability.",
+      "exploited": [],
+      "references": [
+        "https://huntr.com/bounties/e9e3ba5e-0223-4dd4-b415-b868966762ed"
+      ],
+      "fetched": "2026-12-23T14:31:42Z"
+    },
+    {
+      "id": "cve:CVE-2026-14578",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-14578",
+      "status": "Received",
+      "published": "2026-12-23T14:19:28.947",
+      "last_modified": "2026-12-23T14:19:28.947",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "cwe": [
+        "CWE-476"
+      ],
+      "cpes": [],
+      "description": "A vulnerability in NLTK version 3.10.0-rc1 allows a denial of service (DoS) condition in the CHILDESCorpusReader.convert_age method. The issue arises from a NULL pointer dereference caused by an uncaught NoneType dereference when the method processes malformed age strings. Specifically, the method matches input strings against a rigid pattern and immediately dereferences the match result without verifying its success. If the match fails, an uncaught attribute error is raised, leading to a crash. This vulnerability can be exploited if an application calls the helper method on attacker-controlled strings. No authentication or user interaction is required to exploit this issue. The internal corpus walk is unaffected and does not crash.",
+      "exploited": [],
+      "references": [
+        "https://github.com/nltk/nltk/commit/354da5a795eb255d8acf8dfc07330aaa0cbdcbbf",
+        "https://huntr.com/bounties/71a12503-ad87-41aa-a58e-f198287024ae"
+      ],
+      "fetched": "2026-12-23T14:31:42Z"
+    },
+    {
+      "id": "cve:CVE-2026-14579",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-14579",
+      "status": "Received",
+      "published": "2026-12-23T14:19:29.110",
+      "last_modified": "2026-12-23T14:19:29.110",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "cwe": [
+        "CWE-248"
+      ],
+      "cpes": [],
+      "description": "NLTK version 3.10.0-rc1 is vulnerable to a Denial of Service (DoS) issue in its CoNLL and CMUdict corpus readers. These readers fail to validate the shape of a corpus line before splitting or indexing it, leading to an uncaught exception when encountering a malformed line. This exception propagates out of the standard public reader method, aborting iteration over the entire corpus. The vulnerability can be triggered by a single malformed line in a corpus file, provided the application reads user-supplied or third-party data in these formats. No authentication or user interaction is required to exploit this issue.",
+      "exploited": [],
+      "references": [
+        "https://github.com/nltk/nltk/commit/de9bcb2b4fe0a7446ff6025f738d5dfd6462d48b",
+        "https://huntr.com/bounties/8478f536-8955-4c56-b1c0-f045149c9f0d"
+      ],
+      "fetched": "2026-12-23T14:31:42Z"
+    },
+    {
+      "id": "cve:CVE-2026-14588",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-14588",
+      "status": "Received",
+      "published": "2026-12-23T14:19:29.283",
+      "last_modified": "2026-12-23T14:19:29.283",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "cwe": [
+        "CWE-755"
+      ],
+      "cpes": [],
+      "description": "In NLTK version 3.10.0-rc1, the LEPOR word aligner contains two vulnerabilities. First, an uncaught error occurs when a hypothesis token appears two or more times in the reference, leading to an out-of-range error due to improper initialization of a match-flag list. Second, the aligner exhibits quadratic complexity, as it counts occurrences of each hypothesis token in the reference in a manner that scales poorly with input length. These issues can result in a denial of service (DoS) when processing untrusted hypothesis text. No authentication or user interaction is required to exploit these vulnerabilities.",
+      "exploited": [],
+      "references": [
+        "https://github.com/nltk/nltk/commit/30953b77c3ca8e72b581e1f659ce40ec5219ed26",
+        "https://huntr.com/bounties/8e87e65d-c708-4792-9657-bb13ddcd88d9"
+      ],
+      "fetched": "2026-12-23T14:31:42Z"
+    },
+    {
+      "id": "cve:CVE-2026-14589",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-14589",
+      "status": "Received",
+      "published": "2026-12-23T14:19:29.453",
+      "last_modified": "2026-12-23T14:19:29.453",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "cwe": [
+        "CWE-248"
+      ],
+      "cpes": [],
+      "description": "In nltk/nltk version 3.10.0-rc1, the PropBank instance parser fails to validate the sentence-number and word-number fields, as well as arguments split on a separator. This results in an uncaught exception when processing malformed corpus lines. The issue causes the entire corpus iteration to abort if a single malformed line is encountered. This vulnerability can be exploited when an application processes user-supplied or third-party data in the PropBank format, requiring no authentication or user interaction.",
+      "exploited": [],
+      "references": [
+        "https://github.com/nltk/nltk/commit/21e5219e3d37dcd8dfaf4edfccd85eb29ba68f31",
+        "https://huntr.com/bounties/ead87c47-240b-47fd-99c7-c7d077db72c8"
+      ],
+      "fetched": "2026-12-23T14:31:42Z"
+    },
+    {
+      "id": "cve:CVE-2026-14590",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-14590",
+      "status": "Received",
+      "published": "2026-12-23T14:19:29.623",
+      "last_modified": "2026-12-23T14:19:29.623",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "cwe": [
+        "CWE-248"
+      ],
+      "cpes": [],
+      "description": "In nltk/nltk version 3.10.0-rc1, the NomBank instance parser fails to validate the sentence-number, word-number, and predicate fields in corpus lines. This results in an uncaught exception when processing malformed lines, causing the parser to abort iteration over the entire corpus. This vulnerability can be exploited by providing a single malformed line in a NomBank file, leading to a denial of service. No authentication or user interaction is required to trigger this issue.",
+      "exploited": [],
+      "references": [
+        "https://github.com/nltk/nltk/commit/3127e192278c35202ca623a7752456d61d6561b3",
+        "https://huntr.com/bounties/3f4282ad-7df2-4a03-9746-e4e4afe35030"
+      ],
+      "fetched": "2026-12-23T14:31:42Z"
+    },
+    {
+      "id": "cve:CVE-2026-14591",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-14591",
+      "status": "Received",
+      "published": "2026-12-23T14:19:29.787",
+      "last_modified": "2026-12-23T14:19:29.787",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "cwe": [
+        "CWE-369"
+      ],
+      "cpes": [],
+      "description": "NLTK version 3.10.0-rc1 contains a divide-by-zero vulnerability in the pk segmentation metric. When the window size is not supplied, the metric calculates it by dividing the length by twice the count of the boundary symbol in the reference. If the reference contains no boundary symbol, this results in a zero divisor, causing an uncaught divide-by-zero error. This issue can lead to a denial of service when processing segmentation output derived from untrusted text. No authentication or user interaction is required to exploit this vulnerability.",
+      "exploited": [],
+      "references": [
+        "https://github.com/nltk/nltk/commit/9ea786920f0e3ffcebb688f5ec16c55ed375cdfb",
+        "https://huntr.com/bounties/fe53f404-7bd5-44f6-8656-f0c206238bcd"
+      ],
+      "fetched": "2026-12-23T14:31:42Z"
+    },
+    {
+      "id": "cve:CVE-2026-14593",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-14593",
+      "status": "Received",
+      "published": "2026-12-23T14:19:29.957",
+      "last_modified": "2026-12-23T14:19:29.957",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "cwe": [
+        "CWE-770"
+      ],
+      "cpes": [],
+      "description": "NLTK version 3.10.0-rc1 contains a vulnerability in its segmentation metrics, specifically in the window-difference and pk metrics. The implementation involves sliding a window across the segmentation and counting boundary symbols over the window slice, which is linear in the window size and runs once per position. With the window size proportional to half the segmentation length, the total computational complexity becomes quadratic in the segmentation length. Additionally, the per-position slice count is recomputed from scratch each time rather than being maintained incrementally, leading to inefficiency. This vulnerability can result in a denial of service, as processing large segmentations (e.g., about a megabyte) can consume significant CPU resources, potentially pinning a worker. The issue arises when these metrics are computed on segmentation output derived from untrusted text, without requiring authentication or user interaction.",
+      "exploited": [],
+      "references": [
+        "https://github.com/nltk/nltk/commit/1106a38d89fa2dd5d435b6b5bab4a73e3f9ce72b",
+        "https://huntr.com/bounties/a7e95886-6c67-4d84-98bb-e0b8822e5358"
+      ],
+      "fetched": "2026-12-23T14:31:42Z"
+    },
+    {
+      "id": "cve:CVE-2026-14594",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-14594",
+      "status": "Received",
+      "published": "2026-12-23T14:19:30.127",
+      "last_modified": "2026-12-23T14:19:30.127",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "cwe": [
+        "CWE-770"
+      ],
+      "cpes": [],
+      "description": "NLTK version 3.10.0-rc1 contains a vulnerability in the `Tree.un_chomsky_normal_form` method. The un-binarization process involves recursive structural comparisons for removing artificial Chomsky-normal-form nodes, leading to quadratic time complexity. This inefficiency can be exploited by an attacker supplying a small normal-form tree, causing the un-binarization pass to consume excessive CPU resources. This results in a denial of service (DoS) condition, where a worker core can be pinned for seconds or minutes depending on the input size. The vulnerability requires the application to un-binarize a parse tree or normal-form treebank entry derived from untrusted input, with no authentication or user interaction required.",
+      "exploited": [],
+      "references": [
+        "https://github.com/nltk/nltk/commit/9cd22715a4b128be7c0b1fed8b9a51250eede924",
+        "https://huntr.com/bounties/801786d2-d3f0-444e-a9cc-58452c4f5985"
+      ],
+      "fetched": "2026-12-23T14:31:42Z"
+    },
+    {
+      "id": "cve:CVE-2026-14595",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-14595",
+      "status": "Received",
+      "published": "2026-12-23T14:19:30.280",
+      "last_modified": "2026-12-23T14:19:30.280",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "cwe": [
+        "CWE-770"
+      ],
+      "cpes": [],
+      "description": "NLTK version 3.10.0-rc1 contains a vulnerability in the skip-gram generator where the number of skip-grams per window grows polynomially in the skip distance and combinatorially in the gram size. This behavior, combined with the lack of parameter bounds or validation against sequence length, allows a tiny token list with a modest gram size and skip distance to produce an excessive number of tuples, leading to CPU and memory exhaustion. This vulnerability can be exploited by passing user-influenced skip parameters or a fixed large skip distance with attacker-controlled text into the generator, resulting in a denial-of-service condition. No authentication or user interaction is required to exploit this issue.",
+      "exploited": [],
+      "references": [
+        "https://huntr.com/bounties/d0dc8658-0312-4d7c-9ad7-31c0ad169b86"
+      ],
+      "fetched": "2026-12-23T14:31:42Z"
+    },
+    {
+      "id": "cve:CVE-2026-14597",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-14597",
+      "status": "Received",
+      "published": "2026-12-23T14:19:30.433",
+      "last_modified": "2026-12-23T14:19:30.433",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "cwe": [
+        "CWE-248"
+      ],
+      "cpes": [],
+      "description": "NLTK version 3.10.0-rc1 contains a vulnerability in the Hungarian Snowball stemmer where an uncaught index error occurs when processing an empty string. This issue arises because the Hungarian Snowball stemmer does not include an empty-string guard, unlike other Snowball languages. An attacker could exploit this vulnerability to crash an application stemming Hungarian text derived from untrusted input, where an empty token can result from tokenization. This vulnerability does not require authentication or user interaction and is considered a low-severity edge-case robustness issue.",
+      "exploited": [],
+      "references": [
+        "https://huntr.com/bounties/ee93c467-44b7-4162-b16b-6690c2162593"
+      ],
+      "fetched": "2026-12-23T14:31:42Z"
+    },
+    {
+      "id": "cve:CVE-2026-14598",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-14598",
+      "status": "Received",
+      "published": "2026-12-23T14:19:30.590",
+      "last_modified": "2026-12-23T14:19:30.590",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "cwe": [
+        "CWE-1333"
+      ],
+      "cpes": [],
+      "description": "A vulnerability in NLTK version 3.10.0-rc1 allows for a Regular Expression Denial of Service (ReDoS) attack in the `Text.findall` token search functionality. The issue arises from the transformation of token-regex queries into regular expressions with quantified groups, which are applied multi-position over a corpus. When processing a crafted input with a long run of quantified tokens and no following match, the engine performs quadratic rescans, leading to excessive CPU consumption. This vulnerability can be exploited to cause a denial of service in applications that expose the token-regex search or concordance over user-supplied text or queries. No authentication or user interaction is required for exploitation.",
+      "exploited": [],
+      "references": [
+        "https://github.com/nltk/nltk/commit/d8e47539317b571ab1422981f5b9653d5eae1249",
+        "https://huntr.com/bounties/3e552a84-f8a6-43c6-b2ce-00ee97374b72"
+      ],
+      "fetched": "2026-12-23T14:31:42Z"
+    },
+    {
+      "id": "cve:CVE-2026-14599",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-14599",
+      "status": "Received",
+      "published": "2026-12-23T14:19:30.757",
+      "last_modified": "2026-12-23T14:19:30.757",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "cwe": [
+        "CWE-400"
+      ],
+      "cpes": [],
+      "description": "A vulnerability in the `Expression.simplify` function of the semantic module in nltk/nltk version 3.10.0-rc1 allows for uncontrolled resource consumption. The issue arises during the simplification of logic and lambda-calculus expressions by beta reduction. When the lambda body references its bound variable more than once, the argument is duplicated, leading to an exponentially large normal form. This results in exponential CPU and memory consumption, potentially causing a denial of service (DoS) by exhausting system resources. The vulnerability can be exploited via the public parse-and-simplify interface without requiring authentication or user interaction.",
+      "exploited": [],
+      "references": [
+        "https://github.com/nltk/nltk/commit/834f806b37c29d5ed9f05743d676dd0d88ec51cb",
+        "https://huntr.com/bounties/28522653-6c52-401e-8015-0811a6826a85",
+        "https://huntr.com/bounties/28522653-6c52-401e-8015-0811a6826a85"
+      ],
+      "fetched": "2026-12-23T14:31:42Z"
+    },
+    {
+      "id": "cve:CVE-2026-15363",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-15363",
+      "status": "Received",
+      "published": "2026-12-23T14:19:44.963",
+      "last_modified": "2026-12-23T14:19:44.963",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "cwe": [
+        "CWE-400"
+      ],
+      "cpes": [],
+      "description": "NLTK version 3.10.0-rc1 contains a vulnerability in its categorized Markdown corpus reader, specifically in the blockquote and list readers. These readers perform quadratic-time operations when processing Markdown documents due to inefficient algorithmic complexity (CWE-407). For each top-level block in a document, the readers perform two full-list scans of the token list, which grows with the document size. This makes the processing time proportional to the square of the document size. A service that uses these readers to process untrusted or user-supplied Markdown can be subjected to a denial-of-service (DoS) attack, where crafted documents cause significant CPU usage, potentially taking the service offline. This vulnerability is exploitable without authentication, special configuration, or large payloads, making it a realistic threat for services handling user-generated Markdown content.",
+      "exploited": [],
+      "references": [
+        "https://github.com/nltk/nltk/commit/fb76e438244dcb1d404267b7d736fbf78fc70dd5",
+        "https://huntr.com/bounties/199dbfcb-158d-4977-9a3a-f660b0ef8084",
+        "https://huntr.com/bounties/199dbfcb-158d-4977-9a3a-f660b0ef8084"
+      ],
+      "fetched": "2026-12-23T14:31:42Z"
+    },
+    {
+      "id": "cve:CVE-2026-15364",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-15364",
+      "status": "Received",
+      "published": "2026-12-23T14:19:45.140",
+      "last_modified": "2026-12-23T14:19:45.140",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "cwe": [
+        "CWE-770"
+      ],
+      "cpes": [],
+      "description": "NLTK versions up to 3.10.0-rc1 are affected by a vulnerability in the GDFA symmetrization routine for word alignments. The routine rescans the entire source-length-by-target-length grid on every growth round, and performs another full grid scan during a second pass. The grid dimensions are independent integer parameters that are not validated against the actual alignment contents, allowing attackers to supply large integers and trivial alignment data to force quadratic-time iterations. This can result in seconds to minutes of CPU usage per request, potentially blocking concurrent requests and taking the service offline. The vulnerability is classified under CWE-407: Inefficient Algorithmic Complexity.",
+      "exploited": [],
+      "references": [
+        "https://github.com/nltk/nltk/commit/5e9130f312bda68aa9dbefdfec37c6d30ce61654",
+        "https://huntr.com/bounties/56eef057-0cc3-42ae-be24-499822acab22",
+        "https://huntr.com/bounties/56eef057-0cc3-42ae-be24-499822acab22"
+      ],
+      "fetched": "2026-12-23T14:31:42Z"
+    },
+    {
+      "id": "cve:CVE-2026-18339",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-18339",
+      "status": "Received",
+      "published": "2026-12-23T14:19:45.303",
+      "last_modified": "2026-12-23T14:19:45.303",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "cwe": [
+        "CWE-190"
+      ],
+      "cpes": [],
+      "description": "A vulnerability in keras-team/keras version 3.14.1 allows an attacker to cause memory exhaustion in the KerasFileEditor by opening a maliciously crafted weights or model file. The vulnerability arises due to the file editor's unbounded memory allocation when processing untrusted files. The issue stems from the absence of decompression-ratio checks, lack of cumulative memory budget enforcement, and an integer overflow in size computation. This can lead to the allocation of gigabytes of memory from a small malicious file, potentially causing a denial-of-service (DoS) condition. This vulnerability impacts workflows that involve inspecting untrusted model files before loading them, as well as any tooling or continuous integration systems that process uploaded models.",
+      "exploited": [],
+      "references": [
+        "https://huntr.com/bounties/5a3d0510-186e-4793-b274-7f052b0e2f59",
+        "https://huntr.com/bounties/5a3d0510-186e-4793-b274-7f052b0e2f59"
+      ],
+      "fetched": "2026-12-23T14:31:42Z"
     },
     {
       "id": "cve:CVE-2026-125475",
@@ -12835,32 +12383,6 @@
       "fetched": "2026-12-23T06:31:19Z"
     },
     {
-      "id": "cve:CVE-2026-157266",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-157266",
-      "status": "Deferred",
-      "published": "2026-12-22T14:20:16.073",
-      "last_modified": "2026-12-22T14:20:16.277",
-      "cvss": 7.2,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:L/UI:N/VC:H/VI:L/VA:L/SC:H/SI:L/SA:L/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-639"
-      ],
-      "cpes": [],
-      "description": "Helicone through v2025.08.21-1 contains an authorization bypass vulnerability that allows authenticated users to bind another organization's provider key via providerKeyId in /api/proxy_keys/create. Attackers knowing a victim's provider key ID can create a proxy key that forwards their requests upstream using the victim's decrypted credentials and budget.",
-      "exploited": [],
-      "references": [
-        "https://github.com/Helicone/helicone/blob/v2025.08.21-1/web/pages/api/proxy_keys/create.ts#L29-L90",
-        "https://github.com/Helicone/helicone/blob/v2025.08.21-1/web/services/lib/keys.ts#L53-L70",
-        "https://github.com/Helicone/helicone/blob/v2025.08.21-1/worker/src/lib/RequestWrapper.ts#L721-L790",
-        "https://github.com/Helicone/helicone/commit/ca34549ea56f7ed587843f82d9cc19baa1f36ba4",
-        "https://www.vulncheck.com/advisories/helicone-through-2025.08.21-1-cross-tenant-provider-key-use-via-proxy-keys-create"
-      ],
-      "fetched": "2026-12-22T14:31:23Z"
-    },
-    {
       "id": "cve:CVE-2026-157897",
       "type": "cve",
       "source": "NVD",
@@ -13287,191 +12809,54 @@
       "fetched": "2026-12-23T13:31:23Z"
     },
     {
-      "id": "cve:CVE-2026-157267",
+      "id": "cve:CVE-2026-67209",
       "type": "cve",
       "source": "NVD",
-      "cve_id": "CVE-2026-157267",
+      "cve_id": "CVE-2026-67209",
       "status": "Deferred",
-      "published": "2026-12-22T14:20:16.317",
-      "last_modified": "2026-12-22T14:20:16.497",
+      "published": "2026-11-25T21:17:20.063",
+      "last_modified": "2026-12-23T14:19:45.707",
       "cvss": 7.1,
       "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
       "cwe": [
-        "CWE-200"
+        "CWE-89"
       ],
       "cpes": [],
-      "description": "rConfig Core 8.0.0 before 8.3.7 contains an information disclosure vulnerability that allows authenticated users to read decrypted credentials through settings API show actions. Attackers with a non-administrative User role can request /api/settings/email/1 or /api/settings/banner/1 to obtain SMTP and default device and enable passwords in cleartext.",
+      "description": "metasfresh 5.160 through 5.175 contains a SQL injection vulnerability in the stressTest_massCacheInvalidation handler of DebugRestController, which concatenates the caller-supplied tableName request parameter into SELECT statements without parameterization or validation and only checks that the caller is authenticated. Authenticated WebUI users with any role can send GET requests to /rest/api/debug/stressTest/massCacheInvalidation with SQL in the tableName parameter to run time-based and error-based blind queries against the PostgreSQL database, extracting sensitive ERP data such as user credentials and financial records while also degrading availability through sleep payloads.",
       "exploited": [],
       "references": [
-        "https://github.com/rconfig/rconfig/blob/core-8.3.6/app/Models/Setting.php#L15-L20",
-        "https://github.com/rconfig/rconfig/blob/core-8.3.6/routes/api_modules/settings.php#L5-L14",
-        "https://github.com/rconfig/rconfig/commit/ff50861a81ec792cf88d46232148813b6df85d5a",
-        "https://github.com/rconfig/rconfig/releases/tag/core-8.3.7",
-        "https://github.com/rconfig/rconfig/security/advisories/GHSA-gjc6-7w54-72r2",
-        "https://www.rconfig.com/security-advisories",
-        "https://www.vulncheck.com/advisories/rconfig-core-8.0.0-before-8.3.7-information-disclosure-via-settings-api"
+        "https://github.com/metasfresh/metasfresh/commit/12cc100e8ece9ef300fb3ccbd1d98114e395834f",
+        "https://github.com/metasfresh/metasfresh/commit/72625f08a9651c0a20316b7fff8f0fb12fd87f94",
+        "https://github.com/metasfresh/metasfresh/issues/27725",
+        "https://github.com/metasfresh/metasfresh/security/advisories/GHSA-8r6m-8hcf-c38q",
+        "https://www.vulncheck.com/advisories/metasfresh-through-5.175-sql-injection-via-tablename-parameter-in-debugrestcontroller"
       ],
-      "fetched": "2026-12-22T14:31:23Z"
+      "fetched": "2026-12-23T14:31:42Z",
+      "changes": "disclosure CVE Modified: changed description; added Affected, Reference"
     },
     {
-      "id": "cve:CVE-2026-157269",
+      "id": "cve:CVE-2026-12498",
       "type": "cve",
       "source": "NVD",
-      "cve_id": "CVE-2026-157269",
+      "cve_id": "CVE-2026-12498",
       "status": "Received",
-      "published": "2026-12-22T14:20:16.707",
-      "last_modified": "2026-12-22T14:20:16.707",
+      "published": "2026-12-23T14:19:19.653",
+      "last_modified": "2026-12-23T14:19:19.653",
       "cvss": 7.1,
       "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "vector": "CVSS:3.0/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:N",
       "cwe": [
-        "CWE-200"
+        "CWE-22"
       ],
       "cpes": [],
-      "description": "rConfig Core 8.0.0 before 8.3.7 and rConfig Pro 8.0.0 before 8.5.1 contain an information disclosure vulnerability because MASK_DEVICE_CREDENTIALS is applied only in DeviceController. Attackers with a non-administrative User role can query CategoryController, TaskController, or DeviceCredentialsController endpoints to read decrypted credentials for managed routers, switches and firewalls.",
+      "description": "A vulnerability in huggingface/transformers versions prior to 5.10.1 allows for path traversal in the BarkProcessor component. The BarkProcessor.from_pretrained method loads an untrusted JSON file, speaker_embeddings_path.json, from the model repository into self.speaker_embeddings. The top-level keys and per-prompt path values of this dictionary are used verbatim to construct filesystem paths without validation, enabling a path traversal attack (CWE-22). An attacker can exploit this vulnerability by publishing a malicious model repository, allowing them to write arbitrary .npy files outside the intended directory when the victim calls save_pretrained(), and read arbitrary np.load-parsable files from outside the repository when the victim uses one of its voice presets. This vulnerability can lead to overwriting existing files, dropping new files into writable locations, and leaking sensitive file contents. Exploitation requires the victim to load the attacker's model and perform routine follow-up actions, without requiring attacker access to the victim's host.",
       "exploited": [],
       "references": [
-        "https://github.com/rconfig/rconfig/blob/core-8.3.6/app/Http/Controllers/Api/CategoryController.php#L18-L28",
-        "https://github.com/rconfig/rconfig/blob/core-8.3.6/app/Http/Controllers/Api/DeviceCredentialsController.php#L19-L50",
-        "https://github.com/rconfig/rconfig/blob/core-8.3.6/app/Models/Device.php#L22-L27",
-        "https://github.com/rconfig/rconfig/commit/d0317c9ef5cae39e5caa3221ebfc04f279715cba",
-        "https://github.com/rconfig/rconfig/releases/tag/core-8.3.7",
-        "https://github.com/rconfig/rconfig/security/advisories/GHSA-q698-hj7x-pv3w",
-        "https://www.rconfig.com/security-advisories",
-        "https://www.vulncheck.com/advisories/rconfig-core-8.0.0-before-8.3.7-and-pro-before-8.5.1-cleartext-device-credential-exposure"
+        "https://github.com/huggingface/transformers/commit/1b8ec344fb6c277235fc76c37e7a5c156a1f0ddc",
+        "https://huntr.com/bounties/3777fc7b-033b-4b19-a704-4e03e2413605"
       ],
-      "fetched": "2026-12-22T14:31:23Z"
-    },
-    {
-      "id": "cve:CVE-2026-157284",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-157284",
-      "status": "Deferred",
-      "published": "2026-12-22T14:20:19.600",
-      "last_modified": "2026-12-22T14:20:19.757",
-      "cvss": 7.1,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-552"
-      ],
-      "cpes": [],
-      "description": "mcp-memory-service before 11.11.0 contains an arbitrary file read vulnerability in run_streamable_http(), which omits the local_only_tools() filter applied by the /mcp JSON-RPC shim. Authenticated remote attackers can call memory_ingest or memory_harvest with crafted file_path, directory_path or project_path values to load readable server files into the memory store and retrieve them.",
-      "exploited": [],
-      "references": [
-        "https://github.com/doobidoo/mcp-memory-service/blob/v11.10.0/src/mcp_memory_service/server_impl.py#L1504-L1529",
-        "https://github.com/doobidoo/mcp-memory-service/blob/v11.10.0/src/mcp_memory_service/utils/startup_orchestrator.py#L288-L308",
-        "https://github.com/doobidoo/mcp-memory-service/commit/34c91781c5700af4371bb038f640764cfc7bd24a",
-        "https://github.com/doobidoo/mcp-memory-service/releases/tag/v11.11.0",
-        "https://github.com/doobidoo/mcp-memory-service/security/advisories/GHSA-7crr-2r7w-cpfm",
-        "https://www.vulncheck.com/advisories/mcp-memory-service-before-11.11.0-arbitrary-file-read-via-streamable-http-transport"
-      ],
-      "fetched": "2026-12-22T14:31:23Z"
-    },
-    {
-      "id": "cve:CVE-2026-157286",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-157286",
-      "status": "Deferred",
-      "published": "2026-12-22T14:20:19.983",
-      "last_modified": "2026-12-22T14:20:20.147",
-      "cvss": 7.1,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-862"
-      ],
-      "cpes": [],
-      "description": "mcp-memory-service 10.20.0 before 12.0.1 contains a missing authorization vulnerability that allows read-scoped OAuth clients to modify memories through SSE and Streamable HTTP transports. Attackers can call memory_store, memory_update and memory_delete via tools/call, or request the learning_session prompt, bypassing write scope checks to create, modify and delete stored memories.",
-      "exploited": [],
-      "references": [
-        "https://github.com/doobidoo/mcp-memory-service/blob/v12.0.0/src/mcp_memory_service/server_impl.py#L1425-L1433",
-        "https://github.com/doobidoo/mcp-memory-service/blob/v12.0.0/src/mcp_memory_service/server_impl.py#L1453-L1455",
-        "https://github.com/doobidoo/mcp-memory-service/commit/a044563f2be9fed1ddb2795619be4ce06ea7d722",
-        "https://github.com/doobidoo/mcp-memory-service/releases/tag/v12.0.1",
-        "https://github.com/doobidoo/mcp-memory-service/security/advisories/GHSA-9x7v-2vjj-xghg",
-        "https://www.vulncheck.com/advisories/mcp-memory-service-10.20.0-before-12.0.1-missing-authorization-via-sse-and-streamable-http"
-      ],
-      "fetched": "2026-12-22T14:31:23Z"
-    },
-    {
-      "id": "cve:CVE-2026-157290",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-157290",
-      "status": "Deferred",
-      "published": "2026-12-22T14:20:20.783",
-      "last_modified": "2026-12-22T14:20:20.947",
-      "cvss": 7.1,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-862"
-      ],
-      "cpes": [],
-      "description": "mcp-memory-service 12.4.0 before 12.9.0 contains a missing authorization vulnerability in the handle_get_prompt() prompts/get handler, which skips OAuth store scope checks. Attackers holding a token scoped to a single store can request memory_analysis, knowledge_export, memory_review or memory_cleanup prompts to read memories from unauthorized stores.",
-      "exploited": [],
-      "references": [
-        "https://github.com/doobidoo/mcp-memory-service/blob/v12.8.0/src/mcp_memory_service/server_impl.py#L1226-L1250",
-        "https://github.com/doobidoo/mcp-memory-service/blob/v12.8.0/src/mcp_memory_service/server_impl.py#L1286-L1301",
-        "https://github.com/doobidoo/mcp-memory-service/commit/3704f691bca3e3f365cccd41cd5bbfb4c73345a8",
-        "https://github.com/doobidoo/mcp-memory-service/releases/tag/v12.9.0",
-        "https://github.com/doobidoo/mcp-memory-service/security/advisories/GHSA-wpp8-2qcw-x4pc",
-        "https://www.vulncheck.com/advisories/mcp-memory-service-12.4.0-before-12.9.0-missing-authorization-via-prompts-get-handler"
-      ],
-      "fetched": "2026-12-22T14:31:23Z"
-    },
-    {
-      "id": "cve:CVE-2026-157309",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-157309",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-22T14:20:24.503",
-      "last_modified": "2026-12-22T14:20:24.657",
-      "cvss": 7.1,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-190"
-      ],
-      "cpes": [],
-      "description": "Axigen Mail Server before 10.6.43 and 10.7.x before 10.7.6 contains an integer overflow vulnerability in WebMail page template processing that allows authenticated users to crash the server. Attackers can send WebMail requests with crafted numeric values that overflow unchecked template arithmetic, terminating the server process and interrupting service for all users.",
-      "exploited": [],
-      "references": [
-        "https://www.axigen.com/kb/show/427",
-        "https://www.axigen.com/updates/axigen-10.6.43",
-        "https://www.axigen.com/updates/axigen-10.7.6",
-        "https://www.vulncheck.com/advisories/axigen-mail-server-before-10.6.43-and-10.7.6-dos-via-webmail-template-integer-overflow"
-      ],
-      "fetched": "2026-12-22T14:31:23Z"
-    },
-    {
-      "id": "cve:CVE-2026-47460",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-47460",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-22T14:21:16.893",
-      "last_modified": "2026-12-22T14:21:17.030",
-      "cvss": 7.1,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:L/A:N",
-      "cwe": [
-        "CWE-522"
-      ],
-      "cpes": [],
-      "description": "NVIDIA NeMo Labs-OO-Agents for Linux contains a vulnerability where an attacker could cause insufficiently protected credentials. A successful exploit of this vulnerability might lead to information disclosure and data tampering.",
-      "exploited": [],
-      "references": [
-        "https://github.com/NVIDIA/product-security/tree/main/2026/5913",
-        "https://nvd.nist.gov/vuln/detail/CVE-2026-47460",
-        "https://www.cve.org/CVERecord?id=CVE-2026-47460"
-      ],
-      "fetched": "2026-12-22T14:31:23Z"
+      "fetched": "2026-12-23T14:31:42Z"
     },
     {
       "id": "cve:CVE-2026-143892",
@@ -14111,40 +13496,159 @@
       "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
-      "id": "cve:CVE-2026-125526",
+      "id": "cve:CVE-2026-12641",
       "type": "cve",
       "source": "NVD",
-      "cve_id": "CVE-2026-125526",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:20:30.140",
-      "last_modified": "2026-12-22T14:14:05.880",
+      "cve_id": "CVE-2026-12641",
+      "status": "Received",
+      "published": "2026-12-23T14:19:20.633",
+      "last_modified": "2026-12-23T14:19:20.633",
       "cvss": 7.0,
       "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "vector": "CVSS:3.0/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
       "cwe": [
-        "CWE-59"
+        "CWE-426"
       ],
-      "cpes": [
-        "microsoft:windows_10_1607",
-        "microsoft:windows_10_1809",
-        "microsoft:windows_10_21h2",
-        "microsoft:windows_10_22h2",
-        "microsoft:windows_11_24h2",
-        "microsoft:windows_11_25h2",
-        "microsoft:windows_11_26h1",
-        "microsoft:windows_11_26h2",
-        "microsoft:windows_server_2016",
-        "microsoft:windows_server_2019",
-        "microsoft:windows_server_2022",
-        "microsoft:windows_server_2025"
-      ],
-      "description": "Improper link resolution before file access ('link following') in Windows Shell allows an authorized attacker to elevate privileges locally.",
+      "cpes": [],
+      "description": "A vulnerability in NLTK version 3.10.0 allows for remote code execution due to the way the MaltParser component handles the current working directory search path. Specifically, the application collects all JAR files in the current working directory and adds them to the Java classpath before executing the MaltParser main class. An attacker with the ability to write to the application's current working directory can introduce malicious JAR files with specific names (e.g., log4j, libsvm, liblinear, maltparser) that are loaded and executed in the Java Virtual Machine (JVM). This vulnerability can be exploited in scenarios where writable working directories are used, such as web-application working directories, data-pipeline scratch directories, upload-staging directories, or shared multi-user directories.",
       "exploited": [],
       "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125526"
+        "https://huntr.com/bounties/04d75644-8d23-4573-bd7f-253ce37a03ae"
       ],
-      "fetched": "2026-12-22T14:16:04Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+      "fetched": "2026-12-23T14:31:42Z"
+    },
+    {
+      "id": "cve:CVE-2026-12675",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-12675",
+      "status": "Received",
+      "published": "2026-12-23T14:19:21.110",
+      "last_modified": "2026-12-23T14:19:21.110",
+      "cvss": 7.0,
+      "severity": "HIGH",
+      "vector": "CVSS:3.0/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-427"
+      ],
+      "cpes": [],
+      "description": "NLTK version 3.10.0-rc1 contains a vulnerability in the ReppTokenizer module where an untrusted search path is used to execute an external REPP binary. The program path is constructed by joining a chosen directory and a fixed subpath, which includes a separator. This causes the subprocess call to execute the binary relative to the current working directory instead of searching the PATH. An attacker with the ability to write an executable at the specified subpath within the application's current working directory can achieve arbitrary code execution.",
+      "exploited": [],
+      "references": [
+        "https://huntr.com/bounties/3f040d79-43aa-43db-a3c9-51e3a50ef778"
+      ],
+      "fetched": "2026-12-23T14:31:42Z"
+    },
+    {
+      "id": "cve:CVE-2026-12676",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-12676",
+      "status": "Received",
+      "published": "2026-12-23T14:19:21.270",
+      "last_modified": "2026-12-23T14:19:21.270",
+      "cvss": 7.0,
+      "severity": "HIGH",
+      "vector": "CVSS:3.0/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-494"
+      ],
+      "cpes": [],
+      "description": "A vulnerability in NLTK version 3.10.0-rc1 allows for arbitrary code execution due to an untrusted search path in the Weka classifier module. The module prioritizes the current working directory when searching for the weka.jar file, allowing an attacker to place a malicious weka.jar in the working directory. This malicious file is executed by the Java Virtual Machine (JVM) when the Weka classifier is used for classification or training. The vulnerability does not require any environment variable or non-default argument, making it a genuine untrusted search path and unverified code load issue. Exploitation requires the attacker to have write access to the application's current working directory.",
+      "exploited": [],
+      "references": [
+        "https://huntr.com/bounties/e47adc1f-f9c0-4d2f-b8d3-1bd8915e903d"
+      ],
+      "fetched": "2026-12-23T14:31:42Z"
+    },
+    {
+      "id": "cve:CVE-2026-12677",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-12677",
+      "status": "Received",
+      "published": "2026-12-23T14:19:21.423",
+      "last_modified": "2026-12-23T14:19:21.423",
+      "cvss": 7.0,
+      "severity": "HIGH",
+      "vector": "CVSS:3.0/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-829"
+      ],
+      "cpes": [],
+      "description": "A vulnerability in the NLTK library, version 3.10.0-rc1, allows for arbitrary native code execution due to an untrusted search path issue in the Senna pipeline. The pipeline constructs the path to the external Senna executable by combining a caller-supplied directory with a fixed platform-specific binary name and executes it using a subprocess call. If the caller-supplied directory is a relative path, such as the current working directory, an attacker can place a malicious executable with the platform's Senna binary name in the application's current working directory. This executable will be executed as a native program, leading to arbitrary code execution. The vulnerability requires the application to construct the Senna pipeline with a relative directory argument and for the attacker to have write access to the application's current working directory.",
+      "exploited": [],
+      "references": [
+        "https://huntr.com/bounties/cd738b78-3023-43ae-8ca4-294a61b31c48"
+      ],
+      "fetched": "2026-12-23T14:31:42Z"
+    },
+    {
+      "id": "cve:CVE-2026-12678",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-12678",
+      "status": "Received",
+      "published": "2026-12-23T14:19:21.587",
+      "last_modified": "2026-12-23T14:19:21.587",
+      "cvss": 7.0,
+      "severity": "HIGH",
+      "vector": "CVSS:3.0/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-94"
+      ],
+      "cpes": [],
+      "description": "A vulnerability in NLTK version 3.10.0-rc1 allows arbitrary native code execution when the Boxer module is configured with a relative bin_dir. Boxer locates its external candc and boxer executables from the caller-supplied bin_dir constructor argument and executes them using a subprocess call. If bin_dir is a relative path, the resulting program path contains a path separator, leading to the execution of binaries in the current working directory instead of consulting PATH. An attacker who can place malicious files named candc and boxer in the application's current working directory can exploit this behavior to execute arbitrary code as the user running the application. This vulnerability requires the application to construct Boxer with a relative bin_dir and for the attacker to have write access to the application's current working directory.",
+      "exploited": [],
+      "references": [
+        "https://huntr.com/bounties/4acf0a0a-6ddc-46f6-b48b-98105aad57d5"
+      ],
+      "fetched": "2026-12-23T14:31:42Z"
+    },
+    {
+      "id": "cve:CVE-2026-12871",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-12871",
+      "status": "Received",
+      "published": "2026-12-23T14:19:24.807",
+      "last_modified": "2026-12-23T14:19:24.807",
+      "cvss": 7.0,
+      "severity": "HIGH",
+      "vector": "CVSS:3.0/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-22"
+      ],
+      "cpes": [],
+      "description": "A vulnerability in the `data.retrieve` function of nltk/nltk version 3.10.0-rc1 allows an attacker to bypass the file-access sandbox and perform arbitrary file writes. The function uses the built-in `open` for output paths instead of routing writes through the library's centralized file-access sentinel. This bypass neutralizes the file-access enforcement policy, enabling the creation of arbitrary local files outside the allowed data roots. An attacker can control both the destination path and the content, potentially leading to remote code execution through planted auto-executed files.",
+      "exploited": [],
+      "references": [
+        "https://huntr.com/bounties/45472616-a21f-4ff4-bc55-fa3249f51382"
+      ],
+      "fetched": "2026-12-23T14:31:42Z"
+    },
+    {
+      "id": "cve:CVE-2026-13263",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-13263",
+      "status": "Received",
+      "published": "2026-12-23T14:19:27.993",
+      "last_modified": "2026-12-23T14:19:27.993",
+      "cvss": 7.0,
+      "severity": "HIGH",
+      "vector": "CVSS:3.0/AV:L/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-502"
+      ],
+      "cpes": [],
+      "description": "In keras-team/keras version 3.15.0, the dataset loaders `keras.datasets.imdb.load_data` and `keras.datasets.reuters.load_data` use `np.load` with `allow_pickle=True`, which can lead to arbitrary code execution when loading maliciously crafted `.npz` files. This issue arises because these loaders rely on object-dtype arrays, which are serialized as pickle blobs. While similar vulnerabilities were addressed in other dataset loaders (e.g., mnist, boston_housing, california_housing) by setting `allow_pickle=False`, this fix cannot be directly applied to imdb and reuters due to their reliance on pickled object arrays. The vulnerability is classified as Low to Moderate severity, as the default configuration includes a pinned SHA256 hash that mitigates straightforward substitution attacks. However, the exposure remains in scenarios where the hash does not protect, such as compromised upstream artifacts or downstream wrappers that bypass the hash gate.",
+      "exploited": [],
+      "references": [
+        "https://github.com/keras-team/keras/commit/d0fea1618d64e312021319fa6ef2dfee6deadd3c",
+        "https://huntr.com/bounties/1a2a5edd-57e6-4bbd-8fc9-df0516a7d979"
+      ],
+      "fetched": "2026-12-23T14:31:42Z"
     },
     {
       "id": "cve:CVE-2026-124197",
@@ -15364,8 +14868,8 @@
     }
   ],
   "counts": {
-    "news": 77,
-    "cve": 526,
+    "news": 76,
+    "cve": 514,
     "osv": 18
   },
   "briefings": []
