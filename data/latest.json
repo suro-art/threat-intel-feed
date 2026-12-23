@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T16:15:59Z",
+  "generated": "2026-12-23T16:31:36Z",
   "window_hours": 24,
   "news": [
     {
@@ -561,6 +561,72 @@
       "fetched": "2026-12-22T18:46:05Z"
     },
     {
+      "id": "cve:CVE-2026-158912",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-158912",
+      "status": "Received",
+      "published": "2026-12-23T16:19:50.097",
+      "last_modified": "2026-12-23T16:19:50.097",
+      "cvss": 10.0,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-77"
+      ],
+      "cpes": [],
+      "description": "A command injection vulnerability, MTLVULN-1631, has been identified in the NuPoint Unified Messaging (NPM) component of Mitel MiCollab which, if successfully exploited, could allow an unauthenticated attacker to conduct a command injection attack due to insufficient parameter sanitization. A successful exploit of this vulnerability could allow an attacker to execute arbitrary commands within the context of the system.",
+      "exploited": [],
+      "references": [
+        "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0005"
+      ],
+      "fetched": "2026-12-23T16:31:36Z"
+    },
+    {
+      "id": "cve:CVE-2026-158921",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-158921",
+      "status": "Received",
+      "published": "2026-12-23T16:19:50.277",
+      "last_modified": "2026-12-23T16:19:50.277",
+      "cvss": 10.0,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-77"
+      ],
+      "cpes": [],
+      "description": "A command injection vulnerability, MTLVULN-1666, has been identified in the Feedback Module of the MiCollab Client Service component of Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) which, if successfully exploited, could allow an unauthenticated attacker to conduct a command injection attack due to insufficient parameter sanitization. A successful exploit of this vulnerability could allow an attacker to execute arbitrary commands within the context of the system.",
+      "exploited": [],
+      "references": [
+        "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0005"
+      ],
+      "fetched": "2026-12-23T16:31:36Z"
+    },
+    {
+      "id": "cve:CVE-2026-158923",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-158923",
+      "status": "Received",
+      "published": "2026-12-23T16:19:50.450",
+      "last_modified": "2026-12-23T16:19:50.450",
+      "cvss": 10.0,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-77"
+      ],
+      "cpes": [],
+      "description": "A command injection vulnerability, MTLVULN-1667, has been identified in the MiCollab Client Service component of Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) which, if successfully exploited, could allow an unauthenticated attacker to conduct a command injection attack due to improper certificate validation. A successful exploit of this vulnerability could allow an attacker to execute arbitrary commands within the context of the system.",
+      "exploited": [],
+      "references": [
+        "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0005"
+      ],
+      "fetched": "2026-12-23T16:31:36Z"
+    },
+    {
       "id": "cve:CVE-2026-102659",
       "type": "cve",
       "source": "NVD",
@@ -607,31 +673,6 @@
         "https://github.com/ZoeyVid/NPMplus/security/advisories/GHSA-wj85-328x-ww6r"
       ],
       "fetched": "2026-12-22T21:31:18Z"
-    },
-    {
-      "id": "cve:CVE-2026-156546",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-156546",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-22T16:23:35.100",
-      "last_modified": "2026-12-22T16:23:35.243",
-      "cvss": 9.9,
-      "severity": "CRITICAL",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-862"
-      ],
-      "cpes": [],
-      "description": "A flaw was found in the OpenStack meta-operator. The operator reconciles its namespaced OpenStack custom resource from any namespace on the cluster and identifies the single authoritative instance by resource name alone, without considering the namespace it lives in. An authenticated user who holds only the standard edit or admin role in one project can create a matching resource there and cause the operator to rewrite cluster-wide role bindings and admission webhook configurations so that they point at the user's own project. This can disrupt the OpenStack control plane and allows the user to obtain permissions far beyond their project, up to full administrative control of the cluster.",
-      "exploited": [],
-      "references": [
-        "https://access.redhat.com/security/cve/CVE-2026-133354",
-        "https://access.redhat.com/security/cve/CVE-2026-156546",
-        "https://access.redhat.com/security/vulnerabilities/RHSB-2026-022",
-        "https://bugzilla.redhat.com/show_bug.cgi?id=2604134"
-      ],
-      "fetched": "2026-12-22T16:31:23Z"
     },
     {
       "id": "cve:CVE-2026-45493",
@@ -863,6 +904,72 @@
         "https://siberguvenlik.gov.tr/guvenlik-bildirimleri/detay/tr-26-1808"
       ],
       "fetched": "2026-12-23T14:31:42Z"
+    },
+    {
+      "id": "cve:CVE-2026-125351",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-125351",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-23T16:19:38.733",
+      "last_modified": "2026-12-23T16:19:38.897",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-1336"
+      ],
+      "cpes": [],
+      "description": "IBM Verify Identity Access 11.0 through 11.0.3.2 Interim Fix 001 and IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 could allow a remote unauthenticated attacker to execute arbitrary systems commands due to an improper neutralization of special elements used in a template engine.",
+      "exploited": [],
+      "references": [
+        "https://www.ibm.com/support/pages/node/7301976"
+      ],
+      "fetched": "2026-12-23T16:31:36Z"
+    },
+    {
+      "id": "cve:CVE-2026-158924",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-158924",
+      "status": "Received",
+      "published": "2026-12-23T16:19:50.620",
+      "last_modified": "2026-12-23T16:19:50.620",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-77"
+      ],
+      "cpes": [],
+      "description": "A command injection vulnerability, MTLVULN-1694, has been identified in the Audio, Web, and Video Conferencing (AWV) component of Mitel MiCollab which, if successfully exploited, could allow an unauthenticated attacker to conduct a command injection attack due to insufficient parameter sanitization. A successful exploit of this vulnerability could allow an attacker to execute arbitrary commands and potentially gain control of the system.",
+      "exploited": [],
+      "references": [
+        "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0006"
+      ],
+      "fetched": "2026-12-23T16:31:36Z"
+    },
+    {
+      "id": "cve:CVE-2026-17205",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-17205",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-23T16:19:51.510",
+      "last_modified": "2026-12-23T16:19:51.680",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-287"
+      ],
+      "cpes": [],
+      "description": "IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 and IBM Verify Identity Access 11.0 through 11.0.3.2 Interim Fix 001 Appliance could allow a remote attacker to bypass authentication due to improper authentication and certificate validation.",
+      "exploited": [],
+      "references": [
+        "https://www.ibm.com/support/pages/node/7301977"
+      ],
+      "fetched": "2026-12-23T16:31:36Z"
     },
     {
       "id": "cve:CVE-2026-127107",
@@ -1462,112 +1569,79 @@
       "fetched": "2026-12-23T15:46:00Z"
     },
     {
-      "id": "cve:CVE-2026-156911",
+      "id": "cve:CVE-2026-154967",
       "type": "cve",
       "source": "NVD",
-      "cve_id": "CVE-2026-156911",
-      "status": "Deferred",
-      "published": "2026-12-22T16:23:36.777",
-      "last_modified": "2026-12-22T16:23:37.937",
-      "cvss": 9.3,
-      "severity": "CRITICAL",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-345",
-        "CWE-347"
-      ],
-      "cpes": [],
-      "description": "A vulnerability was found in Edimax BR-6428nS 1.16. This impacts the function formUpload of the file /bin/webs of the component Web Server. The manipulation of the argument binary results in improper verification of cryptographic signature. The attack may be launched remotely. The exploit has been made public and could be used. The vendor was contacted early about this disclosure but did not respond in any way.",
-      "exploited": [],
-      "references": [
-        "https://github.com/ruanyi101/router-firmware-security-advisories/tree/main/edimax/br-6428ns_v2/1.16/BR6428NSV2-F1",
-        "https://vuldb.com/cve/CVE-2026-156911",
-        "https://vuldb.com/submit/1114048",
-        "https://vuldb.com/vuln/462835",
-        "https://vuldb.com/vuln/462835/cti"
-      ],
-      "fetched": "2026-12-22T16:31:23Z"
-    },
-    {
-      "id": "cve:CVE-2026-156912",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-156912",
-      "status": "Deferred",
-      "published": "2026-12-22T16:23:37.973",
-      "last_modified": "2026-12-22T16:23:38.220",
-      "cvss": 9.3,
-      "severity": "CRITICAL",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-287",
-        "CWE-306"
-      ],
-      "cpes": [],
-      "description": "A vulnerability was determined in Edimax BR-6428NS 1.16. Affected is the function formUploadConfig of the file /bin/webs of the component Web Interface. This manipulation causes missing authentication. Remote exploitation of the attack is possible. The exploit has been publicly disclosed and may be utilized. The vendor was contacted early about this disclosure but did not respond in any way.",
-      "exploited": [],
-      "references": [
-        "https://github.com/ruanyi101/router-firmware-security-advisories/tree/main/edimax/br-6428ns_v2/1.16/BR6428NSV2-F2",
-        "https://vuldb.com/cve/CVE-2026-156912",
-        "https://vuldb.com/submit/1114049",
-        "https://vuldb.com/vuln/462836",
-        "https://vuldb.com/vuln/462836/cti"
-      ],
-      "fetched": "2026-12-22T16:31:23Z"
-    },
-    {
-      "id": "cve:CVE-2026-157914",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-157914",
+      "cve_id": "CVE-2026-154967",
       "status": "Received",
-      "published": "2026-12-22T16:24:17.410",
-      "last_modified": "2026-12-22T16:24:17.410",
+      "published": "2026-12-23T16:19:47.333",
+      "last_modified": "2026-12-23T16:19:47.333",
       "cvss": 9.3,
       "severity": "CRITICAL",
       "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
       "cwe": [
-        "CWE-306"
+        "CWE-94"
       ],
       "cpes": [],
-      "description": "Lucee before 5.4.4.22 and 6.0 before 6.0.1.1 contains a missing authentication vulnerability in the Admin.cfc invoke() method that lets unauthenticated attackers reach the cfadmin schedule action before password checks. Attackers can call Admin.cfc invoke with any password to create a scheduled task that writes attacker-controlled .cfm files under the web root, then request them to execute code.",
+      "description": "Joomla Extension - yootheme.com - Unauthenticated remote code execution via GraphQL directives in YOOtheme Pro 4.5.0-4.5.36, 5.0.0-5.0.59 - Insufficient validation of directives in GraphQL queries of the page builder allowed an internal directive to be used in layout queries. In combination with the customizer preview handling, an unauthenticated attacker can execute arbitrary PHP functions. The issue is fixed in versions 4.5.37 and 5.0.60.",
       "exploited": [],
       "references": [
-        "https://gist.github.com/0xad3n/ae6d6033a90877e3ac2391cd58765f41",
-        "https://github.com/lucee/Lucee/blob/5.4.3.16/core/src/main/cfml/context/Admin.cfc#L18-L36",
-        "https://github.com/lucee/Lucee/blob/5.4.3.16/core/src/main/java/lucee/runtime/tag/Admin.java#L549-L553",
-        "https://github.com/lucee/Lucee/blob/5.4.3.16/core/src/main/java/lucee/runtime/tag/Admin.java#L600-L627",
-        "https://github.com/lucee/Lucee/commit/57dac7c08f9db024f5dd4be28be388b9db517a90",
-        "https://www.vulncheck.com/advisories/lucee-before-5.4.4.22-and-6.0-before-6.0.1.1-unauthenticated-rce-via-admin-cfc-invoke"
+        "https://mysites.guru/blog/yootheme-pro-5-0-60-security-release/",
+        "https://www.yootheme.com/",
+        "https://yootheme.com/support/yootheme-pro/changelog"
       ],
-      "fetched": "2026-12-22T16:31:23Z"
+      "fetched": "2026-12-23T16:31:36Z"
     },
     {
-      "id": "cve:CVE-2026-157933",
+      "id": "cve:CVE-2026-154989",
       "type": "cve",
       "source": "NVD",
-      "cve_id": "CVE-2026-157933",
-      "status": "Deferred",
-      "published": "2026-12-22T16:24:22.477",
-      "last_modified": "2026-12-22T16:24:23.583",
+      "cve_id": "CVE-2026-154989",
+      "status": "Received",
+      "published": "2026-12-23T16:19:47.457",
+      "last_modified": "2026-12-23T16:19:47.457",
       "cvss": 9.3,
       "severity": "CRITICAL",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-89"
+      ],
+      "cpes": [],
+      "description": "Joomla Extension - storejextensions.org - Unauthenticated SQL injection in heatmap view in JRealtime Analytics extension 1.0.0-3.16.5 - The search filter of the frontend heatmap view was used in an SQL query without escaping. The view performs no login or permission check and is reachable without a menu item. The issue is fixed in version 3.17.",
+      "exploited": [],
+      "references": [
+        "https://mysites.guru/blog/jrealtime-analytics-3-17-security-release/",
+        "https://storejextensions.org/extensions/jrealtime_analytics.html",
+        "https://storejextensions.org/forum/view/28-changelogs/3265-jrealtime-analytics-changelog/6/42.html"
+      ],
+      "fetched": "2026-12-23T16:31:36Z"
+    },
+    {
+      "id": "cve:CVE-2026-158537",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-158537",
+      "status": "Deferred",
+      "published": "2026-12-23T16:19:49.053",
+      "last_modified": "2026-12-23T16:19:49.277",
+      "cvss": 9.3,
+      "severity": "CRITICAL",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
       "cwe": [
         "CWE-287"
       ],
       "cpes": [],
-      "description": "Hanko before 3.1.0 contains an improper authentication vulnerability in LinkAccount() that skips the email verification check for Flow API OAuth/OIDC logins. Unauthenticated attackers can sign in at a configured provider with an unverified victim email to link the identity and receive a login token for the victim's account.",
+      "description": "A vulnerability was detected in Tenda FH1201 1.2.0.19(946). The impacted element is the function getwebuserpwd of the file /bin/httpd of the component Web Server. The manipulation of the argument mitPASSWORD results in improper authentication. The attack can be launched remotely. The exploit is now public and may be used.",
       "exploited": [],
       "references": [
-        "https://github.com/teamhanko/hanko/blob/backend/v3.0.5/backend/flow_api/flow/shared/action_thirdparty_oauth.go#L87",
-        "https://github.com/teamhanko/hanko/blob/backend/v3.0.5/backend/thirdparty/linking.go#L23-L28",
-        "https://github.com/teamhanko/hanko/commit/0dfee492696c49e80e37b708c82cf705208dd9a5",
-        "https://github.com/teamhanko/hanko/pull/2885",
-        "https://github.com/teamhanko/hanko/releases/tag/backend/v3.1.0",
-        "https://www.vulncheck.com/advisories/hanko-before-3.1.0-account-takeover-via-unverified-third-party-email-linking"
+        "https://github.com/dujiaode/Tenda/tree/main/fh1201/v1.2.0.19_946/FH1201-F18",
+        "https://vuldb.com/cve/CVE-2026-158537",
+        "https://vuldb.com/submit/1143948",
+        "https://vuldb.com/vuln/464263",
+        "https://vuldb.com/vuln/464263/cti",
+        "https://www.tenda.com.cn/"
       ],
-      "fetched": "2026-12-22T16:31:23Z"
+      "fetched": "2026-12-23T16:31:36Z"
     },
     {
       "id": "cve:CVE-2026-155101",
@@ -1843,56 +1917,6 @@
       "fetched": "2026-12-23T12:31:21Z"
     },
     {
-      "id": "cve:CVE-2026-154499",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-154499",
-      "status": "Received",
-      "published": "2026-12-22T16:23:27.407",
-      "last_modified": "2026-12-22T16:23:27.407",
-      "cvss": 9.2,
-      "severity": "CRITICAL",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-836"
-      ],
-      "cpes": [],
-      "description": "Joomla Extension - icagenda.com - Authentication bypass via password hash used as login token in the Autologin plugin in iCagenda extension 3.2.0-4.0.18 - The approval email for events submitted in the frontend contained a link with the recipient's username and stored password hash. The Autologin system plugin logged in any request with a matching username and hash, without expiry or single-use limit, also in the administrator application.",
-      "exploited": [],
-      "references": [
-        "https://www.icagenda.com/"
-      ],
-      "fetched": "2026-12-22T16:31:23Z"
-    },
-    {
-      "id": "cve:CVE-2026-157907",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-157907",
-      "status": "Received",
-      "published": "2026-12-22T16:24:13.213",
-      "last_modified": "2026-12-22T16:24:13.213",
-      "cvss": 9.2,
-      "severity": "CRITICAL",
-      "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-287"
-      ],
-      "cpes": [],
-      "description": "PiGallery2 3.5.2 before 4.0.0 contains an improper authentication vulnerability in OIDCAuthService that maps OIDC logins to local users by the email local-part. Attackers holding an account at the configured OpenID Connect provider with a matching email local-part can complete login at the oidc callback endpoint to impersonate local users, including administrators.",
-      "exploited": [],
-      "references": [
-        "https://github.com/bpatrik/pigallery2/blob/3.8.0/src/backend/middlewares/user/OIDCAuthService.ts#L63-L110",
-        "https://github.com/bpatrik/pigallery2/blob/3.8.0/src/common/config/private/PrivateConfig.ts#L393",
-        "https://github.com/bpatrik/pigallery2/commit/566024d2ef7315f4fb10df00767a2956719a6d80",
-        "https://github.com/bpatrik/pigallery2/releases/tag/4.0.0",
-        "https://github.com/bpatrik/pigallery2/security/advisories/GHSA-9h9r-9997-89pw",
-        "https://www.vulncheck.com/advisories/pigallery2-3.5.2-before-4.0.0-improper-authentication-via-oidc-email-matching",
-        "https://github.com/bpatrik/pigallery2/security/advisories/GHSA-9h9r-9997-89pw"
-      ],
-      "fetched": "2026-12-22T16:31:23Z"
-    },
-    {
       "id": "cve:CVE-2026-77229",
       "type": "cve",
       "source": "NVD",
@@ -2048,33 +2072,70 @@
       "fetched": "2026-12-23T15:31:32Z"
     },
     {
-      "id": "cve:CVE-2026-157894",
+      "id": "cve:CVE-2026-13261",
       "type": "cve",
       "source": "NVD",
-      "cve_id": "CVE-2026-157894",
-      "status": "Received",
-      "published": "2026-12-22T16:24:06.967",
-      "last_modified": "2026-12-22T16:24:06.967",
+      "cve_id": "CVE-2026-13261",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-23T16:19:45.103",
+      "last_modified": "2026-12-23T16:19:45.253",
       "cvss": 9.1,
       "severity": "CRITICAL",
-      "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
       "cwe": [
-        "CWE-295"
+        "CWE-862"
       ],
       "cpes": [],
-      "description": "Cypht before 2.15.0 contains an improper certificate validation vulnerability because Hm_SMTP, Hm_IMAP and Hm_Discover_Services disable verify_peer and verify_peer_name for TLS connections. Attackers positioned between the Cypht server and a mail server can present any certificate to intercept TLS sessions and capture mail credentials and message content.",
+      "description": "IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 and IBM Verify Identity Access 11.0 through 11.0.3.2 Interim Fix 001 in certain configurations may provide weaker than expected cryptographic validation of user supplied data.",
       "exploited": [],
       "references": [
-        "https://github.com/cypht-org/cypht/blob/v2.14.0/modules/dynamic_login/hm-discover-service.php#L158-L163",
-        "https://github.com/cypht-org/cypht/blob/v2.14.0/modules/imap/hm-imap.php#L105-L106",
-        "https://github.com/cypht-org/cypht/blob/v2.14.0/modules/imap/hm-imap.php#L229-L234",
-        "https://github.com/cypht-org/cypht/blob/v2.14.0/modules/smtp/hm-smtp.php#L299-L302",
-        "https://github.com/cypht-org/cypht/commit/29b20793f8fa8726a71ede70a62c62696cc6e539",
-        "https://github.com/cypht-org/cypht/pull/2163",
-        "https://github.com/cypht-org/cypht/releases/tag/v2.15.0",
-        "https://www.vulncheck.com/advisories/cypht-before-2.15.0-improper-certificate-validation-in-imap-smtp-and-autodiscovery"
+        "https://www.ibm.com/support/pages/node/7301977"
       ],
-      "fetched": "2026-12-22T16:31:23Z"
+      "fetched": "2026-12-23T16:31:36Z"
+    },
+    {
+      "id": "cve:CVE-2026-16820",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-16820",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-23T16:19:50.977",
+      "last_modified": "2026-12-23T16:19:51.120",
+      "cvss": 9.1,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+      "cwe": [
+        "CWE-639"
+      ],
+      "cpes": [],
+      "description": "IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 and IBM Verify Identity Access 11.0 through 11.0.3.2 Interim Fix 001 Appliance could allow a remote attacker to bypass authentication and impersonate other users due to improper validation of user-controlled attributes.",
+      "exploited": [],
+      "references": [
+        "https://www.ibm.com/support/pages/node/7301977"
+      ],
+      "fetched": "2026-12-23T16:31:36Z"
+    },
+    {
+      "id": "cve:CVE-2026-19495",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-19495",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-23T16:19:52.577",
+      "last_modified": "2026-12-23T16:19:52.723",
+      "cvss": 9.1,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+      "cwe": [
+        "CWE-287"
+      ],
+      "cpes": [],
+      "description": "IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 and IBM Verify Identity Access 11.0 through 11.0.3.2 Interim Fix 001 Appliance could allow a remote attacker to forge security tokens due to improper authentication.",
+      "exploited": [],
+      "references": [
+        "https://www.ibm.com/support/pages/node/7301977"
+      ],
+      "fetched": "2026-12-23T16:31:36Z"
     },
     {
       "id": "cve:CVE-2026-143863",
@@ -2247,28 +2308,26 @@
       "fetched": "2026-12-22T23:31:31Z"
     },
     {
-      "id": "cve:CVE-2026-1956",
+      "id": "cve:CVE-2026-16995",
       "type": "cve",
       "source": "NVD",
-      "cve_id": "CVE-2026-1956",
-      "status": "Received",
-      "published": "2026-12-22T16:24:24.077",
-      "last_modified": "2026-12-22T16:24:24.077",
-      "cvss": 8.9,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:H/VI:H/VA:H/SC:L/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cve_id": "CVE-2026-16995",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-23T16:19:51.320",
+      "last_modified": "2026-12-23T16:19:51.477",
+      "cvss": 9.0,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:H",
       "cwe": [
-        "CWE-732"
+        "CWE-502"
       ],
       "cpes": [],
-      "description": "Novalys Visual Guard before 2024.9 grants the database role vg_BasicAccess, which is intended to provide basic access for application users, full create, read, update and delete (CRUD) permissions on sensitive tables of the Visual Guard repository database, including dbo.vg_Credentials and dbo.vg_UserProfileValues. In deployments where applications access the repository database directly (Basic Mode), any database user with this role can read the password hashes of all users and modify or delete the credentials and profile data of other users, which allows privilege escalation. Because the Data field of dbo.vg_Credentials is deserialized by the Visual Guard application, this write access can also be used to exploit CVE-2026-1955. Version 2024.9 removes direct table access, but the stored procedures that replace it do not restrict users to their own records, so a residual risk remains.",
+      "description": "IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 and IBM Verify Identity Access 11.0 through 11.0.3.2 Interim Fix 001 Appliance could allow a remote attacker to execute arbitrary code due to unsafe deserialization of Java objects.",
       "exploited": [],
       "references": [
-        "https://docs.visual-guard.com/docs/visualguard/database-roles/vg_basicaccess/",
-        "https://www.schutzwerk.com/en/blog/schutzwerk-sa-2026-002/",
-        "https://www.visual-guard.com/EN/business-application-security/visual-guard-architecture.html"
+        "https://www.ibm.com/support/pages/node/7301977"
       ],
-      "fetched": "2026-12-22T16:31:23Z"
+      "fetched": "2026-12-23T16:31:36Z"
     },
     {
       "id": "cve:CVE-2026-158286",
@@ -2937,56 +2996,52 @@
       "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
-      "id": "cve:CVE-2026-157915",
+      "id": "cve:CVE-2027-20594",
       "type": "cve",
       "source": "NVD",
-      "cve_id": "CVE-2026-157915",
-      "status": "Deferred",
-      "published": "2026-12-22T16:24:17.607",
-      "last_modified": "2026-12-22T16:24:17.763",
+      "cve_id": "CVE-2027-20594",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-18T11:17:58.577",
+      "last_modified": "2026-12-23T16:19:58.267",
       "cvss": 8.8,
       "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
       "cwe": [
-        "CWE-306"
+        "CWE-288"
       ],
       "cpes": [],
-      "description": "Ikaros 1.2.1 before 1.2.7 contains a missing authentication vulnerability in the Subsonic-compatible /rest/** API because DefaultSubsonicService.authenticate() accepts any credentials. Unauthenticated attackers can call getArtists, search, stream, and getCoverArt to download the media library, or createPlaylist and deletePlaylist as the administrator.",
+      "description": "In wlan, there is a possible permission bypass due to a logic error. This could lead to remote (proximal/adjacent) escalation of privilege with no additional execution privileges needed. User interaction is not needed for exploitation. Patch ID: WCNCR00560216; Issue ID: MSV-14608.",
       "exploited": [],
       "references": [
-        "https://github.com/ikaros-dev/ikaros/blob/v1.2.6/server/src/main/java/run/ikaros/server/core/subsonic/service/impl/DefaultSubsonicService.java#L101-L106",
-        "https://github.com/ikaros-dev/ikaros/commit/d02c23675b2ca718d5d127f8ade75859088c831b",
-        "https://github.com/ikaros-dev/ikaros/releases/tag/v1.2.7",
-        "https://github.com/ikaros-dev/ikaros/security/advisories/GHSA-3r9c-8pcx-4j9m",
-        "https://github.com/ikaros-dev/ikaros/security/advisories/GHSA-qwx7-wrrw-j2c9",
-        "https://www.vulncheck.com/advisories/ikaros-1.2.1-before-1.2.7-missing-authentication-on-subsonic-rest-api"
+        "https://www.mediatek.com/product-security-bulletin/December-2026"
       ],
-      "fetched": "2026-12-22T16:31:23Z"
+      "fetched": "2026-12-23T16:31:36Z",
+      "changes": "134c704f-9b21-4f2e-91b3-4a467353bcc0 CVE Modified: added CVSS V3.1 score, SSVC; removed CVSS V3.1 score, SSVC"
     },
     {
-      "id": "cve:CVE-2026-157917",
+      "id": "cve:CVE-2026-158908",
       "type": "cve",
       "source": "NVD",
-      "cve_id": "CVE-2026-157917",
-      "status": "Received",
-      "published": "2026-12-22T16:24:19.067",
-      "last_modified": "2026-12-22T16:24:19.067",
+      "cve_id": "CVE-2026-158908",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-23T16:19:49.910",
+      "last_modified": "2026-12-23T16:19:50.067",
       "cvss": 8.8,
       "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
       "cwe": [
-        "CWE-191"
+        "CWE-94"
       ],
       "cpes": [],
-      "description": "OpenJPEG through 2.5.4 contains an integer underflow in the OpenJPIP server's aux_streaming() function that allows remote attackers to read heap memory past the response buffer. Attackers can open a JPIP channel with auxiliary TCP transport so that remlen wraps, then receive leaked heap data or crash the server.",
+      "description": "A flaw was found in GNU Emacs Gnus. The X-Draft-From header stores the group name without escaping. Sending the draft parses that header and evaluates the result, so a group name supplied by an NNTP or IMAP server can run as Lisp in the user's Emacs session.",
       "exploited": [],
       "references": [
-        "https://github.com/uclouvain/openjpeg#unmaintained-repository",
-        "https://github.com/uclouvain/openjpeg/blob/v2.5.4/src/lib/openjpip/auxtrans_manager.c#L187-L232",
-        "https://medium.com/@harshrajsinghania/three-vulnerabilities-i-found-while-auditing-openjpegs-openjpip-implementation-8b15ee66946e",
-        "https://www.vulncheck.com/advisories/openjpeg-openjpip-through-2.5.4-heap-out-of-bounds-read-via-aux-streaming"
+        "https://access.redhat.com/security/cve/CVE-2026-158908",
+        "https://bugzilla.redhat.com/show_bug.cgi?id=2605712",
+        "https://github.com/emacs-mirror/emacs/commit/142b1e0d4c3f63fd5aa07ce748915137fea1ec52",
+        "https://lists.libreplanet.org/archive/html/emacs-diffs/2026-05/msg00314.html"
       ],
-      "fetched": "2026-12-22T16:31:23Z"
+      "fetched": "2026-12-23T16:31:36Z"
     },
     {
       "id": "cve:CVE-2026-135314",
@@ -3814,84 +3869,6 @@
         "https://www.vulncheck.com/advisories/deeptutor-through-1.7.7-cross-origin-admin-api-access-via-permissive-cors-policy"
       ],
       "fetched": "2026-12-23T15:46:00Z"
-    },
-    {
-      "id": "cve:CVE-2026-157911",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-157911",
-      "status": "Received",
-      "published": "2026-12-22T16:24:15.920",
-      "last_modified": "2026-12-22T16:24:15.920",
-      "cvss": 8.7,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-22"
-      ],
-      "cpes": [],
-      "description": "WorkAdventure before 1.36.0 contains a path traversal vulnerability in the map-storage proxyFiles() handler that allows unauthenticated attackers to read private files by sending percent-encoded request paths. Attackers can request encoded paths that bypass the JWT-gated /private/files route and use decoded ../ segments to read restricted uploaded documents, including other worlds' files.",
-      "exploited": [],
-      "references": [
-        "https://github.com/workadventure/workadventure/blob/v1.35.8/map-storage/src/FileFetcher/FileFetcher.ts#L8-L11",
-        "https://github.com/workadventure/workadventure/blob/v1.35.8/map-storage/src/Services/PathMapper.ts#L76-L85",
-        "https://github.com/workadventure/workadventure/blob/v1.35.8/map-storage/src/index.ts#L185-L193",
-        "https://github.com/workadventure/workadventure/commit/8da63ab435d152e148e967991ff825fae138e57b",
-        "https://github.com/workadventure/workadventure/releases/tag/v1.36.0",
-        "https://www.vulncheck.com/advisories/workadventure-before-1.36.0-path-traversal-via-map-storage-proxyfiles"
-      ],
-      "fetched": "2026-12-22T16:31:23Z"
-    },
-    {
-      "id": "cve:CVE-2026-157918",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-157918",
-      "status": "Received",
-      "published": "2026-12-22T16:24:19.257",
-      "last_modified": "2026-12-22T16:24:19.257",
-      "cvss": 8.7,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-476"
-      ],
-      "cpes": [],
-      "description": "OpenJPEG through 2.5.4 contains a NULL pointer dereference vulnerability in the OpenJPIP server's recv_ack() function that passes a NULL receive_stream() result to memcmp(). Remote attackers can open a JPIP channel using auxiliary TCP transport, send the channel ID, then reset the connection before the acknowledgement to crash the server.",
-      "exploited": [],
-      "references": [
-        "https://github.com/uclouvain/openjpeg#unmaintained-repository",
-        "https://github.com/uclouvain/openjpeg/blob/v2.5.4/src/lib/openjpip/auxtrans_manager.c#L274-L290",
-        "https://github.com/uclouvain/openjpeg/blob/v2.5.4/src/lib/openjpip/sock_manager.c#L120-L141",
-        "https://medium.com/@harshrajsinghania/three-vulnerabilities-i-found-while-auditing-openjpegs-openjpip-implementation-8b15ee66946e",
-        "https://www.vulncheck.com/advisories/openjpeg-openjpip-through-2.5.4-null-pointer-dereference-via-recv-ack"
-      ],
-      "fetched": "2026-12-22T16:31:23Z"
-    },
-    {
-      "id": "cve:CVE-2026-1957",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-1957",
-      "status": "Received",
-      "published": "2026-12-22T16:24:24.230",
-      "last_modified": "2026-12-22T16:24:24.230",
-      "cvss": 8.7,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:L/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-916"
-      ],
-      "cpes": [],
-      "description": "Novalys Visual Guard before 2024.8 stores user passwords in the Visual Guard repository as salted SHA-256 hashes. SHA-256 is a fast, general-purpose cryptographic hash function that is not suitable for password storage. An attacker who obtains the password hashes, which Visual Guard's architecture exposes to users through database access or remote API calls, can recover user passwords through offline brute-force and dictionary attacks.",
-      "exploited": [],
-      "references": [
-        "https://docs.visual-guard.com/docs/update-list/update-list-visual-guard-2024-8/",
-        "https://www.schutzwerk.com/en/blog/schutzwerk-sa-2026-003/",
-        "https://www.visual-guard.com/EN/business-application-security/visual-guard-architecture.html",
-        "https://www.visual-guard.com/EN/business-application-security/visual-guard-protect-against-breach-security.html"
-      ],
-      "fetched": "2026-12-22T16:31:23Z"
     },
     {
       "id": "cve:CVE-2026-123636",
@@ -4832,33 +4809,6 @@
       "fetched": "2026-12-23T15:46:00Z"
     },
     {
-      "id": "cve:CVE-2026-156910",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-156910",
-      "status": "Deferred",
-      "published": "2026-12-22T16:23:36.490",
-      "last_modified": "2026-12-22T16:23:36.727",
-      "cvss": 8.6,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-77",
-        "CWE-78"
-      ],
-      "cpes": [],
-      "description": "A vulnerability has been found in Edimax IC-5150W, IC-5160GC, IC-7113W and IC-3140W up to 3.10. This affects an unknown function of the file /camera-cgi/private/factory.cgi. The manipulation of the argument host leads to os command injection. The attack may be initiated remotely. The exploit has been disclosed to the public and may be used. The vendor was contacted early about this disclosure but did not respond in any way.",
-      "exploited": [],
-      "references": [
-        "https://github.com/vuln-1/vuln/blob/main/Edimax/IC-5150W_V3.10/report-1.md",
-        "https://vuldb.com/cve/CVE-2026-156910",
-        "https://vuldb.com/submit/1113686",
-        "https://vuldb.com/vuln/462834",
-        "https://vuldb.com/vuln/462834/cti"
-      ],
-      "fetched": "2026-12-22T16:31:23Z"
-    },
-    {
       "id": "cve:CVE-2026-148707",
       "type": "cve",
       "source": "NVD",
@@ -5683,30 +5633,6 @@
       "fetched": "2026-12-23T15:46:00Z"
     },
     {
-      "id": "cve:CVE-2026-157916",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-157916",
-      "status": "Received",
-      "published": "2026-12-22T16:24:17.800",
-      "last_modified": "2026-12-22T16:24:17.800",
-      "cvss": 8.2,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-125"
-      ],
-      "cpes": [],
-      "description": "pmacct 1.7.3 through 1.8.0 contains an out-of-bounds read vulnerability in rpki_rtr_recv_error_report() in src/rpki/rpki_msg.c due to unchecked encapsulated PDU lengths. Attackers controlling the RTR cache or its network path can send a crafted Error Report PDU to leak memory into logs and crash pmbgpd or other RPKI-enabled daemons.",
-      "exploited": [],
-      "references": [
-        "https://github.com/pmacct/pmacct/blob/v1.8.0/src/rpki/rpki_msg.c#L703-L719",
-        "https://github.com/pmacct/pmacct/commit/5055209e92e5aa87f6e742b7d801427174a32a47",
-        "https://www.vulncheck.com/advisories/pmacct-1.7.3-through-1.8.0-out-of-bounds-read-via-rpki-rtr-recv-error-report"
-      ],
-      "fetched": "2026-12-22T16:31:23Z"
-    },
-    {
       "id": "cve:CVE-2026-132365",
       "type": "cve",
       "source": "NVD",
@@ -6101,28 +6027,117 @@
       "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
-      "id": "cve:CVE-2026-157213",
+      "id": "cve:CVE-2026-11924",
       "type": "cve",
       "source": "NVD",
-      "cve_id": "CVE-2026-157213",
-      "status": "Received",
-      "published": "2026-12-22T16:23:38.637",
-      "last_modified": "2026-12-22T16:23:38.637",
+      "cve_id": "CVE-2026-11924",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-23T16:19:37.823",
+      "last_modified": "2026-12-23T16:19:38.003",
+      "cvss": 8.1,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
+      "cwe": [
+        "CWE-22"
+      ],
+      "cpes": [],
+      "description": "IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 and IBM Verify Identity Access 11.0 through 11.0.3.2 Interim Fix 001 contains a input validation vulnerability in the management interface that allows already privileged attackers to read and delete some arbitrary files.",
+      "exploited": [],
+      "references": [
+        "https://www.ibm.com/support/pages/node/7301977"
+      ],
+      "fetched": "2026-12-23T16:31:36Z"
+    },
+    {
+      "id": "cve:CVE-2026-12096",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-12096",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-23T16:19:39.240",
+      "last_modified": "2026-12-23T16:19:39.390",
       "cvss": 8.1,
       "severity": "HIGH",
       "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
       "cwe": [
-        "CWE-287",
-        "CWE-754"
+        "CWE-20"
       ],
       "cpes": [],
-      "description": "Impact:\n\n@fastify/jwt lets the verification key be a function that accepts a Node style callback or returns a promise, which is the usual setup for JWKS or kid lookups. When such a key is combined with the callback form of fastify.jwt.verify(token, [options,] callback), the plugin does not wait for the verification to complete: the callback is invoked with err set to null and a pending Promise as the decoded value for any token, including forged, unsigned (alg: none), expired, and malformed ones. An application that decides on err therefore accepts an arbitrary token from an unauthenticated client. The real verification error surfaces later as an unhandled rejection, which terminates the process under the default Node.js settings.\n\nApplications are affected when they call fastify.jwt.verify with a callback and the key is a function, whether it is set through the plugin-level secret, the global verify.key option, or a per-call key. Valid tokens are accepted as expected, which makes the failure easy to miss. request.jwtVerify, fastify.jwt.verify without a callback, and static keys are not affected.\n\nThe deprecated fastify-jwt package is also affected from version 4.0.0 and will not receive a fix.\n\nPatches:\n\nUpgrade to @fastify/jwt 10.2.10, which waits for the verification to complete and passes the decoded payload or the error to the callback. Users of fastify-jwt should migrate to @fastify/jwt.\n\nWorkarounds:\n\nUntil you can upgrade, use request.jwtVerify(), or call fastify.jwt.verify() without a callback and await the returned promise.",
+      "description": "IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 and IBM Verify Identity Access 11.0 through 11.0.3.2 Interim Fix 001 Appliance could allow a remote attacker to bypass security restrictions due to improper validation of tokens.",
       "exploited": [],
       "references": [
-        "https://cna.openjsf.org/security-advisories.html",
-        "https://github.com/fastify/fastify-jwt/security/advisories/GHSA-c76c-2mq5-6g7m"
+        "https://www.ibm.com/support/pages/node/7301977"
       ],
-      "fetched": "2026-12-22T16:31:23Z"
+      "fetched": "2026-12-23T16:31:36Z"
+    },
+    {
+      "id": "cve:CVE-2026-13296",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-13296",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-23T16:19:45.473",
+      "last_modified": "2026-12-23T16:19:45.617",
+      "cvss": 8.1,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
+      "cwe": [
+        "CWE-807"
+      ],
+      "cpes": [],
+      "description": "IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 and IBM Verify Identity Access 11.0 through 11.0.3.2 Interim Fix 001 Federation Runtime may be vulnerable to an authentication bypass attack.",
+      "exploited": [],
+      "references": [
+        "https://www.ibm.com/support/pages/node/7301977"
+      ],
+      "fetched": "2026-12-23T16:31:36Z"
+    },
+    {
+      "id": "cve:CVE-2026-158317",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-158317",
+      "status": "Received",
+      "published": "2026-12-23T16:19:48.437",
+      "last_modified": "2026-12-23T16:19:48.437",
+      "cvss": 8.1,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:H",
+      "cwe": [
+        "CWE-22",
+        "CWE-23",
+        "CWE-73"
+      ],
+      "cpes": [],
+      "description": "Karakeep is a self-hostable bookmarking app. Before 0.35.0, avatar cleanup can pass an unvalidated image value stored during email signup to the local filesystem asset store. On installations with self-registration enabled, a low-privileged user can cause deletion outside the user’s asset directory, including other users’ files and the application’s SQLite database. S3-backed installations are not affected by this filesystem traversal. Version 0.35.0 fixes the issue.",
+      "exploited": [],
+      "references": [
+        "https://github.com/karakeep-app/karakeep/pull/3260",
+        "https://github.com/karakeep-app/karakeep/security/advisories/GHSA-qh82-x2c9-f2x7"
+      ],
+      "fetched": "2026-12-23T16:31:36Z"
+    },
+    {
+      "id": "cve:CVE-2026-18820",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-18820",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-23T16:19:51.903",
+      "last_modified": "2026-12-23T16:19:52.053",
+      "cvss": 8.1,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:N",
+      "cwe": [
+        "CWE-352"
+      ],
+      "cpes": [],
+      "description": "IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 and IBM Verify Identity Access 11.0 through 11.0.3.2 Interim Fix 001 Appliance could allow a remote attacker to perform unauthorized actions due to cross-site request forgery.",
+      "exploited": [],
+      "references": [
+        "https://www.ibm.com/support/pages/node/7301977"
+      ],
+      "fetched": "2026-12-23T16:31:36Z"
     },
     {
       "id": "cve:CVE-2026-124137",
@@ -6767,6 +6782,66 @@
       ],
       "fetched": "2026-12-23T16:15:59Z",
       "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-127993",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-127993",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:20:54.683",
+      "last_modified": "2026-12-23T16:18:17.390",
+      "cvss": 7.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:C/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-416"
+      ],
+      "cpes": [
+        "microsoft:windows_10_1607",
+        "microsoft:windows_10_1809",
+        "microsoft:windows_10_21h2",
+        "microsoft:windows_10_22h2",
+        "microsoft:windows_11_24h2",
+        "microsoft:windows_11_25h2",
+        "microsoft:windows_11_26h1",
+        "microsoft:windows_11_26h2",
+        "microsoft:windows_server_2016",
+        "microsoft:windows_server_2019",
+        "microsoft:windows_server_2022",
+        "microsoft:windows_server_2025"
+      ],
+      "description": "Use after free in Internet Explorer allows an authorized attacker to elevate privileges locally.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-127993"
+      ],
+      "fetched": "2026-12-23T16:31:36Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-151656",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-151656",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-23T16:19:46.370",
+      "last_modified": "2026-12-23T16:19:46.523",
+      "cvss": 7.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-73"
+      ],
+      "cpes": [],
+      "description": "A flaw was found in rsyslog. A local user can exploit this vulnerability to achieve privilege escalation and gain full administrative control of the system. By redirecting their session terminal path to point to an arbitrary file, an attacker causes the root-privileged logging service to overwrite that file when emergency messages are issued. This unauthorized file modification allows the local user to execute arbitrary code as the root user.",
+      "exploited": [],
+      "references": [
+        "https://access.redhat.com/security/cve/CVE-2026-151656",
+        "https://bugzilla.redhat.com/show_bug.cgi?id=2598171",
+        "https://github.com/rsyslog/rsyslog/security/advisories/GHSA-2vfx-pj53-8x2c"
+      ],
+      "fetched": "2026-12-23T16:31:36Z"
     },
     {
       "id": "cve:CVE-2026-125557",
@@ -7828,58 +7903,33 @@
       "fetched": "2026-12-23T15:31:32Z"
     },
     {
-      "id": "cve:CVE-2020-37294",
+      "id": "cve:CVE-2026-158538",
       "type": "cve",
       "source": "NVD",
-      "cve_id": "CVE-2020-37294",
-      "status": "Received",
-      "published": "2026-12-22T16:19:36.460",
-      "last_modified": "2026-12-22T16:19:36.460",
+      "cve_id": "CVE-2026-158538",
+      "status": "Deferred",
+      "published": "2026-12-23T16:19:49.313",
+      "last_modified": "2026-12-23T16:19:49.537",
       "cvss": 7.7,
       "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
       "cwe": [
-        "CWE-121"
+        "CWE-287",
+        "CWE-306"
       ],
       "cpes": [],
-      "description": "libparistraceroute 0.93 before 0.94 contains a stack-based buffer overflow in whois_query() in whois.c that lets attackers write past a 1000-byte stack buffer by sending a WHOIS reply line without a newline. Attackers answering the TCP port 43 WHOIS query sent by paris-traceroute with -A can send an overlong reply to crash it or corrupt its control flow.",
+      "description": "A flaw has been found in Intelbras iMX C, iM4 C, iM5 SC, iME 360 C and iM7+ FC R.260610. This affects an unknown function of the file /firmwareUpgrade_service/Demo of the component Firmware Upgrade Endpoint. This manipulation causes missing authentication. The attack may be initiated remotely. The exploit has been published and may be used. Upgrading to version R.260804 mitigates this issue. You should upgrade the affected component.",
       "exploited": [],
       "references": [
-        "https://github.com/libparistraceroute/libparistraceroute/blob/v0.93/libparistraceroute/whois.c#L151-L172",
-        "https://github.com/libparistraceroute/libparistraceroute/commit/fcd2e617a9c4ab5654d58ae749e770260fb365e3",
-        "https://github.com/libparistraceroute/libparistraceroute/issues/33",
-        "https://github.com/libparistraceroute/libparistraceroute/pull/41",
-        "https://github.com/libparistraceroute/libparistraceroute/releases/tag/v0.94",
-        "https://www.vulncheck.com/advisories/libparistraceroute-0.93-before-0.94-stack-buffer-overflow-via-whois-query"
+        "https://securelist.com/intelbras-camera-vulnerability/121131/",
+        "https://vuldb.com/cve/CVE-2026-158538",
+        "https://vuldb.com/submit/1144037",
+        "https://vuldb.com/vuln/464264",
+        "https://vuldb.com/vuln/464264/cti",
+        "https://www.intelbras.com/en/help-download",
+        "https://www.kaspersky.com.br/about/press-releases/milhoes-de-cameras-de-seguranca-em-risco-a-kaspersky-descobre-vulnerabilidade-nos-dispositivos-da-intelbras"
       ],
-      "fetched": "2026-12-22T16:31:23Z"
-    },
-    {
-      "id": "cve:CVE-2026-157932",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-157932",
-      "status": "Received",
-      "published": "2026-12-22T16:24:22.300",
-      "last_modified": "2026-12-22T16:24:22.300",
-      "cvss": 7.7,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-121"
-      ],
-      "cpes": [],
-      "description": "libparistraceroute 0.93 before 0.94 contains a stack-based buffer overflow in whois_callback_find_server() that copies WHOIS server names into a 50-byte stack array using strcpy(). Network-positioned attackers spoofing the whois.iana.org reply during paris-traceroute -A runs can return overlong server names to crash the program or corrupt control flow.",
-      "exploited": [],
-      "references": [
-        "https://github.com/libparistraceroute/libparistraceroute/blob/v0.93/libparistraceroute/whois.c#L210-L219",
-        "https://github.com/libparistraceroute/libparistraceroute/blob/v0.93/libparistraceroute/whois.c#L43-L51",
-        "https://github.com/libparistraceroute/libparistraceroute/commit/fcd2e617a9c4ab5654d58ae749e770260fb365e3",
-        "https://github.com/libparistraceroute/libparistraceroute/pull/41",
-        "https://github.com/libparistraceroute/libparistraceroute/releases/tag/v0.94",
-        "https://www.vulncheck.com/advisories/libparistraceroute-0.93-before-0.94-stack-buffer-overflow-via-whois-callback-find-server"
-      ],
-      "fetched": "2026-12-22T16:31:23Z"
+      "fetched": "2026-12-23T16:31:36Z"
     },
     {
       "id": "cve:CVE-2026-131799",
@@ -9965,318 +10015,6 @@
       "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
-      "id": "cve:CVE-2026-111878",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-111878",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-20T20:21:01.300",
-      "last_modified": "2026-12-22T16:19:42.050",
-      "cvss": 7.5,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
-      "cwe": [
-        "CWE-416"
-      ],
-      "cpes": [],
-      "description": "A mistake in libcurl made it do a Use-After-Free in some circumstances with\nthe libcurl multi interface when tearing down a connection that used an\nOpenSSL provider.",
-      "exploited": [],
-      "references": [
-        "https://curl.se/docs/CVE-2026-111878.html",
-        "https://curl.se/docs/CVE-2026-111878.json",
-        "https://hackerone.com/reports/4116527"
-      ],
-      "fetched": "2026-12-22T16:31:23Z"
-    },
-    {
-      "id": "cve:CVE-2026-111950",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-111950",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-20T20:21:08.567",
-      "last_modified": "2026-12-22T16:19:42.420",
-      "cvss": 7.5,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
-      "cwe": [
-        "CWE-295"
-      ],
-      "cpes": [],
-      "description": "curl can reuse a TLS session created for a transfer using a particular scheme\nwhen opening a new connection to the same hostname and port using a different\nscheme. The TLS session-cache key contains the hostname, port, transport, TLS\nbackend, and TLS configuration, but it does not contain the URL scheme or\napplication protocol family.",
-      "exploited": [],
-      "references": [
-        "https://curl.se/docs/CVE-2026-111950.html",
-        "https://curl.se/docs/CVE-2026-111950.json",
-        "https://hackerone.com/reports/4122175"
-      ],
-      "fetched": "2026-12-22T16:31:23Z"
-    },
-    {
-      "id": "cve:CVE-2026-111951",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-111951",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-20T20:21:08.667",
-      "last_modified": "2026-12-22T16:19:42.583",
-      "cvss": 7.5,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
-      "cwe": [
-        "CWE-73"
-      ],
-      "cpes": [],
-      "description": "When `curl -O -J` encounters a `Content-Disposition:` header lacking a usable\n`filename=`, it can prematurely open and truncate an existing file whose name\nmatches the URL-derived output filename. If a later `Content-Disposition:`\nheader specifies that same filename, curl terminates with return code 23,\nbut the file has already been truncated, violating its documented no-overwrite\nbehavior.",
-      "exploited": [],
-      "references": [
-        "https://curl.se/docs/CVE-2026-111951.html",
-        "https://curl.se/docs/CVE-2026-111951.json",
-        "https://hackerone.com/reports/4124849"
-      ],
-      "fetched": "2026-12-22T16:31:23Z"
-    },
-    {
-      "id": "cve:CVE-2026-111952",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-111952",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-20T20:21:08.813",
-      "last_modified": "2026-12-22T16:19:43.103",
-      "cvss": 7.5,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
-      "cwe": [
-        "CWE-416"
-      ],
-      "cpes": [],
-      "description": "When performing transfers using OpenSSL 3 providers, libcurl can cache a CA\ncertificate store on the multi handle. Certificates loaded under a provider\nlibrary context can remain in this shared store after the context is freed,\nleaving dangling references and causing a heap-use-after-free upon a\nsubsequent connection shutdown.",
-      "exploited": [],
-      "references": [
-        "https://curl.se/docs/CVE-2026-111952.html",
-        "https://curl.se/docs/CVE-2026-111952.json",
-        "https://hackerone.com/reports/4122239"
-      ],
-      "fetched": "2026-12-22T16:31:23Z"
-    },
-    {
-      "id": "cve:CVE-2026-111953",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-111953",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-20T20:21:08.930",
-      "last_modified": "2026-12-22T16:19:43.313",
-      "cvss": 7.5,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
-      "cwe": [
-        "CWE-299"
-      ],
-      "cpes": [],
-      "description": "When curl is built with GnuTLS and Apple SecTrust, a flaw in the OCSP stapling\nlogic makes curl accept some staples as fine when it should not.",
-      "exploited": [],
-      "references": [
-        "https://curl.se/docs/CVE-2026-111953.html",
-        "https://curl.se/docs/CVE-2026-111953.json",
-        "https://hackerone.com/reports/4122300"
-      ],
-      "fetched": "2026-12-22T16:31:23Z"
-    },
-    {
-      "id": "cve:CVE-2026-111954",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-111954",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-20T20:21:09.030",
-      "last_modified": "2026-12-22T16:19:43.480",
-      "cvss": 7.5,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
-      "cwe": [
-        "CWE-416"
-      ],
-      "cpes": [],
-      "description": "When resetting the request state between two requests, the function does not\nproperly clear the pending rewind flag, which leaves an outdated client reader\nstack attached to the session handle.\n\nIf a redirected request fails because of for example an invalid URL, the\norphaned stack persists into subsequent transfers instead of being\nreinitialized or freed.\n\nWhen a subsequent non-HTTP protocol transfer reuses the same handle, it might\nread already freed memory.",
-      "exploited": [],
-      "references": [
-        "https://curl.se/docs/CVE-2026-111954.html",
-        "https://curl.se/docs/CVE-2026-111954.json",
-        "https://hackerone.com/reports/4123190"
-      ],
-      "fetched": "2026-12-22T16:31:23Z"
-    },
-    {
-      "id": "cve:CVE-2026-115528",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-115528",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-20T20:26:39.677",
-      "last_modified": "2026-12-22T16:19:43.700",
-      "cvss": 7.5,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
-      "cwe": [
-        "CWE-295"
-      ],
-      "cpes": [],
-      "description": "With curl built against wolfSSL, curl successfully and without complaints\ncompletes a TLS 1.2 handshake with a server that sends no certificate at all\n(anonymous DH suite), without using `--insecure` or similar.",
-      "exploited": [],
-      "references": [
-        "https://curl.se/docs/CVE-2026-115528.html",
-        "https://curl.se/docs/CVE-2026-115528.json",
-        "https://hackerone.com/reports/4128428"
-      ],
-      "fetched": "2026-12-22T16:31:23Z"
-    },
-    {
-      "id": "cve:CVE-2026-115529",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-115529",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-20T20:26:39.870",
-      "last_modified": "2026-12-22T16:19:44.017",
-      "cvss": 7.5,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
-      "cwe": [
-        "CWE-201"
-      ],
-      "cpes": [],
-      "description": "Using curl with Schannel, a TLS session resumption preserved the same cache\nkey even after automatic client certificate selection was toggled.",
-      "exploited": [],
-      "references": [
-        "https://curl.se/docs/CVE-2026-115529.html",
-        "https://curl.se/docs/CVE-2026-115529.json",
-        "https://hackerone.com/reports/4136767"
-      ],
-      "fetched": "2026-12-22T16:31:23Z"
-    },
-    {
-      "id": "cve:CVE-2026-124332",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-124332",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-20T20:38:31.137",
-      "last_modified": "2026-12-22T16:21:01.160",
-      "cvss": 7.5,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
-      "cwe": [
-        "CWE-757"
-      ],
-      "cpes": [],
-      "description": "In old versions of Windows, libcurl with Schannel may ignore a user-specified\nTLS 1.3 minimum version requirement.\n\nIn Windows 10 and earlier, and in Windows Server 2019 and earlier, when\nlibcurl is built to use the native Windows TLS backend Schannel, and when\n`CURLOPT_SSLVERSION` or `CURLOPT_PROXY_SSLVERSION` is set to\n`CURL_SSLVERSION_TLSv1_3` without a maximum TLS version also set (or the\ncommand line tool's --tlsv1.3 without a maximum TLS version also set), then\nWindows Schannel attempts to negotiate the connection with any version of TLS\nthat is supported by Windows.\n\nThe most likely scenario here is that Schannel makes the connection with TLS\n1.2, but it may choose any other TLS version that it supports.",
-      "exploited": [],
-      "references": [
-        "https://curl.se/docs/CVE-2026-124332.html",
-        "https://curl.se/docs/CVE-2026-124332.json",
-        "https://github.com/curl/curl/issues/23759"
-      ],
-      "fetched": "2026-12-22T16:31:23Z"
-    },
-    {
-      "id": "cve:CVE-2026-124334",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-124334",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-20T20:38:31.307",
-      "last_modified": "2026-12-22T16:21:01.867",
-      "cvss": 7.5,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
-      "cwe": [
-        "CWE-390"
-      ],
-      "cpes": [],
-      "description": "With the libssh2 backend, an on-path attacker who holds no keys can cut the\nend off an SCP upload while curl `-T` still exits 0 and `curl_easy_perform()`\nreturns CURLE_OK, even with host key verification on.",
-      "exploited": [],
-      "references": [
-        "https://curl.se/docs/CVE-2026-124334.html",
-        "https://curl.se/docs/CVE-2026-124334.json",
-        "https://github.com/curl/curl/issues/23774"
-      ],
-      "fetched": "2026-12-22T16:31:23Z"
-    },
-    {
-      "id": "cve:CVE-2026-124335",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-124335",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-20T20:38:31.520",
-      "last_modified": "2026-12-22T16:21:02.140",
-      "cvss": 7.5,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
-      "cwe": [
-        "CWE-416"
-      ],
-      "cpes": [],
-      "description": "In Schannel builds of libcurl, multi-threaded applications that share the TLS\nsession cache between threads can hit a heap use-after-free, and later a\ndouble free.",
-      "exploited": [],
-      "references": [
-        "https://curl.se/docs/CVE-2026-124335.html",
-        "https://curl.se/docs/CVE-2026-124335.json",
-        "https://github.com/curl/curl/issues/23785"
-      ],
-      "fetched": "2026-12-22T16:31:23Z"
-    },
-    {
-      "id": "cve:CVE-2026-125700",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-125700",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-20T20:40:15.417",
-      "last_modified": "2026-12-22T16:21:14.507",
-      "cvss": 7.5,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
-      "cwe": [
-        "CWE-416"
-      ],
-      "cpes": [],
-      "description": "A flaw in libcurl makes use an already freed list of headers when the transfer\nfirst sent an email over SMTP or IMAP, the header list is cleared and then the\ncurl handle is duplicated.",
-      "exploited": [],
-      "references": [
-        "https://curl.se/docs/CVE-2026-125700.html",
-        "https://curl.se/docs/CVE-2026-125700.json",
-        "https://github.com/curl/curl/issues/24144"
-      ],
-      "fetched": "2026-12-22T16:31:23Z"
-    },
-    {
-      "id": "cve:CVE-2026-125701",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-125701",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-20T20:40:25.390",
-      "last_modified": "2026-12-22T16:21:14.710",
-      "cvss": 7.5,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
-      "cwe": [
-        "CWE-200"
-      ],
-      "cpes": [],
-      "description": "A malicious HTTPS origin can unexpectedly receive the username and password a \ncurl user has configured for their HTTPS proxy. This only happens when curl\nreaches that origin over HTTP/3 through an HTTP/2 proxy.",
-      "exploited": [],
-      "references": [
-        "https://curl.se/docs/CVE-2026-125701.html",
-        "https://curl.se/docs/CVE-2026-125701.json",
-        "https://github.com/curl/curl/issues/23802"
-      ],
-      "fetched": "2026-12-22T16:31:23Z"
-    },
-    {
       "id": "cve:CVE-2026-135313",
       "type": "cve",
       "source": "NVD",
@@ -10862,26 +10600,48 @@
       "fetched": "2026-12-23T07:31:34Z"
     },
     {
-      "id": "cve:CVE-2026-143889",
+      "id": "cve:CVE-2026-13254",
       "type": "cve",
       "source": "NVD",
-      "cve_id": "CVE-2026-143889",
+      "cve_id": "CVE-2026-13254",
       "status": "Awaiting Analysis",
-      "published": "2026-12-22T16:23:04.523",
-      "last_modified": "2026-12-22T16:23:04.657",
+      "published": "2026-12-23T16:19:44.540",
+      "last_modified": "2026-12-23T16:19:44.690",
       "cvss": 7.4,
       "severity": "HIGH",
       "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
       "cwe": [
-        "CWE-307"
+        "CWE-347"
       ],
       "cpes": [],
-      "description": "Dell Secure Connect Gateway (SCG) 5.0 Application versions prior to 5.38.00.00 and Appliance versions prior to 5.38.00.14, contains an Improper Restriction of Excessive Authentication Attempts vulnerability. An unauthenticated attacker with remote access could potentially exploit this vulnerability, leading to Information exposure.",
+      "description": "IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 and IBM Verify Identity Access 11.0 through 11.0.3.2 Interim Fix 001 in certain configurations may provide weaker than expected cryptographic validation of user supplied data.",
       "exploited": [],
       "references": [
-        "https://www.dell.com/support/kbdoc/en-in/000540868/dsa-2026-531-security-update-for-dell-secure-connect-gateway-application-and-appliance-multiple-vulnerabilities"
+        "https://www.ibm.com/support/pages/node/7301977"
       ],
-      "fetched": "2026-12-22T16:31:23Z"
+      "fetched": "2026-12-23T16:31:36Z"
+    },
+    {
+      "id": "cve:CVE-2026-13255",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-13255",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-23T16:19:44.727",
+      "last_modified": "2026-12-23T16:19:44.887",
+      "cvss": 7.4,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
+      "cwe": [
+        "CWE-347"
+      ],
+      "cpes": [],
+      "description": "IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 and IBM Verify Identity Access 11.0 through 11.0.3.2 Interim Fix 001 in certain configurations may provide weaker than expected cryptographic validation of user supplied data.",
+      "exploited": [],
+      "references": [
+        "https://www.ibm.com/support/pages/node/7301977"
+      ],
+      "fetched": "2026-12-23T16:31:36Z"
     },
     {
       "id": "cve:CVE-2026-143896",
@@ -11701,31 +11461,26 @@
       "fetched": "2026-12-23T06:31:19Z"
     },
     {
-      "id": "cve:CVE-2026-157897",
+      "id": "cve:CVE-2026-16698",
       "type": "cve",
       "source": "NVD",
-      "cve_id": "CVE-2026-157897",
-      "status": "Received",
-      "published": "2026-12-22T16:24:08.600",
-      "last_modified": "2026-12-22T16:24:08.600",
+      "cve_id": "CVE-2026-16698",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-23T16:19:50.793",
+      "last_modified": "2026-12-23T16:19:50.940",
       "cvss": 7.2,
       "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:L/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
       "cwe": [
-        "CWE-1321"
+        "CWE-807"
       ],
       "cpes": [],
-      "description": "SeaDoc sdoc-server through 3.0.11 contains a prototype pollution vulnerability in applyOperations() that allows authenticated users to write arbitrary keys on Object.prototype by sending crafted slate operation paths. Attackers can send set_node and insert_node operations with paths like [0, \"__proto__\"] via the socket.io update-document message to bypass auth.js checks, reading other users' documents and accessing the system info endpoint.",
+      "description": "IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 and IBM Verify Identity Access 11.0 through 11.0.3.2 Interim Fix 001 Appliance could allow a remote attacker to bypass security restrictions due to improper validation of tokens.",
       "exploited": [],
       "references": [
-        "https://github.com/haiwen/sdoc-server/blob/v3.0.11/src/middleware/auth.js#L24-L50",
-        "https://github.com/haiwen/sdoc-server/blob/v3.0.11/src/modules/sdoc/utils/slate-utils.js#L74-L109",
-        "https://github.com/haiwen/sdoc-server/commit/864c159b6a17431afcbaea3d290acde691a66f35",
-        "https://github.com/haiwen/sdoc-server/pull/204",
-        "https://github.com/haiwen/sdoc-server/pull/205",
-        "https://www.vulncheck.com/advisories/seadoc-sdoc-server-through-3.0.11-prototype-pollution-via-update-document-operation-paths"
+        "https://www.ibm.com/support/pages/node/7301977"
       ],
-      "fetched": "2026-12-22T16:31:23Z"
+      "fetched": "2026-12-23T16:31:36Z"
     },
     {
       "id": "cve:CVE-2026-116713",
@@ -12359,78 +12114,114 @@
       "fetched": "2026-12-23T15:46:00Z"
     },
     {
-      "id": "cve:CVE-2026-143892",
+      "id": "cve:CVE-2026-12140",
       "type": "cve",
       "source": "NVD",
-      "cve_id": "CVE-2026-143892",
+      "cve_id": "CVE-2026-12140",
       "status": "Awaiting Analysis",
-      "published": "2026-12-22T16:23:05.013",
-      "last_modified": "2026-12-22T16:23:05.150",
+      "published": "2026-12-23T16:19:39.780",
+      "last_modified": "2026-12-23T16:19:39.937",
       "cvss": 7.1,
       "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
+      "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:R/S:U/C:H/I:H/A:H",
       "cwe": [
-        "CWE-798"
+        "CWE-502"
       ],
       "cpes": [],
-      "description": "Dell Secure Connect Gateway (SCG) 5.0 Application versions prior to 5.38.00.00 and Appliance versions prior to 5.38.00.14, contains an Use of Hard-coded Credentials vulnerability. A low privileged attacker with local access could potentially exploit this vulnerability, leading to Information exposure.",
+      "description": "IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 and IBM Verify Identity Access 11.0 through 11.0.3.2 Interim Fix 001 Appliance could allow a remote attacker to execute arbitrary code due to unsafe deserialization of Java objects.",
       "exploited": [],
       "references": [
-        "https://www.dell.com/support/kbdoc/en-in/000540868/dsa-2026-531-security-update-for-dell-secure-connect-gateway-application-and-appliance-multiple-vulnerabilities"
+        "https://www.ibm.com/support/pages/node/7301977"
       ],
-      "fetched": "2026-12-22T16:31:23Z"
+      "fetched": "2026-12-23T16:31:36Z"
     },
     {
-      "id": "cve:CVE-2026-155819",
+      "id": "cve:CVE-2026-13274",
       "type": "cve",
       "source": "NVD",
-      "cve_id": "CVE-2026-155819",
-      "status": "Received",
-      "published": "2026-12-22T16:23:30.480",
-      "last_modified": "2026-12-22T16:23:30.480",
+      "cve_id": "CVE-2026-13274",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-23T16:19:45.287",
+      "last_modified": "2026-12-23T16:19:45.437",
       "cvss": 7.1,
       "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:A/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:L",
       "cwe": [
-        "CWE-125",
-        "CWE-191"
+        "CWE-611"
       ],
       "cpes": [],
-      "description": "hcxdumptool 6.3.0 prior to 8.1.1 contains an integer underflow vulnerability in its 802.11 receive path, where the beacon, probe request, probe response, association request and reassociation request handlers subtract the fixed-field size from a 16-bit payload length without first checking that the frame is long enough, and process_packet() does the same with the MAC header size. A frame body shorter than its fixed fields wraps the length to about 65,530, and get_tags() then walks information elements up to about 64 KB past the 2048-byte static receive buffer. Unauthenticated attackers within radio range can transmit a single truncated 802.11 frame to cause an out-of-bounds read that crashes hcxdumptool, causing a denial of service. The bundled hcxnmealog tool contains the same flaw in its beacon handler.",
+      "description": "IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 and IBM Verify Identity Access 11.0 through 11.0.3.2 Interim Fix 001 is vulnerable to an XML external entity injection (XXE) attack when processing XML data. A remote attacker could exploit this vulnerability to expose sensitive information or consume memory resources.",
       "exploited": [],
       "references": [
-        "https://github.com/ZerBea/hcxdumptool/commit/acef56decf7c47fcfd39fbcb752610869ef4d268",
-        "https://github.com/ZerBea/hcxdumptool/releases/tag/8.1.1",
-        "https://www.vulncheck.com/advisories/hcxdumptool-6.3.0-prior-to-8.1.1-integer-underflow-out-of-bounds-read-in-802.11-frame-handlers"
+        "https://www.ibm.com/support/pages/node/7301977"
       ],
-      "fetched": "2026-12-22T16:31:23Z"
+      "fetched": "2026-12-23T16:31:36Z"
     },
     {
-      "id": "cve:CVE-2026-157905",
+      "id": "cve:CVE-2026-144143",
       "type": "cve",
       "source": "NVD",
-      "cve_id": "CVE-2026-157905",
-      "status": "Received",
-      "published": "2026-12-22T16:24:12.860",
-      "last_modified": "2026-12-22T16:24:12.860",
+      "cve_id": "CVE-2026-144143",
+      "status": "Deferred",
+      "published": "2026-12-23T16:19:46.167",
+      "last_modified": "2026-12-23T16:19:46.337",
       "cvss": 7.1,
       "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:L",
       "cwe": [
-        "CWE-400"
+        "CWE-79"
       ],
       "cpes": [],
-      "description": "PiGallery2 1.8.5 before 4.0.0 contains an uncontrolled resource consumption vulnerability in SearchManager.flattenSameOfQueries() that expands SOME_OF queries into every combination without limits. Authenticated LimitedGuest users, such as sharing-link guests, can send a crafted 1 KB SOME_OF query to /pgapi/search, /pgapi/gallery/random or /pgapi/gallery/zip to block the event loop and crash the server.",
+      "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in mdempfle Advanced iFrame advanced-iframe allows Reflected XSS.This issue affects Advanced iFrame: from n/a through 2026.5.",
       "exploited": [],
       "references": [
-        "https://github.com/bpatrik/pigallery2/blob/3.8.0/src/backend/model/database/SearchManager.ts#L1186-L1260",
-        "https://github.com/bpatrik/pigallery2/blob/3.8.0/src/backend/routes/GalleryRouter.ts#L253-L262",
-        "https://github.com/bpatrik/pigallery2/commit/609cb71e28731d79d21f963d3627f5b01e463ee6",
-        "https://github.com/bpatrik/pigallery2/releases/tag/4.0.0",
-        "https://github.com/bpatrik/pigallery2/security/advisories/GHSA-5246-qr59-66w8",
-        "https://www.vulncheck.com/advisories/pigallery2-1.8.5-before-4.0.0-resource-exhaustion-via-some-of-search-query-flattening"
+        "https://patchstack.com/database/wordpress/plugin/advanced-iframe/vulnerability/wordpress-advanced-iframe-plugin-2026-5-cross-site-scripting-xss-vulnerability?_s_id=cve"
       ],
-      "fetched": "2026-12-22T16:31:23Z"
+      "fetched": "2026-12-23T16:31:36Z"
+    },
+    {
+      "id": "cve:CVE-2026-152362",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-152362",
+      "status": "Deferred",
+      "published": "2026-12-23T16:19:46.890",
+      "last_modified": "2026-12-23T16:19:47.050",
+      "cvss": 7.1,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:L",
+      "cwe": [
+        "CWE-79"
+      ],
+      "cpes": [],
+      "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Oleksandr Lysyi Debug Log Viewer debug-log-viewer allows Stored XSS.This issue affects Debug Log Viewer: from n/a through 2.5.3.",
+      "exploited": [],
+      "references": [
+        "https://patchstack.com/database/wordpress/plugin/debug-log-viewer/vulnerability/wordpress-debug-log-viewer-plugin-2-5-3-cross-site-scripting-xss-vulnerability?_s_id=cve"
+      ],
+      "fetched": "2026-12-23T16:31:36Z"
+    },
+    {
+      "id": "cve:CVE-2026-19497",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-19497",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-23T16:19:52.757",
+      "last_modified": "2026-12-23T16:19:52.903",
+      "cvss": 7.1,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:L/A:N",
+      "cwe": [
+        "CWE-611"
+      ],
+      "cpes": [],
+      "description": "IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 and IBM Verify Identity Access 11.0 through 11.0.3.2 Interim Fix 001 Appliance could allow a remote authenticated attacker to obtain sensitive information due to an XML external entity (XXE) injection vulnerability.",
+      "exploited": [],
+      "references": [
+        "https://www.ibm.com/support/pages/node/7301977"
+      ],
+      "fetched": "2026-12-23T16:31:36Z"
     },
     {
       "id": "cve:CVE-2026-155270",
@@ -13215,31 +13006,98 @@
       "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
-      "id": "cve:CVE-2026-157934",
+      "id": "cve:CVE-2026-127990",
       "type": "cve",
       "source": "NVD",
-      "cve_id": "CVE-2026-157934",
-      "status": "Received",
-      "published": "2026-12-22T16:24:23.613",
-      "last_modified": "2026-12-22T16:24:23.613",
+      "cve_id": "CVE-2026-127990",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:20:52.820",
+      "last_modified": "2026-12-23T16:25:23.683",
       "cvss": 7.0,
       "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:N/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
       "cwe": [
-        "CWE-89"
+        "CWE-416"
       ],
-      "cpes": [],
-      "description": "Lago 0.52.0-beta before 1.52.0 contains an sql injection vulnerability in PostgresStore#presence_condition that allows authenticated organization administrators to inject SQL through the billable metric field_name. Attackers can set a field_name containing a single quote so usage aggregation runs injected SQL, enabling blind reads of other organizations' billing data and query delays.",
+      "cpes": [
+        "microsoft:windows_11_24h2",
+        "microsoft:windows_11_25h2",
+        "microsoft:windows_11_26h1",
+        "microsoft:windows_11_26h2",
+        "microsoft:windows_server_2025"
+      ],
+      "description": "Use after free in Windows Kernel allows an authorized attacker to elevate privileges locally.",
       "exploited": [],
       "references": [
-        "https://github.com/getlago/lago-api/blob/v1.51.0/app/services/events/stores/postgres_store.rb#L17",
-        "https://github.com/getlago/lago-api/blob/v1.51.0/app/services/events/stores/postgres_store.rb#L507-L509",
-        "https://github.com/getlago/lago-api/commit/e17c11f7501308e7c4243ceb7589c59fd439d959",
-        "https://github.com/getlago/lago-api/pull/6120",
-        "https://github.com/getlago/lago-api/releases/tag/v1.52.0",
-        "https://www.vulncheck.com/advisories/lago-0.52.0-beta-before-1.52.0-sql-injection-via-billable-metric-field-name"
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-127990"
       ],
-      "fetched": "2026-12-22T16:31:23Z"
+      "fetched": "2026-12-23T16:31:36Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-127991",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-127991",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:20:53.000",
+      "last_modified": "2026-12-23T16:21:44.803",
+      "cvss": 7.0,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-416"
+      ],
+      "cpes": [
+        "microsoft:windows_11_24h2",
+        "microsoft:windows_11_25h2",
+        "microsoft:windows_11_26h1",
+        "microsoft:windows_11_26h2",
+        "microsoft:windows_server_2025"
+      ],
+      "description": "Use after free in Windows Kernel allows an authorized attacker to elevate privileges locally.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-127991"
+      ],
+      "fetched": "2026-12-23T16:31:36Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-127992",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-127992",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:20:54.470",
+      "last_modified": "2026-12-23T16:20:49.347",
+      "cvss": 7.0,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-787"
+      ],
+      "cpes": [
+        "microsoft:windows_10_1607",
+        "microsoft:windows_10_1809",
+        "microsoft:windows_10_21h2",
+        "microsoft:windows_10_22h2",
+        "microsoft:windows_11_24h2",
+        "microsoft:windows_11_25h2",
+        "microsoft:windows_11_26h1",
+        "microsoft:windows_11_26h2",
+        "microsoft:windows_server_2016",
+        "microsoft:windows_server_2019",
+        "microsoft:windows_server_2022",
+        "microsoft:windows_server_2025"
+      ],
+      "description": "Out-of-bounds write in Windows Fax and Scan Service allows an authorized attacker to elevate privileges locally.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-127992"
+      ],
+      "fetched": "2026-12-23T16:31:36Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
       "id": "cve:CVE-2026-127997",
@@ -14216,7 +14074,7 @@
   ],
   "counts": {
     "news": 37,
-    "cve": 513,
+    "cve": 509,
     "osv": 18
   },
   "briefings": []
