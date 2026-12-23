@@ -376,5 +376,34 @@
     ],
     "fetched": "2026-12-23T02:01:25Z",
     "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-134102",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-134102",
+    "status": "Analyzed",
+    "published": "2026-12-08T18:22:19.647",
+    "last_modified": "2026-12-23T02:08:15.273",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-122"
+    ],
+    "cpes": [
+      "microsoft:sql_server_2017",
+      "microsoft:sql_server_2019",
+      "microsoft:sql_server_2022",
+      "microsoft:sql_server_2025",
+      "microsoft:sql_server_integration_services"
+    ],
+    "description": "Heap-based buffer overflow in SQL Server allows an authorized attacker to elevate privileges over a network.",
+    "exploited": [],
+    "references": [
+      "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134102"
+    ],
+    "fetched": "2026-12-23T02:15:59Z",
+    "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
   }
 ]
