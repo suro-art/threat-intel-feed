@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T13:15:59Z",
+  "generated": "2026-12-23T13:31:23Z",
   "window_hours": 24,
   "news": [
     {
@@ -1894,32 +1894,29 @@
       "fetched": "2026-12-23T08:31:17Z"
     },
     {
-      "id": "cve:CVE-2026-156354",
+      "id": "cve:CVE-2026-158779",
       "type": "cve",
       "source": "NVD",
-      "cve_id": "CVE-2026-156354",
-      "status": "Deferred",
-      "published": "2026-12-22T13:19:22.483",
-      "last_modified": "2026-12-22T13:19:22.733",
+      "cve_id": "CVE-2026-158779",
+      "status": "Received",
+      "published": "2026-12-23T13:18:26.270",
+      "last_modified": "2026-12-23T13:18:26.270",
       "cvss": 9.3,
       "severity": "CRITICAL",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
       "cwe": [
-        "CWE-77",
-        "CWE-78"
+        "CWE-1392"
       ],
       "cpes": [],
-      "description": "A flaw has been found in D-Link DCS-933L 1.14.11. This affects the function landap_change_idpassword of the component lanconfig. This manipulation causes os command injection. The attack can be initiated remotely. The exploit has been published and may be used.",
+      "description": "Smart Gateways Smart Meter Gateway firmware through 2026120201 contains a default credentials vulnerability that allows unauthenticated remote attackers to gain administrative access through the web interface. Attackers can log in with the unchanged default admin:smartgateways credentials, which stay active after commissioning without enforced password changes, to take administrative control of the gateway.",
       "exploited": [],
       "references": [
-        "https://github.com/Zimo-666/cves/tree/main/d-link-dcs-933l/01-landap-change-idpassword-command-injection",
-        "https://vuldb.com/cve/CVE-2026-156354",
-        "https://vuldb.com/submit/1143707",
-        "https://vuldb.com/vuln/462212",
-        "https://vuldb.com/vuln/462212/cti",
-        "https://www.dlink.com/"
+        "https://www.smartgateways.nl",
+        "https://www.vulncheck.com/advisories/smart-gateways-smart-meter-gateway-through-2026120201-default-administrative-credentials",
+        "https://www.zeroscience.mk/#/advisories/ZSL-2026-6040",
+        "https://www.zeroscience.mk/codes/smartgateways_creds.txt"
       ],
-      "fetched": "2026-12-22T13:31:19Z"
+      "fetched": "2026-12-23T13:31:23Z"
     },
     {
       "id": "cve:CVE-2026-157272",
@@ -3570,6 +3567,94 @@
       "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
+      "id": "cve:CVE-2026-148811",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-148811",
+      "status": "Deferred",
+      "published": "2026-12-23T13:18:11.550",
+      "last_modified": "2026-12-23T13:18:11.797",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-352"
+      ],
+      "cpes": [],
+      "description": "Cross-Site Request Forgery (CSRF) vulnerability in Apselo Authorsy authorsy allows Cross Site Request Forgery.This issue affects Authorsy: from n/a before 1.0.9.",
+      "exploited": [],
+      "references": [
+        "https://patchstack.com/database/wordpress/plugin/authorsy/vulnerability/wordpress-authorsy-plugin-1-0-9-cross-site-request-forgery-csrf-vulnerability?_s_id=cve"
+      ],
+      "fetched": "2026-12-23T13:31:23Z"
+    },
+    {
+      "id": "cve:CVE-2026-152492",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-152492",
+      "status": "Deferred",
+      "published": "2026-12-23T13:18:16.517",
+      "last_modified": "2026-12-23T13:18:16.677",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-352"
+      ],
+      "cpes": [],
+      "description": "Cross-Site Request Forgery (CSRF) vulnerability in Aethonic Poptics poptics allows Cross Site Request Forgery.This issue affects Poptics: from n/a before 1.0.23.",
+      "exploited": [],
+      "references": [
+        "https://patchstack.com/database/wordpress/plugin/poptics/vulnerability/wordpress-poptics-plugin-1-0-23-cross-site-request-forgery-csrf-vulnerability?_s_id=cve"
+      ],
+      "fetched": "2026-12-23T13:31:23Z"
+    },
+    {
+      "id": "cve:CVE-2026-152493",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-152493",
+      "status": "Deferred",
+      "published": "2026-12-23T13:18:16.713",
+      "last_modified": "2026-12-23T13:18:16.877",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-352"
+      ],
+      "cpes": [],
+      "description": "Cross-Site Request Forgery (CSRF) vulnerability in axew3.com WP w3all phpBB wp-w3all-phpbb-integration allows Cross Site Request Forgery.This issue affects WP w3all phpBB: from n/a before 3.2.8.26.",
+      "exploited": [],
+      "references": [
+        "https://patchstack.com/database/wordpress/plugin/wp-w3all-phpbb-integration/vulnerability/wordpress-wp-w3all-phpbb-plugin-3-2-8-26-cross-site-request-forgery-csrf-vulnerability?_s_id=cve"
+      ],
+      "fetched": "2026-12-23T13:31:23Z"
+    },
+    {
+      "id": "cve:CVE-2026-152518",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-152518",
+      "status": "Deferred",
+      "published": "2026-12-23T13:18:17.870",
+      "last_modified": "2026-12-23T13:18:18.083",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-352"
+      ],
+      "cpes": [],
+      "description": "Cross-Site Request Forgery (CSRF) vulnerability in wpWax FormGent formgent allows Cross Site Request Forgery.This issue affects FormGent: from n/a before 1.12.7.",
+      "exploited": [],
+      "references": [
+        "https://patchstack.com/database/wordpress/plugin/formgent/vulnerability/wordpress-formgent-plugin-1-12-7-cross-site-request-forgery-csrf-vulnerability?_s_id=cve"
+      ],
+      "fetched": "2026-12-23T13:31:23Z"
+    },
+    {
       "id": "cve:CVE-2026-67470",
       "type": "cve",
       "source": "NVD",
@@ -4308,6 +4393,52 @@
         "https://www.vulncheck.com/advisories/valkey-search-1.1.0-through-1.3.0-denial-of-service-via-expression-operator-recursion"
       ],
       "fetched": "2026-12-23T12:31:21Z"
+    },
+    {
+      "id": "cve:CVE-2026-158716",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-158716",
+      "status": "Received",
+      "published": "2026-12-23T13:18:24.540",
+      "last_modified": "2026-12-23T13:18:24.540",
+      "cvss": 8.7,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:A/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-78"
+      ],
+      "cpes": [],
+      "description": "D-Link DIR-819 firmware 1.06B05 through 1.06B06 contains an OS command injection vulnerability in /cgi-bin/webupg where the cmd parameter is passed to popen(). Unauthenticated attackers can send a POST with name=shell, key=twmode, and a forged Referer header to execute arbitrary commands as root.",
+      "exploited": [],
+      "references": [
+        "https://supportannouncement.us.dlink.com/security/publication.aspx?name=SAP10489",
+        "https://www.vulncheck.com/advisories/d-link-dir-819-1-06b05-through-1-06b06-os-command-injection-via-webupg"
+      ],
+      "fetched": "2026-12-23T13:31:23Z"
+    },
+    {
+      "id": "cve:CVE-2026-158774",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-158774",
+      "status": "Received",
+      "published": "2026-12-23T13:18:25.700",
+      "last_modified": "2026-12-23T13:18:25.700",
+      "cvss": 8.7,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:A/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-306"
+      ],
+      "cpes": [],
+      "description": "D-Link DIR-819 firmware 1.06B05 through 1.06B06 contains a missing authentication vulnerability in the /start_telnet endpoint that allows unauthenticated attackers to enable telnet by removing the iptables rule blocking TCP port 23. Attackers who can reach the web interface can open the telnet service and log in with stock admin/admin credentials to obtain an interactive device shell.",
+      "exploited": [],
+      "references": [
+        "https://supportannouncement.us.dlink.com/security/publication.aspx?name=SAP10489",
+        "https://www.vulncheck.com/advisories/d-link-dir-819-1-06b05-through-1-06b06-missing-authentication-via-start-telnet"
+      ],
+      "fetched": "2026-12-23T13:31:23Z"
     },
     {
       "id": "cve:CVE-2026-130409",
@@ -5782,6 +5913,34 @@
       "fetched": "2026-12-23T09:31:21Z"
     },
     {
+      "id": "cve:CVE-2026-158533",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-158533",
+      "status": "Deferred",
+      "published": "2026-12-23T13:18:23.120",
+      "last_modified": "2026-12-23T13:18:23.357",
+      "cvss": 8.6,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-119",
+        "CWE-121"
+      ],
+      "cpes": [],
+      "description": "A vulnerability was identified in TOTOLINK N350RT 9.3.5u.6466_B20250825. This vulnerability affects the function setPasswordCfg of the file cstecgi.cgi. Such manipulation of the argument admpass leads to stack-based buffer overflow. The attack may be performed from remote. The exploit is publicly available and might be used.",
+      "exploited": [],
+      "references": [
+        "https://gist.github.com/wyxstarry/e7944e866dab268e0210024c4ef2c81b",
+        "https://vuldb.com/cve/CVE-2026-158533",
+        "https://vuldb.com/submit/1143768",
+        "https://vuldb.com/vuln/464259",
+        "https://vuldb.com/vuln/464259/cti",
+        "https://www.totolink.net/"
+      ],
+      "fetched": "2026-12-23T13:31:23Z"
+    },
+    {
       "id": "cve:CVE-2026-157300",
       "type": "cve",
       "source": "NVD",
@@ -6080,34 +6239,6 @@
         "https://lists.apache.org/thread.html/417vqkhwn3689o99dk28yscyyobkzw62"
       ],
       "fetched": "2026-12-23T09:31:21Z"
-    },
-    {
-      "id": "cve:CVE-2026-156339",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-156339",
-      "status": "Deferred",
-      "published": "2026-12-22T13:19:21.017",
-      "last_modified": "2026-12-22T13:19:21.277",
-      "cvss": 8.5,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-119",
-        "CWE-121"
-      ],
-      "cpes": [],
-      "description": "A vulnerability was found in TOTOLINK A950RG 4.1.2cu.5268_B20221104. This impacts the function setIPv6LanCfg.set_DhcpSParam in the library /lib/cste_modules/ipv6.so. Performing a manipulation of the argument interfacenameds results in stack-based buffer overflow. The attack can be initiated remotely. The exploit has been made public and could be used.",
-      "exploited": [],
-      "references": [
-        "https://github.com/doanmanhducz/TOTOLINK/blob/main/2026/A950RG/03-setIPv6LanCfg-interfacenameds-stack-overflow.md",
-        "https://vuldb.com/cve/CVE-2026-156339",
-        "https://vuldb.com/submit/1142100",
-        "https://vuldb.com/vuln/462142",
-        "https://vuldb.com/vuln/462142/cti",
-        "https://www.totolink.net/"
-      ],
-      "fetched": "2026-12-22T13:31:19Z"
     },
     {
       "id": "cve:CVE-2026-156254",
@@ -6757,52 +6888,29 @@
       "fetched": "2026-12-23T09:31:21Z"
     },
     {
-      "id": "cve:CVE-2026-156001",
+      "id": "cve:CVE-2026-76065",
       "type": "cve",
       "source": "NVD",
-      "cve_id": "CVE-2026-156001",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-20T21:16:32.270",
-      "last_modified": "2026-12-22T13:19:14.490",
-      "cvss": 8.2,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:H/A:N",
-      "cwe": [
-        "CWE-269"
-      ],
-      "cpes": [],
-      "description": "Source review identified limited cross-namespace access and resource-integrity concerns in Secure Sign Operator. Tenant-controlled component references can copy trust and identity configuration from other namespaces into tenant-readable objects, or cause writes to shared Trillian databases. Additional paths can delete named cluster RBAC objects or create monitoring resources beyond the tenant's direct authority.",
-      "exploited": [],
-      "references": [
-        "https://access.redhat.com/errata/RHSA-2026:119279",
-        "https://access.redhat.com/security/cve/CVE-2026-133354",
-        "https://access.redhat.com/security/cve/CVE-2026-156001",
-        "https://access.redhat.com/security/vulnerabilities/RHSB-2026-022",
-        "https://bugzilla.redhat.com/show_bug.cgi?id=2596859"
-      ],
-      "fetched": "2026-12-22T13:31:19Z"
-    },
-    {
-      "id": "cve:CVE-2026-147195",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-147195",
+      "cve_id": "CVE-2026-76065",
       "status": "Received",
-      "published": "2026-12-22T13:19:09.493",
-      "last_modified": "2026-12-22T13:19:09.493",
+      "published": "2026-12-23T13:18:26.820",
+      "last_modified": "2026-12-23T13:18:26.820",
       "cvss": 8.2,
       "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:N/AU:N/R:A/V:D/RE:L/U:Red",
+      "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
       "cwe": [
-        "CWE-20"
+        "CWE-170"
       ],
       "cpes": [],
-      "description": "Improper input validation in HTTP layer in Apache CouchDB 3.5.3 and below on all platforms allows an unauthenticated attacker to cause a denial of service for authenticated users via memory exhaustion.\nUsers are recommended to upgrade to version 3.5.4, which fixes this issue.",
+      "description": "NASA CryptoLib 1.2.2 through 1.5.2 contains an improper null termination vulnerability in the KMC crypto service client that allows out-of-bounds stack reads. Attackers controlling the KMC encrypt response can supply a metadata entry of 256 bytes or longer to leave the strncpy buffer unterminated and crash the process.",
       "exploited": [],
       "references": [
-        "https://lists.apache.org/thread/nf18nrf4bgfh774j12bwkdhnqmtm1zxz"
+        "https://github.com/nasa/CryptoLib/blob/v1.5.2/src/crypto/kmc/cryptography_interface_kmc_crypto_service.template.c#L1522-L1534",
+        "https://github.com/nasa/CryptoLib/blob/v1.5.2/src/crypto/kmc/cryptography_interface_kmc_crypto_service.template.c#L388-L400",
+        "https://github.com/nasa/CryptoLib/pull/571",
+        "https://www.vulncheck.com/advisories/nasa-cryptolib-1.2.2-through-1.5.2-out-of-bounds-read-via-kmc-metadata-buffer"
       ],
-      "fetched": "2026-12-22T13:31:19Z"
+      "fetched": "2026-12-23T13:31:23Z"
     },
     {
       "id": "cve:CVE-2026-157916",
@@ -7187,27 +7295,40 @@
       "fetched": "2026-12-23T06:31:19Z"
     },
     {
-      "id": "cve:CVE-2026-3122",
+      "id": "cve:CVE-2026-129192",
       "type": "cve",
       "source": "NVD",
-      "cve_id": "CVE-2026-3122",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-22T13:19:24.340",
-      "last_modified": "2026-12-22T13:19:24.527",
+      "cve_id": "CVE-2026-129192",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:21:11.253",
+      "last_modified": "2026-12-23T13:16:04.203",
       "cvss": 8.1,
       "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:L/I:H/A:L",
+      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
       "cwe": [
-        "CWE-502"
+        "CWE-122"
       ],
-      "cpes": [],
-      "description": "A flaw was found in odh-model-controller. This vulnerability allows a remote attacker to inject unexpected data into Kubernetes ConfigMaps. The `getModelData()` function, which fetches model metadata from the NVIDIA NIM API, does not properly validate the response. This lack of validation could lead to InferenceService reconcilers consuming untrusted data.",
+      "cpes": [
+        "microsoft:windows_10_1607",
+        "microsoft:windows_10_1809",
+        "microsoft:windows_10_21h2",
+        "microsoft:windows_10_22h2",
+        "microsoft:windows_11_24h2",
+        "microsoft:windows_11_25h2",
+        "microsoft:windows_11_26h1",
+        "microsoft:windows_11_26h2",
+        "microsoft:windows_server_2016",
+        "microsoft:windows_server_2019",
+        "microsoft:windows_server_2022",
+        "microsoft:windows_server_2025"
+      ],
+      "description": "Heap-based buffer overflow in Line Printer Daemon Service (LPD) allows an unauthorized attacker to execute code over a network.",
       "exploited": [],
       "references": [
-        "https://access.redhat.com/security/cve/CVE-2026-3122",
-        "https://bugzilla.redhat.com/show_bug.cgi?id=2442280"
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-129192"
       ],
-      "fetched": "2026-12-22T13:31:19Z"
+      "fetched": "2026-12-23T13:31:23Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
       "id": "cve:CVE-2026-47474",
@@ -7845,122 +7966,63 @@
       "changes": "416baaa9-dc9f-4396-8d5f-8c081fb06d67 CVE Modified: added Affected, Reference"
     },
     {
-      "id": "cve:CVE-2026-132203",
+      "id": "cve:CVE-2026-128185",
       "type": "cve",
       "source": "NVD",
-      "cve_id": "CVE-2026-132203",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-22T13:19:07.707",
-      "last_modified": "2026-12-22T13:19:07.917",
-      "cvss": 7.8,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:C/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-416"
-      ],
-      "cpes": [],
-      "description": "A flaw was found in QEMU's xHCI controller. A transfer completion write made by the controller itself — an MSI-X message or a DMA bounce-buffer write-back — can reach the Bridge Control register of the PCIe root port above it, triggering a secondary bus reset that runs synchronously inside the controller's own processing. The reset frees the endpoint and transfer state the interrupted code still uses, resulting in a use-after-free.",
-      "exploited": [],
-      "references": [
-        "https://access.redhat.com/security/cve/CVE-2026-132203",
-        "https://bugzilla.redhat.com/show_bug.cgi?id=2604778",
-        "https://gitlab.com/qemu-project/qemu/-/issues/4888"
-      ],
-      "fetched": "2026-12-22T13:31:19Z"
-    },
-    {
-      "id": "cve:CVE-2026-144214",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-144214",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-22T13:19:08.533",
-      "last_modified": "2026-12-22T13:19:08.750",
-      "cvss": 7.8,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:C/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-416"
-      ],
-      "cpes": [],
-      "description": "A flaw was found in QEMU's e1000 network device. In PHY loopback mode a transmitted frame is received synchronously, and the receive path writes the payload to a guest-chosen address. A privileged guest can point the receive descriptor at the PCIe root port's Slot Control register, which unplugs and frees the e1000 device while the receive path is still running, resulting in a use-after-free.",
-      "exploited": [],
-      "references": [
-        "https://access.redhat.com/security/cve/CVE-2026-144214",
-        "https://bugzilla.redhat.com/show_bug.cgi?id=2604777",
-        "https://gitlab.com/qemu-project/qemu/-/issues/4895"
-      ],
-      "fetched": "2026-12-22T13:31:19Z"
-    },
-    {
-      "id": "cve:CVE-2026-148665",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-148665",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-22T13:19:11.093",
-      "last_modified": "2026-12-22T13:19:11.267",
-      "cvss": 7.8,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:C/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-416"
-      ],
-      "cpes": [],
-      "description": "A flaw was found in QEMU's virtio-pci implementation. Virtio writes guest-chosen data to guest-chosen addresses as part of normal completion: writable descriptors are written back and the used ring is updated. A privileged guest can point either at the Slot Control register of the PCIe root port the device sits behind; with native hot-unplug, QEMU unrealizes the device synchronously from inside the code still servicing it, and the completion path then uses freed state, resulting in a use-after-free. This defect class has been used in a publicly demonstrated guest-to-host escape.",
-      "exploited": [],
-      "references": [
-        "https://access.redhat.com/security/cve/CVE-2026-148665",
-        "https://bugzilla.redhat.com/show_bug.cgi?id=2604779",
-        "https://gitlab.com/qemu-project/qemu/-/issues/5077"
-      ],
-      "fetched": "2026-12-22T13:31:19Z"
-    },
-    {
-      "id": "cve:CVE-2026-154959",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-154959",
-      "status": "Received",
-      "published": "2026-12-22T13:19:12.647",
-      "last_modified": "2026-12-22T13:19:12.647",
+      "cve_id": "CVE-2026-128185",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:21:01.513",
+      "last_modified": "2026-12-23T13:23:25.463",
       "cvss": 7.8,
       "severity": "HIGH",
       "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
       "cwe": [
-        "CWE-250"
+        "CWE-843"
       ],
-      "cpes": [],
-      "description": "Improper privilege management in the TeamViewer Remote, Tensor, and ONE Full Client and Host for Linux prior to version 15.85.6 allows a local unprivileged attacker to escalate privileges to root via an attacker-controlled D-Bus session address due to incomplete privilege dropping in the teamviewerd service.",
+      "cpes": [
+        "microsoft:windows_10_1607",
+        "microsoft:windows_10_1809",
+        "microsoft:windows_10_21h2",
+        "microsoft:windows_10_22h2",
+        "microsoft:windows_11_24h2",
+        "microsoft:windows_11_25h2",
+        "microsoft:windows_11_26h1",
+        "microsoft:windows_11_26h2",
+        "microsoft:windows_server_2016",
+        "microsoft:windows_server_2019",
+        "microsoft:windows_server_2022",
+        "microsoft:windows_server_2025"
+      ],
+      "description": "Access of resource using incompatible type ('type confusion') in Windows Universal Disk Format File System Driver (UDFS) allows an authorized attacker to elevate privileges locally.",
       "exploited": [],
       "references": [
-        "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1020/"
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-128185"
       ],
-      "fetched": "2026-12-22T13:31:19Z"
+      "fetched": "2026-12-23T13:31:23Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
-      "id": "cve:CVE-2026-157256",
+      "id": "cve:CVE-2026-155801",
       "type": "cve",
       "source": "NVD",
-      "cve_id": "CVE-2026-157256",
+      "cve_id": "CVE-2026-155801",
       "status": "Awaiting Analysis",
-      "published": "2026-12-22T13:19:24.123",
-      "last_modified": "2026-12-22T13:19:24.283",
+      "published": "2026-12-23T13:18:19.800",
+      "last_modified": "2026-12-23T13:18:19.993",
       "cvss": 7.8,
       "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:C/C:H/I:H/A:H",
+      "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
       "cwe": [
-        "CWE-416"
+        "CWE-94"
       ],
       "cpes": [],
-      "description": "A flaw was found in QEMU's virtio-gpu device. While the device processes a command, a privileged guest can point the command's device-writable response buffer at the ECAM address of the root port's Bridge Control register. On completion, the bounce-buffer write-back writes the guest-chosen response byte into PCI configuration space, setting Secondary Bus Reset; the reset reaches virtio-gpu synchronously, nested inside the completion, and frees the in-flight command the outer call stack is still completing. The unwind then uses and frees the command again, resulting in a heap use-after-free (read and write) and double frees. This issue provided the write primitive of a publicly demonstrated guest-to-host escape.",
+      "description": "A flaw was found in Emacs. When opening a spreadsheet in Simple Emacs Spreadsheet (SES) mode, non-standard cell names are processed without proper input validation. An attacker could trick a user into opening a specially crafted spreadsheet file, resulting in arbitrary code execution with the privileges of the victim user.",
       "exploited": [],
       "references": [
-        "https://access.redhat.com/security/cve/CVE-2026-157256",
-        "https://bugzilla.redhat.com/show_bug.cgi?id=2604780",
-        "https://gitlab.com/qemu-project/qemu/-/issues/4889"
+        "https://access.redhat.com/security/cve/CVE-2026-155801",
+        "https://bugzilla.redhat.com/show_bug.cgi?id=2604135"
       ],
-      "fetched": "2026-12-22T13:31:19Z"
+      "fetched": "2026-12-23T13:31:23Z"
     },
     {
       "id": "cve:CVE-2026-125527",
@@ -9362,75 +9424,6 @@
       "fetched": "2026-12-23T06:31:19Z"
     },
     {
-      "id": "cve:CVE-2026-151211",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-151211",
-      "status": "Received",
-      "published": "2026-12-22T13:19:11.330",
-      "last_modified": "2026-12-22T13:19:11.330",
-      "cvss": 7.7,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:N/SC:H/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-918"
-      ],
-      "cpes": [],
-      "description": "Sylius MCP Server Plugin is vulnerable to Server-Side Request Forgery (SSRF) in its MCP endpoint. The plugin builds the Sylius Shop API address from the Host header of incoming requests and follows returned image URLs without restricting the destination. An unauthenticated remote attacker can make the server send requests to a destination of their choice and read the responses, leading to disclosure of information from internal systems. With the default settings the attacker chooses the port on local host names (localhost, 127.0.0.1, [::1]). When the allowed hosts check is disabled or a forwarded host header is trusted, the attacker chooses any host, including other containers and metadata endpoints.\n\n\nThis issue was fixed in version 0.4.0.",
-      "exploited": [],
-      "references": [
-        "https://cert.pl/posts/2026/12/CVE-2026-144751",
-        "https://github.com/Sylius/McpServerPlugin/security/advisories/GHSA-2rxv-w6fp-7rw6"
-      ],
-      "fetched": "2026-12-22T13:31:19Z"
-    },
-    {
-      "id": "cve:CVE-2026-151215",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-151215",
-      "status": "Received",
-      "published": "2026-12-22T13:19:11.957",
-      "last_modified": "2026-12-22T13:19:11.957",
-      "cvss": 7.7,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-89"
-      ],
-      "cpes": [],
-      "description": "SyliusGridBundle is vulnerable to SQL injection in its Doctrine DBAL grid driver. The driver builds IN and NOT IN conditions by putting filter values from the request directly into the SQL text instead of binding them as parameters. An attacker who can open a grid using this driver (or anyone, if such a grid is on a page that needs no sign-in) can change the SQL query with a crafted request and read data from any table the database user can access; where the database allows multiple statements, they can also modify or delete data or run expensive queries. Only applications that define their own grids on the doctrine/dbal driver are affected; the grids shipped with Sylius use the Doctrine ORM driver, which is not affected.\n\n\nThis issue was fixed in versions 1.16.3 and 1.17.0-ALPHA.2. Lines below 1.16 did not receive the fix.",
-      "exploited": [],
-      "references": [
-        "https://cert.pl/posts/2026/12/CVE-2026-144751",
-        "https://github.com/Sylius/SyliusGridBundle/security/advisories/GHSA-f4h6-ggp5-gfm4"
-      ],
-      "fetched": "2026-12-22T13:31:19Z"
-    },
-    {
-      "id": "cve:CVE-2026-3123",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-3123",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-22T13:19:24.570",
-      "last_modified": "2026-12-22T13:19:24.750",
-      "cvss": 7.7,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:N/A:N",
-      "cwe": [
-        "CWE-266"
-      ],
-      "cpes": [],
-      "description": "A flaw was found in TrustyAI LMEvalJob. This vulnerability allows a user with standard edit permissions in any namespace to bypass security policies by creating an LMEvalJob that references a malicious git repository. When `permitOnline: allow` is set, the system fails to enforce the `permitCodeExecution: deny` policy, leading to the unconditional execution of arbitrary Python code from the repository. This can result in the unauthorized disclosure of sensitive information, such as mounted secrets and the pod's Kubernetes ServiceAccount token.",
-      "exploited": [],
-      "references": [
-        "https://access.redhat.com/security/cve/CVE-2026-3123",
-        "https://bugzilla.redhat.com/show_bug.cgi?id=2442283"
-      ],
-      "fetched": "2026-12-22T13:31:19Z"
-    },
-    {
       "id": "cve:CVE-2026-157291",
       "type": "cve",
       "source": "NVD",
@@ -10469,51 +10462,40 @@
       "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
-      "id": "cve:CVE-2026-125632",
+      "id": "cve:CVE-2026-128183",
       "type": "cve",
       "source": "NVD",
-      "cve_id": "CVE-2026-125632",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-22T13:19:07.403",
-      "last_modified": "2026-12-22T13:19:07.650",
+      "cve_id": "CVE-2026-128183",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:21:01.090",
+      "last_modified": "2026-12-23T13:25:50.197",
       "cvss": 7.5,
       "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
       "cwe": [
-        "CWE-126"
+        "CWE-706"
       ],
-      "cpes": [],
-      "description": "A **heap-based buffer over-read** vulnerability has been found in the _svcctl_QueryServiceStatusEx function in srv_svcctl_nt.c of the svcctl service in the **Samba** package. The server stores the service status in a short internal buffer, and the reply sends the full length the client requested from that buffer. A network attacker or user can connect to the server without an account and request the status of a built-in service. When that request asks for more than 36 bytes, up to 8192 bytes, the reply includes the service status and a limited amount of other memory from the process that handled the request. This discloses that memory to the attacker which may include sensitive data.",
+      "cpes": [
+        "microsoft:windows_10_1607",
+        "microsoft:windows_10_1809",
+        "microsoft:windows_10_21h2",
+        "microsoft:windows_10_22h2",
+        "microsoft:windows_11_24h2",
+        "microsoft:windows_11_25h2",
+        "microsoft:windows_11_26h1",
+        "microsoft:windows_11_26h2",
+        "microsoft:windows_server_2016",
+        "microsoft:windows_server_2019",
+        "microsoft:windows_server_2022",
+        "microsoft:windows_server_2025"
+      ],
+      "description": "Improper authorization in Windows IIS allows an authorized attacker to perform tampering over a network.",
       "exploited": [],
       "references": [
-        "https://access.redhat.com/security/cve/CVE-2026-125632",
-        "https://bugzilla.redhat.com/show_bug.cgi?id=2600774",
-        "https://bugzilla.samba.org/show_bug.cgi?id=16247",
-        "https://www.samba.org/samba/security/CVE-2026-125632.html"
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-128183"
       ],
-      "fetched": "2026-12-22T13:31:19Z"
-    },
-    {
-      "id": "cve:CVE-2026-137819",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-137819",
-      "status": "Received",
-      "published": "2026-12-22T13:19:07.973",
-      "last_modified": "2026-12-22T13:19:07.973",
-      "cvss": 7.5,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
-      "cwe": [
-        "CWE-306"
-      ],
-      "cpes": [],
-      "description": "Missing authentication for critical function vulnerability in Yordam Bilişim Teknoloji Dan. Eğit. Ve Elekt. Sist. San. Tic. A.Ş. Yordam Kütüphane Otomasyonu allows Accessing Functionality Not Properly Constrained by ACLs.\n\nThis issue affects Yordam Kütüphane Otomasyonu: from 22.1 before 22.5.",
-      "exploited": [],
-      "references": [
-        "https://siberguvenlik.gov.tr/guvenlik-bildirimleri/detay/tr-26-1800"
-      ],
-      "fetched": "2026-12-22T13:31:19Z"
+      "fetched": "2026-12-23T13:31:23Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
       "id": "cve:CVE-2026-111483",
@@ -11882,29 +11864,6 @@
       "fetched": "2026-12-23T07:31:34Z"
     },
     {
-      "id": "cve:CVE-2026-151213",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-151213",
-      "status": "Received",
-      "published": "2026-12-22T13:19:11.653",
-      "last_modified": "2026-12-22T13:19:11.653",
-      "cvss": 7.4,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:A/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-601"
-      ],
-      "cpes": [],
-      "description": "Sylius Admin MCP Server Plugin is vulnerable to Open Redirect in its OAuth authorization flow. The  public OAuth Dynamic Client Registration endpoint accepts any HTTPS redirect URI without validation. An unauthenticated attacker can register a client with a redirect URI under their control and get an administrator with the ROLE_API_ACCESS role into opening an authorization link and approving it. The attacker then receives the authorization code and can exchange it for access and refresh tokens that act as that administrator, gaining read and write access to the Admin API.\n\n\nThis issue was fixed in version 0.2.2.",
-      "exploited": [],
-      "references": [
-        "https://cert.pl/posts/2026/12/CVE-2026-144751",
-        "https://github.com/Sylius/AdminMcpServerPlugin/security/advisories/GHSA-5hcf-2vp2-2w46"
-      ],
-      "fetched": "2026-12-22T13:31:19Z"
-    },
-    {
       "id": "cve:CVE-2026-143888",
       "type": "cve",
       "source": "NVD",
@@ -13082,6 +13041,142 @@
       "fetched": "2026-12-23T12:31:21Z"
     },
     {
+      "id": "cve:CVE-2026-152343",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-152343",
+      "status": "Deferred",
+      "published": "2026-12-23T13:18:15.970",
+      "last_modified": "2026-12-23T13:18:16.130",
+      "cvss": 7.1,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:L",
+      "cwe": [
+        "CWE-79"
+      ],
+      "cpes": [],
+      "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Serhii Pasyuk Gmedia Photo Gallery grand-media allows Reflected XSS.This issue affects Gmedia Photo Gallery: from n/a before 1.25.6.",
+      "exploited": [],
+      "references": [
+        "https://patchstack.com/database/wordpress/plugin/grand-media/vulnerability/wordpress-gmedia-photo-gallery-plugin-1-25-6-cross-site-scripting-xss-vulnerability?_s_id=cve"
+      ],
+      "fetched": "2026-12-23T13:31:23Z"
+    },
+    {
+      "id": "cve:CVE-2026-152476",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-152476",
+      "status": "Deferred",
+      "published": "2026-12-23T13:18:16.320",
+      "last_modified": "2026-12-23T13:18:16.483",
+      "cvss": 7.1,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:L",
+      "cwe": [
+        "CWE-79"
+      ],
+      "cpes": [],
+      "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Datasolution Colissimo Officiel : Méthodes de livraison pour WooCommerce colissimo-shipping-methods-for-woocommerce allows Reflected XSS.This issue affects Colissimo Officiel : Méthodes de livraison pour WooCommerce: from n/a before 3.2.2.",
+      "exploited": [],
+      "references": [
+        "https://patchstack.com/database/wordpress/plugin/colissimo-shipping-methods-for-woocommerce/vulnerability/wordpress-colissimo-officiel-methodes-de-livraison-pour-woocommerce-plugin-3-2-2-cross-site-scripting-xss-vulnerability?_s_id=cve"
+      ],
+      "fetched": "2026-12-23T13:31:23Z"
+    },
+    {
+      "id": "cve:CVE-2026-152505",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-152505",
+      "status": "Deferred",
+      "published": "2026-12-23T13:18:17.123",
+      "last_modified": "2026-12-23T13:18:17.280",
+      "cvss": 7.1,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:L",
+      "cwe": [
+        "CWE-79"
+      ],
+      "cpes": [],
+      "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in grooni Groovy Menu groovy-menu-free allows Reflected XSS.This issue affects Groovy Menu: from n/a before 1.4.11.",
+      "exploited": [],
+      "references": [
+        "https://patchstack.com/database/wordpress/plugin/groovy-menu-free/vulnerability/wordpress-groovy-menu-plugin-1-4-11-cross-site-scripting-xss-vulnerability?_s_id=cve"
+      ],
+      "fetched": "2026-12-23T13:31:23Z"
+    },
+    {
+      "id": "cve:CVE-2026-152508",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-152508",
+      "status": "Deferred",
+      "published": "2026-12-23T13:18:17.313",
+      "last_modified": "2026-12-23T13:18:17.487",
+      "cvss": 7.1,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:L",
+      "cwe": [
+        "CWE-79"
+      ],
+      "cpes": [],
+      "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Ashan Perera EventON eventon-lite allows Stored XSS.This issue affects EventON: from n/a before 2.6.2.",
+      "exploited": [],
+      "references": [
+        "https://patchstack.com/database/wordpress/plugin/eventon-lite/vulnerability/wordpress-eventon-plugin-2-6-2-cross-site-scripting-xss-vulnerability?_s_id=cve"
+      ],
+      "fetched": "2026-12-23T13:31:23Z"
+    },
+    {
+      "id": "cve:CVE-2026-152537",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-152537",
+      "status": "Deferred",
+      "published": "2026-12-23T13:18:18.610",
+      "last_modified": "2026-12-23T13:18:18.823",
+      "cvss": 7.1,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:L",
+      "cwe": [
+        "CWE-79"
+      ],
+      "cpes": [],
+      "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in ConversLabs WPSubscription subscription allows Reflected XSS.This issue affects WPSubscription: from n/a before 2.6.4.",
+      "exploited": [],
+      "references": [
+        "https://patchstack.com/database/wordpress/plugin/subscription/vulnerability/wordpress-wpsubscription-plugin-2-6-4-cross-site-scripting-xss-vulnerability?_s_id=cve"
+      ],
+      "fetched": "2026-12-23T13:31:23Z"
+    },
+    {
+      "id": "cve:CVE-2026-158193",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-158193",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-23T13:18:22.180",
+      "last_modified": "2026-12-23T13:18:22.357",
+      "cvss": 7.1,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:L",
+      "cwe": [
+        "CWE-269"
+      ],
+      "cpes": [],
+      "description": "Source review identified potential management-credential disclosure in Hawtio Operator. The controller can generate a Jolokia client certificate and copy its private key into the namespace of a tenant-created Hawtio resource. A tenant able to read that Secret may authenticate to services trusting the certificate. Legacy API versions may also allow a requester annotation to bypass a custom-host authorization check.",
+      "exploited": [],
+      "references": [
+        "https://access.redhat.com/kb/7151517",
+        "https://access.redhat.com/security/cve/CVE-2026-133354",
+        "https://access.redhat.com/security/cve/CVE-2026-158193",
+        "https://access.redhat.com/security/vulnerabilities/RHSB-2026-022",
+        "https://bugzilla.redhat.com/show_bug.cgi?id=2596823"
+      ],
+      "fetched": "2026-12-23T13:31:23Z"
+    },
+    {
       "id": "cve:CVE-2026-157267",
       "type": "cve",
       "source": "NVD",
@@ -13813,26 +13908,33 @@
       "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
-      "id": "cve:CVE-2026-154958",
+      "id": "cve:CVE-2026-128319",
       "type": "cve",
       "source": "NVD",
-      "cve_id": "CVE-2026-154958",
-      "status": "Received",
-      "published": "2026-12-22T13:19:12.450",
-      "last_modified": "2026-12-22T13:19:12.450",
+      "cve_id": "CVE-2026-128319",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:21:10.877",
+      "last_modified": "2026-12-23T13:17:15.027",
       "cvss": 7.0,
       "severity": "HIGH",
       "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
       "cwe": [
-        "CWE-347"
+        "CWE-923"
       ],
-      "cpes": [],
-      "description": "Missing signature verification of the crashpad_handler.exe helper executable in the TeamViewer Full Client and Host for Windows of TeamViewer Remote, Tensor and ONE prior to version 15.85.6 may allow a local, low-privileged attacker to escalate privileges. Exploitation requires placing a malicious executable in an attacker-writable custom installation directory before installation and having it subsequently launched by an elevated TeamViewer process.",
+      "cpes": [
+        "microsoft:windows_11_24h2",
+        "microsoft:windows_11_25h2",
+        "microsoft:windows_11_26h1",
+        "microsoft:windows_11_26h2",
+        "microsoft:windows_server_2025"
+      ],
+      "description": "Improper restriction of communication channel to intended endpoints in Windows Failover Cluster allows an authorized attacker to elevate privileges locally.",
       "exploited": [],
       "references": [
-        "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1020/"
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-128319"
       ],
-      "fetched": "2026-12-22T13:31:19Z"
+      "fetched": "2026-12-23T13:31:23Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
       "id": "cve:CVE-2026-125526",
@@ -15089,7 +15191,7 @@
   ],
   "counts": {
     "news": 76,
-    "cve": 518,
+    "cve": 521,
     "osv": 18
   },
   "briefings": []
