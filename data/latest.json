@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T19:16:19Z",
+  "generated": "2026-12-23T19:31:15Z",
   "window_hours": 24,
   "news": [
     {
@@ -1640,6 +1640,30 @@
       "fetched": "2026-12-23T19:16:19Z"
     },
     {
+      "id": "cve:CVE-2026-155818",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-155818",
+      "status": "Received",
+      "published": "2026-12-23T19:18:10.250",
+      "last_modified": "2026-12-23T19:18:10.250",
+      "cvss": 9.3,
+      "severity": "CRITICAL",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-78"
+      ],
+      "cpes": [],
+      "description": "Zbtlink WG3526 firmware 26.08.08 and Zbtlink Z8103AX firmware 26.08.06 contain an unauthenticated OS command injection in the set_wifi_client operation of the /cgi-bin/webapi CGI interface. The handler inserts the request's macaddr parameter into an awk program without sanitization while handling a request that fails access token validation, so a crafted macaddr value that injects an awk system() call is executed before the access token error is returned. A remote unauthenticated attacker can send a single crafted request to execute arbitrary commands as root, with no credentials, session, or token. Sekoia has observed exploitation attempts against this endpoint since late November.",
+      "exploited": [],
+      "references": [
+        "https://www.vulncheck.com/advisories/zbtlink-wg3526-and-z8103ax-webapi-set-wifi-client-unauthenticated-command-injection",
+        "https://www.zbtlink.com/products/wg3526-smart-wifi-wireless-router-4g-dual-band-gigabit-long-range-router-with-sim-card",
+        "https://www.zbtlink.com/products/z8103ax-outdoor-2975mbps-wifi-6-waterproof-router"
+      ],
+      "fetched": "2026-12-23T19:31:15Z"
+    },
+    {
       "id": "cve:CVE-2026-149110",
       "type": "cve",
       "source": "NVD",
@@ -2314,6 +2338,32 @@
         "https://www.ibm.com/support/pages/node/7301977"
       ],
       "fetched": "2026-12-23T16:31:36Z"
+    },
+    {
+      "id": "cve:CVE-2026-52728",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-52728",
+      "status": "Received",
+      "published": "2026-12-23T19:18:30.897",
+      "last_modified": "2026-12-23T19:18:30.897",
+      "cvss": 8.9,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:H/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-78",
+        "CWE-94"
+      ],
+      "cpes": [],
+      "description": "GenericObject is a plugin for GLPI that lets users define and manage custom asset types. In versions 2.12.0 through 2.14.14, the GLPI GenericObject plugin incorporates a custom object type's name into generated PHP locale code without safely handling it as data. An authenticated user with permission to update object types can inject PHP that executes on the server. The injection occurs during locale-file generation after a custom type is renamed. Version 2.14.15 fixes the issue.",
+      "exploited": [],
+      "references": [
+        "https://github.com/pluginsGLPI/genericobject/blob/2.14.15/CHANGELOG.md",
+        "https://github.com/pluginsGLPI/genericobject/commit/0da1bdac3a087d1562863936b8886f4bcaea51c6",
+        "https://github.com/pluginsGLPI/genericobject/releases/tag/2.14.15",
+        "https://github.com/pluginsGLPI/genericobject/security/advisories/GHSA-6r3j-74pf-v7q5"
+      ],
+      "fetched": "2026-12-23T19:31:15Z"
     },
     {
       "id": "cve:CVE-2026-158286",
@@ -3872,6 +3922,30 @@
       "fetched": "2026-12-23T18:31:36Z"
     },
     {
+      "id": "cve:CVE-2026-159003",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-159003",
+      "status": "Received",
+      "published": "2026-12-23T19:18:30.227",
+      "last_modified": "2026-12-23T19:18:30.227",
+      "cvss": 8.7,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:H/UI:P/VC:H/VI:H/VA:L/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-88"
+      ],
+      "cpes": [],
+      "description": "Uptime Kuma is an open source, self-hosted monitoring tool. In versions 1.0.6 through 2.5.7, the Apprise notification provider does not separate the user-supplied appriseURL value from command-line options. On installations with Apprise available, an authenticated user who can test notifications can cause the server to make requests to attacker-selected destinations. Code execution with the Uptime Kuma service account’s privileges is also possible if the attacker can separately place files that Apprise can load. This issue is fixed in version 2.5.8.",
+      "exploited": [],
+      "references": [
+        "https://github.com/louislam/uptime-kuma/commit/74610bd5d8a2ec5ed0dc80d17ed25606a1be1935",
+        "https://github.com/louislam/uptime-kuma/releases/tag/2.5.8",
+        "https://github.com/louislam/uptime-kuma/security/advisories/GHSA-v2p3-6f5h-6hhf"
+      ],
+      "fetched": "2026-12-23T19:31:15Z"
+    },
+    {
       "id": "cve:CVE-2026-77208",
       "type": "cve",
       "source": "NVD",
@@ -4949,6 +5023,30 @@
       "fetched": "2026-12-23T17:31:17Z"
     },
     {
+      "id": "cve:CVE-2026-155258",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-155258",
+      "status": "Received",
+      "published": "2026-12-23T19:18:09.227",
+      "last_modified": "2026-12-23T19:18:09.227",
+      "cvss": 8.5,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:A/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-78"
+      ],
+      "cpes": [],
+      "description": "Affected Tapo robot vacuums contain an OS command injection vulnerability in the voice package configuration functionality. Improper validation of a user-controlled parameter may allow an authenticated attacker to execute arbitrary system commands with root privileges. \n\n\n\nSuccessful exploitation may result in unauthorized device control, disclosure of sensitive information, or modification of device functionality.",
+      "exploited": [],
+      "references": [
+        "https://www.tp-link.com/en/support/download/",
+        "https://www.tp-link.com/us/support/download/",
+        "https://www.tp-link.com/us/support/faq/5449/"
+      ],
+      "fetched": "2026-12-23T19:31:15Z"
+    },
+    {
       "id": "cve:CVE-2026-156337",
       "type": "cve",
       "source": "NVD",
@@ -5377,6 +5475,28 @@
         "https://github.com/appneta/tcpreplay/security/advisories/GHSA-2wmf-4p77-784q"
       ],
       "fetched": "2026-12-23T18:31:36Z"
+    },
+    {
+      "id": "cve:CVE-2026-158119",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-158119",
+      "status": "Received",
+      "published": "2026-12-23T19:18:17.167",
+      "last_modified": "2026-12-23T19:18:17.167",
+      "cvss": 8.4,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:A/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-94"
+      ],
+      "cpes": [],
+      "description": "A code injection weakness in the query parsing of MongoDB Compass allows specially crafted query text to bypass input validation. A party who induces a user to paste such text into the application, or who can write content to a database collection for which the user requests AI-assisted query generation, may cause arbitrary code to run on the user's workstation with that user's privileges, which may result in unintended disclosure or modification of data and loss of availability of local resources. In more recent affected versions, this code is confined to an isolated component, which limits the impact. No privileges are required, but user interaction is necessary.",
+      "exploited": [],
+      "references": [
+        "https://jira.mongodb.org/browse/COMPASS-11512"
+      ],
+      "fetched": "2026-12-23T19:31:15Z"
     },
     {
       "id": "cve:CVE-2026-157961",
@@ -7484,6 +7604,34 @@
         "https://www.vulncheck.com/advisories/rowboat-before-0.7.0-command-allowlist-bypass-via-separator"
       ],
       "fetched": "2026-12-23T17:31:17Z"
+    },
+    {
+      "id": "cve:CVE-2026-158553",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-158553",
+      "status": "Deferred",
+      "published": "2026-12-23T19:18:24.550",
+      "last_modified": "2026-12-23T19:18:24.807",
+      "cvss": 7.7,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-400",
+        "CWE-772"
+      ],
+      "cpes": [],
+      "description": "A vulnerability was found in Open5GS 2.6.6/2.7.7/2.8.0. This issue affects the function ogs_pfcp_parse_msg of the file lib/pfcp/message.c of the component PFCP Message Parser. The manipulation results in missing release of resource. The attack can be launched remotely. The exploit has been made public and could be used.",
+      "exploited": [],
+      "references": [
+        "https://github.com/open5gs/open5gs/",
+        "https://github.com/open5gs/open5gs/issues/5285",
+        "https://vuldb.com/cve/CVE-2026-158553",
+        "https://vuldb.com/submit/1154131",
+        "https://vuldb.com/vuln/464293",
+        "https://vuldb.com/vuln/464293/cti"
+      ],
+      "fetched": "2026-12-23T19:31:15Z"
     },
     {
       "id": "cve:CVE-2026-132867",
@@ -9600,6 +9748,42 @@
       "fetched": "2026-12-23T18:31:36Z"
     },
     {
+      "id": "cve:CVE-2026-144367",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-144367",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:23:36.417",
+      "last_modified": "2026-12-23T19:16:38.713",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:C/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-122"
+      ],
+      "cpes": [
+        "microsoft:windows_10_1607",
+        "microsoft:windows_10_1809",
+        "microsoft:windows_10_21h2",
+        "microsoft:windows_10_22h2",
+        "microsoft:windows_11_24h2",
+        "microsoft:windows_11_25h2",
+        "microsoft:windows_11_26h1",
+        "microsoft:windows_11_26h2",
+        "microsoft:windows_server_2016",
+        "microsoft:windows_server_2019",
+        "microsoft:windows_server_2022",
+        "microsoft:windows_server_2025"
+      ],
+      "description": "Heap-based buffer overflow in Windows Hyper-V allows an authorized attacker to elevate privileges locally.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-144367"
+      ],
+      "fetched": "2026-12-23T19:31:15Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
       "id": "cve:CVE-2026-107234",
       "type": "cve",
       "source": "NVD",
@@ -10080,6 +10264,56 @@
         "https://discuss.elastic.co/t/392680"
       ],
       "fetched": "2026-12-22T23:31:31Z"
+    },
+    {
+      "id": "cve:CVE-2026-50533",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-50533",
+      "status": "Received",
+      "published": "2026-12-23T19:18:30.607",
+      "last_modified": "2026-12-23T19:18:30.607",
+      "cvss": 7.3,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:H/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-79"
+      ],
+      "cpes": [],
+      "description": "TreeView is a GLPI plugin that lets users browse their inventory through a tree view. In version 1.20.1, the GLPI Treeview plugin renders inventory and location node labels without HTML escaping. A privileged authenticated user who can edit the underlying names can store JavaScript that executes in the browser of a user viewing the affected tree. Version 1.20.2 fixes the issue.",
+      "exploited": [],
+      "references": [
+        "https://github.com/pluginsGLPI/treeview/blob/1.20.2/CHANGELOG.md",
+        "https://github.com/pluginsGLPI/treeview/commit/c5aa1a500140206d2461e8d7a9eecbfa0032bb48",
+        "https://github.com/pluginsGLPI/treeview/releases/tag/1.20.2",
+        "https://github.com/pluginsGLPI/treeview/security/advisories/GHSA-vjpq-jqvf-7h8q"
+      ],
+      "fetched": "2026-12-23T19:31:15Z"
+    },
+    {
+      "id": "cve:CVE-2026-50537",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-50537",
+      "status": "Received",
+      "published": "2026-12-23T19:18:30.753",
+      "last_modified": "2026-12-23T19:18:30.753",
+      "cvss": 7.3,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:H/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-79"
+      ],
+      "cpes": [],
+      "description": "Fields is a GLPI plugin that allows users to add custom fields on GLPI items forms. In versions 1.24.0 and earlier, the plugin stores labels for additional-field blocks and renders them without adequate escaping in the Translation tab. An authenticated user with permission to configure additional fields can store JavaScript that executes in an administrator's browser when the affected label is viewed there. The vulnerable output surface is the administrative translation view. Version 1.24.1 fixes the issue.",
+      "exploited": [],
+      "references": [
+        "https://github.com/pluginsGLPI/fields/blob/1.24.1/CHANGELOG.md",
+        "https://github.com/pluginsGLPI/fields/commit/999e1c157a4cb3f944a2b08571a24d9df1d138af",
+        "https://github.com/pluginsGLPI/fields/releases/tag/1.24.1",
+        "https://github.com/pluginsGLPI/fields/security/advisories/GHSA-p3pf-5cr4-wrmr"
+      ],
+      "fetched": "2026-12-23T19:31:15Z"
     },
     {
       "id": "cve:CVE-2026-134095",
@@ -10861,6 +11095,34 @@
       "fetched": "2026-12-23T17:31:17Z"
     },
     {
+      "id": "cve:CVE-2026-156000",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-156000",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-20T21:16:32.137",
+      "last_modified": "2026-12-23T19:18:10.987",
+      "cvss": 7.2,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-269"
+      ],
+      "cpes": [],
+      "description": "A flaw was found in the Policy Controller Operator. A PolicyController custom resource is passed into a Helm-based install that can influence container images, ClusterRole and ClusterRoleBinding creation, and admission-webhook identity and failurePolicy. The operator applies that configuration with its own privileges and does not separately authorize each privileged outcome. A fail-closed validating webhook restricts PolicyController creation to the fixed policy-controller-operator namespace.",
+      "exploited": [],
+      "references": [
+        "https://access.redhat.com/errata/RHSA-2026:119421",
+        "https://access.redhat.com/errata/RHSA-2026:120390",
+        "https://access.redhat.com/kb/7151318",
+        "https://access.redhat.com/security/cve/CVE-2026-133354",
+        "https://access.redhat.com/security/cve/CVE-2026-156000",
+        "https://access.redhat.com/security/vulnerabilities/RHSB-2026-022",
+        "https://bugzilla.redhat.com/show_bug.cgi?id=2596863"
+      ],
+      "fetched": "2026-12-23T19:31:15Z"
+    },
+    {
       "id": "cve:CVE-2026-158355",
       "type": "cve",
       "source": "NVD",
@@ -11586,6 +11848,104 @@
         "https://www.vulncheck.com/advisories/apollo-3.0.0-through-3.1.0-incorrect-authorization-via-user-access-token-namespace-scope"
       ],
       "fetched": "2026-12-23T18:31:36Z"
+    },
+    {
+      "id": "cve:CVE-2026-155259",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-155259",
+      "status": "Received",
+      "published": "2026-12-23T19:18:09.440",
+      "last_modified": "2026-12-23T19:18:09.440",
+      "cvss": 7.1,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:A/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-476"
+      ],
+      "cpes": [],
+      "description": "Affected Tapo robot vacuums contain a NULL pointer dereference vulnerability in request parameter processing. A specially crafted request with a missing or malformed parameter from an attacker may cause the device service to crash. Successful exploitation may cause repeated service interruptions and intermittent service availability.",
+      "exploited": [],
+      "references": [
+        "https://www.tp-link.com/en/support/download/",
+        "https://www.tp-link.com/us/support/download/",
+        "https://www.tp-link.com/us/support/faq/5449/"
+      ],
+      "fetched": "2026-12-23T19:31:15Z"
+    },
+    {
+      "id": "cve:CVE-2026-155260",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-155260",
+      "status": "Received",
+      "published": "2026-12-23T19:18:09.610",
+      "last_modified": "2026-12-23T19:18:09.610",
+      "cvss": 7.1,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:A/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-400"
+      ],
+      "cpes": [],
+      "description": "Affected Tapo robot vacuums contain an uncontrolled resource consumption vulnerability in firmware upload functionality. An excessively large upload may exhaust device CPU or memory resources and cause the service to crash. Successful exploitation may cause repeated service interruptions and temporary loss of device availability.",
+      "exploited": [],
+      "references": [
+        "https://www.tp-link.com/en/support/download/",
+        "https://www.tp-link.com/us/support/download/",
+        "https://www.tp-link.com/us/support/faq/5449/"
+      ],
+      "fetched": "2026-12-23T19:31:15Z"
+    },
+    {
+      "id": "cve:CVE-2026-155945",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-155945",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-23T19:18:10.793",
+      "last_modified": "2026-12-23T19:18:10.950",
+      "cvss": 7.1,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:C/C:H/I:L/A:N",
+      "cwe": [
+        "CWE-269"
+      ],
+      "cpes": [],
+      "description": "A flaw was found in the Cryostat Operator. When a Cryostat custom resource is reconciled, a tenant-supplied externalHost value can be written into an OpenShift Route using the operator’s routes/custom-host privilege. The operator does not allowlist the hostname or check that the requester is authorized to claim it. Other cross-namespace Cryostat operations are gated by a fail-closed validating webhook that performs SubjectAccessReview checks.",
+      "exploited": [],
+      "references": [
+        "https://access.redhat.com/security/cve/CVE-2026-133354",
+        "https://access.redhat.com/security/cve/CVE-2026-155945",
+        "https://access.redhat.com/security/vulnerabilities/RHSB-2026-022",
+        "https://bugzilla.redhat.com/show_bug.cgi?id=2596877"
+      ],
+      "fetched": "2026-12-23T19:31:15Z"
+    },
+    {
+      "id": "cve:CVE-2026-81752",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-81752",
+      "status": "Deferred",
+      "published": "2026-12-23T19:18:31.447",
+      "last_modified": "2026-12-23T19:18:31.890",
+      "cvss": 7.1,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:L/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-155"
+      ],
+      "cpes": [],
+      "description": "ZITADEL 4.0.0 prior to 4.23.0 contains an improper neutralization of wildcards vulnerability in the organization domain claim, where the query in internal/query/user.go and user_claimed_user_ids.sql matches users against the pattern LIKE '%@' + domain without escaping the LIKE metacharacters % and _ in the verified domain. An attacker with permission to manage the domains of any organization (org.write, such as an organization owner) can add and verify a domain such as % or %.com, causing ZITADEL to rename matching users of every other organization on the instance to a generated temporary username and lock them out of sign-in by username. Exploitation requires that organization domains are verified without a DNS or HTTP challenge, which is the case when Validate Organization Domains is disabled.",
+      "exploited": [],
+      "references": [
+        "https://github.com/zitadel/zitadel/commit/78c3c6e5448198a8eedf599b8877f6391c1feaba",
+        "https://github.com/zitadel/zitadel/releases/tag/v4.23.0",
+        "https://github.com/zitadel/zitadel/security/advisories/GHSA-g7q4-vwjg-vxcq",
+        "https://www.vulncheck.com/advisories/zitadel-prior-to-4.23.0-instance-wide-username-claim-via-like-wildcards-in-organization-domain"
+      ],
+      "fetched": "2026-12-23T19:31:15Z"
     },
     {
       "id": "cve:CVE-2026-132335",
@@ -13121,7 +13481,7 @@
   ],
   "counts": {
     "news": 37,
-    "cve": 478,
+    "cve": 492,
     "osv": 13
   },
   "briefings": []
