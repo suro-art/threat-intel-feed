@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T20:16:02Z",
+  "generated": "2026-12-24T20:31:16Z",
   "window_hours": 24,
   "news": [
     {
@@ -3526,6 +3526,29 @@
       "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
+      "id": "cve:CVE-2026-124757",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-124757",
+      "status": "Received",
+      "published": "2026-12-24T20:19:24.250",
+      "last_modified": "2026-12-24T20:19:24.250",
+      "cvss": 7.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-78"
+      ],
+      "cpes": [],
+      "description": "A flaw was found in needrestart. An unprivileged local attacker can exploit this vulnerability to achieve privilege escalation and execute arbitrary commands with root privileges. The issue stems from unanchored control group (cgroup) path matching, which allows a local user to spoof process ownership to appear as part of an administrative session. When automated notification hooks process these forged sessions, attacker-controlled process names are unsafely evaluated within a root shell command.",
+      "exploited": [],
+      "references": [
+        "https://access.redhat.com/security/cve/CVE-2026-124757",
+        "https://bugzilla.redhat.com/show_bug.cgi?id=2572694"
+      ],
+      "fetched": "2026-12-24T20:31:16Z"
+    },
+    {
       "id": "cve:CVE-2026-145326",
       "type": "cve",
       "source": "NVD",
@@ -4919,6 +4942,29 @@
         "https://successcommunity.nextgen.com/s/article/Mirth-Plug-In-Central"
       ],
       "fetched": "2026-12-24T08:31:16Z"
+    },
+    {
+      "id": "cve:CVE-2026-159594",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-159594",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-24T20:19:30.677",
+      "last_modified": "2026-12-24T20:19:30.830",
+      "cvss": 7.4,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-190"
+      ],
+      "cpes": [],
+      "description": "A flaw was found in bluez. An integer overflow exists in encode_pdu() within src/shared/att.c when calculating the outgoing Attribute Protocol (ATT) PDU size for signed writes. When processing a large payload length, the uint16_t accumulator wraps, causing memory allocation based on the undersized result. The att->mtu check evaluates against the wrapped value, causing a subsequent memcpy() operation to copy the original payload length into the smaller heap buffer, resulting in a heap-based buffer overflow.",
+      "exploited": [],
+      "references": [
+        "https://access.redhat.com/security/cve/CVE-2026-159594",
+        "https://bugzilla.redhat.com/show_bug.cgi?id=2606219"
+      ],
+      "fetched": "2026-12-24T20:31:16Z"
     },
     {
       "id": "cve:CVE-2026-128882",
@@ -6606,7 +6652,7 @@
   "osv": [],
   "counts": {
     "news": 27,
-    "cve": 227,
+    "cve": 229,
     "osv": 0
   },
   "briefings": []
