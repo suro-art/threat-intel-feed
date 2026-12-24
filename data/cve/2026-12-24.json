@@ -2862,5 +2862,161 @@
       "https://www.vulncheck.com/advisories/rebacklogs-before-4.3.5-missing-authorization-in-ticket-sprint-status-controllers"
     ],
     "fetched": "2026-12-24T16:31:20Z"
+  },
+  {
+    "id": "cve:CVE-2026-142740",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-142740",
+    "status": "Analyzed",
+    "published": "2026-12-08T18:23:28.803",
+    "last_modified": "2026-12-24T16:44:39.870",
+    "cvss": 7.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-122"
+    ],
+    "cpes": [
+      "microsoft:windows_10_1607",
+      "microsoft:windows_10_1809",
+      "microsoft:windows_10_21h2",
+      "microsoft:windows_10_22h2",
+      "microsoft:windows_11_24h2",
+      "microsoft:windows_11_25h2",
+      "microsoft:windows_11_26h1",
+      "microsoft:windows_11_26h2",
+      "microsoft:windows_server_2016",
+      "microsoft:windows_server_2019",
+      "microsoft:windows_server_2022",
+      "microsoft:windows_server_2025"
+    ],
+    "description": "Heap-based buffer overflow in Windows Management Instrumentation allows an authorized attacker to elevate privileges locally.",
+    "exploited": [],
+    "references": [
+      "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142740"
+    ],
+    "fetched": "2026-12-24T16:46:01Z",
+    "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-142741",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-142741",
+    "status": "Analyzed",
+    "published": "2026-12-08T18:23:29.007",
+    "last_modified": "2026-12-24T16:42:32.300",
+    "cvss": 7.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-126"
+    ],
+    "cpes": [
+      "microsoft:windows_10_1607",
+      "microsoft:windows_10_1809",
+      "microsoft:windows_10_21h2",
+      "microsoft:windows_10_22h2",
+      "microsoft:windows_11_24h2",
+      "microsoft:windows_11_25h2",
+      "microsoft:windows_11_26h1",
+      "microsoft:windows_11_26h2",
+      "microsoft:windows_server_2016",
+      "microsoft:windows_server_2019",
+      "microsoft:windows_server_2022",
+      "microsoft:windows_server_2025"
+    ],
+    "description": "Buffer over-read in Windows DWM Core Library allows an authorized attacker to elevate privileges locally.",
+    "exploited": [],
+    "references": [
+      "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142741"
+    ],
+    "fetched": "2026-12-24T16:46:01Z",
+    "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-142747",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-142747",
+    "status": "Analyzed",
+    "published": "2026-12-08T18:23:29.990",
+    "last_modified": "2026-12-24T16:39:27.277",
+    "cvss": 8.1,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [
+      "microsoft:windows_server_2016",
+      "microsoft:windows_server_2019",
+      "microsoft:windows_server_2022",
+      "microsoft:windows_server_2025"
+    ],
+    "description": "Use after free in Windows DNS allows an unauthorized attacker to execute code over a network.",
+    "exploited": [],
+    "references": [
+      "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142747"
+    ],
+    "fetched": "2026-12-24T16:46:01Z",
+    "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-142764",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-142764",
+    "status": "Analyzed",
+    "published": "2026-12-08T18:23:32.953",
+    "last_modified": "2026-12-24T16:36:07.673",
+    "cvss": 7.5,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-89"
+    ],
+    "cpes": [
+      "microsoft:sql_server_2017",
+      "microsoft:sql_server_2019",
+      "microsoft:sql_server_2022",
+      "microsoft:sql_server_2025"
+    ],
+    "description": "Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an authorized attacker to elevate privileges over a network.",
+    "exploited": [],
+    "references": [
+      "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142764"
+    ],
+    "fetched": "2026-12-24T16:46:01Z",
+    "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-144354",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-144354",
+    "status": "Analyzed",
+    "published": "2026-12-08T18:23:33.903",
+    "last_modified": "2026-12-24T16:34:01.357",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-121"
+    ],
+    "cpes": [
+      "microsoft:sql_server_2017",
+      "microsoft:sql_server_2019",
+      "microsoft:sql_server_2022",
+      "microsoft:sql_server_2025"
+    ],
+    "description": "Stack-based buffer overflow in SQL Server allows an authorized attacker to execute code over a network.",
+    "exploited": [],
+    "references": [
+      "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-144354"
+    ],
+    "fetched": "2026-12-24T16:46:01Z",
+    "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
   }
 ]

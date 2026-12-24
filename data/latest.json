@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T16:31:20Z",
+  "generated": "2026-12-24T16:46:01Z",
   "window_hours": 24,
   "news": [
     {
@@ -618,72 +618,6 @@
       "fetched": "2026-12-24T14:31:22Z"
     },
     {
-      "id": "cve:CVE-2026-158912",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-158912",
-      "status": "Received",
-      "published": "2026-12-23T16:19:50.097",
-      "last_modified": "2026-12-23T16:19:50.097",
-      "cvss": 10.0,
-      "severity": "CRITICAL",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-77"
-      ],
-      "cpes": [],
-      "description": "A command injection vulnerability, MTLVULN-1631, has been identified in the NuPoint Unified Messaging (NPM) component of Mitel MiCollab which, if successfully exploited, could allow an unauthenticated attacker to conduct a command injection attack due to insufficient parameter sanitization. A successful exploit of this vulnerability could allow an attacker to execute arbitrary commands within the context of the system.",
-      "exploited": [],
-      "references": [
-        "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0005"
-      ],
-      "fetched": "2026-12-23T16:31:36Z"
-    },
-    {
-      "id": "cve:CVE-2026-158921",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-158921",
-      "status": "Received",
-      "published": "2026-12-23T16:19:50.277",
-      "last_modified": "2026-12-23T16:19:50.277",
-      "cvss": 10.0,
-      "severity": "CRITICAL",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-77"
-      ],
-      "cpes": [],
-      "description": "A command injection vulnerability, MTLVULN-1666, has been identified in the Feedback Module of the MiCollab Client Service component of Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) which, if successfully exploited, could allow an unauthenticated attacker to conduct a command injection attack due to insufficient parameter sanitization. A successful exploit of this vulnerability could allow an attacker to execute arbitrary commands within the context of the system.",
-      "exploited": [],
-      "references": [
-        "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0005"
-      ],
-      "fetched": "2026-12-23T16:31:36Z"
-    },
-    {
-      "id": "cve:CVE-2026-158923",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-158923",
-      "status": "Received",
-      "published": "2026-12-23T16:19:50.450",
-      "last_modified": "2026-12-23T16:19:50.450",
-      "cvss": 10.0,
-      "severity": "CRITICAL",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-77"
-      ],
-      "cpes": [],
-      "description": "A command injection vulnerability, MTLVULN-1667, has been identified in the MiCollab Client Service component of Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) which, if successfully exploited, could allow an unauthenticated attacker to conduct a command injection attack due to improper certificate validation. A successful exploit of this vulnerability could allow an attacker to execute arbitrary commands within the context of the system.",
-      "exploited": [],
-      "references": [
-        "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0005"
-      ],
-      "fetched": "2026-12-23T16:31:36Z"
-    },
-    {
       "id": "cve:CVE-2026-159194",
       "type": "cve",
       "source": "NVD",
@@ -731,72 +665,6 @@
         "https://www.dell.com/support/kbdoc/en-us/000543474/dsa-2026-553-security-update-for-dell-system-update-dsu-vulnerabilities"
       ],
       "fetched": "2026-12-24T14:31:22Z"
-    },
-    {
-      "id": "cve:CVE-2026-125351",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-125351",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-23T16:19:38.733",
-      "last_modified": "2026-12-23T16:19:38.897",
-      "cvss": 9.8,
-      "severity": "CRITICAL",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-1336"
-      ],
-      "cpes": [],
-      "description": "IBM Verify Identity Access 11.0 through 11.0.3.2 Interim Fix 001 and IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 could allow a remote unauthenticated attacker to execute arbitrary systems commands due to an improper neutralization of special elements used in a template engine.",
-      "exploited": [],
-      "references": [
-        "https://www.ibm.com/support/pages/node/7301976"
-      ],
-      "fetched": "2026-12-23T16:31:36Z"
-    },
-    {
-      "id": "cve:CVE-2026-158924",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-158924",
-      "status": "Received",
-      "published": "2026-12-23T16:19:50.620",
-      "last_modified": "2026-12-23T16:19:50.620",
-      "cvss": 9.8,
-      "severity": "CRITICAL",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-77"
-      ],
-      "cpes": [],
-      "description": "A command injection vulnerability, MTLVULN-1694, has been identified in the Audio, Web, and Video Conferencing (AWV) component of Mitel MiCollab which, if successfully exploited, could allow an unauthenticated attacker to conduct a command injection attack due to insufficient parameter sanitization. A successful exploit of this vulnerability could allow an attacker to execute arbitrary commands and potentially gain control of the system.",
-      "exploited": [],
-      "references": [
-        "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0006"
-      ],
-      "fetched": "2026-12-23T16:31:36Z"
-    },
-    {
-      "id": "cve:CVE-2026-17205",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-17205",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-23T16:19:51.510",
-      "last_modified": "2026-12-23T16:19:51.680",
-      "cvss": 9.8,
-      "severity": "CRITICAL",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-287"
-      ],
-      "cpes": [],
-      "description": "IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 and IBM Verify Identity Access 11.0 through 11.0.3.2 Interim Fix 001 Appliance could allow a remote attacker to bypass authentication due to improper authentication and certificate validation.",
-      "exploited": [],
-      "references": [
-        "https://www.ibm.com/support/pages/node/7301977"
-      ],
-      "fetched": "2026-12-23T16:31:36Z"
     },
     {
       "id": "cve:CVE-2026-154786",
@@ -1024,81 +892,6 @@
         "https://www.vulncheck.com/advisories/convex-auth-before-0.0.99-account-takeover-via-phone-sign-in-provider"
       ],
       "fetched": "2026-12-24T14:31:22Z"
-    },
-    {
-      "id": "cve:CVE-2026-154967",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-154967",
-      "status": "Received",
-      "published": "2026-12-23T16:19:47.333",
-      "last_modified": "2026-12-23T16:19:47.333",
-      "cvss": 9.3,
-      "severity": "CRITICAL",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-94"
-      ],
-      "cpes": [],
-      "description": "Joomla Extension - yootheme.com - Unauthenticated remote code execution via GraphQL directives in YOOtheme Pro 4.5.0-4.5.36, 5.0.0-5.0.59 - Insufficient validation of directives in GraphQL queries of the page builder allowed an internal directive to be used in layout queries. In combination with the customizer preview handling, an unauthenticated attacker can execute arbitrary PHP functions. The issue is fixed in versions 4.5.37 and 5.0.60.",
-      "exploited": [],
-      "references": [
-        "https://mysites.guru/blog/yootheme-pro-5-0-60-security-release/",
-        "https://www.yootheme.com/",
-        "https://yootheme.com/support/yootheme-pro/changelog"
-      ],
-      "fetched": "2026-12-23T16:31:36Z"
-    },
-    {
-      "id": "cve:CVE-2026-154989",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-154989",
-      "status": "Received",
-      "published": "2026-12-23T16:19:47.457",
-      "last_modified": "2026-12-23T16:19:47.457",
-      "cvss": 9.3,
-      "severity": "CRITICAL",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-89"
-      ],
-      "cpes": [],
-      "description": "Joomla Extension - storejextensions.org - Unauthenticated SQL injection in heatmap view in JRealtime Analytics extension 1.0.0-3.16.5 - The search filter of the frontend heatmap view was used in an SQL query without escaping. The view performs no login or permission check and is reachable without a menu item. The issue is fixed in version 3.17.",
-      "exploited": [],
-      "references": [
-        "https://mysites.guru/blog/jrealtime-analytics-3-17-security-release/",
-        "https://storejextensions.org/extensions/jrealtime_analytics.html",
-        "https://storejextensions.org/forum/view/28-changelogs/3265-jrealtime-analytics-changelog/6/42.html"
-      ],
-      "fetched": "2026-12-23T16:31:36Z"
-    },
-    {
-      "id": "cve:CVE-2026-158537",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-158537",
-      "status": "Deferred",
-      "published": "2026-12-23T16:19:49.053",
-      "last_modified": "2026-12-23T16:19:49.277",
-      "cvss": 9.3,
-      "severity": "CRITICAL",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-287"
-      ],
-      "cpes": [],
-      "description": "A vulnerability was detected in Tenda FH1201 1.2.0.19(946). The impacted element is the function getwebuserpwd of the file /bin/httpd of the component Web Server. The manipulation of the argument mitPASSWORD results in improper authentication. The attack can be launched remotely. The exploit is now public and may be used.",
-      "exploited": [],
-      "references": [
-        "https://github.com/dujiaode/Tenda/tree/main/fh1201/v1.2.0.19_946/FH1201-F18",
-        "https://vuldb.com/cve/CVE-2026-158537",
-        "https://vuldb.com/submit/1143948",
-        "https://vuldb.com/vuln/464263",
-        "https://vuldb.com/vuln/464263/cti",
-        "https://www.tenda.com.cn/"
-      ],
-      "fetched": "2026-12-23T16:31:36Z"
     },
     {
       "id": "cve:CVE-2026-158539",
@@ -1542,72 +1335,6 @@
       "fetched": "2026-12-24T14:31:22Z"
     },
     {
-      "id": "cve:CVE-2026-13261",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-13261",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-23T16:19:45.103",
-      "last_modified": "2026-12-23T16:19:45.253",
-      "cvss": 9.1,
-      "severity": "CRITICAL",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
-      "cwe": [
-        "CWE-862"
-      ],
-      "cpes": [],
-      "description": "IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 and IBM Verify Identity Access 11.0 through 11.0.3.2 Interim Fix 001 in certain configurations may provide weaker than expected cryptographic validation of user supplied data.",
-      "exploited": [],
-      "references": [
-        "https://www.ibm.com/support/pages/node/7301977"
-      ],
-      "fetched": "2026-12-23T16:31:36Z"
-    },
-    {
-      "id": "cve:CVE-2026-16820",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-16820",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-23T16:19:50.977",
-      "last_modified": "2026-12-23T16:19:51.120",
-      "cvss": 9.1,
-      "severity": "CRITICAL",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
-      "cwe": [
-        "CWE-639"
-      ],
-      "cpes": [],
-      "description": "IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 and IBM Verify Identity Access 11.0 through 11.0.3.2 Interim Fix 001 Appliance could allow a remote attacker to bypass authentication and impersonate other users due to improper validation of user-controlled attributes.",
-      "exploited": [],
-      "references": [
-        "https://www.ibm.com/support/pages/node/7301977"
-      ],
-      "fetched": "2026-12-23T16:31:36Z"
-    },
-    {
-      "id": "cve:CVE-2026-19495",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-19495",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-23T16:19:52.577",
-      "last_modified": "2026-12-23T16:19:52.723",
-      "cvss": 9.1,
-      "severity": "CRITICAL",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
-      "cwe": [
-        "CWE-287"
-      ],
-      "cpes": [],
-      "description": "IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 and IBM Verify Identity Access 11.0 through 11.0.3.2 Interim Fix 001 Appliance could allow a remote attacker to forge security tokens due to improper authentication.",
-      "exploited": [],
-      "references": [
-        "https://www.ibm.com/support/pages/node/7301977"
-      ],
-      "fetched": "2026-12-23T16:31:36Z"
-    },
-    {
       "id": "cve:CVE-2026-140326",
       "type": "cve",
       "source": "NVD",
@@ -1701,28 +1428,6 @@
         "https://www.dell.com/support/kbdoc/en-us/000543474/dsa-2026-553-security-update-for-dell-system-update-dsu-vulnerabilities"
       ],
       "fetched": "2026-12-24T14:31:22Z"
-    },
-    {
-      "id": "cve:CVE-2026-16995",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-16995",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-23T16:19:51.320",
-      "last_modified": "2026-12-23T16:19:51.477",
-      "cvss": 9.0,
-      "severity": "CRITICAL",
-      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-502"
-      ],
-      "cpes": [],
-      "description": "IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 and IBM Verify Identity Access 11.0 through 11.0.3.2 Interim Fix 001 Appliance could allow a remote attacker to execute arbitrary code due to unsafe deserialization of Java objects.",
-      "exploited": [],
-      "references": [
-        "https://www.ibm.com/support/pages/node/7301977"
-      ],
-      "fetched": "2026-12-23T16:31:36Z"
     },
     {
       "id": "cve:CVE-2026-52728",
@@ -1824,52 +1529,32 @@
       "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
-      "id": "cve:CVE-2027-20594",
+      "id": "cve:CVE-2026-144354",
       "type": "cve",
       "source": "NVD",
-      "cve_id": "CVE-2027-20594",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-18T11:17:58.577",
-      "last_modified": "2026-12-23T16:19:58.267",
+      "cve_id": "CVE-2026-144354",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:23:33.903",
+      "last_modified": "2026-12-24T16:34:01.357",
       "cvss": 8.8,
       "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
       "cwe": [
-        "CWE-288"
+        "CWE-121"
       ],
-      "cpes": [],
-      "description": "In wlan, there is a possible permission bypass due to a logic error. This could lead to remote (proximal/adjacent) escalation of privilege with no additional execution privileges needed. User interaction is not needed for exploitation. Patch ID: WCNCR00560216; Issue ID: MSV-14608.",
+      "cpes": [
+        "microsoft:sql_server_2017",
+        "microsoft:sql_server_2019",
+        "microsoft:sql_server_2022",
+        "microsoft:sql_server_2025"
+      ],
+      "description": "Stack-based buffer overflow in SQL Server allows an authorized attacker to execute code over a network.",
       "exploited": [],
       "references": [
-        "https://www.mediatek.com/product-security-bulletin/December-2026"
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-144354"
       ],
-      "fetched": "2026-12-23T16:31:36Z",
-      "changes": "134c704f-9b21-4f2e-91b3-4a467353bcc0 CVE Modified: added CVSS V3.1 score, SSVC; removed CVSS V3.1 score, SSVC"
-    },
-    {
-      "id": "cve:CVE-2026-158908",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-158908",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-23T16:19:49.910",
-      "last_modified": "2026-12-23T16:19:50.067",
-      "cvss": 8.8,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-94"
-      ],
-      "cpes": [],
-      "description": "A flaw was found in GNU Emacs Gnus. The X-Draft-From header stores the group name without escaping. Sending the draft parses that header and evaluates the result, so a group name supplied by an NNTP or IMAP server can run as Lisp in the user's Emacs session.",
-      "exploited": [],
-      "references": [
-        "https://access.redhat.com/security/cve/CVE-2026-158908",
-        "https://bugzilla.redhat.com/show_bug.cgi?id=2605712",
-        "https://github.com/emacs-mirror/emacs/commit/142b1e0d4c3f63fd5aa07ce748915137fea1ec52",
-        "https://lists.libreplanet.org/archive/html/emacs-diffs/2026-05/msg00314.html"
-      ],
-      "fetched": "2026-12-23T16:31:36Z"
+      "fetched": "2026-12-24T16:46:01Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
       "id": "cve:CVE-2026-158191",
@@ -4307,117 +3992,32 @@
       "fetched": "2026-12-24T15:31:22Z"
     },
     {
-      "id": "cve:CVE-2026-11924",
+      "id": "cve:CVE-2026-142747",
       "type": "cve",
       "source": "NVD",
-      "cve_id": "CVE-2026-11924",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-23T16:19:37.823",
-      "last_modified": "2026-12-23T16:19:38.003",
-      "cvss": 8.1,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
-      "cwe": [
-        "CWE-22"
-      ],
-      "cpes": [],
-      "description": "IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 and IBM Verify Identity Access 11.0 through 11.0.3.2 Interim Fix 001 contains a input validation vulnerability in the management interface that allows already privileged attackers to read and delete some arbitrary files.",
-      "exploited": [],
-      "references": [
-        "https://www.ibm.com/support/pages/node/7301977"
-      ],
-      "fetched": "2026-12-23T16:31:36Z"
-    },
-    {
-      "id": "cve:CVE-2026-12096",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-12096",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-23T16:19:39.240",
-      "last_modified": "2026-12-23T16:19:39.390",
+      "cve_id": "CVE-2026-142747",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:23:29.990",
+      "last_modified": "2026-12-24T16:39:27.277",
       "cvss": 8.1,
       "severity": "HIGH",
       "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
       "cwe": [
-        "CWE-20"
+        "CWE-416"
       ],
-      "cpes": [],
-      "description": "IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 and IBM Verify Identity Access 11.0 through 11.0.3.2 Interim Fix 001 Appliance could allow a remote attacker to bypass security restrictions due to improper validation of tokens.",
+      "cpes": [
+        "microsoft:windows_server_2016",
+        "microsoft:windows_server_2019",
+        "microsoft:windows_server_2022",
+        "microsoft:windows_server_2025"
+      ],
+      "description": "Use after free in Windows DNS allows an unauthorized attacker to execute code over a network.",
       "exploited": [],
       "references": [
-        "https://www.ibm.com/support/pages/node/7301977"
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142747"
       ],
-      "fetched": "2026-12-23T16:31:36Z"
-    },
-    {
-      "id": "cve:CVE-2026-13296",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-13296",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-23T16:19:45.473",
-      "last_modified": "2026-12-23T16:19:45.617",
-      "cvss": 8.1,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
-      "cwe": [
-        "CWE-807"
-      ],
-      "cpes": [],
-      "description": "IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 and IBM Verify Identity Access 11.0 through 11.0.3.2 Interim Fix 001 Federation Runtime may be vulnerable to an authentication bypass attack.",
-      "exploited": [],
-      "references": [
-        "https://www.ibm.com/support/pages/node/7301977"
-      ],
-      "fetched": "2026-12-23T16:31:36Z"
-    },
-    {
-      "id": "cve:CVE-2026-158317",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-158317",
-      "status": "Received",
-      "published": "2026-12-23T16:19:48.437",
-      "last_modified": "2026-12-23T16:19:48.437",
-      "cvss": 8.1,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:H",
-      "cwe": [
-        "CWE-22",
-        "CWE-23",
-        "CWE-73"
-      ],
-      "cpes": [],
-      "description": "Karakeep is a self-hostable bookmarking app. Before 0.35.0, avatar cleanup can pass an unvalidated image value stored during email signup to the local filesystem asset store. On installations with self-registration enabled, a low-privileged user can cause deletion outside the user’s asset directory, including other users’ files and the application’s SQLite database. S3-backed installations are not affected by this filesystem traversal. Version 0.35.0 fixes the issue.",
-      "exploited": [],
-      "references": [
-        "https://github.com/karakeep-app/karakeep/pull/3260",
-        "https://github.com/karakeep-app/karakeep/security/advisories/GHSA-qh82-x2c9-f2x7"
-      ],
-      "fetched": "2026-12-23T16:31:36Z"
-    },
-    {
-      "id": "cve:CVE-2026-18820",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-18820",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-23T16:19:51.903",
-      "last_modified": "2026-12-23T16:19:52.053",
-      "cvss": 8.1,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:N",
-      "cwe": [
-        "CWE-352"
-      ],
-      "cpes": [],
-      "description": "IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 and IBM Verify Identity Access 11.0 through 11.0.3.2 Interim Fix 001 Appliance could allow a remote attacker to perform unauthorized actions due to cross-site request forgery.",
-      "exploited": [],
-      "references": [
-        "https://www.ibm.com/support/pages/node/7301977"
-      ],
-      "fetched": "2026-12-23T16:31:36Z"
+      "fetched": "2026-12-24T16:46:01Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
       "id": "cve:CVE-2026-158195",
@@ -4727,18 +4327,18 @@
       "fetched": "2026-12-24T10:31:19Z"
     },
     {
-      "id": "cve:CVE-2026-127993",
+      "id": "cve:CVE-2026-142740",
       "type": "cve",
       "source": "NVD",
-      "cve_id": "CVE-2026-127993",
+      "cve_id": "CVE-2026-142740",
       "status": "Analyzed",
-      "published": "2026-12-08T18:20:54.683",
-      "last_modified": "2026-12-23T16:18:17.390",
+      "published": "2026-12-08T18:23:28.803",
+      "last_modified": "2026-12-24T16:44:39.870",
       "cvss": 7.8,
       "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:C/C:H/I:H/A:H",
+      "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
       "cwe": [
-        "CWE-416"
+        "CWE-122"
       ],
       "cpes": [
         "microsoft:windows_10_1607",
@@ -4754,37 +4354,49 @@
         "microsoft:windows_server_2022",
         "microsoft:windows_server_2025"
       ],
-      "description": "Use after free in Internet Explorer allows an authorized attacker to elevate privileges locally.",
+      "description": "Heap-based buffer overflow in Windows Management Instrumentation allows an authorized attacker to elevate privileges locally.",
       "exploited": [],
       "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-127993"
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142740"
       ],
-      "fetched": "2026-12-23T16:31:36Z",
+      "fetched": "2026-12-24T16:46:01Z",
       "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
-      "id": "cve:CVE-2026-151656",
+      "id": "cve:CVE-2026-142741",
       "type": "cve",
       "source": "NVD",
-      "cve_id": "CVE-2026-151656",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-23T16:19:46.370",
-      "last_modified": "2026-12-23T16:19:46.523",
+      "cve_id": "CVE-2026-142741",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:23:29.007",
+      "last_modified": "2026-12-24T16:42:32.300",
       "cvss": 7.8,
       "severity": "HIGH",
       "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
       "cwe": [
-        "CWE-73"
+        "CWE-126"
       ],
-      "cpes": [],
-      "description": "A flaw was found in rsyslog. A local user can exploit this vulnerability to achieve privilege escalation and gain full administrative control of the system. By redirecting their session terminal path to point to an arbitrary file, an attacker causes the root-privileged logging service to overwrite that file when emergency messages are issued. This unauthorized file modification allows the local user to execute arbitrary code as the root user.",
+      "cpes": [
+        "microsoft:windows_10_1607",
+        "microsoft:windows_10_1809",
+        "microsoft:windows_10_21h2",
+        "microsoft:windows_10_22h2",
+        "microsoft:windows_11_24h2",
+        "microsoft:windows_11_25h2",
+        "microsoft:windows_11_26h1",
+        "microsoft:windows_11_26h2",
+        "microsoft:windows_server_2016",
+        "microsoft:windows_server_2019",
+        "microsoft:windows_server_2022",
+        "microsoft:windows_server_2025"
+      ],
+      "description": "Buffer over-read in Windows DWM Core Library allows an authorized attacker to elevate privileges locally.",
       "exploited": [],
       "references": [
-        "https://access.redhat.com/security/cve/CVE-2026-151656",
-        "https://bugzilla.redhat.com/show_bug.cgi?id=2598171",
-        "https://github.com/rsyslog/rsyslog/security/advisories/GHSA-2vfx-pj53-8x2c"
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142741"
       ],
-      "fetched": "2026-12-23T16:31:36Z"
+      "fetched": "2026-12-24T16:46:01Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
       "id": "cve:CVE-2026-158641",
@@ -5311,35 +4923,6 @@
         "https://www.dell.com/support/kbdoc/en-us/000543474/dsa-2026-553-security-update-for-dell-system-update-dsu-vulnerabilities"
       ],
       "fetched": "2026-12-24T15:31:22Z"
-    },
-    {
-      "id": "cve:CVE-2026-158538",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-158538",
-      "status": "Deferred",
-      "published": "2026-12-23T16:19:49.313",
-      "last_modified": "2026-12-23T16:19:49.537",
-      "cvss": 7.7,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-287",
-        "CWE-306"
-      ],
-      "cpes": [],
-      "description": "A flaw has been found in Intelbras iMX C, iM4 C, iM5 SC, iME 360 C and iM7+ FC R.260610. This affects an unknown function of the file /firmwareUpgrade_service/Demo of the component Firmware Upgrade Endpoint. This manipulation causes missing authentication. The attack may be initiated remotely. The exploit has been published and may be used. Upgrading to version R.260804 mitigates this issue. You should upgrade the affected component.",
-      "exploited": [],
-      "references": [
-        "https://securelist.com/intelbras-camera-vulnerability/121131/",
-        "https://vuldb.com/cve/CVE-2026-158538",
-        "https://vuldb.com/submit/1144037",
-        "https://vuldb.com/vuln/464264",
-        "https://vuldb.com/vuln/464264/cti",
-        "https://www.intelbras.com/en/help-download",
-        "https://www.kaspersky.com.br/about/press-releases/milhoes-de-cameras-de-seguranca-em-risco-a-kaspersky-descobre-vulnerabilidade-nos-dispositivos-da-intelbras"
-      ],
-      "fetched": "2026-12-23T16:31:36Z"
     },
     {
       "id": "cve:CVE-2026-158543",
@@ -5887,6 +5470,34 @@
       ],
       "fetched": "2026-12-24T16:01:27Z",
       "changes": "NVD Initial Analysis: added CVSS V3.1 score, affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-142764",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-142764",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:23:32.953",
+      "last_modified": "2026-12-24T16:36:07.673",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-89"
+      ],
+      "cpes": [
+        "microsoft:sql_server_2017",
+        "microsoft:sql_server_2019",
+        "microsoft:sql_server_2022",
+        "microsoft:sql_server_2025"
+      ],
+      "description": "Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an authorized attacker to elevate privileges over a network.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142764"
+      ],
+      "fetched": "2026-12-24T16:46:01Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
       "id": "cve:CVE-2026-158194",
@@ -6459,50 +6070,6 @@
       "fetched": "2026-12-24T08:31:16Z"
     },
     {
-      "id": "cve:CVE-2026-13254",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-13254",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-23T16:19:44.540",
-      "last_modified": "2026-12-23T16:19:44.690",
-      "cvss": 7.4,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
-      "cwe": [
-        "CWE-347"
-      ],
-      "cpes": [],
-      "description": "IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 and IBM Verify Identity Access 11.0 through 11.0.3.2 Interim Fix 001 in certain configurations may provide weaker than expected cryptographic validation of user supplied data.",
-      "exploited": [],
-      "references": [
-        "https://www.ibm.com/support/pages/node/7301977"
-      ],
-      "fetched": "2026-12-23T16:31:36Z"
-    },
-    {
-      "id": "cve:CVE-2026-13255",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-13255",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-23T16:19:44.727",
-      "last_modified": "2026-12-23T16:19:44.887",
-      "cvss": 7.4,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
-      "cwe": [
-        "CWE-347"
-      ],
-      "cpes": [],
-      "description": "IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 and IBM Verify Identity Access 11.0 through 11.0.3.2 Interim Fix 001 in certain configurations may provide weaker than expected cryptographic validation of user supplied data.",
-      "exploited": [],
-      "references": [
-        "https://www.ibm.com/support/pages/node/7301977"
-      ],
-      "fetched": "2026-12-23T16:31:36Z"
-    },
-    {
       "id": "cve:CVE-2026-127963",
       "type": "cve",
       "source": "NVD",
@@ -6937,28 +6504,6 @@
       "fetched": "2026-12-24T15:31:22Z"
     },
     {
-      "id": "cve:CVE-2026-16698",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-16698",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-23T16:19:50.793",
-      "last_modified": "2026-12-23T16:19:50.940",
-      "cvss": 7.2,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
-      "cwe": [
-        "CWE-807"
-      ],
-      "cpes": [],
-      "description": "IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 and IBM Verify Identity Access 11.0 through 11.0.3.2 Interim Fix 001 Appliance could allow a remote attacker to bypass security restrictions due to improper validation of tokens.",
-      "exploited": [],
-      "references": [
-        "https://www.ibm.com/support/pages/node/7301977"
-      ],
-      "fetched": "2026-12-23T16:31:36Z"
-    },
-    {
       "id": "cve:CVE-2025-71506",
       "type": "cve",
       "source": "NVD",
@@ -7298,116 +6843,6 @@
         "https://www.vulncheck.com/advisories/rebacklogs-before-4.3.5-missing-authorization-in-ticket-sprint-status-controllers"
       ],
       "fetched": "2026-12-24T16:31:20Z"
-    },
-    {
-      "id": "cve:CVE-2026-12140",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-12140",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-23T16:19:39.780",
-      "last_modified": "2026-12-23T16:19:39.937",
-      "cvss": 7.1,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:R/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-502"
-      ],
-      "cpes": [],
-      "description": "IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 and IBM Verify Identity Access 11.0 through 11.0.3.2 Interim Fix 001 Appliance could allow a remote attacker to execute arbitrary code due to unsafe deserialization of Java objects.",
-      "exploited": [],
-      "references": [
-        "https://www.ibm.com/support/pages/node/7301977"
-      ],
-      "fetched": "2026-12-23T16:31:36Z"
-    },
-    {
-      "id": "cve:CVE-2026-13274",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-13274",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-23T16:19:45.287",
-      "last_modified": "2026-12-23T16:19:45.437",
-      "cvss": 7.1,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:L",
-      "cwe": [
-        "CWE-611"
-      ],
-      "cpes": [],
-      "description": "IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 and IBM Verify Identity Access 11.0 through 11.0.3.2 Interim Fix 001 is vulnerable to an XML external entity injection (XXE) attack when processing XML data. A remote attacker could exploit this vulnerability to expose sensitive information or consume memory resources.",
-      "exploited": [],
-      "references": [
-        "https://www.ibm.com/support/pages/node/7301977"
-      ],
-      "fetched": "2026-12-23T16:31:36Z"
-    },
-    {
-      "id": "cve:CVE-2026-144143",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-144143",
-      "status": "Deferred",
-      "published": "2026-12-23T16:19:46.167",
-      "last_modified": "2026-12-23T16:19:46.337",
-      "cvss": 7.1,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:L",
-      "cwe": [
-        "CWE-79"
-      ],
-      "cpes": [],
-      "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in mdempfle Advanced iFrame advanced-iframe allows Reflected XSS.This issue affects Advanced iFrame: from n/a through 2026.5.",
-      "exploited": [],
-      "references": [
-        "https://patchstack.com/database/wordpress/plugin/advanced-iframe/vulnerability/wordpress-advanced-iframe-plugin-2026-5-cross-site-scripting-xss-vulnerability?_s_id=cve"
-      ],
-      "fetched": "2026-12-23T16:31:36Z"
-    },
-    {
-      "id": "cve:CVE-2026-152362",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-152362",
-      "status": "Deferred",
-      "published": "2026-12-23T16:19:46.890",
-      "last_modified": "2026-12-23T16:19:47.050",
-      "cvss": 7.1,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:L",
-      "cwe": [
-        "CWE-79"
-      ],
-      "cpes": [],
-      "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Oleksandr Lysyi Debug Log Viewer debug-log-viewer allows Stored XSS.This issue affects Debug Log Viewer: from n/a through 2.5.3.",
-      "exploited": [],
-      "references": [
-        "https://patchstack.com/database/wordpress/plugin/debug-log-viewer/vulnerability/wordpress-debug-log-viewer-plugin-2-5-3-cross-site-scripting-xss-vulnerability?_s_id=cve"
-      ],
-      "fetched": "2026-12-23T16:31:36Z"
-    },
-    {
-      "id": "cve:CVE-2026-19497",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-19497",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-23T16:19:52.757",
-      "last_modified": "2026-12-23T16:19:52.903",
-      "cvss": 7.1,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:L/A:N",
-      "cwe": [
-        "CWE-611"
-      ],
-      "cpes": [],
-      "description": "IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 and IBM Verify Identity Access 11.0 through 11.0.3.2 Interim Fix 001 Appliance could allow a remote authenticated attacker to obtain sensitive information due to an XML external entity (XXE) injection vulnerability.",
-      "exploited": [],
-      "references": [
-        "https://www.ibm.com/support/pages/node/7301977"
-      ],
-      "fetched": "2026-12-23T16:31:36Z"
     },
     {
       "id": "cve:CVE-2026-158945",
@@ -7886,100 +7321,6 @@
       "changes": "NVD Initial Analysis: added CVSS V3.1 score, affected products (CPE), reference tags"
     },
     {
-      "id": "cve:CVE-2026-127990",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-127990",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:20:52.820",
-      "last_modified": "2026-12-23T16:25:23.683",
-      "cvss": 7.0,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-416"
-      ],
-      "cpes": [
-        "microsoft:windows_11_24h2",
-        "microsoft:windows_11_25h2",
-        "microsoft:windows_11_26h1",
-        "microsoft:windows_11_26h2",
-        "microsoft:windows_server_2025"
-      ],
-      "description": "Use after free in Windows Kernel allows an authorized attacker to elevate privileges locally.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-127990"
-      ],
-      "fetched": "2026-12-23T16:31:36Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
-    },
-    {
-      "id": "cve:CVE-2026-127991",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-127991",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:20:53.000",
-      "last_modified": "2026-12-23T16:21:44.803",
-      "cvss": 7.0,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-416"
-      ],
-      "cpes": [
-        "microsoft:windows_11_24h2",
-        "microsoft:windows_11_25h2",
-        "microsoft:windows_11_26h1",
-        "microsoft:windows_11_26h2",
-        "microsoft:windows_server_2025"
-      ],
-      "description": "Use after free in Windows Kernel allows an authorized attacker to elevate privileges locally.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-127991"
-      ],
-      "fetched": "2026-12-23T16:31:36Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
-    },
-    {
-      "id": "cve:CVE-2026-127992",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-127992",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:20:54.470",
-      "last_modified": "2026-12-23T16:20:49.347",
-      "cvss": 7.0,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-787"
-      ],
-      "cpes": [
-        "microsoft:windows_10_1607",
-        "microsoft:windows_10_1809",
-        "microsoft:windows_10_21h2",
-        "microsoft:windows_10_22h2",
-        "microsoft:windows_11_24h2",
-        "microsoft:windows_11_25h2",
-        "microsoft:windows_11_26h1",
-        "microsoft:windows_11_26h2",
-        "microsoft:windows_server_2016",
-        "microsoft:windows_server_2019",
-        "microsoft:windows_server_2022",
-        "microsoft:windows_server_2025"
-      ],
-      "description": "Out-of-bounds write in Windows Fax and Scan Service allows an authorized attacker to elevate privileges locally.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-127992"
-      ],
-      "fetched": "2026-12-23T16:31:36Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
-    },
-    {
       "id": "cve:CVE-2026-131673",
       "type": "cve",
       "source": "NVD",
@@ -8347,7 +7688,7 @@
   "osv": [],
   "counts": {
     "news": 34,
-    "cve": 301,
+    "cve": 272,
     "osv": 0
   },
   "briefings": []
