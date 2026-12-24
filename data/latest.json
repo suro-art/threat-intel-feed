@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T16:01:27Z",
+  "generated": "2026-12-24T16:15:58Z",
   "window_hours": 24,
   "news": [
     {
@@ -5829,140 +5829,6 @@
       "changes": "NVD Initial Analysis: added CVSS V3.1 score, affected products (CPE), reference tags"
     },
     {
-      "id": "cve:CVE-2026-125610",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-125610",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:20:41.863",
-      "last_modified": "2026-12-23T15:52:28.380",
-      "cvss": 7.5,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:C/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-416"
-      ],
-      "cpes": [
-        "microsoft:windows_10_1607",
-        "microsoft:windows_10_1809",
-        "microsoft:windows_10_21h2",
-        "microsoft:windows_10_22h2",
-        "microsoft:windows_11_24h2",
-        "microsoft:windows_11_25h2",
-        "microsoft:windows_11_26h1",
-        "microsoft:windows_11_26h2",
-        "microsoft:windows_server_2016",
-        "microsoft:windows_server_2019",
-        "microsoft:windows_server_2022",
-        "microsoft:windows_server_2025"
-      ],
-      "description": "Use after free in Windows Hyper-V allows an authorized attacker to elevate privileges locally.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125610"
-      ],
-      "fetched": "2026-12-23T16:01:40Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
-    },
-    {
-      "id": "cve:CVE-2026-126507",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-126507",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:20:42.317",
-      "last_modified": "2026-12-23T15:50:34.237",
-      "cvss": 7.5,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:C/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-362",
-        "CWE-822"
-      ],
-      "cpes": [
-        "microsoft:windows_10_21h2",
-        "microsoft:windows_10_22h2",
-        "microsoft:windows_11_24h2",
-        "microsoft:windows_11_25h2",
-        "microsoft:windows_11_26h1",
-        "microsoft:windows_11_26h2",
-        "microsoft:windows_server_2022",
-        "microsoft:windows_server_2025"
-      ],
-      "description": "Concurrent execution using shared resource with improper synchronization ('race condition') in Windows Hyper-V allows an authorized attacker to execute code locally.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-126507"
-      ],
-      "fetched": "2026-12-23T16:01:40Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
-    },
-    {
-      "id": "cve:CVE-2026-129198",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-129198",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:21:12.433",
-      "last_modified": "2026-12-23T15:55:24.600",
-      "cvss": 7.5,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:C/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-416"
-      ],
-      "cpes": [
-        "microsoft:windows_11_24h2",
-        "microsoft:windows_11_25h2",
-        "microsoft:windows_11_26h1",
-        "microsoft:windows_11_26h2",
-        "microsoft:windows_server_2025"
-      ],
-      "description": "Use after free in Windows Connected User Experiences and Telemetry allows an authorized attacker to elevate privileges locally.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-129198"
-      ],
-      "fetched": "2026-12-23T16:01:40Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
-    },
-    {
-      "id": "cve:CVE-2026-129199",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-129199",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:21:12.603",
-      "last_modified": "2026-12-23T15:51:26.507",
-      "cvss": 7.5,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:C/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-416"
-      ],
-      "cpes": [
-        "microsoft:windows_10_1607",
-        "microsoft:windows_10_1809",
-        "microsoft:windows_10_21h2",
-        "microsoft:windows_10_22h2",
-        "microsoft:windows_11_24h2",
-        "microsoft:windows_11_25h2",
-        "microsoft:windows_11_26h1",
-        "microsoft:windows_11_26h2",
-        "microsoft:windows_server_2016",
-        "microsoft:windows_server_2019",
-        "microsoft:windows_server_2022",
-        "microsoft:windows_server_2025"
-      ],
-      "description": "Use after free in Windows Hyper-V allows an authorized attacker to elevate privileges locally.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-129199"
-      ],
-      "fetched": "2026-12-23T16:01:40Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
-    },
-    {
       "id": "cve:CVE-2026-135309",
       "type": "cve",
       "source": "NVD",
@@ -7967,43 +7833,6 @@
       "changes": "NVD Initial Analysis: added CVSS V3.1 score, affected products (CPE), reference tags"
     },
     {
-      "id": "cve:CVE-2026-125611",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-125611",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:20:42.093",
-      "last_modified": "2026-12-23T15:51:35.310",
-      "cvss": 7.0,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-416",
-        "CWE-822"
-      ],
-      "cpes": [
-        "microsoft:windows_10_1607",
-        "microsoft:windows_10_1809",
-        "microsoft:windows_10_21h2",
-        "microsoft:windows_10_22h2",
-        "microsoft:windows_11_24h2",
-        "microsoft:windows_11_25h2",
-        "microsoft:windows_11_26h1",
-        "microsoft:windows_11_26h2",
-        "microsoft:windows_server_2016",
-        "microsoft:windows_server_2019",
-        "microsoft:windows_server_2022",
-        "microsoft:windows_server_2025"
-      ],
-      "description": "Use after free in Windows Hyper-V allows an authorized attacker to elevate privileges locally.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125611"
-      ],
-      "fetched": "2026-12-23T16:01:40Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
-    },
-    {
       "id": "cve:CVE-2026-127990",
       "type": "cve",
       "source": "NVD",
@@ -8465,7 +8294,7 @@
   "osv": [],
   "counts": {
     "news": 33,
-    "cve": 304,
+    "cve": 299,
     "osv": 0
   },
   "briefings": []
