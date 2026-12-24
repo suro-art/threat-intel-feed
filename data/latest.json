@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T12:46:16Z",
+  "generated": "2026-12-24T13:01:31Z",
   "window_hours": 24,
   "news": [
     {
@@ -239,42 +239,6 @@
         "Zero-Day"
       ],
       "fetched": "2026-12-24T12:46:16Z"
-    },
-    {
-      "id": "news:c15c7b0015660e5a",
-      "type": "news",
-      "source": "The Hacker News",
-      "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
-      "url": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
-      "published": "2026-12-23T12:56:04Z",
-      "summary": "A flaw in DNSSEC validation allowed three widely used DNS resolvers, BIND, Knot Resolver, and PowerDNS Recursor, to return forged addresses for nonexistent names and mark the answers as authenticated. An attacker needed only a DNSSEC-signed domain of their own to make a vulnerable resolver serve forged answers for nonexistent names in the parent zone above it, without intercepted traffic or",
-      "exploited": [],
-      "tags": [],
-      "fetched": "2026-12-23T13:01:31Z"
-    },
-    {
-      "id": "news:48b1fa654dd59d51",
-      "type": "news",
-      "source": "The Hacker News",
-      "title": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
-      "url": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
-      "published": "2026-12-23T12:16:48Z",
-      "summary": "The Linux kernel project announced 548 CVEs in a single day yesterday, 71% more than in the previous two weeks combined. Among them is a 14-year-old flaw in the TUN network driver that allows an unprivileged local user to read kernel memory on systems that allow that user to create the namespaces and virtual network devices the attack requires. The fix is already in the stable kernels released",
-      "exploited": [],
-      "tags": [],
-      "fetched": "2026-12-23T13:01:31Z"
-    },
-    {
-      "id": "news:d8c3119d64c6f2b4",
-      "type": "news",
-      "source": "The Hacker News",
-      "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
-      "url": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
-      "published": "2026-12-23T12:09:21Z",
-      "summary": "Credentials exposed in last week's breach of Redis's development systems have been used to gain unauthorized access, the company said yesterday. It has restricted the access it found, is still seeing attempts to use the exposed credentials, and has identified no additional affected customers. Which systems the credentials unlocked, when the access began, and who was behind it remain",
-      "exploited": [],
-      "tags": [],
-      "fetched": "2026-12-23T13:01:31Z"
     },
     {
       "id": "news:a47d002bb0a2e760",
@@ -10287,7 +10251,7 @@
   ],
   "osv": [],
   "counts": {
-    "news": 38,
+    "news": 35,
     "cve": 372,
     "osv": 0
   },
