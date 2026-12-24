@@ -869,5 +869,255 @@
       "https://www.vulncheck.com/advisories/filestash-before-commit-efb6752-missing-authorization-via-onlyoffice-onlyoffice-event"
     ],
     "fetched": "2026-12-24T00:31:34Z"
+  },
+  {
+    "id": "cve:CVE-2026-138376",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-138376",
+    "status": "Awaiting Analysis",
+    "published": "2026-11-29T14:17:03.960",
+    "last_modified": "2026-12-24T01:18:02.770",
+    "cvss": 7.4,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:H/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-287"
+    ],
+    "cpes": [],
+    "description": "AsyncSSH 1.13.1 before 2.24.2 contains an improper authentication vulnerability in SSHConnection._match_known_hosts that accumulates trusted client host keys across host-based authentication attempts on one connection. With trust_client_host enabled, attackers holding one known client host's private key can retry naming another known host and log in as users authorized only from that host. Only applications that override validate_host_based_user() and use its client_host argument to decide access are affected; the default implementation is not.",
+    "exploited": [],
+    "references": [
+      "https://github.com/ronf/asyncssh/blob/v2.24.1/asyncssh/connection.py#L1274-L1298",
+      "https://github.com/ronf/asyncssh/blob/v2.24.2/docs/changes.rst",
+      "https://github.com/ronf/asyncssh/commit/19731a172894f7d82fbb69cb477f6f3c2103bf97",
+      "https://github.com/ronf/asyncssh/security/advisories/GHSA-4hgp-7gmx-wvfg",
+      "https://www.vulncheck.com/advisories/asyncssh-1.13.1-before-2.24.2-improper-authentication-via-host-based-auth-key-carry-over",
+      "https://github.com/ronf/asyncssh/security/advisories/GHSA-4hgp-7gmx-wvfg"
+    ],
+    "fetched": "2026-12-24T01:31:20Z",
+    "changes": "disclosure CVE Modified: changed description"
+  },
+  {
+    "id": "cve:CVE-2026-138377",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-138377",
+    "status": "Awaiting Analysis",
+    "published": "2026-11-29T14:17:04.123",
+    "last_modified": "2026-12-24T01:18:02.973",
+    "cvss": 7.6,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:L/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-295"
+    ],
+    "cpes": [],
+    "description": "AsyncSSH 1.13.1 before 2.24.2 contains an improper certificate validation vulnerability that allows remote clients to authenticate as users by abusing X.509 certificates matched in known_client_hosts. Attackers can make a failed host-based authentication attempt with any host key, adding host-only CA certificates to the trust anchors, then authenticate using user certificates issued under those CAs. Only servers that list X.509 certificates in known_client_hosts and whose authorized keys accept X.509 user certificates by subject name are affected.",
+    "exploited": [],
+    "references": [
+      "https://github.com/ronf/asyncssh/blob/v2.24.1/asyncssh/connection.py#L1274-L1298",
+      "https://github.com/ronf/asyncssh/blob/v2.24.2/docs/changes.rst",
+      "https://github.com/ronf/asyncssh/commit/19731a172894f7d82fbb69cb477f6f3c2103bf97",
+      "https://github.com/ronf/asyncssh/security/advisories/GHSA-4hgp-7gmx-wvfg",
+      "https://www.vulncheck.com/advisories/asyncssh-1.13.1-before-2.24.2-improper-certificate-validation-via-known-client-hosts",
+      "https://github.com/ronf/asyncssh/security/advisories/GHSA-4hgp-7gmx-wvfg"
+    ],
+    "fetched": "2026-12-24T01:31:20Z",
+    "changes": "disclosure CVE Modified: changed description"
+  },
+  {
+    "id": "cve:CVE-2026-155099",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-155099",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-22T18:19:38.893",
+    "last_modified": "2026-12-24T01:18:06.767",
+    "cvss": 9.5,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:A/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [],
+    "cpes": [],
+    "description": "A memory-safety weakness in a third-party Java runtime bundled with Ops Manager may be reachable through Base64 decoding of input supplied by an unauthenticated party over the network, on certain CPU hardware. No effect on the confidentiality, integrity, or availability of Ops Manager has been shown, and no released Ops Manager version has been confirmed to include an affected runtime.",
+    "exploited": [],
+    "references": [
+      "https://www.mongodb.com/docs/ops-manager/current/release-notes/application/#ops-manager-server-8029",
+      "https://www.mongodb.com/docs/ops-manager/current/release-notes/application/#ops-manager-server-903"
+    ],
+    "fetched": "2026-12-24T01:31:20Z"
+  },
+  {
+    "id": "cve:CVE-2026-100393",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-100393",
+    "status": "Received",
+    "published": "2026-12-24T01:18:00.723",
+    "last_modified": "2026-12-24T01:18:00.723",
+    "cvss": 7.2,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:L/VI:H/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-22"
+    ],
+    "cpes": [],
+    "description": "Open Brush is a free fork of Tilt Brush, a room-scale 3D-painting virtual-reality application originally developed by Skillman & Hackett. In versions from 2.10.1 through 2.29.26, an attacker who can reach Open Brush's unauthenticated local API can use a path traversal flaw in reference image handling to write files outside the intended directory. If a written file is loaded by the Lua plugin system, its top-level code executes in the Open Brush process before plugin category validation. The file write accepts decoded user content and uses a user-controlled destination name. Version 2.29.29 fixes the issue.",
+    "exploited": [],
+    "references": [
+      "https://github.com/icosa-foundation/open-brush/commit/776b3772ed72f29cae3b0e832e071a76bc61bf1c",
+      "https://github.com/icosa-foundation/open-brush/security/advisories/GHSA-cwv3-jjp2-825v"
+    ],
+    "fetched": "2026-12-24T01:31:20Z"
+  },
+  {
+    "id": "cve:CVE-2026-102545",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-102545",
+    "status": "Deferred",
+    "published": "2026-12-24T01:18:01.830",
+    "last_modified": "2026-12-24T01:18:01.993",
+    "cvss": 8.6,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:N",
+    "cwe": [
+      "CWE-200"
+    ],
+    "cpes": [],
+    "description": "esm.sh is a no-build content delivery network (CDN) for web development. In versions 136 up to but not including 138, a self-hosted esm.sh server configured with private npm registry credentials can disclose them to an attacker who controls package metadata returned by that registry. The tarball downloader forwards the registry's authentication header without checking that the download URL belongs to the registry's origin. Disclosure occurs during download, before extraction or package validation. This issue has been fixed in version 138.",
+    "exploited": [],
+    "references": [
+      "https://github.com/esm-dev/esm.sh/commit/5ac4990f49a1c647c2ef1b30fe115afcb634c9b5",
+      "https://github.com/esm-dev/esm.sh/pull/1375",
+      "https://github.com/esm-dev/esm.sh/releases/tag/v138",
+      "https://github.com/esm-dev/esm.sh/security/advisories/GHSA-9h7x-pggj-f6mq"
+    ],
+    "fetched": "2026-12-24T01:31:20Z"
+  },
+  {
+    "id": "cve:CVE-2026-102883",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-102883",
+    "status": "Deferred",
+    "published": "2026-12-24T01:18:02.033",
+    "last_modified": "2026-12-24T01:18:02.140",
+    "cvss": 9.2,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:H/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-22",
+      "CWE-829"
+    ],
+    "cpes": [],
+    "description": "esm.sh is a no-build content delivery network (CDN) for web development. In versions 137_4 and earlier, when esm.sh builds a malicious npm package, its JSON-module resolver can use an unchecked package entry path to read outside the package directory. The server can return readable JSON files in the generated module, disclosing host data such as configuration secrets if present. The vulnerable branch embeds the file contents in its served module. This issue has been fixed in version 138.",
+    "exploited": [],
+    "references": [
+      "https://github.com/esm-dev/esm.sh/commit/acf7f6d070506e3fb2072378eb8c0ccccb601060",
+      "https://github.com/esm-dev/esm.sh/pull/1377",
+      "https://github.com/esm-dev/esm.sh/releases/tag/v138",
+      "https://github.com/esm-dev/esm.sh/security/advisories/GHSA-qcj6-wfc2-w359"
+    ],
+    "fetched": "2026-12-24T01:31:20Z"
+  },
+  {
+    "id": "cve:CVE-2026-102889",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-102889",
+    "status": "Received",
+    "published": "2026-12-24T01:18:02.177",
+    "last_modified": "2026-12-24T01:18:02.177",
+    "cvss": 7.8,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:N/SC:H/SI:L/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-918"
+    ],
+    "cpes": [],
+    "description": "Ferret is a declarative-first, expression-oriented embedded language and runtime for data automation. In versions 2.0.0-alpha.30 through 2.0.0-alpha.33, Ferret's default FQL HTTP policy permits requests to loopback and private-network services. An attacker who controls a query or the URL it uses can send requests from the embedding server and read responses from otherwise unreachable services. The HTTP destination checks exist but default settings permit local and private destinations. Version 2.0.0-alpha.34 fixes the issue.",
+    "exploited": [],
+    "references": [
+      "https://github.com/MontFerret/ferret/commit/6b5fc6fb232c5cd468a88b3037cdd811ba15aa16",
+      "https://github.com/MontFerret/ferret/releases/tag/v2.0.0-alpha.34",
+      "https://github.com/MontFerret/ferret/security/advisories/GHSA-ch6m-68q4-4q4g"
+    ],
+    "fetched": "2026-12-24T01:31:20Z"
+  },
+  {
+    "id": "cve:CVE-2026-154784",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-154784",
+    "status": "Received",
+    "published": "2026-12-24T01:18:05.113",
+    "last_modified": "2026-12-24T01:18:05.113",
+    "cvss": 7.6,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:U/C:L/I:H/A:H",
+    "cwe": [
+      "CWE-79"
+    ],
+    "cpes": [],
+    "description": "Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. Starting in version 0.9.0 and prior to version 0.12.4, the calendar event chip passes a shared event's title and location to a tooltip that renders HTML by default. A verified user can share a calendar with another user without acceptance and affect the recipient's page when they hover or focus the event. The advisory demonstrates limited disclosure through CSS and deletion of uploaded files after an administrator clicks an injected control. The sanitizer blocks scripts; this is not a claim of arbitrary JavaScript execution. This issue is fixed in 0.12.4.",
+    "exploited": [],
+    "references": [
+      "https://github.com/open-webui/open-webui/commit/3299a0975",
+      "https://github.com/open-webui/open-webui/releases/tag/v0.12.4",
+      "https://github.com/open-webui/open-webui/security/advisories/GHSA-mr2p-7qj4-wg92"
+    ],
+    "fetched": "2026-12-24T01:31:20Z"
+  },
+  {
+    "id": "cve:CVE-2026-154786",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-154786",
+    "status": "Received",
+    "published": "2026-12-24T01:18:05.280",
+    "last_modified": "2026-12-24T01:18:05.280",
+    "cvss": 9.6,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-22"
+    ],
+    "cpes": [],
+    "description": "Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. Starting in version 0.13.0 and prior to version 0.13.5, the Browser tab's terminal preview proxy normalizes the page path only after adding the preview-session prefix. With Tool Servers enabled, a page controlled by an attacker and opened by a user with access to a configured terminal server can escape the preview path and reach non-administrative terminal API operations using the connection's credentials. The resulting access includes file operations and code execution with the terminal service account's privileges, not access to the Open WebUI parent page or the terminal administrator API. Preview authorization has no expiry and survives preview closure, sign-out, and restart unless the user's terminal connection access or account is removed. This issue is fixed in 0.13.5.",
+    "exploited": [],
+    "references": [
+      "https://github.com/open-webui/open-webui/commit/a548e9d75",
+      "https://github.com/open-webui/open-webui/releases/tag/v0.13.5",
+      "https://github.com/open-webui/open-webui/security/advisories/GHSA-p369-m483-pcw7"
+    ],
+    "fetched": "2026-12-24T01:31:20Z"
+  },
+  {
+    "id": "cve:CVE-2026-159194",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-159194",
+    "status": "Deferred",
+    "published": "2026-12-24T01:18:07.420",
+    "last_modified": "2026-12-24T01:18:07.617",
+    "cvss": 9.9,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:L",
+    "cwe": [
+      "CWE-843"
+    ],
+    "cpes": [],
+    "description": "Forgejo before 15.0.15 and 16.x before 17.0.5 allows execution of an attacker-supplied workflow with a pull_request_target event (with access to repository secrets) because a pull request can be created with an unintended Git reference as a base branch, as exploited in the wild in December 2026.",
+    "exploited": [
+      "exploited in the wild"
+    ],
+    "references": [
+      "https://codeberg.org/forgejo/forgejo/src/branch/forgejo/release-notes-published/15.0.15.md",
+      "https://codeberg.org/forgejo/forgejo/src/branch/forgejo/release-notes-published/17.0.5.md",
+      "https://floss.social/@forgejo/117831604053194879",
+      "https://social.anoxinon.de/@Codeberg/117831508891479730"
+    ],
+    "fetched": "2026-12-24T01:31:20Z"
   }
 ]
