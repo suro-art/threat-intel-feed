@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T17:16:13Z",
+  "generated": "2026-12-24T17:31:30Z",
   "window_hours": 24,
   "news": [
     {
@@ -858,93 +858,6 @@
       "fetched": "2026-12-24T14:31:22Z"
     },
     {
-      "id": "cve:CVE-2026-158539",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-158539",
-      "status": "Deferred",
-      "published": "2026-12-23T17:18:15.987",
-      "last_modified": "2026-12-23T17:18:16.217",
-      "cvss": 9.3,
-      "severity": "CRITICAL",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-287",
-        "CWE-306"
-      ],
-      "cpes": [],
-      "description": "A vulnerability has been found in D-Link DIR-823X 250416. This impacts an unknown function of the file /usr/sbin/goahead. Such manipulation of the argument sessionid leads to missing authentication. The attack may be launched remotely. The exploit has been disclosed to the public and may be used.",
-      "exploited": [],
-      "references": [
-        "https://github.com/limou89/vul/blob/main/D-Link_DIR-823X_backup_settings.sh_restore_settings.cgi_upgrade_firmware.cgi_Authentication_Bypass.md",
-        "https://vuldb.com/cve/CVE-2026-158539",
-        "https://vuldb.com/submit/1144095",
-        "https://vuldb.com/vuln/464265",
-        "https://vuldb.com/vuln/464265/cti",
-        "https://www.dlink.com/"
-      ],
-      "fetched": "2026-12-23T17:31:17Z"
-    },
-    {
-      "id": "cve:CVE-2026-158540",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-158540",
-      "status": "Deferred",
-      "published": "2026-12-23T17:18:16.250",
-      "last_modified": "2026-12-23T17:18:16.487",
-      "cvss": 9.3,
-      "severity": "CRITICAL",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-119",
-        "CWE-121"
-      ],
-      "cpes": [],
-      "description": "A vulnerability was found in Tenda AC8 02.03.01.90_multi. Affected is an unknown function of the file /goform/setWizard. Performing a manipulation of the argument wifiSSID/wifiPwd results in stack-based buffer overflow. Remote exploitation of the attack is possible. The exploit has been made public and could be used.",
-      "exploited": [],
-      "references": [
-        "https://github.com/raisecnull/Security-Research/blob/main/TENDA-AC8/setWizard-BOF.md",
-        "https://vuldb.com/cve/CVE-2026-158540",
-        "https://vuldb.com/submit/1144188",
-        "https://vuldb.com/vuln/464266",
-        "https://vuldb.com/vuln/464266/cti",
-        "https://www.tenda.com.cn/"
-      ],
-      "fetched": "2026-12-23T17:31:17Z"
-    },
-    {
-      "id": "cve:CVE-2026-158933",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-158933",
-      "status": "Received",
-      "published": "2026-12-23T17:18:20.503",
-      "last_modified": "2026-12-23T17:18:20.503",
-      "cvss": 9.3,
-      "severity": "CRITICAL",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:P/VC:H/VI:H/VA:N/SC:H/SI:H/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-79"
-      ],
-      "cpes": [],
-      "description": "Gravitee API Management 4.4.0 before 4.10.44, 4.11.0 before 4.11.41, 4.12.0 before 4.12.35, 4.13.0 before 4.13.13, and 4.14.0 before 4.14.3 contains a stored cross-site scripting vulnerability in the Next Developer Portal that lets API owners inject scripts via AsciiDoc and Markdown pages passed to bypassSecurityTrustHtml(). Attackers with OWNER rights on a single API can publish a page containing a raw HTML passthrough block with an onerror handler to hijack an administrator's Management API session and grant themselves the ORGANIZATION ADMIN role.",
-      "exploited": [],
-      "references": [
-        "https://github.com/gravitee-io/gravitee-api-management/blob/4.12.20/gravitee-apim-portal-webui-next/src/components/page/page-asciidoc/page-asciidoc.component.ts#L33-L39",
-        "https://github.com/gravitee-io/gravitee-api-management/blob/4.12.20/gravitee-apim-portal-webui-next/src/components/page/page-markdown/page-markdown.component.ts#L43-L48",
-        "https://github.com/gravitee-io/gravitee-api-management/commit/44c705988e08d656910354fd5b867e3d6c67b6ec",
-        "https://github.com/gravitee-io/gravitee-api-management/commit/a530c9dba32b810b7ff99e58db089b64f91cc9ea",
-        "https://github.com/gravitee-io/gravitee-api-management/commit/b3eb758d62573a3f72015e76498ce03f7f60f2b1",
-        "https://github.com/gravitee-io/gravitee-api-management/commit/baa6f38d93f803087c624dfdf7899ddfcb9ada54",
-        "https://github.com/gravitee-io/gravitee-api-management/commit/c7992a28abe898b253ba773dc1375a19728ac4bd",
-        "https://github.com/gravitee-io/gravitee-api-management/commit/cbfc94f2c94fe5b8b896ab102317af25f78aa23b",
-        "https://github.com/gravitee-io/gravitee-api-management/pull/23649",
-        "https://github.com/gravitee-io/gravitee-api-management/releases/tag/4.12.35"
-      ],
-      "fetched": "2026-12-23T17:31:17Z"
-    },
-    {
       "id": "cve:CVE-2026-158987",
       "type": "cve",
       "source": "NVD",
@@ -1145,33 +1058,6 @@
         "https://www.joomcoder.com/"
       ],
       "fetched": "2026-12-24T13:31:18Z"
-    },
-    {
-      "id": "cve:CVE-2026-158947",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-158947",
-      "status": "Received",
-      "published": "2026-12-23T17:18:23.407",
-      "last_modified": "2026-12-23T17:18:23.407",
-      "cvss": 9.2,
-      "severity": "CRITICAL",
-      "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-89"
-      ],
-      "cpes": [],
-      "description": "CocoIndex 1.0.0-alpha.7 before 1.0.4 contains an sql injection vulnerability in its Postgres and SQLite target connectors, which quote table, schema and column identifiers without escaping embedded double quotes. Attackers controlling table_name, pg_schema_name or column names passed to table_target(), declare_table_target() or mount_table_target() can close the identifier and run SQL with the connector's privileges.",
-      "exploited": [],
-      "references": [
-        "https://github.com/cocoindex-io/cocoindex/blob/v1.0.3/python/cocoindex/connectors/postgres/_target.py#L69-L74",
-        "https://github.com/cocoindex-io/cocoindex/blob/v1.0.3/python/cocoindex/connectors/sqlite/_target.py#L148-L151",
-        "https://github.com/cocoindex-io/cocoindex/commit/f83e22e3d7b13cbb586c30ff391f6dfef0fbe935",
-        "https://github.com/cocoindex-io/cocoindex/pull/1947",
-        "https://github.com/cocoindex-io/cocoindex/releases/tag/v1.0.4",
-        "https://www.vulncheck.com/advisories/cocoindex-1.0.0-alpha.7-before-1.0.4-sql-injection-via-postgres-and-sqlite-connectors"
-      ],
-      "fetched": "2026-12-23T17:31:17Z"
     },
     {
       "id": "cve:CVE-2026-159120",
@@ -1557,58 +1443,69 @@
       "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
-      "id": "cve:CVE-2026-158191",
+      "id": "cve:CVE-2026-142712",
       "type": "cve",
       "source": "NVD",
-      "cve_id": "CVE-2026-158191",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-23T17:18:14.817",
-      "last_modified": "2026-12-23T17:18:14.967",
+      "cve_id": "CVE-2026-142712",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:23:24.380",
+      "last_modified": "2026-12-24T17:29:42.647",
       "cvss": 8.8,
       "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-269"
-      ],
-      "cpes": [],
-      "description": "Source review identified a potential authorization concern in the PeerPod API exposed by Sandboxed Containers Operator. Tenant-controlled references may be processed by a separately included reconciler with authority beyond the tenant namespace. The audit identified API reachability and a possible watch-scope gap, but could not inspect the reconciliation body to establish the resulting privileged action.",
-      "exploited": [],
-      "references": [
-        "https://access.redhat.com/security/cve/CVE-2026-133354",
-        "https://access.redhat.com/security/cve/CVE-2026-158191",
-        "https://access.redhat.com/security/vulnerabilities/RHSB-2026-022",
-        "https://bugzilla.redhat.com/show_bug.cgi?id=2596875"
-      ],
-      "fetched": "2026-12-23T17:31:17Z"
-    },
-    {
-      "id": "cve:CVE-2026-158941",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-158941",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-23T17:18:22.227",
-      "last_modified": "2026-12-23T17:18:22.393",
-      "cvss": 8.8,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:L/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
       "cwe": [
         "CWE-122"
       ],
-      "cpes": [],
-      "description": "Janus WebRTC Server before 0.16.6 and 1.0.0 before 1.4.6 contains a heap-based buffer overflow in janus_audiobridge_participant_denoise() in the AudioBridge plugin when built with RNNoise. Remote participants joining a sub-48 kHz room with denoise enabled can send a 60 ms or 120 ms Opus packet to write up to 7680 bytes past scratch buffers, crashing Janus.",
+      "cpes": [
+        "microsoft:windows_10_1607",
+        "microsoft:windows_10_1809",
+        "microsoft:windows_10_21h2",
+        "microsoft:windows_10_22h2",
+        "microsoft:windows_11_24h2",
+        "microsoft:windows_11_25h2",
+        "microsoft:windows_11_26h1",
+        "microsoft:windows_11_26h2",
+        "microsoft:windows_server_2016",
+        "microsoft:windows_server_2019",
+        "microsoft:windows_server_2022",
+        "microsoft:windows_server_2025"
+      ],
+      "description": "Heap-based buffer overflow in Windows Failover Cluster allows an unauthorized attacker to execute code over a network.",
       "exploited": [],
       "references": [
-        "https://github.com/meetecho/janus-gateway/blob/v1.4.5/src/plugins/janus_audiobridge.c#L10111-L10141",
-        "https://github.com/meetecho/janus-gateway/commit/3d67cd2aaa00a100fe83ba336e490139d0297d46",
-        "https://github.com/meetecho/janus-gateway/commit/a9d0b9ecd1aeccd6c2c5dbbfba551155b1093030",
-        "https://github.com/meetecho/janus-gateway/pull/3747",
-        "https://github.com/meetecho/janus-gateway/releases/tag/v0.16.6",
-        "https://github.com/meetecho/janus-gateway/releases/tag/v1.4.6",
-        "https://github.com/meetecho/janus-gateway/security/advisories/GHSA-jp3q-x5x9-96vc",
-        "https://www.vulncheck.com/advisories/janus-webrtc-server-before-0.16.6-and-1.4.6-heap-buffer-overflow-via-audiobridge-rnnoise-denoising"
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142712"
       ],
-      "fetched": "2026-12-23T17:31:17Z"
+      "fetched": "2026-12-24T17:31:30Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-142713",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-142713",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:23:24.597",
+      "last_modified": "2026-12-24T17:27:30.260",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-122"
+      ],
+      "cpes": [
+        "microsoft:windows_11_24h2",
+        "microsoft:windows_11_25h2",
+        "microsoft:windows_11_26h1",
+        "microsoft:windows_11_26h2",
+        "microsoft:windows_server_2025"
+      ],
+      "description": "Heap-based buffer overflow in Windows Failover Cluster allows an unauthorized attacker to execute code over a network.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142713"
+      ],
+      "fetched": "2026-12-24T17:31:30Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
       "id": "cve:CVE-2026-104482",
@@ -2233,110 +2130,6 @@
       "fetched": "2026-12-24T16:31:20Z"
     },
     {
-      "id": "cve:CVE-2026-158942",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-158942",
-      "status": "Received",
-      "published": "2026-12-23T17:18:22.430",
-      "last_modified": "2026-12-23T17:18:22.430",
-      "cvss": 8.7,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-150"
-      ],
-      "cpes": [],
-      "description": "wterm (@wterm/dom) before 0.1.9 contains a command injection vulnerability in handlePaste() that fails to strip ESC bytes from pasted text in bracketed paste mode. Attackers controlling clipboard contents can embed an ESC[201~ sequence and carriage return to end bracketed paste early and execute commands on the connected host.",
-      "exploited": [],
-      "references": [
-        "https://github.com/vercel-labs/wterm/blob/v0.1.8/packages/@wterm/dom/src/input.ts#L173-L184",
-        "https://github.com/vercel-labs/wterm/commit/8004b04eb898d21b03a0cfdaeae2ad0d869eb874",
-        "https://github.com/vercel-labs/wterm/pull/33",
-        "https://github.com/vercel-labs/wterm/releases/tag/v0.1.9",
-        "https://www.vulncheck.com/advisories/wterm-before-0.1.9-command-injection-via-bracketed-paste-in-handlepaste"
-      ],
-      "fetched": "2026-12-23T17:31:17Z"
-    },
-    {
-      "id": "cve:CVE-2026-158949",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-158949",
-      "status": "Received",
-      "published": "2026-12-23T17:18:23.787",
-      "last_modified": "2026-12-23T17:18:23.787",
-      "cvss": 8.7,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-22"
-      ],
-      "cpes": [],
-      "description": "daily_stock_analysis before 3.14.2 contains a path traversal vulnerability in the serve_spa handler for the /{full_path:path} route in api/app.py that allows unauthenticated attackers to read files outside the static directory. Attackers can send requests with .. or percent-encoded %2e%2e segments to read the .env file, admin password hash, .session_secret file, and application source.",
-      "exploited": [],
-      "references": [
-        "https://github.com/ZhuLinsen/daily_stock_analysis/blob/v3.14.1/api/app.py#L299-L315",
-        "https://github.com/ZhuLinsen/daily_stock_analysis/commit/c7f01cf6adc849e9dcf097a7efcaf94eb6cf5500",
-        "https://github.com/ZhuLinsen/daily_stock_analysis/pull/1160",
-        "https://github.com/ZhuLinsen/daily_stock_analysis/releases/tag/v3.14.2",
-        "https://www.vulncheck.com/advisories/daily-stock-analysis-before-3.14.2-path-traversal-via-spa-fallback-route"
-      ],
-      "fetched": "2026-12-23T17:31:17Z"
-    },
-    {
-      "id": "cve:CVE-2026-158950",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-158950",
-      "status": "Received",
-      "published": "2026-12-23T17:18:23.977",
-      "last_modified": "2026-12-23T17:18:23.977",
-      "cvss": 8.7,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-789"
-      ],
-      "cpes": [],
-      "description": "smallvec 1.15.0 before 1.16.7 with the impl_bincode feature contains an excessive memory allocation vulnerability in SmallVec Decode::decode and BorrowDecode::borrow_decode implementations. Attackers can supply a nine-byte input encoding a length of u64::MAX or a large length like 1 GiB to trigger capacity overflow panics or huge allocations, causing denial of service.",
-      "exploited": [],
-      "references": [
-        "https://github.com/smallvec/smallvec/blob/v1.16.6/src/lib.rs#L2716-L2780",
-        "https://github.com/smallvec/smallvec/commit/dd9694a119151dea34d515c4ffb84072398a1ddd",
-        "https://github.com/smallvec/smallvec/releases/tag/v1.16.7",
-        "https://github.com/smallvec/smallvec/security/advisories/GHSA-qh3p-ghwg-hcr4",
-        "https://www.vulncheck.com/advisories/smallvec-1.15.0-before-1.16.7-denial-of-service-via-untrusted-bincode-length-prefix"
-      ],
-      "fetched": "2026-12-23T17:31:17Z"
-    },
-    {
-      "id": "cve:CVE-2026-158959",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-158959",
-      "status": "Received",
-      "published": "2026-12-23T17:18:25.690",
-      "last_modified": "2026-12-23T17:18:25.690",
-      "cvss": 8.7,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-863"
-      ],
-      "cpes": [],
-      "description": "Goploy before 1.20.1 contains an incorrect authorization vulnerability in the GetBindUserList, Edit, AddUser and RemoveUser namespace handlers that allows namespace managers to act on namespaces they do not belong to. Attackers holding the manager role in one namespace can supply another namespace id to rename it, change membership, and add themselves as manager to control its projects and servers.",
-      "exploited": [],
-      "references": [
-        "https://github.com/zhenorzz/goploy/blob/v1.20.0/cmd/server/api/namespace/handler.go#L195-L221",
-        "https://github.com/zhenorzz/goploy/blob/v1.20.0/cmd/server/api/namespace/handler.go#L231-L243",
-        "https://github.com/zhenorzz/goploy/commit/9713283f6f5d804a7dc3edaf6f787888f9b0e80b",
-        "https://github.com/zhenorzz/goploy/releases/tag/v1.20.1",
-        "https://www.vulncheck.com/advisories/goploy-before-1.20.1-incorrect-authorization-via-namespace-user-management-handlers"
-      ],
-      "fetched": "2026-12-23T17:31:17Z"
-    },
-    {
       "id": "cve:CVE-2026-158983",
       "type": "cve",
       "source": "NVD",
@@ -2791,90 +2584,6 @@
       "fetched": "2026-12-24T14:31:22Z"
     },
     {
-      "id": "cve:CVE-2026-158943",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-158943",
-      "status": "Received",
-      "published": "2026-12-23T17:18:22.620",
-      "last_modified": "2026-12-23T17:18:22.620",
-      "cvss": 8.6,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-346"
-      ],
-      "cpes": [],
-      "description": "agentmemory before 0.9.18 contains an origin validation error in the viewer server that allows remote attackers to reach the authenticated REST API proxy by never validating the Host header. Attackers can lure users to a malicious page and use DNS rebinding to point a hostname at 127.0.0.1, reading the full memory store or invoking write routes via proxyToRestApi().",
-      "exploited": [],
-      "references": [
-        "https://github.com/rohitg00/agentmemory/blob/v0.9.17/src/viewer/server.ts#L155-L173",
-        "https://github.com/rohitg00/agentmemory/blob/v0.9.17/src/viewer/server.ts#L73-L116",
-        "https://github.com/rohitg00/agentmemory/commit/3e7b61efd0d9304944c5c37a1cc74a041d42ac83",
-        "https://github.com/rohitg00/agentmemory/pull/294",
-        "https://github.com/rohitg00/agentmemory/releases/tag/v0.9.18",
-        "https://www.vulncheck.com/advisories/agentmemory-before-0.9.18-dns-rebinding-via-viewer-server-proxy",
-        "https://github.com/rohitg00/agentmemory/pull/294"
-      ],
-      "fetched": "2026-12-23T17:31:17Z"
-    },
-    {
-      "id": "cve:CVE-2026-158944",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-158944",
-      "status": "Received",
-      "published": "2026-12-23T17:18:22.817",
-      "last_modified": "2026-12-23T17:18:22.817",
-      "cvss": 8.6,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-78"
-      ],
-      "cpes": [],
-      "description": "Mercury Agent before 1.1.11 contains an OS command injection vulnerability in PermissionManager.checkShellCommand() that allows attackers to bypass approval checks by chaining shell segments. Attackers influencing tool calls through prompt-injected content can append commands to auto-approved prefixes like 'echo ok;' to execute blocklisted commands without user approval.",
-      "exploited": [],
-      "references": [
-        "https://github.com/cosmicstack-labs/mercury-agent/blob/v1.1.9/src/capabilities/permissions.ts#L323-L364",
-        "https://github.com/cosmicstack-labs/mercury-agent/blob/v1.1.9/src/capabilities/shell/run-command.ts#L29-L31",
-        "https://github.com/cosmicstack-labs/mercury-agent/commit/675a398ed4b90237c3a084729e97bf0213c8d198",
-        "https://github.com/cosmicstack-labs/mercury-agent/pull/46",
-        "https://github.com/cosmicstack-labs/mercury-agent/pull/48",
-        "https://github.com/cosmicstack-labs/mercury-agent/releases/tag/v1.1.11",
-        "https://www.vulncheck.com/advisories/mercury-agent-before-1.1.11-os-command-injection-via-checkshellcommand"
-      ],
-      "fetched": "2026-12-23T17:31:17Z"
-    },
-    {
-      "id": "cve:CVE-2026-158951",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-158951",
-      "status": "Received",
-      "published": "2026-12-23T17:18:24.167",
-      "last_modified": "2026-12-23T17:18:24.167",
-      "cvss": 8.6,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-863"
-      ],
-      "cpes": [],
-      "description": "Odysseus through 1.0.3 contains an incorrect authorization vulnerability in the legacy /api/email/* routes that allows API token holders to bypass scope restrictions because require_owner() and require_user() skip bearer token scope checks. Attackers holding a chat-scoped API token can call /list, /send and /delete/{uid} to read the owner's mailbox, send email as the owner and delete messages.",
-      "exploited": [],
-      "references": [
-        "https://github.com/odysseus-dev/odysseus/blob/9d0d3720f4ca181d87bef94da826d730acc6d483/routes/email/email_helpers.py#L568-L583",
-        "https://github.com/odysseus-dev/odysseus/blob/9d0d3720f4ca181d87bef94da826d730acc6d483/routes/email/email_routes.py#L5998",
-        "https://github.com/odysseus-dev/odysseus/commit/5cfd90145e4f29991361364a76073621b0093604",
-        "https://github.com/odysseus-dev/odysseus/commit/a6c73443f4f52412b6851ccc1e6421841be349c3",
-        "https://github.com/odysseus-dev/odysseus/security/advisories/GHSA-xhc2-wjr4-6c3j",
-        "https://github.com/odysseus-dev/odysseus/tree/v1.0.4-dev.s1",
-        "https://www.vulncheck.com/advisories/odysseus-through-1.0.3-incorrect-authorization-via-api-email-token-scope-bypass"
-      ],
-      "fetched": "2026-12-23T17:31:17Z"
-    },
-    {
       "id": "cve:CVE-2026-158545",
       "type": "cve",
       "source": "NVD",
@@ -3051,136 +2760,33 @@
       "fetched": "2026-12-24T14:31:22Z"
     },
     {
-      "id": "cve:CVE-2026-158544",
+      "id": "cve:CVE-2026-159537",
       "type": "cve",
       "source": "NVD",
-      "cve_id": "CVE-2026-158544",
-      "status": "Deferred",
-      "published": "2026-12-23T17:18:16.777",
-      "last_modified": "2026-12-23T17:18:17.007",
-      "cvss": 8.5,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-119",
-        "CWE-121"
-      ],
-      "cpes": [],
-      "description": "A vulnerability was determined in TOTOLINK A950RG 4.1.2cu.5268_B20221104. The impacted element is the function setWiFiWdsAddConfig of the file /lib/cste_modules/wireless.so. Executing a manipulation of the argument wdsList can lead to stack-based buffer overflow. The attack may be launched remotely. The exploit has been publicly disclosed and may be utilized.",
-      "exploited": [],
-      "references": [
-        "https://hackmd.io/WwIapNUHTTyWIdI2kIhiDA",
-        "https://vuldb.com/cve/CVE-2026-158544",
-        "https://vuldb.com/submit/1143736",
-        "https://vuldb.com/vuln/464285",
-        "https://vuldb.com/vuln/464285/cti",
-        "https://www.totolink.net/"
-      ],
-      "fetched": "2026-12-23T17:31:17Z"
-    },
-    {
-      "id": "cve:CVE-2026-158952",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-158952",
+      "cve_id": "CVE-2026-159537",
       "status": "Received",
-      "published": "2026-12-23T17:18:24.353",
-      "last_modified": "2026-12-23T17:18:24.353",
+      "published": "2026-12-24T17:18:06.523",
+      "last_modified": "2026-12-24T17:18:06.523",
       "cvss": 8.5,
       "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-94"
-      ],
-      "cpes": [],
-      "description": "Bufbuild protoc-gen-validate before 1.3.4 contains a code injection vulnerability in its Java code generator that fails to safely quote string rule values and Any type URLs as Java string literals. Attackers supplying a crafted .proto schema can break out of string literals in const, in, pattern, or prefix rules to inject Java code that runs within the application using the generated validator.",
-      "exploited": [],
-      "references": [
-        "https://github.com/bufbuild/protoc-gen-validate/blob/v1.3.3/templates/java/string.go#L26-L58",
-        "https://github.com/bufbuild/protoc-gen-validate/commit/3b9f21bb5c827b2984018bbe2a2cb32c14b0f6d9",
-        "https://github.com/bufbuild/protoc-gen-validate/releases/tag/v1.3.4",
-        "https://github.com/bufbuild/protoc-gen-validate/security/advisories/GHSA-qv5c-686g-cpjg",
-        "https://www.vulncheck.com/advisories/protoc-gen-validate-before-1.3.4-code-injection-via-java-generator-string-rules"
-      ],
-      "fetched": "2026-12-23T17:31:17Z"
-    },
-    {
-      "id": "cve:CVE-2026-158953",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-158953",
-      "status": "Received",
-      "published": "2026-12-23T17:18:24.543",
-      "last_modified": "2026-12-23T17:18:24.543",
-      "cvss": 8.5,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-95"
-      ],
-      "cpes": [],
-      "description": "protoc-gen-validate before 1.3.4 contains a code injection vulnerability in its Python runtime validator that allows attackers to execute Python code via unquoted schema rule values passed to exec(). Attackers can supply a crafted .proto schema with malicious byte rule values or Any type URLs to run injected expressions when validate() is called.",
-      "exploited": [],
-      "references": [
-        "https://github.com/bufbuild/protoc-gen-validate/blob/v1.3.3/python/protoc_gen_validate/validator.py#L62-L69",
-        "https://github.com/bufbuild/protoc-gen-validate/blob/v1.3.3/python/protoc_gen_validate/validator.py#L948-L961",
-        "https://github.com/bufbuild/protoc-gen-validate/commit/3b9f21bb5c827b2984018bbe2a2cb32c14b0f6d9",
-        "https://github.com/bufbuild/protoc-gen-validate/releases/tag/v1.3.4",
-        "https://github.com/bufbuild/protoc-gen-validate/security/advisories/GHSA-qv5c-686g-cpjg",
-        "https://www.vulncheck.com/advisories/protoc-gen-validate-before-1.3.4-code-injection-via-python-validator-byte-rules"
-      ],
-      "fetched": "2026-12-23T17:31:17Z"
-    },
-    {
-      "id": "cve:CVE-2026-158960",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-158960",
-      "status": "Received",
-      "published": "2026-12-23T17:18:25.910",
-      "last_modified": "2026-12-23T17:18:25.910",
-      "cvss": 8.5,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:P/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:A/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
       "cwe": [
         "CWE-79"
       ],
       "cpes": [],
-      "description": "Pinry before 2.1.17 contains a stored cross-site scripting vulnerability in the niceLinks() helper that fails to escape double quotes in pin description URLs rendered with v-html. Authenticated users, including self-registered accounts, can store a URL that breaks out of the href attribute to inject event handlers, stealing viewers' API tokens to take over accounts including administrators.",
+      "description": "Argo CD 2.8.0 before 3.4.15, 3.5.0 before 3.5.9 and 3.6.0 before 3.6.3 contains a stored cross-site scripting vulnerability because the web UI opens the Chart.yaml home URL without scheme validation. Attackers controlling an allowed Helm chart repository can set home to a javascript: URL, so clicking the chart link runs script calling the Argo CD API with the victim's permissions.",
       "exploited": [],
       "references": [
-        "https://github.com/pinry/pinry/blob/v2.1.16/pinry-spa/src/components/Pins.vue#L39",
-        "https://github.com/pinry/pinry/blob/v2.1.16/pinry-spa/src/components/utils/niceLinks.js#L1-L11",
-        "https://github.com/pinry/pinry/commit/10968e7499f5c35c529d3abc1fce14eea38f7100",
-        "https://github.com/pinry/pinry/releases/tag/v2.1.17",
-        "https://www.vulncheck.com/advisories/pinry-before-2.1.17-stored-xss-via-pin-description-links-in-nicelinks"
+        "https://github.com/argoproj/argo-cd/blob/v3.6.2/ui/src/app/applications/components/application-details/application-details.tsx#L468",
+        "https://github.com/argoproj/argo-cd/commit/350f6bf3e0231f63543f5e3a0363e6a5eb1178cc",
+        "https://github.com/argoproj/argo-cd/commit/5b88885b40c1e47f49ae750b170e98d665643f8d",
+        "https://github.com/argoproj/argo-cd/commit/919d4c254090c371c7732d19eded705fcdaf40eb",
+        "https://github.com/argoproj/argo-cd/commit/ce7142c2a866f7a8f35cf1f2de7e6870738db763",
+        "https://github.com/argoproj/argo-cd/releases/tag/v3.6.3",
+        "https://github.com/argoproj/argo-cd/security/advisories/GHSA-rxm8-qc6h-3c8h",
+        "https://www.vulncheck.com/advisories/argo-cd-2.8.0-before-3.4.15-3.5.0-before-3.5.9-and-3.6.0-before-3.6.3-stored-xss-via-helm-chart-home-url"
       ],
-      "fetched": "2026-12-23T17:31:17Z"
-    },
-    {
-      "id": "cve:CVE-2026-158961",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-158961",
-      "status": "Received",
-      "published": "2026-12-23T17:18:26.100",
-      "last_modified": "2026-12-23T17:18:26.100",
-      "cvss": 8.5,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:P/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-434"
-      ],
-      "cpes": [],
-      "description": "Pinry before 2.1.17 contains a stored cross-site scripting vulnerability in ImageManager.create_for_url() that allows authenticated users to store HTML files by naming fetched images after the URL path segment. Attackers can make the server fetch an image/HTML polyglot from a URL ending in .html, served from /media as text/html, to steal viewers' API tokens and take over accounts.",
-      "exploited": [],
-      "references": [
-        "https://github.com/pinry/pinry/blob/v2.1.16/core/models.py#L19-L45",
-        "https://github.com/pinry/pinry/commit/10968e7499f5c35c529d3abc1fce14eea38f7100",
-        "https://github.com/pinry/pinry/releases/tag/v2.1.17",
-        "https://www.vulncheck.com/advisories/pinry-before-2.1.17-stored-xss-via-image-html-polyglot-in-create-for-url"
-      ],
-      "fetched": "2026-12-23T17:31:17Z"
+      "fetched": "2026-12-24T17:31:30Z"
     },
     {
       "id": "cve:CVE-2026-155258",
@@ -4399,6 +4005,42 @@
       "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
+      "id": "cve:CVE-2026-142722",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-142722",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:23:26.363",
+      "last_modified": "2026-12-24T17:12:14.647",
+      "cvss": 7.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-416"
+      ],
+      "cpes": [
+        "microsoft:windows_10_1607",
+        "microsoft:windows_10_1809",
+        "microsoft:windows_10_21h2",
+        "microsoft:windows_10_22h2",
+        "microsoft:windows_11_24h2",
+        "microsoft:windows_11_25h2",
+        "microsoft:windows_11_26h1",
+        "microsoft:windows_11_26h2",
+        "microsoft:windows_server_2016",
+        "microsoft:windows_server_2019",
+        "microsoft:windows_server_2022",
+        "microsoft:windows_server_2025"
+      ],
+      "description": "Use after free in Windows TPM allows an authorized attacker to elevate privileges locally.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142722"
+      ],
+      "fetched": "2026-12-24T17:31:30Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
       "id": "cve:CVE-2026-158641",
       "type": "cve",
       "source": "NVD",
@@ -4925,60 +4567,6 @@
       "fetched": "2026-12-24T15:31:22Z"
     },
     {
-      "id": "cve:CVE-2026-158543",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-158543",
-      "status": "Deferred",
-      "published": "2026-12-23T17:18:16.520",
-      "last_modified": "2026-12-23T17:18:16.740",
-      "cvss": 7.7,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-119",
-        "CWE-121"
-      ],
-      "cpes": [],
-      "description": "A vulnerability was found in TOTOLINK X6000R 9.4.0cu.1360_B20241207. The affected element is the function setLanguageCfg of the component shttpd. Performing a manipulation of the argument lang results in stack-based buffer overflow. The attack may be initiated remotely. The exploit has been made public and could be used.",
-      "exploited": [],
-      "references": [
-        "https://hackmd.io/Nx520VwUSuKpqw_pIyAC_A",
-        "https://vuldb.com/cve/CVE-2026-158543",
-        "https://vuldb.com/submit/1143340",
-        "https://vuldb.com/vuln/464284",
-        "https://vuldb.com/vuln/464284/cti",
-        "https://www.totolink.net/"
-      ],
-      "fetched": "2026-12-23T17:31:17Z"
-    },
-    {
-      "id": "cve:CVE-2026-158948",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-158948",
-      "status": "Received",
-      "published": "2026-12-23T17:18:23.597",
-      "last_modified": "2026-12-23T17:18:23.597",
-      "cvss": 7.7,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-184"
-      ],
-      "cpes": [],
-      "description": "Rowboat before 0.7.0 contains an incomplete denylist vulnerability in extractCommandNames() in command-executor.ts that allows attackers to bypass the command allowlist using a single & separator. Attackers controlling content the agent reads, such as prompt-injected tool output, can chain commands after an allowlisted command like echo to run arbitrary commands as the local user without a permission prompt.",
-      "exploited": [],
-      "references": [
-        "https://github.com/rowboatlabs/rowboat/blob/v0.6.9/apps/x/packages/core/src/application/lib/command-executor.ts#L8-L44",
-        "https://github.com/rowboatlabs/rowboat/commit/6373238ad8fca1cbb0aefd7b69e553c9422d9284",
-        "https://github.com/rowboatlabs/rowboat/pull/550",
-        "https://github.com/rowboatlabs/rowboat/releases/tag/v0.7.0",
-        "https://www.vulncheck.com/advisories/rowboat-before-0.7.0-command-allowlist-bypass-via-separator"
-      ],
-      "fetched": "2026-12-23T17:31:17Z"
-    },
-    {
       "id": "cve:CVE-2026-158553",
       "type": "cve",
       "source": "NVD",
@@ -5188,37 +4776,6 @@
         "https://www.dell.com/support/kbdoc/en-us/000543474/dsa-2026-553-security-update-for-dell-system-update-dsu-vulnerabilities"
       ],
       "fetched": "2026-12-24T15:31:22Z"
-    },
-    {
-      "id": "cve:CVE-2026-158934",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-158934",
-      "status": "Received",
-      "published": "2026-12-23T17:18:20.720",
-      "last_modified": "2026-12-23T17:18:20.720",
-      "cvss": 7.6,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:L/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-639"
-      ],
-      "cpes": [],
-      "description": "Gravitee API Management 4.8.0 before 4.8.6, 4.9.0 before 4.9.38, 4.10.0 before 4.10.34, 4.11.0 before 4.11.31, and 4.12.0 before 4.12.24 contains an authorization bypass vulnerability in the Automation API import and Management API v2 CRD import endpoints. Authenticated API_PUBLISHER users who know another API's crossId and hrid can replace its definition, plans, visibility and upstream endpoints and become its primary owner.",
-      "exploited": [],
-      "references": [
-        "https://github.com/gravitee-io/gravitee-api-management/blob/4.12.20/gravitee-apim-rest-api/gravitee-apim-rest-api-automation/gravitee-apim-rest-api-automation-rest/src/main/java/io/gravitee/apim/rest/api/automation/resource/ApisResource.java#L72-L128",
-        "https://github.com/gravitee-io/gravitee-api-management/commit/35e221556266b110e2b26077c82d103477572e6a",
-        "https://github.com/gravitee-io/gravitee-api-management/commit/4402058e3e149d5de6dd69c360caebe6c8079bae",
-        "https://github.com/gravitee-io/gravitee-api-management/commit/4a5b9900d4261c8873797348564dde654f3826ac",
-        "https://github.com/gravitee-io/gravitee-api-management/commit/7e4555a8a2e4569d45f965859e33c37e62532c71",
-        "https://github.com/gravitee-io/gravitee-api-management/commit/9cc28f065eabcdfb60eda342b2c45aa8dee0f3cc",
-        "https://github.com/gravitee-io/gravitee-api-management/commit/a0ec31b92c4c387686b4b2c2d8dffa87ecebbd7c",
-        "https://github.com/gravitee-io/gravitee-api-management/pull/21450",
-        "https://github.com/gravitee-io/gravitee-api-management/pull/21606",
-        "https://github.com/gravitee-io/gravitee-api-management/releases/tag/4.12.24"
-      ],
-      "fetched": "2026-12-23T17:31:17Z"
     },
     {
       "id": "cve:CVE-2026-158188",
@@ -5532,6 +5089,34 @@
       ],
       "fetched": "2026-12-24T17:01:50Z",
       "changes": "NVD Initial Analysis: added CVSS V3.1 score, affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-142727",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-142727",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:23:27.330",
+      "last_modified": "2026-12-24T17:08:28.863",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-416"
+      ],
+      "cpes": [
+        "microsoft:windows_server_2016",
+        "microsoft:windows_server_2019",
+        "microsoft:windows_server_2022",
+        "microsoft:windows_server_2025"
+      ],
+      "description": "Use after free in Windows DHCP Server allows an unauthorized attacker to execute code over a network.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142727"
+      ],
+      "fetched": "2026-12-24T17:31:30Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
       "id": "cve:CVE-2026-158194",
@@ -6538,32 +6123,6 @@
       "fetched": "2026-12-24T15:31:22Z"
     },
     {
-      "id": "cve:CVE-2025-71506",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2025-71506",
-      "status": "Received",
-      "published": "2026-12-23T17:18:03.247",
-      "last_modified": "2026-12-23T17:18:03.247",
-      "cvss": 7.2,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-22"
-      ],
-      "cpes": [],
-      "description": "AI Hedge Fund before 2.1.0, including v2026.5.9 through v2026.7.10, contains a path traversal vulnerability in save_json_file() that allows unauthenticated attackers to write files outside the outputs directory. Attackers can send POST requests to /storage/save-json with ../ sequences or absolute paths in filename, directly or via DNS rebinding, to overwrite files with attacker-controlled JSON.",
-      "exploited": [],
-      "references": [
-        "https://github.com/virattt/ai-hedge-fund/blob/v2.0.2/app/backend/routes/storage.py#L14-L35",
-        "https://github.com/virattt/ai-hedge-fund/commit/a7a99e5b4cbbe789f4e16bd02d794e86a2a3a3d2",
-        "https://github.com/virattt/ai-hedge-fund/issues/378",
-        "https://github.com/virattt/ai-hedge-fund/releases/tag/v2.1.0",
-        "https://www.vulncheck.com/advisories/ai-hedge-fund-before-2.1.0-path-traversal-via-filename-in-storage-save-json"
-      ],
-      "fetched": "2026-12-23T17:31:17Z"
-    },
-    {
       "id": "cve:CVE-2026-156000",
       "type": "cve",
       "source": "NVD",
@@ -6877,58 +6436,6 @@
         "https://www.vulncheck.com/advisories/rebacklogs-before-4.3.5-missing-authorization-in-ticket-sprint-status-controllers"
       ],
       "fetched": "2026-12-24T16:31:20Z"
-    },
-    {
-      "id": "cve:CVE-2026-158945",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-158945",
-      "status": "Deferred",
-      "published": "2026-12-23T17:18:23.013",
-      "last_modified": "2026-12-23T17:18:23.180",
-      "cvss": 7.1,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-346"
-      ],
-      "cpes": [],
-      "description": "9router before 0.4.30 contains an origin validation error in src/app/callback/page.js that sends OAuth code and state to window.opener via postMessage with a wildcard target origin. Attackers can open a provider authorization popup using 9router's public client_id and localhost callback, capture the victim's authorization code, and exchange it for an upstream LLM provider API token.",
-      "exploited": [],
-      "references": [
-        "https://github.com/decolua/9router/blob/v0.4.29/src/app/callback/page.js#L30-L43",
-        "https://github.com/decolua/9router/commit/52c38cf94c9723829e718a4fff90c4eec84e0295",
-        "https://github.com/decolua/9router/pull/998",
-        "https://github.com/decolua/9router/releases/tag/v0.4.30",
-        "https://www.vulncheck.com/advisories/9router-before-0.4.30-oauth-code-disclosure-via-wildcard-postmessage"
-      ],
-      "fetched": "2026-12-23T17:31:17Z"
-    },
-    {
-      "id": "cve:CVE-2026-158946",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-158946",
-      "status": "Received",
-      "published": "2026-12-23T17:18:23.213",
-      "last_modified": "2026-12-23T17:18:23.213",
-      "cvss": 7.1,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-346"
-      ],
-      "cpes": [],
-      "description": "RuView wifi-densepose-sensing-server before 0.3.1 contains an origin validation error that allows remote attackers to perform DNS rebinding because HTTP and WebSocket routers lack Host header validation or CORS. Malicious web pages can rebind to 127.0.0.1 to read pose data and vital signs, and invoke recording, model loading, or calibration routes when RUVIEW_API_TOKEN is unset.",
-      "exploited": [],
-      "references": [
-        "https://github.com/ruvnet/RuView/blob/v0.8.0/v2/crates/wifi-densepose-sensing-server/src/main.rs#L4974-L5075",
-        "https://github.com/ruvnet/RuView/commit/3685d16a491026bb98db319e3a7d3be1979ec4ce",
-        "https://github.com/ruvnet/RuView/pull/580",
-        "https://github.com/ruvnet/RuView/releases/tag/v1010",
-        "https://www.vulncheck.com/advisories/ruview-wifi-densepose-sensing-server-before-0.3.1-dns-rebinding-via-missing-host-validation"
-      ],
-      "fetched": "2026-12-23T17:31:17Z"
     },
     {
       "id": "cve:CVE-2026-156610",
@@ -7355,6 +6862,212 @@
       "changes": "NVD Initial Analysis: added CVSS V3.1 score, affected products (CPE), reference tags"
     },
     {
+      "id": "cve:CVE-2026-142714",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-142714",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:23:24.770",
+      "last_modified": "2026-12-24T17:26:39.290",
+      "cvss": 7.0,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-416"
+      ],
+      "cpes": [
+        "microsoft:windows_10_1607",
+        "microsoft:windows_10_1809",
+        "microsoft:windows_10_21h2",
+        "microsoft:windows_10_22h2",
+        "microsoft:windows_11_24h2",
+        "microsoft:windows_11_25h2",
+        "microsoft:windows_11_26h1",
+        "microsoft:windows_11_26h2",
+        "microsoft:windows_server_2016",
+        "microsoft:windows_server_2019",
+        "microsoft:windows_server_2022",
+        "microsoft:windows_server_2025"
+      ],
+      "description": "Use after free in Windows Cryptographic Services allows an authorized attacker to elevate privileges locally.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142714"
+      ],
+      "fetched": "2026-12-24T17:31:30Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-142718",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-142718",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:23:25.570",
+      "last_modified": "2026-12-24T17:16:08.683",
+      "cvss": 7.0,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-416"
+      ],
+      "cpes": [
+        "microsoft:windows_10_1607",
+        "microsoft:windows_10_1809",
+        "microsoft:windows_10_21h2",
+        "microsoft:windows_10_22h2",
+        "microsoft:windows_11_24h2",
+        "microsoft:windows_11_25h2",
+        "microsoft:windows_11_26h1",
+        "microsoft:windows_11_26h2",
+        "microsoft:windows_server_2016",
+        "microsoft:windows_server_2019",
+        "microsoft:windows_server_2022",
+        "microsoft:windows_server_2025"
+      ],
+      "description": "Use after free in Windows NetBIOS allows an authorized attacker to elevate privileges locally.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142718"
+      ],
+      "fetched": "2026-12-24T17:31:30Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-142721",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-142721",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:23:26.173",
+      "last_modified": "2026-12-24T17:13:44.537",
+      "cvss": 7.0,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-362"
+      ],
+      "cpes": [
+        "microsoft:windows_10_1809",
+        "microsoft:windows_10_21h2",
+        "microsoft:windows_10_22h2",
+        "microsoft:windows_11_24h2",
+        "microsoft:windows_11_25h2",
+        "microsoft:windows_11_26h1",
+        "microsoft:windows_11_26h2",
+        "microsoft:windows_server_2019",
+        "microsoft:windows_server_2022",
+        "microsoft:windows_server_2025"
+      ],
+      "description": "Concurrent execution using shared resource with improper synchronization ('race condition') in Windows Cloud Files Mini Filter Driver allows an authorized attacker to elevate privileges locally.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142721"
+      ],
+      "fetched": "2026-12-24T17:31:30Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-142724",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-142724",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:23:26.753",
+      "last_modified": "2026-12-24T17:10:28.277",
+      "cvss": 7.0,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-416"
+      ],
+      "cpes": [
+        "microsoft:windows_10_1607",
+        "microsoft:windows_10_1809",
+        "microsoft:windows_10_21h2",
+        "microsoft:windows_10_22h2",
+        "microsoft:windows_11_24h2",
+        "microsoft:windows_11_25h2",
+        "microsoft:windows_11_26h1",
+        "microsoft:windows_11_26h2",
+        "microsoft:windows_server_2016",
+        "microsoft:windows_server_2019",
+        "microsoft:windows_server_2022",
+        "microsoft:windows_server_2025"
+      ],
+      "description": "Use after free in Windows exFAT File System allows an authorized attacker to elevate privileges locally.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142724"
+      ],
+      "fetched": "2026-12-24T17:31:30Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-142726",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-142726",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:23:27.160",
+      "last_modified": "2026-12-24T17:09:12.097",
+      "cvss": 7.0,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-416"
+      ],
+      "cpes": [
+        "microsoft:windows_server_2016",
+        "microsoft:windows_server_2019",
+        "microsoft:windows_server_2022",
+        "microsoft:windows_server_2025"
+      ],
+      "description": "Use after free in Windows Active Directory allows an authorized attacker to elevate privileges locally.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142726"
+      ],
+      "fetched": "2026-12-24T17:31:30Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-142728",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-142728",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:23:27.503",
+      "last_modified": "2026-12-24T17:07:34.393",
+      "cvss": 7.0,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-416"
+      ],
+      "cpes": [
+        "microsoft:windows_10_1607",
+        "microsoft:windows_10_1809",
+        "microsoft:windows_10_21h2",
+        "microsoft:windows_10_22h2",
+        "microsoft:windows_11_24h2",
+        "microsoft:windows_11_25h2",
+        "microsoft:windows_11_26h1",
+        "microsoft:windows_11_26h2",
+        "microsoft:windows_server_2016",
+        "microsoft:windows_server_2019",
+        "microsoft:windows_server_2022",
+        "microsoft:windows_server_2025"
+      ],
+      "description": "Use after free in Windows Fast FAT Driver allows an authorized attacker to elevate privileges locally.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142728"
+      ],
+      "fetched": "2026-12-24T17:31:30Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
       "id": "cve:CVE-2026-131673",
       "type": "cve",
       "source": "NVD",
@@ -7722,7 +7435,7 @@
   "osv": [],
   "counts": {
     "news": 31,
-    "cve": 274,
+    "cve": 261,
     "osv": 0
   },
   "briefings": []
