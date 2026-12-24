@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T13:31:18Z",
+  "generated": "2026-12-24T13:46:00Z",
   "window_hours": 24,
   "news": [
     {
@@ -1024,31 +1024,6 @@
       "fetched": "2026-12-24T00:31:34Z"
     },
     {
-      "id": "cve:CVE-2026-158779",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-158779",
-      "status": "Received",
-      "published": "2026-12-23T13:18:26.270",
-      "last_modified": "2026-12-23T13:18:26.270",
-      "cvss": 9.3,
-      "severity": "CRITICAL",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-1392"
-      ],
-      "cpes": [],
-      "description": "Smart Gateways Smart Meter Gateway firmware through 2026120201 contains a default credentials vulnerability that allows unauthenticated remote attackers to gain administrative access through the web interface. Attackers can log in with the unchanged default admin:smartgateways credentials, which stay active after commissioning without enforced password changes, to take administrative control of the gateway.",
-      "exploited": [],
-      "references": [
-        "https://www.smartgateways.nl",
-        "https://www.vulncheck.com/advisories/smart-gateways-smart-meter-gateway-through-2026120201-default-administrative-credentials",
-        "https://www.zeroscience.mk/#/advisories/ZSL-2026-6040",
-        "https://www.zeroscience.mk/codes/smartgateways_creds.txt"
-      ],
-      "fetched": "2026-12-23T13:31:23Z"
-    },
-    {
       "id": "cve:CVE-2026-158535",
       "type": "cve",
       "source": "NVD",
@@ -1817,94 +1792,6 @@
       "fetched": "2026-12-23T19:31:15Z"
     },
     {
-      "id": "cve:CVE-2026-148811",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-148811",
-      "status": "Deferred",
-      "published": "2026-12-23T13:18:11.550",
-      "last_modified": "2026-12-23T13:18:11.797",
-      "cvss": 8.8,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-352"
-      ],
-      "cpes": [],
-      "description": "Cross-Site Request Forgery (CSRF) vulnerability in Apselo Authorsy authorsy allows Cross Site Request Forgery.This issue affects Authorsy: from n/a before 1.0.9.",
-      "exploited": [],
-      "references": [
-        "https://patchstack.com/database/wordpress/plugin/authorsy/vulnerability/wordpress-authorsy-plugin-1-0-9-cross-site-request-forgery-csrf-vulnerability?_s_id=cve"
-      ],
-      "fetched": "2026-12-23T13:31:23Z"
-    },
-    {
-      "id": "cve:CVE-2026-152492",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-152492",
-      "status": "Deferred",
-      "published": "2026-12-23T13:18:16.517",
-      "last_modified": "2026-12-23T13:18:16.677",
-      "cvss": 8.8,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-352"
-      ],
-      "cpes": [],
-      "description": "Cross-Site Request Forgery (CSRF) vulnerability in Aethonic Poptics poptics allows Cross Site Request Forgery.This issue affects Poptics: from n/a before 1.0.23.",
-      "exploited": [],
-      "references": [
-        "https://patchstack.com/database/wordpress/plugin/poptics/vulnerability/wordpress-poptics-plugin-1-0-23-cross-site-request-forgery-csrf-vulnerability?_s_id=cve"
-      ],
-      "fetched": "2026-12-23T13:31:23Z"
-    },
-    {
-      "id": "cve:CVE-2026-152493",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-152493",
-      "status": "Deferred",
-      "published": "2026-12-23T13:18:16.713",
-      "last_modified": "2026-12-23T13:18:16.877",
-      "cvss": 8.8,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-352"
-      ],
-      "cpes": [],
-      "description": "Cross-Site Request Forgery (CSRF) vulnerability in axew3.com WP w3all phpBB wp-w3all-phpbb-integration allows Cross Site Request Forgery.This issue affects WP w3all phpBB: from n/a before 3.2.8.26.",
-      "exploited": [],
-      "references": [
-        "https://patchstack.com/database/wordpress/plugin/wp-w3all-phpbb-integration/vulnerability/wordpress-wp-w3all-phpbb-plugin-3-2-8-26-cross-site-request-forgery-csrf-vulnerability?_s_id=cve"
-      ],
-      "fetched": "2026-12-23T13:31:23Z"
-    },
-    {
-      "id": "cve:CVE-2026-152518",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-152518",
-      "status": "Deferred",
-      "published": "2026-12-23T13:18:17.870",
-      "last_modified": "2026-12-23T13:18:18.083",
-      "cvss": 8.8,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-352"
-      ],
-      "cpes": [],
-      "description": "Cross-Site Request Forgery (CSRF) vulnerability in wpWax FormGent formgent allows Cross Site Request Forgery.This issue affects FormGent: from n/a before 1.12.7.",
-      "exploited": [],
-      "references": [
-        "https://patchstack.com/database/wordpress/plugin/formgent/vulnerability/wordpress-formgent-plugin-1-12-7-cross-site-request-forgery-csrf-vulnerability?_s_id=cve"
-      ],
-      "fetched": "2026-12-23T13:31:23Z"
-    },
-    {
       "id": "cve:CVE-2026-126516",
       "type": "cve",
       "source": "NVD",
@@ -2604,52 +2491,6 @@
         "https://www.joomcoder.com/"
       ],
       "fetched": "2026-12-24T13:31:18Z"
-    },
-    {
-      "id": "cve:CVE-2026-158716",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-158716",
-      "status": "Received",
-      "published": "2026-12-23T13:18:24.540",
-      "last_modified": "2026-12-23T13:18:24.540",
-      "cvss": 8.7,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:A/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-78"
-      ],
-      "cpes": [],
-      "description": "D-Link DIR-819 firmware 1.06B05 through 1.06B06 contains an OS command injection vulnerability in /cgi-bin/webupg where the cmd parameter is passed to popen(). Unauthenticated attackers can send a POST with name=shell, key=twmode, and a forged Referer header to execute arbitrary commands as root.",
-      "exploited": [],
-      "references": [
-        "https://supportannouncement.us.dlink.com/security/publication.aspx?name=SAP10489",
-        "https://www.vulncheck.com/advisories/d-link-dir-819-1-06b05-through-1-06b06-os-command-injection-via-webupg"
-      ],
-      "fetched": "2026-12-23T13:31:23Z"
-    },
-    {
-      "id": "cve:CVE-2026-158774",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-158774",
-      "status": "Received",
-      "published": "2026-12-23T13:18:25.700",
-      "last_modified": "2026-12-23T13:18:25.700",
-      "cvss": 8.7,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:A/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-306"
-      ],
-      "cpes": [],
-      "description": "D-Link DIR-819 firmware 1.06B05 through 1.06B06 contains a missing authentication vulnerability in the /start_telnet endpoint that allows unauthenticated attackers to enable telnet by removing the iptables rule blocking TCP port 23. Attackers who can reach the web interface can open the telnet service and log in with stock admin/admin credentials to obtain an interactive device shell.",
-      "exploited": [],
-      "references": [
-        "https://supportannouncement.us.dlink.com/security/publication.aspx?name=SAP10489",
-        "https://www.vulncheck.com/advisories/d-link-dir-819-1-06b05-through-1-06b06-missing-authentication-via-start-telnet"
-      ],
-      "fetched": "2026-12-23T13:31:23Z"
     },
     {
       "id": "cve:CVE-2026-158821",
@@ -3365,34 +3206,6 @@
         "https://github.com/esm-dev/esm.sh/security/advisories/GHSA-9h7x-pggj-f6mq"
       ],
       "fetched": "2026-12-24T01:31:20Z"
-    },
-    {
-      "id": "cve:CVE-2026-158533",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-158533",
-      "status": "Deferred",
-      "published": "2026-12-23T13:18:23.120",
-      "last_modified": "2026-12-23T13:18:23.357",
-      "cvss": 8.6,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-119",
-        "CWE-121"
-      ],
-      "cpes": [],
-      "description": "A vulnerability was identified in TOTOLINK N350RT 9.3.5u.6466_B20250825. This vulnerability affects the function setPasswordCfg of the file cstecgi.cgi. Such manipulation of the argument admpass leads to stack-based buffer overflow. The attack may be performed from remote. The exploit is publicly available and might be used.",
-      "exploited": [],
-      "references": [
-        "https://gist.github.com/wyxstarry/e7944e866dab268e0210024c4ef2c81b",
-        "https://vuldb.com/cve/CVE-2026-158533",
-        "https://vuldb.com/submit/1143768",
-        "https://vuldb.com/vuln/464259",
-        "https://vuldb.com/vuln/464259/cti",
-        "https://www.totolink.net/"
-      ],
-      "fetched": "2026-12-23T13:31:23Z"
     },
     {
       "id": "cve:CVE-2026-158534",
@@ -4400,31 +4213,6 @@
       "fetched": "2026-12-24T09:31:21Z"
     },
     {
-      "id": "cve:CVE-2026-76065",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-76065",
-      "status": "Received",
-      "published": "2026-12-23T13:18:26.820",
-      "last_modified": "2026-12-23T13:18:26.820",
-      "cvss": 8.2,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-170"
-      ],
-      "cpes": [],
-      "description": "NASA CryptoLib 1.2.2 through 1.5.2 contains an improper null termination vulnerability in the KMC crypto service client that allows out-of-bounds stack reads. Attackers controlling the KMC encrypt response can supply a metadata entry of 256 bytes or longer to leave the strncpy buffer unterminated and crash the process.",
-      "exploited": [],
-      "references": [
-        "https://github.com/nasa/CryptoLib/blob/v1.5.2/src/crypto/kmc/cryptography_interface_kmc_crypto_service.template.c#L1522-L1534",
-        "https://github.com/nasa/CryptoLib/blob/v1.5.2/src/crypto/kmc/cryptography_interface_kmc_crypto_service.template.c#L388-L400",
-        "https://github.com/nasa/CryptoLib/pull/571",
-        "https://www.vulncheck.com/advisories/nasa-cryptolib-1.2.2-through-1.5.2-out-of-bounds-read-via-kmc-metadata-buffer"
-      ],
-      "fetched": "2026-12-23T13:31:23Z"
-    },
-    {
       "id": "cve:CVE-2026-158900",
       "type": "cve",
       "source": "NVD",
@@ -4643,42 +4431,6 @@
         "https://www.dtsearch.com/ReleaseNotes.html"
       ],
       "fetched": "2026-12-24T04:31:31Z"
-    },
-    {
-      "id": "cve:CVE-2026-129192",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-129192",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:21:11.253",
-      "last_modified": "2026-12-23T13:16:04.203",
-      "cvss": 8.1,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-122"
-      ],
-      "cpes": [
-        "microsoft:windows_10_1607",
-        "microsoft:windows_10_1809",
-        "microsoft:windows_10_21h2",
-        "microsoft:windows_10_22h2",
-        "microsoft:windows_11_24h2",
-        "microsoft:windows_11_25h2",
-        "microsoft:windows_11_26h1",
-        "microsoft:windows_11_26h2",
-        "microsoft:windows_server_2016",
-        "microsoft:windows_server_2019",
-        "microsoft:windows_server_2022",
-        "microsoft:windows_server_2025"
-      ],
-      "description": "Heap-based buffer overflow in Line Printer Daemon Service (LPD) allows an unauthorized attacker to execute code over a network.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-129192"
-      ],
-      "fetched": "2026-12-23T13:31:23Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
       "id": "cve:CVE-2026-11924",
@@ -5049,65 +4801,6 @@
         "https://github.com/pandora-analysis/pandora/commit/5168eab9f2789a98b7c7a2c688318584505026e9"
       ],
       "fetched": "2026-12-24T10:31:19Z"
-    },
-    {
-      "id": "cve:CVE-2026-128185",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-128185",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:21:01.513",
-      "last_modified": "2026-12-23T13:23:25.463",
-      "cvss": 7.8,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-843"
-      ],
-      "cpes": [
-        "microsoft:windows_10_1607",
-        "microsoft:windows_10_1809",
-        "microsoft:windows_10_21h2",
-        "microsoft:windows_10_22h2",
-        "microsoft:windows_11_24h2",
-        "microsoft:windows_11_25h2",
-        "microsoft:windows_11_26h1",
-        "microsoft:windows_11_26h2",
-        "microsoft:windows_server_2016",
-        "microsoft:windows_server_2019",
-        "microsoft:windows_server_2022",
-        "microsoft:windows_server_2025"
-      ],
-      "description": "Access of resource using incompatible type ('type confusion') in Windows Universal Disk Format File System Driver (UDFS) allows an authorized attacker to elevate privileges locally.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-128185"
-      ],
-      "fetched": "2026-12-23T13:31:23Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
-    },
-    {
-      "id": "cve:CVE-2026-155801",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-155801",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-23T13:18:19.800",
-      "last_modified": "2026-12-23T13:18:19.993",
-      "cvss": 7.8,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-94"
-      ],
-      "cpes": [],
-      "description": "A flaw was found in Emacs. When opening a spreadsheet in Simple Emacs Spreadsheet (SES) mode, non-standard cell names are processed without proper input validation. An attacker could trick a user into opening a specially crafted spreadsheet file, resulting in arbitrary code execution with the privileges of the victim user.",
-      "exploited": [],
-      "references": [
-        "https://access.redhat.com/security/cve/CVE-2026-155801",
-        "https://bugzilla.redhat.com/show_bug.cgi?id=2604135"
-      ],
-      "fetched": "2026-12-23T13:31:23Z"
     },
     {
       "id": "cve:CVE-2026-10614",
@@ -6249,42 +5942,6 @@
         "https://www.dell.com/support/kbdoc/en-hk/000546245/dsa-2027-028-security-update-for-dell-supportassist-for-aluminium-os-multiple-vulnerabilities"
       ],
       "fetched": "2026-12-24T13:31:18Z"
-    },
-    {
-      "id": "cve:CVE-2026-128183",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-128183",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:21:01.090",
-      "last_modified": "2026-12-23T13:25:50.197",
-      "cvss": 7.5,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-706"
-      ],
-      "cpes": [
-        "microsoft:windows_10_1607",
-        "microsoft:windows_10_1809",
-        "microsoft:windows_10_21h2",
-        "microsoft:windows_10_22h2",
-        "microsoft:windows_11_24h2",
-        "microsoft:windows_11_25h2",
-        "microsoft:windows_11_26h1",
-        "microsoft:windows_11_26h2",
-        "microsoft:windows_server_2016",
-        "microsoft:windows_server_2019",
-        "microsoft:windows_server_2022",
-        "microsoft:windows_server_2025"
-      ],
-      "description": "Improper authorization in Windows IIS allows an authorized attacker to perform tampering over a network.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-128183"
-      ],
-      "fetched": "2026-12-23T13:31:23Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
       "id": "cve:CVE-2026-126517",
@@ -8621,142 +8278,6 @@
       "fetched": "2026-12-24T08:31:16Z"
     },
     {
-      "id": "cve:CVE-2026-152343",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-152343",
-      "status": "Deferred",
-      "published": "2026-12-23T13:18:15.970",
-      "last_modified": "2026-12-23T13:18:16.130",
-      "cvss": 7.1,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:L",
-      "cwe": [
-        "CWE-79"
-      ],
-      "cpes": [],
-      "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Serhii Pasyuk Gmedia Photo Gallery grand-media allows Reflected XSS.This issue affects Gmedia Photo Gallery: from n/a before 1.25.6.",
-      "exploited": [],
-      "references": [
-        "https://patchstack.com/database/wordpress/plugin/grand-media/vulnerability/wordpress-gmedia-photo-gallery-plugin-1-25-6-cross-site-scripting-xss-vulnerability?_s_id=cve"
-      ],
-      "fetched": "2026-12-23T13:31:23Z"
-    },
-    {
-      "id": "cve:CVE-2026-152476",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-152476",
-      "status": "Deferred",
-      "published": "2026-12-23T13:18:16.320",
-      "last_modified": "2026-12-23T13:18:16.483",
-      "cvss": 7.1,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:L",
-      "cwe": [
-        "CWE-79"
-      ],
-      "cpes": [],
-      "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Datasolution Colissimo Officiel : Méthodes de livraison pour WooCommerce colissimo-shipping-methods-for-woocommerce allows Reflected XSS.This issue affects Colissimo Officiel : Méthodes de livraison pour WooCommerce: from n/a before 3.2.2.",
-      "exploited": [],
-      "references": [
-        "https://patchstack.com/database/wordpress/plugin/colissimo-shipping-methods-for-woocommerce/vulnerability/wordpress-colissimo-officiel-methodes-de-livraison-pour-woocommerce-plugin-3-2-2-cross-site-scripting-xss-vulnerability?_s_id=cve"
-      ],
-      "fetched": "2026-12-23T13:31:23Z"
-    },
-    {
-      "id": "cve:CVE-2026-152505",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-152505",
-      "status": "Deferred",
-      "published": "2026-12-23T13:18:17.123",
-      "last_modified": "2026-12-23T13:18:17.280",
-      "cvss": 7.1,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:L",
-      "cwe": [
-        "CWE-79"
-      ],
-      "cpes": [],
-      "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in grooni Groovy Menu groovy-menu-free allows Reflected XSS.This issue affects Groovy Menu: from n/a before 1.4.11.",
-      "exploited": [],
-      "references": [
-        "https://patchstack.com/database/wordpress/plugin/groovy-menu-free/vulnerability/wordpress-groovy-menu-plugin-1-4-11-cross-site-scripting-xss-vulnerability?_s_id=cve"
-      ],
-      "fetched": "2026-12-23T13:31:23Z"
-    },
-    {
-      "id": "cve:CVE-2026-152508",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-152508",
-      "status": "Deferred",
-      "published": "2026-12-23T13:18:17.313",
-      "last_modified": "2026-12-23T13:18:17.487",
-      "cvss": 7.1,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:L",
-      "cwe": [
-        "CWE-79"
-      ],
-      "cpes": [],
-      "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Ashan Perera EventON eventon-lite allows Stored XSS.This issue affects EventON: from n/a before 2.6.2.",
-      "exploited": [],
-      "references": [
-        "https://patchstack.com/database/wordpress/plugin/eventon-lite/vulnerability/wordpress-eventon-plugin-2-6-2-cross-site-scripting-xss-vulnerability?_s_id=cve"
-      ],
-      "fetched": "2026-12-23T13:31:23Z"
-    },
-    {
-      "id": "cve:CVE-2026-152537",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-152537",
-      "status": "Deferred",
-      "published": "2026-12-23T13:18:18.610",
-      "last_modified": "2026-12-23T13:18:18.823",
-      "cvss": 7.1,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:L",
-      "cwe": [
-        "CWE-79"
-      ],
-      "cpes": [],
-      "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in ConversLabs WPSubscription subscription allows Reflected XSS.This issue affects WPSubscription: from n/a before 2.6.4.",
-      "exploited": [],
-      "references": [
-        "https://patchstack.com/database/wordpress/plugin/subscription/vulnerability/wordpress-wpsubscription-plugin-2-6-4-cross-site-scripting-xss-vulnerability?_s_id=cve"
-      ],
-      "fetched": "2026-12-23T13:31:23Z"
-    },
-    {
-      "id": "cve:CVE-2026-158193",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-158193",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-23T13:18:22.180",
-      "last_modified": "2026-12-23T13:18:22.357",
-      "cvss": 7.1,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:L",
-      "cwe": [
-        "CWE-269"
-      ],
-      "cpes": [],
-      "description": "Source review identified potential management-credential disclosure in Hawtio Operator. The controller can generate a Jolokia client certificate and copy its private key into the namespace of a tenant-created Hawtio resource. A tenant able to read that Secret may authenticate to services trusting the certificate. Legacy API versions may also allow a requester annotation to bypass a custom-host authorization check.",
-      "exploited": [],
-      "references": [
-        "https://access.redhat.com/kb/7151517",
-        "https://access.redhat.com/security/cve/CVE-2026-133354",
-        "https://access.redhat.com/security/cve/CVE-2026-158193",
-        "https://access.redhat.com/security/vulnerabilities/RHSB-2026-022",
-        "https://bugzilla.redhat.com/show_bug.cgi?id=2596823"
-      ],
-      "fetched": "2026-12-23T13:31:23Z"
-    },
-    {
       "id": "cve:CVE-2026-67209",
       "type": "cve",
       "source": "NVD",
@@ -9490,35 +9011,6 @@
         "https://www.vulncheck.com/advisories/huabeitech-agent-desk-through-1.6.3-privilege-escalation-via-role-assign-permission"
       ],
       "fetched": "2026-12-24T00:31:34Z"
-    },
-    {
-      "id": "cve:CVE-2026-128319",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-128319",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:21:10.877",
-      "last_modified": "2026-12-23T13:17:15.027",
-      "cvss": 7.0,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-923"
-      ],
-      "cpes": [
-        "microsoft:windows_11_24h2",
-        "microsoft:windows_11_25h2",
-        "microsoft:windows_11_26h1",
-        "microsoft:windows_11_26h2",
-        "microsoft:windows_server_2025"
-      ],
-      "description": "Improper restriction of communication channel to intended endpoints in Windows Failover Cluster allows an authorized attacker to elevate privileges locally.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-128319"
-      ],
-      "fetched": "2026-12-23T13:31:23Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
       "id": "cve:CVE-2026-126511",
@@ -10265,7 +9757,7 @@
   "osv": [],
   "counts": {
     "news": 36,
-    "cve": 373,
+    "cve": 353,
     "osv": 0
   },
   "briefings": []
