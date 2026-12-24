@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T13:01:31Z",
+  "generated": "2026-12-24T13:16:02Z",
   "window_hours": 24,
   "news": [
     {
@@ -239,6 +239,23 @@
         "Zero-Day"
       ],
       "fetched": "2026-12-24T12:46:16Z"
+    },
+    {
+      "id": "news:af18d1c017e4f059",
+      "type": "news",
+      "source": "BleepingComputer",
+      "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+      "published": "2026-12-24T13:02:50Z",
+      "summary": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]",
+      "exploited": [
+        "zero-day"
+      ],
+      "tags": [
+        "Security",
+        "Artificial Intelligence"
+      ],
+      "fetched": "2026-12-24T13:16:02Z"
     },
     {
       "id": "news:a47d002bb0a2e760",
@@ -1774,36 +1791,6 @@
         "https://github.com/pluginsGLPI/genericobject/security/advisories/GHSA-6r3j-74pf-v7q5"
       ],
       "fetched": "2026-12-23T19:31:15Z"
-    },
-    {
-      "id": "cve:CVE-2026-129193",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-129193",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:21:11.460",
-      "last_modified": "2026-12-23T13:15:05.947",
-      "cvss": 8.8,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-122",
-        "CWE-822"
-      ],
-      "cpes": [
-        "microsoft:windows_11_24h2",
-        "microsoft:windows_11_25h2",
-        "microsoft:windows_11_26h1",
-        "microsoft:windows_11_26h2",
-        "microsoft:windows_server_2025"
-      ],
-      "description": "Heap-based buffer overflow in Console Window Host allows an authorized attacker to elevate privileges locally.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-129193"
-      ],
-      "fetched": "2026-12-23T13:15:59Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
       "id": "cve:CVE-2026-148811",
@@ -6170,42 +6157,6 @@
       "changes": "disclosure CVE Modified: removed weakness (CWE)"
     },
     {
-      "id": "cve:CVE-2026-129197",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-129197",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:21:12.233",
-      "last_modified": "2026-12-23T13:11:16.480",
-      "cvss": 7.5,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:C/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-416"
-      ],
-      "cpes": [
-        "microsoft:windows_10_1607",
-        "microsoft:windows_10_1809",
-        "microsoft:windows_10_21h2",
-        "microsoft:windows_10_22h2",
-        "microsoft:windows_11_24h2",
-        "microsoft:windows_11_25h2",
-        "microsoft:windows_11_26h1",
-        "microsoft:windows_11_26h2",
-        "microsoft:windows_server_2016",
-        "microsoft:windows_server_2019",
-        "microsoft:windows_server_2022",
-        "microsoft:windows_server_2025"
-      ],
-      "description": "No cwe for this issue in Windows Hyper-V allows an authorized attacker to execute code locally.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-129197"
-      ],
-      "fetched": "2026-12-23T13:15:59Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
-    },
-    {
       "id": "cve:CVE-2026-128183",
       "type": "cve",
       "source": "NVD",
@@ -9447,38 +9398,6 @@
       "fetched": "2026-12-24T00:31:34Z"
     },
     {
-      "id": "cve:CVE-2026-129194",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-129194",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:21:11.637",
-      "last_modified": "2026-12-23T13:12:59.423",
-      "cvss": 7.0,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-122"
-      ],
-      "cpes": [
-        "microsoft:windows_10_1607",
-        "microsoft:windows_10_1809",
-        "microsoft:windows_10_21h2",
-        "microsoft:windows_10_22h2",
-        "microsoft:windows_11_24h2",
-        "microsoft:windows_11_25h2",
-        "microsoft:windows_11_26h1",
-        "microsoft:windows_11_26h2"
-      ],
-      "description": "Heap-based buffer overflow in Windows Mobile Broadband allows an authorized attacker to elevate privileges locally.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-129194"
-      ],
-      "fetched": "2026-12-23T13:15:59Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
-    },
-    {
       "id": "cve:CVE-2026-128319",
       "type": "cve",
       "source": "NVD",
@@ -10251,8 +10170,8 @@
   ],
   "osv": [],
   "counts": {
-    "news": 35,
-    "cve": 372,
+    "news": 36,
+    "cve": 369,
     "osv": 0
   },
   "briefings": []
