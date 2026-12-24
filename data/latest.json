@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T08:16:01Z",
+  "generated": "2026-12-24T08:31:16Z",
   "window_hours": 24,
   "news": [
     {
@@ -1581,6 +1581,30 @@
       "fetched": "2026-12-24T01:31:20Z"
     },
     {
+      "id": "cve:CVE-2026-159263",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-159263",
+      "status": "Received",
+      "published": "2026-12-24T08:19:33.613",
+      "last_modified": "2026-12-24T08:19:33.613",
+      "cvss": 9.2,
+      "severity": "CRITICAL",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:H/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-918"
+      ],
+      "cpes": [],
+      "description": "LacusCore, the capture engine used by Lacus and Lookyloo, includes an 'only_global_lookups' setting (enabled by default) that is intended to prevent server-side captures of private or loopback IP addresses. In affected versions the guard that enforces this setting is conditioned on the absence of a user-supplied proxy: the private-IP check is skipped entirely whenever a proxy object is present in the capture request. An unauthenticated remote attacker who can submit a capture job (e.g. via the /submit endpoint) can therefore supply a proxy whose server address resolves to a loopback or private-range host, or supply a proxy object with a 'bypass' entry naming an internal host so that the headless browser connects to it directly. The capture engine then fetches the internal resource on the attacker's behalf and returns the resulting page content, HAR archive, and screenshot through the normal export endpoints. This constitutes a Server-Side Request Forgery that allows anonymous disclosure of services reachable only from the Lookyloo server or its internal network, such as unauthenticated admin interfaces or cloud instance-metadata endpoints. No authentication, special configuration changes, or user interaction are required; the default configuration is sufficient. The vulnerability affects LacusCore prior to 1.28.10 and the dependent Lacus and Lookyloo applications that bundle it.",
+      "exploited": [],
+      "references": [
+        "https://github.com/Lookyloo/lookyloo/commit/0cbe2db1624c350f2cba47ee575fc0be5c81ed66",
+        "https://github.com/ail-project/LacusCore/commit/ef30ddfd18c3a5a16649a32752eac4326813bbc2",
+        "https://github.com/ail-project/lacus/commit/97dad2b777b462f91282dfa548c20d3c5018c99c"
+      ],
+      "fetched": "2026-12-24T08:31:16Z"
+    },
+    {
       "id": "cve:CVE-2026-123821",
       "type": "cve",
       "source": "NVD",
@@ -2615,6 +2639,28 @@
         "https://gitea.osmocom.org/osmocom/libosmo-sigtran/commit/a3420f745dd3b5375c6fe74fbf13317f2837eea0"
       ],
       "fetched": "2026-12-24T06:31:26Z"
+    },
+    {
+      "id": "cve:CVE-2026-159262",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-159262",
+      "status": "Received",
+      "published": "2026-12-24T08:19:33.410",
+      "last_modified": "2026-12-24T08:19:33.410",
+      "cvss": 8.7,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-918"
+      ],
+      "cpes": [],
+      "description": "The ProxySettings Pydantic model in lookyloo-models accepted a user-supplied 'bypass' field that was passed through to Playwright's browser context as a list of hosts to access without the configured proxy. Lookyloo's only_global_lookups setting (enabled by default) is intended to prevent capture of URLs pointing to private or internal IP addresses such as 127.0.0.1. However, this validation is skipped when a proxy is provided in the capture request. An unauthenticated remote attacker could exploit this by submitting a capture request to the /submit endpoint with a proxy configuration that includes a 'bypass' value set to an internal hostname or IP address (e.g., 127.0.0.1). This causes Playwright to connect directly to the internal service without routing through the proxy, bypassing the private-IP restriction. The attacker can then retrieve the response content, HAR data, and screenshots of the internal page via the /bin/<uuid>/export endpoint. This allows reading pages from services that are only reachable from the Lookyloo server or its internal network, including cloud metadata endpoints and unauthenticated admin interfaces. The vulnerability affects Lookyloo v1.43.2 with LacusCore 1.28.4 and the develop branch at commit 4173b6e with LacusCore 1.28.8, using default settings.",
+      "exploited": [],
+      "references": [
+        "https://github.com/Lookyloo/lookyloo-models/commit/4b8e3a321492cbab10bf6d064310413ff430fefe"
+      ],
+      "fetched": "2026-12-24T08:31:16Z"
     },
     {
       "id": "cve:CVE-2026-157120",
@@ -4383,6 +4429,28 @@
       "fetched": "2026-12-24T07:31:15Z"
     },
     {
+      "id": "cve:CVE-2026-107876",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-107876",
+      "status": "Received",
+      "published": "2026-12-24T08:19:31.410",
+      "last_modified": "2026-12-24T08:19:31.410",
+      "cvss": 8.3,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-88"
+      ],
+      "cpes": [],
+      "description": "NextGen Healthcare Mirth Connect Administrator Launcher before 1.6.1 on macOS writes the title element of a server-supplied JNLP file to a JVM options file without neutralizing line breaks. A malicious server, or an attacker able to modify the JNLP response, can add arbitrary Java Virtual Machine options, which can lead to code execution as the user who launches the connection. Writing the added options to the file was demonstrated; code execution on macOS was not demonstrated.",
+      "exploited": [],
+      "references": [
+        "https://successcommunity.nextgen.com/s/article/Mirth-Plug-In-Central"
+      ],
+      "fetched": "2026-12-24T08:31:16Z"
+    },
+    {
       "id": "cve:CVE-2026-126058",
       "type": "cve",
       "source": "NVD",
@@ -5157,6 +5225,28 @@
         "https://github.com/MontFerret/ferret/security/advisories/GHSA-ch6m-68q4-4q4g"
       ],
       "fetched": "2026-12-24T01:31:20Z"
+    },
+    {
+      "id": "cve:CVE-2026-107872",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-107872",
+      "status": "Received",
+      "published": "2026-12-24T08:19:29.960",
+      "last_modified": "2026-12-24T08:19:29.960",
+      "cvss": 7.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-88"
+      ],
+      "cpes": [],
+      "description": "NextGen Healthcare Mirth Connect Administrator Launcher before 1.6.1 does not neutralize line breaks in the SSL protocols setting of a saved connection before passing it to the script that starts the Administrator. A local attacker who can modify the launcher's saved connections file can add arbitrary Java Virtual Machine options, which can lead to code execution as the user who launches that connection. The same value supplied by a server in a JNLP file is not affected.",
+      "exploited": [],
+      "references": [
+        "https://successcommunity.nextgen.com/s/article/Mirth-Plug-In-Central"
+      ],
+      "fetched": "2026-12-24T08:31:16Z"
     },
     {
       "id": "cve:CVE-2026-139085",
@@ -8062,6 +8152,28 @@
       "fetched": "2026-12-24T07:31:15Z"
     },
     {
+      "id": "cve:CVE-2026-107874",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-107874",
+      "status": "Received",
+      "published": "2026-12-24T08:19:31.260",
+      "last_modified": "2026-12-24T08:19:31.260",
+      "cvss": 7.4,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:N/A:N",
+      "cwe": [
+        "CWE-611"
+      ],
+      "cpes": [],
+      "description": "NextGen Healthcare Mirth Connect Administrator Launcher before 1.6.1 parses JNLP files with external entity processing enabled. A malicious server, or an attacker able to modify the JNLP response, can cause the launcher to read local files that the user can access when the user launches a connection to that server. Reading local files into the parsed document was demonstrated.",
+      "exploited": [],
+      "references": [
+        "https://successcommunity.nextgen.com/s/article/Mirth-Plug-In-Central"
+      ],
+      "fetched": "2026-12-24T08:31:16Z"
+    },
+    {
       "id": "cve:CVE-2026-13254",
       "type": "cve",
       "source": "NVD",
@@ -8754,6 +8866,28 @@
         "https://github.com/n8n-io/n8n/releases/tag/n8n%403.8.1"
       ],
       "fetched": "2026-12-24T02:31:15Z"
+    },
+    {
+      "id": "cve:CVE-2026-107879",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-107879",
+      "status": "Received",
+      "published": "2026-12-24T08:19:31.553",
+      "last_modified": "2026-12-24T08:19:31.553",
+      "cvss": 7.1,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
+      "cwe": [
+        "CWE-321"
+      ],
+      "cpes": [],
+      "description": "NextGen Healthcare Mirth Connect Administrator Launcher before 1.6.1 loads and saves its user truststore with a fixed empty password, so the integrity check of the file gives no protection. A local attacker who can write to the truststore file can replace it with one that contains certificates of the attacker's choice, and the launcher loads it without an error.",
+      "exploited": [],
+      "references": [
+        "https://successcommunity.nextgen.com/s/article/Mirth-Plug-In-Central"
+      ],
+      "fetched": "2026-12-24T08:31:16Z"
     },
     {
       "id": "cve:CVE-2026-158713",
@@ -10458,7 +10592,7 @@
   "osv": [],
   "counts": {
     "news": 40,
-    "cve": 379,
+    "cve": 385,
     "osv": 0
   },
   "briefings": []
