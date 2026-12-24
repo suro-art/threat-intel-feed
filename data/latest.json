@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T21:01:23Z",
+  "generated": "2026-12-24T21:16:01Z",
   "window_hours": 24,
   "news": [
     {
@@ -321,32 +321,6 @@
         "Healthcare"
       ],
       "fetched": "2026-12-24T20:46:17Z"
-    },
-    {
-      "id": "news:8d6fb431b6771e50",
-      "type": "news",
-      "source": "BleepingComputer",
-      "title": "Casio says Yotpo breach exposed 1.35 million customer records",
-      "url": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
-      "published": "2026-12-23T20:56:29Z",
-      "summary": "Casio confirmed that a data breach at its third-party service provider Yotpo exposed information belonging to its customers. [...]",
-      "exploited": [],
-      "tags": [
-        "Security"
-      ],
-      "fetched": "2026-12-23T21:01:30Z"
-    },
-    {
-      "id": "news:a4aa28437a63c871",
-      "type": "news",
-      "source": "Kevin Beaumont (Mastodon)",
-      "title": "RE: https:// infosec.exchange/@jordinki/117 837505405366100 “Somewhere claiming to be Redwire” 🤣",
-      "url": "https://cyberplace.social/@GossiTheDog/117837663486440800",
-      "published": "2026-12-23T21:07:30Z",
-      "summary": "RE: https:// infosec.exchange/@jordinki/117 837505405366100 “Somewhere claiming to be Redwire” 🤣",
-      "exploited": [],
-      "tags": [],
-      "fetched": "2026-12-23T21:16:01Z"
     },
     {
       "id": "news:57c3156936940258",
@@ -2729,42 +2703,6 @@
       "fetched": "2026-12-24T14:31:22Z"
     },
     {
-      "id": "cve:CVE-2026-145330",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-145330",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:24:00.920",
-      "last_modified": "2026-12-23T21:01:16.747",
-      "cvss": 8.2,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-416"
-      ],
-      "cpes": [
-        "microsoft:windows_10_1607",
-        "microsoft:windows_10_1809",
-        "microsoft:windows_10_21h2",
-        "microsoft:windows_10_22h2",
-        "microsoft:windows_11_24h2",
-        "microsoft:windows_11_25h2",
-        "microsoft:windows_11_26h1",
-        "microsoft:windows_11_26h2",
-        "microsoft:windows_server_2016",
-        "microsoft:windows_server_2019",
-        "microsoft:windows_server_2022",
-        "microsoft:windows_server_2025"
-      ],
-      "description": "Use after free in Windows Hyper-V allows an authorized attacker to elevate privileges locally.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145330"
-      ],
-      "fetched": "2026-12-23T21:01:30Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
-    },
-    {
       "id": "cve:CVE-2026-103566",
       "type": "cve",
       "source": "NVD",
@@ -3400,42 +3338,6 @@
         "https://bugzilla.redhat.com/show_bug.cgi?id=2572694"
       ],
       "fetched": "2026-12-24T20:31:16Z"
-    },
-    {
-      "id": "cve:CVE-2026-145326",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-145326",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:24:00.033",
-      "last_modified": "2026-12-23T21:13:46.670",
-      "cvss": 7.8,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-285"
-      ],
-      "cpes": [
-        "microsoft:windows_10_1607",
-        "microsoft:windows_10_1809",
-        "microsoft:windows_10_21h2",
-        "microsoft:windows_10_22h2",
-        "microsoft:windows_11_24h2",
-        "microsoft:windows_11_25h2",
-        "microsoft:windows_11_26h1",
-        "microsoft:windows_11_26h2",
-        "microsoft:windows_server_2016",
-        "microsoft:windows_server_2019",
-        "microsoft:windows_server_2022",
-        "microsoft:windows_server_2025"
-      ],
-      "description": "Improper authorization in Windows Error Reporting allows an authorized attacker to elevate privileges locally.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145326"
-      ],
-      "fetched": "2026-12-23T21:16:01Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
       "id": "cve:CVE-2026-127953",
@@ -4421,42 +4323,6 @@
         "https://github.com/proftpd/proftpd/pull/2599"
       ],
       "fetched": "2026-12-24T18:31:18Z"
-    },
-    {
-      "id": "cve:CVE-2026-145327",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-145327",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:24:00.270",
-      "last_modified": "2026-12-23T21:07:13.370",
-      "cvss": 7.5,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
-      "cwe": [
-        "CWE-125"
-      ],
-      "cpes": [
-        "microsoft:windows_10_1607",
-        "microsoft:windows_10_1809",
-        "microsoft:windows_10_21h2",
-        "microsoft:windows_10_22h2",
-        "microsoft:windows_11_24h2",
-        "microsoft:windows_11_25h2",
-        "microsoft:windows_11_26h1",
-        "microsoft:windows_11_26h2",
-        "microsoft:windows_server_2016",
-        "microsoft:windows_server_2019",
-        "microsoft:windows_server_2022",
-        "microsoft:windows_server_2025"
-      ],
-      "description": "Out-of-bounds read in Windows Fax and Scan Service allows an unauthorized attacker to disclose information over a network.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145327"
-      ],
-      "fetched": "2026-12-23T21:16:01Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
       "id": "cve:CVE-2026-125464",
@@ -5885,71 +5751,6 @@
       "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
-      "id": "cve:CVE-2026-132563",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-132563",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:22:02.537",
-      "last_modified": "2026-12-23T20:46:16.420",
-      "cvss": 7.0,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-416"
-      ],
-      "cpes": [
-        "microsoft:windows_10_1607",
-        "microsoft:windows_10_1809",
-        "microsoft:windows_10_21h2",
-        "microsoft:windows_10_22h2",
-        "microsoft:windows_11_24h2",
-        "microsoft:windows_11_25h2",
-        "microsoft:windows_11_26h1",
-        "microsoft:windows_11_26h2",
-        "microsoft:windows_server_2016",
-        "microsoft:windows_server_2019",
-        "microsoft:windows_server_2022",
-        "microsoft:windows_server_2025"
-      ],
-      "description": "Use after free in Windows Quality of Service (QoS) Packet Scheduler allows an authorized attacker to elevate privileges locally.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132563"
-      ],
-      "fetched": "2026-12-23T21:01:30Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
-    },
-    {
-      "id": "cve:CVE-2026-127962",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-127962",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:20:49.570",
-      "last_modified": "2026-12-23T21:03:46.673",
-      "cvss": 7.0,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-362"
-      ],
-      "cpes": [
-        "microsoft:windows_11_24h2",
-        "microsoft:windows_11_25h2",
-        "microsoft:windows_11_26h1",
-        "microsoft:windows_11_26h2",
-        "microsoft:windows_server_2025"
-      ],
-      "description": "Concurrent execution using shared resource with improper synchronization ('race condition') in Windows Kernel allows an authorized attacker to elevate privileges locally.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-127962"
-      ],
-      "fetched": "2026-12-23T21:16:01Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
-    },
-    {
       "id": "cve:CVE-2026-144361",
       "type": "cve",
       "source": "NVD",
@@ -6179,8 +5980,8 @@
   ],
   "osv": [],
   "counts": {
-    "news": 26,
-    "cve": 210,
+    "news": 24,
+    "cve": 205,
     "osv": 0
   },
   "briefings": []
