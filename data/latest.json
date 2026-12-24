@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T14:46:13Z",
+  "generated": "2026-12-24T15:01:33Z",
   "window_hours": 24,
   "news": [
     {
@@ -8555,6 +8555,34 @@
       "fetched": "2026-12-24T00:31:34Z"
     },
     {
+      "id": "cve:CVE-2026-144360",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-144360",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:23:34.940",
+      "last_modified": "2026-12-24T14:57:03.587",
+      "cvss": 7.0,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-415"
+      ],
+      "cpes": [
+        "microsoft:visual_studio_2017",
+        "microsoft:visual_studio_2019",
+        "microsoft:visual_studio_2022",
+        "microsoft:visual_studio_2026"
+      ],
+      "description": "Double free in Visual Studio allows an authorized attacker to elevate privileges locally.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-144360"
+      ],
+      "fetched": "2026-12-24T15:01:33Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
       "id": "cve:CVE-2026-158804",
       "type": "cve",
       "source": "NVD",
@@ -9080,7 +9108,7 @@
   "osv": [],
   "counts": {
     "news": 36,
-    "cve": 323,
+    "cve": 324,
     "osv": 0
   },
   "briefings": []
