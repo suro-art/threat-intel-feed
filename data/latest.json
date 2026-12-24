@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T13:46:00Z",
+  "generated": "2026-12-24T14:01:35Z",
   "window_hours": 24,
   "news": [
     {
@@ -258,47 +258,18 @@
       "fetched": "2026-12-24T13:16:02Z"
     },
     {
-      "id": "news:a47d002bb0a2e760",
+      "id": "news:a71864a518900ff6",
       "type": "news",
       "source": "BleepingComputer",
-      "title": "Game marketplace itch.io discloses data breach affecting early users",
-      "url": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
-      "published": "2026-12-23T13:54:39Z",
-      "summary": "Indie game marketplace itch.io disclosed a data breach after hackers stole information on accounts registered before April 2015 and website source code from an older server. [...]",
+      "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+      "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+      "published": "2026-12-24T14:00:43Z",
+      "summary": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users. [...]",
       "exploited": [],
       "tags": [
         "Security"
       ],
-      "fetched": "2026-12-23T14:01:31Z"
-    },
-    {
-      "id": "news:2d88b9ce4ed59dd7",
-      "type": "news",
-      "source": "Wiz",
-      "title": "Santa’s Second List: Which AI Agents Are Naughty or Nice?",
-      "url": "https://www.wiz.io/blog/naughty-nice-list-ai-agents",
-      "published": "2026-12-23T13:45:55Z",
-      "summary": "How Wiz keeps Santa on schedule this holiday season",
-      "exploited": [],
-      "tags": [],
-      "fetched": "2026-12-23T14:01:31Z"
-    },
-    {
-      "id": "news:7b3c1d430f488d26",
-      "type": "news",
-      "source": "SecurityWeek",
-      "title": "AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe",
-      "url": "https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/",
-      "published": "2026-12-23T13:49:52Z",
-      "summary": "The attackers targeted more than 130 organizations, including component suppliers, weapons manufacturers, and policy institutions. The post AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe appeared first on SecurityWeek .",
-      "exploited": [],
-      "tags": [
-        "Artificial Intelligence",
-        "aerospace",
-        "AI",
-        "defense"
-      ],
-      "fetched": "2026-12-23T14:01:31Z"
+      "fetched": "2026-12-24T14:01:35Z"
     },
     {
       "id": "news:4458228db7165350",
@@ -1790,42 +1761,6 @@
         "https://github.com/pluginsGLPI/genericobject/security/advisories/GHSA-6r3j-74pf-v7q5"
       ],
       "fetched": "2026-12-23T19:31:15Z"
-    },
-    {
-      "id": "cve:CVE-2026-126516",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-126516",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:20:43.850",
-      "last_modified": "2026-12-23T13:59:17.503",
-      "cvss": 8.8,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-122"
-      ],
-      "cpes": [
-        "microsoft:windows_10_1607",
-        "microsoft:windows_10_1809",
-        "microsoft:windows_10_21h2",
-        "microsoft:windows_10_22h2",
-        "microsoft:windows_11_24h2",
-        "microsoft:windows_11_25h2",
-        "microsoft:windows_11_26h1",
-        "microsoft:windows_11_26h2",
-        "microsoft:windows_server_2016",
-        "microsoft:windows_server_2019",
-        "microsoft:windows_server_2022",
-        "microsoft:windows_server_2025"
-      ],
-      "description": "Heap-based buffer overflow in Microsoft Graphics Component allows an unauthorized attacker to execute code over a network.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-126516"
-      ],
-      "fetched": "2026-12-23T14:01:31Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
       "id": "cve:CVE-2026-13123",
@@ -5944,70 +5879,6 @@
       "fetched": "2026-12-24T13:31:18Z"
     },
     {
-      "id": "cve:CVE-2026-126517",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-126517",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:20:44.073",
-      "last_modified": "2026-12-23T13:58:11.123",
-      "cvss": 7.5,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:C/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-416"
-      ],
-      "cpes": [
-        "microsoft:windows_10_1607",
-        "microsoft:windows_10_1809",
-        "microsoft:windows_10_21h2",
-        "microsoft:windows_10_22h2",
-        "microsoft:windows_11_24h2",
-        "microsoft:windows_11_25h2",
-        "microsoft:windows_11_26h1",
-        "microsoft:windows_11_26h2",
-        "microsoft:windows_server_2016",
-        "microsoft:windows_server_2019",
-        "microsoft:windows_server_2022",
-        "microsoft:windows_server_2025"
-      ],
-      "description": "Use after free in Windows Hyper-V allows an authorized attacker to elevate privileges locally.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-126517"
-      ],
-      "fetched": "2026-12-23T14:01:31Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
-    },
-    {
-      "id": "cve:CVE-2026-126520",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-126520",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:20:44.310",
-      "last_modified": "2026-12-23T13:56:52.773",
-      "cvss": 7.5,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:C/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-416"
-      ],
-      "cpes": [
-        "microsoft:windows_11_24h2",
-        "microsoft:windows_11_25h2",
-        "microsoft:windows_11_26h2",
-        "microsoft:windows_server_2025"
-      ],
-      "description": "Use after free in Windows Hyper-V allows an authorized attacker to execute code locally.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-126520"
-      ],
-      "fetched": "2026-12-23T14:01:31Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
-    },
-    {
       "id": "cve:CVE-2026-12637",
       "type": "cve",
       "source": "NVD",
@@ -9013,70 +8884,6 @@
       "fetched": "2026-12-24T00:31:34Z"
     },
     {
-      "id": "cve:CVE-2026-126511",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-126511",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:20:42.747",
-      "last_modified": "2026-12-23T14:01:20.470",
-      "cvss": 7.0,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-122"
-      ],
-      "cpes": [
-        "microsoft:windows_10_1607",
-        "microsoft:windows_10_1809",
-        "microsoft:windows_10_21h2",
-        "microsoft:windows_10_22h2",
-        "microsoft:windows_11_24h2",
-        "microsoft:windows_11_25h2",
-        "microsoft:windows_11_26h1",
-        "microsoft:windows_11_26h2",
-        "microsoft:windows_server_2016",
-        "microsoft:windows_server_2019",
-        "microsoft:windows_server_2022",
-        "microsoft:windows_server_2025"
-      ],
-      "description": "Heap-based buffer overflow in Windows Workstation Service allows an authorized attacker to elevate privileges locally.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-126511"
-      ],
-      "fetched": "2026-12-23T14:01:31Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
-    },
-    {
-      "id": "cve:CVE-2026-131672",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-131672",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:22:00.213",
-      "last_modified": "2026-12-23T14:01:18.823",
-      "cvss": 7.0,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-416",
-        "CWE-822"
-      ],
-      "cpes": [
-        "microsoft:windows_server_2019",
-        "microsoft:windows_server_2022",
-        "microsoft:windows_server_2025"
-      ],
-      "description": "Use after free in Windows Resilient File System (ReFS) Deduplication Service allows an authorized attacker to elevate privileges locally.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-131672"
-      ],
-      "fetched": "2026-12-23T14:01:31Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
-    },
-    {
       "id": "cve:CVE-2026-12641",
       "type": "cve",
       "source": "NVD",
@@ -9756,8 +9563,8 @@
   ],
   "osv": [],
   "counts": {
-    "news": 36,
-    "cve": 353,
+    "news": 34,
+    "cve": 348,
     "osv": 0
   },
   "briefings": []
