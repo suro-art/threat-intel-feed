@@ -1461,5 +1461,27 @@
       "https://github.com/Lookyloo/PlaywrightCapture/commit/828c87b8367f84bb515d6c5615dca79be4313e10"
     ],
     "fetched": "2026-12-24T09:31:21Z"
+  },
+  {
+    "id": "cve:CVE-2026-159327",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-159327",
+    "status": "Received",
+    "published": "2026-12-24T10:17:21.233",
+    "last_modified": "2026-12-24T10:17:21.233",
+    "cvss": 7.8,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:N/SC:H/SI:L/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-22"
+    ],
+    "cpes": [],
+    "description": "The pandora malware analysis framework's TAR extraction worker in pandora/workers/extractor.py records extracted file paths using the raw tarinfo.name from archive entries rather than the sanitized path produced by Python's tarfile data filter. Although the actual extraction call correctly applies filter='data' to safely extract archive members, the subsequent path computation used to track extracted files (dest_dir / tarinfo.name) relies on the untrusted, unsanitized name from the archive. A maliciously crafted TAR archive containing entries with path traversal sequences (such as ../) or absolute paths could cause the framework to record file paths that resolve outside the intended extraction directory. Depending on how the extracted file paths are used in subsequent analysis steps, this could lead to incorrect file tracking, unintended file access, or information disclosure.",
+    "exploited": [],
+    "references": [
+      "https://github.com/pandora-analysis/pandora/commit/5168eab9f2789a98b7c7a2c688318584505026e9"
+    ],
+    "fetched": "2026-12-24T10:31:19Z"
   }
 ]
