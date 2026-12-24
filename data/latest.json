@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T07:31:15Z",
+  "generated": "2026-12-24T07:46:16Z",
   "window_hours": 24,
   "news": [
     {
@@ -1654,29 +1654,6 @@
       "fetched": "2026-12-23T22:31:16Z"
     },
     {
-      "id": "cve:CVE-2026-144413",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-144413",
-      "status": "Deferred",
-      "published": "2026-12-23T07:18:06.143",
-      "last_modified": "2026-12-23T07:18:06.533",
-      "cvss": 9.1,
-      "severity": "CRITICAL",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
-      "cwe": [
-        "CWE-269"
-      ],
-      "cpes": [],
-      "description": "The WooCommerce Multiple Email Recipients plugin for WordPress is vulnerable to Privilege Escalation via Account Takeover in all versions up to, and including, 1.2.16 This is due to the `add_multiple_email_recipients()` function falling back to reading the `_wmep_email_2` parameter directly from `$_REQUEST` — without any capability check or ownership verification — when the target user has no stored `_wmep_email_*` user meta, allowing the attacker-controlled address to be appended to the `$to` recipient string passed to `wp_mail()`. The only protective gate is a WooCommerce lost-password nonce printed on the public unauthenticated form, which is not bound to any specific user and can therefore be scraped and replayed in a single request without any victim interaction. This makes it possible for unauthenticated attackers to inject their own email address into the `customer_reset_password` email flow — which has additional recipients enabled by default — receive the password-reset message containing the reset key, user ID, and login for any targeted account including administrators, and use it to reset that account's password and achieve full account takeover. Successful exploitation gives the attacker control of a distinct, already-privileged Administrator account; it does not promote the attacker's original account.",
-      "exploited": [],
-      "references": [
-        "https://www.dropbox.com/scl/fi/8hx62xpxlmqukdcrq5l7e/woocommerce-multiple-email-recipients.zip?rlkey=m4h3qd5yopj3ahu13s44g8o2m&dl=0",
-        "https://www.wordfence.com/threat-intel/vulnerabilities/id/d8f6237d-8542-48c1-9ba7-cdaf68d051f0?source=cve"
-      ],
-      "fetched": "2026-12-23T07:31:34Z"
-    },
-    {
       "id": "cve:CVE-2026-158827",
       "type": "cve",
       "source": "NVD",
@@ -1888,29 +1865,6 @@
         "https://github.com/pluginsGLPI/genericobject/security/advisories/GHSA-6r3j-74pf-v7q5"
       ],
       "fetched": "2026-12-23T19:31:15Z"
-    },
-    {
-      "id": "cve:CVE-2026-15504",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-15504",
-      "status": "Deferred",
-      "published": "2026-12-23T07:18:09.060",
-      "last_modified": "2026-12-23T07:18:09.277",
-      "cvss": 8.8,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-434"
-      ],
-      "cpes": [],
-      "description": "The Challan Pro plugin for WordPress is vulnerable to Arbitrary File Upload in all versions up to, and including, 5.0.1 via the woo_invoice_font_download_ajax function. This is due to insufficient file type validation that only blocks .zip files and lack of capability checks on the AJAX handler. This makes it possible for authenticated attackers, with subscriber-level access and above, to upload files that may be executable, which makes remote code execution possible. The required nonce can be obtained by any authenticated user from the My Account Orders page, and the default .htaccess protection can be bypassed by uploading a malicious .htaccess file first.",
-      "exploited": [],
-      "references": [
-        "https://webappick.com/woo-invoice-pro-changelog/",
-        "https://www.wordfence.com/threat-intel/vulnerabilities/id/0cd9c6ba-606a-4337-b1e0-5dd95c67b1c5?source=cve"
-      ],
-      "fetched": "2026-12-23T07:31:34Z"
     },
     {
       "id": "cve:CVE-2026-129193",
@@ -6329,50 +6283,6 @@
       "fetched": "2026-12-24T00:31:34Z"
     },
     {
-      "id": "cve:CVE-2026-138762",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-138762",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-23T07:18:03.670",
-      "last_modified": "2026-12-23T07:18:05.510",
-      "cvss": 7.5,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
-      "cwe": [
-        "CWE-680"
-      ],
-      "cpes": [],
-      "description": "Dell iDRAC Service Module (iSM), versions prior to 6.2.0.0, contains an Integer Overflow to Buffer Overflow vulnerability in the iDRAC Service Module. An unauthenticated attacker with remote access could potentially exploit this vulnerability, leading to Denial of service.",
-      "exploited": [],
-      "references": [
-        "https://www.dell.com/support/kbdoc/en-us/000540878/dsa-2026-535-security-update-for-dell-idrac-service-module-vulnerabilities"
-      ],
-      "fetched": "2026-12-23T07:31:34Z"
-    },
-    {
-      "id": "cve:CVE-2026-138763",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-138763",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-23T07:18:05.560",
-      "last_modified": "2026-12-23T07:18:05.787",
-      "cvss": 7.5,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
-      "cwe": [
-        "CWE-680"
-      ],
-      "cpes": [],
-      "description": "Dell iDRAC Service Module (iSM), versions prior to 6.2.0.0, contains an Integer Overflow to Buffer Overflow vulnerability in the iDRAC Service Module. An unauthenticated attacker with remote access could potentially exploit this vulnerability, leading to Denial of service.",
-      "exploited": [],
-      "references": [
-        "https://www.dell.com/support/kbdoc/en-us/000540878/dsa-2026-535-security-update-for-dell-idrac-service-module-vulnerabilities"
-      ],
-      "fetched": "2026-12-23T07:31:34Z"
-    },
-    {
       "id": "cve:CVE-2026-138757",
       "type": "cve",
       "source": "NVD",
@@ -8150,54 +8060,6 @@
         "https://support.dlink.com/resource/SECURITY_ADVISEMENTS/DIR-825M/DIR-825M_REVAx_FIRMWARE_v1.1.6_20261130163758.zip"
       ],
       "fetched": "2026-12-24T07:31:15Z"
-    },
-    {
-      "id": "cve:CVE-2026-158501",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-158501",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-23T07:18:08.720",
-      "last_modified": "2026-12-23T07:18:08.960",
-      "cvss": 7.4,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:H/A:H",
-      "cwe": [
-        "CWE-787"
-      ],
-      "cpes": [],
-      "description": "A flaw was found in xerial snappy-java. The BitShuffle.unshuffle(ByteBuffer shuffled, BitShuffleType type, ByteBuffer output) method validates the available space at the output buffer's position but writes the result at the input buffer's position. When an application calls this method with an input buffer whose position is larger than the output buffer's, the native library can write past the end of the output buffer by up to the difference between the two positions. This corrupts native memory with data derived from the input buffer and can crash the Java Virtual Machine.",
-      "exploited": [],
-      "references": [
-        "https://access.redhat.com/security/cve/CVE-2026-158501",
-        "https://bugzilla.redhat.com/show_bug.cgi?id=2605496",
-        "https://github.com/xerial/snappy-java/pull/795",
-        "https://github.com/xerial/snappy-java/releases/tag/1.1.10.13",
-        "https://github.com/xerial/snappy-java/security/advisories/GHSA-pj67-9mg6-22fw"
-      ],
-      "fetched": "2026-12-23T07:31:34Z"
-    },
-    {
-      "id": "cve:CVE-2026-82167",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-82167",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-23T07:18:09.350",
-      "last_modified": "2026-12-23T07:18:09.560",
-      "cvss": 7.4,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:H/A:H",
-      "cwe": [
-        "CWE-787"
-      ],
-      "cpes": [],
-      "description": "Dell iDRAC Service Module (iSM), versions prior to 6.2.0.0, contains an Out-of-bounds Write vulnerability. An unauthenticated attacker with remote access could potentially exploit this vulnerability, leading to Command execution.",
-      "exploited": [],
-      "references": [
-        "https://www.dell.com/support/kbdoc/en-us/000540878/dsa-2026-535-security-update-for-dell-idrac-service-module-vulnerabilities"
-      ],
-      "fetched": "2026-12-23T07:31:34Z"
     },
     {
       "id": "cve:CVE-2026-13254",
@@ -10596,7 +10458,7 @@
   "osv": [],
   "counts": {
     "news": 40,
-    "cve": 385,
+    "cve": 379,
     "osv": 0
   },
   "briefings": []
