@@ -2749,5 +2749,118 @@
     ],
     "fetched": "2026-12-24T16:01:27Z",
     "changes": "NVD Initial Analysis: added CVSS V3.1 score, affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-142759",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-142759",
+    "status": "Analyzed",
+    "published": "2026-12-08T18:23:32.087",
+    "last_modified": "2026-12-24T16:30:13.347",
+    "cvss": 8.0,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:R/S:C/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-89"
+    ],
+    "cpes": [
+      "microsoft:sql_server_2017",
+      "microsoft:sql_server_2019",
+      "microsoft:sql_server_2022",
+      "microsoft:sql_server_2025"
+    ],
+    "description": "Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an authorized attacker to elevate privileges over a network.",
+    "exploited": [],
+    "references": [
+      "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142759"
+    ],
+    "fetched": "2026-12-24T16:31:20Z",
+    "changes": "NVD Initial Analysis: added CVSS V3.1 score, affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-159508",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-159508",
+    "status": "Received",
+    "published": "2026-12-24T16:19:06.233",
+    "last_modified": "2026-12-24T16:19:06.233",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-306"
+    ],
+    "cpes": [],
+    "description": "RuView wifi-densepose-sensing-server 0.3.1 through 0.3.4 contains a missing authentication vulnerability in the require_bearer() middleware that leaves streaming endpoints unprotected when RUVIEW_API_TOKEN is set. Unauthenticated network attackers can connect to /ws/sensing or the exempted /api/v1/stream/pose endpoint to read live presence, pose and vital-sign streams.",
+    "exploited": [],
+    "references": [
+      "https://github.com/ruvnet/RuView/blob/544b74689501769ea3d3108ada208f69e7328950/v2/crates/wifi-densepose-sensing-server/src/bearer_auth.rs#L35-L44",
+      "https://github.com/ruvnet/RuView/blob/544b74689501769ea3d3108ada208f69e7328950/v2/crates/wifi-densepose-sensing-server/src/main.rs#L8008-L8021",
+      "https://github.com/ruvnet/RuView/commit/99700c7851388b7e5f14c9684455626934557090",
+      "https://github.com/ruvnet/RuView/pull/1397",
+      "https://github.com/ruvnet/RuView/releases/tag/v2010",
+      "https://www.aeon.fun/security/advisories/ruview-unauthenticated-sensing-streams-homecore-api",
+      "https://www.vulncheck.com/advisories/ruview-wifi-densepose-sensing-server-0.3.1-through-0.3.4-missing-authentication-via-ws-sensing"
+    ],
+    "fetched": "2026-12-24T16:31:20Z"
+  },
+  {
+    "id": "cve:CVE-2026-159510",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-159510",
+    "status": "Received",
+    "published": "2026-12-24T16:19:06.710",
+    "last_modified": "2026-12-24T16:19:06.710",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-88"
+    ],
+    "cpes": [],
+    "description": "treg (tools-registry) 0.1.0 before 0.28.0 contains an argument injection vulnerability in run_tool_server() that allows authenticated org members to execute commands by bypassing catalog deny patterns. Attackers with tool-registration rights can send POST /run with subcommands like doppler run to an allow-listed CLI, launching arbitrary programs as the treg server user.",
+    "exploited": [],
+    "references": [
+      "https://github.com/superdesigndev/treg/blob/1fa6365a17a0d92539307a332faa3453250c3dce/src/treg/api.py#L879-L916",
+      "https://github.com/superdesigndev/treg/blob/1fa6365a17a0d92539307a332faa3453250c3dce/src/treg/runner.py#L215-L240",
+      "https://github.com/superdesigndev/treg/commit/21b7189c1b08daee487cab814655672cf380c54e",
+      "https://github.com/superdesigndev/treg/commit/54403b193591e8d28bddab057d88d7379b3a7733",
+      "https://pypi.org/project/tools-registry/0.28.0/",
+      "https://www.aeon.fun/security/advisories/treg-server-side-run-command-execution",
+      "https://www.vulncheck.com/advisories/treg-tools-registry-0.1.0-before-0.28.0-argument-injection-via-post-run"
+    ],
+    "fetched": "2026-12-24T16:31:20Z"
+  },
+  {
+    "id": "cve:CVE-2026-159511",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-159511",
+    "status": "Received",
+    "published": "2026-12-24T16:19:06.940",
+    "last_modified": "2026-12-24T16:19:06.940",
+    "cvss": 7.1,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-862"
+    ],
+    "cpes": [],
+    "description": "Rebacklogs before 4.3.5 contains a missing authorization vulnerability in TicketsController, SprintsController, ProjectTicketStatusesController and ProjectTicketCategoriesController that allows authenticated non-members to access private projects by supplying record or project ids. Attackers can read private tickets, comments and history, list open sprints and backlog stories, and delete ticket statuses and categories.",
+    "exploited": [],
+    "references": [
+      "https://github.com/kaishuu0123/rebacklogs/blob/v4.3.4/app/controllers/project_ticket_categories_controller.rb#L40-L45",
+      "https://github.com/kaishuu0123/rebacklogs/blob/v4.3.4/app/controllers/project_ticket_statuses_controller.rb#L40-L45",
+      "https://github.com/kaishuu0123/rebacklogs/blob/v4.3.4/app/controllers/sprints_controller.rb#L1-L12",
+      "https://github.com/kaishuu0123/rebacklogs/blob/v4.3.4/app/controllers/tickets_controller.rb#L1-L13",
+      "https://github.com/kaishuu0123/rebacklogs/commit/4bd18ce6f10daeef847d841e09cfc5131ca30bff",
+      "https://github.com/kaishuu0123/rebacklogs/issues/343",
+      "https://github.com/kaishuu0123/rebacklogs/releases/tag/v4.3.5",
+      "https://www.vulncheck.com/advisories/rebacklogs-before-4.3.5-missing-authorization-in-ticket-sprint-status-controllers"
+    ],
+    "fetched": "2026-12-24T16:31:20Z"
   }
 ]
