@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T18:15:55Z",
+  "generated": "2026-12-24T18:31:18Z",
   "window_hours": 24,
   "news": [
     {
@@ -1492,6 +1492,30 @@
       ],
       "fetched": "2026-12-24T17:31:30Z",
       "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-159548",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-159548",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-24T18:19:06.377",
+      "last_modified": "2026-12-24T18:19:06.523",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-266"
+      ],
+      "cpes": [],
+      "description": "A flaw was found in the OpenShift PTP Operator. When OLMv0 role aggregation is enabled, a user with namespace edit or admin can create or update PTP custom resources that the operator reconciles with elevated privileges. On affected OpenShift 4.12 through 4.15 streams, those resources can be acted on outside the intended administrative boundary.",
+      "exploited": [],
+      "references": [
+        "https://access.redhat.com/security/cve/CVE-2026-159548",
+        "https://access.redhat.com/security/vulnerabilities/RHSB-2026-022",
+        "https://bugzilla.redhat.com/show_bug.cgi?id=2606207"
+      ],
+      "fetched": "2026-12-24T18:31:18Z"
     },
     {
       "id": "cve:CVE-2026-104482",
@@ -5141,6 +5165,29 @@
       "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
+      "id": "cve:CVE-2026-159552",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-159552",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-24T18:19:06.917",
+      "last_modified": "2026-12-24T18:19:07.067",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "cwe": [
+        "CWE-835"
+      ],
+      "cpes": [],
+      "description": "In ProFTPD through 1.3.9g and 1.3.10rc1 through 1.3.10rc7, unauthenticated clients can cause a service outage related to a loop. mod_ban (contrib/mod_ban.c) does not detect that its ban list or ban event list (512 entries each) is full: ban_list_add() and ban_event_list_add() compare the scanned slot index with a starting index read before wrapping, which the wrapped index never takes again, so adding an entry to a full list loops until a session timer ends the session. ban_event_list_add() spins while holding the shared-memory write lock of the ban table, which blocks other sessions. With BanOnEvent rules such as MaxLoginAttemptsFromUser configured, an unauthenticated remote client can fill the event list (e.g. 512 failed logins as different users) and trigger the loop repeatedly (denial of service).",
+      "exploited": [],
+      "references": [
+        "https://github.com/proftpd/proftpd/commit/b037e9c3adf30df0ced04de46849b134e694ddda",
+        "https://github.com/proftpd/proftpd/pull/2599"
+      ],
+      "fetched": "2026-12-24T18:31:18Z"
+    },
+    {
       "id": "cve:CVE-2026-158194",
       "type": "cve",
       "source": "NVD",
@@ -7599,7 +7646,7 @@
   "osv": [],
   "counts": {
     "news": 30,
-    "cve": 266,
+    "cve": 268,
     "osv": 0
   },
   "briefings": []
