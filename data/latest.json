@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T14:16:17Z",
+  "generated": "2026-12-24T14:31:22Z",
   "window_hours": 24,
   "news": [
     {
@@ -270,6 +270,30 @@
         "Security"
       ],
       "fetched": "2026-12-24T14:01:35Z"
+    },
+    {
+      "id": "news:355e25057fd518ae",
+      "type": "news",
+      "source": "The Hacker News",
+      "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
+      "url": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
+      "published": "2026-12-24T14:09:37Z",
+      "summary": "The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that's part of a much broader operation that spans more than 300 payment pages in eight countries. Guardio Labs, which shared its findings with The Hacker News ahead of publication, said the payment pages are associated with portals for parking fines, utility",
+      "exploited": [],
+      "tags": [],
+      "fetched": "2026-12-24T14:31:22Z"
+    },
+    {
+      "id": "news:08ed2dd594a42345",
+      "type": "news",
+      "source": "The Hacker News",
+      "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
+      "url": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
+      "published": "2026-12-24T14:06:20Z",
+      "summary": "A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work. The people suspected of hijacking a newsroom's confidential tip line seem to have kept regular office hours, too. For several weeks, researchers were able to get a pretty good idea of which time zone they worked in just by keeping track of when they replied. That leaves the",
+      "exploited": [],
+      "tags": [],
+      "fetched": "2026-12-24T14:31:22Z"
     },
     {
       "id": "news:4458228db7165350",
@@ -592,6 +616,34 @@
       "fetched": "2026-12-24T00:31:34Z"
     },
     {
+      "id": "cve:CVE-2026-159443",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-159443",
+      "status": "Received",
+      "published": "2026-12-24T14:19:41.143",
+      "last_modified": "2026-12-24T14:19:41.143",
+      "cvss": 10.0,
+      "severity": "CRITICAL",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-89"
+      ],
+      "cpes": [],
+      "description": "facileManager before 6.0.11 contains an sql injection vulnerability that allows unauthenticated attackers to inject SQL through POST parameter names in admin-servers.php client registration. Attackers can use the default account key with addserial and update_from_client to read password hashes and SSH private keys via buildconf.php and activate unapproved servers.",
+      "exploited": [],
+      "references": [
+        "https://cwasecurity.com/research/facilemanager-ghsa-5qxh-hgqp-268p/",
+        "https://github.com/facileManager/facileManager/blob/v6.0.10-complete/server/fm-modules/facileManager/pages/admin-servers.php#L25-L63",
+        "https://github.com/facileManager/facileManager/blob/v6.0.10-complete/server/fm-modules/fmDNS/classes/class_servers.php#L275-L311",
+        "https://github.com/facileManager/facileManager/commit/57e43f91ce3bd6d29495e61176c72c9887f1ea6d",
+        "https://github.com/facileManager/facileManager/releases/tag/v6.0.11-complete",
+        "https://github.com/facileManager/facileManager/security/advisories/GHSA-5qxh-hgqp-268p",
+        "https://www.vulncheck.com/advisories/facilemanager-before-6.0.11-unauthenticated-sql-injection-via-admin-servers-php"
+      ],
+      "fetched": "2026-12-24T14:31:22Z"
+    },
+    {
       "id": "cve:CVE-2026-158912",
       "type": "cve",
       "source": "NVD",
@@ -683,6 +735,28 @@
         "https://social.anoxinon.de/@Codeberg/117831508891479730"
       ],
       "fetched": "2026-12-24T01:31:20Z"
+    },
+    {
+      "id": "cve:CVE-2026-128955",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-128955",
+      "status": "Received",
+      "published": "2026-12-24T14:19:33.940",
+      "last_modified": "2026-12-24T14:19:33.940",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-121"
+      ],
+      "cpes": [],
+      "description": "Dell System Update, versions prior to 2.3.0.2, contains a Stack-based Buffer Overflow vulnerability. An unauthenticated attacker with remote access could potentially exploit this vulnerability to execute arbitrary code.",
+      "exploited": [],
+      "references": [
+        "https://www.dell.com/support/kbdoc/en-us/000543474/dsa-2026-553-security-update-for-dell-system-update-dsu-vulnerabilities"
+      ],
+      "fetched": "2026-12-24T14:31:22Z"
     },
     {
       "id": "cve:CVE-2026-14284",
@@ -993,6 +1067,56 @@
         "https://www.vulncheck.com/advisories/tanq16-local-content-share-through-37-path-traversal-via-file-handlers"
       ],
       "fetched": "2026-12-24T00:31:34Z"
+    },
+    {
+      "id": "cve:CVE-2020-37295",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2020-37295",
+      "status": "Received",
+      "published": "2026-12-24T14:19:32.363",
+      "last_modified": "2026-12-24T14:19:32.363",
+      "cvss": 9.3,
+      "severity": "CRITICAL",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-78"
+      ],
+      "cpes": [],
+      "description": "node-git-lib through 1.6.0 contains an OS command injection vulnerability in the add() function in git.js that concatenates the files argument into a git add command. Attackers who control the value passed to add() can inject shell metacharacters such as semicolons to execute operating system commands with Node.js process privileges.",
+      "exploited": [],
+      "references": [
+        "https://github.com/joeyism/node-git-lib/blob/v1.6.0/git.js#L11-L22",
+        "https://github.com/joeyism/node-git-lib/issues/2",
+        "https://github.com/joeyism/node-git-lib/pull/5",
+        "https://www.vulncheck.com/advisories/node-git-lib-through-1.6.0-os-command-injection-via-add-files-argument"
+      ],
+      "fetched": "2026-12-24T14:31:22Z"
+    },
+    {
+      "id": "cve:CVE-2026-159417",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-159417",
+      "status": "Received",
+      "published": "2026-12-24T14:19:36.070",
+      "last_modified": "2026-12-24T14:19:36.070",
+      "cvss": 9.3,
+      "severity": "CRITICAL",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-287"
+      ],
+      "cpes": [],
+      "description": "Convex Auth before 0.0.99 contains an improper authentication vulnerability in createVerificationCodeImpl() that lets unauthenticated attackers take over accounts by supplying an email parameter to phone providers. Attackers can submit a victim's email alongside their own phone number to sign in as the victim, or mark arbitrary phone numbers as verified on their own account.",
+      "exploited": [],
+      "references": [
+        "https://github.com/convex/convex-auth/blob/v0.0.98/src/server/implementation/mutations/createVerificationCode.ts#L40-L74",
+        "https://github.com/convex/convex-auth/commit/a0474d3b8fa2757fb2c24915603e65aaea94c88a",
+        "https://github.com/convex/convex-auth/security/advisories/GHSA-v5f6-vr9p-5pr6",
+        "https://www.vulncheck.com/advisories/convex-auth-before-0.0.99-account-takeover-via-phone-sign-in-provider"
+      ],
+      "fetched": "2026-12-24T14:31:22Z"
     },
     {
       "id": "cve:CVE-2026-158535",
@@ -1550,6 +1674,108 @@
       "fetched": "2026-12-23T22:31:16Z"
     },
     {
+      "id": "cve:CVE-2026-159420",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-159420",
+      "status": "Received",
+      "published": "2026-12-24T14:19:36.670",
+      "last_modified": "2026-12-24T14:19:36.670",
+      "cvss": 9.1,
+      "severity": "CRITICAL",
+      "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-307"
+      ],
+      "cpes": [],
+      "description": "Convex Auth before 0.0.100 contains an improper restriction of excessive authentication attempts in verifyCodeAndSignInImpl() that keys failed-attempt limits on the client-supplied email param. Unauthenticated attackers can submit trimmed or case-varied email variants, each with separate counters, to brute-force emailed verify or reset codes and sign in as the user.",
+      "exploited": [],
+      "references": [
+        "https://github.com/convex/convex-auth/blob/v0.0.99/src/server/implementation/mutations/verifyCodeAndSignIn.ts#L41-L56",
+        "https://github.com/convex/convex-auth/commit/7a5faf91323a411acb3cfea4faa96c74cc480769",
+        "https://github.com/convex/convex-auth/security/advisories/GHSA-2rvq-qw9x-f762",
+        "https://www.vulncheck.com/advisories/convex-auth-before-0.0.100-sign-in-rate-limit-bypass-via-password-email-codes"
+      ],
+      "fetched": "2026-12-24T14:31:22Z"
+    },
+    {
+      "id": "cve:CVE-2026-159421",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-159421",
+      "status": "Received",
+      "published": "2026-12-24T14:19:36.853",
+      "last_modified": "2026-12-24T14:19:36.853",
+      "cvss": 9.1,
+      "severity": "CRITICAL",
+      "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-307"
+      ],
+      "cpes": [],
+      "description": "Convex Auth 0.0.25 before 0.0.98 contains an improper restriction of excessive authentication attempts in verifyCodeAndSignInImpl() and verifyCodeOnly() that allows unauthenticated attackers to bypass sign-in rate limits. Attackers can submit sign-in requests carrying only a code param to brute-force short OTP, email verification, or password reset codes and sign in as the matched user.",
+      "exploited": [],
+      "references": [
+        "https://github.com/convex/convex-auth/blob/v0.0.96/src/server/implementation/mutations/verifyCodeAndSignIn.ts#L119-L144",
+        "https://github.com/convex/convex-auth/blob/v0.0.96/src/server/implementation/mutations/verifyCodeAndSignIn.ts#L41-L53",
+        "https://github.com/convex/convex-auth/commit/5a14a6df2ef68bf6eead2a00d1df76c957af13ad",
+        "https://github.com/convex/convex-auth/security/advisories/GHSA-hmvv-g278-4x95",
+        "https://www.vulncheck.com/advisories/convex-auth-0.0.25-before-0.0.98-account-takeover-via-verification-code-brute-force"
+      ],
+      "fetched": "2026-12-24T14:31:22Z"
+    },
+    {
+      "id": "cve:CVE-2026-159425",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-159425",
+      "status": "Received",
+      "published": "2026-12-24T14:19:37.633",
+      "last_modified": "2026-12-24T14:19:37.633",
+      "cvss": 9.1,
+      "severity": "CRITICAL",
+      "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-295"
+      ],
+      "cpes": [],
+      "description": "Certimate before 0.4.41 contains an improper certificate validation vulnerability in bizUploadNodeExecutor.Execute() that disables TLS verification when Upload workflow nodes download certificates and private keys from URLs. Man-in-the-middle attackers can present any certificate to read downloaded private keys or substitute attacker-chosen certificates and keys that Certimate stores and deploys.",
+      "exploited": [],
+      "references": [
+        "https://github.com/certimate-go/certimate/blob/v0.4.40/internal/workflow/engine/executor_bizupload.go#L111-L128",
+        "https://github.com/certimate-go/certimate/commit/681ac86fea960071e542bb01da47d2c918a05227",
+        "https://github.com/certimate-go/certimate/releases/tag/v0.4.41",
+        "https://www.vulncheck.com/advisories/certimate-before-0.4.41-improper-certificate-validation-in-upload-node-url-download"
+      ],
+      "fetched": "2026-12-24T14:31:22Z"
+    },
+    {
+      "id": "cve:CVE-2026-159426",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-159426",
+      "status": "Received",
+      "published": "2026-12-24T14:19:37.820",
+      "last_modified": "2026-12-24T14:19:37.820",
+      "cvss": 9.1,
+      "severity": "CRITICAL",
+      "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-322"
+      ],
+      "cpes": [],
+      "description": "Certimate through 0.4.42 contains a key exchange without entity authentication vulnerability that allows network attackers to impersonate SSH targets because the internal/tools/ssh client uses ssh.InsecureIgnoreHostKey() and defaults host key checking to none. Man-in-the-middle attackers between Certimate and a deployment target can capture configured SSH passwords, receive deployed certificate private keys, and run or alter deployment commands.",
+      "exploited": [],
+      "references": [
+        "https://github.com/certimate-go/certimate/blob/v0.4.40/internal/tools/ssh/client.go#L208-L213",
+        "https://github.com/certimate-go/certimate/blob/v0.4.42/internal/tools/ssh/config.go#L7",
+        "https://github.com/certimate-go/certimate/blob/v0.4.42/internal/tools/ssh/hostkey.go#L19-L30",
+        "https://github.com/certimate-go/certimate/commit/bf28c44f4d9e5d76df793bb978595422d5fb1748",
+        "https://www.vulncheck.com/advisories/certimate-through-0.4.42-missing-ssh-host-key-verification-in-ssh-deployer"
+      ],
+      "fetched": "2026-12-24T14:31:22Z"
+    },
+    {
       "id": "cve:CVE-2026-158827",
       "type": "cve",
       "source": "NVD",
@@ -1713,6 +1939,28 @@
         "https://www.ibm.com/support/pages/node/7301955"
       ],
       "fetched": "2026-12-23T22:31:16Z"
+    },
+    {
+      "id": "cve:CVE-2026-128953",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-128953",
+      "status": "Received",
+      "published": "2026-12-24T14:19:33.767",
+      "last_modified": "2026-12-24T14:19:33.767",
+      "cvss": 9.0,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-22"
+      ],
+      "cpes": [],
+      "description": "Dell System Update, versions prior to 2.3.0.2, contains an Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') vulnerability. An unauthenticated attacker with remote access could potentially exploit this vulnerability to read, modify and delete arbitrary files.",
+      "exploited": [],
+      "references": [
+        "https://www.dell.com/support/kbdoc/en-us/000543474/dsa-2026-553-security-update-for-dell-system-update-dsu-vulnerabilities"
+      ],
+      "fetched": "2026-12-24T14:31:22Z"
     },
     {
       "id": "cve:CVE-2026-16995",
@@ -2426,6 +2674,88 @@
         "https://www.joomcoder.com/"
       ],
       "fetched": "2026-12-24T13:31:18Z"
+    },
+    {
+      "id": "cve:CVE-2026-159427",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-159427",
+      "status": "Received",
+      "published": "2026-12-24T14:19:38.003",
+      "last_modified": "2026-12-24T14:19:38.003",
+      "cvss": 8.7,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-248"
+      ],
+      "cpes": [],
+      "description": "rpc-websockets before 10.0.5 contains an uncaught exception vulnerability in Server._runMethod() that allows unauthenticated WebSocket clients to crash the server via non-iterable params. Attackers can send rpc.on or rpc.off with a number or object as params, triggering an unhandled TypeError that terminates the Node.js process and disconnects all clients.",
+      "exploited": [],
+      "references": [
+        "https://github.com/elpheria/rpc-websockets/blob/v10.0.4/src/lib/server.ts#L621-L634",
+        "https://github.com/elpheria/rpc-websockets/blob/v10.0.4/src/lib/server.ts#L676-L687",
+        "https://github.com/elpheria/rpc-websockets/commit/5729d75c373beee47d118eefcd0868d596c42bbb",
+        "https://github.com/elpheria/rpc-websockets/releases/tag/v10.0.5",
+        "https://github.com/elpheria/rpc-websockets/security/advisories/GHSA-m2gg-g8mw-c5vh",
+        "https://www.vulncheck.com/advisories/rpc-websockets-before-10.0.5-denial-of-service-via-rpc-on-and-rpc-off-params"
+      ],
+      "fetched": "2026-12-24T14:31:22Z"
+    },
+    {
+      "id": "cve:CVE-2026-159428",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-159428",
+      "status": "Received",
+      "published": "2026-12-24T14:19:38.200",
+      "last_modified": "2026-12-24T14:19:38.200",
+      "cvss": 8.7,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-1321"
+      ],
+      "cpes": [],
+      "description": "JsSIP before 3.14.2 contains an improperly controlled prototype attribute modification vulnerability in UA._findDialog() and UA._findSession() that allows remote unauthenticated attackers to crash hosting processes by resolving lookup keys to Object.prototype members. Attackers can send an in-dialog request or CANCEL whose Call-ID and From/To tags concatenate to a name like constructor, triggering an uncaught TypeError that terminates the Node.js process.",
+      "exploited": [],
+      "references": [
+        "https://github.com/versatica/JsSIP/blob/3.14.0/src/UA.js#L745-L756",
+        "https://github.com/versatica/JsSIP/blob/3.14.0/src/UA.js#L866-L915",
+        "https://github.com/versatica/JsSIP/commit/6871cccb0501aff49717a48c429fd485c49473bb",
+        "https://github.com/versatica/JsSIP/releases/tag/3.14.2",
+        "https://www.vulncheck.com/advisories/jssip-before-3.14.2-denial-of-service-via-prototype-key-lookup-in-ua-js"
+      ],
+      "fetched": "2026-12-24T14:31:22Z"
+    },
+    {
+      "id": "cve:CVE-2026-159444",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-159444",
+      "status": "Received",
+      "published": "2026-12-24T14:19:41.333",
+      "last_modified": "2026-12-24T14:19:41.333",
+      "cvss": 8.7,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-79"
+      ],
+      "cpes": [],
+      "description": "Platypush before 1.4.2 contains a stored cross-site scripting vulnerability that allows unauthenticated attackers to inject script by embedding HTML in track artist and title metadata rendered with v-html in Music notifications. Attackers controlling stream metadata or an unauthenticated MPD instance can run script in the owner's panel and call /execute with shell.exec to run host commands.",
+      "exploited": [],
+      "references": [
+        "https://cwasecurity.com/research/platypush-ghsa-xrj5-87ch-4xjm/",
+        "https://github.com/blacklight/platypush/blob/v1.4.1/platypush/backend/http/webapp/src/components/Notification.vue#L18-L20",
+        "https://github.com/blacklight/platypush/blob/v1.4.1/platypush/backend/http/webapp/src/components/panels/Music/Index.vue#L370-L374",
+        "https://github.com/blacklight/platypush/blob/v1.4.1/platypush/backend/http/webapp/src/components/widgets/Music/Index.vue#L231-L235",
+        "https://github.com/blacklight/platypush/commit/4b234a653b38d452e2397abfd6d58b3826fae454",
+        "https://github.com/blacklight/platypush/releases/tag/v1.4.2",
+        "https://github.com/blacklight/platypush/security/advisories/GHSA-xrj5-87ch-4xjm",
+        "https://www.vulncheck.com/advisories/platypush-before-1.4.2-stored-xss-via-track-metadata-in-music-notifications"
+      ],
+      "fetched": "2026-12-24T14:31:22Z"
     },
     {
       "id": "cve:CVE-2026-158821",
@@ -3143,6 +3473,110 @@
       "fetched": "2026-12-24T01:31:20Z"
     },
     {
+      "id": "cve:CVE-2026-159430",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-159430",
+      "status": "Received",
+      "published": "2026-12-24T14:19:38.567",
+      "last_modified": "2026-12-24T14:19:38.567",
+      "cvss": 8.6,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-77"
+      ],
+      "cpes": [],
+      "description": "phpRedisAdmin through 1.29.0 contains a command injection vulnerability in export_redis() in export.php that escapes exported keys and values only with addslashes(), leaving newline characters intact. Attackers who can store keys or values in Redis can embed newlines followed by Redis commands that execute when an administrator replays the export with redis-cli.",
+      "exploited": [],
+      "references": [
+        "https://github.com/erikdubbelboer/phpRedisAdmin/blob/v1.29.0/export.php#L12-L66",
+        "https://github.com/erikdubbelboer/phpRedisAdmin/commit/2945cc0ffe800569b39e2616f879a3e97393802e",
+        "https://github.com/erikdubbelboer/phpRedisAdmin/pull/239",
+        "https://www.vulncheck.com/advisories/phpredisadmin-through-1.29.0-redis-command-injection-via-export-php"
+      ],
+      "fetched": "2026-12-24T14:31:22Z"
+    },
+    {
+      "id": "cve:CVE-2026-159431",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-159431",
+      "status": "Deferred",
+      "published": "2026-12-24T14:19:38.750",
+      "last_modified": "2026-12-24T14:19:38.920",
+      "cvss": 8.6,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-89"
+      ],
+      "cpes": [],
+      "description": "Zr.Admin.NET through 4.0.0 contains an SQL injection vulnerability in the scheduled-task stored-procedure path that bypasses the SqlTaskGuard keyword check for schema.procedure-shaped SqlText. Authenticated users with monitor:job:add and monitor:job:run permissions can create a task invoking sys.sp_executesql and run it via /system/Tasks/run to execute DDL and multi-statement SQL, potentially enabling xp_cmdshell under sysadmin logins.",
+      "exploited": [],
+      "references": [
+        "https://github.com/izhaorui/Zr.Admin.NET/blob/v4.0.0/ZR.Admin.WebApi/Controllers/System/TasksController.cs#L211-L220",
+        "https://github.com/izhaorui/Zr.Admin.NET/blob/v4.0.0/ZR.Tasks/TaskScheduler/StoredProcedureTaskExecutor.cs#L19-L56",
+        "https://github.com/izhaorui/Zr.Admin.NET/commit/f497e1421f43b9aec2b1672d6a902f403b75b209",
+        "https://github.com/izhaorui/Zr.Admin.NET/security/advisories/GHSA-f4f5-5j5f-hqjw",
+        "https://www.vulncheck.com/advisories/zr-admin-net-through-4.0.0-sql-injection-via-stored-procedure-scheduled-tasks"
+      ],
+      "fetched": "2026-12-24T14:31:22Z"
+    },
+    {
+      "id": "cve:CVE-2026-159432",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-159432",
+      "status": "Deferred",
+      "published": "2026-12-24T14:19:38.960",
+      "last_modified": "2026-12-24T14:19:39.167",
+      "cvss": 8.6,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-639"
+      ],
+      "cpes": [],
+      "description": "Zr.Admin.NET through 4.0.0 contains an authorization bypass vulnerability that allows authenticated operators to modify users outside their department data scope by supplying arbitrary UserId values. Attackers with restricted user-management permissions can send resetPwd, edit, changeStatus or delete requests targeting other users, including resetting the super administrator password for account takeover.",
+      "exploited": [],
+      "references": [
+        "https://github.com/izhaorui/Zr.Admin.NET/blob/v4.0.0/ZR.Admin.WebApi/Controllers/System/SysUserController.cs#L188-L211",
+        "https://github.com/izhaorui/Zr.Admin.NET/blob/v4.0.0/ZR.ServiceCore/Services/SysUserService.cs#L297-L307",
+        "https://github.com/izhaorui/Zr.Admin.NET/blob/v4.0.0/ZR.ServiceCore/Services/SysUserService.cs#L501-L503",
+        "https://github.com/izhaorui/Zr.Admin.NET/commit/6c2921cec53ad611a55b815ef2c7053f6aaf7b5d",
+        "https://github.com/izhaorui/Zr.Admin.NET/security/advisories/GHSA-r433-q5pp-vpf5",
+        "https://www.vulncheck.com/advisories/zr-admin-net-through-4.0.0-authorization-bypass-via-userid-in-sysuserservice"
+      ],
+      "fetched": "2026-12-24T14:31:22Z"
+    },
+    {
+      "id": "cve:CVE-2026-159435",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-159435",
+      "status": "Received",
+      "published": "2026-12-24T14:19:39.580",
+      "last_modified": "2026-12-24T14:19:39.580",
+      "cvss": 8.6,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-288"
+      ],
+      "cpes": [],
+      "description": "rConfig Core 8.0.0 before 8.3.11 and rConfig Pro 8.0.0 before 8.5.1 contain an authentication bypass vulnerability in ResetPasswordController that signs users in without checking is_socialite_approved. Attackers who can sign in at the identity provider can let SSO create an unapproved account, reset its password, and gain an authenticated session without administrator approval.",
+      "exploited": [],
+      "references": [
+        "https://github.com/rconfig/rconfig/blob/core-8.3.10/app/Http/Controllers/Auth/LoginController.php#L98-L110",
+        "https://github.com/rconfig/rconfig/blob/core-8.3.10/app/Http/Controllers/Auth/ResetPasswordController.php#L21-L40",
+        "https://github.com/rconfig/rconfig/security/advisories/GHSA-r6q8-pr9g-fqc7",
+        "https://www.rconfig.com/security-advisories",
+        "https://www.vulncheck.com/advisories/rconfig-core-before-8.3.11-and-pro-before-8.5.1-authentication-bypass-via-password-reset"
+      ],
+      "fetched": "2026-12-24T14:31:22Z"
+    },
+    {
       "id": "cve:CVE-2026-158534",
       "type": "cve",
       "source": "NVD",
@@ -3458,6 +3892,58 @@
         "https://www.mongodb.com/docs/ops-manager/v8.0/release-notes/application/#ops-manager-server-8027"
       ],
       "fetched": "2026-12-23T22:31:16Z"
+    },
+    {
+      "id": "cve:CVE-2026-159436",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-159436",
+      "status": "Deferred",
+      "published": "2026-12-24T14:19:39.770",
+      "last_modified": "2026-12-24T14:19:39.927",
+      "cvss": 8.5,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-732"
+      ],
+      "cpes": [],
+      "description": "rConfig Core 8.0.0 before 8.3.11 on native installs contains an incorrect permission assignment in setup_apache.sh that lets the web server user control the symlinked Apache site configuration rconfig-vhost.local.conf. Attackers with code execution as the web server user can replace this file with a piped CustomLog command, which Apache runs as root on its next reload, including daily log rotation.",
+      "exploited": [],
+      "references": [
+        "https://github.com/rconfig/rconfig/blob/core-8.3.10/app/Console/Commands/rconfigClearAll.php#L71",
+        "https://github.com/rconfig/rconfig/blob/core-8.3.10/setup_apache.sh#L8-L18",
+        "https://github.com/rconfig/rconfig/security/advisories/GHSA-3c7m-fcwh-w26q",
+        "https://www.rconfig.com/security-advisories",
+        "https://www.vulncheck.com/advisories/rconfig-core-8.0.0-before-8.3.11-local-privilege-escalation-via-apache-configuration-symlink"
+      ],
+      "fetched": "2026-12-24T14:31:22Z"
+    },
+    {
+      "id": "cve:CVE-2026-159452",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-159452",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-24T14:19:42.937",
+      "last_modified": "2026-12-24T14:19:43.093",
+      "cvss": 8.5,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-787"
+      ],
+      "cpes": [],
+      "description": "SQLite before 3.55.0 built with FTS5 contains a heap buffer overflow vulnerability in fts5PoslistFilterCallback() that allows attackers to corrupt heap memory via position lists containing incomplete varints. Attackers can supply a crafted database with a malformed FTS5 index or write FTS5 shadow tables, then issue a column-filtered MATCH query to corrupt memory and potentially execute code.",
+      "exploited": [],
+      "references": [
+        "https://github.com/sqlite/sqlite/blob/5f41e81ce3ad3ce5997c0242049aac333e7e4b9a/ext/fts5/fts5_index.c#L3615-L3646",
+        "https://github.com/sqlite/sqlite/commit/fce5d43893053024c604670a0d84c45a373bff37",
+        "https://sqlite.org/bugs/forumpost/84217bfa3f",
+        "https://sqlite.org/releaselog/3_55_0.html",
+        "https://www.vulncheck.com/advisories/sqlite-before-3.55.0-heap-buffer-overflow-via-fts5-fts5poslistfiltercallback"
+      ],
+      "fetched": "2026-12-24T14:31:22Z"
     },
     {
       "id": "cve:CVE-2026-158812",
@@ -4024,6 +4510,32 @@
       "fetched": "2026-12-24T13:31:18Z"
     },
     {
+      "id": "cve:CVE-2026-159418",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-159418",
+      "status": "Deferred",
+      "published": "2026-12-24T14:19:36.260",
+      "last_modified": "2026-12-24T14:19:36.427",
+      "cvss": 8.3,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:H/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-918"
+      ],
+      "cpes": [],
+      "description": "Tianji before 2.1.1 contains a server-side request forgery vulnerability in the request() helper exposed to custom monitor scripts by runCodeInIVM() and runCodeInVM2(). Authenticated workspace writers can submit scripts via monitor.testCustomScript or custom monitors to reach loopback, internal, or cloud metadata addresses and read responses.",
+      "exploited": [],
+      "references": [
+        "https://github.com/msgbyte/tianji/blob/v2.1.0/src/server/trpc/routers/monitor.ts#L265-L285",
+        "https://github.com/msgbyte/tianji/blob/v2.1.0/src/server/utils/vm/sandbox.ts#L198-L225",
+        "https://github.com/msgbyte/tianji/commit/0cd3f255a8e00c1981391fc92d1d82a308a350f7",
+        "https://github.com/msgbyte/tianji/releases/tag/v2.1.1",
+        "https://www.vulncheck.com/advisories/tianji-before-2.1.1-ssrf-via-custom-monitor-script-request-helper"
+      ],
+      "fetched": "2026-12-24T14:31:22Z"
+    },
+    {
       "id": "cve:CVE-2026-158991",
       "type": "cve",
       "source": "NVD",
@@ -4146,6 +4658,28 @@
         "https://www.foxit.com/support/security-bulletins.html"
       ],
       "fetched": "2026-12-24T09:31:21Z"
+    },
+    {
+      "id": "cve:CVE-2026-128949",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-128949",
+      "status": "Received",
+      "published": "2026-12-24T14:19:33.600",
+      "last_modified": "2026-12-24T14:19:33.600",
+      "cvss": 8.2,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:H",
+      "cwe": [
+        "CWE-193"
+      ],
+      "cpes": [],
+      "description": "Dell System Update, versions prior to 2.3.0.2, contains an Off-by-one Error vulnerability. An unauthenticated attacker with remote access could potentially exploit this vulnerability to cause a denial of service condition.",
+      "exploited": [],
+      "references": [
+        "https://www.dell.com/support/kbdoc/en-us/000543474/dsa-2026-553-security-update-for-dell-system-update-dsu-vulnerabilities"
+      ],
+      "fetched": "2026-12-24T14:31:22Z"
     },
     {
       "id": "cve:CVE-2026-158900",
@@ -5357,6 +5891,33 @@
       "changes": "disclosure CVE Modified: removed weakness (CWE)"
     },
     {
+      "id": "cve:CVE-2026-159437",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-159437",
+      "status": "Received",
+      "published": "2026-12-24T14:19:39.970",
+      "last_modified": "2026-12-24T14:19:39.970",
+      "cvss": 7.7,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-863"
+      ],
+      "cpes": [],
+      "description": "rConfig Core 8.2.3 before 8.3.11 and rConfig Pro 8.0.0 before 8.4.1 Docker deployments contain an incorrect authorization vulnerability in the /log-viewer route, letting any authenticated user view logs. Standard users can read REST API tokens recorded from the apitoken query parameter in storage/logs/access.log and reuse them to create or delete administrator accounts.",
+      "exploited": [],
+      "references": [
+        "https://github.com/rconfig/rconfig/blob/core-8.3.10/app/Http/Middleware/ApiV1TokenAuth.php#L32-L38",
+        "https://github.com/rconfig/rconfig/blob/core-8.3.10/app/Providers/AppServiceProvider.php#L138-L143",
+        "https://github.com/rconfig/rconfig/blob/core-8.3.10/docker/supervisord.conf#L26-L31",
+        "https://github.com/rconfig/rconfig/security/advisories/GHSA-rv9x-hc5v-pqj6",
+        "https://www.rconfig.com/security-advisories",
+        "https://www.vulncheck.com/advisories/rconfig-core-8.2.3-before-8.3.11-and-pro-8.0.0-before-8.4.1-privilege-escalation-via-log-viewer"
+      ],
+      "fetched": "2026-12-24T14:31:22Z"
+    },
+    {
       "id": "cve:CVE-2026-158889",
       "type": "cve",
       "source": "NVD",
@@ -5630,6 +6191,32 @@
       "changes": "disclosure CVE Modified: removed weakness (CWE)"
     },
     {
+      "id": "cve:CVE-2026-159434",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-159434",
+      "status": "Received",
+      "published": "2026-12-24T14:19:39.390",
+      "last_modified": "2026-12-24T14:19:39.390",
+      "cvss": 7.6,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:P/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-346"
+      ],
+      "cpes": [],
+      "description": "OpenClaw mcporter 0.11.0 before 0.20.1 contains an origin validation error in serveHttp() that routes /mcp requests without checking Host or Origin headers or requiring authentication. Attackers can use DNS rebinding from a malicious website to call bridged MCP tools with arbitrary arguments, such as reading and writing files.",
+      "exploited": [],
+      "references": [
+        "https://github.com/openclaw/mcporter/blob/v0.20.0/src/serve.ts#L62-L110",
+        "https://github.com/openclaw/mcporter/commit/67aebf8000da38b252dbe587ec31c8e90df623f1",
+        "https://github.com/openclaw/mcporter/commit/d4f510efa30573f0b9149bc642110e1b69b5b360",
+        "https://github.com/openclaw/mcporter/releases/tag/v0.20.1",
+        "https://www.vulncheck.com/advisories/openclaw-mcporter-0.11.0-before-0.20.1-dns-rebinding-via-serve-http"
+      ],
+      "fetched": "2026-12-24T14:31:22Z"
+    },
+    {
       "id": "cve:CVE-2026-130298",
       "type": "cve",
       "source": "NVD",
@@ -5877,6 +6464,28 @@
         "https://www.dell.com/support/kbdoc/en-hk/000546245/dsa-2027-028-security-update-for-dell-supportassist-for-aluminium-os-multiple-vulnerabilities"
       ],
       "fetched": "2026-12-24T13:31:18Z"
+    },
+    {
+      "id": "cve:CVE-2026-138777",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-138777",
+      "status": "Received",
+      "published": "2026-12-24T14:19:34.450",
+      "last_modified": "2026-12-24T14:19:34.450",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-639"
+      ],
+      "cpes": [],
+      "description": "Dell Container Storage Modules, versions prior to 1.19.0, contain(s) an Authorization Bypass Through User-Controlled Key vulnerability in the csi-powermax csireverseproxy component. A low privileged attacker with remote access could potentially exploit this vulnerability, leading to Elevation of privileges, Information disclosure, and Information tampering.",
+      "exploited": [],
+      "references": [
+        "https://www.dell.com/support/kbdoc/en-in/000540847/dsa-2026-529-security-update-for-dell-container-storage-modules-multiple-vulnerabilities"
+      ],
+      "fetched": "2026-12-24T14:31:22Z"
     },
     {
       "id": "cve:CVE-2026-12637",
@@ -7867,6 +8476,28 @@
       "fetched": "2026-12-24T07:31:15Z"
     },
     {
+      "id": "cve:CVE-2026-133810",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-133810",
+      "status": "Received",
+      "published": "2026-12-24T14:19:34.270",
+      "last_modified": "2026-12-24T14:19:34.270",
+      "cvss": 7.2,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-22"
+      ],
+      "cpes": [],
+      "description": "Dell Container Storage Modules, versions prior to 1.19.0,  contain(s) an Improper Limitation of a Pathname to a Restricted Directory vulnerability. A high privileged attacker with remote access could potentially exploit this vulnerability, leading to Denial of service, Elevation of privileges, Filesystem access for attacker, Information disclosure, and Information tampering.",
+      "exploited": [],
+      "references": [
+        "https://www.dell.com/support/kbdoc/en-in/000540847/dsa-2026-529-security-update-for-dell-container-storage-modules-multiple-vulnerabilities"
+      ],
+      "fetched": "2026-12-24T14:31:22Z"
+    },
+    {
       "id": "cve:CVE-2026-16698",
       "type": "cve",
       "source": "NVD",
@@ -8147,6 +8778,33 @@
         "https://successcommunity.nextgen.com/s/article/Mirth-Plug-In-Central"
       ],
       "fetched": "2026-12-24T08:31:16Z"
+    },
+    {
+      "id": "cve:CVE-2026-159440",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-159440",
+      "status": "Received",
+      "published": "2026-12-24T14:19:40.557",
+      "last_modified": "2026-12-24T14:19:40.557",
+      "cvss": 7.1,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:H/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-22"
+      ],
+      "cpes": [],
+      "description": "ESMira-web before 3.7.4 contains a path traversal vulnerability in the SaveStudy admin endpoint that allows authenticated users to write files by supplying unsanitized language keys. Users with write permission on one study can submit keys containing ../ segments to overwrite other researchers' study configurations or write attacker-controlled JSON to writable .json paths.",
+      "exploited": [],
+      "references": [
+        "https://github.com/KL-Psychological-Methodology/ESMira-web/blob/v3.7.3/src/backend/admin/features/writePermission/SaveStudy.php#L467-L536",
+        "https://github.com/KL-Psychological-Methodology/ESMira-web/blob/v3.7.3/src/backend/fileSystem/PathsFS.php#L183-L185",
+        "https://github.com/KL-Psychological-Methodology/ESMira-web/blob/v3.7.3/src/backend/fileSystem/subStores/BaseStudyStoreFS.php#L150-L155",
+        "https://github.com/KL-Psychological-Methodology/ESMira-web/commit/a9d161747a684db4ae2c137492642e5171a92651",
+        "https://github.com/KL-Psychological-Methodology/ESMira-web/releases/tag/v3.7.4",
+        "https://www.vulncheck.com/advisories/esmira-web-before-3.7.4-path-traversal-via-language-key-in-savestudy"
+      ],
+      "fetched": "2026-12-24T14:31:22Z"
     },
     {
       "id": "cve:CVE-2026-67209",
@@ -9563,8 +10221,8 @@
   ],
   "osv": [],
   "counts": {
-    "news": 34,
-    "cve": 348,
+    "news": 36,
+    "cve": 373,
     "osv": 0
   },
   "briefings": []
