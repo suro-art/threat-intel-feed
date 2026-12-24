@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T23:01:44Z",
+  "generated": "2026-12-24T23:15:59Z",
   "window_hours": 24,
   "news": [
     {
@@ -335,23 +335,16 @@
       "fetched": "2026-12-24T22:01:27Z"
     },
     {
-      "id": "news:52a8ecbf863ce22a",
+      "id": "news:bd6a4741ab48dfdd",
       "type": "news",
-      "source": "Palo Alto Unit 42",
-      "title": "2026 Wrapped: Unit 42 Insights Edition",
-      "url": "https://unit42.paloaltonetworks.com/2026-insights-wrapped/",
-      "published": "2026-12-23T23:00:36Z",
-      "summary": "Unit 42 recaps its five most popular Insights blogs and offers strategies for security teams planning for 2027. The post 2026 Wrapped: Unit 42 Insights Edition appeared first on Unit 42 .",
+      "source": "Kevin Beaumont (Mastodon)",
+      "title": "Anacron was backdoored by happysquirrel369@gmail.com Clearly a Bob Ross fan",
+      "url": "https://cyberplace.social/@GossiTheDog/117843821633523707",
+      "published": "2026-12-24T23:13:36Z",
+      "summary": "Anacron was backdoored by happysquirrel369@gmail.com Clearly a Bob Ross fan",
       "exploited": [],
-      "tags": [
-        "General",
-        "Insights",
-        "AI",
-        "identity",
-        "supply chain",
-        "Unit 42 Incident Response Report"
-      ],
-      "fetched": "2026-12-23T23:15:58Z"
+      "tags": [],
+      "fetched": "2026-12-24T23:15:59Z"
     }
   ],
   "cve": [
@@ -2485,71 +2478,6 @@
       "fetched": "2026-12-24T21:31:18Z"
     },
     {
-      "id": "cve:CVE-2026-103566",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-103566",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:18:37.600",
-      "last_modified": "2026-12-23T22:50:58.603",
-      "cvss": 8.2,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-121"
-      ],
-      "cpes": [
-        "microsoft:windows_11_24h2",
-        "microsoft:windows_11_25h2",
-        "microsoft:windows_11_26h1",
-        "microsoft:windows_11_26h2",
-        "microsoft:windows_server_2025"
-      ],
-      "description": "Stack-based buffer overflow in Windows Hyper-V allows an authorized attacker to elevate privileges locally.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-103566"
-      ],
-      "fetched": "2026-12-23T23:01:53Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
-    },
-    {
-      "id": "cve:CVE-2026-116711",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-116711",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:18:47.620",
-      "last_modified": "2026-12-23T22:46:59.133",
-      "cvss": 8.2,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-416"
-      ],
-      "cpes": [
-        "microsoft:windows_10_1607",
-        "microsoft:windows_10_1809",
-        "microsoft:windows_10_21h2",
-        "microsoft:windows_10_22h2",
-        "microsoft:windows_11_24h2",
-        "microsoft:windows_11_25h2",
-        "microsoft:windows_11_26h1",
-        "microsoft:windows_11_26h2",
-        "microsoft:windows_server_2016",
-        "microsoft:windows_server_2019",
-        "microsoft:windows_server_2022",
-        "microsoft:windows_server_2025"
-      ],
-      "description": "Use after free in Windows Hyper-V allows an authorized attacker to execute code locally.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-116711"
-      ],
-      "fetched": "2026-12-23T23:01:53Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
-    },
-    {
       "id": "cve:CVE-2026-154691",
       "type": "cve",
       "source": "NVD",
@@ -3493,40 +3421,6 @@
         "https://github.com/proftpd/proftpd/pull/2599"
       ],
       "fetched": "2026-12-24T18:31:18Z"
-    },
-    {
-      "id": "cve:CVE-2026-116709",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-116709",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:18:47.383",
-      "last_modified": "2026-12-23T22:48:44.473",
-      "cvss": 7.5,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:C/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-416"
-      ],
-      "cpes": [
-        "microsoft:windows_10_1809",
-        "microsoft:windows_10_21h2",
-        "microsoft:windows_10_22h2",
-        "microsoft:windows_11_24h2",
-        "microsoft:windows_11_25h2",
-        "microsoft:windows_11_26h1",
-        "microsoft:windows_11_26h2",
-        "microsoft:windows_server_2019",
-        "microsoft:windows_server_2022",
-        "microsoft:windows_server_2025"
-      ],
-      "description": "Use after free in Windows Hyper-V allows an authorized attacker to execute code locally.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-116709"
-      ],
-      "fetched": "2026-12-23T23:01:53Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
       "id": "cve:CVE-2026-138376",
@@ -4712,7 +4606,7 @@
   "osv": [],
   "counts": {
     "news": 23,
-    "cve": 166,
+    "cve": 163,
     "osv": 0
   },
   "briefings": []
