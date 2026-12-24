@@ -1,1 +1,90 @@
-[]
+[
+  {
+    "id": "cve:CVE-2026-146421",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-146421",
+    "status": "Received",
+    "published": "2026-12-24T07:17:26.707",
+    "last_modified": "2026-12-24T07:17:26.707",
+    "cvss": 7.2,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-78"
+    ],
+    "cpes": [],
+    "description": "An OS command injection vulnerability in the ping diagnostic handler of the Boa web server in D-Link DIR-825M hardware revision B2 with firmware IQ_V1.1.4 allows a remote attacker with administrator credentials to run arbitrary commands as root by sending a crafted ipVer parameter to /boafrm/formPingDiagnosticRun. The value is inserted into a shell command without validation. Firmware IQ_V1.1.6 (build 20261130163758) no longer builds a shell command from this parameter. The product is no longer supported by the vendor.",
+    "exploited": [],
+    "references": [
+      "https://support.dlink.com/resource/SECURITY_ADVISEMENTS/DIR-825M/DIR-825M_REVAx_FIRMWARE_v1.1.6_20261130163758.zip"
+    ],
+    "fetched": "2026-12-24T07:31:15Z"
+  },
+  {
+    "id": "cve:CVE-2026-146422",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-146422",
+    "status": "Received",
+    "published": "2026-12-24T07:17:28.930",
+    "last_modified": "2026-12-24T07:17:28.930",
+    "cvss": 7.2,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-78"
+    ],
+    "cpes": [],
+    "description": "An OS command injection vulnerability in the traceroute diagnostic handler of the Boa web server in D-Link DIR-825M hardware revision B2 with firmware IQ_V1.1.4 allows a remote attacker with administrator credentials to run arbitrary commands as root by sending a crafted ipVer parameter to /boafrm/formTracerouteDiagnosticRun. The value is inserted into a shell command without validation. Firmware IQ_V1.1.6 (build 20261130163758) no longer builds a shell command from this parameter. The product is no longer supported by the vendor.",
+    "exploited": [],
+    "references": [
+      "https://support.dlink.com/resource/SECURITY_ADVISEMENTS/DIR-825M/DIR-825M_REVAx_FIRMWARE_v1.1.6_20261130163758.zip"
+    ],
+    "fetched": "2026-12-24T07:31:15Z"
+  },
+  {
+    "id": "cve:CVE-2026-146423",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-146423",
+    "status": "Received",
+    "published": "2026-12-24T07:17:29.210",
+    "last_modified": "2026-12-24T07:17:29.210",
+    "cvss": 7.4,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
+    "cwe": [
+      "CWE-321"
+    ],
+    "cpes": [],
+    "description": "D-Link DIR-825M firmware IQ_V1.1.4 and IQ_V1.1.6 contains a hard-coded TLS private key for the HTTPS administration interface (/etc/privateKey.key), which is the same on every device that runs the same firmware image. An attacker who extracts the key from the firmware and can intercept network traffic can impersonate the administration interface and read or change administrator traffic. The two firmware versions contain different keys, but each key is static. The product is no longer supported by the vendor.",
+    "exploited": [],
+    "references": [
+      "https://support.dlink.com/resource/SECURITY_ADVISEMENTS/DIR-825M/DIR-825M_REVAx_FIRMWARE_v1.1.6_20261130163758.zip"
+    ],
+    "fetched": "2026-12-24T07:31:15Z"
+  },
+  {
+    "id": "cve:CVE-2026-154842",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-154842",
+    "status": "Received",
+    "published": "2026-12-24T07:17:29.473",
+    "last_modified": "2026-12-24T07:17:29.473",
+    "cvss": 8.3,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-22"
+    ],
+    "cpes": [],
+    "description": "A path traversal vulnerability exists in Simple Scanner Utility v1.0.3.1 and earlier, which allows an attacker to write arbitrary data to folders for which the executing user has permissions.",
+    "exploited": [],
+    "references": [
+      "https://www.fujifilm.com/fbkr/ko/news/important-news/support-notice/2026/12/simple-scanner-utility-vulnerability"
+    ],
+    "fetched": "2026-12-24T07:31:15Z"
+  }
+]
