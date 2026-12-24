@@ -1416,5 +1416,50 @@
       "https://github.com/ail-project/lacus/commit/97dad2b777b462f91282dfa548c20d3c5018c99c"
     ],
     "fetched": "2026-12-24T08:31:16Z"
+  },
+  {
+    "id": "cve:CVE-2026-149298",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-149298",
+    "status": "Received",
+    "published": "2026-12-24T09:18:06.373",
+    "last_modified": "2026-12-24T09:18:06.373",
+    "cvss": 8.2,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:L/A:N",
+    "cwe": [
+      "CWE-306"
+    ],
+    "cpes": [],
+    "description": "An access-control vulnerability in Foxit Admin Console’s cloud Phee message bus allows unauthenticated remote attackers to obtain a valid messaging token and access notification topics across tenants. Successful exploitation may expose customer notifications and allow forged notifications or upgrade events to be published.",
+    "exploited": [],
+    "references": [
+      "https://www.foxit.com/support/security-bulletins.html"
+    ],
+    "fetched": "2026-12-24T09:31:21Z"
+  },
+  {
+    "id": "cve:CVE-2026-159278",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-159278",
+    "status": "Received",
+    "published": "2026-12-24T09:18:11.407",
+    "last_modified": "2026-12-24T09:18:11.407",
+    "cvss": 9.2,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:H/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-552",
+      "CWE-862"
+    ],
+    "cpes": [],
+    "description": "PlaywrightCapture, a browser-based capture library used by Lookyloo, contains an improper access control vulnerability in its route interception logic. The library uses Playwright route handlers to block access to local files (file:// URLs) and local network resources during page capture. However, these route handlers were registered on individual pages via page.route() rather than on the browser context via page.context.route(). When a submitted HTML document opens a new window (e.g., via window.open()), the new window is a separate page that does not inherit the page-level route interception, allowing it to access local files such as /etc/passwd or configuration files containing credentials (e.g., config/generic.json with admin passwords in plain text). The captured content, including the file contents, is recorded in the HAR archive and made available for download by the submitting user via the export endpoint. This affects Lookyloo deployments that accept anonymous document submissions, as the vulnerability requires no authentication to exploit. The same bypass also allows new windows to reach web services on the internal network.",
+    "exploited": [],
+    "references": [
+      "https://github.com/Lookyloo/PlaywrightCapture/commit/828c87b8367f84bb515d6c5615dca79be4313e10"
+    ],
+    "fetched": "2026-12-24T09:31:21Z"
   }
 ]
