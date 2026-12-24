@@ -1,0 +1,873 @@
+[
+  {
+    "id": "cve:CVE-2026-108393",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-108393",
+    "status": "Received",
+    "published": "2026-12-24T00:19:11.520",
+    "last_modified": "2026-12-24T00:19:11.520",
+    "cvss": 7.5,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+    "cwe": [
+      "CWE-190",
+      "CWE-400",
+      "CWE-674"
+    ],
+    "cpes": [],
+    "description": "dd-plist is a java library providing support for ASCII, XML and binary property lists. In versions before 1.30, Applications that parse untrusted binary property lists with dd-plist can suffer denial of service because the parser trusts declared element counts and data lengths when allocating memory. Missing checks on container counts and overflow-prone offset checks on other values allow a small input to exhaust memory. Arrays, sets, and dictionaries lack count checks; data, string, and UID objects use overflow-prone checks. Version 1.30 fixes the issue.",
+    "exploited": [],
+    "references": [
+      "https://github.com/3breadt/dd-plist/commit/a23f66ba7b39afe0857187ed82edba4a43ae7ad4",
+      "https://github.com/3breadt/dd-plist/issues/104",
+      "https://github.com/3breadt/dd-plist/releases/tag/v1.30.0",
+      "https://github.com/3breadt/dd-plist/security/advisories/GHSA-xjjv-qfjr-95c3"
+    ],
+    "fetched": "2026-12-24T00:31:34Z"
+  },
+  {
+    "id": "cve:CVE-2026-154691",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-154691",
+    "status": "Received",
+    "published": "2026-12-24T00:19:13.093",
+    "last_modified": "2026-12-24T00:19:13.093",
+    "cvss": 8.1,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:N",
+    "cwe": [
+      "CWE-79",
+      "CWE-83"
+    ],
+    "cpes": [],
+    "description": "Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. Starting in version 0.6.16 and prior to version 0.12.4, the chat Input Variables form assigns arbitrary prompt-variable properties to browser form inputs, allowing script execution in the Open WebUI origin. An unauthenticated attacker can target a signed-in user who opens a crafted chat link. Attacker-controlled shared prompts, model suggestions, and cloned shared-chat content can reach the same form when the victim opens or uses them. Script can read the user's session token and act with their privileges. This issue is fixed in 0.12.4.",
+    "exploited": [],
+    "references": [
+      "https://github.com/open-webui/open-webui/commit/0d651a816",
+      "https://github.com/open-webui/open-webui/releases/tag/v0.12.4",
+      "https://github.com/open-webui/open-webui/security/advisories/GHSA-67rj-44q7-wxp2"
+    ],
+    "fetched": "2026-12-24T00:31:34Z"
+  },
+  {
+    "id": "cve:CVE-2026-159132",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-159132",
+    "status": "Received",
+    "published": "2026-12-24T00:19:16.240",
+    "last_modified": "2026-12-24T00:19:16.240",
+    "cvss": 8.6,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-639"
+    ],
+    "cpes": [],
+    "description": "GoClaw 3.15.0-beta.44 through 3.15.0-beta.362 contains an authorization bypass vulnerability that allows paired browser holders to impersonate users by supplying arbitrary user IDs. Attackers can send a known user_id on WebSocket reconnect or the X-GoClaw-User-Id header to act with that user's tenant role, including admin of another tenant.",
+    "exploited": [],
+    "references": [
+      "https://github.com/nextlevelbuilder/goclaw/blob/v3.15.0-beta.362/internal/gateway/router.go#L266-L311",
+      "https://github.com/nextlevelbuilder/goclaw/blob/v3.15.0-beta.362/internal/http/auth.go#L225-L247",
+      "https://github.com/nextlevelbuilder/goclaw/issues/1828",
+      "https://www.vulncheck.com/advisories/goclaw-3.15.0-beta.44-through-3.15.0-beta.362-authorization-bypass-via-paired-browser-reconnect"
+    ],
+    "fetched": "2026-12-24T00:31:34Z"
+  },
+  {
+    "id": "cve:CVE-2026-159133",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-159133",
+    "status": "Received",
+    "published": "2026-12-24T00:19:16.423",
+    "last_modified": "2026-12-24T00:19:16.423",
+    "cvss": 8.6,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-269"
+    ],
+    "cpes": [],
+    "description": "GoClaw 3.15.0-beta.44 through 3.15.0-beta.362 contains an improper privilege management vulnerability in RoleFromTenantRole() that maps tenant owners to deployment-wide RoleOwner. Attackers owning one tenant can log in through a paired browser to gain deployment owner privileges, list all tenants, join unrelated tenants, and read other tenants' provider and server configuration.",
+    "exploited": [],
+    "references": [
+      "https://github.com/nextlevelbuilder/goclaw/blob/v3.15.0-beta.362/internal/gateway/router.go#L266-L311",
+      "https://github.com/nextlevelbuilder/goclaw/blob/v3.15.0-beta.362/internal/permissions/policy.go#L140-L153",
+      "https://github.com/nextlevelbuilder/goclaw/issues/1827",
+      "https://github.com/nextlevelbuilder/goclaw/pull/1829",
+      "https://www.vulncheck.com/advisories/goclaw-3.15.0-beta.44-through-3.15.0-beta.362-privilege-escalation-via-browser-pairing"
+    ],
+    "fetched": "2026-12-24T00:31:34Z"
+  },
+  {
+    "id": "cve:CVE-2026-159134",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-159134",
+    "status": "Received",
+    "published": "2026-12-24T00:19:16.607",
+    "last_modified": "2026-12-24T00:19:16.607",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-407"
+    ],
+    "cpes": [],
+    "description": "pdf-reader through 2.17.0 contains an inefficient algorithmic complexity vulnerability in text extraction that allows attackers to exhaust CPU by supplying nested form XObjects. Attackers can craft a small PDF where each form XObject draws the next twice, making Page#text perform exponential form walks and hang the application indefinitely.",
+    "exploited": [],
+    "references": [
+      "https://github.com/yob/pdf-reader/blob/v2.17.0/lib/pdf/reader/page_state.rb#L195-L215",
+      "https://github.com/yob/pdf-reader/blob/v2.17.0/lib/pdf/reader/page_text_receiver.rb#L149-L156",
+      "https://github.com/yob/pdf-reader/commit/314e22f419df1538766b165995925eb99666d43a",
+      "https://github.com/yob/pdf-reader/security/advisories/GHSA-ch63-h7wf-rxf2",
+      "https://www.vulncheck.com/advisories/pdf-reader-through-2.17.0-denial-of-service-via-nested-form-xobject-fan-out"
+    ],
+    "fetched": "2026-12-24T00:31:34Z"
+  },
+  {
+    "id": "cve:CVE-2026-159135",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-159135",
+    "status": "Received",
+    "published": "2026-12-24T00:19:16.917",
+    "last_modified": "2026-12-24T00:19:16.917",
+    "cvss": 7.1,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-200"
+    ],
+    "cpes": [],
+    "description": "one-mcp through 1.0.13 contains an information disclosure vulnerability that allows authenticated non-administrative users to read stored MCP service credentials via the GET /api/mcp_market/installed endpoint. Attackers can self-register an ordinary account and query the route, which lacks AdminAuth(), to retrieve administrator-configured API keys, bearer tokens and passwords from default_envs_json, headers_json and args_json fields.",
+    "exploited": [],
+    "references": [
+      "https://github.com/burugo/one-mcp/blob/v1.0.13/backend/api/handler/market.go#L1328-L1404",
+      "https://github.com/burugo/one-mcp/blob/v1.0.13/backend/api/route/api-router.go#L133-L142",
+      "https://github.com/burugo/one-mcp/commit/905de3f8dfa873708c78ef770288de47f543a860",
+      "https://github.com/burugo/one-mcp/issues/25",
+      "https://www.vulncheck.com/advisories/one-mcp-through-1.0.13-information-disclosure-via-mcp-market-installed-endpoint"
+    ],
+    "fetched": "2026-12-24T00:31:34Z"
+  },
+  {
+    "id": "cve:CVE-2026-159137",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-159137",
+    "status": "Received",
+    "published": "2026-12-24T00:19:17.330",
+    "last_modified": "2026-12-24T00:19:17.330",
+    "cvss": 7.0,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:L/VI:H/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-269"
+    ],
+    "cpes": [],
+    "description": "Huabeitech agent-desk through 1.6.3 contains an improper privilege management vulnerability that allows Admin-role users to escalate privileges by assigning permissions they do not hold. Attackers can create a role with every permission via POST /api/dashboard/role/assign_permission and assign it to themselves via user/assign_role to obtain full Super Admin permissions.",
+    "exploited": [],
+    "references": [
+      "https://github.com/huabeitech/agent-desk/blob/v1.6.3/internal/services/role_service.go#L170-L200",
+      "https://github.com/huabeitech/agent-desk/blob/v1.6.3/internal/services/user_service.go#L252-L270",
+      "https://github.com/huabeitech/agent-desk/commit/8f2852b63d991e124981e2a3300303fae67ac778",
+      "https://github.com/huabeitech/agent-desk/issues/58",
+      "https://www.vulncheck.com/advisories/huabeitech-agent-desk-through-1.6.3-privilege-escalation-via-role-assign-permission"
+    ],
+    "fetched": "2026-12-24T00:31:34Z"
+  },
+  {
+    "id": "cve:CVE-2026-159138",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-159138",
+    "status": "Received",
+    "published": "2026-12-24T00:19:17.540",
+    "last_modified": "2026-12-24T00:19:17.540",
+    "cvss": 9.3,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-89"
+    ],
+    "cpes": [],
+    "description": "Kirschbaum-development eloquent-power-joins before 4.4.0 contains an sql injection vulnerability that allows attackers to inject SQL by supplying a crafted aggregation argument to orderByPowerJoins(). Attackers controlling a forwarded sort aggregation value can inject SQL into the selectRaw() SELECT clause to read data from any table the database connection can access.",
+    "exploited": [],
+    "references": [
+      "https://github.com/kirschbaum-development/eloquent-power-joins/blob/4.3.7/src/Mixins/JoinRelationship.php#L405-L427",
+      "https://github.com/kirschbaum-development/eloquent-power-joins/commit/b5dd5b77d5f582f8ff2cfa73967a1dd4a25adb8e",
+      "https://github.com/kirschbaum-development/eloquent-power-joins/issues/283",
+      "https://github.com/kirschbaum-development/eloquent-power-joins/pull/282",
+      "https://github.com/kirschbaum-development/eloquent-power-joins/releases/tag/4.4.0",
+      "https://www.vulncheck.com/advisories/eloquent-power-joins-before-4.4.0-sql-injection-via-orderbypowerjoins-aggregation"
+    ],
+    "fetched": "2026-12-24T00:31:34Z"
+  },
+  {
+    "id": "cve:CVE-2026-159139",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-159139",
+    "status": "Deferred",
+    "published": "2026-12-24T00:19:17.737",
+    "last_modified": "2026-12-24T00:19:17.910",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-78"
+    ],
+    "cpes": [],
+    "description": "Dagu before 2.29.0 contains an OS command injection vulnerability in internal/cmn/value/pipeline.go that allows operator-role attackers to execute commands by supplying command substitutions in expanded values. Attackers can pass backticks or $(...) in DAG parameters or step outputs evaluated by params[].eval and preconditions[].eval to run commands as the Dagu process.",
+    "exploited": [],
+    "references": [
+      "https://github.com/dagucloud/dagu/blob/v2.28.1/internal/cmn/value/pipeline.go#L24-L66",
+      "https://github.com/dagucloud/dagu/commit/88aa5990f560521e0da0eb6c2498c4770548ff41",
+      "https://github.com/dagucloud/dagu/pull/4694",
+      "https://github.com/dagucloud/dagu/releases/tag/v2.29.1",
+      "https://www.vulncheck.com/advisories/dagu-before-2.29.0-os-command-injection-via-params-and-preconditions-eval"
+    ],
+    "fetched": "2026-12-24T00:31:34Z"
+  },
+  {
+    "id": "cve:CVE-2026-159141",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-159141",
+    "status": "Deferred",
+    "published": "2026-12-24T00:19:18.157",
+    "last_modified": "2026-12-24T00:19:18.330",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-178"
+    ],
+    "cpes": [],
+    "description": "FileGator 8.0.0-rc1 before 8.1.3 contains an authentication bypass vulnerability in Provider.fetch() that caches SQL user lookups under lowercased usernames without verifying the requested name. On case-sensitive databases like PostgreSQL, attackers can poison the cache with case-variant usernames to lock out accounts or hijack sessions through linked SSO sign-ins.",
+    "exploited": [],
+    "references": [
+      "https://github.com/filegator/filegator/blob/v8.1.2/internal/auth/sql/sql.go#L383-L426",
+      "https://github.com/filegator/filegator/commit/8ed41a803255fcf3edb7385850de1696d4649ddf",
+      "https://github.com/filegator/filegator/releases/tag/v8.1.3",
+      "https://github.com/filegator/filegator/security/advisories/GHSA-xjx4-99g9-phcf",
+      "https://www.vulncheck.com/advisories/filegator-8.0.0-rc1-before-8.1.3-authentication-bypass-via-case-insensitive-user-cache"
+    ],
+    "fetched": "2026-12-24T00:31:34Z"
+  },
+  {
+    "id": "cve:CVE-2026-159146",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-159146",
+    "status": "Received",
+    "published": "2026-12-24T00:19:19.883",
+    "last_modified": "2026-12-24T00:19:19.883",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-248"
+    ],
+    "cpes": [],
+    "description": "PsiTransfer 2.4.4 before 2.4.7 contains an uncaught exception vulnerability in the bucket archive download handler in lib/endpoints.js that allows unauthenticated attackers to crash the server. Attackers can send a rejected tus upload creation request that leaves a database entry, then request the bucket as a zip archive to terminate the server process.",
+    "exploited": [],
+    "references": [
+      "https://github.com/psi-4ward/psitransfer/blob/v2.4.6/lib/endpoints.js#L360-L366",
+      "https://github.com/psi-4ward/psitransfer/blob/v2.4.6/lib/endpoints.js#L597-L604",
+      "https://github.com/psi-4ward/psitransfer/commit/45a5da67fedcdb3c6b1241ed5868e63e66381943",
+      "https://github.com/psi-4ward/psitransfer/releases/tag/v2.4.7",
+      "https://github.com/psi-4ward/psitransfer/security/advisories/GHSA-8wf8-qjc7-qv7h",
+      "https://www.vulncheck.com/advisories/psitransfer-2.4.4-before-2.4.7-denial-of-service-via-zip-download"
+    ],
+    "fetched": "2026-12-24T00:31:34Z"
+  },
+  {
+    "id": "cve:CVE-2026-159152",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-159152",
+    "status": "Received",
+    "published": "2026-12-24T00:19:20.973",
+    "last_modified": "2026-12-24T00:19:20.973",
+    "cvss": 10.0,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-306"
+    ],
+    "cpes": [],
+    "description": "facileManager before 6.0.11 contains a missing authentication vulnerability in the client-installer branch of admin-servers.php that allows unauthenticated attackers to retrieve stored ssh_* options. Attackers can request ssh=key_priv using the fixed default account key to obtain the SSH private key and gain root on managed servers as fm_user.",
+    "exploited": [],
+    "references": [
+      "https://cwasecurity.com/research/facilemanager-ghsa-5v84-fh5m-7446/",
+      "https://github.com/facileManager/facileManager/blob/v6.0.10-complete/server/fm-modules/facileManager/pages/admin-servers.php#L126-L128",
+      "https://github.com/facileManager/facileManager/blob/v6.0.10-complete/server/fm-modules/facileManager/pages/admin-servers.php#L24-L42",
+      "https://github.com/facileManager/facileManager/commit/fb2c777616b1111c90c07fcfa3aeb41af6fc7c9f",
+      "https://github.com/facileManager/facileManager/releases/tag/v6.0.11-complete",
+      "https://github.com/facileManager/facileManager/security/advisories/GHSA-5v84-fh5m-7446",
+      "https://www.vulncheck.com/advisories/facilemanager-before-6.0.11-missing-authentication-via-admin-servers-php-ssh-parameter"
+    ],
+    "fetched": "2026-12-24T00:31:34Z"
+  },
+  {
+    "id": "cve:CVE-2026-159153",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-159153",
+    "status": "Received",
+    "published": "2026-12-24T00:19:21.163",
+    "last_modified": "2026-12-24T00:19:21.163",
+    "cvss": 9.3,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-22"
+    ],
+    "cpes": [],
+    "description": "Platypush before 1.4.2 contains a path traversal vulnerability in the unauthenticated GET /resources/<path> route that allows attackers to read files by bypassing an unnormalized startswith() check. Attackers can send ..%2f sequences to read config.yaml and main.db, then replay plaintext session tokens on /execute with shell.exec to run commands.",
+    "exploited": [],
+    "references": [
+      "https://cwasecurity.com/research/platypush-ghsa-8722-g7jc-8v8r/",
+      "https://github.com/blacklight/platypush/blob/v1.4.1/platypush/backend/http/app/routes/resources.py#L29-L66",
+      "https://github.com/blacklight/platypush/commit/6909191220f949e8965d0577ecfc37ceb9e6ba9c",
+      "https://github.com/blacklight/platypush/releases/tag/v1.4.2",
+      "https://github.com/blacklight/platypush/security/advisories/GHSA-8722-g7jc-8v8r",
+      "https://www.vulncheck.com/advisories/platypush-before-1.4.2-unauthenticated-path-traversal-via-resources-route"
+    ],
+    "fetched": "2026-12-24T00:31:34Z"
+  },
+  {
+    "id": "cve:CVE-2026-159154",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-159154",
+    "status": "Deferred",
+    "published": "2026-12-24T00:19:21.347",
+    "last_modified": "2026-12-24T00:19:21.510",
+    "cvss": 8.6,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-863"
+    ],
+    "cpes": [],
+    "description": "Webmin before 2.680 contains an incorrect authorization vulnerability in useradmin/save_user.cgi that allows delegated Webmin users to assign UIDs outside their permitted uedit range. Attackers restricted to editing a UID range can edit an in-range account and set its UID to 0, creating a root-equivalent operating system account.",
+    "exploited": [],
+    "references": [
+      "https://github.com/webmin/webmin/blob/2.670/useradmin/save_user.cgi#L102-L114",
+      "https://github.com/webmin/webmin/blob/2.670/useradmin/user-lib.pl#L1053-L1056",
+      "https://github.com/webmin/webmin/commit/47d2411e2bf70a2408eca1d93f3d01a35df9f274",
+      "https://github.com/webmin/webmin/releases/tag/2.680",
+      "https://www.vulncheck.com/advisories/webmin-before-2.680-privilege-escalation-via-uid-change-in-useradmin-save-user-cgi"
+    ],
+    "fetched": "2026-12-24T00:31:34Z"
+  },
+  {
+    "id": "cve:CVE-2026-159155",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-159155",
+    "status": "Deferred",
+    "published": "2026-12-24T00:19:21.550",
+    "last_modified": "2026-12-24T00:19:21.727",
+    "cvss": 7.2,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-639"
+    ],
+    "cpes": [],
+    "description": "Netmaker 0.26.0 before 1.8.0 contains an authorization bypass vulnerability that allows authenticated users to access other networks' hosts by supplying a network query parameter copied into the NET_ID header. Attackers holding a role on any one network can append their own network to host routes like PUT /api/hosts/{hostid} to read, reconfigure, or delete foreign hosts.",
+    "exploited": [],
+    "references": [
+      "https://github.com/gravitl/netmaker/blob/v1.7.0/controllers/middleware.go#L32-L38",
+      "https://github.com/gravitl/netmaker/blob/v1.7.0/pro/logic/security.go#L87-L118",
+      "https://github.com/gravitl/netmaker/blob/v1.7.0/schema/hosts.go#L201-L206",
+      "https://github.com/gravitl/netmaker/commit/235db77b6dd719a25859be659a7e356fe9564e64",
+      "https://github.com/gravitl/netmaker/pull/4114",
+      "https://github.com/gravitl/netmaker/releases/tag/v1.8.0",
+      "https://github.com/gravitl/netmaker/security/advisories/GHSA-3h2p-fgcr-w8wq",
+      "https://www.vulncheck.com/advisories/netmaker-0.26.0-before-1.8.0-authorization-bypass-via-network-query-parameter"
+    ],
+    "fetched": "2026-12-24T00:31:34Z"
+  },
+  {
+    "id": "cve:CVE-2026-159156",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-159156",
+    "status": "Received",
+    "published": "2026-12-24T00:19:21.763",
+    "last_modified": "2026-12-24T00:19:21.763",
+    "cvss": 7.6,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:L/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-613"
+    ],
+    "cpes": [],
+    "description": "Aimeos 2023.04.1 before 2026.10.4 contains an insufficient session expiration vulnerability in PasswordController::update() and NewPasswordController::store() that fails to invalidate sessions or Sanctum tokens. Attackers holding a stolen session cookie or Sanctum token retain access after password changes or resets, including indefinite admin access to the MCP server.",
+    "exploited": [],
+    "references": [
+      "https://github.com/aimeos/aimeos/blob/2026.10.3/app/Http/Controllers/Auth/NewPasswordController.php#L44-L49",
+      "https://github.com/aimeos/aimeos/blob/2026.10.3/app/Http/Controllers/Auth/PasswordController.php#L23-L25",
+      "https://github.com/aimeos/aimeos/blob/2026.10.3/config/sanctum.php#L49",
+      "https://github.com/aimeos/aimeos/commit/77bbb299c31ee9d314da0ea06fef209262efe3ed",
+      "https://github.com/aimeos/aimeos/commit/827ea7e162dbf5fe33b0c1404c79e952a4bc9611",
+      "https://github.com/aimeos/aimeos/releases/tag/2026.10.4",
+      "https://www.vulncheck.com/advisories/aimeos-2023.04.1-before-2026.10.4-insufficient-session-expiration-on-password-change"
+    ],
+    "fetched": "2026-12-24T00:31:34Z"
+  },
+  {
+    "id": "cve:CVE-2026-159157",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-159157",
+    "status": "Received",
+    "published": "2026-12-24T00:19:21.957",
+    "last_modified": "2026-12-24T00:19:21.957",
+    "cvss": 8.6,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-640"
+    ],
+    "cpes": [],
+    "description": "SonicJS through 3.0.1 contains a password reset poisoning vulnerability in the POST /auth/request-password-reset handler that builds reset links from the unvalidated Origin header. Unauthenticated attackers can request a reset for a victim's email with a malicious Origin, capture the emailed token, and use POST /auth/reset-password to take over the account.",
+    "exploited": [],
+    "references": [
+      "https://github.com/SonicJs-Org/sonicjs/blob/v3.0.1/packages/core/src/routes/auth.ts#L1183-L1260",
+      "https://github.com/SonicJs-Org/sonicjs/commit/48e7178f5bf83c4ffc65da1c00fdb4e22409bf96",
+      "https://github.com/SonicJs-Org/sonicjs/pull/1295",
+      "https://www.vulncheck.com/advisories/sonicjs-through-3.0.1-password-reset-poisoning-via-origin-header"
+    ],
+    "fetched": "2026-12-24T00:31:34Z"
+  },
+  {
+    "id": "cve:CVE-2026-159159",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-159159",
+    "status": "Received",
+    "published": "2026-12-24T00:19:22.363",
+    "last_modified": "2026-12-24T00:19:22.363",
+    "cvss": 9.3,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-436"
+    ],
+    "cpes": [],
+    "description": "libopenapi-validator before 0.16.3 contains an authentication bypass vulnerability in ValidateHttpRequest path matching because the radix tree lookupRecursive() compares escaped path segments without percent-decoding. Unauthenticated attackers can send percent-encoded paths that validate against public parameterized operations while Go routers dispatch them to handlers requiring authentication.",
+    "exploited": [],
+    "references": [
+      "https://github.com/pb33f/libopenapi-validator/blob/v0.16.2/radix/tree.go#L137-L159",
+      "https://github.com/pb33f/libopenapi-validator/commit/70dff799906e8a22774d756e0974e2a67b15a419",
+      "https://github.com/pb33f/libopenapi-validator/releases/tag/v0.16.3",
+      "https://github.com/pb33f/libopenapi-validator/security/advisories/GHSA-jqw8-43g9-626f",
+      "https://www.vulncheck.com/advisories/libopenapi-validator-before-0.16.3-security-requirement-bypass-via-percent-encoded-path-segments"
+    ],
+    "fetched": "2026-12-24T00:31:34Z"
+  },
+  {
+    "id": "cve:CVE-2026-159160",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-159160",
+    "status": "Received",
+    "published": "2026-12-24T00:19:22.547",
+    "last_modified": "2026-12-24T00:19:22.547",
+    "cvss": 9.3,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-436"
+    ],
+    "cpes": [],
+    "description": "Pb33f libopenapi-validator before 0.16.3 contains an authentication bypass vulnerability that allows unauthenticated attackers to evade security requirements by exploiting segment-unaware server base path prefix stripping. Attackers can send requests like /apistatus that compatibilityCandidates() and stripBaseFromPath() validate as a public operation, while the root router dispatches them to authenticated handlers.",
+    "exploited": [],
+    "references": [
+      "https://github.com/pb33f/libopenapi-validator/blob/v0.16.2/paths/paths.go#L228-L235",
+      "https://github.com/pb33f/libopenapi-validator/blob/v0.16.2/router/server.go#L207-L224",
+      "https://github.com/pb33f/libopenapi-validator/commit/70dff799906e8a22774d756e0974e2a67b15a419",
+      "https://github.com/pb33f/libopenapi-validator/releases/tag/v0.16.3",
+      "https://github.com/pb33f/libopenapi-validator/security/advisories/GHSA-jqw8-43g9-626f",
+      "https://www.vulncheck.com/advisories/pb33f-libopenapi-validator-before-0.16.3-security-requirement-bypass-via-base-path-matching"
+    ],
+    "fetched": "2026-12-24T00:31:34Z"
+  },
+  {
+    "id": "cve:CVE-2026-159162",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-159162",
+    "status": "Received",
+    "published": "2026-12-24T00:19:22.937",
+    "last_modified": "2026-12-24T00:19:22.937",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-89"
+    ],
+    "cpes": [],
+    "description": "openDCIM 26.01 before 26.02 contains an sql injection vulnerability in PowerDistribution::UpdatePDU() that allows authenticated users with write access to inject SQL through the unquoted PanelPole2 property. Attackers can edit a CDU through devices.php to read database contents including administrator API keys and run stacked statements granting themselves site administrator rights.",
+    "exploited": [],
+    "references": [
+      "https://github.com/opendcim/openDCIM/blob/26.01/classes/PowerDistribution.class.php#L225-L242",
+      "https://github.com/opendcim/openDCIM/commit/9118a173e21b93d3110312ecbd436ccc7808d44b",
+      "https://github.com/opendcim/openDCIM/releases/tag/26.02",
+      "https://www.vulncheck.com/advisories/opendcim-26.01-before-26.02-sql-injection-via-panelpole2-in-updatepdu"
+    ],
+    "fetched": "2026-12-24T00:31:34Z"
+  },
+  {
+    "id": "cve:CVE-2026-159163",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-159163",
+    "status": "Received",
+    "published": "2026-12-24T00:19:23.120",
+    "last_modified": "2026-12-24T00:19:23.120",
+    "cvss": 7.1,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-22"
+    ],
+    "cpes": [],
+    "description": "Docspell 0.38.0 through 0.44.0 contains a path traversal vulnerability in ZipImpl.unzipZipFile() that allows authenticated users to write files outside the extraction directory via crafted ZIP entry names. Attackers can upload a ZIP document processed by the Joex ExtractArchive task or register an addon archive with ../ entry names to write controlled files wherever the Joex or REST server can write.",
+    "exploited": [],
+    "references": [
+      "https://github.com/eikek/docspell/blob/v0.44.0/modules/common/src/main/scala/docspell/common/util/ZipImpl.scala#L73-L88",
+      "https://github.com/eikek/docspell/blob/v0.44.0/modules/joex/src/main/scala/docspell/joex/process/ExtractArchive.scala#L141-L155",
+      "https://github.com/eikek/docspell/issues/3379",
+      "https://github.com/eikek/docspell/pull/3383",
+      "https://www.vulncheck.com/advisories/docspell-0.38.0-through-0.44.0-path-traversal-via-zipimpl-unzipzipfile"
+    ],
+    "fetched": "2026-12-24T00:31:34Z"
+  },
+  {
+    "id": "cve:CVE-2026-159168",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-159168",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-24T00:19:24.077",
+    "last_modified": "2026-12-24T00:19:24.240",
+    "cvss": 8.6,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-863"
+    ],
+    "cpes": [],
+    "description": "Directus 11.7.0 before 12.8.0 contains an incorrect authorization vulnerability in the apply-query filter logic that silently drops permission rules whose _some or _none sub-filters contain _and or _or. Authenticated users governed by such relational permission rules can read and update collection items the rule is meant to exclude.",
+    "exploited": [],
+    "references": [
+      "https://github.com/directus/directus/blob/v12.7.0/api/src/database/run-ast/lib/apply-query/filter/index.ts#L122-L124",
+      "https://github.com/directus/directus/blob/v12.7.0/api/src/database/run-ast/lib/apply-query/get-operation.ts#L6-L22",
+      "https://github.com/directus/directus/commit/dbaeacfe90ba756193d820396b379d986c8b8d72",
+      "https://github.com/directus/directus/pull/28556",
+      "https://github.com/directus/directus/releases/tag/v12.8.0",
+      "https://www.vulncheck.com/advisories/directus-11.7.0-before-12.8.0-authorization-bypass-via-some-none-permission-rules"
+    ],
+    "fetched": "2026-12-24T00:31:34Z"
+  },
+  {
+    "id": "cve:CVE-2026-159169",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-159169",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-24T00:19:24.310",
+    "last_modified": "2026-12-24T00:19:24.470",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-835"
+    ],
+    "cpes": [],
+    "description": "Directus before 12.8.0 contains a denial of service vulnerability in convertWildcards() that allows attackers with collection read access to exhaust memory by supplying a wildcard alias key. Attackers can send a single request combining fields=* with alias[*] to repeatedly re-insert wildcards, exhausting the Node.js heap and crashing the API.",
+    "exploited": [],
+    "references": [
+      "https://github.com/directus/directus/blob/v12.7.0/api/src/database/get-ast-from-query/lib/convert-wildcards.ts#L60-L90",
+      "https://github.com/directus/directus/blob/v12.7.0/api/src/utils/sanitize-query.ts#L320-L334",
+      "https://github.com/directus/directus/commit/d9225e39354a4725eb30afdcf2cbe29ebd31b43f",
+      "https://github.com/directus/directus/pull/28617",
+      "https://github.com/directus/directus/releases/tag/v12.8.0",
+      "https://www.vulncheck.com/advisories/directus-before-12.8.0-denial-of-service-via-wildcard-alias-key-expansion"
+    ],
+    "fetched": "2026-12-24T00:31:34Z"
+  },
+  {
+    "id": "cve:CVE-2026-159170",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-159170",
+    "status": "Received",
+    "published": "2026-12-24T00:19:24.510",
+    "last_modified": "2026-12-24T00:19:24.510",
+    "cvss": 7.1,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-352"
+    ],
+    "cpes": [],
+    "description": "Locust through 2.48.0 contains a cross-site request forgery vulnerability in the web UI's POST /swarm route that allows attackers to override the target host by submitting a cross-site form. Attackers can lure a user running the web UI, even bound to localhost, to an auto-submitting page that redirects their load test to an attacker-controlled host, capturing Authorization headers and credentials.",
+    "exploited": [],
+    "references": [
+      "https://github.com/locustio/locust/blob/2.48.0/locust/web.py#L160",
+      "https://github.com/locustio/locust/blob/2.48.0/locust/web.py#L221-L223",
+      "https://github.com/locustio/locust/blob/2.48.0/locust/web.py#L287-L290",
+      "https://github.com/locustio/locust/pull/3696",
+      "https://www.vulncheck.com/advisories/locust-through-2.48.0-csrf-via-web-ui-swarm-host-parameter"
+    ],
+    "fetched": "2026-12-24T00:31:34Z"
+  },
+  {
+    "id": "cve:CVE-2026-159172",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-159172",
+    "status": "Received",
+    "published": "2026-12-24T00:19:24.897",
+    "last_modified": "2026-12-24T00:19:24.897",
+    "cvss": 7.1,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-73"
+    ],
+    "cpes": [],
+    "description": "Workout-tracker before 3.1.0 contains a path traversal vulnerability that allows authenticated low-privileged users to import files from arbitrary directories by setting the auto_import_directory profile field. Attackers can point the field at another user's import folder via POST /user/profile to obtain their GPS workout tracks and move the files away.",
+    "exploited": [],
+    "references": [
+      "https://github.com/jovandeginste/workout-tracker/blob/v3.0.3/pkg/app/background.go#L105-L156",
+      "https://github.com/jovandeginste/workout-tracker/blob/v3.0.3/pkg/database/profile.go#L23",
+      "https://github.com/jovandeginste/workout-tracker/commit/b73170912343acb52d8f97dc0d887227c9feacde",
+      "https://github.com/jovandeginste/workout-tracker/pull/989",
+      "https://github.com/jovandeginste/workout-tracker/releases/tag/v3.1.0",
+      "https://www.vulncheck.com/advisories/workout-tracker-before-3.1.0-arbitrary-directory-import-via-auto-import-directory"
+    ],
+    "fetched": "2026-12-24T00:31:34Z"
+  },
+  {
+    "id": "cve:CVE-2026-159173",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-159173",
+    "status": "Received",
+    "published": "2026-12-24T00:19:25.073",
+    "last_modified": "2026-12-24T00:19:25.073",
+    "cvss": 8.6,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-863"
+    ],
+    "cpes": [],
+    "description": "evcc 0.310.0 before 0.319.0 contains an incorrect authorization vulnerability in configHasCriticalPlugin() that lets authenticated attackers bypass the admin password check by injecting YAML into template parameters. Attackers with a valid session cookie or API key can send newline-injected parameters to the config device or test endpoints, declaring a script plugin that executes commands as the evcc process.",
+    "exploited": [],
+    "references": [
+      "https://github.com/evcc-io/evcc/blob/0.317.1/server/http_config_helper.go#L598-L622",
+      "https://github.com/evcc-io/evcc/blob/0.317.1/util/templates/types.go#L309-L315",
+      "https://github.com/evcc-io/evcc/commit/3aeb32786b29e9ac48c2b2638464ed0244d6322f",
+      "https://github.com/evcc-io/evcc/releases/tag/0.319.0",
+      "https://github.com/evcc-io/evcc/security/advisories/GHSA-5fph-mxq3-h3fh",
+      "https://www.vulncheck.com/advisories/evcc-0.310.0-before-0.319.0-admin-password-bypass-via-script-plugin-injection"
+    ],
+    "fetched": "2026-12-24T00:31:34Z"
+  },
+  {
+    "id": "cve:CVE-2026-159174",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-159174",
+    "status": "Received",
+    "published": "2026-12-24T00:19:25.260",
+    "last_modified": "2026-12-24T00:19:25.260",
+    "cvss": 9.3,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-22"
+    ],
+    "cpes": [],
+    "description": "Tanq16 local-content-share through 37 contains a path traversal vulnerability in the /raw/, /download/, /delete/, /edit/ and /rename/ handlers in main.go. Unauthenticated remote attackers can send encoded ../ sequences that filepath.Join resolves outside data/ to read, overwrite, delete or rename server-accessible files.",
+    "exploited": [],
+    "references": [
+      "https://github.com/Tanq16/local-content-share/blob/v37/main.go#L593-L660",
+      "https://github.com/Tanq16/local-content-share/blob/v37/main.go#L711-L794",
+      "https://github.com/Tanq16/local-content-share/pull/57",
+      "https://www.vulncheck.com/advisories/tanq16-local-content-share-through-37-path-traversal-via-file-handlers"
+    ],
+    "fetched": "2026-12-24T00:31:34Z"
+  },
+  {
+    "id": "cve:CVE-2026-159176",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-159176",
+    "status": "Deferred",
+    "published": "2026-12-24T00:19:25.630",
+    "last_modified": "2026-12-24T00:19:25.820",
+    "cvss": 8.6,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-93"
+    ],
+    "cpes": [],
+    "description": "Akaunting 1.3.0 before 3.3.0 contains a CRLF injection vulnerability in SettingController::oneCompany() and Installer::updateEnv() that allows authenticated users to inject arbitrary .env keys. Attackers can save company name, email, or SMTP values containing double quotes and newlines to override APP_KEY, DB_PASSWORD, or set APP_INSTALLED=false and reopen the installer.",
+    "exploited": [],
+    "references": [
+      "https://github.com/akaunting/akaunting/blob/3.2.4/app/Abstracts/Http/SettingController.php#L161-L183",
+      "https://github.com/akaunting/akaunting/blob/3.2.4/app/Utilities/Installer.php#L298-L334",
+      "https://github.com/akaunting/akaunting/commit/c2c1b6f3b8f1bee412ac3ca6ca7ccb665e82a5ac",
+      "https://github.com/akaunting/akaunting/releases/tag/3.3.0",
+      "https://www.vulncheck.com/advisories/akaunting-1.3.0-before-3.3.0-env-injection-via-company-and-email-settings"
+    ],
+    "fetched": "2026-12-24T00:31:34Z"
+  },
+  {
+    "id": "cve:CVE-2026-159177",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-159177",
+    "status": "Received",
+    "published": "2026-12-24T00:19:25.853",
+    "last_modified": "2026-12-24T00:19:25.853",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-863"
+    ],
+    "cpes": [],
+    "description": "GoDoxy 0.19.0 before 0.36.0 contains an authentication bypass vulnerability in middleware bypass rules that allows unauthenticated attackers to skip authentication by abusing semicolon path parameters or backslashes. Attackers can send requests like /public/..;/admin that match path-based exemptions while upstream applications resolve protected paths, bypassing OIDC or ForwardAuth to read protected content.",
+    "exploited": [],
+    "references": [
+      "https://github.com/yusing/godoxy/blob/v0.35.3/internal/net/gphttp/middleware/bypass.go#L19-L42",
+      "https://github.com/yusing/godoxy/blob/v0.35.3/internal/route/rules/on.go#L419-L428",
+      "https://github.com/yusing/godoxy/blob/v0.35.3/internal/route/rules/on.go#L775-L812",
+      "https://github.com/yusing/godoxy/commit/28e2e65444239326930d48083b265b326b460561",
+      "https://github.com/yusing/godoxy/releases/tag/v0.36.0",
+      "https://github.com/yusing/godoxy/security/advisories/GHSA-53h4-wjv8-jfhv",
+      "https://www.vulncheck.com/advisories/godoxy-0.19.0-before-0.36.0-authentication-bypass-via-middleware-bypass-rules"
+    ],
+    "fetched": "2026-12-24T00:31:34Z"
+  },
+  {
+    "id": "cve:CVE-2026-159181",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-159181",
+    "status": "Received",
+    "published": "2026-12-24T00:19:26.637",
+    "last_modified": "2026-12-24T00:19:26.637",
+    "cvss": 8.2,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-338"
+    ],
+    "cpes": [],
+    "description": "python-hdwallet before 3.8.1 contains a cryptographically weak pseudo-random number generator vulnerability in generate_passphrase() in hdwallet/utils.py that uses random.choice from Python's Mersenne Twister module. Attackers who recover or reproduce the random module state can predict generated BIP39 passphrases and, with the mnemonic, derive wallet keys.",
+    "exploited": [],
+    "references": [
+      "https://github.com/hdwallet-io/python-hdwallet/blob/v3.8.0/hdwallet/utils.py#L7-L30",
+      "https://github.com/hdwallet-io/python-hdwallet/commit/1d448deafff498519b0e057055105ee80f95ffe7",
+      "https://github.com/hdwallet-io/python-hdwallet/releases/tag/v3.8.1",
+      "https://github.com/hdwallet-io/python-hdwallet/security/advisories/GHSA-x629-xjw7-6jc3",
+      "https://www.vulncheck.com/advisories/python-hdwallet-before-3.8.1-weak-prng-in-generate-passphrase"
+    ],
+    "fetched": "2026-12-24T00:31:34Z"
+  },
+  {
+    "id": "cve:CVE-2026-159182",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-159182",
+    "status": "Deferred",
+    "published": "2026-12-24T00:19:26.860",
+    "last_modified": "2026-12-24T00:19:27.053",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-862"
+    ],
+    "cpes": [],
+    "description": "Heimdall 2.7.0 before 2.8.8 contains a missing authorization vulnerability in roles mode that allows users without the admin role to access admin routes in routes/web.php. Attackers can directly request item, tag, user, settings, import, export and api/item routes to read stored API keys and passwords and modify or delete configuration.",
+    "exploited": [],
+    "references": [
+      "https://github.com/linuxserver/Heimdall/blob/v2.8.7/app/Helper.php#L161-L179",
+      "https://github.com/linuxserver/Heimdall/blob/v2.8.7/routes/web.php#L64-L113",
+      "https://github.com/linuxserver/Heimdall/commit/74e39b14e62d674f5667fcf3ab916cc55b6abeb0",
+      "https://github.com/linuxserver/Heimdall/pull/1645",
+      "https://github.com/linuxserver/Heimdall/releases/tag/v2.8.8",
+      "https://www.vulncheck.com/advisories/heimdall-2.7.0-before-2.8.8-missing-authorization-via-admin-routes-in-roles-mode"
+    ],
+    "fetched": "2026-12-24T00:31:34Z"
+  },
+  {
+    "id": "cve:CVE-2026-159184",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-159184",
+    "status": "Received",
+    "published": "2026-12-24T00:19:27.097",
+    "last_modified": "2026-12-24T00:19:27.097",
+    "cvss": 8.3,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:H/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-918"
+    ],
+    "cpes": [],
+    "description": "Filestash before commit efb6752 contains a server-side request forgery vulnerability in OnlyOfficeEventHandler() that allows attackers holding a document key to make the server fetch arbitrary URLs. Attackers can send a status 6 callback to the unauthenticated /onlyoffice/event route with a crafted url field to read loopback, private network, or cloud metadata responses through the overwritten document.",
+    "exploited": [],
+    "references": [
+      "https://github.com/mickael-kerjean/filestash/blob/a6347229a578c7659257b90e2d5f3980d2afdc44/server/plugin/plg_editor_onlyoffice/index.go#L182-L195",
+      "https://github.com/mickael-kerjean/filestash/blob/a6347229a578c7659257b90e2d5f3980d2afdc44/server/plugin/plg_editor_onlyoffice/index.go#L554-L606",
+      "https://github.com/mickael-kerjean/filestash/commit/efb675213c74d250f2f444b7b57e548ca6ca7f24",
+      "https://www.vulncheck.com/advisories/filestash-before-commit-efb6752-ssrf-via-onlyoffice-onlyoffice-event-url"
+    ],
+    "fetched": "2026-12-24T00:31:34Z"
+  },
+  {
+    "id": "cve:CVE-2026-159185",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-159185",
+    "status": "Received",
+    "published": "2026-12-24T00:19:27.333",
+    "last_modified": "2026-12-24T00:19:27.333",
+    "cvss": 7.1,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-862"
+    ],
+    "cpes": [],
+    "description": "Filestash before commit efb6752 contains a missing authorization vulnerability in the OnlyOffice editor plugin that allows read-only users to save documents by abusing a cached Save function. Attackers with read-only access, such as a read-only share link, can send a status 6 callback to POST /onlyoffice/event to overwrite the office document with arbitrary content.",
+    "exploited": [],
+    "references": [
+      "https://github.com/mickael-kerjean/filestash/blob/a6347229a578c7659257b90e2d5f3980d2afdc44/server/plugin/plg_editor_onlyoffice/index.go#L299-L310",
+      "https://github.com/mickael-kerjean/filestash/blob/a6347229a578c7659257b90e2d5f3980d2afdc44/server/plugin/plg_editor_onlyoffice/index.go#L409",
+      "https://github.com/mickael-kerjean/filestash/blob/a6347229a578c7659257b90e2d5f3980d2afdc44/server/plugin/plg_editor_onlyoffice/index.go#L578-L606",
+      "https://github.com/mickael-kerjean/filestash/commit/efb675213c74d250f2f444b7b57e548ca6ca7f24",
+      "https://www.vulncheck.com/advisories/filestash-before-commit-efb6752-missing-authorization-via-onlyoffice-onlyoffice-event"
+    ],
+    "fetched": "2026-12-24T00:31:34Z"
+  }
+]
