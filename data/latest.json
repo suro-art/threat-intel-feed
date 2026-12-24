@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T15:01:33Z",
+  "generated": "2026-12-24T15:16:17Z",
   "window_hours": 24,
   "news": [
     {
@@ -294,20 +294,6 @@
       "exploited": [],
       "tags": [],
       "fetched": "2026-12-24T14:31:22Z"
-    },
-    {
-      "id": "news:4458228db7165350",
-      "type": "news",
-      "source": "BleepingComputer",
-      "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
-      "published": "2026-12-23T15:00:10Z",
-      "summary": "Eclypsium's December InfraTrust report warns of attacks targeting network appliances from Fortinet, F5, Cisco, and Palo Alto Networks, as threat actors increasingly use AI agents to exploit vulnerabilities. [...]",
-      "exploited": [],
-      "tags": [
-        "Security"
-      ],
-      "fetched": "2026-12-23T15:16:07Z"
     },
     {
       "id": "news:4664bbacdfcd35bb",
@@ -6296,38 +6282,6 @@
       "fetched": "2026-12-24T14:31:22Z"
     },
     {
-      "id": "cve:CVE-2026-131670",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-131670",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:22:00.030",
-      "last_modified": "2026-12-23T14:53:59.993",
-      "cvss": 7.5,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:C/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-122"
-      ],
-      "cpes": [
-        "microsoft:windows_10_21h2",
-        "microsoft:windows_10_22h2",
-        "microsoft:windows_11_24h2",
-        "microsoft:windows_11_25h2",
-        "microsoft:windows_11_26h1",
-        "microsoft:windows_11_26h2",
-        "microsoft:windows_server_2022",
-        "microsoft:windows_server_2025"
-      ],
-      "description": "Heap-based buffer overflow in Windows Graphics Kernel allows an authorized attacker to elevate privileges locally.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-131670"
-      ],
-      "fetched": "2026-12-23T15:01:54Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
-    },
-    {
       "id": "cve:CVE-2026-130297",
       "type": "cve",
       "source": "NVD",
@@ -7870,6 +7824,31 @@
       "fetched": "2026-12-24T14:31:22Z"
     },
     {
+      "id": "cve:CVE-2026-144357",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-144357",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:23:34.427",
+      "last_modified": "2026-12-24T15:02:39.633",
+      "cvss": 7.1,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:R/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-122"
+      ],
+      "cpes": [
+        "microsoft:sql_server_2025"
+      ],
+      "description": "Heap-based buffer overflow in SQL Server allows an authorized attacker to elevate privileges over a network.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-144357"
+      ],
+      "fetched": "2026-12-24T15:16:17Z",
+      "changes": "NVD Initial Analysis: added CVSS V3.1 score, affected products (CPE), reference tags"
+    },
+    {
       "id": "cve:CVE-2026-158806",
       "type": "cve",
       "source": "NVD",
@@ -9107,7 +9086,7 @@
   ],
   "osv": [],
   "counts": {
-    "news": 36,
+    "news": 35,
     "cve": 324,
     "osv": 0
   },

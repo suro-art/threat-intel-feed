@@ -2339,5 +2339,30 @@
     ],
     "fetched": "2026-12-24T15:01:33Z",
     "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-144357",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-144357",
+    "status": "Analyzed",
+    "published": "2026-12-08T18:23:34.427",
+    "last_modified": "2026-12-24T15:02:39.633",
+    "cvss": 7.1,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-122"
+    ],
+    "cpes": [
+      "microsoft:sql_server_2025"
+    ],
+    "description": "Heap-based buffer overflow in SQL Server allows an authorized attacker to elevate privileges over a network.",
+    "exploited": [],
+    "references": [
+      "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-144357"
+    ],
+    "fetched": "2026-12-24T15:16:17Z",
+    "changes": "NVD Initial Analysis: added CVSS V3.1 score, affected products (CPE), reference tags"
   }
 ]
