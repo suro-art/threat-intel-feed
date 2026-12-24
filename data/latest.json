@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T12:15:59Z",
+  "generated": "2026-12-24T12:31:15Z",
   "window_hours": 24,
   "news": [
     {
@@ -176,6 +176,48 @@
       "exploited": [],
       "tags": [],
       "fetched": "2026-12-24T11:31:13Z"
+    },
+    {
+      "id": "news:01a30a5902165c04",
+      "type": "news",
+      "source": "SecurityWeek",
+      "title": "Three Movable Type Vulnerabilities Exploited in Attacks",
+      "url": "https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/",
+      "published": "2026-12-24T12:25:47Z",
+      "summary": "The vulnerabilities allow attackers to execute OS commands and obtain sensitive information. The post Three Movable Type Vulnerabilities Exploited in Attacks appeared first on SecurityWeek .",
+      "exploited": [
+        "exploited"
+      ],
+      "tags": [
+        "Vulnerabilities",
+        "CISA KEV",
+        "CMS",
+        "exploited",
+        "Featured",
+        "Movable Type",
+        "vulnerability",
+        "Zero-Day"
+      ],
+      "fetched": "2026-12-24T12:31:15Z"
+    },
+    {
+      "id": "news:ea62e448df582ee0",
+      "type": "news",
+      "source": "SecurityWeek",
+      "title": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
+      "url": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/",
+      "published": "2026-12-24T12:19:04Z",
+      "summary": "A threat actor exploited a zero-day vulnerability and gained access to ScyllaDB’s development, CI/CD, and production environments. The post ScyllaDB Cloud Breach Exposes Customer Data and Source Code appeared first on SecurityWeek .",
+      "exploited": [
+        "zero-day"
+      ],
+      "tags": [
+        "Data Breaches",
+        "data breach",
+        "Scylla",
+        "ScyllaDB"
+      ],
+      "fetched": "2026-12-24T12:31:15Z"
     },
     {
       "id": "news:c15c7b0015660e5a",
@@ -2542,6 +2584,29 @@
         "https://github.com/Lookyloo/lookyloo-models/commit/4b8e3a321492cbab10bf6d064310413ff430fefe"
       ],
       "fetched": "2026-12-24T08:31:16Z"
+    },
+    {
+      "id": "cve:CVE-2026-140389",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-140389",
+      "status": "Deferred",
+      "published": "2026-12-01T15:18:03.780",
+      "last_modified": "2026-12-24T12:19:47.610",
+      "cvss": 8.7,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [],
+      "cpes": [],
+      "description": "phpMyFAQ 4.1.11 does not invalidate a user's previously issued pmf-remember-me cookie when the password is changed via self-service change, administrator change, or forgot-password reset. Attackers holding a stolen pre-change remember-me cookie can continue to log in as the victim for up to the cookie's two-week lifetime.",
+      "exploited": [],
+      "references": [
+        "https://github.com/thorsten/phpMyFAQ/security/advisories/GHSA-c6jj-w8jm-w235",
+        "https://www.vulncheck.com/advisories/phpmyfaq-4.1.11-remember-me-cookie-not-invalidated-after-password-change",
+        "https://github.com/thorsten/phpMyFAQ/security/advisories/GHSA-c6jj-w8jm-w235"
+      ],
+      "fetched": "2026-12-24T12:31:15Z",
+      "changes": "disclosure CVE Modified: removed weakness (CWE)"
     },
     {
       "id": "cve:CVE-2026-123822",
@@ -5695,6 +5760,29 @@
       "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
+      "id": "cve:CVE-2026-145657",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-145657",
+      "status": "Deferred",
+      "published": "2026-12-06T01:18:28.493",
+      "last_modified": "2026-12-24T12:19:54.560",
+      "cvss": 7.7,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [],
+      "cpes": [],
+      "description": "Trigger.dev before 4.7.4 contains an improper token revocation vulnerability in CLI sign-in that allows revoked CLI personal access tokens to be reactivated when the user signs in again. Attackers who already possess a copy of a revoked token can reuse it after reactivation to regain authenticated access to the victim's account.",
+      "exploited": [],
+      "references": [
+        "https://github.com/triggerdotdev/trigger.dev/commit/014a19c7b41c2ce5cbf6d3dcbdd5ccd492b386b1",
+        "https://github.com/triggerdotdev/trigger.dev/security/advisories/GHSA-65rr-73jq-6qhf",
+        "https://www.vulncheck.com/advisories/trigger-dev-before-4.7.4-improper-token-revocation-in-cli-sign-in"
+      ],
+      "fetched": "2026-12-24T12:31:15Z",
+      "changes": "disclosure CVE Modified: removed weakness (CWE)"
+    },
+    {
       "id": "cve:CVE-2026-158889",
       "type": "cve",
       "source": "NVD",
@@ -5942,6 +6030,32 @@
       "fetched": "2026-12-24T01:31:20Z"
     },
     {
+      "id": "cve:CVE-2026-142294",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-142294",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-02T17:17:58.573",
+      "last_modified": "2026-12-24T12:19:48.763",
+      "cvss": 7.6,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:L/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [],
+      "cpes": [],
+      "description": "Nginx Proxy Manager before 2.17.0 contains an authentication bypass vulnerability that allows attackers with stolen tokens to evade password-change revocation through the token refresh endpoint. Attackers can call GET /api/tokens, which skips the Access.init() revocation check, to mint long-lived tokens and retain full account or administrator access.",
+      "exploited": [],
+      "references": [
+        "https://github.com/NginxProxyManager/nginx-proxy-manager/blob/v2.16.0/backend/internal/token.js#L105-L136",
+        "https://github.com/NginxProxyManager/nginx-proxy-manager/blob/v2.16.0/backend/lib/access.js#L221-L224",
+        "https://github.com/NginxProxyManager/nginx-proxy-manager/blob/v2.16.0/backend/routes/tokens.js#L27-L33",
+        "https://github.com/NginxProxyManager/nginx-proxy-manager/commit/bc8bbf3562ca6d48b9d663edf4a99db4df86f7a1",
+        "https://github.com/NginxProxyManager/nginx-proxy-manager/releases/tag/v2.17.0",
+        "https://www.vulncheck.com/advisories/nginx-proxy-manager-before-2.17.0-token-revocation-bypass-via-get-api-tokens"
+      ],
+      "fetched": "2026-12-24T12:31:15Z",
+      "changes": "disclosure CVE Modified: removed weakness (CWE)"
+    },
+    {
       "id": "cve:CVE-2026-130298",
       "type": "cve",
       "source": "NVD",
@@ -6139,6 +6253,34 @@
         "https://github.com/3breadt/dd-plist/security/advisories/GHSA-xjjv-qfjr-95c3"
       ],
       "fetched": "2026-12-24T00:31:34Z"
+    },
+    {
+      "id": "cve:CVE-2026-138121",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-138121",
+      "status": "Deferred",
+      "published": "2026-11-28T02:17:33.887",
+      "last_modified": "2026-12-24T12:19:46.410",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [],
+      "cpes": [],
+      "description": "Kestra 1.3.24 before 1.3.41 contains an insufficient credential expiration vulnerability that allows holders of a revoked administrator password to keep authenticating on peer webserver nodes through BasicAuthService's process-local verified-token cache. Attackers whose token remains cached on a peer node can call POST /api/v1/{tenant}/basicAuth to overwrite the shared administrator credentials and lock out the legitimate administrator.",
+      "exploited": [],
+      "references": [
+        "https://github.com/kestra-io/kestra/blob/v1.3.40/webserver/src/main/java/io/kestra/webserver/services/BasicAuthService.java#L253-L260",
+        "https://github.com/kestra-io/kestra/commit/16fa03d159270624bf3059f3ea79b1e7d7edfc1a",
+        "https://github.com/kestra-io/kestra/commit/ec11cfe89464aa8d4321219721d57c5d828b7571",
+        "https://github.com/kestra-io/kestra/releases/tag/v1.3.41",
+        "https://github.com/kestra-io/kestra/releases/tag/v2.0.0",
+        "https://github.com/kestra-io/kestra/security/advisories/GHSA-94pv-f379-3gp3",
+        "https://www.vulncheck.com/advisories/kestra-1.3.24-before-1.3.41-insufficient-credential-expiration-via-basic-auth-token-cache",
+        "https://github.com/kestra-io/kestra/security/advisories/GHSA-94pv-f379-3gp3"
+      ],
+      "fetched": "2026-12-24T12:31:15Z",
+      "changes": "disclosure CVE Modified: removed weakness (CWE)"
     },
     {
       "id": "cve:CVE-2026-129197",
@@ -10248,8 +10390,8 @@
   ],
   "osv": [],
   "counts": {
-    "news": 35,
-    "cve": 373,
+    "news": 37,
+    "cve": 377,
     "osv": 0
   },
   "briefings": []
