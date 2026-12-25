@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25T10:16:09Z",
+  "generated": "2026-12-25T10:31:17Z",
   "window_hours": 24,
   "news": [
     {
@@ -2483,6 +2483,31 @@
       "fetched": "2026-12-25T09:31:35Z"
     },
     {
+      "id": "cve:CVE-2026-159657",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-159657",
+      "status": "Deferred",
+      "published": "2026-12-25T10:18:03.357",
+      "last_modified": "2026-12-25T10:18:03.587",
+      "cvss": 7.7,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-248"
+      ],
+      "cpes": [],
+      "description": "A vulnerability was identified in OpenAirInterface oai-cn5g-smf up to 2.2.2. Affected is an unknown function of the file src/api-server/smf-http2-server.cpp of the component Nsmf_EventExposure Subscriptions API. The manipulation of the argument Event leads to uncaught exception. The attack is possible to be carried out remotely. The exploit is publicly available and might be used. The vendor was contacted early about this disclosure but did not respond in any way.",
+      "exploited": [],
+      "references": [
+        "https://vuldb.com/cve/CVE-2026-159657",
+        "https://vuldb.com/submit/1122473",
+        "https://vuldb.com/vuln/465168",
+        "https://vuldb.com/vuln/465168/cti"
+      ],
+      "fetched": "2026-12-25T10:31:17Z"
+    },
+    {
       "id": "cve:CVE-2026-145657",
       "type": "cve",
       "source": "NVD",
@@ -4001,7 +4026,7 @@
   "osv": [],
   "counts": {
     "news": 19,
-    "cve": 142,
+    "cve": 143,
     "osv": 0
   },
   "briefings": []
