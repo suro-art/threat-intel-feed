@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25T02:16:01Z",
+  "generated": "2026-12-25T02:31:15Z",
   "window_hours": 24,
   "news": [
     {
@@ -2742,37 +2742,6 @@
       "fetched": "2026-12-24T15:31:22Z"
     },
     {
-      "id": "cve:CVE-2026-159204",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-159204",
-      "status": "Deferred",
-      "published": "2026-12-24T02:18:35.407",
-      "last_modified": "2026-12-24T02:18:35.597",
-      "cvss": 7.1,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-201"
-      ],
-      "cpes": [],
-      "description": "n8n 2.22.0 before 2.50.19, 3.x before 3.7.5 and 3.8.0 before 3.8.1 contains an information disclosure vulnerability in the NVIDIA, Azure AI Foundry, Custom Endpoint and Custom Model Endpoint nodes, which skip the withoutHostEnvHeaders and getOpenAiClientIdentity guards. Authenticated users who can create credentials and run workflows can point the base URL at a server they control to receive host OPENAI_CUSTOM_HEADERS secrets and OpenAI organization and project identifiers.",
-      "exploited": [],
-      "references": [
-        "https://github.com/n8n-io/n8n/blob/n8n%403.7.4/packages/%40n8n/nodes-langchain/nodes/llms/LmChatAzureOpenAi/LmChatAzureOpenAi.node.ts#L257-L261",
-        "https://github.com/n8n-io/n8n/blob/n8n%403.7.4/packages/%40n8n/nodes-langchain/nodes/llms/LmChatNvidia/LmChatNvidia.node.ts#L249-L266",
-        "https://github.com/n8n-io/n8n/blob/n8n%403.7.4/packages/%40n8n/nodes-langchain/utils/custom-model-endpoint/auth-fetch.ts#L44-L57",
-        "https://github.com/n8n-io/n8n/commit/27b938d9cc4cf552249ec58d93d15e11b0c61c12",
-        "https://github.com/n8n-io/n8n/commit/5f2846c6e54388d9734411702b6cfb26b9b19a26",
-        "https://github.com/n8n-io/n8n/commit/ab285fe421b077ccb75c144a0cd2d638d03cc4dc",
-        "https://github.com/n8n-io/n8n/commit/cd6b72c205415ed820fe3acf3d638f8d9f664533",
-        "https://github.com/n8n-io/n8n/releases/tag/n8n%402.50.19",
-        "https://github.com/n8n-io/n8n/releases/tag/n8n%403.7.5",
-        "https://github.com/n8n-io/n8n/releases/tag/n8n%403.8.1"
-      ],
-      "fetched": "2026-12-24T02:31:15Z"
-    },
-    {
       "id": "cve:CVE-2026-107879",
       "type": "cve",
       "source": "NVD",
@@ -3561,7 +3530,7 @@
   "osv": [],
   "counts": {
     "news": 23,
-    "cve": 123,
+    "cve": 122,
     "osv": 0
   },
   "briefings": []
