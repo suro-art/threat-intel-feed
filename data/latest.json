@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25T15:46:20Z",
+  "generated": "2026-12-25T16:01:32Z",
   "window_hours": 24,
   "news": [
     {
@@ -608,34 +608,6 @@
         "https://patchstack.com/database/wordpress/plugin/leadconnector/vulnerability/wordpress-leadconnector-plugin-4-0-10-cross-site-request-forgery-csrf-vulnerability?_s_id=cve"
       ],
       "fetched": "2026-12-25T14:31:24Z"
-    },
-    {
-      "id": "cve:CVE-2026-134103",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-134103",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:22:19.820",
-      "last_modified": "2026-12-24T15:58:46.457",
-      "cvss": 8.8,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-122"
-      ],
-      "cpes": [
-        "microsoft:sql_server_2017",
-        "microsoft:sql_server_2019",
-        "microsoft:sql_server_2022",
-        "microsoft:sql_server_2025"
-      ],
-      "description": "Heap-based buffer overflow in SQL Server allows an authorized attacker to execute code over a network.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134103"
-      ],
-      "fetched": "2026-12-24T16:01:27Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
       "id": "cve:CVE-2026-144354",
@@ -2173,34 +2145,6 @@
       "fetched": "2026-12-25T13:31:17Z"
     },
     {
-      "id": "cve:CVE-2026-134107",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-134107",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:22:20.333",
-      "last_modified": "2026-12-24T15:51:20.400",
-      "cvss": 7.5,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-416"
-      ],
-      "cpes": [
-        "microsoft:sql_server_2017",
-        "microsoft:sql_server_2019",
-        "microsoft:sql_server_2022",
-        "microsoft:sql_server_2025"
-      ],
-      "description": "Use after free in SQL Server allows an authorized attacker to execute code over a network.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134107"
-      ],
-      "fetched": "2026-12-24T16:01:27Z",
-      "changes": "NVD Initial Analysis: added CVSS V3.1 score, affected products (CPE), reference tags"
-    },
-    {
       "id": "cve:CVE-2026-142764",
       "type": "cve",
       "source": "NVD",
@@ -3135,34 +3079,6 @@
       "fetched": "2026-12-25T03:31:24Z"
     },
     {
-      "id": "cve:CVE-2026-134105",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-134105",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:22:20.167",
-      "last_modified": "2026-12-24T15:52:43.960",
-      "cvss": 7.0,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-502"
-      ],
-      "cpes": [
-        "microsoft:sql_server_2017",
-        "microsoft:sql_server_2019",
-        "microsoft:sql_server_2022",
-        "microsoft:sql_server_2025"
-      ],
-      "description": "Deserialization of untrusted data in SQL Server allows an authorized attacker to elevate privileges locally.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134105"
-      ],
-      "fetched": "2026-12-24T16:01:27Z",
-      "changes": "NVD Initial Analysis: added CVSS V3.1 score, affected products (CPE), reference tags"
-    },
-    {
       "id": "cve:CVE-2026-142714",
       "type": "cve",
       "source": "NVD",
@@ -3593,7 +3509,7 @@
   ],
   "counts": {
     "news": 16,
-    "cve": 129,
+    "cve": 126,
     "osv": 1
   },
   "briefings": []
