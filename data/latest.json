@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25T15:16:02Z",
+  "generated": "2026-12-25T15:31:17Z",
   "window_hours": 24,
   "news": [
     {
@@ -124,6 +124,20 @@
       "exploited": [],
       "tags": [],
       "fetched": "2026-12-25T15:16:02Z"
+    },
+    {
+      "id": "news:e20a35b45bf7aaf4",
+      "type": "news",
+      "source": "BleepingComputer",
+      "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+      "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+      "published": "2026-12-25T15:21:32Z",
+      "summary": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [...]",
+      "exploited": [],
+      "tags": [
+        "Security"
+      ],
+      "fetched": "2026-12-25T15:31:17Z"
     },
     {
       "id": "news:d99f24c7d7d13030",
@@ -3127,29 +3141,26 @@
       "fetched": "2026-12-25T14:31:24Z"
     },
     {
-      "id": "cve:CVE-2026-144357",
+      "id": "cve:CVE-2026-157196",
       "type": "cve",
       "source": "NVD",
-      "cve_id": "CVE-2026-144357",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:23:34.427",
-      "last_modified": "2026-12-24T15:02:39.633",
+      "cve_id": "CVE-2026-157196",
+      "status": "Deferred",
+      "published": "2026-12-25T15:17:59.177",
+      "last_modified": "2026-12-25T15:17:59.320",
       "cvss": 7.1,
       "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:R/S:U/C:H/I:H/A:H",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:L",
       "cwe": [
-        "CWE-122"
+        "CWE-79"
       ],
-      "cpes": [
-        "microsoft:sql_server_2025"
-      ],
-      "description": "Heap-based buffer overflow in SQL Server allows an authorized attacker to elevate privileges over a network.",
+      "cpes": [],
+      "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Amauri.IO WPMobile.App wpappninja allows Stored XSS.This issue affects WPMobile.App: from n/a before 11.100.",
       "exploited": [],
       "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-144357"
+        "https://patchstack.com/database/wordpress/plugin/wpappninja/vulnerability/wordpress-wpmobile-app-plugin-11-100-cross-site-scripting-xss-vulnerability?_s_id=cve"
       ],
-      "fetched": "2026-12-24T15:16:17Z",
-      "changes": "NVD Initial Analysis: added CVSS V3.1 score, affected products (CPE), reference tags"
+      "fetched": "2026-12-25T15:31:17Z"
     },
     {
       "id": "cve:CVE-2026-159511",
@@ -3882,7 +3893,7 @@
     }
   ],
   "counts": {
-    "news": 15,
+    "news": 16,
     "cve": 142,
     "osv": 1
   },
