@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25T07:16:04Z",
+  "generated": "2026-12-25T07:31:19Z",
   "window_hours": 24,
   "news": [
     {
@@ -464,6 +464,29 @@
         "https://jpn.nec.com/security-info/secinfo/nv26-007_en.html"
       ],
       "fetched": "2026-12-25T06:31:17Z"
+    },
+    {
+      "id": "cve:CVE-2026-143802",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-143802",
+      "status": "Received",
+      "published": "2026-12-25T07:18:27.903",
+      "last_modified": "2026-12-25T07:18:27.903",
+      "cvss": 9.3,
+      "severity": "CRITICAL",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-639"
+      ],
+      "cpes": [],
+      "description": "Authorization Bypass Through User-Controlled Key vulnerability in the Vestel Smart Life API, part of the vendor-hosted Vestel Smart Life cloud backend, allows an authenticated attacker to take control of another customer's home by modifying the client-writable custom:record_id AWS Cognito attribute. A successful attack lets the attacker view the victim's rooms, home members and devices, control those devices, create home invitations, and obtain authorization codes for third-party integrations. This issue affects Vestel Smart Life accounts in Turkey that were created before 2024-04-15.",
+      "exploited": [],
+      "references": [
+        "https://firebasestorage.googleapis.com/v0/b/vestel-shield.firebasestorage.app/o/PRODUCTION%2F5%2FVSA-5.pdf?alt=media",
+        "https://tajapps.com/advisories/TAJ-2026-005/"
+      ],
+      "fetched": "2026-12-25T07:31:19Z"
     },
     {
       "id": "cve:CVE-2020-37295",
@@ -1213,6 +1236,60 @@
       "fetched": "2026-12-25T03:31:24Z"
     },
     {
+      "id": "cve:CVE-2026-159363",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-159363",
+      "status": "Deferred",
+      "published": "2026-12-25T07:18:33.180",
+      "last_modified": "2026-12-25T07:18:33.647",
+      "cvss": 8.7,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-248"
+      ],
+      "cpes": [],
+      "description": "A weakness has been identified in OpenAirInterface oai-cn5g-amf up to 2.2.2. This affects the function n1_n2_message_transfer of the file src/sbi/impl/N1N2MessageCollectionDocumentApiImpl.cpp of the component AMF SBI Interface. This manipulation causes uncaught exception. It is possible to initiate the attack remotely. The vendor was contacted early about this disclosure but did not respond in any way.",
+      "exploited": [],
+      "references": [
+        "https://vuldb.com/cve/CVE-2026-159363",
+        "https://vuldb.com/submit/1122458",
+        "https://vuldb.com/vuln/464990",
+        "https://vuldb.com/vuln/464990/cti"
+      ],
+      "fetched": "2026-12-25T07:31:19Z"
+    },
+    {
+      "id": "cve:CVE-2026-159364",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-159364",
+      "status": "Deferred",
+      "published": "2026-12-25T07:18:33.707",
+      "last_modified": "2026-12-25T07:18:34.207",
+      "cvss": 8.7,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-248"
+      ],
+      "cpes": [],
+      "description": "A security vulnerability has been detected in OpenAirInterface oai-cn5g-amf up to 2.2.1. This impacts the function n1_n2_message_transfer of the file src/sbi/impl/N1N2MessageCollectionDocumentApiImpl.cpp. Such manipulation of the argument bcEmptyAreaList leads to uncaught exception. It is possible to launch the attack remotely. Upgrading to version 2.2.2 will fix this issue. The name of the patch is 3be7ba23d207fd90b75299bfbf1d8c2cbb1d6b12. It is advisable to upgrade the affected component.",
+      "exploited": [],
+      "references": [
+        "https://github.com/openairinterface/oai-cn5g-amf/",
+        "https://github.com/openairinterface/oai-cn5g-amf/commit/3be7ba23d207fd90b75299bfbf1d8c2cbb1d6b12",
+        "https://github.com/openairinterface/oai-cn5g-amf/pull/3",
+        "https://github.com/openairinterface/oai-cn5g-amf/releases/tag/v2.2.2",
+        "https://vuldb.com/cve/CVE-2026-159364",
+        "https://vuldb.com/submit/1122461",
+        "https://vuldb.com/vuln/464991",
+        "https://vuldb.com/vuln/464991/cti"
+      ],
+      "fetched": "2026-12-25T07:31:19Z"
+    },
+    {
       "id": "cve:CVE-2026-159262",
       "type": "cve",
       "source": "NVD",
@@ -1518,6 +1595,94 @@
       "fetched": "2026-12-25T03:31:24Z"
     },
     {
+      "id": "cve:CVE-2026-158620",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-158620",
+      "status": "Received",
+      "published": "2026-12-25T07:18:31.253",
+      "last_modified": "2026-12-25T07:18:31.253",
+      "cvss": 8.6,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-79"
+      ],
+      "cpes": [],
+      "description": "This vulnerability exists in the UX4G Select component due to improper sanitization of option labels extracted using the opt.text property and inserted into HTML through the innerHTML property. A remote attacker could exploit this vulnerability by supplying specially crafted HTML content in an option label that is processed when the custom dropdown is generated on the targeted system.\n\nSuccessful exploitation of this vulnerability could allow the attacker to execute arbitrary code in the context of the affected application on the targeted system.",
+      "exploited": [],
+      "references": [
+        "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0629"
+      ],
+      "fetched": "2026-12-25T07:31:19Z"
+    },
+    {
+      "id": "cve:CVE-2026-158621",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-158621",
+      "status": "Received",
+      "published": "2026-12-25T07:18:31.483",
+      "last_modified": "2026-12-25T07:18:31.483",
+      "cvss": 8.6,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-79"
+      ],
+      "cpes": [],
+      "description": "This vulnerability exists in the UX4G context alert component due to improper sanitization of untrusted input supplied through component attributes and file-upload error messages before insertion into the DOM using the innerHTML property. A remote attacker could exploit this vulnerability by supplying specially crafted HTML content through the component attributes or file-related input on the targeted system.\n\nSuccessful exploitation of this vulnerability could allow the attacker to execute arbitrary code in the context of the affected application on the targeted system.",
+      "exploited": [],
+      "references": [
+        "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0629"
+      ],
+      "fetched": "2026-12-25T07:31:19Z"
+    },
+    {
+      "id": "cve:CVE-2026-158622",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-158622",
+      "status": "Received",
+      "published": "2026-12-25T07:18:31.670",
+      "last_modified": "2026-12-25T07:18:31.670",
+      "cvss": 8.6,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-79"
+      ],
+      "cpes": [],
+      "description": "This vulnerability exists in the UX4G popover components due to inadequate sanitization of content supplied through component attributes or referenced page elements before insertion into the popover. A remote attacker could exploit this vulnerability by supplying specially crafted HTML content through popover attributes or the data-ux-content-id attribute on the targeted system.\n\nSuccessful exploitation of this vulnerability could allow the attacker to execute arbitrary code in the context of the affected application on the targeted system.",
+      "exploited": [],
+      "references": [
+        "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0629"
+      ],
+      "fetched": "2026-12-25T07:31:19Z"
+    },
+    {
+      "id": "cve:CVE-2026-158623",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-158623",
+      "status": "Received",
+      "published": "2026-12-25T07:18:31.947",
+      "last_modified": "2026-12-25T07:18:31.947",
+      "cvss": 8.6,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-79"
+      ],
+      "cpes": [],
+      "description": "This vulnerability exists in the UX4G Search, Dropdown and Combobox components due to improper sanitization of option labels processed by the ux4g.filterCore.highlight() function before their insertion into the DOM using the innerHTML property.  A remote attacker could exploit this vulnerability by supplying specially crafted HTML content in an option label and triggering a search query that matches the maliciously crafted label on the targeted system.\n\nSuccessful exploitation of this vulnerability could allow the attacker to execute arbitrary code in the context of the affected application on the targeted system.",
+      "exploited": [],
+      "references": [
+        "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0629"
+      ],
+      "fetched": "2026-12-25T07:31:19Z"
+    },
+    {
       "id": "cve:CVE-2026-159430",
       "type": "cve",
       "source": "NVD",
@@ -1779,28 +1944,6 @@
         "https://www.vulncheck.com/advisories/yawlabs-fetch-mcp-0.3.0-before-0.7.1-ssrf-via-literal-ip-redirect-targets"
       ],
       "fetched": "2026-12-25T03:31:24Z"
-    },
-    {
-      "id": "cve:CVE-2026-154842",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-154842",
-      "status": "Received",
-      "published": "2026-12-24T07:17:29.473",
-      "last_modified": "2026-12-24T07:17:29.473",
-      "cvss": 8.3,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-22"
-      ],
-      "cpes": [],
-      "description": "A path traversal vulnerability exists in Simple Scanner Utility v1.0.3.1 and earlier, which allows an attacker to write arbitrary data to folders for which the executing user has permissions.",
-      "exploited": [],
-      "references": [
-        "https://www.fujifilm.com/fbkr/ko/news/important-news/support-notice/2026/12/simple-scanner-utility-vulnerability"
-      ],
-      "fetched": "2026-12-24T07:31:15Z"
     },
     {
       "id": "cve:CVE-2026-107876",
@@ -2976,28 +3119,6 @@
       "fetched": "2026-12-25T03:31:24Z"
     },
     {
-      "id": "cve:CVE-2026-146423",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-146423",
-      "status": "Received",
-      "published": "2026-12-24T07:17:29.210",
-      "last_modified": "2026-12-24T07:17:29.210",
-      "cvss": 7.4,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
-      "cwe": [
-        "CWE-321"
-      ],
-      "cpes": [],
-      "description": "D-Link DIR-825M firmware IQ_V1.1.4 and IQ_V1.1.6 contains a hard-coded TLS private key for the HTTPS administration interface (/etc/privateKey.key), which is the same on every device that runs the same firmware image. An attacker who extracts the key from the firmware and can intercept network traffic can impersonate the administration interface and read or change administrator traffic. The two firmware versions contain different keys, but each key is static. The product is no longer supported by the vendor.",
-      "exploited": [],
-      "references": [
-        "https://support.dlink.com/resource/SECURITY_ADVISEMENTS/DIR-825M/DIR-825M_REVAx_FIRMWARE_v1.1.6_20261130163758.zip"
-      ],
-      "fetched": "2026-12-24T07:31:15Z"
-    },
-    {
       "id": "cve:CVE-2026-107874",
       "type": "cve",
       "source": "NVD",
@@ -3041,50 +3162,6 @@
         "https://bugzilla.redhat.com/show_bug.cgi?id=2606219"
       ],
       "fetched": "2026-12-24T20:31:16Z"
-    },
-    {
-      "id": "cve:CVE-2026-146421",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-146421",
-      "status": "Received",
-      "published": "2026-12-24T07:17:26.707",
-      "last_modified": "2026-12-24T07:17:26.707",
-      "cvss": 7.2,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-78"
-      ],
-      "cpes": [],
-      "description": "An OS command injection vulnerability in the ping diagnostic handler of the Boa web server in D-Link DIR-825M hardware revision B2 with firmware IQ_V1.1.4 allows a remote attacker with administrator credentials to run arbitrary commands as root by sending a crafted ipVer parameter to /boafrm/formPingDiagnosticRun. The value is inserted into a shell command without validation. Firmware IQ_V1.1.6 (build 20261130163758) no longer builds a shell command from this parameter. The product is no longer supported by the vendor.",
-      "exploited": [],
-      "references": [
-        "https://support.dlink.com/resource/SECURITY_ADVISEMENTS/DIR-825M/DIR-825M_REVAx_FIRMWARE_v1.1.6_20261130163758.zip"
-      ],
-      "fetched": "2026-12-24T07:31:15Z"
-    },
-    {
-      "id": "cve:CVE-2026-146422",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-146422",
-      "status": "Received",
-      "published": "2026-12-24T07:17:28.930",
-      "last_modified": "2026-12-24T07:17:28.930",
-      "cvss": 7.2,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-78"
-      ],
-      "cpes": [],
-      "description": "An OS command injection vulnerability in the traceroute diagnostic handler of the Boa web server in D-Link DIR-825M hardware revision B2 with firmware IQ_V1.1.4 allows a remote attacker with administrator credentials to run arbitrary commands as root by sending a crafted ipVer parameter to /boafrm/formTracerouteDiagnosticRun. The value is inserted into a shell command without validation. Firmware IQ_V1.1.6 (build 20261130163758) no longer builds a shell command from this parameter. The product is no longer supported by the vendor.",
-      "exploited": [],
-      "references": [
-        "https://support.dlink.com/resource/SECURITY_ADVISEMENTS/DIR-825M/DIR-825M_REVAx_FIRMWARE_v1.1.6_20261130163758.zip"
-      ],
-      "fetched": "2026-12-24T07:31:15Z"
     },
     {
       "id": "cve:CVE-2026-133810",
@@ -4072,7 +4149,7 @@
   "osv": [],
   "counts": {
     "news": 22,
-    "cve": 144,
+    "cve": 147,
     "osv": 0
   },
   "briefings": []
