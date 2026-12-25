@@ -1,0 +1,81 @@
+[
+  {
+    "id": "cve:CVE-2026-159296",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-159296",
+    "status": "Deferred",
+    "published": "2026-12-25T00:21:06.067",
+    "last_modified": "2026-12-25T00:21:06.320",
+    "cvss": 7.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-400",
+      "CWE-404"
+    ],
+    "cpes": [],
+    "description": "A vulnerability was detected in Linksys MR7350 1.1.7.216943. This affects an unknown part of the file /etc/init.d/service_httpd/lighttpd-rainier-conf.lua of the component Web Server. The manipulation results in resource consumption. The attack may be performed from remote. The exploit is now public and may be used.",
+    "exploited": [],
+    "references": [
+      "https://github.com/Xuan-crane/IoT-CVE-Records/tree/main/Linksys/80-linksys-mr7350-dos-maxconn42",
+      "https://vuldb.com/cve/CVE-2026-159296",
+      "https://vuldb.com/submit/1159399",
+      "https://vuldb.com/vuln/464929",
+      "https://vuldb.com/vuln/464929/cti",
+      "https://www.linksys.com/"
+    ],
+    "fetched": "2026-12-25T00:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-159612",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-159612",
+    "status": "Received",
+    "published": "2026-12-25T00:21:07.753",
+    "last_modified": "2026-12-25T00:21:07.753",
+    "cvss": 7.6,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-200"
+    ],
+    "cpes": [],
+    "description": "An information exposure weakness in the Ops Manager public administrative backup API may cause backing-store connection credentials to be returned in API responses. This affects users who hold a global read-only role. In those responses, stored database usernames and passwords may be returned in cleartext rather than masked, which may result in unintended disclosure of backup database credentials.",
+    "exploited": [],
+    "references": [
+      "https://www.mongodb.com/docs/ops-manager/current/release-notes/application/#ops-manager-server-900",
+      "https://www.mongodb.com/docs/ops-manager/v8.0/release-notes/application/#ops-manager-server-8027"
+    ],
+    "fetched": "2026-12-25T00:31:14Z"
+  },
+  {
+    "id": "cve:CVE-2026-159651",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-159651",
+    "status": "Received",
+    "published": "2026-12-25T00:21:07.937",
+    "last_modified": "2026-12-25T00:21:07.937",
+    "cvss": 7.0,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-506"
+    ],
+    "cpes": [],
+    "description": "anacron 2.3-46 through 2.3-53, including 2.3-50ubuntu1 in Ubuntu 26.10 (Stonking), has a local code-execution backdoor, exploitable by a user able to create /tmp content that matches a specific SHA-256 hash. This backdoored software executes by default, as root, in a current production non-LTS Linux desktop distribution. A mitigating factor is that exploitation generally requires local access, and the content that matches the specific hash may realistically only be known by the backdoor's author. 2.3-53.1 is a fixed version.",
+    "exploited": [],
+    "references": [
+      "https://archive.ubuntu.com/ubuntu/pool/main/a/anacron/anacron_2.3-50ubuntu1.debian.tar.xz",
+      "https://archive.ubuntu.com/ubuntu/pool/main/a/anacron/anacron_2.3-50ubuntu1_amd64.deb",
+      "https://salsa.debian.org/debian/anacron/-/commit/2a7124685dac58b8b3667e986593d77a60d7b5a7",
+      "https://salsa.debian.org/debian/anacron/-/commit/2ae4c0027845700e4ac8a9031c1804a0b318c8eb",
+      "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+      "https://archive.kali.org/kali/pool/main/a/anacron/anacron_2.3-53.debian.tar.xz",
+      "https://archive.kali.org/kali/pool/main/a/anacron/anacron_2.3-53_amd64.deb"
+    ],
+    "fetched": "2026-12-25T00:31:14Z"
+  }
+]
