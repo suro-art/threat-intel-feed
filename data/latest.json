@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25T18:16:01Z",
+  "generated": "2026-12-25T18:31:14Z",
   "window_hours": 24,
   "news": [
     {
@@ -620,6 +620,29 @@
         "https://patchstack.com/database/wordpress/plugin/leadconnector/vulnerability/wordpress-leadconnector-plugin-4-0-10-cross-site-request-forgery-csrf-vulnerability?_s_id=cve"
       ],
       "fetched": "2026-12-25T14:31:24Z"
+    },
+    {
+      "id": "cve:CVE-2026-160039",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-160039",
+      "status": "Received",
+      "published": "2026-12-25T18:18:59.153",
+      "last_modified": "2026-12-25T18:18:59.153",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-271"
+      ],
+      "cpes": [],
+      "description": "The HexaCluster pg_dbms_job extension 2.x before 2.2 for PostgreSQL executes jobs under an unintended identity because, for example, a RESET ROLE within a job can cause superuser execution of SQL.",
+      "exploited": [],
+      "references": [
+        "https://github.com/HexaCluster/pg_dbms_job/commit/8a408ae723935934a6039db3fb339f9af89cbbcf",
+        "https://github.com/HexaCluster/pg_dbms_job/releases/tag/v2.2"
+      ],
+      "fetched": "2026-12-25T18:31:14Z"
     },
     {
       "id": "cve:CVE-2026-159548",
@@ -2826,7 +2849,7 @@
   ],
   "counts": {
     "news": 17,
-    "cve": 106,
+    "cve": 107,
     "osv": 1
   },
   "briefings": []
