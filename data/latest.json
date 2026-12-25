@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25T13:31:17Z",
+  "generated": "2026-12-25T13:45:53Z",
   "window_hours": 24,
   "news": [
     {
@@ -460,30 +460,6 @@
         "https://www.vulncheck.com/advisories/argo-cd-1.2.0-before-3.4.19-3.5.0-before-3.5.13-and-3.6.0-before-3.6.7-stored-xss-via-api-badge"
       ],
       "fetched": "2026-12-24T21:31:18Z"
-    },
-    {
-      "id": "cve:CVE-2026-155576",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-155576",
-      "status": "Received",
-      "published": "2026-12-24T13:18:01.253",
-      "last_modified": "2026-12-24T13:18:01.253",
-      "cvss": 9.2,
-      "severity": "CRITICAL",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-434"
-      ],
-      "cpes": [],
-      "description": "Joomla Extension - joomcoder.com - Unauthenticated remote code execution through file fields in JoomCCK extension 1.0-6.4.8 - The record copy task processed submitted file names of upload fields before the field access check and copied files without validating the source path or the target file extension. In combination with an Image field in upload mode, unauthenticated users can place an uploaded file with a PHP extension in the upload folder. The issue is fixed in version 6.4.9.",
-      "exploited": [],
-      "references": [
-        "https://github.com/JoomCoder-com/JoomCCK/releases/tag/6.4.9",
-        "https://github.com/JoomCoder-com/JoomCCK/security/advisories/GHSA-vcxv-m52g-v2c5",
-        "https://www.joomcoder.com/"
-      ],
-      "fetched": "2026-12-24T13:31:18Z"
     },
     {
       "id": "cve:CVE-2026-159420",
@@ -1342,30 +1318,6 @@
       "fetched": "2026-12-25T11:31:16Z"
     },
     {
-      "id": "cve:CVE-2026-155579",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-155579",
-      "status": "Received",
-      "published": "2026-12-24T13:18:01.630",
-      "last_modified": "2026-12-24T13:18:01.630",
-      "cvss": 8.7,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-22"
-      ],
-      "cpes": [],
-      "description": "Joomla Extension - joomcoder.com - Unauthenticated arbitrary file download through Video field in JoomCCK extension 1.0-6.4.8 - The Video field stored unknown keys of the submitted field value, and the file download task treated them as file entries and added the referenced path, including directory traversal sequences, to the generated archive. Unauthenticated users who can submit records can read arbitrary files of the server. The issue is fixed in version 6.4.9.",
-      "exploited": [],
-      "references": [
-        "https://github.com/JoomCoder-com/JoomCCK/releases/tag/6.4.9",
-        "https://github.com/JoomCoder-com/JoomCCK/security/advisories/GHSA-286v-2f27-5wjp",
-        "https://www.joomcoder.com/"
-      ],
-      "fetched": "2026-12-24T13:31:18Z"
-    },
-    {
       "id": "cve:CVE-2026-159427",
       "type": "cve",
       "source": "NVD",
@@ -2030,30 +1982,6 @@
         "https://www.vulncheck.com/advisories/yawlabs-fetch-mcp-0.3.0-before-0.7.1-ssrf-via-literal-ip-redirect-targets"
       ],
       "fetched": "2026-12-25T03:31:24Z"
-    },
-    {
-      "id": "cve:CVE-2026-155578",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-155578",
-      "status": "Received",
-      "published": "2026-12-24T13:18:01.507",
-      "last_modified": "2026-12-24T13:18:01.507",
-      "cvss": 8.3,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-73"
-      ],
-      "cpes": [],
-      "description": "Joomla Extension - joomcoder.com - Unauthenticated arbitrary file deletion through Image field in JoomCCK extension 1.0-6.4.8 - The stored file path of an Image field in upload mode was taken from the submitted form data and the file was deleted when the record was saved again with an empty value. Unauthenticated users who can submit records can delete arbitrary files below the Joomla root. The issue is fixed in version 6.4.9.",
-      "exploited": [],
-      "references": [
-        "https://github.com/JoomCoder-com/JoomCCK/releases/tag/6.4.9",
-        "https://github.com/JoomCoder-com/JoomCCK/security/advisories/GHSA-3hxx-fhq8-7vjc",
-        "https://www.joomcoder.com/"
-      ],
-      "fetched": "2026-12-24T13:31:18Z"
     },
     {
       "id": "cve:CVE-2026-159418",
@@ -2931,28 +2859,6 @@
         "https://patchstack.com/database/wordpress/plugin/indeed-membership-pro/vulnerability/wordpress-ultimate-membership-pro-plugin-13-7-5-5-1-broken-access-control-vulnerability?_s_id=cve"
       ],
       "fetched": "2026-12-25T13:31:17Z"
-    },
-    {
-      "id": "cve:CVE-2026-133808",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-133808",
-      "status": "Received",
-      "published": "2026-12-24T13:18:00.487",
-      "last_modified": "2026-12-24T13:18:00.487",
-      "cvss": 7.5,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
-      "cwe": [
-        "CWE-321"
-      ],
-      "cpes": [],
-      "description": "Dell SupportAssist for Aluminium OS, versions prior to 1.1.0, contain an Use of Hard-coded Cryptographic Key vulnerability. An unauthenticated attacker with remote access could potentially exploit this vulnerability, leading to Information tampering.",
-      "exploited": [],
-      "references": [
-        "https://www.dell.com/support/kbdoc/en-hk/000546245/dsa-2027-028-security-update-for-dell-supportassist-for-aluminium-os-multiple-vulnerabilities"
-      ],
-      "fetched": "2026-12-24T13:31:18Z"
     },
     {
       "id": "cve:CVE-2026-138777",
@@ -4248,7 +4154,7 @@
   "osv": [],
   "counts": {
     "news": 15,
-    "cve": 155,
+    "cve": 151,
     "osv": 0
   },
   "briefings": []
