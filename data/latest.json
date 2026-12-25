@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25T21:15:56Z",
+  "generated": "2026-12-25T21:31:18Z",
   "window_hours": 24,
   "news": [
     {
@@ -278,52 +278,6 @@
       "fetched": "2026-12-25T03:31:24Z"
     },
     {
-      "id": "cve:CVE-2026-159562",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-159562",
-      "status": "Received",
-      "published": "2026-12-24T21:18:05.800",
-      "last_modified": "2026-12-24T21:18:05.800",
-      "cvss": 9.4,
-      "severity": "CRITICAL",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-59"
-      ],
-      "cpes": [],
-      "description": "Argo CD 1.8.0 before 3.4.19, 3.5.0 before 3.5.13, and 3.6.0 before 3.6.7 lets the repo-server, and the commit-server when the Source Hydrator is enabled, follow committed symbolic links into their clone's .git directory because the symlink check does not reject links into .git. An attacker who can push to a tracked repository can symlink kustomization.yaml, the Helm dependency marker, or hydrated output files into .git to overwrite HEAD, so a committed Git configuration runs arbitrary commands as the server user on the next fetch.",
-      "exploited": [],
-      "references": [
-        "https://github.com/argoproj/argo-cd/security/advisories/GHSA-32j2-vqvw-hj3m",
-        "https://www.vulncheck.com/advisories/argo-cd-1.8.0-before-3.4.19-3.5.0-before-3.5.13-and-3.6.0-before-3.6.7-rce-via-symlinks-into-git"
-      ],
-      "fetched": "2026-12-24T21:31:18Z"
-    },
-    {
-      "id": "cve:CVE-2026-159564",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-159564",
-      "status": "Received",
-      "published": "2026-12-24T21:18:05.987",
-      "last_modified": "2026-12-24T21:18:05.987",
-      "cvss": 9.4,
-      "severity": "CRITICAL",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-88"
-      ],
-      "cpes": [],
-      "description": "Argo CD from 2.1.0 before 3.4.19, 3.5.13, and 3.6.7 contains an argument injection vulnerability that allows authenticated users with applications,get permission to execute commands in repo-server via a Kustomize helmCharts releaseName. Attackers can upload a Kustomization through GetManifestsWithFiles setting releaseName to --post-renderer=/bin/sh, piping attacker-controlled rendered YAML to the shell to expose repository contents and credentials.",
-      "exploited": [],
-      "references": [
-        "https://github.com/argoproj/argo-cd/security/advisories/GHSA-43vj-mr2c-f2gw",
-        "https://www.vulncheck.com/advisories/argo-cd-2.1.0-before-3.4.19-3.5.0-before-3.5.13-and-3.6.0-before-3.6.7-rce-via-kustomize-helm-releasename"
-      ],
-      "fetched": "2026-12-24T21:31:18Z"
-    },
-    {
       "id": "cve:CVE-2026-113346",
       "type": "cve",
       "source": "NVD",
@@ -394,77 +348,6 @@
         "https://www.vulncheck.com/advisories/tastyigniter-core-4.0.0-before-4.6.5-stored-xss-via-admin-table-widget"
       ],
       "fetched": "2026-12-25T11:31:16Z"
-    },
-    {
-      "id": "cve:CVE-2026-159568",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-159568",
-      "status": "Received",
-      "published": "2026-12-24T21:18:06.773",
-      "last_modified": "2026-12-24T21:18:06.773",
-      "cvss": 9.3,
-      "severity": "CRITICAL",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:P/VC:H/VI:H/VA:N/SC:H/SI:H/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-79"
-      ],
-      "cpes": [],
-      "description": "Argo CD from 1.2.0 before 3.4.19, 3.5.x before 3.5.13, and 3.6.x before 3.6.7 contains a stored cross-site scripting vulnerability in the unauthenticated /api/badge endpoint, which inserts Application health status, sync status, and revision fields into the badge SVG without escaping. A user permitted to create Applications can plant script markup in these fields that executes on the Argo CD origin with the session of any logged-in user who opens the badge URL.",
-      "exploited": [],
-      "references": [
-        "https://github.com/argoproj/argo-cd/security/advisories/GHSA-88wr-8qw5-5gwv",
-        "https://www.vulncheck.com/advisories/argo-cd-1.2.0-before-3.4.19-3.5.0-before-3.5.13-and-3.6.0-before-3.6.7-stored-xss-via-api-badge"
-      ],
-      "fetched": "2026-12-24T21:31:18Z"
-    },
-    {
-      "id": "cve:CVE-2026-159580",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-159580",
-      "status": "Received",
-      "published": "2026-12-24T21:18:09.010",
-      "last_modified": "2026-12-24T21:18:09.010",
-      "cvss": 9.0,
-      "severity": "CRITICAL",
-      "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-863"
-      ],
-      "cpes": [],
-      "description": "Argo CD from 2.8.0 before 2.10.0 fails to enforce the --allowed-scm-providers allowlist for Bitbucket Cloud and Azure DevOps pull request generators. Non-admin users who can manage ApplicationSets can point generators at attacker-controlled hosts with a tokenRef to leak secrets like argocd-secret and mint admin tokens.",
-      "exploited": [],
-      "references": [
-        "https://github.com/argoproj/argo-cd/commit/43fe01a113c35db31c3110c03d5f3be344a43ecb",
-        "https://github.com/argoproj/argo-cd/commit/a25378f1efcc09dc25a4169927e57bf2e15accca",
-        "https://github.com/argoproj/argo-cd/security/advisories/GHSA-8f76-vwjj-hxgq",
-        "https://www.vulncheck.com/advisories/argo-cd-2.8.0-before-2.10.0-secret-exfiltration-via-applicationset-pull-request-generator"
-      ],
-      "fetched": "2026-12-24T21:31:18Z"
-    },
-    {
-      "id": "cve:CVE-2026-159574",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-159574",
-      "status": "Received",
-      "published": "2026-12-24T21:18:07.900",
-      "last_modified": "2026-12-24T21:18:07.900",
-      "cvss": 8.9,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:N/VA:N/SC:H/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-522"
-      ],
-      "cpes": [],
-      "description": "Argo CD 3.1.0 before 3.4.15, 3.5.0 before 3.5.9, and 3.6.0 before 3.6.3 contains a credential exposure vulnerability that allows unauthenticated attackers to steal stored repository credentials by forging Bitbucket Cloud push webhooks. Attackers knowing the shared X-Hook-UUID value can send payloads to /api/webhook naming an attacker-controlled API host, receiving usernames, passwords, or tokens for any configured repository.",
-      "exploited": [],
-      "references": [
-        "https://github.com/argoproj/argo-cd/security/advisories/GHSA-q4f6-wc8m-r246",
-        "https://www.vulncheck.com/advisories/argo-cd-3.1.0-before-3.4.15-3.5.0-before-3.5.9-and-3.6.0-before-3.6.3-credential-leak-via-bitbucket-webhook"
-      ],
-      "fetched": "2026-12-24T21:31:18Z"
     },
     {
       "id": "cve:CVE-2026-159625",
@@ -676,29 +559,6 @@
         "https://github.com/HexaCluster/pg_dbms_job/releases/tag/v2.2"
       ],
       "fetched": "2026-12-25T18:31:14Z"
-    },
-    {
-      "id": "cve:CVE-2026-159571",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-159571",
-      "status": "Received",
-      "published": "2026-12-24T21:18:07.323",
-      "last_modified": "2026-12-24T21:18:07.323",
-      "cvss": 8.8,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:L/UI:N/VC:H/VI:H/VA:N/SC:H/SI:H/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-20"
-      ],
-      "cpes": [],
-      "description": "Argo CD from 2.9.0 before 3.4.19, 3.5.13, and 3.6.7 forwards client-supplied identity and target cluster headers to proxy extension backends when it lacks its own values. Authenticated users, including local accounts without groups, can forge Argocd-User-Groups or Argocd-Target-Cluster-URL headers to gain unauthorized roles or redirect backends to attacker-controlled clusters.",
-      "exploited": [],
-      "references": [
-        "https://github.com/argoproj/argo-cd/security/advisories/GHSA-fjhc-m6c2-3224",
-        "https://www.vulncheck.com/advisories/argo-cd-2.9.0-before-3.4.19-3.5.0-before-3.5.13-and-3.6.0-before-3.6.7-header-spoofing-via-proxy-extensions"
-      ],
-      "fetched": "2026-12-24T21:31:18Z"
     },
     {
       "id": "cve:CVE-2026-159624",
@@ -1099,53 +959,6 @@
       "fetched": "2026-12-25T16:31:20Z"
     },
     {
-      "id": "cve:CVE-2026-159566",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-159566",
-      "status": "Received",
-      "published": "2026-12-24T21:18:06.407",
-      "last_modified": "2026-12-24T21:18:06.407",
-      "cvss": 8.7,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-476"
-      ],
-      "cpes": [],
-      "description": "Argo CD from 0.5.0 before 3.4.15, 3.5.0 before 3.5.9, and 3.6.0 before 3.6.3 contains a nil pointer dereference in argocd-server's pre-authentication repository URL rewriting, allowing unauthenticated attackers to crash the process via repository API requests missing the repository field. Attackers can repeatedly send an empty gRPC-Web message to GetAppDetails or the repository Update methods, keeping the API, web UI and CLI unavailable.",
-      "exploited": [],
-      "references": [
-        "https://github.com/argoproj/argo-cd/security/advisories/GHSA-w7rw-fg89-2cjf",
-        "https://www.vulncheck.com/advisories/argo-cd-0.5.0-before-3.4.15-3.5.0-before-3.5.9-and-3.6.0-before-3.6.3-unauthenticated-dos-via-repository-api"
-      ],
-      "fetched": "2026-12-24T21:31:18Z"
-    },
-    {
-      "id": "cve:CVE-2026-159577",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-159577",
-      "status": "Received",
-      "published": "2026-12-24T21:18:08.470",
-      "last_modified": "2026-12-24T21:18:08.470",
-      "cvss": 8.7,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-129"
-      ],
-      "cpes": [],
-      "description": "Argo CD from 0.4.0 before 3.1.0 contains an improper array index validation in getURLRegex in util/webhook, which indexes past the end of an empty string when a webhook push event's repository URL has no path. Unauthenticated attackers can send a single unsigned push event to /api/webhook, triggering an unrecovered panic in a webhook worker goroutine that crashes argocd-server.",
-      "exploited": [],
-      "references": [
-        "https://github.com/argoproj/argo-cd/commit/3e7625a255807d0207d8ac50cba5d94c975b84a4",
-        "https://github.com/argoproj/argo-cd/security/advisories/GHSA-h67h-99w8-xf8r",
-        "https://www.vulncheck.com/advisories/argo-cd-0.4.0-before-3.1.0-unauthenticated-dos-via-api-webhook"
-      ],
-      "fetched": "2026-12-24T21:31:18Z"
-    },
-    {
       "id": "cve:CVE-2026-159645",
       "type": "cve",
       "source": "NVD",
@@ -1418,30 +1231,6 @@
       "fetched": "2026-12-25T03:31:24Z"
     },
     {
-      "id": "cve:CVE-2026-159572",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-159572",
-      "status": "Received",
-      "published": "2026-12-24T21:18:07.510",
-      "last_modified": "2026-12-24T21:18:07.510",
-      "cvss": 8.4,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:H/VA:L/SC:N/SI:H/SA:L/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-22"
-      ],
-      "cpes": [],
-      "description": "Argo CD 2.4.0 and later 2.x releases, 3.x before 3.3.16, 3.4.x before 3.4.11, 3.5.x before 3.5.5, and 3.6.0-rc1 and 3.6.0-rc2 contain a path traversal in tar extraction because entry paths are checked textually without resolving symlinks created by earlier entries. Authenticated users with Application view access, including role:readonly, can send archives with chained symlinks through the GetManifestsWithFiles API to write files outside the extraction directory, tampering with repo-server checkouts or replacing CMP sidecar plugin executables for code execution.",
-      "exploited": [],
-      "references": [
-        "https://github.com/argoproj/argo-cd/commit/484181673835e1edede6b8652bdd4fc4fd84a917",
-        "https://github.com/argoproj/argo-cd/security/advisories/GHSA-rq7v-q562-vwcq",
-        "https://www.vulncheck.com/advisories/argo-cd-2.4.0-before-3.3.16-3.4.0-before-3.4.11-3.5.0-before-3.5.5-and-3.6.0-rc1-before-3.6.0-rc3-path-traversal-via-symlinks-in-tar-extraction"
-      ],
-      "fetched": "2026-12-24T21:31:18Z"
-    },
-    {
       "id": "cve:CVE-2026-159632",
       "type": "cve",
       "source": "NVD",
@@ -1467,53 +1256,6 @@
         "https://www.vulncheck.com/advisories/yawlabs-fetch-mcp-0.3.0-before-0.7.1-ssrf-via-literal-ip-redirect-targets"
       ],
       "fetched": "2026-12-25T03:31:24Z"
-    },
-    {
-      "id": "cve:CVE-2026-159570",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-159570",
-      "status": "Received",
-      "published": "2026-12-24T21:18:07.140",
-      "last_modified": "2026-12-24T21:18:07.140",
-      "cvss": 8.3,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:H/VA:N/SC:N/SI:H/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-863"
-      ],
-      "cpes": [],
-      "description": "Argo CD 2.x from 2.14.0, 3.x before 3.4.15, 3.5.x before 3.5.9, and 3.6.x before 3.6.3 contain an authorization flaw where a repository or write repository create request with the upsert option overwrites an existing repository while checking only the create permission, not update. Authenticated users holding repositories or write-repositories create permission can replace an existing repository's credentials, proxy, and insecure settings to serve malicious manifests that applications deploy, or break manifest generation and source hydrator pushes.",
-      "exploited": [],
-      "references": [
-        "https://github.com/argoproj/argo-cd/security/advisories/GHSA-mfgm-4p7x-3ccr",
-        "https://www.vulncheck.com/advisories/argo-cd-2.14.0-before-3.4.15-3.5.0-before-3.5.9-and-3.6.0-before-3.6.3-authorization-bypass-via-repository-create-upsert"
-      ],
-      "fetched": "2026-12-24T21:31:18Z"
-    },
-    {
-      "id": "cve:CVE-2026-159579",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-159579",
-      "status": "Received",
-      "published": "2026-12-24T21:18:08.827",
-      "last_modified": "2026-12-24T21:18:08.827",
-      "cvss": 8.3,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:H/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-200"
-      ],
-      "cpes": [],
-      "description": "Argo CD 2.4.0 and later 2.x versions, 3.x before 3.3.19, 3.4.x before 3.4.13, 3.5.x before 3.5.7, and 3.6.0 pre-releases expose cluster credentials because the ApplicationSet cluster generator passes the kubectl.kubernetes.io/last-applied-configuration annotation of cluster Secrets to templates as a parameter. A user who can create or update ApplicationSets and read the generated Applications can copy this annotation into a field such as spec.info to obtain registered clusters' credentials.",
-      "exploited": [],
-      "references": [
-        "https://github.com/argoproj/argo-cd/commit/bc7becfbfdf0e8c166d9de826eb956751c0a717c",
-        "https://github.com/argoproj/argo-cd/security/advisories/GHSA-hr74-g9pw-j38m",
-        "https://www.vulncheck.com/advisories/argo-cd-2.4.0-before-3.3.19-3.4.0-before-3.4.13-3.5.0-before-3.5.7-and-3.6.0-pre-releases-credential-exposure-via-applicationset-cluster-generator"
-      ],
-      "fetched": "2026-12-24T21:31:18Z"
     },
     {
       "id": "cve:CVE-2026-159622",
@@ -1588,29 +1330,6 @@
         "https://strongswan.org/security/CVE-2026-132820.html"
       ],
       "fetched": "2026-12-25T20:31:18Z"
-    },
-    {
-      "id": "cve:CVE-2026-159575",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-159575",
-      "status": "Received",
-      "published": "2026-12-24T21:18:08.087",
-      "last_modified": "2026-12-24T21:18:08.087",
-      "cvss": 8.2,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:H/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-538"
-      ],
-      "cpes": [],
-      "description": "Argo CD 0.3.3 before 3.4.15, 3.5.0 before 3.5.9, and 3.6.0 before 3.6.3 writes the generated Dex configuration, with all $secret references resolved to plaintext, to /tmp/dex.yaml and to argocd-dex gendexcfg -o output with world-readable 0644 permissions. Local users or processes running under a different user ID can read the Dex client secret and OIDC, GitHub, GitLab, and LDAP connector credentials to impersonate Argo CD to identity providers.",
-      "exploited": [],
-      "references": [
-        "https://github.com/argoproj/argo-cd/security/advisories/GHSA-8cfq-7w4v-ggm3",
-        "https://www.vulncheck.com/advisories/argo-cd-0.3.3-before-3.4.15-3.5.0-before-3.5.9-and-3.6.0-before-3.6.3-world-readable-dex-configuration-exposes-sso-secrets"
-      ],
-      "fetched": "2026-12-24T21:31:18Z"
     },
     {
       "id": "cve:CVE-2026-84726",
@@ -2539,146 +2258,6 @@
       "fetched": "2026-12-25T16:31:20Z"
     },
     {
-      "id": "cve:CVE-2026-159555",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-159555",
-      "status": "Received",
-      "published": "2026-12-24T21:18:04.490",
-      "last_modified": "2026-12-24T21:18:04.490",
-      "cvss": 7.1,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-400"
-      ],
-      "cpes": [],
-      "description": "Argo Workflows 4.0.0 before 4.0.17 and 4.1.0 before 4.1.8 contains a resource exhaustion vulnerability in ReceiveEvent, which creates a never-released Kubernetes event broadcaster for each requested namespace even when no WorkflowEventBindings exist. Remote attackers, unauthenticated when argo-server uses --auth-mode=server, can send POST requests to /api/v1/events/{namespace}/{discriminator} naming many distinct nonexistent namespaces, permanently consuming goroutines and memory until argo-server is OOM-killed.",
-      "exploited": [],
-      "references": [
-        "https://github.com/argoproj/argo-workflows/security/advisories/GHSA-4xv9-fx75-9f9h",
-        "https://www.vulncheck.com/advisories/argo-workflows-4.0.0-before-4.0.17-and-4.1.0-before-4.1.8-denial-of-service-via-receiveevent-broadcaster-leak"
-      ],
-      "fetched": "2026-12-24T21:31:18Z"
-    },
-    {
-      "id": "cve:CVE-2026-159556",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-159556",
-      "status": "Received",
-      "published": "2026-12-24T21:18:04.703",
-      "last_modified": "2026-12-24T21:18:04.703",
-      "cvss": 7.1,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-476"
-      ],
-      "cpes": [],
-      "description": "Argo Workflows 3.x from 3.0.0, 4.0.0 before 4.0.17, and 4.1.0 before 4.1.8 contains a nil pointer dereference in WorkflowLogs, where the log goroutine dereferences the original nil logOptions outside the HTTP/gRPC recovery boundary. Authenticated remote attackers can repeatedly request the /api/v1/workflows/{namespace}/{name}/log endpoint without logOptions for a workflow whose non-pending single-container pod has logs, crashing and keeping the Argo Server unavailable.",
-      "exploited": [],
-      "references": [
-        "https://github.com/argoproj/argo-workflows/pull/17760",
-        "https://github.com/argoproj/argo-workflows/security/advisories/GHSA-rx8h-w2m5-r49r",
-        "https://www.vulncheck.com/advisories/argo-workflows-3.0.0-through-3.7.18-4.0.0-before-4.0.17-and-4.1.0-before-4.1.8-denial-of-service-via-workflow-log-endpoint"
-      ],
-      "fetched": "2026-12-24T21:31:18Z"
-    },
-    {
-      "id": "cve:CVE-2026-159565",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-159565",
-      "status": "Received",
-      "published": "2026-12-24T21:18:06.177",
-      "last_modified": "2026-12-24T21:18:06.177",
-      "cvss": 7.1,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-1336"
-      ],
-      "cpes": [],
-      "description": "Argo CD from 1.5.0 before 3.4.15, 3.5.x before 3.5.9, and 3.6.x before 3.6.3 passes spec.source.helm.releaseName to Helm as a template, disclosing repo-server environment variables such as REDIS_PASSWORD. Attackers who can update a Helm Application, or write a .argocd-source.yaml to its tracked Git repository, can embed Helm template functions to leak values through manifests, error messages, or DNS lookups.",
-      "exploited": [],
-      "references": [
-        "https://github.com/argoproj/argo-cd/security/advisories/GHSA-v2hj-322q-6cg4",
-        "https://www.vulncheck.com/advisories/argo-cd-1.5.0-before-3.4.15-3.5.0-before-3.5.9-and-3.6.0-before-3.6.3-template-injection-via-helm-releasename"
-      ],
-      "fetched": "2026-12-24T21:31:18Z"
-    },
-    {
-      "id": "cve:CVE-2026-159569",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-159569",
-      "status": "Received",
-      "published": "2026-12-24T21:18:06.960",
-      "last_modified": "2026-12-24T21:18:06.960",
-      "cvss": 7.1,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-770"
-      ],
-      "cpes": [],
-      "description": "Argo CD 3.1.0 before 3.3.15, 3.4.0 before 3.4.10, 3.5.0 before 3.5.4, and 3.6.0-rc1 before 3.6.0-rc2 reads OCI image manifests into repo-server memory without a size limit. An attacker who can make Argo CD pull from a registry they control (e.g., via an Application with an oci:// source), or push to a registry an Application uses, can serve an oversized manifest to repeatedly crash the repo-server and halt manifest generation for all Applications.",
-      "exploited": [],
-      "references": [
-        "https://github.com/argoproj/argo-cd/security/advisories/GHSA-w996-f2wq-x9c6",
-        "https://www.vulncheck.com/advisories/argo-cd-3.1.0-before-3.3.15-3.4.0-before-3.4.10-3.5.0-before-3.5.4-and-3.6.0-rc1-before-3.6.0-rc2-memory-exhaustion-via-oci-manifest"
-      ],
-      "fetched": "2026-12-24T21:31:18Z"
-    },
-    {
-      "id": "cve:CVE-2026-159576",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-159576",
-      "status": "Received",
-      "published": "2026-12-24T21:18:08.280",
-      "last_modified": "2026-12-24T21:18:08.280",
-      "cvss": 7.1,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:L/UI:N/VC:N/VI:L/VA:H/SC:N/SI:L/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-863"
-      ],
-      "cpes": [],
-      "description": "Argo CD 2.8.0 before 3.4.15, 3.5.x before 3.5.9, and 3.6.x before 3.6.3 contains an authorization bypass because the API server's ApplicationSet delete endpoint skips the allowed-namespace check that the other ApplicationSet endpoints enforce. Authenticated users with applicationsets delete RBAC for a project can delete ApplicationSets in namespaces the instance should not manage, such as those owned by another Argo CD instance, cascading deletion of generated Applications and their deployed resources.",
-      "exploited": [],
-      "references": [
-        "https://github.com/argoproj/argo-cd/security/advisories/GHSA-rvmf-gjc9-wjgq",
-        "https://www.vulncheck.com/advisories/argo-cd-2.8.0-before-3.4.15-3.5.0-before-3.5.9-and-3.6.0-before-3.6.3-applicationset-delete-api-namespace-restriction-bypass"
-      ],
-      "fetched": "2026-12-24T21:31:18Z"
-    },
-    {
-      "id": "cve:CVE-2026-159581",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-159581",
-      "status": "Received",
-      "published": "2026-12-24T21:18:09.197",
-      "last_modified": "2026-12-24T21:18:09.197",
-      "cvss": 7.1,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-653"
-      ],
-      "cpes": [],
-      "description": "Argo CD from 1.3.0 before 2.6.13 and 2.7.0 before 2.7.8 adds every registered Helm repository to the Helm configuration when building chart dependencies, so a single broken repository entry breaks Helm dependency builds for all projects. A user who can register a Helm repository, including a project-scoped one, can add a duplicate-named repository or one whose index.yaml has a non-semver version, stopping other teams' Helm applications from generating manifests and syncing.",
-      "exploited": [],
-      "references": [
-        "https://github.com/argoproj/argo-cd/commit/ea3a67a9f36ecfdd76e45174c8ca5743a2069753",
-        "https://github.com/argoproj/argo-cd/security/advisories/GHSA-94mc-2ch7-r5r5",
-        "https://www.vulncheck.com/advisories/argo-cd-1.3.0-before-2.6.13-and-2.7.0-before-2.7.8-denial-of-service-via-broken-helm-repository"
-      ],
-      "fetched": "2026-12-24T21:31:18Z"
-    },
-    {
       "id": "cve:CVE-2026-159651",
       "type": "cve",
       "source": "NVD",
@@ -2759,30 +2338,6 @@
         "https://www.vulncheck.com/advisories/barebox-before-2026.04.3-and-2026.05.0-before-2026.11.0-out-of-bounds-write-via-usb-parse-config"
       ],
       "fetched": "2026-12-25T16:31:20Z"
-    },
-    {
-      "id": "cve:CVE-2026-159567",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-159567",
-      "status": "Received",
-      "published": "2026-12-24T21:18:06.597",
-      "last_modified": "2026-12-24T21:18:06.597",
-      "cvss": 7.0,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:L/UI:N/VC:H/VI:N/VA:N/SC:H/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-200"
-      ],
-      "cpes": [],
-      "description": "Argo CD 3.2.12 before 3.3.0, 3.3.10 before 3.3.14, 3.4.2 before 3.4.7, and 3.5.0 before 3.5.1 contains an information disclosure vulnerability that skips Secret masking when the last-applied-configuration annotation is invalid JSON. Users with permission to view an Application can read unmasked plaintext Secret data or stringData values through diffs, including server-side diff.",
-      "exploited": [],
-      "references": [
-        "https://github.com/argoproj/argo-cd/commit/994e271bcc3c591540bbe778bf09df303dcbf5f7",
-        "https://github.com/argoproj/argo-cd/security/advisories/GHSA-jj8j-82j2-7ph7",
-        "https://www.vulncheck.com/advisories/argo-cd-3.2.12-before-3.3.0-3.3.10-before-3.3.14-3.4.2-before-3.4.7-and-3.5.0-before-3.5.1-secret-exposure-via-last-applied-configuration"
-      ],
-      "fetched": "2026-12-24T21:31:18Z"
     }
   ],
   "osv": [
@@ -2807,7 +2362,7 @@
   ],
   "counts": {
     "news": 20,
-    "cve": 104,
+    "cve": 85,
     "osv": 1
   },
   "briefings": []
