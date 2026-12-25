@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25T10:31:17Z",
+  "generated": "2026-12-25T10:46:15Z",
   "window_hours": 24,
   "news": [
     {
@@ -49,6 +49,30 @@
       "exploited": [],
       "tags": [],
       "fetched": "2026-12-25T09:31:35Z"
+    },
+    {
+      "id": "news:1a034c3c76a420e8",
+      "type": "news",
+      "source": "The Hacker News",
+      "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+      "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+      "published": "2026-12-25T10:01:01Z",
+      "summary": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 2026. \"It keeps the command set and response formats of earlier builds, but its code is rewritten from scratch and now uses X25519 key agreement, ChaCha20 encryption, LZMA",
+      "exploited": [],
+      "tags": [],
+      "fetched": "2026-12-25T10:46:15Z"
+    },
+    {
+      "id": "news:b53c2986a4bf29d6",
+      "type": "news",
+      "source": "The Hacker News",
+      "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+      "url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+      "published": "2026-12-25T09:15:38Z",
+      "summary": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted. The result, disclosed this week by security researcher Abhinav Agarwal, is one of three ways he found to get past client certificate authentication in wolfSSL, a TLS library that servers and embedded devices",
+      "exploited": [],
+      "tags": [],
+      "fetched": "2026-12-25T10:46:15Z"
     },
     {
       "id": "news:149133e2d413c7a4",
@@ -2210,28 +2234,6 @@
       "fetched": "2026-12-25T03:31:24Z"
     },
     {
-      "id": "cve:CVE-2026-159327",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-159327",
-      "status": "Received",
-      "published": "2026-12-24T10:17:21.233",
-      "last_modified": "2026-12-24T10:17:21.233",
-      "cvss": 7.8,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:N/SC:H/SI:L/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-22"
-      ],
-      "cpes": [],
-      "description": "The pandora malware analysis framework's TAR extraction worker in pandora/workers/extractor.py records extracted file paths using the raw tarinfo.name from archive entries rather than the sanitized path produced by Python's tarfile data filter. Although the actual extraction call correctly applies filter='data' to safely extract archive members, the subsequent path computation used to track extracted files (dest_dir / tarinfo.name) relies on the untrusted, unsanitized name from the archive. A maliciously crafted TAR archive containing entries with path traversal sequences (such as ../) or absolute paths could cause the framework to record file paths that resolve outside the intended extraction directory. Depending on how the extracted file paths are used in subsequent analysis steps, this could lead to incorrect file tracking, unintended file access, or information disclosure.",
-      "exploited": [],
-      "references": [
-        "https://github.com/pandora-analysis/pandora/commit/5168eab9f2789a98b7c7a2c688318584505026e9"
-      ],
-      "fetched": "2026-12-24T10:31:19Z"
-    },
-    {
       "id": "cve:CVE-2026-142740",
       "type": "cve",
       "source": "NVD",
@@ -4025,8 +4027,8 @@
   ],
   "osv": [],
   "counts": {
-    "news": 19,
-    "cve": 143,
+    "news": 21,
+    "cve": 142,
     "osv": 0
   },
   "briefings": []
