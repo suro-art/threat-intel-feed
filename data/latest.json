@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25T23:16:00Z",
+  "generated": "2026-12-25T23:31:16Z",
   "window_hours": 24,
   "news": [
     {
@@ -222,21 +222,34 @@
       "exploited": [],
       "tags": [],
       "fetched": "2026-12-25T23:01:30Z"
-    },
-    {
-      "id": "news:c697391561e0d6f3",
-      "type": "news",
-      "source": "Kevin Beaumont (Mastodon)",
-      "title": "I don’t think security or IT teams need to do anything with that as an emergency. It’s only triggerable with a payload if you sit on the net…",
-      "url": "https://cyberplace.social/@GossiTheDog/117843866973140512",
-      "published": "2026-12-24T23:25:08Z",
-      "summary": "I don’t think security or IT teams need to do anything with that as an emergency. It’s only triggerable with a payload if you sit on the network tap MITM w/ TLS interception middleware to stage something via package manager - think nation state, GCHQ or some such, where you don’t want to be seen modifying a binary. It’s also well scoped to prevent abuse.",
-      "exploited": [],
-      "tags": [],
-      "fetched": "2026-12-24T23:31:14Z"
     }
   ],
   "cve": [
+    {
+      "id": "cve:CVE-2026-108172",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-108172",
+      "status": "Received",
+      "published": "2026-12-25T23:18:12.170",
+      "last_modified": "2026-12-25T23:18:12.170",
+      "cvss": 9.6,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:N",
+      "cwe": [
+        "CWE-502"
+      ],
+      "cpes": [],
+      "description": "Docusnap Server 15 before 15.0.528.26302 used an insecure JSON deserialization setting for processing snapshots supplied by discovery clients, and derives the passwords of the discovery clients using a static salt. Consequently, unauthenticated attackers with network access to the Docusnap HTTPS API could send malicious snapshots to run arbitrary system commands.",
+      "exploited": [],
+      "references": [
+        "https://blog.redteam-pentesting.de/2026/docusnap-deserialization/",
+        "https://www.docusnap.com/de/on-premises/docs/release-notes/2026-10-27/",
+        "https://www.docusnap.com/en/on-premises/download",
+        "https://www.redteam-pentesting.de/advisories/rt-sa-2026-002"
+      ],
+      "fetched": "2026-12-25T23:31:16Z"
+    },
     {
       "id": "cve:CVE-2026-159640",
       "type": "cve",
@@ -1320,6 +1333,30 @@
       "fetched": "2026-12-25T20:31:18Z"
     },
     {
+      "id": "cve:CVE-2026-144715",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-144715",
+      "status": "Received",
+      "published": "2026-12-25T23:18:13.850",
+      "last_modified": "2026-12-25T23:18:13.850",
+      "cvss": 8.0,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:H/PR:H/UI:N/S:C/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-190"
+      ],
+      "cpes": [],
+      "description": "In KDB in MIT krb5 (aka Kerberos 5) before 1.22.4, an attacker can possibly cause KDC or kadmind memory corruption when a database entry contains an oversized long-term key (which might exist if the set-key privilege were used to created it).",
+      "exploited": [],
+      "references": [
+        "https://github.com/krb5/krb5/commit/ed42e81d88751c73e7ebf02d9c34a43e52f93db2",
+        "https://web.mit.edu/kerberos/",
+        "https://web.mit.edu/kerberos/krb5-1.22/krb5-1.22.4.html"
+      ],
+      "fetched": "2026-12-25T23:31:16Z"
+    },
+    {
       "id": "cve:CVE-2026-84726",
       "type": "cve",
       "source": "NVD",
@@ -2349,8 +2386,8 @@
     }
   ],
   "counts": {
-    "news": 19,
-    "cve": 85,
+    "news": 18,
+    "cve": 87,
     "osv": 1
   },
   "briefings": []

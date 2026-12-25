@@ -2088,5 +2088,54 @@
       "https://strongswan.org/security/CVE-2026-132820.html"
     ],
     "fetched": "2026-12-25T20:31:18Z"
+  },
+  {
+    "id": "cve:CVE-2026-108172",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-108172",
+    "status": "Received",
+    "published": "2026-12-25T23:18:12.170",
+    "last_modified": "2026-12-25T23:18:12.170",
+    "cvss": 9.6,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:N",
+    "cwe": [
+      "CWE-502"
+    ],
+    "cpes": [],
+    "description": "Docusnap Server 15 before 15.0.528.26302 used an insecure JSON deserialization setting for processing snapshots supplied by discovery clients, and derives the passwords of the discovery clients using a static salt. Consequently, unauthenticated attackers with network access to the Docusnap HTTPS API could send malicious snapshots to run arbitrary system commands.",
+    "exploited": [],
+    "references": [
+      "https://blog.redteam-pentesting.de/2026/docusnap-deserialization/",
+      "https://www.docusnap.com/de/on-premises/docs/release-notes/2026-10-27/",
+      "https://www.docusnap.com/en/on-premises/download",
+      "https://www.redteam-pentesting.de/advisories/rt-sa-2026-002"
+    ],
+    "fetched": "2026-12-25T23:31:16Z"
+  },
+  {
+    "id": "cve:CVE-2026-144715",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-144715",
+    "status": "Received",
+    "published": "2026-12-25T23:18:13.850",
+    "last_modified": "2026-12-25T23:18:13.850",
+    "cvss": 8.0,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:H/PR:H/UI:N/S:C/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-190"
+    ],
+    "cpes": [],
+    "description": "In KDB in MIT krb5 (aka Kerberos 5) before 1.22.4, an attacker can possibly cause KDC or kadmind memory corruption when a database entry contains an oversized long-term key (which might exist if the set-key privilege were used to created it).",
+    "exploited": [],
+    "references": [
+      "https://github.com/krb5/krb5/commit/ed42e81d88751c73e7ebf02d9c34a43e52f93db2",
+      "https://web.mit.edu/kerberos/",
+      "https://web.mit.edu/kerberos/krb5-1.22/krb5-1.22.4.html"
+    ],
+    "fetched": "2026-12-25T23:31:16Z"
   }
 ]
