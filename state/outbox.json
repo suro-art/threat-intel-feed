@@ -10,5 +10,71 @@
     "exploited": [],
     "tags": [],
     "fetched": "2026-12-25T18:46:03Z"
+  },
+  {
+    "id": "cve:CVE-2026-132813",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-132813",
+    "status": "Received",
+    "published": "2026-12-25T20:18:17.813",
+    "last_modified": "2026-12-25T20:18:17.813",
+    "cvss": 7.5,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+    "cwe": [
+      "CWE-789"
+    ],
+    "cpes": [],
+    "description": "In strongSwan before 6.2.0, a vulnerability in libpttls related to the handling of PT-TLS messages can result in a denial of service due to resource exhaustion or a crash.",
+    "exploited": [],
+    "references": [
+      "https://strongswan.org/security/CVE-2026-132813.html"
+    ],
+    "fetched": "2026-12-25T20:31:18Z"
+  },
+  {
+    "id": "cve:CVE-2026-132817",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-132817",
+    "status": "Received",
+    "published": "2026-12-25T20:18:18.300",
+    "last_modified": "2026-12-25T20:18:18.300",
+    "cvss": 7.5,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+    "cwe": [
+      "CWE-476"
+    ],
+    "cpes": [],
+    "description": "In strongSwan through 6.2.0, a vulnerability in libcharon related to the handling of an INFORMATIONAL request containing an AUTH_LIFETIME notify on an unestablished IKE SA can result in a crash.",
+    "exploited": [],
+    "references": [
+      "https://strongswan.org/security/CVE-2026-132817.html"
+    ],
+    "fetched": "2026-12-25T20:31:18Z"
+  },
+  {
+    "id": "cve:CVE-2026-132820",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-132820",
+    "status": "Received",
+    "published": "2026-12-25T20:18:18.783",
+    "last_modified": "2026-12-25T20:18:18.783",
+    "cvss": 8.2,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:C/C:H/I:H/A:N",
+    "cwe": [
+      "CWE-295"
+    ],
+    "cpes": [],
+    "description": "In strongSwan before 6.2.0, a vulnerability in libstrongswan related to the parsing of OIDs for X.509 extensions can result in a potential authentication bypass.",
+    "exploited": [],
+    "references": [
+      "https://strongswan.org/security/CVE-2026-132820.html"
+    ],
+    "fetched": "2026-12-25T20:31:18Z"
   }
 ]

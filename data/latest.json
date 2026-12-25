@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25T20:16:02Z",
+  "generated": "2026-12-25T20:31:18Z",
   "window_hours": 24,
   "news": [
     {
@@ -1547,6 +1547,28 @@
       "changes": "disclosure CVE Modified: changed description; added Affected"
     },
     {
+      "id": "cve:CVE-2026-132820",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-132820",
+      "status": "Received",
+      "published": "2026-12-25T20:18:18.783",
+      "last_modified": "2026-12-25T20:18:18.783",
+      "cvss": 8.2,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:C/C:H/I:H/A:N",
+      "cwe": [
+        "CWE-295"
+      ],
+      "cpes": [],
+      "description": "In strongSwan before 6.2.0, a vulnerability in libstrongswan related to the parsing of OIDs for X.509 extensions can result in a potential authentication bypass.",
+      "exploited": [],
+      "references": [
+        "https://strongswan.org/security/CVE-2026-132820.html"
+      ],
+      "fetched": "2026-12-25T20:31:18Z"
+    },
+    {
       "id": "cve:CVE-2026-159575",
       "type": "cve",
       "source": "NVD",
@@ -1590,29 +1612,6 @@
         "https://www.hitachi.co.jp/products/it/server/security/info/vulnerable/hitachi_sec_2026_213_en.html"
       ],
       "fetched": "2026-12-25T03:31:24Z"
-    },
-    {
-      "id": "cve:CVE-2026-124757",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-124757",
-      "status": "Received",
-      "published": "2026-12-24T20:19:24.250",
-      "last_modified": "2026-12-24T20:19:24.250",
-      "cvss": 7.8,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-78"
-      ],
-      "cpes": [],
-      "description": "A flaw was found in needrestart. An unprivileged local attacker can exploit this vulnerability to achieve privilege escalation and execute arbitrary commands with root privileges. The issue stems from unanchored control group (cgroup) path matching, which allows a local user to spoof process ownership to appear as part of an administrative session. When automated notification hooks process these forged sessions, attacker-controlled process names are unsafely evaluated within a root shell command.",
-      "exploited": [],
-      "references": [
-        "https://access.redhat.com/security/cve/CVE-2026-124757",
-        "https://bugzilla.redhat.com/show_bug.cgi?id=2572694"
-      ],
-      "fetched": "2026-12-24T20:31:16Z"
     },
     {
       "id": "cve:CVE-2026-159296",
@@ -1866,6 +1865,50 @@
       "fetched": "2026-12-25T13:31:17Z"
     },
     {
+      "id": "cve:CVE-2026-132813",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-132813",
+      "status": "Received",
+      "published": "2026-12-25T20:18:17.813",
+      "last_modified": "2026-12-25T20:18:17.813",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "cwe": [
+        "CWE-789"
+      ],
+      "cpes": [],
+      "description": "In strongSwan before 6.2.0, a vulnerability in libpttls related to the handling of PT-TLS messages can result in a denial of service due to resource exhaustion or a crash.",
+      "exploited": [],
+      "references": [
+        "https://strongswan.org/security/CVE-2026-132813.html"
+      ],
+      "fetched": "2026-12-25T20:31:18Z"
+    },
+    {
+      "id": "cve:CVE-2026-132817",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-132817",
+      "status": "Received",
+      "published": "2026-12-25T20:18:18.300",
+      "last_modified": "2026-12-25T20:18:18.300",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "cwe": [
+        "CWE-476"
+      ],
+      "cpes": [],
+      "description": "In strongSwan through 6.2.0, a vulnerability in libcharon related to the handling of an INFORMATIONAL request containing an AUTH_LIFETIME notify on an unestablished IKE SA can result in a crash.",
+      "exploited": [],
+      "references": [
+        "https://strongswan.org/security/CVE-2026-132817.html"
+      ],
+      "fetched": "2026-12-25T20:31:18Z"
+    },
+    {
       "id": "cve:CVE-2026-159647",
       "type": "cve",
       "source": "NVD",
@@ -1890,29 +1933,6 @@
         "https://www.vulncheck.com/advisories/huginn-before-2026.12.25-authorization-bypass-via-dangling-agent-service-binding"
       ],
       "fetched": "2026-12-25T03:31:24Z"
-    },
-    {
-      "id": "cve:CVE-2026-159594",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-159594",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-24T20:19:30.677",
-      "last_modified": "2026-12-24T20:19:30.830",
-      "cvss": 7.4,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:L/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-190"
-      ],
-      "cpes": [],
-      "description": "A flaw was found in bluez. An integer overflow exists in encode_pdu() within src/shared/att.c when calculating the outgoing Attribute Protocol (ATT) PDU size for signed writes. When processing a large payload length, the uint16_t accumulator wraps, causing memory allocation based on the undersized result. The att->mtu check evaluates against the wrapped value, causing a subsequent memcpy() operation to copy the original payload length into the smaller heap buffer, resulting in a heap-based buffer overflow.",
-      "exploited": [],
-      "references": [
-        "https://access.redhat.com/security/cve/CVE-2026-159594",
-        "https://bugzilla.redhat.com/show_bug.cgi?id=2606219"
-      ],
-      "fetched": "2026-12-24T20:31:16Z"
     },
     {
       "id": "cve:CVE-2026-145083",
@@ -2766,7 +2786,7 @@
   ],
   "counts": {
     "news": 18,
-    "cve": 103,
+    "cve": 104,
     "osv": 1
   },
   "briefings": []
