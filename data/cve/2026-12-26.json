@@ -2286,5 +2286,90 @@
       "https://www.vulncheck.com/advisories/rustguac-1.14.0-before-1.15.5-privilege-escalation-via-post-api-admin-user-tokens"
     ],
     "fetched": "2026-12-26T14:29:29Z"
+  },
+  {
+    "id": "cve:CVE-2026-137492",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-137492",
+    "status": "Awaiting Analysis",
+    "published": "2026-11-26T16:17:59.660",
+    "last_modified": "2026-12-26T15:17:23.840",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-639"
+    ],
+    "cpes": [],
+    "description": "Budibase before 4.0.0 contains an authorization bypass vulnerability that allows workspace-scoped builders to access other workspaces' backups by supplying a foreign backupId. Attackers can substitute predictable backup IDs in backup download, import, update, or delete routes to steal archives, restore victim data into their workspace, or delete backups.",
+    "exploited": [],
+    "references": [
+      "https://github.com/Budibase/budibase/security/advisories/GHSA-mvg6-4xvw-gpvc",
+      "https://webcracy.ch/advisories/cve-2026-137492-budibase",
+      "https://www.vulncheck.com/advisories/budibase-before-4.0.0-workspace-backup-authorization-bypass-via-backupid"
+    ],
+    "fetched": "2026-12-26T15:31:16Z",
+    "changes": "disclosure CVE Modified: added Reference"
+  },
+  {
+    "id": "cve:CVE-2026-149958",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-149958",
+    "status": "Deferred",
+    "published": "2026-12-11T00:17:15.663",
+    "last_modified": "2026-12-26T15:17:25.243",
+    "cvss": 8.2,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-59"
+    ],
+    "cpes": [],
+    "description": "Exarch 0.2.4 before 0.8.0 contains a link following vulnerability in TAR and ZIP extraction because DirCache::ensure_dir() trusts pre-existing directory symlinks and skips path canonicalization. Attackers can supply archives with a directory entry and nested file matching an existing destination symlink to write or replace files outside the extraction root.",
+    "exploited": [],
+    "references": [
+      "https://github.com/bug-ops/exarch/blob/v0.6.1/crates/exarch-core/src/formats/common.rs#L293-L299",
+      "https://github.com/bug-ops/exarch/blob/v0.6.1/crates/exarch-core/src/types/safe_path.rs#L254-L276",
+      "https://github.com/bug-ops/exarch/commit/9c6a9862d3596dec214fc6cd16ed543f513c7aa8",
+      "https://github.com/bug-ops/exarch/releases/tag/v0.8.0",
+      "https://github.com/bug-ops/exarch/security/advisories/GHSA-9r5q-fvpf-p55p",
+      "https://webcracy.ch/blog/exarch-symlink-ghsa-9r5q-fvpf-p55p",
+      "https://www.vulncheck.com/advisories/exarch-0.2.4-before-0.8.0-link-following-via-pre-existing-destination-symlink",
+      "https://github.com/bug-ops/exarch/security/advisories/GHSA-9r5q-fvpf-p55p"
+    ],
+    "fetched": "2026-12-26T15:31:16Z",
+    "changes": "disclosure CVE Modified: added Reference"
+  },
+  {
+    "id": "cve:CVE-2026-149967",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-149967",
+    "status": "Deferred",
+    "published": "2026-12-11T00:17:17.340",
+    "last_modified": "2026-12-26T15:17:26.023",
+    "cvss": 9.3,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:N/SC:H/SI:H/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-863"
+    ],
+    "cpes": [],
+    "description": "Pangolin before 1.27.0 contains an incorrect authorization vulnerability in createTarget() and updateTarget() that fails to verify the supplied site belongs to the resource's organization. Attackers holding an API key with target creation rights can bind a resource to another organization's site via PUT /v1/resource/:resourceId/target, routing traffic through its tunnel to reach private hosts.",
+    "exploited": [],
+    "references": [
+      "https://github.com/fosrl/pangolin/blob/1.26.0/server/routers/integration.ts#L707-L714",
+      "https://github.com/fosrl/pangolin/blob/1.26.0/server/routers/target/createTarget.ts#L289-L332",
+      "https://github.com/fosrl/pangolin/commit/bfe6dda7e8fdfa329ac9d8a9f5602701f5f43c3a",
+      "https://github.com/fosrl/pangolin/releases/tag/1.27.0",
+      "https://github.com/fosrl/pangolin/security/advisories/GHSA-9xxh-cx3p-fx3m",
+      "https://webcracy.ch/blog/pangolin-isolamento-organizzazioni-ghsa-9xxh-cx3p-fx3m",
+      "https://www.vulncheck.com/advisories/pangolin-before-1.27.0-incorrect-authorization-via-cross-organization-target-site-binding",
+      "https://github.com/fosrl/pangolin/security/advisories/GHSA-9xxh-cx3p-fx3m"
+    ],
+    "fetched": "2026-12-26T15:31:16Z",
+    "changes": "disclosure CVE Modified: added Reference"
   }
 ]
