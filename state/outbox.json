@@ -173,5 +173,126 @@
       "https://web.mit.edu/kerberos/krb5-1.22/krb5-1.22.4.html"
     ],
     "fetched": "2026-12-25T23:31:16Z"
+  },
+  {
+    "id": "cve:CVE-2026-110355",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-110355",
+    "status": "Received",
+    "published": "2026-12-26T00:18:26.963",
+    "last_modified": "2026-12-26T00:18:26.963",
+    "cvss": 9.2,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-1336"
+    ],
+    "cpes": [],
+    "description": "In imperia CMS before 11.8.0, the unauthenticated cgi-bin/site_active.pl endpoint passes request parameters directly into Imperia::SiteActive->process, where the TEMPLATE parameter can be used as an Imperia view template name. A crafted {SITE_ACTIVE} template value escapes the generated include wrapper, injects attacker-controlled template output, and then reaches the post-conversion pipeline. This allows unauthenticated server-side template injection and can trigger the PHPExec converter for command execution when a PHP binary is available.",
+    "exploited": [],
+    "references": [
+      "https://www.pirobase-imperia.com/de/solutions/imperia-cms",
+      "https://www.rcesecurity.com/advisories/cve-2026-110355/"
+    ],
+    "fetched": "2026-12-26T00:31:13Z"
+  },
+  {
+    "id": "cve:CVE-2026-112890",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-112890",
+    "status": "Received",
+    "published": "2026-12-26T00:18:27.103",
+    "last_modified": "2026-12-26T00:18:27.103",
+    "cvss": 9.3,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:L/SI:L/SA:L/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-78"
+    ],
+    "cpes": [],
+    "description": "InfoScale License Management Service (LMS) 9 before 9.2.0 allows OS command injection.",
+    "exploited": [],
+    "references": [
+      "https://supportinfoscale.cloud.com/support-home/kbsearch/article?articleNumber=1000766234&articleTitle=InfoScale_License_Management_Service_LMS_Security_Bulletin_for_CVE_2026_112890&",
+      "https://www.infoscale.com",
+      "https://www.veritas.com/support/en_US/doc/170200499-170200512-1"
+    ],
+    "fetched": "2026-12-26T00:31:13Z"
+  },
+  {
+    "id": "cve:CVE-2026-124454",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-124454",
+    "status": "Received",
+    "published": "2026-12-26T00:18:27.240",
+    "last_modified": "2026-12-26T00:18:27.240",
+    "cvss": 8.1,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [],
+    "description": "KDE Okular before 26.08.2 allows JavaScript code execution via a crafted PDF document because of a use-after-free.",
+    "exploited": [],
+    "references": [
+      "https://invent.kde.org/graphics/okular/-/commit/28eec549c5aaaddc11b089353332b3cf82962222",
+      "https://invent.kde.org/graphics/okular/-/commit/601e76fcc1e5fbab793b970b2742a5e00d68ca94",
+      "https://invent.kde.org/graphics/okular/-/commit/69afb8e794358bfafc8e0c1ab3261cc16f82ae7e",
+      "https://invent.kde.org/graphics/okular/-/commit/7a336ee092666c6a6c60f6b6669258a51733cf8e",
+      "https://invent.kde.org/graphics/okular/-/commit/80991d375aba83b7ea71d6c76c1eeeec391c3cd5",
+      "https://invent.kde.org/graphics/okular/-/commit/c16ca685c580814ea31d244856e700cbe996cc41",
+      "https://okular.kde.org"
+    ],
+    "fetched": "2026-12-26T00:31:13Z"
+  },
+  {
+    "id": "cve:CVE-2026-150061",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-150061",
+    "status": "Received",
+    "published": "2026-12-26T00:18:27.417",
+    "last_modified": "2026-12-26T00:18:27.417",
+    "cvss": 9.1,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-78"
+    ],
+    "cpes": [],
+    "description": "Haivision (Aviwest) Streamhub before 4.4.9 allows remote command execution. Poor neutralization/sanitization of an input value allows an authenticated user to remotely execute a Linux command under specific circumstances when updating the Samba/FTP password. This allows for the remote execution of any command on the system with administrator privileges.",
+    "exploited": [],
+    "references": [
+      "https://support.haivision.com/s/vulnerabilities#target-CVE-2026-150061",
+      "https://www.haivision.com/products/streamhub-receiver-decoder/"
+    ],
+    "fetched": "2026-12-26T00:31:13Z"
+  },
+  {
+    "id": "cve:CVE-2026-150062",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-150062",
+    "status": "Received",
+    "published": "2026-12-26T00:18:27.600",
+    "last_modified": "2026-12-26T00:18:27.600",
+    "cvss": 9.8,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-798"
+    ],
+    "cpes": [],
+    "description": "Aviwest (Haivision) Streamhub before 4.0.0 allows authentication bypass . A hardcoded value can be used to forge a JWT, allowing for administrative access to Websocket resources on the Streamhub, exposing configuration data and the ability to affect the system.",
+    "exploited": [],
+    "references": [
+      "https://support.haivision.com/s/vulnerabilities#target-CVE-2026-150062",
+      "https://www.haivision.com/products/streamhub-receiver-decoder/"
+    ],
+    "fetched": "2026-12-26T00:31:13Z"
   }
 ]
