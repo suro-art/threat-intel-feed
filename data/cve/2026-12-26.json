@@ -1734,5 +1734,557 @@
       "https://www.vulncheck.com/advisories/dots-ocr-through-commit-36d7248-code-injection-via-batch-demo-script-panel"
     ],
     "fetched": "2026-12-26T13:31:21Z"
+  },
+  {
+    "id": "cve:CVE-2023-54430",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2023-54430",
+    "status": "Received",
+    "published": "2026-12-26T14:19:05.240",
+    "last_modified": "2026-12-26T14:19:05.240",
+    "cvss": 9.1,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-295"
+    ],
+    "cpes": [],
+    "description": "eventsource 1.0.0 before 3.0.0 contains an improper certificate validation vulnerability in the EventSource constructor that disables TLS verification when eventSourceInitDict omits rejectUnauthorized. Network-positioned attackers can impersonate the event stream server with any certificate to read credentials in request headers and inject forged events.",
+    "exploited": [],
+    "references": [
+      "https://github.com/EventSource/eventsource/blob/v2.0.2/lib/eventsource.js#L104-L106",
+      "https://github.com/EventSource/eventsource/commit/372d387b0ca0046e798f272bbe8f42a002103c3a",
+      "https://github.com/EventSource/eventsource/issues/322",
+      "https://github.com/EventSource/eventsource/releases/tag/v3.0.0",
+      "https://www.vulncheck.com/advisories/eventsource-1.0.0-before-3.0.0-improper-certificate-validation-via-eventsource-constructor"
+    ],
+    "fetched": "2026-12-26T14:29:29Z"
+  },
+  {
+    "id": "cve:CVE-2026-160206",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-160206",
+    "status": "Received",
+    "published": "2026-12-26T14:19:06.880",
+    "last_modified": "2026-12-26T14:19:06.880",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-863"
+    ],
+    "cpes": [],
+    "description": "Kener 4.0.23 before 4.3.2 contains an incorrect authorization vulnerability that allows users with users.write permission to change any user's password or roles via the manualUpdate dashboard API action. Attackers holding the built-in editor role can set the owner's password or assign themselves the admin role to take full control of the instance.",
+    "exploited": [],
+    "references": [
+      "https://github.com/rajnandan1/kener/blob/v4.3.1/src/lib/server/controllers/userController.ts#L241-L280",
+      "https://github.com/rajnandan1/kener/blob/v4.3.1/src/routes/(manage)/manage/api/+server.ts#L180-L182",
+      "https://github.com/rajnandan1/kener/commit/1d7f361e2f0a713c9349bdd928577cbfd16d4263",
+      "https://github.com/rajnandan1/kener/releases/tag/v4.3.2",
+      "https://github.com/rajnandan1/kener/security/advisories/GHSA-jwm2-xq95-h22p",
+      "https://www.vulncheck.com/advisories/kener-4.0.23-before-4.3.2-privilege-escalation-via-manualupdate-action"
+    ],
+    "fetched": "2026-12-26T14:29:29Z"
+  },
+  {
+    "id": "cve:CVE-2026-160207",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-160207",
+    "status": "Received",
+    "published": "2026-12-26T14:19:07.087",
+    "last_modified": "2026-12-26T14:19:07.087",
+    "cvss": 8.4,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:L/VA:N/SC:H/SI:L/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-22"
+    ],
+    "cpes": [],
+    "description": "Jarvis Registry asc0.3.0 before asc0.6.0 contains a path traversal vulnerability in http_json_proxy() that appends unnormalised http_json_path values to agent base URLs. Authenticated users with a2a-proxy-ops scope can send percent-encoded ../ segments to reach other Foundry projects or AgentCore runtimes using federation credentials.",
+    "exploited": [],
+    "references": [
+      "https://github.com/ascending-llc/jarvis-registry/blob/asc0.5.24/registry/src/registry/api/proxy_routes.py#L945-L1005",
+      "https://github.com/ascending-llc/jarvis-registry/commit/544e3b0b22b7340baba551120d77276df748de29",
+      "https://github.com/ascending-llc/jarvis-registry/releases/tag/asc0.6.0",
+      "https://github.com/ascending-llc/jarvis-registry/security/advisories/GHSA-3jm5-vwf4-pjwv",
+      "https://www.vulncheck.com/advisories/jarvis-registry-asc0-3.0-before-asc0-6.0-path-traversal-via-a2a-http-json-proxy"
+    ],
+    "fetched": "2026-12-26T14:29:29Z"
+  },
+  {
+    "id": "cve:CVE-2026-160211",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-160211",
+    "status": "Received",
+    "published": "2026-12-26T14:19:07.883",
+    "last_modified": "2026-12-26T14:19:07.883",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-248"
+    ],
+    "cpes": [],
+    "description": "Engine.IO before 3.6.3 and 4.0.0 through 6.6.13 contains an uncaught exception vulnerability in Server.handleUpgrade() because no error listener is attached during asynchronous upgrade verification. Remote unauthenticated attackers can send a WebSocket upgrade request and reset the connection during asynchronous middlewares or allowRequest to crash the Node.js process for all clients.",
+    "exploited": [],
+    "references": [
+      "https://github.com/socketio/socket.io/blob/engine.io%406.6.13/packages/engine.io/lib/server.ts#L857-L902",
+      "https://github.com/socketio/socket.io/commit/1b36316641054dca64be2d0426e993688572e6fc",
+      "https://github.com/socketio/socket.io/commit/6bc7358f591ad08cb3dbf1f7eee2a2b2ef01982c",
+      "https://github.com/socketio/socket.io/releases/tag/engine.io%403.6.3",
+      "https://www.vulncheck.com/advisories/engine-io-before-3.6.3-and-4.0.0-through-6.6.13-dos-via-unhandled-websocket-upgrade-socket-error"
+    ],
+    "fetched": "2026-12-26T14:29:29Z"
+  },
+  {
+    "id": "cve:CVE-2026-160212",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-160212",
+    "status": "Received",
+    "published": "2026-12-26T14:19:08.103",
+    "last_modified": "2026-12-26T14:19:08.103",
+    "cvss": 9.1,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-295"
+    ],
+    "cpes": [],
+    "description": "MySqlConnector 2.4.0 before 3.1.0 contains an improper certificate validation vulnerability in ServerSession that accepts any TLS certificate before authentication with SslMode=VerifyCA or VerifyFull. Network-positioned attackers can present any certificate, relay the server scramble and replay the client response to obtain authenticated database sessions as the application's account.",
+    "exploited": [],
+    "references": [
+      "https://github.com/mysql-net/MySqlConnector/blob/3.0.0/src/MySqlConnector/Core/ServerSession.cs#L1739-L1751",
+      "https://github.com/mysql-net/MySqlConnector/blob/3.0.0/src/MySqlConnector/Core/ServerSession.cs#L573-L590",
+      "https://github.com/mysql-net/MySqlConnector/commit/87cb6480bf8f1e21fedfe24c5b699ddcb560cedd",
+      "https://github.com/mysql-net/MySqlConnector/releases/tag/3.1.0",
+      "https://github.com/mysql-net/MySqlConnector/security/advisories/GHSA-7mx5-fvfm-f6jj",
+      "https://www.vulncheck.com/advisories/mysqlconnector-2.4.0-before-3.1.0-authentication-relay-via-deferred-tls-validation"
+    ],
+    "fetched": "2026-12-26T14:29:29Z"
+  },
+  {
+    "id": "cve:CVE-2026-160214",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-160214",
+    "status": "Received",
+    "published": "2026-12-26T14:19:08.603",
+    "last_modified": "2026-12-26T14:19:08.603",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-407"
+    ],
+    "cpes": [],
+    "description": "@inverz/shield 0.3.0 before 0.4.2 contains an inefficient algorithmic complexity vulnerability in setNested() in src/body.js that allows remote unauthenticated attackers to cause denial of service via repeated array keys. Attackers can send an application/x-www-form-urlencoded body of about 200 KB with repeated a[]= pairs to block the Node.js event loop for seconds per request.",
+    "exploited": [],
+    "references": [
+      "https://unpkg.com/@inverz/shield@0.4.1/src/body.js",
+      "https://unpkg.com/@inverz/shield@0.4.2/CHANGELOG.md",
+      "https://www.vulncheck.com/advisories/inverz-shield-0.3.0-before-0.4.2-denial-of-service-via-setnested-form-parser"
+    ],
+    "fetched": "2026-12-26T14:29:29Z"
+  },
+  {
+    "id": "cve:CVE-2026-160219",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-160219",
+    "status": "Deferred",
+    "published": "2026-12-26T14:19:09.620",
+    "last_modified": "2026-12-26T14:19:09.783",
+    "cvss": 8.3,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:H/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-918"
+    ],
+    "cpes": [],
+    "description": "ScadaBR through 1.2.0 contains a server-side request forgery vulnerability that allows any authenticated user to make the server issue HTTP GET requests by supplying a url to testHttpRetrieverValueParams() or testHttpRetrieverTimeParams() in DataSourceEditDwr. Non-admin users without data source permissions can target loopback, internal network, or cloud metadata addresses and read response content through the regex capture group returned by testHttpRetrieverValueParams().",
+    "exploited": [],
+    "references": [
+      "https://github.com/ScadaBR/ScadaBR/blob/v1.2/WebContent/WEB-INF/dwr.xml#L49-L52",
+      "https://github.com/ScadaBR/ScadaBR/blob/v1.2/src/com/serotonin/mango/web/dwr/DataSourceEditDwr.java#L1183-L1218",
+      "https://github.com/ScadaBR/ScadaBR/issues/7",
+      "https://www.vulncheck.com/advisories/scadabr-through-1.2.0-ssrf-via-datasourceeditdwr-http-retriever-test-methods"
+    ],
+    "fetched": "2026-12-26T14:29:29Z"
+  },
+  {
+    "id": "cve:CVE-2026-160220",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-160220",
+    "status": "Received",
+    "published": "2026-12-26T14:19:09.830",
+    "last_modified": "2026-12-26T14:19:09.830",
+    "cvss": 7.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-95"
+    ],
+    "cpes": [],
+    "description": "Jaal before 0.2.0 contains a code injection vulnerability that allows remote attackers to execute code by passing dashboard filter text from _callback_filter_nodes() and _callback_filter_edges() to pandas DataFrame.query(). Attackers can lure a user to a malicious page, use DNS rebinding against the unauthenticated Dash server, and post filter expressions to /_dash-update-component to run commands as the user.",
+    "exploited": [],
+    "references": [
+      "https://github.com/imohitmayank/jaal/blob/v0.1.9/jaal/jaal.py#L318-L341",
+      "https://github.com/imohitmayank/jaal/blob/v0.1.9/jaal/jaal.py#L52-L68",
+      "https://github.com/imohitmayank/jaal/commit/a5bcd2d8808ae7c5fd126bd5fdfe3fac7ed10503",
+      "https://github.com/imohitmayank/jaal/issues/72",
+      "https://github.com/imohitmayank/jaal/releases/tag/v0.2.0",
+      "https://www.vulncheck.com/advisories/jaal-before-0.2.0-code-injection-via-dashboard-node-and-edge-filter"
+    ],
+    "fetched": "2026-12-26T14:29:29Z"
+  },
+  {
+    "id": "cve:CVE-2026-160221",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-160221",
+    "status": "Received",
+    "published": "2026-12-26T14:19:10.040",
+    "last_modified": "2026-12-26T14:19:10.040",
+    "cvss": 8.5,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-95"
+    ],
+    "cpes": [],
+    "description": "mdfreader through 4.8.1 contains a code injection vulnerability that allows attackers to execute Python by embedding malicious conversion formulas in MDF files. Formula text in crafted MDF3 or MDF4 files reaches sympy parse_expr() and lambdify() via _formula_conversion(), executing code as the user when opened with mdfreader.Mdf().",
+    "exploited": [],
+    "references": [
+      "https://github.com/ratal/mdfreader/blob/v4.8.1/mdfreader/mdf3reader.py#L182-L216",
+      "https://github.com/ratal/mdfreader/blob/v4.8.1/mdfreader/mdf4reader.py#L3102-L3141",
+      "https://github.com/ratal/mdfreader/commit/09a1d14158676c587ca03f6eb9ca37c262f09623",
+      "https://github.com/ratal/mdfreader/issues/226",
+      "https://www.vulncheck.com/advisories/mdfreader-through-4.8.1-code-injection-via-mdf-channel-conversion-formula"
+    ],
+    "fetched": "2026-12-26T14:29:29Z"
+  },
+  {
+    "id": "cve:CVE-2026-160222",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-160222",
+    "status": "Received",
+    "published": "2026-12-26T14:19:10.240",
+    "last_modified": "2026-12-26T14:19:10.240",
+    "cvss": 9.3,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-95"
+    ],
+    "cpes": [],
+    "description": "Kotori through 0.29.1 contains an eval injection vulnerability in get_timedelta() that allows unauthenticated attackers to execute Python by supplying non-date from or to query parameters. Attackers can send crafted values to the HTTP export data endpoint, or the PNG plot theme parameter, to run arbitrary Python as the Kotori service user.",
+    "exploited": [],
+    "references": [
+      "https://github.com/daq-tools/kotori/blob/0.29.1/kotori/io/export/plot.py#L228",
+      "https://github.com/daq-tools/kotori/blob/0.29.1/kotori/io/protocol/influx.py#L40",
+      "https://github.com/daq-tools/kotori/blob/0.29.1/kotori/io/protocol/util.py#L265-L286",
+      "https://github.com/daq-tools/kotori/commit/dc2984d721e7e78d9c374a3ba1006a3016c57dd4",
+      "https://github.com/daq-tools/kotori/issues/318",
+      "https://www.vulncheck.com/advisories/kotori-through-0.29.1-unauthenticated-rce-via-http-export-api-from-to-parameters"
+    ],
+    "fetched": "2026-12-26T14:29:29Z"
+  },
+  {
+    "id": "cve:CVE-2026-160224",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-160224",
+    "status": "Received",
+    "published": "2026-12-26T14:19:10.623",
+    "last_modified": "2026-12-26T14:19:10.623",
+    "cvss": 8.5,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-502"
+    ],
+    "cpes": [],
+    "description": "AeroSandbox before 4.3.0 contains a deserialization of untrusted data vulnerability in load() in aerosandbox/common.py that passes .asb files to dill.load() without checks. Attackers can supply a crafted .asb design file for airplanes, wings or airfoils to execute code as the user when loaded with aerosandbox.load().",
+    "exploited": [],
+    "references": [
+      "https://github.com/peterdsharpe/AeroSandbox/blob/v4.2.12/aerosandbox/common.py#L281-L314",
+      "https://github.com/peterdsharpe/AeroSandbox/commit/ab84501f235ab39cc05a5056ceac6bad02ea7380",
+      "https://github.com/peterdsharpe/AeroSandbox/issues/199",
+      "https://pypi.org/project/aerosandbox/4.3.0/",
+      "https://www.vulncheck.com/advisories/aerosandbox-before-4.3.0-deserialization-rce-via-asb-file-in-load"
+    ],
+    "fetched": "2026-12-26T14:29:29Z"
+  },
+  {
+    "id": "cve:CVE-2026-160225",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-160225",
+    "status": "Received",
+    "published": "2026-12-26T14:19:10.813",
+    "last_modified": "2026-12-26T14:19:10.813",
+    "cvss": 8.5,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-95"
+    ],
+    "cpes": [],
+    "description": "NDlib 6.0.0 through 6.0.1 contains a code injection vulnerability in _safe_eval() that allows attackers to escape an emptied __builtins__ sandbox via attribute traversal. Attackers can supply crafted NDQL experiment files whose WHEN or UPDATE expressions bypass sanitization in ExperimentParser to execute commands as the user running them.",
+    "exploited": [],
+    "references": [
+      "https://github.com/GiulioRossetti/ndlib/blob/v6.0.0/ndlib/models/compartments/NDQLBlocks.py#L39-L57",
+      "https://github.com/GiulioRossetti/ndlib/blob/v6.0.0/ndlib/parser/ExperimentParser.py#L199-L220",
+      "https://github.com/GiulioRossetti/ndlib/commit/a3528fd4be301091efcec183e943c153835225d3",
+      "https://github.com/GiulioRossetti/ndlib/issues/278",
+      "https://www.vulncheck.com/advisories/ndlib-6.0.0-through-6.0.1-code-injection-via-ndql-when-and-update-expressions"
+    ],
+    "fetched": "2026-12-26T14:29:29Z"
+  },
+  {
+    "id": "cve:CVE-2026-160226",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-160226",
+    "status": "Received",
+    "published": "2026-12-26T14:19:11.020",
+    "last_modified": "2026-12-26T14:19:11.020",
+    "cvss": 8.5,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-95"
+    ],
+    "cpes": [],
+    "description": "pyOpenRiverCam through 0.9.10 contains an eval injection vulnerability in the ORCBase xarray accessor in pyorc/api/orcbase.py that passes the camera_shape dataset attribute to eval() with full builtins. Attackers can supply a crafted velocimetry or transect NetCDF result file to execute arbitrary Python when the file is reopened and its camera configuration is accessed.",
+    "exploited": [],
+    "references": [
+      "https://github.com/localdevices/pyorc/blob/v0.9.10/pyorc/api/orcbase.py#L53",
+      "https://github.com/localdevices/pyorc/blob/v0.9.10/pyorc/api/orcbase.py#L76-L80",
+      "https://github.com/localdevices/pyorc/commit/d0c199182d8c540cc9bf65ec4c3e13bceca24ed3",
+      "https://github.com/localdevices/pyorc/issues/317",
+      "https://www.vulncheck.com/advisories/pyopenrivercam-through-0.9.10-code-injection-via-netcdf-camera-shape-attribute"
+    ],
+    "fetched": "2026-12-26T14:29:29Z"
+  },
+  {
+    "id": "cve:CVE-2026-160227",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-160227",
+    "status": "Received",
+    "published": "2026-12-26T14:19:11.210",
+    "last_modified": "2026-12-26T14:19:11.210",
+    "cvss": 9.3,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-307"
+    ],
+    "cpes": [],
+    "description": "PGYER CodeFever before commit 21078db contains an improper restriction of excessive authentication attempts vulnerability in the resetPassword() action of application/controllers/user.php. Unauthenticated attackers knowing an account email can brute-force weak TOTP reset codes, which are multiples of 4 across 21 time steps, to reset passwords and take over accounts.",
+    "exploited": [],
+    "references": [
+      "https://github.com/PGYER/codefever/blob/5045eab84cfc4bf7565ed9f8b80d940fb46c2a9a/application/controllers/user.php#L240-L268",
+      "https://github.com/PGYER/codefever/blob/5045eab84cfc4bf7565ed9f8b80d940fb46c2a9a/application/libraries/service/Utility/TOTP.php#L9-L65",
+      "https://github.com/PGYER/codefever/commit/1a89c07dcfff062eee4fbf43015b9086ed5bd700",
+      "https://github.com/PGYER/codefever/pull/240",
+      "https://www.vulncheck.com/advisories/pgyer-codefever-before-commit-21078db-account-takeover-via-resetpassword-brute-force"
+    ],
+    "fetched": "2026-12-26T14:29:29Z"
+  },
+  {
+    "id": "cve:CVE-2026-160230",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-160230",
+    "status": "Received",
+    "published": "2026-12-26T14:19:11.807",
+    "last_modified": "2026-12-26T14:19:11.807",
+    "cvss": 8.6,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-89"
+    ],
+    "cpes": [],
+    "description": "Schmitech ORBIT 2.3.1 before 2.3.7 contains an SQL injection vulnerability in QASSQLRetriever that allows authenticated operator users to inject SQL through an unvalidated adapter config.table value. Attackers can import a SQLite retriever adapter targeting ORBIT's own database and read subquery results from errors in /admin/logs/tail to steal admin session tokens and escalate privileges.",
+    "exploited": [],
+    "references": [
+      "https://github.com/schmitech/orbit/blob/v2.3.6/server/retrievers/implementations/qa/qa_sql_retriever.py#L183-L190",
+      "https://github.com/schmitech/orbit/blob/v2.3.6/server/routes/admin/adapters.py#L102-L111",
+      "https://github.com/schmitech/orbit/commit/dc751a1c307d7624f63cffc3395d75e7a509b818",
+      "https://github.com/schmitech/orbit/releases/tag/v2.3.7",
+      "https://github.com/schmitech/orbit/security/advisories/GHSA-v8m8-2f8v-rcqg",
+      "https://www.vulncheck.com/advisories/schmitech-orbit-2.3.1-before-2.3.7-sql-injection-via-qassqlretriever-config-table"
+    ],
+    "fetched": "2026-12-26T14:29:29Z"
+  },
+  {
+    "id": "cve:CVE-2026-160231",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-160231",
+    "status": "Deferred",
+    "published": "2026-12-26T14:19:12.130",
+    "last_modified": "2026-12-26T14:19:12.313",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-863"
+    ],
+    "cpes": [],
+    "description": "Ryot 7.4.0 before 10.7.1 contains an incorrect authorization vulnerability that treats public profile and shared access link sessions as the account owner's session. Attackers can query userIntegrations, userNotificationPlatforms and userAccessLinks via GraphQL to read credentials, notification destinations and access links, and generate API tokens.",
+    "exploited": [],
+    "references": [
+      "https://github.com/IgnisDa/ryot/blob/v10.7.0/crates/resolvers/user/services/src/lib.rs#L27-L40",
+      "https://github.com/IgnisDa/ryot/blob/v10.7.0/crates/services/session/src/lib.rs#L86-L92",
+      "https://github.com/IgnisDa/ryot/commit/3700878998d27dda34bc5a6369a48a511f7dc4d4",
+      "https://github.com/IgnisDa/ryot/releases/tag/v10.7.1",
+      "https://github.com/IgnisDa/ryot/security/advisories/GHSA-mqrj-2667-pj75",
+      "https://www.vulncheck.com/advisories/ryot-7.4.0-before-10.7.1-authorization-bypass-via-public-profile-and-access-link-sessions"
+    ],
+    "fetched": "2026-12-26T14:29:29Z"
+  },
+  {
+    "id": "cve:CVE-2026-160235",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-160235",
+    "status": "Received",
+    "published": "2026-12-26T14:19:12.953",
+    "last_modified": "2026-12-26T14:19:12.953",
+    "cvss": 9.3,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-306"
+    ],
+    "cpes": [],
+    "description": "Ycode 1.8.0 before 1.43.0 contains an authentication bypass vulnerability in verifyApiAuth() in proxy.ts that fails open when getSupabaseEnvConfig() returns null. Unauthenticated attackers can call protected /ycode/api/* routes on direct-connection configured instances to mint API keys, publish content, upload files, and take over the site builder.",
+    "exploited": [],
+    "references": [
+      "https://github.com/ycode/ycode/blob/1.42.2/proxy.ts#L107-L115",
+      "https://github.com/ycode/ycode/blob/1.42.2/proxy.ts#L36-L58",
+      "https://github.com/ycode/ycode/commit/b490bba9b506ceed0dda4b1fa57419fd9245788a",
+      "https://github.com/ycode/ycode/releases/tag/1.43.0",
+      "https://github.com/ycode/ycode/security/advisories/GHSA-g6pq-gm39-756x",
+      "https://www.vulncheck.com/advisories/ycode-1.8.0-before-1.43.0-authentication-bypass-via-builder-api-proxy"
+    ],
+    "fetched": "2026-12-26T14:29:29Z"
+  },
+  {
+    "id": "cve:CVE-2026-160237",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-160237",
+    "status": "Received",
+    "published": "2026-12-26T14:19:13.347",
+    "last_modified": "2026-12-26T14:19:13.347",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:L/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-862"
+    ],
+    "cpes": [],
+    "description": "PwnDrop through 1.0.1 contains a missing authorization vulnerability in Server.ServeHTTP() that routes requests with a Translate: f header or WebDAV User-Agent to the WebDAV handler without the secret cookie check. Unauthenticated attackers who know a hosted file's download URL can send a WebDAV PUT request that opens the payload with O_TRUNC, truncating it to zero bytes for later downloads.",
+    "exploited": [],
+    "references": [
+      "https://github.com/kgretzky/pwndrop/blob/1.0.1/core/server.go#L130-L182",
+      "https://github.com/kgretzky/pwndrop/blob/1.0.1/core/webdav.go#L60-L96",
+      "https://github.com/kgretzky/pwndrop/issues/56",
+      "https://www.vulncheck.com/advisories/pwndrop-through-1.0.1-missing-authorization-via-webdav-put-file-truncation"
+    ],
+    "fetched": "2026-12-26T14:29:29Z"
+  },
+  {
+    "id": "cve:CVE-2026-160238",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-160238",
+    "status": "Received",
+    "published": "2026-12-26T14:19:13.623",
+    "last_modified": "2026-12-26T14:19:13.623",
+    "cvss": 7.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-346"
+    ],
+    "cpes": [],
+    "description": "fused-render before 0.9.62 contains an origin validation error in its local server that allows remote attackers to execute commands because it never validates the Host header. Attackers can lure users to a web page that uses DNS rebinding and the X-Fused header to create pty sessions via POST /api/terminal and execute commands as the user.",
+    "exploited": [],
+    "references": [
+      "https://github.com/fusedio/fused-render/blob/v0.9.61/fused_render/server/common.py#L225-L239",
+      "https://github.com/fusedio/fused-render/blob/v0.9.61/fused_render/server/routers/terminal.py#L145-L155",
+      "https://github.com/fusedio/fused-render/commit/5ce647d566eb3aac44862e2df053edb81c4ed20a",
+      "https://github.com/fusedio/fused-render/issues/3102",
+      "https://github.com/fusedio/fused-render/releases/tag/v0.9.62",
+      "https://www.vulncheck.com/advisories/fused-render-before-0.9.62-rce-via-dns-rebinding-of-terminal-api"
+    ],
+    "fetched": "2026-12-26T14:29:29Z"
+  },
+  {
+    "id": "cve:CVE-2026-160239",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-160239",
+    "status": "Received",
+    "published": "2026-12-26T14:19:13.840",
+    "last_modified": "2026-12-26T14:19:13.840",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-269"
+    ],
+    "cpes": [],
+    "description": "rustguac 0.2.0 before 1.15.5 contains a privilege escalation vulnerability in the create_my_token handler that lets capped API token holders bypass max_role limits. Attackers can omit max_role and expires_at to mint a non-expiring token with the owner's full permissions, gaining full gateway control when the owner is an administrator.",
+    "exploited": [],
+    "references": [
+      "https://cwasecurity.com/research/rustguac-ghsa-mf47-q9jh-vrpw/",
+      "https://github.com/sol1/rustguac/blob/v1.15.4/src/api.rs#L7323-L7369",
+      "https://github.com/sol1/rustguac/commit/c735e69ccff45baa58e5dd65a15de48da5a7591b",
+      "https://github.com/sol1/rustguac/releases/tag/v1.15.5",
+      "https://github.com/sol1/rustguac/security/advisories/GHSA-mf47-q9jh-vrpw",
+      "https://www.vulncheck.com/advisories/rustguac-0.2.0-before-1.15.5-privilege-escalation-via-post-api-me-tokens"
+    ],
+    "fetched": "2026-12-26T14:29:29Z"
+  },
+  {
+    "id": "cve:CVE-2026-160240",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-160240",
+    "status": "Received",
+    "published": "2026-12-26T14:19:14.430",
+    "last_modified": "2026-12-26T14:19:14.430",
+    "cvss": 8.6,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-863"
+    ],
+    "cpes": [],
+    "description": "rustguac 1.14.0 before 1.15.5 contains an incorrect authorization vulnerability in the admin_create_user_token handler that allows users with admin.users permission to mint administrator tokens. Attackers can create an uncapped API token for an administrator account and assign themselves the admin role, with audit logs attributing the change to the administrator.",
+    "exploited": [],
+    "references": [
+      "https://cwasecurity.com/research/rustguac-ghsa-w68p-gcpw-5hmm/",
+      "https://github.com/sol1/rustguac/blob/v1.15.4/src/api.rs#L8027-L8108",
+      "https://github.com/sol1/rustguac/commit/c735e69ccff45baa58e5dd65a15de48da5a7591b",
+      "https://github.com/sol1/rustguac/releases/tag/v1.15.5",
+      "https://github.com/sol1/rustguac/security/advisories/GHSA-w68p-gcpw-5hmm",
+      "https://www.vulncheck.com/advisories/rustguac-1.14.0-before-1.15.5-privilege-escalation-via-post-api-admin-user-tokens"
+    ],
+    "fetched": "2026-12-26T14:29:29Z"
   }
 ]
