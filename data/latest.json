@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-26T12:31:20Z",
+  "generated": "2026-12-26T12:46:02Z",
   "window_hours": 24,
   "news": [
     {
@@ -25,21 +25,6 @@
       "exploited": [],
       "tags": [],
       "fetched": "2026-12-26T09:46:00Z"
-    },
-    {
-      "id": "news:4b5fce1e5ec1f0f9",
-      "type": "news",
-      "source": "SecurityWeek",
-      "title": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
-      "url": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/",
-      "published": "2026-12-25T12:33:46Z",
-      "summary": "Other noteworthy stories that might have slipped under the radar: USPS cyber incident, Chinese espionage targets The Intercept, MOTT.ADB botnet targets Android devices. The post In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw appeared first on SecurityWeek .",
-      "exploited": [],
-      "tags": [
-        "Data Breaches",
-        "In Other News"
-      ],
-      "fetched": "2026-12-25T12:45:58Z"
     },
     {
       "id": "news:53ab5220243a5daa",
@@ -730,28 +715,6 @@
         "https://patchstack.com/database/wordpress/plugin/text-to-audio/vulnerability/wordpress-text-to-speech-tts-accessibility-plugin-2-4-5-php-object-injection-vulnerability?_s_id=cve"
       ],
       "fetched": "2026-12-26T10:31:21Z"
-    },
-    {
-      "id": "cve:CVE-2026-159714",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-159714",
-      "status": "Received",
-      "published": "2026-12-25T12:19:40.897",
-      "last_modified": "2026-12-25T12:19:40.897",
-      "cvss": 8.8,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-639"
-      ],
-      "cpes": [],
-      "description": "In JetBrains Hub before 2026.3.2121 group synchronization identified Google Workspace groups by name instead of ID, enabling privilege escalation.",
-      "exploited": [],
-      "references": [
-        "https://www.jetbrains.com/privacy-security/issues-fixed/"
-      ],
-      "fetched": "2026-12-25T12:31:26Z"
     },
     {
       "id": "cve:CVE-2026-150905",
@@ -1793,28 +1756,6 @@
       "fetched": "2026-12-26T05:31:30Z"
     },
     {
-      "id": "cve:CVE-2026-159713",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-159713",
-      "status": "Received",
-      "published": "2026-12-25T12:19:40.727",
-      "last_modified": "2026-12-25T12:19:40.727",
-      "cvss": 7.5,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
-      "cwe": [
-        "CWE-770"
-      ],
-      "cpes": [],
-      "description": "In JetBrains Hub before 2026.3.2121 an unauthenticated DoS attack was possible via recursive field expansion in the REST API.",
-      "exploited": [],
-      "references": [
-        "https://www.jetbrains.com/privacy-security/issues-fixed/"
-      ],
-      "fetched": "2026-12-25T12:31:26Z"
-    },
-    {
       "id": "cve:CVE-2026-152587",
       "type": "cve",
       "source": "NVD",
@@ -2830,8 +2771,8 @@
     }
   ],
   "counts": {
-    "news": 14,
-    "cve": 109,
+    "news": 13,
+    "cve": 107,
     "osv": 1
   },
   "briefings": []
