@@ -524,5 +524,104 @@
       "https://siberguvenlik.gov.tr/guvenlik-bildirimleri/detay/tr-26-1820"
     ],
     "fetched": "2026-12-26T12:31:20Z"
+  },
+  {
+    "id": "cve:CVE-2026-159325",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-159325",
+    "status": "Deferred",
+    "published": "2026-12-26T13:18:00.900",
+    "last_modified": "2026-12-26T13:18:01.533",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-352"
+    ],
+    "cpes": [],
+    "description": "Cross-Site Request Forgery (CSRF) vulnerability in BdThemes Smart Admin Assistant smart-admin-assistant allows Cross Site Request Forgery.This issue affects Smart Admin Assistant: from n/a before 2.4.6.",
+    "exploited": [],
+    "references": [
+      "https://patchstack.com/database/wordpress/plugin/smart-admin-assistant/vulnerability/wordpress-smart-admin-assistant-plugin-2-4-6-cross-site-request-forgery-csrf-vulnerability?_s_id=cve"
+    ],
+    "fetched": "2026-12-26T13:31:21Z"
+  },
+  {
+    "id": "cve:CVE-2026-160203",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-160203",
+    "status": "Received",
+    "published": "2026-12-26T13:18:01.853",
+    "last_modified": "2026-12-26T13:18:01.853",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-22"
+    ],
+    "cpes": [],
+    "description": "The Indie Stone Project Zomboid before Build 42.23 contains a path traversal vulnerability in ServerSettings.saveSpawnPointsFile that allows malicious Lua mods to write files outside the server settings folder. Attackers can supply a ../ relative path and newline-injected profession names to write attacker-controlled lines into the Windows Startup folder, achieving code execution outside the Lua sandbox.",
+    "exploited": [],
+    "references": [
+      "https://github.com/drbloop2000/Project-Zomboid-RCE/blob/b1852f1ce1fb73d79f07591aabdf7873b151e885/POC.lua",
+      "https://github.com/drbloop2000/Project-Zomboid-RCE/blob/b1852f1ce1fb73d79f07591aabdf7873b151e885/README.md",
+      "https://projectzomboid.com/blog/news/2026/12/build-42-23-released/",
+      "https://store.steampowered.com/news/app/108600/view/711168758665709393",
+      "https://www.vulncheck.com/advisories/project-zomboid-before-build-42.23-lua-sandbox-escape-via-savespawnpointsfile"
+    ],
+    "fetched": "2026-12-26T13:31:21Z"
+  },
+  {
+    "id": "cve:CVE-2026-160204",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-160204",
+    "status": "Received",
+    "published": "2026-12-26T13:18:02.060",
+    "last_modified": "2026-12-26T13:18:02.060",
+    "cvss": 8.5,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-427"
+    ],
+    "cpes": [],
+    "description": "Muse Group MuseHub for Windows before 3.4.0 (2335) contains a local privilege escalation vulnerability in MuseHubUpdaterService via an unauthenticated named pipe. Low-privileged attackers can send UpdateMuseHub requests specifying a signed Muse Group executable beside a malicious DLL, achieving DLL hijacking that runs code as NT AUTHORITY\\SYSTEM.",
+    "exploited": [],
+    "references": [
+      "https://github.com/piuppi/Proof-of-Concepts/blob/ea4e94fce79d7c38770a083b3ad749043bf7c993/MuseHub/README.md",
+      "https://support.musehub.com/en/articles/17327414-windows-changelog#h_7d60fe0a42",
+      "https://www.vulncheck.com/advisories/muse-group-musehub-before-3.4.0-2335-privilege-escalation-via-musehubupdaterservice-pipe"
+    ],
+    "fetched": "2026-12-26T13:31:21Z"
+  },
+  {
+    "id": "cve:CVE-2026-160205",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-160205",
+    "status": "Received",
+    "published": "2026-12-26T13:18:02.250",
+    "last_modified": "2026-12-26T13:18:02.250",
+    "cvss": 9.3,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-94"
+    ],
+    "cpes": [],
+    "description": "dots.ocr through commit 36d7248 contains a code injection vulnerability in demo/demo_gradio_batch.py that allows unauthenticated attackers to run Python via the advanced script panel passed to exec(). Attackers reaching the 0.0.0.0-bound Gradio demo can abuse the exposed Path class and object introspection to escape _safe_builtins() and execute code as the demo user.",
+    "exploited": [],
+    "references": [
+      "https://github.com/studio-dots-ai/dots.ocr/blob/36d7248878f181c6257dc1cbd799ae940970444f/demo/demo_gradio_batch.py#L2760-L2777",
+      "https://github.com/studio-dots-ai/dots.ocr/blob/36d7248878f181c6257dc1cbd799ae940970444f/demo/demo_gradio_batch.py#L534-L565",
+      "https://github.com/studio-dots-ai/dots.ocr/blob/36d7248878f181c6257dc1cbd799ae940970444f/demo/demo_gradio_batch.py#L624-L660",
+      "https://github.com/studio-dots-ai/dots.ocr/issues/295",
+      "https://www.aeon.fun/security/advisories/dots-ocr-batch-demo-unauthenticated-code-execution",
+      "https://www.vulncheck.com/advisories/dots-ocr-through-commit-36d7248-code-injection-via-batch-demo-script-panel"
+    ],
+    "fetched": "2026-12-26T13:31:21Z"
   }
 ]
