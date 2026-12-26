@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-26T07:15:57Z",
+  "generated": "2026-12-26T07:31:43Z",
   "window_hours": 24,
   "news": [
     {
@@ -13,18 +13,6 @@
       "exploited": [],
       "tags": [],
       "fetched": "2026-12-26T07:01:27Z"
-    },
-    {
-      "id": "news:959925edd58a1037",
-      "type": "news",
-      "source": "The Hacker News",
-      "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
-      "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
-      "published": "2026-12-25T06:53:34Z",
-      "summary": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday. Apple fixed the flaw, tracked as CVE-2026-114015, on Monday in iOS 27.3.1. The advisory that accompanied the fix described only a risk of traffic interception. Research by the",
-      "exploited": [],
-      "tags": [],
-      "fetched": "2026-12-25T07:16:04Z"
     },
     {
       "id": "news:9b41399e92353e55",
@@ -467,29 +455,6 @@
         "https://www.vulncheck.com/advisories/smenikdov-libreoffice-convert-before-1.0.6-os-command-injection-via-convertwordfiles"
       ],
       "fetched": "2026-12-26T04:31:29Z"
-    },
-    {
-      "id": "cve:CVE-2026-143802",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-143802",
-      "status": "Received",
-      "published": "2026-12-25T07:18:27.903",
-      "last_modified": "2026-12-25T07:18:27.903",
-      "cvss": 9.3,
-      "severity": "CRITICAL",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-639"
-      ],
-      "cpes": [],
-      "description": "Authorization Bypass Through User-Controlled Key vulnerability in the Vestel Smart Life API, part of the vendor-hosted Vestel Smart Life cloud backend, allows an authenticated attacker to take control of another customer's home by modifying the client-writable custom:record_id AWS Cognito attribute. A successful attack lets the attacker view the victim's rooms, home members and devices, control those devices, create home invitations, and obtain authorization codes for third-party integrations. This issue affects Vestel Smart Life accounts in Turkey that were created before 2024-04-15.",
-      "exploited": [],
-      "references": [
-        "https://firebasestorage.googleapis.com/v0/b/vestel-shield.firebasestorage.app/o/PRODUCTION%2F5%2FVSA-5.pdf?alt=media",
-        "https://tajapps.com/advisories/TAJ-2026-005/"
-      ],
-      "fetched": "2026-12-25T07:31:19Z"
     },
     {
       "id": "cve:CVE-2026-159700",
@@ -1079,60 +1044,6 @@
       "fetched": "2026-12-26T04:31:29Z"
     },
     {
-      "id": "cve:CVE-2026-159363",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-159363",
-      "status": "Deferred",
-      "published": "2026-12-25T07:18:33.180",
-      "last_modified": "2026-12-25T07:18:33.647",
-      "cvss": 8.7,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-248"
-      ],
-      "cpes": [],
-      "description": "A weakness has been identified in OpenAirInterface oai-cn5g-amf up to 2.2.2. This affects the function n1_n2_message_transfer of the file src/sbi/impl/N1N2MessageCollectionDocumentApiImpl.cpp of the component AMF SBI Interface. This manipulation causes uncaught exception. It is possible to initiate the attack remotely. The vendor was contacted early about this disclosure but did not respond in any way.",
-      "exploited": [],
-      "references": [
-        "https://vuldb.com/cve/CVE-2026-159363",
-        "https://vuldb.com/submit/1122458",
-        "https://vuldb.com/vuln/464990",
-        "https://vuldb.com/vuln/464990/cti"
-      ],
-      "fetched": "2026-12-25T07:31:19Z"
-    },
-    {
-      "id": "cve:CVE-2026-159364",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-159364",
-      "status": "Deferred",
-      "published": "2026-12-25T07:18:33.707",
-      "last_modified": "2026-12-25T07:18:34.207",
-      "cvss": 8.7,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-248"
-      ],
-      "cpes": [],
-      "description": "A security vulnerability has been detected in OpenAirInterface oai-cn5g-amf up to 2.2.1. This impacts the function n1_n2_message_transfer of the file src/sbi/impl/N1N2MessageCollectionDocumentApiImpl.cpp. Such manipulation of the argument bcEmptyAreaList leads to uncaught exception. It is possible to launch the attack remotely. Upgrading to version 2.2.2 will fix this issue. The name of the patch is 3be7ba23d207fd90b75299bfbf1d8c2cbb1d6b12. It is advisable to upgrade the affected component.",
-      "exploited": [],
-      "references": [
-        "https://github.com/openairinterface/oai-cn5g-amf/",
-        "https://github.com/openairinterface/oai-cn5g-amf/commit/3be7ba23d207fd90b75299bfbf1d8c2cbb1d6b12",
-        "https://github.com/openairinterface/oai-cn5g-amf/pull/3",
-        "https://github.com/openairinterface/oai-cn5g-amf/releases/tag/v2.2.2",
-        "https://vuldb.com/cve/CVE-2026-159364",
-        "https://vuldb.com/submit/1122461",
-        "https://vuldb.com/vuln/464991",
-        "https://vuldb.com/vuln/464991/cti"
-      ],
-      "fetched": "2026-12-25T07:31:19Z"
-    },
-    {
       "id": "cve:CVE-2026-94234",
       "type": "cve",
       "source": "NVD",
@@ -1450,94 +1361,6 @@
         "https://www.vulncheck.com/advisories/waline-waline-vercel-before-1.43.7-account-takeover-via-host-header-poisoning"
       ],
       "fetched": "2026-12-26T02:31:16Z"
-    },
-    {
-      "id": "cve:CVE-2026-158620",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-158620",
-      "status": "Received",
-      "published": "2026-12-25T07:18:31.253",
-      "last_modified": "2026-12-25T07:18:31.253",
-      "cvss": 8.6,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-79"
-      ],
-      "cpes": [],
-      "description": "This vulnerability exists in the UX4G Select component due to improper sanitization of option labels extracted using the opt.text property and inserted into HTML through the innerHTML property. A remote attacker could exploit this vulnerability by supplying specially crafted HTML content in an option label that is processed when the custom dropdown is generated on the targeted system.\n\nSuccessful exploitation of this vulnerability could allow the attacker to execute arbitrary code in the context of the affected application on the targeted system.",
-      "exploited": [],
-      "references": [
-        "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0629"
-      ],
-      "fetched": "2026-12-25T07:31:19Z"
-    },
-    {
-      "id": "cve:CVE-2026-158621",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-158621",
-      "status": "Received",
-      "published": "2026-12-25T07:18:31.483",
-      "last_modified": "2026-12-25T07:18:31.483",
-      "cvss": 8.6,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-79"
-      ],
-      "cpes": [],
-      "description": "This vulnerability exists in the UX4G context alert component due to improper sanitization of untrusted input supplied through component attributes and file-upload error messages before insertion into the DOM using the innerHTML property. A remote attacker could exploit this vulnerability by supplying specially crafted HTML content through the component attributes or file-related input on the targeted system.\n\nSuccessful exploitation of this vulnerability could allow the attacker to execute arbitrary code in the context of the affected application on the targeted system.",
-      "exploited": [],
-      "references": [
-        "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0629"
-      ],
-      "fetched": "2026-12-25T07:31:19Z"
-    },
-    {
-      "id": "cve:CVE-2026-158622",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-158622",
-      "status": "Received",
-      "published": "2026-12-25T07:18:31.670",
-      "last_modified": "2026-12-25T07:18:31.670",
-      "cvss": 8.6,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-79"
-      ],
-      "cpes": [],
-      "description": "This vulnerability exists in the UX4G popover components due to inadequate sanitization of content supplied through component attributes or referenced page elements before insertion into the popover. A remote attacker could exploit this vulnerability by supplying specially crafted HTML content through popover attributes or the data-ux-content-id attribute on the targeted system.\n\nSuccessful exploitation of this vulnerability could allow the attacker to execute arbitrary code in the context of the affected application on the targeted system.",
-      "exploited": [],
-      "references": [
-        "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0629"
-      ],
-      "fetched": "2026-12-25T07:31:19Z"
-    },
-    {
-      "id": "cve:CVE-2026-158623",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-158623",
-      "status": "Received",
-      "published": "2026-12-25T07:18:31.947",
-      "last_modified": "2026-12-25T07:18:31.947",
-      "cvss": 8.6,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-79"
-      ],
-      "cpes": [],
-      "description": "This vulnerability exists in the UX4G Search, Dropdown and Combobox components due to improper sanitization of option labels processed by the ux4g.filterCore.highlight() function before their insertion into the DOM using the innerHTML property.  A remote attacker could exploit this vulnerability by supplying specially crafted HTML content in an option label and triggering a search query that matches the maliciously crafted label on the targeted system.\n\nSuccessful exploitation of this vulnerability could allow the attacker to execute arbitrary code in the context of the affected application on the targeted system.",
-      "exploited": [],
-      "references": [
-        "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0629"
-      ],
-      "fetched": "2026-12-25T07:31:19Z"
     },
     {
       "id": "cve:CVE-2026-159701",
@@ -2965,8 +2788,8 @@
     }
   ],
   "counts": {
-    "news": 17,
-    "cve": 111,
+    "news": 16,
+    "cve": 104,
     "osv": 1
   },
   "briefings": []
