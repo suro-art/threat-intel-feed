@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-26T03:31:13Z",
+  "generated": "2026-12-26T03:45:57Z",
   "window_hours": 24,
   "news": [
     {
@@ -375,34 +375,6 @@
       "fetched": "2026-12-26T02:31:16Z"
     },
     {
-      "id": "cve:CVE-2026-159640",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-159640",
-      "status": "Deferred",
-      "published": "2026-12-25T03:18:14.733",
-      "last_modified": "2026-12-25T03:18:14.900",
-      "cvss": 9.4,
-      "severity": "CRITICAL",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-78"
-      ],
-      "cpes": [],
-      "description": "Dokploy 0.28.0 before 0.31.0 contains an OS command injection and path traversal vulnerability in generateApplyPatchesCommand() that allows authenticated users to inject shell commands via an unsanitized patch filePath. Attackers with service create permission can store a patch via patch.create or patch.saveFileAsPatch containing command substitution or ../ sequences to execute commands or modify files outside the code directory during deployment.",
-      "exploited": [],
-      "references": [
-        "https://github.com/Dokploy/dokploy/blob/v0.30.6/packages/server/src/db/schema/patch.ts#L56-L63",
-        "https://github.com/Dokploy/dokploy/blob/v0.30.6/packages/server/src/services/patch.ts#L136-L176",
-        "https://github.com/Dokploy/dokploy/commit/0c424ec35de5570cce692a25cd08dd3cab7dec29",
-        "https://github.com/Dokploy/dokploy/releases/tag/v0.31.0",
-        "https://github.com/Dokploy/dokploy/security/advisories/GHSA-6hx3-6r7f-pw6w",
-        "https://github.com/Dokploy/dokploy/security/advisories/GHSA-phrr-h3mm-9vp6",
-        "https://www.vulncheck.com/advisories/dokploy-0.28.0-before-0.31.0-os-command-injection-via-patch-filepath"
-      ],
-      "fetched": "2026-12-25T03:31:24Z"
-    },
-    {
       "id": "cve:CVE-2026-112890",
       "type": "cve",
       "source": "NVD",
@@ -675,84 +647,6 @@
         "https://offsec1337.com/posts/CVE-2026-111796-PoC.html"
       ],
       "fetched": "2026-12-26T01:31:11Z"
-    },
-    {
-      "id": "cve:CVE-2026-159625",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-159625",
-      "status": "Received",
-      "published": "2026-12-25T03:18:11.727",
-      "last_modified": "2026-12-25T03:18:11.727",
-      "cvss": 8.8,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:L/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-121"
-      ],
-      "cpes": [],
-      "description": "Kamailio through 6.1.6 contains a stack-based buffer overflow vulnerability in imc_inv_callback() of the imc module that copies room URIs into 256-byte buffers without length checks. Remote attackers can send SIP MESSAGE requests to create a room with an overlong name via #create, then trigger a failed #invite to crash the SIP worker process.",
-      "exploited": [],
-      "references": [
-        "https://github.com/kamailio/kamailio/blob/6.1.6/src/modules/imc/imc_cmd.c#L1695-L1760",
-        "https://github.com/kamailio/kamailio/commit/39a9837e0e9063dd4f68415c4a798a6bef9597c8",
-        "https://github.com/kamailio/kamailio/commit/81243a5b7c7c0c431a6aed62f24149653a19b70f",
-        "https://github.com/kamailio/kamailio/pull/5257",
-        "https://www.vulncheck.com/advisories/kamailio-through-6.1.6-stack-buffer-overflow-via-imc-inv-callback-room-name"
-      ],
-      "fetched": "2026-12-25T03:31:24Z"
-    },
-    {
-      "id": "cve:CVE-2026-159626",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-159626",
-      "status": "Received",
-      "published": "2026-12-25T03:18:11.910",
-      "last_modified": "2026-12-25T03:18:11.910",
-      "cvss": 8.8,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:L/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-122"
-      ],
-      "cpes": [],
-      "description": "HAProxy 3.5.0 before 3.5.2 contains a heap-based buffer overflow in ssl_ocsp_create_request_details() that serializes OCSP requests into a fixed-size buffer without length checks. Remote attackers can present a client certificate with an oversized serialNumber to a TLS frontend running do-ocsp-request, overflowing the heap and crashing the worker process.",
-      "exploited": [],
-      "references": [
-        "https://git.haproxy.org/?p=haproxy-3.5.git;a=commit;h=b30387d149004b430ff329ce7162037f1ee07c7c",
-        "https://github.com/haproxy/haproxy/blob/v3.5.0/src/ssl_ocsp.c#L1830-L1881",
-        "https://github.com/haproxy/haproxy/blob/v3.5.0/src/ssl_ocsp.c#L840-L870",
-        "https://github.com/haproxy/haproxy/commit/c4bf9a7856769fd600b707468ef8ffdfb1059df8",
-        "https://www.haproxy.org/download/3.5/src/CHANGELOG",
-        "https://www.vulncheck.com/advisories/haproxy-3.5.0-before-3.5.2-heap-buffer-overflow-via-ssl-ocsp-create-request-details"
-      ],
-      "fetched": "2026-12-25T03:31:24Z"
-    },
-    {
-      "id": "cve:CVE-2026-159629",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-159629",
-      "status": "Received",
-      "published": "2026-12-25T03:18:12.523",
-      "last_modified": "2026-12-25T03:18:12.523",
-      "cvss": 8.8,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-22"
-      ],
-      "cpes": [],
-      "description": "The ccsds CFDP module 0.4.0 through 1.0.8 contains a path traversal vulnerability in FilesystemBasedFilestore.constructTarget() that allows unauthenticated remote CFDP entities to escape the filestore root. Attackers can send Metadata PDUs or filestore requests with '../' or '..\\' file names to create, overwrite, rename, or delete files outside the configured root directory.",
-      "exploited": [],
-      "references": [
-        "https://github.com/dariol83/ccsds/blob/v1.0.8/eu.dariolucia.ccsds.cfdp/src/main/java/eu/dariolucia/ccsds/cfdp/entity/internal/IncomingCfdpTransaction.java#L1319-L1320",
-        "https://github.com/dariol83/ccsds/blob/v1.0.8/eu.dariolucia.ccsds.cfdp/src/main/java/eu/dariolucia/ccsds/cfdp/filestore/impl/FilesystemBasedFilestore.java#L296-L303",
-        "https://github.com/dariol83/ccsds/commit/e88167191707724b2a59c9fdf41d12734d2a1324",
-        "https://www.vulncheck.com/advisories/ccsds-cfdp-module-0.4.0-through-1.0.8-path-traversal-via-filesystembasedfilestore-constructtarget"
-      ],
-      "fetched": "2026-12-25T03:31:24Z"
     },
     {
       "id": "cve:CVE-2026-159714",
@@ -1088,85 +982,6 @@
         "https://www.vulncheck.com/advisories/inverz-shield-0.2.0-before-0.4.1-redos-via-xml-external-entity-check"
       ],
       "fetched": "2026-12-26T02:31:16Z"
-    },
-    {
-      "id": "cve:CVE-2026-159624",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-159624",
-      "status": "Received",
-      "published": "2026-12-25T03:18:11.533",
-      "last_modified": "2026-12-25T03:18:11.533",
-      "cvss": 8.7,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-121"
-      ],
-      "cpes": [],
-      "description": "Kamailio 6.1.0 through 6.1.6 contains a stack-based buffer overflow in the auth module that allows unauthenticated remote attackers to corrupt stack memory via SHA-512 digest responses. Attackers can send a SIP request with a Digest Authorization header carrying a 128-character response, overflowing 65-byte buffers in auth_check_response() and post_auth() to crash SIP worker processes.",
-      "exploited": [],
-      "references": [
-        "https://github.com/kamailio/kamailio/blob/6.1.6/src/modules/auth/api.c#L199-L204",
-        "https://github.com/kamailio/kamailio/blob/6.1.6/src/modules/auth/api.c#L271-L292",
-        "https://github.com/kamailio/kamailio/blob/6.1.6/src/modules/auth/auth_mod.c#L408-L412",
-        "https://github.com/kamailio/kamailio/commit/fac3c41652e6db9a4027554119c621c3bab27825",
-        "https://www.vulncheck.com/advisories/kamailio-6.1.0-through-6.1.6-stack-buffer-overflow-via-sha-512-digest-auth"
-      ],
-      "fetched": "2026-12-25T03:31:24Z"
-    },
-    {
-      "id": "cve:CVE-2026-159630",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-159630",
-      "status": "Received",
-      "published": "2026-12-25T03:18:12.710",
-      "last_modified": "2026-12-25T03:18:12.710",
-      "cvss": 8.7,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-770"
-      ],
-      "cpes": [],
-      "description": "@libp2p/kad-dht before 16.4.16 contains an allocation of resources without limits vulnerability that allows unauthenticated remote peers to exhaust memory by sending unbounded repeated protobuf fields. Attackers can send 4 MiB /ipfs/kad/1.0.0 messages packed with empty closer entries over several DHT streams to block the event loop and crash DHT server nodes.",
-      "exploited": [],
-      "references": [
-        "https://github.com/libp2p/js-libp2p/blob/kad-dht-v16.4.15/packages/kad-dht/src/message/dht.ts#L455-L485",
-        "https://github.com/libp2p/js-libp2p/blob/kad-dht-v16.4.15/packages/kad-dht/src/rpc/index.ts#L105-L135",
-        "https://github.com/libp2p/js-libp2p/commit/26ec841513a9bde716c08dd36996d5ffb4e81f7d",
-        "https://github.com/libp2p/js-libp2p/pull/3800",
-        "https://github.com/libp2p/js-libp2p/releases/tag/kad-dht-v16.4.16",
-        "https://www.vulncheck.com/advisories/libp2p-kad-dht-before-16.4.16-denial-of-service-via-unbounded-dht-rpc-message-fields"
-      ],
-      "fetched": "2026-12-25T03:31:24Z"
-    },
-    {
-      "id": "cve:CVE-2026-159635",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-159635",
-      "status": "Received",
-      "published": "2026-12-25T03:18:13.677",
-      "last_modified": "2026-12-25T03:18:13.677",
-      "cvss": 8.7,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-78"
-      ],
-      "cpes": [],
-      "description": "PGYER CodeFever before commit 2c86ec4 contains an OS command injection vulnerability in GitCommand::showTagCommit() that allows authenticated users with push permission to execute commands via unquoted tag names. Attackers can push a tag containing shell metacharacters and request the tagList API to run commands with the CodeFever application process privileges.",
-      "exploited": [],
-      "references": [
-        "https://github.com/PGYER/codefever/blob/8002c4a63428b9af3fd75fde3a0f30b46089d932/application/libraries/service/Git/Command.php#L34-L50",
-        "https://github.com/PGYER/codefever/blob/8002c4a63428b9af3fd75fde3a0f30b46089d932/application/models/repository_model.php#L1774-L1804",
-        "https://github.com/PGYER/codefever/commit/4afeffddf7bf11612380ad560f349f5c5aa5e9ea",
-        "https://github.com/PGYER/codefever/pull/232",
-        "https://www.vulncheck.com/advisories/pgyer-codefever-before-commit-2c86ec4-os-command-injection-via-pushed-tag-name"
-      ],
-      "fetched": "2026-12-25T03:31:24Z"
     },
     {
       "id": "cve:CVE-2026-159363",
@@ -1542,57 +1357,6 @@
       "fetched": "2026-12-26T02:31:16Z"
     },
     {
-      "id": "cve:CVE-2026-159645",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-159645",
-      "status": "Deferred",
-      "published": "2026-12-25T03:18:15.717",
-      "last_modified": "2026-12-25T03:18:15.880",
-      "cvss": 8.6,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-212"
-      ],
-      "cpes": [],
-      "description": "Huginn before 2026.12.25 contains an improper removal of sensitive information vulnerability in WebhookAgent#receive_web_request that copies Cookie and Authorization headers into event payloads. Authenticated attackers can create a GET-accepting WebhookAgent recording the Cookie header and lure an administrator to its URL, capturing their session cookie for account takeover.",
-      "exploited": [],
-      "references": [
-        "https://github.com/huginn/huginn/blob/v2026.12.21/app/models/agents/webhook_agent.rb#L72-L77",
-        "https://github.com/huginn/huginn/commit/04888d34a3325e28eaab4bfbc69a2165ceb90844",
-        "https://github.com/huginn/huginn/releases/tag/v2026.12.25",
-        "https://github.com/huginn/huginn/security/advisories/GHSA-4p82-qhhj-6f7p",
-        "https://www.vulncheck.com/advisories/huginn-before-2026.12.25-session-cookie-exposure-via-webhookagent-event-headers"
-      ],
-      "fetched": "2026-12-25T03:31:24Z"
-    },
-    {
-      "id": "cve:CVE-2026-159691",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-159691",
-      "status": "Received",
-      "published": "2026-12-25T03:18:17.127",
-      "last_modified": "2026-12-25T03:18:17.127",
-      "cvss": 8.6,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-863"
-      ],
-      "cpes": [],
-      "description": "Pages CMS through 2.1.8 contains an incorrect authorization vulnerability in the files route settings branch that only checks for a linked GitHub username via assertGithubIdentity(). Invited collaborators who link any GitHub account can read and write the .pages.yml configuration using the installation token to widen their content, media and action permissions.",
-      "exploited": [],
-      "references": [
-        "https://github.com/hunvreus/pagescms/blob/2.1.8/app/api/%5Bowner%5D/%5Brepo%5D/%5Bbranch%5D/files/%5Bpath%5D/route.ts#L183-L190",
-        "https://github.com/hunvreus/pagescms/blob/2.1.8/lib/authz-shared.ts#L7-L14",
-        "https://github.com/hunvreus/pagescms/releases/tag/3.0.0",
-        "https://www.vulncheck.com/advisories/pages-cms-through-2.1.8-incorrect-authorization-via-pages-yml-settings-file-access"
-      ],
-      "fetched": "2026-12-25T03:31:24Z"
-    },
-    {
       "id": "cve:CVE-2026-158620",
       "type": "cve",
       "source": "NVD",
@@ -1810,33 +1574,6 @@
       "fetched": "2026-12-26T02:31:16Z"
     },
     {
-      "id": "cve:CVE-2026-159631",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-159631",
-      "status": "Received",
-      "published": "2026-12-25T03:18:12.923",
-      "last_modified": "2026-12-25T03:18:12.923",
-      "cvss": 8.5,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-502"
-      ],
-      "cpes": [],
-      "description": "Robbyant lingbot-map from commit f9b3ae4 through commit 238d9d7 contains an insecure deserialization vulnerability that allows attackers to execute code via crafted checkpoint files. demo.py, demo_render/demo.py and benchmark/methods/lingbot_map.py call torch.load() with weights_only=False on the --model_path checkpoint, so a crafted pickle file runs code with the user's privileges.",
-      "exploited": [],
-      "references": [
-        "https://github.com/Robbyant/lingbot-map/blob/238d9d73725a60b38de36b305494a8464f73dbb6/benchmark/methods/lingbot_map.py#L130",
-        "https://github.com/Robbyant/lingbot-map/blob/238d9d73725a60b38de36b305494a8464f73dbb6/demo.py#L152-L154",
-        "https://github.com/Robbyant/lingbot-map/blob/238d9d73725a60b38de36b305494a8464f73dbb6/demo_render/demo.py#L115-L117",
-        "https://github.com/Robbyant/lingbot-map/issues/22",
-        "https://www.aeon.fun/security/advisories/lingbot-map-unsafe-checkpoint-loading",
-        "https://www.vulncheck.com/advisories/robbyant-lingbot-map-through-commit-238d9d7-insecure-deserialization-via-torch-load"
-      ],
-      "fetched": "2026-12-25T03:31:24Z"
-    },
-    {
       "id": "cve:CVE-2026-160106",
       "type": "cve",
       "source": "NVD",
@@ -1887,57 +1624,6 @@
         "https://www.vulncheck.com/advisories/cartography-0.77.0-before-0.146.0-improper-certificate-validation-in-bigfix-module"
       ],
       "fetched": "2026-12-26T02:31:16Z"
-    },
-    {
-      "id": "cve:CVE-2026-159632",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-159632",
-      "status": "Received",
-      "published": "2026-12-25T03:18:13.103",
-      "last_modified": "2026-12-25T03:18:13.103",
-      "cvss": 8.3,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:N/VA:N/SC:H/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-918"
-      ],
-      "cpes": [],
-      "description": "@yawlabs/fetch-mcp 0.3.0 before 0.7.1 contains a server-side request forgery vulnerability in httpRequest() and sendHop() that skips validation for literal-IP redirect hops. Attackers using prompt injection can redirect fetches to loopback, private, or cloud metadata addresses, exposing instance credentials and internal HTTP services.",
-      "exploited": [],
-      "references": [
-        "https://github.com/YawLabs/fetch-mcp/blob/v0.7.0/src/http.ts#L286-L303",
-        "https://github.com/YawLabs/fetch-mcp/blob/v0.7.0/src/http.ts#L389-L445",
-        "https://github.com/YawLabs/fetch-mcp/commit/12363b49dd874f0feeb9716ae310e46ed2e1c5f6",
-        "https://github.com/YawLabs/fetch-mcp/releases/tag/v0.7.1",
-        "https://github.com/YawLabs/fetch-mcp/security/advisories/GHSA-5rr2-84x3-mw4g",
-        "https://www.vulncheck.com/advisories/yawlabs-fetch-mcp-0.3.0-before-0.7.1-ssrf-via-literal-ip-redirect-targets"
-      ],
-      "fetched": "2026-12-25T03:31:24Z"
-    },
-    {
-      "id": "cve:CVE-2026-159622",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-159622",
-      "status": "Received",
-      "published": "2026-12-25T03:18:11.123",
-      "last_modified": "2026-12-25T03:18:11.123",
-      "cvss": 8.2,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-74"
-      ],
-      "cpes": [],
-      "description": "Docutils through 0.23.2 contains a TeX injection vulnerability in LaTeXTranslator.visit_reference() that allows attackers to inject TeX macros through insufficiently escaped external reference URIs. Attackers can supply reStructuredText with URIs containing unbalanced braces or ^^ notation to inject macros like \\input, embedding local files even with raw_enabled and file_insertion_enabled disabled.",
-      "exploited": [],
-      "references": [
-        "https://github.com/docutils/docutils/blob/26e7e32ebf03d2a98170aeb0f0a9d3762cb011c2/docutils/docutils/writers/latex2e/__init__.py#L2926-L2946",
-        "https://github.com/docutils/docutils/commit/7736f5a7cdf287b85204d5ffe50b141e97bf7448",
-        "https://www.vulncheck.com/advisories/docutils-through-0.23.2-tex-injection-via-latex-writer-external-link-uris"
-      ],
-      "fetched": "2026-12-25T03:31:24Z"
     },
     {
       "id": "cve:CVE-2026-136915",
@@ -2040,28 +1726,6 @@
         "https://web.mit.edu/kerberos/krb5-1.22/krb5-1.22.4.html"
       ],
       "fetched": "2026-12-25T23:31:16Z"
-    },
-    {
-      "id": "cve:CVE-2026-84726",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-84726",
-      "status": "Received",
-      "published": "2026-12-25T03:18:18.047",
-      "last_modified": "2026-12-25T03:18:18.047",
-      "cvss": 7.8,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-78"
-      ],
-      "cpes": [],
-      "description": "OS Command Injection Vulnerability in HA Monitor Option.\n\nThis issue affects HA Monitor Option: before 4.2.6.",
-      "exploited": [],
-      "references": [
-        "https://www.hitachi.co.jp/products/it/server/security/info/vulnerable/hitachi_sec_2026_213_en.html"
-      ],
-      "fetched": "2026-12-25T03:31:24Z"
     },
     {
       "id": "cve:CVE-2026-159543",
@@ -2170,57 +1834,6 @@
         "https://www.vulncheck.com/advisories/password-pusher-before-2.20.3-csrf-protection-bypass-via-json-request-format"
       ],
       "fetched": "2026-12-26T02:31:16Z"
-    },
-    {
-      "id": "cve:CVE-2026-159641",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-159641",
-      "status": "Received",
-      "published": "2026-12-25T03:18:14.940",
-      "last_modified": "2026-12-25T03:18:14.940",
-      "cvss": 7.6,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:P/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-942"
-      ],
-      "cpes": [],
-      "description": "Swing Music 2.0.0 before 3.1.0 contains a permissive CORS policy with credentials enabled and CSRF disabled for the JWT cookie, allowing account takeover via /auth/getpaircode. Attackers controlling a same-site origin can make a signed-in user's browser fetch a pairing code, then redeem it at /auth/pair for the user's tokens.",
-      "exploited": [],
-      "references": [
-        "https://github.com/swingmx/swingmusic/blob/v3.0.0/src/swingmusic/api/auth.py#L94-L130",
-        "https://github.com/swingmx/swingmusic/blob/v3.0.0/src/swingmusic/app_builder.py#L33-L56",
-        "https://github.com/swingmx/swingmusic/commit/14339d834a478b69766d19e065858c537b3c16b2",
-        "https://github.com/swingmx/swingmusic/releases/tag/v3.1.0",
-        "https://www.vulncheck.com/advisories/swing-music-2.0.0-before-3.1.0-account-takeover-via-cors-on-auth-getpaircode"
-      ],
-      "fetched": "2026-12-25T03:31:24Z"
-    },
-    {
-      "id": "cve:CVE-2026-159690",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-159690",
-      "status": "Received",
-      "published": "2026-12-25T03:18:16.930",
-      "last_modified": "2026-12-25T03:18:16.930",
-      "cvss": 7.6,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:L/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-22"
-      ],
-      "cpes": [],
-      "description": "Pages CMS through 2.1.8 contains a path traversal vulnerability in the files and rename route handlers that confine requests using a startsWith prefix check without a directory separator. Authenticated editors restricted to a folder such as content can read, create, update, rename and delete files in sibling folders sharing the prefix, such as content-private.",
-      "exploited": [],
-      "references": [
-        "https://github.com/hunvreus/pagescms/blob/2.1.8/app/api/%5Bowner%5D/%5Brepo%5D/%5Bbranch%5D/files/%5Bpath%5D/rename/route.ts#L71-L86",
-        "https://github.com/hunvreus/pagescms/blob/2.1.8/app/api/%5Bowner%5D/%5Brepo%5D/%5Bbranch%5D/files/%5Bpath%5D/route.ts#L64-L69",
-        "https://github.com/hunvreus/pagescms/releases/tag/3.0.0",
-        "https://www.vulncheck.com/advisories/pages-cms-through-2.1.8-path-traversal-via-content-path-prefix-check"
-      ],
-      "fetched": "2026-12-25T03:31:24Z"
     },
     {
       "id": "cve:CVE-2026-151949",
@@ -2403,32 +2016,6 @@
         "https://www.bravurasecurity.com/cve-2026-145749-and-cve-2026-145748-sign-out"
       ],
       "fetched": "2026-12-26T02:31:16Z"
-    },
-    {
-      "id": "cve:CVE-2026-159647",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-159647",
-      "status": "Deferred",
-      "published": "2026-12-25T03:18:16.123",
-      "last_modified": "2026-12-25T03:18:16.300",
-      "cvss": 7.4,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:L/UI:P/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-639"
-      ],
-      "cpes": [],
-      "description": "Huginn before 2026.12.25 contains an authorization bypass vulnerability in Agent#validate_service_ownership that allows authenticated users to bind Agents to nonexistent Service IDs without ownership checks. Attackers can save an Agent referencing an unused Service ID, and once a victim's private OAuth Service receives that ID, use the victim's token to read or publish data.",
-      "exploited": [],
-      "references": [
-        "https://github.com/huginn/huginn/blob/v2026.12.21/app/models/agent.rb#L326-L330",
-        "https://github.com/huginn/huginn/commit/f7d45c714366dfe7524d4a9ace21b329b702e31c",
-        "https://github.com/huginn/huginn/releases/tag/v2026.12.25",
-        "https://github.com/huginn/huginn/security/advisories/GHSA-xhjh-ggjr-qj4w",
-        "https://www.vulncheck.com/advisories/huginn-before-2026.12.25-authorization-bypass-via-dangling-agent-service-binding"
-      ],
-      "fetched": "2026-12-25T03:31:24Z"
     },
     {
       "id": "cve:CVE-2026-145749",
@@ -2729,110 +2316,6 @@
         "https://www.vulncheck.com/advisories/notte-before-1.10.43-path-traversal-via-content-disposition-filename-on-windows"
       ],
       "fetched": "2026-12-26T02:31:16Z"
-    },
-    {
-      "id": "cve:CVE-2026-159642",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-159642",
-      "status": "Received",
-      "published": "2026-12-25T03:18:15.127",
-      "last_modified": "2026-12-25T03:18:15.127",
-      "cvss": 7.1,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-863"
-      ],
-      "cpes": [],
-      "description": "GO Feature Flag relay proxy 1.46.0 before 1.59.1 contains an incorrect authorization vulnerability that allows API key holders to receive other flagsets' changes via a shared WebSocket notifier. Attackers with a valid key for one flagset can connect to /stream/v1/ws/flag/change or /ws/v1/flag/change to obtain other flagsets' targeting rules, variations, and metadata.",
-      "exploited": [],
-      "references": [
-        "https://github.com/thomaspoignant/go-feature-flag/blob/v1.58.1/cmd/relayproxy/main.go#L108",
-        "https://github.com/thomaspoignant/go-feature-flag/blob/v1.58.1/cmd/relayproxy/service/stream/websocket.go#L50-L70",
-        "https://github.com/thomaspoignant/go-feature-flag/commit/fde9eb8cb340ad8b7233bdc66a5bdafd6117acb3",
-        "https://github.com/thomaspoignant/go-feature-flag/releases/tag/v1.59.1",
-        "https://github.com/thomaspoignant/go-feature-flag/security/advisories/GHSA-6hh5-qxhx-6gjr",
-        "https://www.vulncheck.com/advisories/go-feature-flag-relay-proxy-1.46.0-before-1.59.1-cross-flagset-disclosure-via-websocket"
-      ],
-      "fetched": "2026-12-25T03:31:24Z"
-    },
-    {
-      "id": "cve:CVE-2026-159644",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-159644",
-      "status": "Deferred",
-      "published": "2026-12-25T03:18:15.517",
-      "last_modified": "2026-12-25T03:18:15.680",
-      "cvss": 7.1,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-73"
-      ],
-      "cpes": [],
-      "description": "Huginn before 2026.12.25 contains an external control of file path vulnerability in WebRequestConcern#faraday that allows authenticated users to write local files by abusing unrestricted redirect schemes. Attackers can configure an Agent to request a controlled server that redirects to a non-HTTP URL, causing the Typhoeus adapter to write files with Huginn process permissions.",
-      "exploited": [],
-      "references": [
-        "https://github.com/huginn/huginn/blob/v2026.12.21/app/concerns/web_request_concern.rb#L136-L166",
-        "https://github.com/huginn/huginn/commit/52800ebbb026e97444b2fa33dad95794f1ef0932",
-        "https://github.com/huginn/huginn/releases/tag/v2026.12.25",
-        "https://github.com/huginn/huginn/security/advisories/GHSA-jj7x-xggp-mh55",
-        "https://www.vulncheck.com/advisories/huginn-before-2026.12.25-arbitrary-file-write-via-http-redirect-to-non-http-scheme"
-      ],
-      "fetched": "2026-12-25T03:31:24Z"
-    },
-    {
-      "id": "cve:CVE-2026-159646",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-159646",
-      "status": "Deferred",
-      "published": "2026-12-25T03:18:15.917",
-      "last_modified": "2026-12-25T03:18:16.083",
-      "cvss": 7.1,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-639"
-      ],
-      "cpes": [],
-      "description": "Huginn before 2026.12.25 contains an authorization bypass vulnerability in LiquidInterpolatable#valid? that treats Agents as valid when a Liquid error interrupts ownership validation. Authenticated users can trigger a Liquid error in callbacks like PushbulletAgent#create_device to link other users' Agents or Scenarios, reading their events and controlling their Agents.",
-      "exploited": [],
-      "references": [
-        "https://github.com/huginn/huginn/blob/v2026.12.21/app/concerns/liquid_interpolatable.rb#L6-L10",
-        "https://github.com/huginn/huginn/blob/v2026.12.21/app/models/agents/pushbullet_agent.rb#L9",
-        "https://github.com/huginn/huginn/commit/f7d45c714366dfe7524d4a9ace21b329b702e31c",
-        "https://github.com/huginn/huginn/releases/tag/v2026.12.25",
-        "https://github.com/huginn/huginn/security/advisories/GHSA-9x8w-m65m-wjr7",
-        "https://www.vulncheck.com/advisories/huginn-before-2026.12.25-agent-ownership-check-bypass-via-liquid-error"
-      ],
-      "fetched": "2026-12-25T03:31:24Z"
-    },
-    {
-      "id": "cve:CVE-2026-159689",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-159689",
-      "status": "Received",
-      "published": "2026-12-25T03:18:16.743",
-      "last_modified": "2026-12-25T03:18:16.743",
-      "cvss": 7.1,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-863"
-      ],
-      "cpes": [],
-      "description": "Pages CMS through 2.1.8 contains an incorrect authorization vulnerability in the actions route POST handler that allows authenticated editors to dispatch arbitrary GitHub Actions workflows. Attackers can supply any workflow name, ref and inputs, which are passed to createWorkflowDispatch with the GitHub App installation token, bypassing the .pages.yml action restrictions.",
-      "exploited": [],
-      "references": [
-        "https://github.com/hunvreus/pagescms/blob/2.1.8/app/api/%5Bowner%5D/%5Brepo%5D/%5Bbranch%5D/actions/route.ts#L344-L432",
-        "https://github.com/hunvreus/pagescms/releases/tag/3.0.0",
-        "https://www.vulncheck.com/advisories/pages-cms-through-2.1.8-incorrect-authorization-via-actions-workflow-dispatch-route"
-      ],
-      "fetched": "2026-12-25T03:31:24Z"
     },
     {
       "id": "cve:CVE-2026-157056",
@@ -3238,32 +2721,6 @@
       "fetched": "2026-12-25T16:31:20Z"
     },
     {
-      "id": "cve:CVE-2026-159636",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-159636",
-      "status": "Received",
-      "published": "2026-12-25T03:18:13.860",
-      "last_modified": "2026-12-25T03:18:13.860",
-      "cvss": 7.0,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:N/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-269"
-      ],
-      "cpes": [],
-      "description": "PGYER CodeFever before commit 68466e4 contains a privilege escalation vulnerability that allows authenticated Maintainers to assign themselves the Owner role via changeMemberRole handlers. Attackers can submit the Owner roleID for their own account in repository.php or group.php APIs to perform owner-only actions like deleting repositories or groups.",
-      "exploited": [],
-      "references": [
-        "https://github.com/PGYER/codefever/blob/2c86ec424bd71b6fb6de755e84c2d0566355c2ff/application/controllers/api/group.php#L318-L355",
-        "https://github.com/PGYER/codefever/blob/2c86ec424bd71b6fb6de755e84c2d0566355c2ff/application/controllers/api/repository.php#L425-L462",
-        "https://github.com/PGYER/codefever/commit/90a33e9b06354ab3d1c86c270bed35288d78d30b",
-        "https://github.com/PGYER/codefever/pull/234",
-        "https://www.vulncheck.com/advisories/pgyer-codefever-before-commit-68466e4-privilege-escalation-via-changememberrole-roleid"
-      ],
-      "fetched": "2026-12-25T03:31:24Z"
-    },
-    {
       "id": "cve:CVE-2026-160028",
       "type": "cve",
       "source": "NVD",
@@ -3314,7 +2771,7 @@
   ],
   "counts": {
     "news": 18,
-    "cve": 124,
+    "cve": 103,
     "osv": 1
   },
   "briefings": []
