@@ -312,5 +312,223 @@
     "exploited": [],
     "tags": [],
     "fetched": "2026-12-26T18:01:27Z"
+  },
+  {
+    "id": "cve:CVE-2026-156685",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-156685",
+    "status": "Received",
+    "published": "2026-12-26T18:18:58.910",
+    "last_modified": "2026-12-26T18:18:58.910",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-639"
+    ],
+    "cpes": [],
+    "description": "Joomla Extension - joomsky.com - Missing ownership check when saving resume sections in JS Jobs extension 1.0.0-1.5.9 - The resume save task stored and removed sections of the resume id submitted with the request without an ownership check for unauthenticated users. Unauthenticated users can change and delete resume data of other users. The issue is fixed in version 1.6.0.",
+    "exploited": [],
+    "references": [
+      "https://www.joomsky.com/products/js-jobs.html"
+    ],
+    "fetched": "2026-12-26T18:31:20Z"
+  },
+  {
+    "id": "cve:CVE-2026-156687",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-156687",
+    "status": "Received",
+    "published": "2026-12-26T18:18:59.027",
+    "last_modified": "2026-12-26T18:18:59.027",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-89"
+    ],
+    "cpes": [],
+    "description": "Joomla Extension - joomsky.com - SQL injection in saved job searches in JS Jobs extension 1.0.0-1.5.9 - The duration, latitude, longitude and radius values of a saved job search were inserted into the job list query without sanitization. Registered users can execute arbitrary SQL statements. The issue is fixed in version 1.6.0.",
+    "exploited": [],
+    "references": [
+      "https://www.joomsky.com/products/js-jobs.html"
+    ],
+    "fetched": "2026-12-26T18:31:20Z"
+  },
+  {
+    "id": "cve:CVE-2026-156691",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-156691",
+    "status": "Received",
+    "published": "2026-12-26T18:18:59.147",
+    "last_modified": "2026-12-26T18:18:59.147",
+    "cvss": 9.2,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-89"
+    ],
+    "cpes": [],
+    "description": "Joomla Extension - joomsky.com - Unauthenticated SQL injection in custom job field filters on PHP below 8.1 in JS Jobs extension 1.0.0-1.5.9 - Values of checkbox and multi-select custom job fields were inserted into the job list query with HTML escaping only, which does not escape single quotes on PHP versions below 8.1. On such sites with a published field of that type, unauthenticated users can execute arbitrary SQL statements. The issue is fixed in version 1.6.0.",
+    "exploited": [],
+    "references": [
+      "https://www.joomsky.com/products/js-jobs.html"
+    ],
+    "fetched": "2026-12-26T18:31:20Z"
+  },
+  {
+    "id": "cve:CVE-2026-156700",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-156700",
+    "status": "Received",
+    "published": "2026-12-26T18:18:59.383",
+    "last_modified": "2026-12-26T18:18:59.383",
+    "cvss": 8.3,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-639"
+    ],
+    "cpes": [],
+    "description": "Joomla Extension - hikashop.com - Customer account takeover through the PayPal Checkout express flow in HikaShop extension 1.0.0-6.8.5 - After an express payment, the PayPal Checkout payment plugin looked up the shop customer by the e-mail address of the PayPal account and preferred a registered customer over a guest record, storing that customer in the session of the visitor. With an express button enabled, unauthenticated users who pay with a PayPal account carrying the e-mail address of a registered customer are treated as that customer for the rest of the session and can access the orders and saved addresses of that customer. The issue is fixed in version 6.8.6.",
+    "exploited": [],
+    "references": [
+      "https://www.hikashop.com/",
+      "https://www.hikashop.com/blog/hikashop-6-8-6"
+    ],
+    "fetched": "2026-12-26T18:31:20Z"
+  },
+  {
+    "id": "cve:CVE-2026-157922",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-157922",
+    "status": "Received",
+    "published": "2026-12-26T18:18:59.620",
+    "last_modified": "2026-12-26T18:18:59.620",
+    "cvss": 8.6,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-862"
+    ],
+    "cpes": [],
+    "description": "Joomla Extension - hikashop.com - Privilege escalation to Super User through mass actions in HikaShop extension 1.0.0-6.8.5 - Mass actions did not check the permissions of the user running them or the selected user group, and the group value was used in a database query without being cast to a number. Backend users who can run mass actions can add arbitrary users, including themselves, to a Super User group or replace the groups of a Super User. The issue is fixed in version 6.8.6.",
+    "exploited": [],
+    "references": [
+      "https://www.hikashop.com/",
+      "https://www.hikashop.com/blog/hikashop-6-8-6"
+    ],
+    "fetched": "2026-12-26T18:31:20Z"
+  },
+  {
+    "id": "cve:CVE-2026-160329",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-160329",
+    "status": "Received",
+    "published": "2026-12-26T18:19:00.053",
+    "last_modified": "2026-12-26T18:19:00.053",
+    "cvss": 7.1,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-1336"
+    ],
+    "cpes": [],
+    "description": "Django-CRM through 3.1.1 contains a server-side template injection vulnerability in signature_preview() that renders user-written signature text as a Django template with request context. Authenticated managers can save signatures with template tags traversing request.user relations to read group members' password hashes and plaintext SMTP/IMAP passwords, including superusers.",
+    "exploited": [],
+    "references": [
+      "https://github.com/DjangoCRM/django-crm",
+      "https://github.com/DjangoCRM/django-crm/blob/v3.1.1/massmail/views/signature_previews.py#L13-L50",
+      "https://github.com/DjangoCRM/django-crm/pull/595",
+      "https://www.vulncheck.com/advisories/django-crm-through-3.1.1-server-side-template-injection-via-signature-preview"
+    ],
+    "fetched": "2026-12-26T18:31:20Z"
+  },
+  {
+    "id": "cve:CVE-2026-160330",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-160330",
+    "status": "Deferred",
+    "published": "2026-12-26T18:19:00.237",
+    "last_modified": "2026-12-26T18:19:00.397",
+    "cvss": 7.1,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-22"
+    ],
+    "cpes": [],
+    "description": "Halo before 2.27.2 contains a path traversal vulnerability in spec.template handling that allows post authors to render uploaded attachments as Thymeleaf templates. Attackers can set spec.template to a relative path pointing at an uploaded HTML attachment, evaluating server-side expressions that expose environment and system properties to visitors.",
+    "exploited": [],
+    "references": [
+      "https://github.com/halo-dev/halo/blob/v2.27.1/application/src/main/java/run/halo/app/theme/DefaultViewNameResolver.java#L37-L39",
+      "https://github.com/halo-dev/halo/commit/4c5f8bbe929aac636341cf19078697e9459440f8",
+      "https://github.com/halo-dev/halo/pull/10435",
+      "https://github.com/halo-dev/halo/releases/tag/v2.27.2",
+      "https://github.com/halo-dev/halo/security/advisories/GHSA-22fw-rw7p-p662",
+      "https://www.vulncheck.com/advisories/halo-before-2.27.2-path-traversal-via-post-spec-template"
+    ],
+    "fetched": "2026-12-26T18:31:20Z"
+  },
+  {
+    "id": "cve:CVE-2026-160332",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-160332",
+    "status": "Deferred",
+    "published": "2026-12-26T18:19:00.657",
+    "last_modified": "2026-12-26T18:19:00.810",
+    "cvss": 7.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-346"
+    ],
+    "cpes": [],
+    "description": "Dozzle before 11.6.0 fails to validate the Host header, allowing remote attackers to reach the container exec websocket through DNS rebinding in no-authentication mode. A victim visiting a malicious page lets attackers read /api/events/stream and, with --enable-shell, run commands in containers via /api/hosts/{host}/containers/{id}/exec.",
+    "exploited": [],
+    "references": [
+      "https://github.com/amir20/dozzle/blob/v11.5.0/internal/web/terminal.go#L22-L31",
+      "https://github.com/amir20/dozzle/commit/3ae062cd19a7a2493611fa9f1c8cb5113082247b",
+      "https://github.com/amir20/dozzle/releases/tag/v11.6.0",
+      "https://github.com/amir20/dozzle/security/advisories/GHSA-6f2q-5c5x-6f4v",
+      "https://www.vulncheck.com/advisories/dozzle-before-11.6.0-dns-rebinding-via-missing-host-header-validation"
+    ],
+    "fetched": "2026-12-26T18:31:20Z"
+  },
+  {
+    "id": "cve:CVE-2026-160333",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-160333",
+    "status": "Deferred",
+    "published": "2026-12-26T18:19:00.853",
+    "last_modified": "2026-12-26T18:19:01.033",
+    "cvss": 7.2,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:L/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-352"
+    ],
+    "cpes": [],
+    "description": "Dozzle before 11.6.0 contains a cross-site request forgery vulnerability that allows remote attackers to create webhook dispatchers and notification rules by sending text/plain no-cors POSTs. Attackers can plant persistent rules exfiltrating all container logs and metadata to their server, and stop or remove containers when actions are enabled.",
+    "exploited": [],
+    "references": [
+      "https://github.com/amir20/dozzle/blob/v11.5.0/internal/web/notifications.go#L283-L285",
+      "https://github.com/amir20/dozzle/blob/v11.5.0/internal/web/notifications.go#L449-L451",
+      "https://github.com/amir20/dozzle/commit/1b4efba27c4ceacb604bfc4ca97b58698d6aca4d",
+      "https://github.com/amir20/dozzle/commit/3810836c4ebc0a50f28fdedb48614945d3f71d97",
+      "https://github.com/amir20/dozzle/releases/tag/v11.6.0",
+      "https://github.com/amir20/dozzle/security/advisories/GHSA-xj58-3p3q-g3j8",
+      "https://www.vulncheck.com/advisories/dozzle-before-11.6.0-cross-site-request-forgery-via-notification-and-container-action-routes"
+    ],
+    "fetched": "2026-12-26T18:31:20Z"
   }
 ]
