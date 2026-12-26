@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-26T12:16:17Z",
+  "generated": "2026-12-26T12:31:20Z",
   "window_hours": 24,
   "news": [
     {
@@ -246,6 +246,28 @@
       "fetched": "2026-12-26T01:31:11Z"
     },
     {
+      "id": "cve:CVE-2026-160191",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-160191",
+      "status": "Received",
+      "published": "2026-12-26T12:18:31.300",
+      "last_modified": "2026-12-26T12:18:31.300",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-321"
+      ],
+      "cpes": [],
+      "description": "Use of hard-coded cryptographic key vulnerability in PruvaSoft Apinizer API GW allows Authentication Bypass.\n\nThis issue affects Apinizer API GW: before 2027.01.02.",
+      "exploited": [],
+      "references": [
+        "https://siberguvenlik.gov.tr/guvenlik-bildirimleri/detay/tr-26-1820"
+      ],
+      "fetched": "2026-12-26T12:31:20Z"
+    },
+    {
       "id": "cve:CVE-2026-108172",
       "type": "cve",
       "source": "NVD",
@@ -325,6 +347,28 @@
         "https://www.vulncheck.com/advisories/oco-server-before-1.3.0-incorrect-authorization-via-createdeploymentrule-and-editdeploymentrule"
       ],
       "fetched": "2026-12-26T02:31:16Z"
+    },
+    {
+      "id": "cve:CVE-2026-160190",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-160190",
+      "status": "Received",
+      "published": "2026-12-26T12:18:31.133",
+      "last_modified": "2026-12-26T12:18:31.133",
+      "cvss": 9.4,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:L",
+      "cwe": [
+        "CWE-306"
+      ],
+      "cpes": [],
+      "description": "Missing authentication for critical function vulnerability in PruvaSoft Apinizer API GW allows Authentication Bypass.\n\nThis issue affects Apinizer API GW: before 2027.01.02.",
+      "exploited": [],
+      "references": [
+        "https://siberguvenlik.gov.tr/guvenlik-bildirimleri/detay/tr-26-1820"
+      ],
+      "fetched": "2026-12-26T12:31:20Z"
     },
     {
       "id": "cve:CVE-2026-112890",
@@ -553,6 +597,28 @@
         "https://www.translate5.net/en/resources#changelog"
       ],
       "fetched": "2026-12-26T06:31:18Z"
+    },
+    {
+      "id": "cve:CVE-2026-160189",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-160189",
+      "status": "Received",
+      "published": "2026-12-26T12:18:30.337",
+      "last_modified": "2026-12-26T12:18:30.337",
+      "cvss": 9.1,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+      "cwe": [
+        "CWE-347"
+      ],
+      "cpes": [],
+      "description": "Improper verification of cryptographic signature vulnerability in PruvaSoft Apinizer API GW allows Authentication Bypass.\n\nThis issue affects Apinizer API GW: before 2027.01.02.",
+      "exploited": [],
+      "references": [
+        "https://siberguvenlik.gov.tr/guvenlik-bildirimleri/detay/tr-26-1820"
+      ],
+      "fetched": "2026-12-26T12:31:20Z"
     },
     {
       "id": "cve:CVE-2026-111796",
@@ -2765,7 +2831,7 @@
   ],
   "counts": {
     "news": 14,
-    "cve": 106,
+    "cve": 109,
     "osv": 1
   },
   "briefings": []
