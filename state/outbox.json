@@ -294,5 +294,73 @@
       "https://www.haivision.com/products/streamhub-receiver-decoder/"
     ],
     "fetched": "2026-12-26T00:31:13Z"
+  },
+  {
+    "id": "cve:CVE-2026-103052",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-103052",
+    "status": "Received",
+    "published": "2026-12-26T01:18:00.263",
+    "last_modified": "2026-12-26T01:18:00.263",
+    "cvss": 9.8,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-290"
+    ],
+    "cpes": [],
+    "description": "In RSA Authentication Manager before 8.9 P4, there is an unauthenticated remote code execution chain in the CT-KIP web service, a related issue to CVE-2026-90436. (CT-KIP is RSA's protocol for provisioning SecurID token material to end-user clients, and thus the ctkip-ws service is designed to face untrusted networks and requires no authentication by design.) The fixed versions are 8.9 P4, 8.8 P5, and 8.7 SP2 P8.",
+    "exploited": [],
+    "references": [
+      "https://community.rsa.com/s/article/RSA-2026-21-Critical-Security-Update-for-RSA-Authentication-Manager",
+      "https://community.rsa.com/s/article/RSA-Authentication-Manager-Patch-Updates"
+    ],
+    "fetched": "2026-12-26T01:31:11Z"
+  },
+  {
+    "id": "cve:CVE-2026-109079",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-109079",
+    "status": "Received",
+    "published": "2026-12-26T01:18:00.457",
+    "last_modified": "2026-12-26T01:18:00.457",
+    "cvss": 7.1,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:L",
+    "cwe": [
+      "CWE-749"
+    ],
+    "cpes": [],
+    "description": "Samsung Magician 8.1 through 9.0.1 improperly exposes privileged IPC functionality to untrusted web content, which may allow remote code execution with the privileges of the application following user interaction.",
+    "exploited": [],
+    "references": [
+      "https://semiconductor.samsung.com/support/quality-support/product-security-updates/"
+    ],
+    "fetched": "2026-12-26T01:31:11Z"
+  },
+  {
+    "id": "cve:CVE-2026-111796",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-111796",
+    "status": "Deferred",
+    "published": "2026-12-26T01:18:00.840",
+    "last_modified": "2026-12-26T01:18:00.997",
+    "cvss": 8.9,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:H/I:H/A:L",
+    "cwe": [
+      "CWE-79"
+    ],
+    "cpes": [],
+    "description": "SPIP 4.4.25 contains an unauthenticated stored (persistent) cross-site scripting (XSS) vulnerability in its forum component. The forum message \"site reference URL\" field (url_site) is not validated against a URL-scheme allowlist, so an anonymous visitor can submit a public forum post whose reference link uses the javascript: scheme. The stored value is rendered inside an HTML anchor href both on the public forum thread and in the private administration/moderation interface; when a visitor or an administrator clicks the link, attacker-controlled JavaScript executes in their browser session, enabling theft of the administrator session and actions performed with administrator privileges.",
+    "exploited": [],
+    "references": [
+      "https://files.spip.net/spip/archives/spip-v4.4.25.zip",
+      "https://offsec1337.com/posts/CVE-2026-111796-PoC.html"
+    ],
+    "fetched": "2026-12-26T01:31:11Z"
   }
 ]
