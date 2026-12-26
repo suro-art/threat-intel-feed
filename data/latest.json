@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-26T09:31:19Z",
+  "generated": "2026-12-26T09:46:00Z",
   "window_hours": 24,
   "news": [
     {
@@ -15,16 +15,16 @@
       "fetched": "2026-12-26T07:01:27Z"
     },
     {
-      "id": "news:9b41399e92353e55",
+      "id": "news:e2f7fc1710f01712",
       "type": "news",
-      "source": "Kevin Beaumont (Mastodon)",
-      "title": "Merry Christmas!",
-      "url": "https://cyberplace.social/@GossiTheDog/117846193258224811",
-      "published": "2026-12-25T09:16:44Z",
-      "summary": "Merry Christmas!",
+      "source": "The Hacker News",
+      "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+      "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+      "published": "2026-12-26T08:47:44Z",
+      "summary": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers. The incident, which it detected on December 10, 2026, allowed unknown attackers to steal certain payment transaction data, including card details. In a small number of cases, the breach also led",
       "exploited": [],
       "tags": [],
-      "fetched": "2026-12-25T09:31:35Z"
+      "fetched": "2026-12-26T09:46:00Z"
     },
     {
       "id": "news:1a034c3c76a420e8",
@@ -1088,28 +1088,6 @@
       "fetched": "2026-12-26T04:31:29Z"
     },
     {
-      "id": "cve:CVE-2026-94234",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-94234",
-      "status": "Received",
-      "published": "2026-12-25T09:18:02.433",
-      "last_modified": "2026-12-25T09:18:02.433",
-      "cvss": 8.7,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:A/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-305"
-      ],
-      "cpes": [],
-      "description": "The EMMA APP has an identity authentication bypass vulnerability. Successful exploitation of this vulnerability may allow an attacker to change the password without authentication.",
-      "exploited": [],
-      "references": [
-        "https://securitybulletin.huawei.com/digitalpower/cn/sa/detail/huawei-sa-EIABViSHP-14780399"
-      ],
-      "fetched": "2026-12-25T09:31:35Z"
-    },
-    {
       "id": "cve:CVE-2022-51037",
       "type": "cve",
       "source": "NVD",
@@ -1766,62 +1744,6 @@
         "https://raw.githubusercontent.com/input-leap/input-leap/v3.0.3/src/lib/ipc/IpcServer.cpp"
       ],
       "fetched": "2026-12-26T05:31:30Z"
-    },
-    {
-      "id": "cve:CVE-2026-159543",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-159543",
-      "status": "Deferred",
-      "published": "2026-12-25T09:18:00.707",
-      "last_modified": "2026-12-25T09:18:00.930",
-      "cvss": 7.7,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-404",
-        "CWE-674"
-      ],
-      "cpes": [],
-      "description": "A vulnerability was determined in D-Link DIR-1260 4.0.1. Affected by this issue is some unknown functionality of the component anweb. This manipulation causes uncontrolled recursion. The attack may be initiated remotely. The exploit has been publicly disclosed and may be utilized.",
-      "exploited": [],
-      "references": [
-        "https://github.com/Xuan-crane/IoT-CVE-Records/tree/main/D-Link/55-dlink-dir1260-dos-jsonrpc-recursion",
-        "https://vuldb.com/cve/CVE-2026-159543",
-        "https://vuldb.com/submit/1159396",
-        "https://vuldb.com/vuln/465104",
-        "https://vuldb.com/vuln/465104/cti",
-        "https://www.dlink.com/"
-      ],
-      "fetched": "2026-12-25T09:31:35Z"
-    },
-    {
-      "id": "cve:CVE-2026-159545",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-159545",
-      "status": "Deferred",
-      "published": "2026-12-25T09:18:01.247",
-      "last_modified": "2026-12-25T09:18:01.523",
-      "cvss": 7.7,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-404",
-        "CWE-407"
-      ],
-      "cpes": [],
-      "description": "A security flaw has been discovered in D-Link DIR-X3000Z 1.0.3.250716. This vulnerability affects the function urldecode of the file /cgi-bin/backup of the component BusyBox. Performing a manipulation results in inefficient algorithmic complexity. Remote exploitation of the attack is possible. The exploit has been released to the public and may be used for attacks.",
-      "exploited": [],
-      "references": [
-        "https://github.com/Xuan-crane/IoT-CVE-Records/tree/main/D-Link/65-d-link-dir-x3000z-dos-backup-sid",
-        "https://vuldb.com/cve/CVE-2026-159545",
-        "https://vuldb.com/submit/1159398",
-        "https://vuldb.com/vuln/465106",
-        "https://vuldb.com/vuln/465106/cti",
-        "https://www.dlink.com/"
-      ],
-      "fetched": "2026-12-25T09:31:35Z"
     },
     {
       "id": "cve:CVE-2026-159657",
@@ -2921,7 +2843,7 @@
   ],
   "counts": {
     "news": 16,
-    "cve": 110,
+    "cve": 107,
     "osv": 1
   },
   "briefings": []
