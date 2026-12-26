@@ -389,5 +389,74 @@
       "https://patchstack.com/database/wordpress/plugin/wc-vendors/vulnerability/wordpress-wc-vendors-marketplace-plugin-2-7-4-2-cross-site-scripting-xss-vulnerability?_s_id=cve"
     ],
     "fetched": "2026-12-26T10:31:21Z"
+  },
+  {
+    "id": "cve:CVE-2026-105063",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-105063",
+    "status": "Deferred",
+    "published": "2026-12-26T11:17:25.473",
+    "last_modified": "2026-12-26T11:17:26.500",
+    "cvss": 7.1,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:L",
+    "cwe": [
+      "CWE-79"
+    ],
+    "cpes": [],
+    "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in yalla ya! Simple Payment simple-payment allows Stored XSS.This issue affects Simple Payment: from n/a before 2.5.25.",
+    "exploited": [],
+    "references": [
+      "https://patchstack.com/database/wordpress/plugin/simple-payment/vulnerability/wordpress-simple-payment-plugin-2-5-25-cross-site-scripting-xss-vulnerability-2?_s_id=cve"
+    ],
+    "fetched": "2026-12-26T11:31:15Z"
+  },
+  {
+    "id": "cve:CVE-2026-156663",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-156663",
+    "status": "Received",
+    "published": "2026-12-26T11:17:26.580",
+    "last_modified": "2026-12-26T11:17:26.580",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-1284"
+    ],
+    "cpes": [],
+    "description": "Improper Validation of Specified Quantity in Input (CWE-1284) in go-parsesyslog, in rfc5424/rfc5424.go, from 0.3.0 before 0.3.2. A party that supplies an RFC 5425 octet counted frame whose declared length is shorter than the frame's own header stops the parsing goroutine with a runtime panic. The RFC 5425 transport frames a syslog message as a decimal octet count, a space, and the message. ParseReader reads that count into wantLength through parseMessageLength(), which also subtracts the count field and its separating space from the running byte counter r.len. The parser then reads the priority, the protocol version, the timestamp, the hostname, the application name, the process id, the message id and the structured data, and r.len grows by the bytes each part consumes. No step between the count and the body read compares r.len against wantLength. ParseReader allocates the body with md := make([]byte, wantLength-r.len). Where the header consumed more bytes than the frame declared, that expression is negative and the Go runtime stops the goroutine with runtime error: makeslice: len out of range. ParseString calls ParseReader and reaches the same line. A panic ends the process where the calling code does not recover it. ParseReader takes an io.Reader, and the README names a network socket among the sources, alongside standard input and a file. The panic reproduces on 0.3.0 and 0.3.1 with the frame 4 <34>1 2025-10-21T15:30:00Z h a p m - xyz, which declares four octets and carries forty.",
+    "exploited": [],
+    "references": [
+      "https://github.com/wneessen/go-parsesyslog/commit/155713fe3512aff0927d6530051bf3b745684d68",
+      "https://github.com/wneessen/go-parsesyslog/releases/tag/v0.3.2",
+      "https://github.com/wneessen/go-parsesyslog/security/advisories/GHSA-w4w6-f6hq-g324",
+      "https://secur0.com/en/cna/cve-list/cve-2026-156663-go-parsesyslog-rfc5424-declared-length-parser-panic"
+    ],
+    "fetched": "2026-12-26T11:31:15Z"
+  },
+  {
+    "id": "cve:CVE-2026-157195",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-157195",
+    "status": "Deferred",
+    "published": "2026-12-26T11:17:26.780",
+    "last_modified": "2026-12-26T11:17:26.937",
+    "cvss": 7.1,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:L",
+    "cwe": [
+      "CWE-79"
+    ],
+    "cpes": [],
+    "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Stiofan UsersWP userswp allows Stored XSS.This issue affects UsersWP: from n/a before 1.2.88.",
+    "exploited": [],
+    "references": [
+      "https://patchstack.com/database/wordpress/plugin/userswp/vulnerability/wordpress-userswp-plugin-1-2-88-cross-site-scripting-xss-vulnerability?_s_id=cve"
+    ],
+    "fetched": "2026-12-26T11:31:15Z"
   }
 ]
