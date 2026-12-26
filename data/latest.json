@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-26T04:15:56Z",
+  "generated": "2026-12-26T04:31:29Z",
   "window_hours": 24,
   "news": [
     {
@@ -453,6 +453,32 @@
         "https://www.vulncheck.com/advisories/opensign-before-3.3.1-account-takeover-via-client-writable-defaultdata-otp-codes"
       ],
       "fetched": "2026-12-26T02:31:16Z"
+    },
+    {
+      "id": "cve:CVE-2026-160131",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-160131",
+      "status": "Received",
+      "published": "2026-12-26T04:18:14.210",
+      "last_modified": "2026-12-26T04:18:14.210",
+      "cvss": 9.3,
+      "severity": "CRITICAL",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-78"
+      ],
+      "cpes": [],
+      "description": "@smenikdov/libreoffice-convert before 1.0.6 contains an OS command injection vulnerability in convertWordFiles() that allows attackers to execute commands via unquoted outputDir and weakly validated extOutput arguments. Attackers who influence the output directory or format can inject shell metacharacters such as semicolons into the soffice command run by execSync(), executing commands as the Node.js process.",
+      "exploited": [],
+      "references": [
+        "https://gist.github.com/VanyaCherneha/66e906dcbfd15e8b9ada615a20f0e583#file-writeup-smenikdov-libreoffice-convert-md",
+        "https://github.com/smenikdov/libreoffice-convert/blob/v1.0.5/index.ts#L10-L21",
+        "https://github.com/smenikdov/libreoffice-convert/commit/87a69ce100c0ce14915982ada0931fa441232a9a",
+        "https://github.com/smenikdov/libreoffice-convert/releases/tag/v1.0.6",
+        "https://www.vulncheck.com/advisories/smenikdov-libreoffice-convert-before-1.0.6-os-command-injection-via-convertwordfiles"
+      ],
+      "fetched": "2026-12-26T04:31:29Z"
     },
     {
       "id": "cve:CVE-2026-113346",
@@ -982,6 +1008,86 @@
         "https://www.vulncheck.com/advisories/inverz-shield-0.2.0-before-0.4.1-redos-via-xml-external-entity-check"
       ],
       "fetched": "2026-12-26T02:31:16Z"
+    },
+    {
+      "id": "cve:CVE-2026-160127",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-160127",
+      "status": "Received",
+      "published": "2026-12-26T04:18:13.650",
+      "last_modified": "2026-12-26T04:18:13.650",
+      "cvss": 8.7,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-862"
+      ],
+      "cpes": [],
+      "description": "wvp-GB28181-pro through v2.7.4-20260107 contains a missing authorization vulnerability in UserApiKeyController that allows authenticated non-administrators to mint or read API keys. Attackers can call the add or userApiKeys handlers to create a non-expiring key for userId 1 or list all keys, gaining administrator access.",
+      "exploited": [],
+      "references": [
+        "https://github.com/648540858/wvp-GB28181-pro/blob/v2.7.4-20260107/src/main/java/com/genersoft/iot/vmp/storager/dao/UserApiKeyMapper.java#L56-L57",
+        "https://github.com/648540858/wvp-GB28181-pro/blob/v2.7.4-20260107/src/main/java/com/genersoft/iot/vmp/vmanager/user/UserApiKeyController.java#L111-L118",
+        "https://github.com/648540858/wvp-GB28181-pro/blob/v2.7.4-20260107/src/main/java/com/genersoft/iot/vmp/vmanager/user/UserApiKeyController.java#L46-L101",
+        "https://github.com/648540858/wvp-GB28181-pro/commit/6aa658cdabd9782a8ef3769c2db5d12b471a2fc7",
+        "https://github.com/648540858/wvp-GB28181-pro/issues/2253",
+        "https://hackmd.io/@hieuPenguinnn/wvp-gb28181-userapikey-add-missing-authz-privilege-escalation",
+        "https://www.vulncheck.com/advisories/wvp-gb28181-pro-through-2.7.4-20260107-privilege-escalation-via-userapikeycontroller"
+      ],
+      "fetched": "2026-12-26T04:31:29Z"
+    },
+    {
+      "id": "cve:CVE-2026-160128",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-160128",
+      "status": "Received",
+      "published": "2026-12-26T04:18:13.837",
+      "last_modified": "2026-12-26T04:18:13.837",
+      "cvss": 8.7,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-770"
+      ],
+      "cpes": [],
+      "description": "llm-d-router 0.4.0 through 1.1.0 contains an allocation of resources without limits vulnerability in pd-sidecar that allows unauthenticated attackers to exhaust memory via unbounded prefill response buffering. Attackers can send long prompts with prompt_logprobs so bufferedResponseWriter and json.Unmarshal consume gigabytes, getting the sidecar pod OOM-killed and failing routed requests.",
+      "exploited": [],
+      "references": [
+        "https://github.com/llm-d/llm-d-router/blob/v1.1.0/pkg/common/request/tokens.go#L62-L89",
+        "https://github.com/llm-d/llm-d-router/blob/v1.1.0/pkg/sidecar/proxy/connector_nixlv2.go#L124-L152",
+        "https://github.com/llm-d/llm-d-router/blob/v1.1.0/pkg/sidecar/proxy/status_response_writer.go#L36-L62",
+        "https://github.com/llm-d/llm-d-router/commit/4045091a8686bfaa6e03f09335b6849d94069b92",
+        "https://github.com/llm-d/llm-d-router/pull/5295",
+        "https://www.vulncheck.com/advisories/llm-d-router-0.4.0-through-1.1.0-memory-exhaustion-via-pd-sidecar-prefill-buffering"
+      ],
+      "fetched": "2026-12-26T04:31:29Z"
+    },
+    {
+      "id": "cve:CVE-2026-160132",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-160132",
+      "status": "Received",
+      "published": "2026-12-26T04:18:14.387",
+      "last_modified": "2026-12-26T04:18:14.387",
+      "cvss": 8.7,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-407"
+      ],
+      "cpes": [],
+      "description": "css-select through 7.0.0 contains an inefficient algorithmic complexity vulnerability in the sibling() matcher in src/general.ts that re-evaluates preceding siblings without caching results. Attackers supplying HTML to applications using selectAll or selectOne with chained general sibling selectors can send flat element lists, causing cubic matching work that blocks the Node.js event loop.",
+      "exploited": [],
+      "references": [
+        "https://github.com/fb55/css-select/blob/v7.0.0/src/general.ts#L163-L178",
+        "https://github.com/fb55/css-select/issues/1994",
+        "https://github.com/fb55/css-select/pull/1995",
+        "https://www.vulncheck.com/advisories/css-select-through-7.0.0-denial-of-service-via-general-sibling-combinator"
+      ],
+      "fetched": "2026-12-26T04:31:29Z"
     },
     {
       "id": "cve:CVE-2026-159363",
@@ -1886,6 +1992,29 @@
       "fetched": "2026-12-26T03:31:13Z"
     },
     {
+      "id": "cve:CVE-2026-131919",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-131919",
+      "status": "Received",
+      "published": "2026-12-26T04:18:12.717",
+      "last_modified": "2026-12-26T04:18:12.717",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-78"
+      ],
+      "cpes": [],
+      "description": "OpenStack Networking-Generic-Switch through 10.2.0 does not sanitize all inputs. By setting crafted network metadata, an authenticated user may compel Networking-Generic-Switch to execute arbitrary switch commands.",
+      "exploited": [],
+      "references": [
+        "https://bugs.launchpad.net/networking-generic-switch/+bug/2163364",
+        "https://security.openstack.org/ossa/OSSA-2026-053.html"
+      ],
+      "fetched": "2026-12-26T04:31:29Z"
+    },
+    {
       "id": "cve:CVE-2026-153641",
       "type": "cve",
       "source": "NVD",
@@ -2771,7 +2900,7 @@
   ],
   "counts": {
     "news": 18,
-    "cve": 103,
+    "cve": 108,
     "osv": 1
   },
   "briefings": []
