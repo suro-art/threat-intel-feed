@@ -1,31 +1,7 @@
 {
-  "generated": "2026-12-26T06:16:05Z",
+  "generated": "2026-12-26T06:31:18Z",
   "window_hours": 24,
   "news": [
-    {
-      "id": "news:7817774d5d0affaa",
-      "type": "news",
-      "source": "The Hacker News",
-      "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
-      "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
-      "published": "2026-12-25T06:09:38Z",
-      "summary": "A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host for just over four minutes yesterday.The altered listing carried fresh signatures that verify against the project's marketplace signing key, researchers found, hours after that key and other CI",
-      "exploited": [],
-      "tags": [],
-      "fetched": "2026-12-25T06:31:17Z"
-    },
-    {
-      "id": "news:b9ca2ca4fb5a1a14",
-      "type": "news",
-      "source": "The Hacker News",
-      "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
-      "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
-      "published": "2026-12-25T05:46:28Z",
-      "summary": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges. The modification, which originally occurred in December 2025, affects versions 2.3-46 through 2.3-53, Google security researcher Charlie Schaezlein reported on the oss-security mailing list. Anacron is a Linux time-based job",
-      "exploited": [],
-      "tags": [],
-      "fetched": "2026-12-25T06:31:17Z"
-    },
     {
       "id": "news:959925edd58a1037",
       "type": "news",
@@ -481,28 +457,6 @@
       "fetched": "2026-12-26T04:31:29Z"
     },
     {
-      "id": "cve:CVE-2026-113346",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-113346",
-      "status": "Received",
-      "published": "2026-12-25T06:18:20.670",
-      "last_modified": "2026-12-25T06:18:20.670",
-      "cvss": 9.3,
-      "severity": "CRITICAL",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-304"
-      ],
-      "cpes": [],
-      "description": "Missing Critical Step in Authentication in NEC Platforms,Ltd UNIVERGE SV9100 UC Suite V7.7.3 and earlier allows an unauthenticated third party to gain unauthorized access to information on the server and execute arbitrary programs.",
-      "exploited": [],
-      "references": [
-        "https://jpn.nec.com/security-info/secinfo/nv26-007_en.html"
-      ],
-      "fetched": "2026-12-25T06:31:17Z"
-    },
-    {
       "id": "cve:CVE-2026-143802",
       "type": "cve",
       "source": "NVD",
@@ -650,6 +604,29 @@
         "https://www.vulncheck.com/advisories/jackc-pgx-5.0.0-before-5.14.0-improper-certificate-host-validation-via-sslmode-verify-ca"
       ],
       "fetched": "2026-12-26T02:31:16Z"
+    },
+    {
+      "id": "cve:CVE-2026-105084",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-105084",
+      "status": "Received",
+      "published": "2026-12-26T06:17:20.190",
+      "last_modified": "2026-12-26T06:17:20.190",
+      "cvss": 9.1,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+      "cwe": [
+        "CWE-306"
+      ],
+      "cpes": [],
+      "description": "translate5 before 7.40.6 enables an obsolete worker API endpoint for background processing.",
+      "exploited": [],
+      "references": [
+        "https://github.com/translate5/translate5/blob/master/docs/CHANGELOG.md",
+        "https://www.translate5.net/en/resources#changelog"
+      ],
+      "fetched": "2026-12-26T06:31:18Z"
     },
     {
       "id": "cve:CVE-2026-111796",
@@ -2903,6 +2880,30 @@
       "fetched": "2026-12-25T16:31:20Z"
     },
     {
+      "id": "cve:CVE-2026-71197",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-71197",
+      "status": "Received",
+      "published": "2026-12-26T06:17:27.143",
+      "last_modified": "2026-12-26T06:17:27.143",
+      "cvss": 7.0,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:H/VI:N/VA:N/SC:H/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-918"
+      ],
+      "cpes": [],
+      "description": "In OpenStack Glance before 32.0.1, the web-download URI validator does not resolve hostnames before checking them against the host deny list. An attacker can bypass disallowed_hosts entries by using an attacker-controlled domain whose DNS record points to a blocked IP address (e.g., 169.254.169.254). Additionally, validation occurs at API request time whereas the actual fetch happens later in the async import worker, creating a TOCTOU window that allows DNS rebinding. An attacker can flip the DNS record between validation and fetch so that the request-time check sees a benign target whereas the worker fetches from an internal host. Deployments with the web-download import method enabled are affected.",
+      "exploited": [],
+      "references": [
+        "https://launchpad.net/bugs/2158999",
+        "https://openwall.com/lists/oss-security/2026/09/03/2",
+        "https://security.openstack.org/ossa/OSSA-2026-038.html"
+      ],
+      "fetched": "2026-12-26T06:31:18Z"
+    },
+    {
       "id": "cve:CVE-2026-160028",
       "type": "cve",
       "source": "NVD",
@@ -2952,8 +2953,8 @@
     }
   ],
   "counts": {
-    "news": 18,
-    "cve": 110,
+    "news": 16,
+    "cve": 111,
     "osv": 1
   },
   "briefings": []
