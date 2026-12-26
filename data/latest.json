@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-26T16:31:13Z",
+  "generated": "2026-12-26T16:46:01Z",
   "window_hours": 24,
   "news": [
     {
@@ -1456,116 +1456,6 @@
       "changes": "disclosure CVE Modified: added Reference"
     },
     {
-      "id": "cve:CVE-2026-160021",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-160021",
-      "status": "Received",
-      "published": "2026-12-25T16:18:29.533",
-      "last_modified": "2026-12-25T16:18:29.533",
-      "cvss": 8.7,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-639"
-      ],
-      "cpes": [],
-      "description": "Taskosaur before 0.1.4 contains an authorization bypass vulnerability in JiraSyncService that allows authenticated users to take over other tenants' tasks by matching jiraIssueId values globally. Attackers can connect a project to a Jira site they control, serve matching issue ids, and trigger POST /jira-sync/:projectId/sync to move victim tasks and read their descriptions and comments.",
-      "exploited": [],
-      "references": [
-        "https://github.com/Taskosaur/Taskosaur/blob/v0.1.3/backend/src/modules/jira-sync/jira-sync.service.ts#L224-L230",
-        "https://github.com/Taskosaur/Taskosaur/blob/v0.1.3/backend/src/modules/jira-sync/jira-sync.service.ts#L294-L301",
-        "https://github.com/Taskosaur/Taskosaur/commit/6caf15eb401d623576cda66e12c6cb55810d59e2",
-        "https://github.com/Taskosaur/Taskosaur/releases/tag/v0.1.4",
-        "https://github.com/Taskosaur/Taskosaur/security/advisories/GHSA-584c-cjmv-mg24",
-        "https://www.vulncheck.com/advisories/taskosaur-before-0.1.4-cross-tenant-task-takeover-via-jira-sync"
-      ],
-      "fetched": "2026-12-25T16:31:20Z"
-    },
-    {
-      "id": "cve:CVE-2026-160023",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-160023",
-      "status": "Received",
-      "published": "2026-12-25T16:18:29.883",
-      "last_modified": "2026-12-25T16:18:29.883",
-      "cvss": 8.7,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-942"
-      ],
-      "cpes": [],
-      "description": "Magnitude CLI before 0.1.4 contains a permissive cross-domain policy vulnerability in isAllowedCorsOrigin() of the ACN local service that accepts null and file:// origins. Malicious web pages can send null-origin requests from sandboxed frames, read the ACN instance id from /health, and invoke the runBash operation via /rpc to execute commands as the user.",
-      "exploited": [],
-      "references": [
-        "https://github.com/magnitudedev/magnitude/blob/%40magnitudedev/cli%400.1.3/packages/acn/src/server.ts#L162-L166",
-        "https://github.com/magnitudedev/magnitude/blob/%40magnitudedev/cli%400.1.3/packages/acn/src/server.ts#L614-L619",
-        "https://github.com/magnitudedev/magnitude/commit/2844848d15676a3a2d3736a3fecdc3b758a4b438",
-        "https://github.com/magnitudedev/magnitude/issues/78",
-        "https://github.com/magnitudedev/magnitude/releases/tag/%40magnitudedev/cli%400.1.4",
-        "https://www.aeon.fun/security/advisories/magnitude-null-origin-local-service",
-        "https://www.vulncheck.com/advisories/magnitude-cli-before-0.1.4-permissive-cors-policy-via-null-origin-in-acn-service"
-      ],
-      "fetched": "2026-12-25T16:31:20Z"
-    },
-    {
-      "id": "cve:CVE-2026-160024",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-160024",
-      "status": "Received",
-      "published": "2026-12-25T16:18:30.057",
-      "last_modified": "2026-12-25T16:18:30.057",
-      "cvss": 8.7,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:A/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-306"
-      ],
-      "cpes": [],
-      "description": "Websoft9 before 2.4.7 contains a missing authentication vulnerability in the apphub control-plane API that skips API key checks for /integrations/, /apps/, /settings/ and /host-access/terminal/ws routes. Attackers with code execution in a hosted application container on the shared websoft9 Docker network can call POST /api/integrations/session to obtain Portainer, Gitea and Nginx Proxy Manager admin sessions, use the host terminal websocket, and control the host Docker daemon.",
-      "exploited": [],
-      "references": [
-        "https://github.com/Websoft9/websoft9/blob/2.4.4/apphub/src/api/v1/routers/integrations.py#L22-L29",
-        "https://github.com/Websoft9/websoft9/blob/2.4.4/apphub/src/core/api_key_auth.py#L1-L60",
-        "https://github.com/Websoft9/websoft9/commit/7c8e9bb9bdf93b95cd22d8dfafbaefd1335049ae",
-        "https://github.com/Websoft9/websoft9/issues/697",
-        "https://github.com/Websoft9/websoft9/releases/tag/2.4.7",
-        "https://www.vulncheck.com/advisories/websoft9-before-2.4.7-missing-authentication-via-apphub-api-key-skip-list"
-      ],
-      "fetched": "2026-12-25T16:31:20Z"
-    },
-    {
-      "id": "cve:CVE-2026-160025",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-160025",
-      "status": "Received",
-      "published": "2026-12-25T16:18:30.233",
-      "last_modified": "2026-12-25T16:18:30.233",
-      "cvss": 8.7,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:A/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-798"
-      ],
-      "cpes": [],
-      "description": "Websoft9 before 2.4.7 contains a hard-coded credential vulnerability that allows attackers to authenticate to the apphub control-plane API using a publicly known x-api-key shipped in config.ini. Attackers with code execution in a hosted application container can send the key to backup, compose-apps, scheduled-tasks and ports routes to deploy applications and alter host configuration.",
-      "exploited": [],
-      "references": [
-        "https://github.com/Websoft9/websoft9/blob/2.4.4/apphub/src/config/config.ini#L8-L9",
-        "https://github.com/Websoft9/websoft9/blob/2.4.4/apphub/src/main.py#L43-L89",
-        "https://github.com/Websoft9/websoft9/blob/2.4.4/docker/scripts/platform-sync-config.sh#L29-L36",
-        "https://github.com/Websoft9/websoft9/commit/7c8e9bb9bdf93b95cd22d8dfafbaefd1335049ae",
-        "https://github.com/Websoft9/websoft9/issues/697",
-        "https://github.com/Websoft9/websoft9/releases/tag/2.4.7",
-        "https://www.vulncheck.com/advisories/websoft9-before-2.4.7-hard-coded-api-key-in-apphub-control-plane-api"
-      ],
-      "fetched": "2026-12-25T16:31:20Z"
-    },
-    {
       "id": "cve:CVE-2026-160098",
       "type": "cve",
       "source": "NVD",
@@ -1672,33 +1562,6 @@
         "https://www.vulncheck.com/advisories/rustguac-1.14.0-before-1.15.5-privilege-escalation-via-post-api-admin-user-tokens"
       ],
       "fetched": "2026-12-26T14:29:29Z"
-    },
-    {
-      "id": "cve:CVE-2026-160020",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-160020",
-      "status": "Received",
-      "published": "2026-12-25T16:18:29.350",
-      "last_modified": "2026-12-25T16:18:29.350",
-      "cvss": 8.6,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:P/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-693"
-      ],
-      "cpes": [],
-      "description": "ai-jail 3.8.0 before 3.10.2 contains a protection mechanism failure in --protect-git-metadata that allows sandboxed processes to redirect git metadata by modifying unprotected .git paths. Attackers can write .git/commondir, overwrite a worktree .git pointer, or rename .git to plant core.fsmonitor settings, aliases, or hooks that execute on the host.",
-      "exploited": [],
-      "references": [
-        "https://github.com/akitaonrails/ai-jail/blob/v3.10.1/src/sandbox/bwrap.rs#L2665-L2677",
-        "https://github.com/akitaonrails/ai-jail/blob/v3.10.1/src/sandbox/seatbelt.rs#L1269-L1288",
-        "https://github.com/akitaonrails/ai-jail/commit/00b27f9de692599a469407ad207f8a2c4ef8e011",
-        "https://github.com/akitaonrails/ai-jail/releases/tag/v3.10.2",
-        "https://github.com/akitaonrails/ai-jail/security/advisories/GHSA-xhv7-ff72-4jx9",
-        "https://www.vulncheck.com/advisories/ai-jail-3.8.0-before-3.10.2-sandbox-escape-via-protect-git-metadata-bypass"
-      ],
-      "fetched": "2026-12-25T16:31:20Z"
     },
     {
       "id": "cve:CVE-2026-137739",
@@ -2450,35 +2313,6 @@
       "fetched": "2026-12-26T02:31:16Z"
     },
     {
-      "id": "cve:CVE-2026-160022",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-160022",
-      "status": "Received",
-      "published": "2026-12-25T16:18:29.710",
-      "last_modified": "2026-12-25T16:18:29.710",
-      "cvss": 7.2,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:L/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-863"
-      ],
-      "cpes": [],
-      "description": "Taskosaur before 0.1.4 contains an incorrect authorization vulnerability in RolesGuard that allows authenticated users to access other tenants' Jira and Trello integrations by supplying their own organizationId. Attackers who know a victim's project or workspace UUID can append the organizationId query parameter to use stored credentials, import projects, change sync settings, or delete integrations.",
-      "exploited": [],
-      "references": [
-        "https://github.com/Taskosaur/Taskosaur/blob/v0.1.3/backend/src/modules/auth/guards/roles.guard.ts#L162-L171",
-        "https://github.com/Taskosaur/Taskosaur/blob/v0.1.3/backend/src/modules/auth/guards/roles.guard.ts#L58-L64",
-        "https://github.com/Taskosaur/Taskosaur/commit/cf365335812e8622bb5694674127093a49a8b3a2",
-        "https://github.com/Taskosaur/Taskosaur/releases/tag/v0.1.4",
-        "https://github.com/Taskosaur/Taskosaur/security/advisories/GHSA-29c7-fmfw-v3v3",
-        "https://github.com/Taskosaur/Taskosaur/security/advisories/GHSA-cgjg-9mpw-wj7f",
-        "https://github.com/Taskosaur/Taskosaur/security/advisories/GHSA-v5q2-8335-wcx4",
-        "https://www.vulncheck.com/advisories/taskosaur-before-0.1.4-cross-tenant-authorization-bypass-via-organizationid-in-rolesguard"
-      ],
-      "fetched": "2026-12-25T16:31:20Z"
-    },
-    {
       "id": "cve:CVE-2026-109079",
       "type": "cve",
       "source": "NVD",
@@ -2806,34 +2640,6 @@
       "fetched": "2026-12-26T11:31:15Z"
     },
     {
-      "id": "cve:CVE-2026-160027",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-160027",
-      "status": "Deferred",
-      "published": "2026-12-25T16:18:30.593",
-      "last_modified": "2026-12-25T16:18:30.743",
-      "cvss": 7.1,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-639"
-      ],
-      "cpes": [],
-      "description": "FastapiAdmin before 3.5.3 contains an authorization bypass vulnerability in CRUDBase.delete that omits the role data_scope condition when deleting caller-supplied primary key lists. Authenticated users with scoped delete permissions can send sequential ids to ticket, SSH host, SSH snippet, or dbconsole connection delete endpoints to delete other users' records.",
-      "exploited": [],
-      "references": [
-        "https://github.com/fastapiadmin/FastapiAdmin/blob/v3.4.1/backend/app/core/base_crud.py#L269-L284",
-        "https://github.com/fastapiadmin/FastapiAdmin/blob/v3.4.1/backend/app/modules/ops/dbconsole/service.py#L103-L104",
-        "https://github.com/fastapiadmin/FastapiAdmin/blob/v3.4.1/backend/app/modules/ops/ssh/service.py#L140-L141",
-        "https://github.com/fastapiadmin/FastapiAdmin/blob/v3.4.1/backend/app/modules/system/ticket/service.py#L123-L126",
-        "https://github.com/fastapiadmin/FastapiAdmin/commit/3fccc0fec50ac26abf0617e58c2a87410fa2e51f",
-        "https://github.com/fastapiadmin/FastapiAdmin/issues/584",
-        "https://www.vulncheck.com/advisories/fastapiadmin-before-3.5.3-authorization-bypass-via-ids-in-crudbase-delete"
-      ],
-      "fetched": "2026-12-25T16:31:20Z"
-    },
-    {
       "id": "cve:CVE-2026-71197",
       "type": "cve",
       "source": "NVD",
@@ -2856,40 +2662,12 @@
         "https://security.openstack.org/ossa/OSSA-2026-038.html"
       ],
       "fetched": "2026-12-26T06:31:18Z"
-    },
-    {
-      "id": "cve:CVE-2026-160028",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-160028",
-      "status": "Received",
-      "published": "2026-12-25T16:18:30.787",
-      "last_modified": "2026-12-25T16:18:30.787",
-      "cvss": 7.0,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:P/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-787"
-      ],
-      "cpes": [],
-      "description": "barebox before 2026.04.3 and 2026.05.0 before 2026.11.0 contains an out-of-bounds write vulnerability in usb_parse_config() caused by off-by-one interface and endpoint bounds checks. Physically present attackers can attach a USB device with 17 interfaces or endpoints to overwrite struct usb_device fields, causing code execution on 32-bit targets or crashes on 64-bit targets.",
-      "exploited": [],
-      "references": [
-        "https://github.com/barebox/barebox/blob/v2026.10.0/drivers/usb/core/usb.c#L253-L305",
-        "https://github.com/barebox/barebox/commit/6983ce69bf2683f725f9d9ddf2504b36e9378f97",
-        "https://github.com/barebox/barebox/commit/d74dba798c18d913e0dd25adbff1cb82f12dca3c",
-        "https://github.com/barebox/barebox/releases/tag/v2026.04.3",
-        "https://github.com/barebox/barebox/releases/tag/v2026.11.0",
-        "https://github.com/barebox/barebox/security/advisories/GHSA-c7qr-8rm7-6ch6",
-        "https://www.vulncheck.com/advisories/barebox-before-2026.04.3-and-2026.05.0-before-2026.11.0-out-of-bounds-write-via-usb-parse-config"
-      ],
-      "fetched": "2026-12-25T16:31:20Z"
     }
   ],
   "osv": [],
   "counts": {
     "news": 12,
-    "cve": 109,
+    "cve": 101,
     "osv": 0
   },
   "briefings": []
