@@ -1,1 +1,102 @@
-[]
+[
+  {
+    "id": "cve:CVE-2026-100226",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-100226",
+    "status": "Received",
+    "published": "2026-12-26T05:19:56.763",
+    "last_modified": "2026-12-26T05:19:56.763",
+    "cvss": 7.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-602"
+    ],
+    "cpes": [],
+    "description": "In Input Leap (aka input-leap) through 3.0.3 on Windows, local users can execute commands as NT AUTHORITY\\SYSTEM because IPC on 127.0.0.1:24801 has no access control beyond the client type that the client includes in a kIpcMsgHello handshake. This affects configurations where input-leapd is running as a service.",
+    "exploited": [],
+    "references": [
+      "https://github.com/deskflow/deskflow/security/advisories/GHSA-6rx5-g478-775c",
+      "https://github.com/input-leap/input-leap",
+      "https://github.com/input-leap/input-leap/blob/v3.0.3/src/lib/ipc/Ipc.h",
+      "https://github.com/input-leap/input-leap/blob/v3.0.3/src/lib/ipc/IpcClientProxy.cpp",
+      "https://github.com/input-leap/input-leap/releases",
+      "https://notcve.org/notcve/NotCVE-2026-0010",
+      "https://notcve.org/notcve/NotCVE-2026-0015",
+      "https://raw.githubusercontent.com/input-leap/input-leap/v3.0.3/src/lib/arch/win32/ArchDaemonWindows.cpp",
+      "https://raw.githubusercontent.com/input-leap/input-leap/v3.0.3/src/lib/inputleap/win32/DaemonApp.cpp",
+      "https://raw.githubusercontent.com/input-leap/input-leap/v3.0.3/src/lib/ipc/IpcServer.cpp"
+    ],
+    "fetched": "2026-12-26T05:31:30Z"
+  },
+  {
+    "id": "cve:CVE-2026-71196",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-71196",
+    "status": "Received",
+    "published": "2026-12-26T05:19:59.890",
+    "last_modified": "2026-12-26T05:19:59.890",
+    "cvss": 8.3,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:H/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-918"
+    ],
+    "cpes": [],
+    "description": "In OpenStack Glance before 32.0.1, the web-download image import method does not restrict destination hosts by default. The import_filtering_opts configuration ships with empty allowed_hosts and disallowed_hosts lists, permitting any authenticated user to make Glance fetch arbitrary internal URLs, including the cloud metadata service (169.254.169.254). Because the fetched content is stored as image data, the attacker can download it, turning a blind SSRF into a full-read SSRF. Deployments with the web-download import method enabled and default filtering configuration are affected.",
+    "exploited": [],
+    "references": [
+      "https://launchpad.net/bugs/2158998",
+      "https://openwall.com/lists/oss-security/2026/09/03/2",
+      "https://security.openstack.org/ossa/OSSA-2026-038.html"
+    ],
+    "fetched": "2026-12-26T05:31:30Z"
+  },
+  {
+    "id": "cve:CVE-2026-78120",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-78120",
+    "status": "Received",
+    "published": "2026-12-26T05:20:00.170",
+    "last_modified": "2026-12-26T05:20:00.170",
+    "cvss": 7.5,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:N/I:L/A:H",
+    "cwe": [
+      "CWE-1284"
+    ],
+    "cpes": [],
+    "description": "In HAProxy through 3.4.2, an out-of-bounds write occurs because sample converters advance the sample's data pointer (smp->data.u.str.area) without decrementing the recorded buffer capacity (smp->data.u.str.size), leaving stale metadata that overstates the true residual allocation. When such a shifted sample is consumed as a larger binary stick-table key, smp_to_stkey() trusts the inflated capacity and skips duplication before zero-padding, producing a remotely triggerable heap out-of-bounds write. This can lead to a Denial of Service (DoS) attack vector for servers with this possible configuration. This affects eth.data/eth.src/ip.data in 3.4.x only (and does not affect any HAProxy Enterprise versions); bytes() in 3.0 through 3.4.x (3.0 through 3.3 for HAProxy Enterprise); and ltrim() across all supported versions (2.6 through 3.3 for HAProxy Enterprise)",
+    "exploited": [],
+    "references": [
+      "https://drive.google.com/file/d/1MUdTeYf_fJPYGI9Sq4eYItIcyHHifug8/view?usp=sharing"
+    ],
+    "fetched": "2026-12-26T05:31:30Z"
+  },
+  {
+    "id": "cve:CVE-2026-90665",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-90665",
+    "status": "Received",
+    "published": "2026-12-26T05:20:01.557",
+    "last_modified": "2026-12-26T05:20:01.557",
+    "cvss": 8.2,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-78"
+    ],
+    "cpes": [],
+    "description": "OS command injection in the Stellar Cyber Agent Sensor for Windows before 6.6.0 allows a local attacker who can modify the sensor configuration or control the management channel to run arbitrary operating-system commands as NT AUTHORITY\\SYSTEM. The fast-path client launch, the phonehome log upload, and the software update download each build a command string from configuration and management values and pass it to a command shell, and thus those values are read as command syntax rather than as data. Exploitation requires write access to the sensor configuration or control of the management channel on the affected host and is not possible over the network.",
+    "exploited": [],
+    "references": [
+      "https://docs.stellarcyber.ai/6.6.x/Installation/Sensor-Types-Introduction.htm",
+      "https://docs.stellarcyber.ai/GettingStarted/Common/Reference-Security-Advisories.htm#CVE-2026-90665"
+    ],
+    "fetched": "2026-12-26T05:31:30Z"
+  }
+]
