@@ -1653,5 +1653,76 @@
       "https://vuldb.com/vuln/465508/cti"
     ],
     "fetched": "2026-12-27T17:31:50Z"
+  },
+  {
+    "id": "cve:CVE-2026-152575",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-152575",
+    "status": "Deferred",
+    "published": "2026-12-27T18:19:16.277",
+    "last_modified": "2026-12-27T18:19:16.450",
+    "cvss": 8.0,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-352"
+    ],
+    "cpes": [],
+    "description": "Cross-Site Request Forgery (CSRF) vulnerability in Liquid Web / StellarWP GiveWP give allows Cross Site Request Forgery.This issue affects GiveWP: from n/a before 4.21.1.1.",
+    "exploited": [],
+    "references": [
+      "https://patchstack.com/database/wordpress/plugin/give/vulnerability/wordpress-givewp-plugin-4-21-1-1-cross-site-request-forgery-csrf-vulnerability?_s_id=cve"
+    ],
+    "fetched": "2026-12-27T18:31:34Z"
+  },
+  {
+    "id": "cve:CVE-2026-159679",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-159679",
+    "status": "Deferred",
+    "published": "2026-12-27T18:19:23.077",
+    "last_modified": "2026-12-27T18:19:23.230",
+    "cvss": 8.0,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-352"
+    ],
+    "cpes": [],
+    "description": "Cross-Site Request Forgery (CSRF) vulnerability in Asgaros Asgaros Forum asgaros-forum allows Cross Site Request Forgery.This issue affects Asgaros Forum: from n/a before 3.6.3.",
+    "exploited": [],
+    "references": [
+      "https://patchstack.com/database/wordpress/plugin/asgaros-forum/vulnerability/wordpress-asgaros-forum-plugin-3-6-3-cross-site-request-forgery-csrf-vulnerability?_s_id=cve"
+    ],
+    "fetched": "2026-12-27T18:31:34Z"
+  },
+  {
+    "id": "cve:CVE-2026-160242",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-160242",
+    "status": "Deferred",
+    "published": "2026-12-27T18:19:23.960",
+    "last_modified": "2026-12-27T18:19:24.183",
+    "cvss": 8.6,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:A/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-119",
+      "CWE-787"
+    ],
+    "cpes": [],
+    "description": "A security vulnerability has been detected in GoYourLife GOLiFE CARE X 2.02.05. Affected is an unknown function of the component BLE Firmware Command Handler. Such manipulation leads to out-of-bounds write. The attack needs to be initiated within the local network. The exploit has been disclosed publicly and may be used. This vulnerability only affects products that are no longer supported by the maintainer.",
+    "exploited": [],
+    "references": [
+      "https://github.com/XueDugu/golife-carex-cmd215-oob-write",
+      "https://vuldb.com/cve/CVE-2026-160242",
+      "https://vuldb.com/submit/1165416",
+      "https://vuldb.com/vuln/465531",
+      "https://vuldb.com/vuln/465531/cti"
+    ],
+    "fetched": "2026-12-27T18:31:34Z"
   }
 ]
