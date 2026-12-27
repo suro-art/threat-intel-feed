@@ -812,5 +812,726 @@
       "https://www.dlink.com/"
     ],
     "fetched": "2026-12-27T13:31:15Z"
+  },
+  {
+    "id": "cve:CVE-2023-54431",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2023-54431",
+    "status": "Deferred",
+    "published": "2026-12-27T14:19:37.897",
+    "last_modified": "2026-12-27T14:19:39.330",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-78"
+    ],
+    "cpes": [],
+    "description": "Spug through 4.1.2 contains an OS command injection vulnerability in do_upload() that allows authenticated users to execute commands by supplying a crafted deploy_id field. Attackers holding the deploy.request.add permission can submit malicious deploy_id values to the deploy request upload endpoint to run commands as the Spug service account or write files to arbitrary directories via path traversal.",
+    "exploited": [],
+    "references": [
+      "https://github.com/openspug/spug/blob/v4.1.2/spug_api/apps/deploy/views.py#L357-L371",
+      "https://github.com/openspug/spug/issues/621",
+      "https://www.vulncheck.com/advisories/spug-through-4.1.2-os-command-injection-via-deploy-id-in-deploy-request-upload"
+    ],
+    "fetched": "2026-12-27T14:31:30Z"
+  },
+  {
+    "id": "cve:CVE-2026-160180",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-160180",
+    "status": "Deferred",
+    "published": "2026-12-27T14:19:39.937",
+    "last_modified": "2026-12-27T14:19:40.160",
+    "cvss": 9.3,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-287"
+    ],
+    "cpes": [],
+    "description": "A security vulnerability has been detected in Linksys E5600 1.1.0.26. The impacted element is an unknown function of the component mod_session. Such manipulation leads to improper authentication. The attack may be launched remotely. The exploit has been disclosed publicly and may be used.",
+    "exploited": [],
+    "references": [
+      "https://github.com/Zimo-666/cves/tree/main/linksys-e5600/01-session-exception-path-auth-bypass",
+      "https://vuldb.com/cve/CVE-2026-160180",
+      "https://vuldb.com/submit/1162565",
+      "https://vuldb.com/vuln/465495",
+      "https://vuldb.com/vuln/465495/cti",
+      "https://www.linksys.com/"
+    ],
+    "fetched": "2026-12-27T14:31:30Z"
+  },
+  {
+    "id": "cve:CVE-2026-160550",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-160550",
+    "status": "Received",
+    "published": "2026-12-27T14:19:40.723",
+    "last_modified": "2026-12-27T14:19:40.723",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-22"
+    ],
+    "cpes": [],
+    "description": "Conquest DICOM Server before 1.5.0h contains a path traversal vulnerability in the Ladle webserver that allows unauthenticated attackers to read files outside the webroot. Attackers can request '../' sequences through the /app/luiz/*rest or /app/ohiftop/third_party/*rest routes to read server-readable files including dicom.ini.",
+    "exploited": [],
+    "references": [
+      "https://github.com/marcelvanherk/Conquest-DICOM-Server/blob/098630987cf44f8511173e4a0ceec1c8a24797c7/lua/ladle.lua#L329-L339",
+      "https://github.com/marcelvanherk/Conquest-DICOM-Server/blob/098630987cf44f8511173e4a0ceec1c8a24797c7/webserver/htdocs/ladle_routes.lua#L101-L122",
+      "https://github.com/marcelvanherk/Conquest-DICOM-Server/commit/545c9344ddacd2f1f3159651c9c5327349ea5535",
+      "https://github.com/marcelvanherk/Conquest-DICOM-Server/commit/a1c189faae5c00f4c76a2c1858bb02b6dcdb5f62",
+      "https://github.com/marcelvanherk/Conquest-DICOM-Server/releases/tag/v1.5.0h",
+      "https://www.vulncheck.com/advisories/conquest-dicom-server-before-1.5-0h-path-traversal-via-ladle-webserver-routes"
+    ],
+    "fetched": "2026-12-27T14:31:30Z"
+  },
+  {
+    "id": "cve:CVE-2026-160551",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-160551",
+    "status": "Received",
+    "published": "2026-12-27T14:19:40.917",
+    "last_modified": "2026-12-27T14:19:40.917",
+    "cvss": 9.3,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-698"
+    ],
+    "cpes": [],
+    "description": "SadFile through 2.0 contains an execution after redirect vulnerability in islogin() in function/function.php that allows unauthenticated attackers to bypass authentication because execution continues after redirecting. Attackers can send requests to function/api.php and function/postshare.php to read storage access and secret keys via getPolicyInfo, change the administrator password, rename files, delete storage policies, and create shares.",
+    "exploited": [],
+    "references": [
+      "https://github.com/shuyudao/sadfile/blob/2.0/function/api.php#L13-L51",
+      "https://github.com/shuyudao/sadfile/blob/2.0/function/function.php#L12-L18",
+      "https://github.com/shuyudao/sadfile/issues/8",
+      "https://github.com/shuyudao/sadfile/releases/tag/2.0",
+      "https://www.vulncheck.com/advisories/sadfile-through-2.0-authentication-bypass-via-islogin-execution-after-redirect"
+    ],
+    "fetched": "2026-12-27T14:31:30Z"
+  },
+  {
+    "id": "cve:CVE-2026-160552",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-160552",
+    "status": "Received",
+    "published": "2026-12-27T14:19:41.110",
+    "last_modified": "2026-12-27T14:19:41.110",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-89"
+    ],
+    "cpes": [],
+    "description": "canSnippet through 2.0.0 contains an sql injection vulnerability in tags.php that allows unauthenticated attackers to manipulate queries via the tag GET parameter. Attackers can inject SQL into the unsanitized LIKE clause executed with SQLite3::query() to read database contents, including user accounts and private snippets.",
+    "exploited": [],
+    "references": [
+      "https://github.com/ademcan/canSnippet/blob/v2.0.0/tags.php#L23-L27",
+      "https://github.com/ademcan/canSnippet/issues/33",
+      "https://www.vulncheck.com/advisories/cansnippet-through-2.0.0-sql-injection-via-tag-parameter-in-tags-php"
+    ],
+    "fetched": "2026-12-27T14:31:30Z"
+  },
+  {
+    "id": "cve:CVE-2026-160553",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-160553",
+    "status": "Received",
+    "published": "2026-12-27T14:19:41.297",
+    "last_modified": "2026-12-27T14:19:41.297",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-41"
+    ],
+    "cpes": [],
+    "description": "Gossa through 1.1.2 contains an improper path equivalence resolution vulnerability in enforcePath() that allows unauthenticated attackers to bypass hidden-file restrictions by omitting the leading slash in /rpc paths. Attackers can use the mv call to rename hidden files like .env or .ssh/id_rsa to visible names for download, or delete them via rm.",
+    "exploited": [],
+    "references": [
+      "https://github.com/pldubouilh/gossa/blob/v1.1.2/gossa.go#L226-L260",
+      "https://github.com/pldubouilh/gossa/issues/136",
+      "https://github.com/pldubouilh/gossa/releases/tag/v1.1.2",
+      "https://www.vulncheck.com/advisories/gossa-through-1.1.2-hidden-file-protection-bypass-via-rpc-path"
+    ],
+    "fetched": "2026-12-27T14:31:30Z"
+  },
+  {
+    "id": "cve:CVE-2026-160554",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-160554",
+    "status": "Received",
+    "published": "2026-12-27T14:19:41.520",
+    "last_modified": "2026-12-27T14:19:41.520",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-89"
+    ],
+    "cpes": [],
+    "description": "ZanborPanel through 2.5 contains an sql injection vulnerability in api/callback_zarinpal.php that allows unauthenticated attackers to inject SQL via the code GET parameter. Attackers can request the callback with crafted code, price and from_id parameters to read database contents, including user records and payment gateway settings.",
+    "exploited": [],
+    "references": [
+      "https://github.com/ZanborPanel/ZanborPanel/blob/2.5/api/callback_zarinpal.php#L3-L8",
+      "https://github.com/ZanborPanel/ZanborPanel/issues/18",
+      "https://github.com/ZanborPanel/ZanborPanel/releases/tag/2.5",
+      "https://www.vulncheck.com/advisories/zanborpanel-through-2.5-sql-injection-via-code-parameter-in-callback-zarinpal-php"
+    ],
+    "fetched": "2026-12-27T14:31:30Z"
+  },
+  {
+    "id": "cve:CVE-2026-160555",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-160555",
+    "status": "Received",
+    "published": "2026-12-27T14:19:41.713",
+    "last_modified": "2026-12-27T14:19:41.713",
+    "cvss": 9.3,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-78"
+    ],
+    "cpes": [],
+    "description": "brook-web through 1.1 contains an OS command injection vulnerability in the AddPort resource that allows unauthenticated attackers to execute commands via /api/addport. Attackers can inject shell metacharacters into the username or password parameter, which start_service() concatenates into os.system() calls, executing commands as the brook-web process.",
+    "exploited": [],
+    "references": [
+      "https://github.com/Ccapton/brook-web/blob/v1.1/brook-web.py#L407-L425",
+      "https://github.com/Ccapton/brook-web/blob/v1.1/brook-web.py#L694-L701",
+      "https://github.com/Ccapton/brook-web/issues/36",
+      "https://github.com/Ccapton/brook-web/releases/tag/v1.1",
+      "https://www.vulncheck.com/advisories/brook-web-through-1.1-unauthenticated-os-command-injection-via-api-addport"
+    ],
+    "fetched": "2026-12-27T14:31:30Z"
+  },
+  {
+    "id": "cve:CVE-2026-160556",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-160556",
+    "status": "Received",
+    "published": "2026-12-27T14:19:41.893",
+    "last_modified": "2026-12-27T14:19:41.893",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-22"
+    ],
+    "cpes": [],
+    "description": "omxremote through 0.2.0 contains a path traversal vulnerability in httpRemoveFile() that allows unauthenticated attackers to delete files outside the media directory by injecting ../ sequences. Attackers can send a POST request to /remove with a crafted file parameter passed to os.RemoveAll() to recursively delete files and directories writable by the process.",
+    "exploited": [],
+    "references": [
+      "https://github.com/sosedoff/omxremote/blob/v0.2.0/omxremote.go#L152-L171",
+      "https://github.com/sosedoff/omxremote/issues/23",
+      "https://github.com/sosedoff/omxremote/releases/tag/v0.2.0",
+      "https://www.vulncheck.com/advisories/omxremote-through-0.2.0-path-traversal-via-file-parameter-in-remove"
+    ],
+    "fetched": "2026-12-27T14:31:30Z"
+  },
+  {
+    "id": "cve:CVE-2026-160557",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-160557",
+    "status": "Received",
+    "published": "2026-12-27T14:19:42.077",
+    "last_modified": "2026-12-27T14:19:42.077",
+    "cvss": 7.1,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-862"
+    ],
+    "cpes": [],
+    "description": "PyScada through 0.8.3 contains a missing authorization vulnerability in the form_write_property2 view that allows authenticated low-privilege users to modify restricted VariableProperty values. Attackers can submit a variable_property id or name and value to bypass group permission checks and overwrite values used in VariableLimit alarm evaluation.",
+    "exploited": [],
+    "references": [
+      "https://github.com/pyscada/PyScada/blob/v0.8.3/pyscada/hmi/views.py#L732-L803",
+      "https://github.com/pyscada/PyScada/blob/v0.8.3/pyscada/hmi/views.py#L806-L829",
+      "https://github.com/pyscada/PyScada/issues/222",
+      "https://www.vulncheck.com/advisories/pyscada-through-0.8.3-missing-authorization-via-form-write-property2"
+    ],
+    "fetched": "2026-12-27T14:31:30Z"
+  },
+  {
+    "id": "cve:CVE-2026-160558",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-160558",
+    "status": "Received",
+    "published": "2026-12-27T14:19:42.267",
+    "last_modified": "2026-12-27T14:19:42.267",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-180"
+    ],
+    "cpes": [],
+    "description": "OSHMI through 6.32 contains a validate-before-canonicalize flaw in htdocs/proxy.php that allows unauthenticated attackers to read local files by double-encoding the URL parameter. Attackers can send a double-encoded file: URL that bypasses the scheme check and is passed to curl, returning contents of files readable by the web server.",
+    "exploited": [],
+    "references": [
+      "https://github.com/riclolsen/OSHMI/blob/V6.32/htdocs/proxy.php#L46-L49",
+      "https://github.com/riclolsen/OSHMI/blob/V6.32/htdocs/proxy.php#L7-L24",
+      "https://github.com/riclolsen/OSHMI/issues/12",
+      "https://www.vulncheck.com/advisories/oshmi-through-6.32-local-file-read-via-file-scheme-bypass-in-proxy-php"
+    ],
+    "fetched": "2026-12-27T14:31:30Z"
+  },
+  {
+    "id": "cve:CVE-2026-160560",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-160560",
+    "status": "Received",
+    "published": "2026-12-27T14:19:42.630",
+    "last_modified": "2026-12-27T14:19:42.630",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-862"
+    ],
+    "cpes": [],
+    "description": "iot-master 0.7.0 contains a missing authorization vulnerability in the userPassword handler that allows authenticated low-privilege users to reset any account's password via POST /api/password/:id. Attackers can supply an administrator's id with a new password to replace the stored credential, then log in as admin to take over the platform.",
+    "exploited": [],
+    "references": [
+      "https://github.com/god-jason/iot-master/blob/v0.7.0/apis/api.go#L28",
+      "https://github.com/god-jason/iot-master/blob/v0.7.0/apis/api.go#L58-L78",
+      "https://github.com/god-jason/iot-master/blob/v0.7.0/pkg/api/api.go#L121-L151",
+      "https://github.com/god-jason/iot-master/issues/44",
+      "https://www.vulncheck.com/advisories/iot-master-0.7.0-missing-authorization-via-post-api-password-id"
+    ],
+    "fetched": "2026-12-27T14:31:30Z"
+  },
+  {
+    "id": "cve:CVE-2026-160562",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-160562",
+    "status": "Deferred",
+    "published": "2026-12-27T14:19:43.080",
+    "last_modified": "2026-12-27T14:19:43.270",
+    "cvss": 8.4,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-79"
+    ],
+    "cpes": [],
+    "description": "SiYuan through 3.9.1 contains a stored cross-site scripting vulnerability that allows attackers to inject script by placing unescaped rollup block ids into data-id attributes rendered by renderRollup() and genAVRollupHTML(). Attackers can distribute a crafted archive whose database carries attribute-breaking rollup block ids that execute script when imported and opened, accessing local resources in the desktop app.",
+    "exploited": [],
+    "references": [
+      "https://github.com/siyuan-note/siyuan/blob/v3.9.1/app/src/protyle/render/av/attributeValue.ts#L84-L94",
+      "https://github.com/siyuan-note/siyuan/blob/v3.9.1/app/src/protyle/render/av/cell.ts#L1904-L1925",
+      "https://github.com/siyuan-note/siyuan/commit/2f9e3768deea78a49a49e5c68c942ec8ae25b201",
+      "https://github.com/siyuan-note/siyuan/security/advisories/GHSA-mx46-293j-pfpm",
+      "https://www.vulncheck.com/advisories/siyuan-through-3.9.1-stored-xss-via-database-rollup-block-identifiers"
+    ],
+    "fetched": "2026-12-27T14:31:30Z"
+  },
+  {
+    "id": "cve:CVE-2026-160567",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-160567",
+    "status": "Received",
+    "published": "2026-12-27T14:19:44.177",
+    "last_modified": "2026-12-27T14:19:44.177",
+    "cvss": 9.3,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-306"
+    ],
+    "cpes": [],
+    "description": "OpenCOOP opencode-plugin before 1.15.0 contains a missing authentication vulnerability in host mode that allows remote attackers to dispatch MCP tool calls on /mcp, /sse and /messages without authenticating. Attackers reaching the 0.0.0.0 listener or public tunnel can call read_file and write_file to read and overwrite workspace files, and abuse /ui/api to read configuration and generate team invites.",
+    "exploited": [],
+    "references": [
+      "https://github.com/Pajand/opencoop/blob/v1.14.2/src/server/mcp-server.ts#L1026-L1027",
+      "https://github.com/Pajand/opencoop/blob/v1.14.2/src/server/mcp-server.ts#L782-L800",
+      "https://github.com/Pajand/opencoop/commit/938f03844dec9e474d89bd2e9e047ab87c7a93e4",
+      "https://github.com/Pajand/opencoop/releases/tag/v1.15.0",
+      "https://github.com/Pajand/opencoop/security/advisories/GHSA-8627-5r8q-pp5p",
+      "https://www.vulncheck.com/advisories/opencoop-opencode-plugin-before-1.15.0-missing-authentication-via-mcp-transport"
+    ],
+    "fetched": "2026-12-27T14:31:30Z"
+  },
+  {
+    "id": "cve:CVE-2026-160568",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-160568",
+    "status": "Deferred",
+    "published": "2026-12-27T14:19:44.380",
+    "last_modified": "2026-12-27T14:19:44.547",
+    "cvss": 7.1,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-863"
+    ],
+    "cpes": [],
+    "description": "OpenProject before 17.9.7 contains an incorrect authorization vulnerability in SCM::GitAuthorizationPolicy#readonly_request? that misclassifies git-receive-pack requests with appended query strings as read-only. Project members with only browse_repository permission can send a git-receive-pack POST with a query string through the Apache integration to create or update refs without commit access.",
+    "exploited": [],
+    "references": [
+      "https://github.com/opf/openproject/blob/v17.9.6/app/policies/scm/authorization_policy.rb#L44-L46",
+      "https://github.com/opf/openproject/blob/v17.9.6/app/policies/scm/git_authorization_policy.rb#L34-L39",
+      "https://github.com/opf/openproject/commit/6d8096d8a687194956dbdc2e5d64e5842d328d6e",
+      "https://github.com/opf/openproject/releases/tag/v17.9.7",
+      "https://github.com/opf/openproject/security/advisories/GHSA-g75c-9rjg-8cvj",
+      "https://www.vulncheck.com/advisories/openproject-before-17.9.7-incorrect-authorization-via-git-smart-http-receive-pack"
+    ],
+    "fetched": "2026-12-27T14:31:30Z"
+  },
+  {
+    "id": "cve:CVE-2026-160569",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-160569",
+    "status": "Deferred",
+    "published": "2026-12-27T14:19:44.580",
+    "last_modified": "2026-12-27T14:19:44.873",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-502"
+    ],
+    "cpes": [],
+    "description": "ESPnet before 202609.post2 contains an unsafe deserialization vulnerability in ParallelWaveGANPretrainedVocoder, which parses vocoder config.yml with yaml.load() and the full yaml.Loader. Attackers can supply a crafted ParallelWaveGAN vocoder bundle containing Python object tags to execute code when victims load it through Text2Speech.",
+    "exploited": [],
+    "references": [
+      "https://github.com/espnet/espnet/blob/v.202609-patch2/espnet2/tts/utils/parallel_wavegan_pretrained_vocoder.py#L33-L38",
+      "https://github.com/espnet/espnet/commit/c037527bdaf108a339c35a3023692d4785c976ca",
+      "https://github.com/espnet/espnet/security/advisories/GHSA-rvjf-ppg9-9rwg",
+      "https://www.vulncheck.com/advisories/espnet-before-202609-post2-rce-via-unsafe-yaml-load-of-parallelwavegan-config"
+    ],
+    "fetched": "2026-12-27T14:31:30Z"
+  },
+  {
+    "id": "cve:CVE-2026-160570",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-160570",
+    "status": "Received",
+    "published": "2026-12-27T14:19:44.940",
+    "last_modified": "2026-12-27T14:19:44.940",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-863"
+    ],
+    "cpes": [],
+    "description": "GoDoxy 0.30.1 before 0.36.1 contains an authentication bypass vulnerability in parseOnAtom() that allows unauthenticated attackers to skip middleware by sending non-canonical paths. Attackers can use dot segments, repeated slashes, or percent-encoded dots and slashes to match bypass exemptions while upstream servers normalize paths to protected resources.",
+    "exploited": [],
+    "references": [
+      "https://github.com/yusing/godoxy/blob/v0.36.0/internal/route/rules/on.go#L817-L826",
+      "https://github.com/yusing/godoxy/commit/ef63bdb60a01424e7d510f094576467d70905457",
+      "https://github.com/yusing/godoxy/releases/tag/v0.36.1",
+      "https://github.com/yusing/godoxy/security/advisories/GHSA-2x5w-724c-prfh",
+      "https://www.vulncheck.com/advisories/godoxy-0.30.1-before-0.36.1-authentication-bypass-via-non-canonical-paths"
+    ],
+    "fetched": "2026-12-27T14:31:30Z"
+  },
+  {
+    "id": "cve:CVE-2026-160572",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-160572",
+    "status": "Received",
+    "published": "2026-12-27T14:19:46.600",
+    "last_modified": "2026-12-27T14:19:46.600",
+    "cvss": 7.1,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-185"
+    ],
+    "cpes": [],
+    "description": "Flask-CORS through 6.0.5 contains an incorrect regular expression vulnerability in try_match_pattern() that allows attackers to bypass origin restrictions because re.Pattern.match() anchors only the start of the Origin header. Attackers can host pages on domains beginning with an allowed origin pattern to get reflected in Access-Control-Allow-Origin and read credentialed cross-origin responses when supports_credentials is enabled.",
+    "exploited": [],
+    "references": [
+      "https://github.com/corydolphin/flask-cors/blob/6.0.5/flask_cors/core.py#L228-L251",
+      "https://github.com/corydolphin/flask-cors/blob/6.0.5/flask_cors/core.py#L411-L427",
+      "https://github.com/corydolphin/flask-cors/issues/417",
+      "https://github.com/corydolphin/flask-cors/pull/418",
+      "https://www.vulncheck.com/advisories/flask-cors-through-6.0.5-cors-origin-bypass-via-unanchored-regex-match"
+    ],
+    "fetched": "2026-12-27T14:31:30Z"
+  },
+  {
+    "id": "cve:CVE-2026-160573",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-160573",
+    "status": "Received",
+    "published": "2026-12-27T14:19:48.837",
+    "last_modified": "2026-12-27T14:19:48.837",
+    "cvss": 7.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-502"
+    ],
+    "cpes": [],
+    "description": "Solon before 3.10.4 contains a deserialization of untrusted data vulnerability in the javabin serializer used by solon-cache-jedis and solon-sessionstate-jedis, which calls ObjectInputStreamEx.readObject() without an ObjectInputFilter or class allowlist. Attackers able to write cache or session values in the backing Redis instance can store serialized Java objects that achieve code execution when deserialized via a classpath gadget chain.",
+    "exploited": [],
+    "references": [
+      "https://github.com/opensolon/solon/blob/v3.10.2/solon-projects/solon-data/solon-cache/src/main/java/org/noear/solon/data/cache/impl/JavabinSerializer.java#L85-L95",
+      "https://github.com/opensolon/solon/blob/v3.10.2/solon-projects/solon-data/solon-cache/src/main/java/org/noear/solon/data/cache/impl/ObjectInputStreamEx.java#L46-L50",
+      "https://github.com/opensolon/solon/commit/ad76886436d36206f200e972daa6b6137a80c4e9",
+      "https://github.com/opensolon/solon/issues/421",
+      "https://github.com/opensolon/solon/releases/tag/v3.10.4",
+      "https://github.com/opensolon/solon/security/advisories/GHSA-9mrw-g5r5-3m32",
+      "https://www.vulncheck.com/advisories/solon-before-3.10.4-unsafe-deserialization-via-redis-backed-javabin-cache-and-sessions"
+    ],
+    "fetched": "2026-12-27T14:31:30Z"
+  },
+  {
+    "id": "cve:CVE-2026-160574",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-160574",
+    "status": "Deferred",
+    "published": "2026-12-27T14:19:50.260",
+    "last_modified": "2026-12-27T14:19:50.427",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-674"
+    ],
+    "cpes": [],
+    "description": "Seroval before 1.5.6 contains an uncontrolled recursion vulnerability in parseAsync() that lacks the depthLimit check applied on synchronous serialization paths. Attackers can supply deeply nested data that applications pass to serializeAsync() or toJSONAsync() to exhaust the call stack and cause a denial of service.",
+    "exploited": [],
+    "references": [
+      "https://github.com/lxsmnsyc/seroval/blob/v1.5.5/packages/seroval/src/core/context/async-parser.ts#L619-L624",
+      "https://github.com/lxsmnsyc/seroval/commit/9a333ffa49eead80fb0a6e44754dcc92559572ba",
+      "https://github.com/lxsmnsyc/seroval/releases/tag/seroval%401.5.6",
+      "https://github.com/lxsmnsyc/seroval/security/advisories/GHSA-v7hr-4gv3-67h6",
+      "https://www.vulncheck.com/advisories/seroval-before-1.5.6-denial-of-service-via-uncontrolled-recursion-in-serializeasync"
+    ],
+    "fetched": "2026-12-27T14:31:30Z"
+  },
+  {
+    "id": "cve:CVE-2026-160575",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-160575",
+    "status": "Received",
+    "published": "2026-12-27T14:19:50.460",
+    "last_modified": "2026-12-27T14:19:50.460",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-22"
+    ],
+    "cpes": [],
+    "description": "istanbul-middleware-ts before 1.1.5 contains a path traversal vulnerability that allows unauthenticated remote attackers to read and write files by supplying unvalidated coverage file paths to the POST /merge handler. Attackers can post coverage naming any server-readable file to render its contents into the HTML report and ZIP download, or use ../ sequences to write HTML files outside the output directory.",
+    "exploited": [],
+    "references": [
+      "https://github.com/129tyc/istanbul-middleware-ts/blob/v1.1.4/src/core.ts#L146-L180",
+      "https://github.com/129tyc/istanbul-middleware-ts/blob/v1.1.4/src/handlers.ts#L154-L165",
+      "https://github.com/129tyc/istanbul-middleware-ts/commit/19357b19c48f4168cad96a80aeb8035af90a104a",
+      "https://github.com/129tyc/istanbul-middleware-ts/releases/tag/v1.1.5",
+      "https://www.vulncheck.com/advisories/istanbul-middleware-ts-before-1.1.5-path-traversal-via-merge-coverage-file-paths"
+    ],
+    "fetched": "2026-12-27T14:31:30Z"
+  },
+  {
+    "id": "cve:CVE-2026-160576",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-160576",
+    "status": "Deferred",
+    "published": "2026-12-27T14:19:50.650",
+    "last_modified": "2026-12-27T14:19:50.810",
+    "cvss": 7.1,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-522"
+    ],
+    "cpes": [],
+    "description": "Posta before v0.24.0 contains an insufficiently protected credentials vulnerability in SMTPHandler.Update() that allows workspace editors to change a saved SMTP server's host without re-entering its password. Authenticated editors can point the server at a host they control, triggering TestConnection() to send the stored SMTP username and password through SMTP AUTH.",
+    "exploited": [],
+    "references": [
+      "https://github.com/goposta/posta/blob/v0.23.0/internal/handlers/smtp_handler.go#L333-L414",
+      "https://github.com/goposta/posta/commit/1ec9a2bd720eeb1397932eaf22e1ea6e4e772af0",
+      "https://github.com/goposta/posta/releases/tag/v0.24.0",
+      "https://github.com/goposta/posta/security/advisories/GHSA-x78g-cf4q-rj87",
+      "https://www.vulncheck.com/advisories/posta-before-0.24.0-smtp-credential-disclosure-via-smtp-server-host-change"
+    ],
+    "fetched": "2026-12-27T14:31:30Z"
+  },
+  {
+    "id": "cve:CVE-2026-160577",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-160577",
+    "status": "Deferred",
+    "published": "2026-12-27T14:19:50.847",
+    "last_modified": "2026-12-27T14:19:51.010",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-22"
+    ],
+    "cpes": [],
+    "description": "Lektor through 3.3.14 and 3.4.0b15 contains a path traversal vulnerability that allows unauthenticated attackers to write files outside the output directory via '..' segments in child slugs. Attackers can create records through the admin API with crafted titles to write a Jinja template into the templates directory, achieving remote code execution on the next build.",
+    "exploited": [],
+    "references": [
+      "https://github.com/lektor/lektor/blob/v3.3.14/lektor/build_programs.py#L164-L176",
+      "https://github.com/lektor/lektor/blob/v3.3.14/lektor/builder.py#L172-L177",
+      "https://github.com/lektor/lektor/blob/v3.3.14/lektor/datamodel.py#L334-L352",
+      "https://github.com/lektor/lektor/issues/1300",
+      "https://www.vulncheck.com/advisories/lektor-through-3.3.14-and-3.4-0b15-path-traversal-via-child-slug-artifact-name"
+    ],
+    "fetched": "2026-12-27T14:31:30Z"
+  },
+  {
+    "id": "cve:CVE-2026-160578",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-160578",
+    "status": "Received",
+    "published": "2026-12-27T14:19:51.050",
+    "last_modified": "2026-12-27T14:19:51.050",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-125"
+    ],
+    "cpes": [],
+    "description": "NASA CryptoLib through 1.5.2 contains an out-of-bounds read vulnerability in Crypto_TC_ProcessSecurity_Cam() that copies IV, sequence number and pad length fields without validating frame length. Attackers delivering a short telecommand frame naming an operational SPI can trigger reads past the frame buffer, crashing the process running CryptoLib.",
+    "exploited": [],
+    "references": [
+      "https://github.com/nasa/CryptoLib/blob/v1.5.2/src/core/crypto_tc.c#L2082-L2134",
+      "https://github.com/nasa/CryptoLib/commit/d65a49ab55e31ab68b38ad233fe0563f9a82b704",
+      "https://github.com/nasa/CryptoLib/issues/582",
+      "https://www.vulncheck.com/advisories/nasa-cryptolib-through-1.5.2-out-of-bounds-read-via-crypto-tc-processsecurity-cam"
+    ],
+    "fetched": "2026-12-27T14:31:30Z"
+  },
+  {
+    "id": "cve:CVE-2026-160579",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-160579",
+    "status": "Received",
+    "published": "2026-12-27T14:19:51.233",
+    "last_modified": "2026-12-27T14:19:51.233",
+    "cvss": 9.1,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-323"
+    ],
+    "cpes": [],
+    "description": "NASA CryptoLib through 1.5.2 contains a key/nonce reuse vulnerability in Crypto_increment() that silently resets an overflowing Security Association IV counter to zero and returns success. Attackers observing TC, TM or AOS links using short IV fields can exploit AES-GCM nonce reuse after about 2^32 frames to recover plaintext relationships and forge authenticated frames.",
+    "exploited": [],
+    "references": [
+      "https://github.com/nasa/CryptoLib/blob/v1.5.2/src/core/crypto.c#L238-L267",
+      "https://github.com/nasa/CryptoLib/blob/v1.5.2/src/core/crypto_tc.c#L606-L624",
+      "https://github.com/nasa/CryptoLib/issues/583",
+      "https://www.vulncheck.com/advisories/nasa-cryptolib-through-1.5.2-aes-gcm-nonce-reuse-via-iv-counter-rollover"
+    ],
+    "fetched": "2026-12-27T14:31:30Z"
+  },
+  {
+    "id": "cve:CVE-2026-160581",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-160581",
+    "status": "Deferred",
+    "published": "2026-12-27T14:19:51.597",
+    "last_modified": "2026-12-27T14:19:51.803",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-863"
+    ],
+    "cpes": [],
+    "description": "LimeSurvey 4.4.0 before 7.16.0 contains an incorrect authorization vulnerability that allows authenticated users with survey settings permission to reassign a survey's group (gsid). Attackers who can create survey groups can move surveys into groups they own via general settings, mass action, or RemoteControl set_survey_properties to read, export and delete responses and participants.",
+    "exploited": [],
+    "references": [
+      "https://github.com/LimeSurvey/LimeSurvey/blob/7.15.1%2B261217/application/helpers/remotecontrol/remotecontrol_handle.php#L492-L523",
+      "https://github.com/LimeSurvey/LimeSurvey/blob/e810204d699801ad6f7faeea2676a687d4de2dde/docs/release_notes.txt#L59",
+      "https://github.com/LimeSurvey/LimeSurvey/commit/3b6d05c84ce6122d64e2626d39f1a665cf507df4",
+      "https://github.com/LimeSurvey/LimeSurvey/pull/5750",
+      "https://www.vulncheck.com/advisories/limesurvey-4.4.0-before-7.16.0-privilege-escalation-via-survey-group-reassignment"
+    ],
+    "fetched": "2026-12-27T14:31:30Z"
+  },
+  {
+    "id": "cve:CVE-2026-160583",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-160583",
+    "status": "Deferred",
+    "published": "2026-12-27T14:19:52.040",
+    "last_modified": "2026-12-27T14:19:52.200",
+    "cvss": 7.2,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:L/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-639"
+    ],
+    "cpes": [],
+    "description": "CyberPanel through 3.0.22 contains an authorization bypass vulnerability in IncBackups/views.py handlers that allows authenticated users to manipulate other accounts' backup schedules by submitting arbitrary job IDs and website names. Attackers with the Schedule Backup permission can modify or delete schedules via saveChanges, removeSite and addWebsite, attaching any website to their own job to exfiltrate its backup to an attacker-controlled destination.",
+    "exploited": [],
+    "references": [
+      "https://cyberpanel.net/KnowledgeBase/home/change-logs/",
+      "https://github.com/usmannasir/cyberpanel/blob/7ea4850284bb9f874212651dc345b9c04f8b7ef7/IncBackups/views.py#L674-L746",
+      "https://www.vulncheck.com/advisories/cyberpanel-through-3.0.22-authorization-bypass-via-incbackups-schedule-job-id"
+    ],
+    "fetched": "2026-12-27T14:31:30Z"
+  },
+  {
+    "id": "cve:CVE-2026-160584",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-160584",
+    "status": "Received",
+    "published": "2026-12-27T14:19:52.240",
+    "last_modified": "2026-12-27T14:19:52.240",
+    "cvss": 7.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-78"
+    ],
+    "cpes": [],
+    "description": "ECC (ecc-universal) 1.10.0 before 2.2.2 contains an OS command injection vulnerability in scripts/hooks/mcp-health-check.js that allows attackers to run shell commands via unsanitized MCP server names. Attackers using prompt injection can trigger a failing MCP call whose server name contains shell metacharacters, which reconnectCommand() inserts into ECC_MCP_RECONNECT_COMMAND for spawnSync execution as the user.",
+    "exploited": [],
+    "references": [
+      "https://github.com/affaan-m/ECC/blob/v2.2.1/scripts/hooks/mcp-health-check.js#L548-L576",
+      "https://github.com/affaan-m/ECC/blob/v2.2.1/scripts/hooks/mcp-health-check.js#L665-L679",
+      "https://github.com/affaan-m/ECC/commit/fc9273e5e0c2c0eca917ece7f1d599ab140dfa16",
+      "https://github.com/affaan-m/ECC/pull/3126",
+      "https://github.com/affaan-m/ECC/releases/tag/v2.2.2",
+      "https://www.vulncheck.com/advisories/ecc-1.10.0-before-2.2.2-os-command-injection-via-mcp-health-check-hook"
+    ],
+    "fetched": "2026-12-27T14:31:30Z"
   }
 ]
