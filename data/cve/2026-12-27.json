@@ -374,5 +374,61 @@
     ],
     "fetched": "2026-12-27T03:46:00Z",
     "changes": "NVD Initial Analysis: added CVSS V3.1 score, affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-141578",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-141578",
+    "status": "Analyzed",
+    "published": "2026-12-08T18:23:13.767",
+    "last_modified": "2026-12-27T03:49:10.380",
+    "cvss": 7.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-122"
+    ],
+    "cpes": [
+      "microsoft:365_copilot",
+      "microsoft:microsoft_365",
+      "microsoft:office_2021",
+      "microsoft:office_2024"
+    ],
+    "description": "Heap-based buffer overflow in Microsoft Graphics Component allows an authorized attacker to execute code locally.",
+    "exploited": [],
+    "references": [
+      "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141578"
+    ],
+    "fetched": "2026-12-27T04:01:24Z",
+    "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-141579",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-141579",
+    "status": "Analyzed",
+    "published": "2026-12-08T18:23:13.927",
+    "last_modified": "2026-12-27T03:50:29.340",
+    "cvss": 7.0,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-476"
+    ],
+    "cpes": [
+      "microsoft:365_copilot",
+      "microsoft:microsoft_365",
+      "microsoft:office_2021",
+      "microsoft:office_2024"
+    ],
+    "description": "Null pointer dereference in Microsoft Graphics Component allows an authorized attacker to execute code locally.",
+    "exploited": [],
+    "references": [
+      "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141579"
+    ],
+    "fetched": "2026-12-27T04:01:24Z",
+    "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
   }
 ]
