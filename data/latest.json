@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-27T03:31:14Z",
+  "generated": "2026-12-27T03:46:00Z",
   "window_hours": 24,
   "news": [
     {
@@ -578,6 +578,31 @@
         "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142658"
       ],
       "fetched": "2026-12-27T03:31:14Z",
+      "changes": "NVD Initial Analysis: added CVSS V3.1 score, affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-142659",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-142659",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:23:19.683",
+      "last_modified": "2026-12-27T03:34:22.120",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-367"
+      ],
+      "cpes": [
+        "microsoft:powershell"
+      ],
+      "description": "Time-of-check time-of-use (toctou) race condition in Microsoft PowerShell allows an authorized attacker to elevate privileges over a network.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142659"
+      ],
+      "fetched": "2026-12-27T03:46:00Z",
       "changes": "NVD Initial Analysis: added CVSS V3.1 score, affected products (CPE), reference tags"
     },
     {
@@ -1730,6 +1755,62 @@
       "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
+      "id": "cve:CVE-2026-141576",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-141576",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:23:13.440",
+      "last_modified": "2026-12-27T03:44:19.613",
+      "cvss": 7.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-122"
+      ],
+      "cpes": [
+        "microsoft:365_copilot",
+        "microsoft:microsoft_365",
+        "microsoft:office_2021",
+        "microsoft:office_2024"
+      ],
+      "description": "Heap-based buffer overflow in Microsoft Graphics Component allows an authorized attacker to execute code locally.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141576"
+      ],
+      "fetched": "2026-12-27T03:46:00Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-141577",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-141577",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:23:13.600",
+      "last_modified": "2026-12-27T03:45:56.640",
+      "cvss": 7.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-122"
+      ],
+      "cpes": [
+        "microsoft:365_copilot",
+        "microsoft:microsoft_365",
+        "microsoft:office_2021",
+        "microsoft:office_2024"
+      ],
+      "description": "Heap-based buffer overflow in Microsoft Graphics Component allows an authorized attacker to execute code locally.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141577"
+      ],
+      "fetched": "2026-12-27T03:46:00Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
       "id": "cve:CVE-2026-100226",
       "type": "cve",
       "source": "NVD",
@@ -2459,6 +2540,34 @@
       "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
+      "id": "cve:CVE-2026-141575",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-141575",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:23:13.280",
+      "last_modified": "2026-12-27T03:42:02.730",
+      "cvss": 7.0,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-122"
+      ],
+      "cpes": [
+        "microsoft:365_copilot",
+        "microsoft:microsoft_365",
+        "microsoft:office_2021",
+        "microsoft:office_2024"
+      ],
+      "description": "Heap-based buffer overflow in Microsoft Graphics Component allows an authorized attacker to execute code locally.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141575"
+      ],
+      "fetched": "2026-12-27T03:46:00Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
       "id": "cve:CVE-2026-71197",
       "type": "cve",
       "source": "NVD",
@@ -2512,7 +2621,7 @@
   "osv": [],
   "counts": {
     "news": 7,
-    "cve": 96,
+    "cve": 100,
     "osv": 0
   },
   "briefings": []
