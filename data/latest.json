@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-27T21:16:03Z",
+  "generated": "2026-12-27T21:31:32Z",
   "window_hours": 24,
   "news": [
     {
@@ -1168,6 +1168,59 @@
         "https://vuldb.com/vuln/465579/cti"
       ],
       "fetched": "2026-12-27T20:31:21Z"
+    },
+    {
+      "id": "cve:CVE-2026-160309",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-160309",
+      "status": "Deferred",
+      "published": "2026-12-27T21:18:01.523",
+      "last_modified": "2026-12-27T21:18:01.740",
+      "cvss": 8.6,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-77",
+        "CWE-78"
+      ],
+      "cpes": [],
+      "description": "A vulnerability was found in Easypanel up to 2.32.0. This issue affects some unknown processing of the file /ws/serviceLogs of the component serviceLogs WebSocket Endpoint. Performing a manipulation of the argument composeInternalService results in os command injection. It is possible to initiate the attack remotely. The exploit has been made public and could be used. The vendor was contacted early about this disclosure but did not respond in any way.",
+      "exploited": [],
+      "references": [
+        "https://github.com/Ev3rR3d/easypanel_cve/blob/main/Easypanel_servicelogs_rce/Easypanel%20Servicelogs%20Command%20Injection%20RCE.pdf",
+        "https://vuldb.com/cve/CVE-2026-160309",
+        "https://vuldb.com/submit/881296",
+        "https://vuldb.com/vuln/465580",
+        "https://vuldb.com/vuln/465580/cti"
+      ],
+      "fetched": "2026-12-27T21:31:32Z"
+    },
+    {
+      "id": "cve:CVE-2026-160310",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-160310",
+      "status": "Deferred",
+      "published": "2026-12-27T21:18:01.777",
+      "last_modified": "2026-12-27T21:18:01.990",
+      "cvss": 8.6,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-22"
+      ],
+      "cpes": [],
+      "description": "A vulnerability was determined in Easypanel up to 2.32.0. Impacted is an unknown function of the file /api/upload-code of the component Source Code Upload API Endpoint. Executing a manipulation of the argument serviceName can lead to path traversal. It is possible to launch the attack remotely. The exploit has been publicly disclosed and may be utilized. The vendor was contacted early about this disclosure but did not respond in any way.",
+      "exploited": [],
+      "references": [
+        "https://github.com/Ev3rR3d/easypanel_cve/blob/main/Easypanel_servicelogs_rce/Easypanel%20Servicelogs%20Command%20Injection%20RCE.pdf",
+        "https://vuldb.com/cve/CVE-2026-160310",
+        "https://vuldb.com/submit/881297",
+        "https://vuldb.com/vuln/465581",
+        "https://vuldb.com/vuln/465581/cti"
+      ],
+      "fetched": "2026-12-27T21:31:32Z"
     },
     {
       "id": "cve:CVE-2026-160395",
@@ -2461,7 +2514,7 @@
   ],
   "counts": {
     "news": 7,
-    "cve": 88,
+    "cve": 90,
     "osv": 5
   },
   "briefings": []
