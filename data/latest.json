@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-27T09:16:15Z",
+  "generated": "2026-12-27T09:31:18Z",
   "window_hours": 24,
   "news": [
     {
@@ -2230,6 +2230,28 @@
       "fetched": "2026-12-27T08:31:17Z"
     },
     {
+      "id": "cve:CVE-2026-159405",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-159405",
+      "status": "Deferred",
+      "published": "2026-12-27T09:18:05.693",
+      "last_modified": "2026-12-27T09:18:05.883",
+      "cvss": 7.1,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:L",
+      "cwe": [
+        "CWE-79"
+      ],
+      "cpes": [],
+      "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Supsystic Contact Form by Supsystic contact-form-by-supsystic allows Reflected XSS.This issue affects Contact Form by Supsystic: from n/a before 1.13.5.",
+      "exploited": [],
+      "references": [
+        "https://patchstack.com/database/wordpress/plugin/contact-form-by-supsystic/vulnerability/wordpress-contact-form-by-supsystic-plugin-1-13-5-cross-site-scripting-xss-vulnerability?_s_id=cve"
+      ],
+      "fetched": "2026-12-27T09:31:18Z"
+    },
+    {
       "id": "cve:CVE-2026-159106",
       "type": "cve",
       "source": "NVD",
@@ -2589,7 +2611,7 @@
   "osv": [],
   "counts": {
     "news": 6,
-    "cve": 99,
+    "cve": 100,
     "osv": 0
   },
   "briefings": []
