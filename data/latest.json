@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-27T04:15:58Z",
+  "generated": "2026-12-27T04:31:13Z",
   "window_hours": 24,
   "news": [
     {
@@ -606,6 +606,32 @@
       "changes": "NVD Initial Analysis: added CVSS V3.1 score, affected products (CPE), reference tags"
     },
     {
+      "id": "cve:CVE-2026-160445",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-160445",
+      "status": "Received",
+      "published": "2026-12-27T04:18:05.563",
+      "last_modified": "2026-12-27T04:18:05.563",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-287"
+      ],
+      "cpes": [],
+      "description": "Mouthful 1.1.1 through 1.2.0 contains an authentication bypass vulnerability in Router.Login() that ignores the disablePasswordLogin setting on OAuth-only instances. Unauthenticated attackers can send an empty or sample password to POST /v1/admin/login to obtain an administrator session and read, publish, edit, or delete comments.",
+      "exploited": [],
+      "references": [
+        "https://github.com/vkuznecovas/mouthful/blob/1.2.0/api/router.go#L416-L435",
+        "https://github.com/vkuznecovas/mouthful/blob/1.2.0/api/server.go#L150-L154",
+        "https://github.com/vkuznecovas/mouthful/blob/1.2.0/api/server.go#L27-L36",
+        "https://github.com/vkuznecovas/mouthful/issues/151",
+        "https://www.vulncheck.com/advisories/mouthful-1.1.1-through-1.2.0-authentication-bypass-via-password-login-on-oauth-only-instances"
+      ],
+      "fetched": "2026-12-27T04:31:13Z"
+    },
+    {
       "id": "cve:CVE-2026-158759",
       "type": "cve",
       "source": "NVD",
@@ -813,6 +839,34 @@
         "https://www.boldt-webservice.de/index.php/en/joomla-extensions/bwpostman.html"
       ],
       "fetched": "2026-12-26T17:31:32Z"
+    },
+    {
+      "id": "cve:CVE-2026-160446",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-160446",
+      "status": "Received",
+      "published": "2026-12-27T04:18:05.757",
+      "last_modified": "2026-12-27T04:18:05.757",
+      "cvss": 8.7,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-345"
+      ],
+      "cpes": [],
+      "description": "L-Shop 1.0.0-beta2 contains an insufficient verification of data authenticity vulnerability that allows unauthenticated attackers to forge payment callbacks via /payment/result/{payer}. Attackers can compute a valid Robokassa SignatureValue using the default empty validation_password to mark pending purchases as paid without payment.",
+      "exploited": [],
+      "references": [
+        "https://github.com/D3lph1/L-Shop/blob/1.0.0-beta2/app/Handlers/Frontend/Shop/Payment/ResultHandler.php#L60-L74",
+        "https://github.com/D3lph1/L-Shop/blob/1.0.0-beta2/app/Services/Purchasing/Payers/Pool.php#L27-L36",
+        "https://github.com/D3lph1/L-Shop/blob/1.0.0-beta2/app/Services/Purchasing/Payments/Robokassa/Checkout.php#L138-L151",
+        "https://github.com/D3lph1/L-Shop/blob/1.0.0-beta2/config/default.php#L100-L105",
+        "https://github.com/D3lph1/L-Shop/issues/131",
+        "https://github.com/D3lph1/L-Shop/releases/tag/1.0.0-beta2",
+        "https://www.vulncheck.com/advisories/l-shop-1.0.0-beta2-payment-callback-forgery-via-disabled-robokassa-payer"
+      ],
+      "fetched": "2026-12-27T04:31:13Z"
     },
     {
       "id": "cve:CVE-2026-160127",
@@ -1529,6 +1583,28 @@
       "fetched": "2026-12-26T22:31:12Z"
     },
     {
+      "id": "cve:CVE-2026-159221",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-159221",
+      "status": "Received",
+      "published": "2026-12-27T04:18:04.130",
+      "last_modified": "2026-12-27T04:18:04.130",
+      "cvss": 8.4,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:L/VI:H/VA:H/SC:L/SI:L/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:N/AU:Y/R:I/V:D/RE:L/U:Green",
+      "cwe": [
+        "CWE-306"
+      ],
+      "cpes": [],
+      "description": "DBMail before 3.5.7 is vulnerable to an unauthenticated IMAP client sending an empty CRAM-MD5 response to log into any active account stored with cleartext passwords. Only configurations allowing AUTH=CRAM-MD5 with auth=sql using cleartext passwords are vulnerable. (CRAM-MD5 has been deprecated for over a decade and cleartext passwords should never be used in production environments.)",
+      "exploited": [],
+      "references": [
+        "https://dbmail.org/wws/arc/dbmail-announce/2026-12/msg00000.html"
+      ],
+      "fetched": "2026-12-27T04:31:13Z"
+    },
+    {
       "id": "cve:CVE-2026-160207",
       "type": "cve",
       "source": "NVD",
@@ -1553,6 +1629,33 @@
         "https://www.vulncheck.com/advisories/jarvis-registry-asc0-3.0-before-asc0-6.0-path-traversal-via-a2a-http-json-proxy"
       ],
       "fetched": "2026-12-26T14:29:29Z"
+    },
+    {
+      "id": "cve:CVE-2026-160449",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-160449",
+      "status": "Deferred",
+      "published": "2026-12-27T04:18:06.320",
+      "last_modified": "2026-12-27T04:18:06.473",
+      "cvss": 8.3,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:H/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-863"
+      ],
+      "cpes": [],
+      "description": "Portabase 1.38.0 before 1.39.3 contains an incorrect authorization vulnerability in restoreKeyFor() that allows organization managers to obtain the instance master key by restoring legacy encrypted backups. Attackers can restore a pre-1.38.0 backup, decrypt the master key with their own agent key, and decrypt database passwords and channel secrets of every organization.",
+      "exploited": [],
+      "references": [
+        "https://github.com/Portabase/portabase/blob/1.39.2/src/features/agents/utils/restore-key.ts#L16-L31",
+        "https://github.com/Portabase/portabase/blob/1.39.2/src/features/agents/utils/status/restoration.helpers.ts#L100-L111",
+        "https://github.com/Portabase/portabase/commit/85d52c3d61fd171f7bdcb8991756c5c54c1c688e",
+        "https://github.com/Portabase/portabase/releases/tag/1.39.3",
+        "https://github.com/Portabase/portabase/security/advisories/GHSA-gw5v-25xf-j659",
+        "https://www.vulncheck.com/advisories/portabase-1.38.0-before-1.39.3-master-key-disclosure-via-legacy-backup-restore"
+      ],
+      "fetched": "2026-12-27T04:31:13Z"
     },
     {
       "id": "cve:CVE-2026-71196",
@@ -2206,6 +2309,33 @@
       "changes": "NVD Initial Analysis: added CVSS V3.1 score, affected products (CPE), reference tags"
     },
     {
+      "id": "cve:CVE-2026-160452",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-160452",
+      "status": "Received",
+      "published": "2026-12-27T04:18:06.967",
+      "last_modified": "2026-12-27T04:18:06.967",
+      "cvss": 7.1,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-73"
+      ],
+      "cpes": [],
+      "description": "Yunion Cloudpods through 4.1.0-rc.4 contains an external control of file name vulnerability in the image service because SQemuImage.CheckNoBackingFile() ignores VMDK extent and qcow2 data-file references. Authenticated project users can import images referencing node paths, then download the image converted by qemu-img to read arbitrary node files.",
+      "exploited": [],
+      "references": [
+        "https://github.com/yunionio/cloudpods/blob/v4.0.4/pkg/image/models/storage.go#L134-L148",
+        "https://github.com/yunionio/cloudpods/blob/v4.0.4/pkg/util/qemuimg/qemuimg.go#L196-L207",
+        "https://github.com/yunionio/cloudpods/blob/v4.0.4/pkg/util/qemuimg/qemuimg.go#L272-L281",
+        "https://github.com/yunionio/cloudpods/commit/f0bbf507023fa55f3722a39bb4aa6728a79065d6",
+        "https://github.com/yunionio/cloudpods/issues/26651",
+        "https://www.vulncheck.com/advisories/yunion-cloudpods-through-4.1.0-rc.4-arbitrary-file-read-via-vmdk-extent-and-qcow2-data-file"
+      ],
+      "fetched": "2026-12-27T04:31:13Z"
+    },
+    {
       "id": "cve:CVE-2026-158477",
       "type": "cve",
       "source": "NVD",
@@ -2677,7 +2807,7 @@
   "osv": [],
   "counts": {
     "news": 7,
-    "cve": 102,
+    "cve": 107,
     "osv": 0
   },
   "briefings": []
