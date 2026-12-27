@@ -1724,5 +1724,152 @@
       "https://vuldb.com/vuln/465531/cti"
     ],
     "fetched": "2026-12-27T18:31:34Z"
+  },
+  {
+    "id": "cve:CVE-2026-113878",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-113878",
+    "status": "Received",
+    "published": "2026-12-27T20:19:35.100",
+    "last_modified": "2026-12-27T20:19:35.100",
+    "cvss": 8.1,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
+    "cwe": [
+      "CWE-304"
+    ],
+    "cpes": [],
+    "description": "Missing critical step in gssapi-with-mic SSH authentication in sshd-core in Apache MINA SSHD, versions 0.6.0 to 2.20.1 and 3.0.0-M1 to 3.0.0-M7.\n\n\n\n\nApache MINA SSHD is a Java library for client- and server-side SSH. In the server-side implementation of gssapi-with-mic authentication, checking the MIC can be bypassed.\n\n\n\n\nUsers are recommended to upgrade to version 2.21.0 or 3.0.0-M8, which fix this issue.",
+    "exploited": [],
+    "references": [
+      "https://lists.apache.org/thread.html/0hncjno6gv5j8wh0rjly8o51fk35z9ht",
+      "http://www.openwall.com/lists/oss-security/2026/12/26/7"
+    ],
+    "fetched": "2026-12-27T20:31:21Z"
+  },
+  {
+    "id": "cve:CVE-2026-133125",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-133125",
+    "status": "Received",
+    "published": "2026-12-27T20:19:36.667",
+    "last_modified": "2026-12-27T20:19:36.667",
+    "cvss": 7.5,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+    "cwe": [
+      "CWE-770"
+    ],
+    "cpes": [],
+    "description": "An out-of-memory condition in component sshd-core of Apache MINA SSHD, versions < 2.21.0 and 3.0.0-M1 to 3.0.0-M7, may lead to pre-auth DoS in SSH servers implemented using the library.\n\n\n\n\nApache MINA SSHD is a library for client- and server-side SSH. A bug in component sshd-core can be triggered by a malicious client and may lead to pre-auth DoS via OOM.\n\n\n\n\nUsers are recommended to upgrade to versions 2.21.0 or 3.0.0-M8, which fix this issue.",
+    "exploited": [],
+    "references": [
+      "https://lists.apache.org/thread.html/8c6cqfktgpsxko4v5t1d9wdtx2cqvf8x",
+      "http://www.openwall.com/lists/oss-security/2026/12/26/10"
+    ],
+    "fetched": "2026-12-27T20:31:21Z"
+  },
+  {
+    "id": "cve:CVE-2026-145781",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-145781",
+    "status": "Received",
+    "published": "2026-12-27T20:19:36.987",
+    "last_modified": "2026-12-27T20:19:36.987",
+    "cvss": 8.1,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
+    "cwe": [
+      "CWE-305",
+      "CWE-841"
+    ],
+    "cpes": [],
+    "description": "Improper workflow enforcement in component sshd-core in Apache MINA SSHD, versions <= 2.20.1 and 3.0.0-M1 to 3.0.0-M7 can lead to an SSH server accepting multiple SSH_MSG_SERVICE_REQUESTs for the same SSH service.\n\n\n\n\nApache MINA SSHD is a Java library for client- and server-side SSH. The server may accept multiple SSH_MSG_SERVICE_REQUESTs for an already running service. If that service is the authentication service \"ssh_userauth\" and authentication has not yet completed, counters for the number of failed log-in attempts and the like are reset. The client can in this way bypass restrictions on the number of failed log-in attempts. If the server additionally uses a org.apache.sshd.server.auth.pubkey.CachingPublicKeyAuthenticator, it is possible for a client to force a sequence of events that in the end allow it to successfully authenticate with its key but with the name of another user.\n\n\n\n\nUsers are recommended to upgrade to versions 2.21.0 or 3.0.0-M8, which fix this issue.",
+    "exploited": [],
+    "references": [
+      "https://lists.apache.org/thread.html/ccszbrcwxtlfpokbzv7z5x9rz78b39bg",
+      "http://www.openwall.com/lists/oss-security/2026/12/26/11"
+    ],
+    "fetched": "2026-12-27T20:31:21Z"
+  },
+  {
+    "id": "cve:CVE-2026-160307",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-160307",
+    "status": "Deferred",
+    "published": "2026-12-27T20:19:40.080",
+    "last_modified": "2026-12-27T20:19:40.297",
+    "cvss": 8.6,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-862",
+      "CWE-863"
+    ],
+    "cpes": [],
+    "description": "A flaw has been found in Easypanel up to 2.30.0. This affects an unknown part of the file /ws/containerShell of the component Container Shell. This manipulation causes missing authorization. The attack is possible to be carried out remotely. The exploit has been published and may be used. The vendor was contacted early about this disclosure but did not respond in any way.",
+    "exploited": [],
+    "references": [
+      "https://github.com/Ev3rR3d/easypanel_cve/blob/main/Easypanel_containershell_rce/Easypanel%20Containershell%20Broke%20Auth%20RCE.pdf",
+      "https://vuldb.com/cve/CVE-2026-160307",
+      "https://vuldb.com/submit/881294",
+      "https://vuldb.com/vuln/465578",
+      "https://vuldb.com/vuln/465578/cti"
+    ],
+    "fetched": "2026-12-27T20:31:21Z"
+  },
+  {
+    "id": "cve:CVE-2026-160308",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-160308",
+    "status": "Deferred",
+    "published": "2026-12-27T20:19:40.333",
+    "last_modified": "2026-12-27T20:19:40.550",
+    "cvss": 8.6,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-862",
+      "CWE-863"
+    ],
+    "cpes": [],
+    "description": "A vulnerability has been found in Easypanel up to 2.32.0. This vulnerability affects the function projects.getDockerContainers of the component tRPC Endpoint. Such manipulation leads to missing authorization. The attack may be performed from remote. The exploit has been disclosed to the public and may be used. The vendor was contacted early about this disclosure but did not respond in any way.",
+    "exploited": [],
+    "references": [
+      "https://github.com/Ev3rR3d/easypanel_cve/blob/main/Easypanel_containershell_rce/Easypanel%20Containershell%20Broke%20Auth%20RCE.pdf",
+      "https://vuldb.com/cve/CVE-2026-160308",
+      "https://vuldb.com/submit/881295",
+      "https://vuldb.com/vuln/465579",
+      "https://vuldb.com/vuln/465579/cti"
+    ],
+    "fetched": "2026-12-27T20:31:21Z"
+  },
+  {
+    "id": "cve:CVE-2026-160591",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-160591",
+    "status": "Received",
+    "published": "2026-12-27T20:19:40.590",
+    "last_modified": "2026-12-27T20:19:40.590",
+    "cvss": 8.5,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-78"
+    ],
+    "cpes": [],
+    "description": "Vim is an open source, command line text editor. Prior to 9.2.1608, a key code (t_xx or a <key> name) can be set from a modeline or in the sandbox, even with 'modelinestrict', so a crafted file can turn the responses the terminal sends by itself into key presses and execute commands when the file is opened.",
+    "exploited": [],
+    "references": [
+      "https://github.com/vim/vim/commit/d94aed75ce6b32b93d5f76e8a748ae1fd93ef268",
+      "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh"
+    ],
+    "fetched": "2026-12-27T20:31:21Z"
   }
 ]

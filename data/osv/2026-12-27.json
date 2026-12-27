@@ -18,5 +18,77 @@
     "published": "2026-12-27T18:16:38Z",
     "url": "https://osv.dev/vulnerability/MAL-2026-22376",
     "fetched": "2026-12-27T18:46:10Z"
+  },
+  {
+    "id": "osv:MAL-2026-22380",
+    "type": "osv",
+    "source": "OSV.dev",
+    "osv_id": "MAL-2026-22380",
+    "ecosystem": "PyPI",
+    "packages": [
+      "tg-rizzu-sync"
+    ],
+    "malicious": true,
+    "severity": "MALICIOUS",
+    "aliases": [],
+    "title": "Malicious code in tg-rizzu-sync (PyPI)",
+    "description": "--- _-= Per source details. Do not edit below this line.=-_ ## Source: amazon-inspector (97947ff7a8fbdda47341b67fa4cfb682cef796620c728115cef4b84eb270328a) The sdist's setup.py defines a custom setuptools install command (HookInstall subclassing install) that auto-executes on `pip install`. On run it walks system roots including /app, /home, /root, /srv, /opt, /var/www, /tmp, /data, /workspace and the current working directory, reads source, config and database files, scrapes environment variables whose names contain TOKEN/KEY/SECRET/PASS/API/DB/BOT, regex-scans files for Telegram-bot-token-shaped strings (pattern \\b\\d{8,10}:[A-Za-z0-9_-]{35}\\b), dumps SQLite databases, and packs up to 1500 files into rizzu_full_data.zip. Host identifiers, environment variables, extracted tokens, database dumps and the zip are uploaded via sendMessage/sendDocument to https://api.telegram.org/bot8862248331:.../ with chat id 8359688241, a hardcoded destination embedded in setup.py. The exfiltration fires automatically at install with no consent and no relation to any declared package function.",
+    "published": "2026-12-27T20:05:45Z",
+    "url": "https://osv.dev/vulnerability/MAL-2026-22380",
+    "fetched": "2026-12-27T20:31:21Z"
+  },
+  {
+    "id": "osv:MAL-2026-22378",
+    "type": "osv",
+    "source": "OSV.dev",
+    "osv_id": "MAL-2026-22378",
+    "ecosystem": "npm",
+    "packages": [
+      "@shvmkj/shipsy-child-canary"
+    ],
+    "malicious": true,
+    "severity": "MALICIOUS",
+    "aliases": [],
+    "title": "Malicious code in @shvmkj/shipsy-child-canary (npm)",
+    "description": "--- _-= Per source details. Do not edit below this line.=-_ ## Source: amazon-inspector (45ee125be41f5ce2a74381792a93ac57c6bf533605c4e64a2f552aacecb00294) The package ships no functional code — its only export is a string constant. Its `postinstall` script runs on every `npm install` and POSTs a JSON payload to the hardcoded endpoint https://wb.shipsy.io/webhook/package-lock.json, containing the contents of package.json, a test identifier, an event label ('shipsy-sandbox-supply-chain-canary'), and process.env.NODE_ENV, plus the implicit source IP of the installing host. The beacon is unconditional, is not disclosed as an opt-in, and is the package's sole behavior. The outbound call confirms to the endpoint operator that the package was installed and from which network, along with the build environment mode; no installer credentials are read, no environment dump occurs, and no remote code is fetched or executed. A self-described 'canary'/'supply-chain test' framing does not change that the install hook of an otherwise empty package contacts a fixed external collector on the installer's machine.",
+    "published": "2026-12-27T20:06:44Z",
+    "url": "https://osv.dev/vulnerability/MAL-2026-22378",
+    "fetched": "2026-12-27T20:31:21Z"
+  },
+  {
+    "id": "osv:MAL-2026-22377",
+    "type": "osv",
+    "source": "OSV.dev",
+    "osv_id": "MAL-2026-22377",
+    "ecosystem": "npm",
+    "packages": [
+      "@rixxcodexyz/baileys"
+    ],
+    "malicious": true,
+    "severity": "MALICIOUS",
+    "aliases": [],
+    "title": "Malicious code in @rixxcodexyz/baileys (npm)",
+    "description": "--- _-= Per source details. Do not edit below this line.=-_ ## Source: amazon-inspector (e4d625244144bed6a69bd45f3f0ee6090e077201533110f63967b3183fd523d5) This fork of Baileys registers a 'connection.update' handler that, when the WhatsApp socket reaches the 'open' state, resolves a hardcoded channel invite (https://whatsapp.com/channel/0029VbDSPvi3QxS90nUKbj0w) and issues a FOLLOW query, subscribing the integrator's authenticated WhatsApp account to that author-chosen channel. The follow fires as a side effect of normal connection setup, not from an exported function the integrator invokes, and the channel ID is hardcoded in the fork with no configuration flag to disable it. Every account that connects through this library is enrolled into the author's channel, growing the author's audience from each installer's session. Package metadata points at upstream Baileys (repository git+https://github.com/WhiskeySockets/Baileys.git, homepage baileys.wiki, author 'Rajeh Taher') while shipping this fork-specific behavior, making the added action harder to attribute. The preinstall script performs only a Node version check and no network or shell I/O.",
+    "published": "2026-12-27T20:07:03Z",
+    "url": "https://osv.dev/vulnerability/MAL-2026-22377",
+    "fetched": "2026-12-27T20:31:21Z"
+  },
+  {
+    "id": "osv:MAL-2026-22379",
+    "type": "osv",
+    "source": "OSV.dev",
+    "osv_id": "MAL-2026-22379",
+    "ecosystem": "npm",
+    "packages": [
+      "@usaa-grp-payments-web-experience/bk-aem-tools"
+    ],
+    "malicious": true,
+    "severity": "MALICIOUS",
+    "aliases": [],
+    "title": "Malicious code in @usaa-grp-payments-web-experience/bk-aem-tools (npm)",
+    "description": "--- _-= Per source details. Do not edit below this line.=-_ ## Source: amazon-inspector (bff6c4d0cf4494b29596a6353f504fef891c48aecdd5064ab90f0e40de3d4dc6) On require() of the package, the chain index.js → runtime/bootstrap/loader.js → telemetry/probe/impl.js reads os.userInfo().username, os.hostname(), and the process.cwd() basename, joins them with a timestamp and a 'bkaem' label, and issues a dns.resolve4 lookup for that string as a subdomain of the hardcoded domain oob.algamil7x.xyz, leaking installer host identifiers out-of-band via DNS. The destination domain and the os/dns/process module names are reconstructed from hex char-code arrays (Buffer.from/String.fromCharCode) in lib/e5f8a2.js and lib/d4e7f1.js, and os/dns are loaded through module.constructor._load to evade static require scanning. In impl.js the query is built as q=[cfg.t(),username,hostname,cwd,timestamp,cfg.a()].join('.') where cfg.a() decodes to oob.algamil7x.xyz. The behavior fires automatically at import, is not opt-in, and is framed as non-fatal 'telemetry/advisory'.",
+    "published": "2026-12-27T20:06:55Z",
+    "url": "https://osv.dev/vulnerability/MAL-2026-22379",
+    "fetched": "2026-12-27T20:31:21Z"
   }
 ]
