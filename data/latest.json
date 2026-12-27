@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-27T22:16:00Z",
+  "generated": "2026-12-27T22:31:16Z",
   "window_hours": 24,
   "news": [
     {
@@ -92,6 +92,34 @@
     }
   ],
   "cve": [
+    {
+      "id": "cve:CVE-2026-160317",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-160317",
+      "status": "Deferred",
+      "published": "2026-12-27T22:19:00.697",
+      "last_modified": "2026-12-27T22:19:00.920",
+      "cvss": 10.0,
+      "severity": "CRITICAL",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-77",
+        "CWE-78"
+      ],
+      "cpes": [],
+      "description": "A vulnerability was detected in Tektronix Series DPO up to 2.24.4/2.26.13/2.28.19. Affected is an unknown function of the component SetSFPAdapterInfo daemon. Performing a manipulation results in os command injection. Remote exploitation of the attack is possible. Upgrading to version 2.30.14 is able to address this issue. It is advisable to upgrade the affected component.",
+      "exploited": [],
+      "references": [
+        "https://download.tek.com/document/TEK-PSA-004-122026.pdf?_gl=1*317v9o*_gcl_au*MTQxNDA3NTU4NC4xNzkwMDg3NzM5LjI4OTc2NzkwNi4xNzk3Mjc1MzA1LjE3OTcyNzUzMDQ.*_ga*OTIyNTU2NDY5LjE3NTAyODI4ODg.*_ga_1HMYS1JH9M*czE3OTczNzc1ODEkbzM2MyRnMSR0MTc5NzM3ODUzNyRqMjAkbDAkaDAk",
+        "https://vuldb.com/cve/CVE-2026-160317",
+        "https://vuldb.com/submit/1167428",
+        "https://vuldb.com/vuln/465586",
+        "https://vuldb.com/vuln/465586/cti",
+        "https://www.tek.com/en/support/software/firmware/7-series-dpo-nonwindows-firmware-v23014"
+      ],
+      "fetched": "2026-12-27T22:31:16Z"
+    },
     {
       "id": "cve:CVE-2026-160176",
       "type": "cve",
@@ -227,60 +255,30 @@
       "fetched": "2026-12-27T14:31:30Z"
     },
     {
-      "id": "cve:CVE-2026-160414",
+      "id": "cve:CVE-2026-160320",
       "type": "cve",
       "source": "NVD",
-      "cve_id": "CVE-2026-160414",
+      "cve_id": "CVE-2026-160320",
       "status": "Deferred",
-      "published": "2026-12-26T22:18:40.553",
-      "last_modified": "2026-12-26T22:18:40.790",
+      "published": "2026-12-27T22:19:00.970",
+      "last_modified": "2026-12-27T22:19:01.180",
       "cvss": 9.3,
       "severity": "CRITICAL",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
       "cwe": [
-        "CWE-1393"
+        "CWE-266",
+        "CWE-284"
       ],
       "cpes": [],
-      "description": "OpenSign through 3.3.3 contains an authentication bypass vulnerability that allows unauthenticated attackers to log in as contacts by using the contact's email address as both username and password. Attackers can authenticate through /app/login or the loginuser function to read, download, and modify signer documents and change the password to take over the account.",
+      "description": "A flaw has been found in QiYou iYouInstaller 7.2.0.187. Affected by this vulnerability is the function sub_140001754 in the library JYWinRing0.sys of the component Kernel-Mode Driver. Executing a manipulation of the argument PhysicalAddress/AlignNumer/AlignSize can lead to improper access controls. It is possible to launch the attack on the local host. The vendor announced early, that they \"aim to complete remediation and publish the fixed version by November 18, 2026.\"",
       "exploited": [],
       "references": [
-        "https://github.com/OpenSignLabs/OpenSign/blob/v3.3.3/apps/OpenSignServer/cloud/parsefunction/ContactBookAftersave.js#L28-L33",
-        "https://github.com/OpenSignLabs/OpenSign/blob/v3.3.3/apps/OpenSignServer/cloud/parsefunction/editContact.js#L45-L50",
-        "https://github.com/OpenSignLabs/OpenSign/blob/v3.3.3/apps/OpenSignServer/cloud/parsefunction/linkContactToDoc.js#L220-L225",
-        "https://github.com/OpenSignLabs/OpenSign/blob/v3.3.3/apps/OpenSignServer/cloud/parsefunction/savecontact.js#L41-L46",
-        "https://github.com/OpenSignLabs/OpenSign/pull/2375#discussion_r4997855803",
-        "https://github.com/OpenSignLabs/OpenSign/releases/tag/v3.3.3",
-        "https://www.vulncheck.com/advisories/opensign-through-3.3.3-account-takeover-via-email-address-default-password"
+        "https://vuldb.com/cve/CVE-2026-160320",
+        "https://vuldb.com/submit/1000611",
+        "https://vuldb.com/vuln/465587",
+        "https://vuldb.com/vuln/465587/cti"
       ],
-      "fetched": "2026-12-26T22:31:12Z"
-    },
-    {
-      "id": "cve:CVE-2026-160415",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-160415",
-      "status": "Received",
-      "published": "2026-12-26T22:18:40.837",
-      "last_modified": "2026-12-26T22:18:40.837",
-      "cvss": 9.3,
-      "severity": "CRITICAL",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-78"
-      ],
-      "cpes": [],
-      "description": "Volumio before 4.264 contains an OS command injection vulnerability that allows unauthenticated attackers to invoke plugin methods through the Socket.IO callMethod event handler. Attackers reaching port 3000 can inject shell commands into methods like setTimezone() or setHostname(), executing them via execSync as the volumio user or as root.",
-      "exploited": [],
-      "references": [
-        "https://github.com/volumio/volumio3-backend/blob/bfc5bc242ecdc0e4bdda1dd5eadf831638dd0a94/app/index.js#L1090-L1102",
-        "https://github.com/volumio/volumio3-backend/blob/bfc5bc242ecdc0e4bdda1dd5eadf831638dd0a94/app/plugins/system_controller/system/index.js#L1696-L1703",
-        "https://github.com/volumio/volumio3-backend/blob/bfc5bc242ecdc0e4bdda1dd5eadf831638dd0a94/app/plugins/user_interface/websocket/index.js#L329-L337",
-        "https://github.com/volumio/volumio3-backend/commit/96d25e92be38834f207995ad86274a4f4aa36dbc",
-        "https://github.com/volumio/volumio3-backend/pull/368",
-        "https://volumio.com/volumio-os/release-notes/",
-        "https://www.vulncheck.com/advisories/volumio-before-4.264-unauthenticated-os-command-injection-via-socket-io-callmethod"
-      ],
-      "fetched": "2026-12-26T22:31:12Z"
+      "fetched": "2026-12-27T22:31:16Z"
     },
     {
       "id": "cve:CVE-2026-160579",
@@ -306,35 +304,6 @@
         "https://www.vulncheck.com/advisories/nasa-cryptolib-through-1.5.2-aes-gcm-nonce-reuse-via-iv-counter-rollover"
       ],
       "fetched": "2026-12-27T14:31:30Z"
-    },
-    {
-      "id": "cve:CVE-2026-160417",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-160417",
-      "status": "Received",
-      "published": "2026-12-26T22:18:41.457",
-      "last_modified": "2026-12-26T22:18:41.457",
-      "cvss": 9.1,
-      "severity": "CRITICAL",
-      "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-347"
-      ],
-      "cpes": [],
-      "description": "xmlseclibs before 3.2.1 and 4.0.0 before 5.0.3 contains an improper signature verification vulnerability in XMLSecurityKey::verifySignature() that accepts empty or unset HMAC-SHA1 keys. Unauthenticated attackers can compute a valid HMAC with the publicly known empty key to have forged XML, such as authentication assertions, accepted as signed.",
-      "exploited": [],
-      "references": [
-        "https://github.com/robrichards/xmlseclibs/blob/3.2.0/src/XMLSecurityKey.php#L447-L475",
-        "https://github.com/robrichards/xmlseclibs/blob/5.0.2/src/XMLSecurityKey.php#L1629-L1640",
-        "https://github.com/robrichards/xmlseclibs/commit/2a3e7c60badbbee3094d5cd46ac600afe128e4d8",
-        "https://github.com/robrichards/xmlseclibs/commit/934815b396a146a0cb36e26449914dbd9f5484fa",
-        "https://github.com/robrichards/xmlseclibs/releases/tag/3.2.1",
-        "https://github.com/robrichards/xmlseclibs/releases/tag/5.0.3",
-        "https://github.com/robrichards/xmlseclibs/security/advisories/GHSA-mwcm-wf7h-hmgq",
-        "https://www.vulncheck.com/advisories/xmlseclibs-before-3.2.1-and-4.0.0-before-5.0.3-signature-forgery-via-empty-hmac-key"
-      ],
-      "fetched": "2026-12-26T22:31:12Z"
     },
     {
       "id": "cve:CVE-2026-141674",
@@ -892,114 +861,6 @@
       "fetched": "2026-12-27T14:31:30Z"
     },
     {
-      "id": "cve:CVE-2026-160392",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-160392",
-      "status": "Received",
-      "published": "2026-12-26T22:18:35.857",
-      "last_modified": "2026-12-26T22:18:35.857",
-      "cvss": 8.7,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-1394"
-      ],
-      "cpes": [],
-      "description": "Sdcb Chats before 1.17.1.811 contains a default cryptographic key vulnerability that allows unauthenticated attackers to forge signed file links because appsettings.json ships a public placeholder ENCRYPTION_PASSWORD. Attackers can forge valid encrypted file ids for sequential files and request them via the anonymous DownloadPublic endpoint to download every uploaded or generated file.",
-      "exploited": [],
-      "references": [
-        "https://github.com/sdcb/chats/blob/1.17.1.799/src/BE/web/Controllers/Chats/Files/FileController.cs#L156-L157",
-        "https://github.com/sdcb/chats/blob/1.17.1.799/src/BE/web/Services/UrlEncryption/UrlEncryptionFactory.cs#L9-L17",
-        "https://github.com/sdcb/chats/blob/1.17.1.799/src/BE/web/appsettings.json#L13",
-        "https://github.com/sdcb/chats/commit/958abef717f81e5d9c39a35dc9a631ee18163db5",
-        "https://github.com/sdcb/chats/releases/tag/1.17.1.811",
-        "https://www.vulncheck.com/advisories/sdcb-chats-before-1.17.1.811-default-cryptographic-key-via-encryption-password"
-      ],
-      "fetched": "2026-12-26T22:31:12Z"
-    },
-    {
-      "id": "cve:CVE-2026-160397",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-160397",
-      "status": "Received",
-      "published": "2026-12-26T22:18:36.880",
-      "last_modified": "2026-12-26T22:18:36.880",
-      "cvss": 8.7,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-770"
-      ],
-      "cpes": [],
-      "description": "Expr before 1.18.2 contains an allocation of resources without limits vulnerability in the toJSON, string and flatten builtins that allows attackers to bypass the VM memory budget. Attackers can submit sub-kilobyte expressions that repeatedly nest the same array, forcing exponentially large serialization or flattening that exhausts memory and crashes the embedding Go process.",
-      "exploited": [],
-      "references": [
-        "https://github.com/expr-lang/expr/blob/v1.18.1/builtin/builtin.go#L1065-L1082",
-        "https://github.com/expr-lang/expr/blob/v1.18.1/builtin/builtin.go#L497-L507",
-        "https://github.com/expr-lang/expr/commit/473635e3c1c4fe64e5eef113a461b50c0ab47748",
-        "https://github.com/expr-lang/expr/releases/tag/v1.18.2",
-        "https://github.com/expr-lang/expr/security/advisories/GHSA-3xjf-xpfw-crr5",
-        "https://www.vulncheck.com/advisories/expr-before-1.18.2-memory-budget-bypass-via-tojson-string-and-flatten"
-      ],
-      "fetched": "2026-12-26T22:31:12Z"
-    },
-    {
-      "id": "cve:CVE-2026-160420",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-160420",
-      "status": "Received",
-      "published": "2026-12-26T22:18:42.317",
-      "last_modified": "2026-12-26T22:18:42.317",
-      "cvss": 8.7,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-191"
-      ],
-      "cpes": [],
-      "description": "SoapyRemote before 0.5.5 contains an integer underflow vulnerability in the SoapyStreamEndpoint constructor that allows unauthenticated remote attackers to corrupt memory by supplying an unchecked remote:mtu value. Attackers can send a setupStream request with a small MTU so buffer size calculations wrap, causing heap-based buffer overflows or out-of-bounds reads that crash SoapySDRServer.",
-      "exploited": [],
-      "references": [
-        "https://github.com/pothosware/SoapyRemote/blob/soapy-remote-0.5.4/common/SoapyStreamEndpoint.cpp#L33-L46",
-        "https://github.com/pothosware/SoapyRemote/blob/soapy-remote-0.5.4/server/ClientHandler.cpp#L311-L314",
-        "https://github.com/pothosware/SoapyRemote/commit/bdae9bf3cb232639ca21ff3bc027986a8d6f0b95",
-        "https://github.com/pothosware/SoapyRemote/issues/115",
-        "https://github.com/pothosware/SoapyRemote/releases/tag/soapy-remote-0.5.5",
-        "https://www.vulncheck.com/advisories/soapyremote-before-0.5.5-integer-underflow-via-client-supplied-stream-mtu"
-      ],
-      "fetched": "2026-12-26T22:31:12Z"
-    },
-    {
-      "id": "cve:CVE-2026-160421",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-160421",
-      "status": "Received",
-      "published": "2026-12-26T22:18:42.570",
-      "last_modified": "2026-12-26T22:18:42.570",
-      "cvss": 8.7,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-369"
-      ],
-      "cpes": [],
-      "description": "SoapyRemote before 0.5.5 contains a divide by zero vulnerability in the SoapyStreamEndpoint constructor that allows unauthenticated remote attackers to crash the server via empty channel lists. Attackers can send a setupStream request with an empty channel list to SoapySDRServer, causing division by numChans to raise SIGFPE and terminate the server.",
-      "exploited": [],
-      "references": [
-        "https://github.com/pothosware/SoapyRemote/blob/soapy-remote-0.5.4/common/SoapyStreamEndpoint.cpp#L33-L46",
-        "https://github.com/pothosware/SoapyRemote/blob/soapy-remote-0.5.4/server/ClientHandler.cpp#L418-L420",
-        "https://github.com/pothosware/SoapyRemote/commit/bdae9bf3cb232639ca21ff3bc027986a8d6f0b95",
-        "https://github.com/pothosware/SoapyRemote/issues/115",
-        "https://github.com/pothosware/SoapyRemote/releases/tag/soapy-remote-0.5.5",
-        "https://www.vulncheck.com/advisories/soapyremote-before-0.5.5-divide-by-zero-via-empty-stream-channel-list"
-      ],
-      "fetched": "2026-12-26T22:31:12Z"
-    },
-    {
       "id": "cve:CVE-2026-141600",
       "type": "cve",
       "source": "NVD",
@@ -1223,31 +1084,6 @@
       "fetched": "2026-12-27T21:31:32Z"
     },
     {
-      "id": "cve:CVE-2026-160395",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-160395",
-      "status": "Deferred",
-      "published": "2026-12-26T22:18:36.457",
-      "last_modified": "2026-12-26T22:18:36.637",
-      "cvss": 8.6,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-59"
-      ],
-      "cpes": [],
-      "description": "Cronicle through 0.9.150 contains an improper link resolution vulnerability in job log handling in lib/engine.js and lib/job.js that allows users running Run as User plugins to escalate privileges via symlinks. Attackers can replace the world-writable JOB_LOG file with a symlink so the root daemon chmods any file to 777 or returns its contents through get_job_log.",
-      "exploited": [],
-      "references": [
-        "https://github.com/jhuckaby/Cronicle/blob/v0.9.150/lib/engine.js#L61-L62",
-        "https://github.com/jhuckaby/Cronicle/blob/v0.9.150/lib/job.js#L579-L580",
-        "https://github.com/jhuckaby/Cronicle/security/advisories/GHSA-hccw-8gj9-rqr8",
-        "https://www.vulncheck.com/advisories/cronicle-through-0.9.150-privilege-escalation-via-job-log-symlink-following"
-      ],
-      "fetched": "2026-12-26T22:31:12Z"
-    },
-    {
       "id": "cve:CVE-2026-160591",
       "type": "cve",
       "source": "NVD",
@@ -1269,32 +1105,6 @@
         "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh"
       ],
       "fetched": "2026-12-27T20:31:21Z"
-    },
-    {
-      "id": "cve:CVE-2026-160393",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-160393",
-      "status": "Received",
-      "published": "2026-12-26T22:18:36.070",
-      "last_modified": "2026-12-26T22:18:36.070",
-      "cvss": 8.5,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:P/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-79"
-      ],
-      "cpes": [],
-      "description": "Sdcb Chats before 1.17.1.811 contains a stored cross-site scripting vulnerability in FileController.cs that allows authenticated basic-role users to serve malicious HTML via client-supplied Content-Type. Attackers can upload an HTML file served inline without nosniff or CSP, stealing localStorage session tokens to call the API as victims including administrators.",
-      "exploited": [],
-      "references": [
-        "https://github.com/sdcb/chats/blob/1.17.1.799/src/BE/web/Controllers/Chats/Files/FileController.cs#L118",
-        "https://github.com/sdcb/chats/blob/1.17.1.799/src/BE/web/Controllers/Chats/Files/FileController.cs#L179-L195",
-        "https://github.com/sdcb/chats/commit/63f239732d22fe93daa2afcef5127047546f9464",
-        "https://github.com/sdcb/chats/releases/tag/1.17.1.811",
-        "https://www.vulncheck.com/advisories/sdcb-chats-before-1.17.1.811-stored-xss-via-uploaded-file-content-type"
-      ],
-      "fetched": "2026-12-26T22:31:12Z"
     },
     {
       "id": "cve:CVE-2026-159221",
@@ -1370,31 +1180,6 @@
         "https://www.vulncheck.com/advisories/portabase-1.38.0-before-1.39.3-master-key-disclosure-via-legacy-backup-restore"
       ],
       "fetched": "2026-12-27T04:31:13Z"
-    },
-    {
-      "id": "cve:CVE-2026-160390",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-160390",
-      "status": "Deferred",
-      "published": "2026-12-26T22:18:35.457",
-      "last_modified": "2026-12-26T22:18:35.627",
-      "cvss": 8.3,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:H/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-918"
-      ],
-      "cpes": [],
-      "description": "APITable before 1.14.0-beta.1 contains a server-side request forgery vulnerability in the automation 'Send web request' action that passes user-supplied URLs to fetch() without host validation. Authenticated users, including self-registered ones, can configure robots targeting internal hosts or cloud metadata endpoints and read full responses from robot run history.",
-      "exploited": [],
-      "references": [
-        "https://github.com/apitable/apitable/blob/v1.14.0-beta/packages/room-server/src/automation/actions/webhook/index.ts#L94-L106",
-        "https://github.com/apitable/apitable/commit/2694857d02697dd19ac0e132e1d7f248ee0658f6",
-        "https://github.com/apitable/apitable/releases/tag/v1.14.0-beta.1",
-        "https://www.vulncheck.com/advisories/apitable-before-1.14.0-beta.1-ssrf-via-automation-send-web-request-action"
-      ],
-      "fetched": "2026-12-26T22:31:12Z"
     },
     {
       "id": "cve:CVE-2026-113878",
@@ -1762,32 +1547,6 @@
       "fetched": "2026-12-26T23:31:15Z"
     },
     {
-      "id": "cve:CVE-2026-160396",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-160396",
-      "status": "Received",
-      "published": "2026-12-26T22:18:36.677",
-      "last_modified": "2026-12-26T22:18:36.677",
-      "cvss": 7.3,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:L/AC:H/AT:P/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-88"
-      ],
-      "cpes": [],
-      "description": "Charmbracelet Crush before 1.2.0 contains an argument injection vulnerability in the bash tool auto-approval logic in internal/agent/tools/safe.go that checks git grep flags before shell glob expansion. Attackers controlling a repository can commit a file whose name expands to a -O<command> option, executing commands when the agent runs auto-approved git grep without a permission prompt.",
-      "exploited": [],
-      "references": [
-        "https://github.com/charmbracelet/crush/blob/v1.1.0/internal/agent/tools/safe.go#L142",
-        "https://github.com/charmbracelet/crush/blob/v1.1.0/internal/agent/tools/safe.go#L628-L650",
-        "https://github.com/charmbracelet/crush/commit/5ca538c16ce7f57c8a0cfa7cc4f3a06f5e6e7da6",
-        "https://github.com/charmbracelet/crush/releases/tag/v1.2.0",
-        "https://www.vulncheck.com/advisories/crush-before-1.2.0-argument-injection-via-glob-expanded-git-grep-o-flag"
-      ],
-      "fetched": "2026-12-26T22:31:12Z"
-    },
-    {
       "id": "cve:CVE-2026-160583",
       "type": "cve",
       "source": "NVD",
@@ -1810,58 +1569,6 @@
         "https://www.vulncheck.com/advisories/cyberpanel-through-3.0.22-authorization-bypass-via-incbackups-schedule-job-id"
       ],
       "fetched": "2026-12-27T14:31:30Z"
-    },
-    {
-      "id": "cve:CVE-2026-160412",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-160412",
-      "status": "Deferred",
-      "published": "2026-12-26T22:18:40.093",
-      "last_modified": "2026-12-26T22:18:40.270",
-      "cvss": 7.2,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-639"
-      ],
-      "cpes": [],
-      "description": "Kan before 0.9.0 contains an authorization bypass vulnerability that allows workspace members to hijack other memberships by supplying a memberPublicId in an invite magic-link callbackURL. Attackers can request a magic link for a second controlled account naming the owner's admin membership, which acceptInvite() rebinds without validation, gaining admin rights to remove members and delete the workspace.",
-      "exploited": [],
-      "references": [
-        "https://github.com/kanbn/kan/blob/v0.8.0/packages/auth/src/hooks.ts#L147-L165",
-        "https://github.com/kanbn/kan/blob/v0.8.0/packages/db/src/repository/member.repo.ts#L133-L147",
-        "https://github.com/kanbn/kan/commit/5d840fe7943a16ab8cd38e39a95c99f029ec2189",
-        "https://github.com/kanbn/kan/pull/869",
-        "https://github.com/kanbn/kan/releases/tag/v0.9.0",
-        "https://www.vulncheck.com/advisories/kan-before-0.9.0-workspace-admin-takeover-via-memberpublicid-in-invite-callbackurl"
-      ],
-      "fetched": "2026-12-26T22:31:12Z"
-    },
-    {
-      "id": "cve:CVE-2026-160413",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-160413",
-      "status": "Deferred",
-      "published": "2026-12-26T22:18:40.313",
-      "last_modified": "2026-12-26T22:18:40.513",
-      "cvss": 7.2,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-22"
-      ],
-      "cpes": [],
-      "description": "Spug 4.0.0 through 4.1.2 contains a path traversal vulnerability in handle_data_upload() that allows authenticated users to write files outside TRANSFER_DIR. Attackers holding only the pipeline.pipeline.do permission can supply traversal sequences in the token and id fields of POST /api/pipeline/upload/ to create or overwrite files as root.",
-      "exploited": [],
-      "references": [
-        "https://github.com/openspug/spug/blob/v4.1.2/spug_api/apps/pipeline/views.py#L226-L239",
-        "https://github.com/openspug/spug/issues/775",
-        "https://github.com/openspug/spug/pull/776",
-        "https://www.vulncheck.com/advisories/spug-4.0.0-through-4.1.2-path-traversal-file-write-via-pipeline-upload"
-      ],
-      "fetched": "2026-12-26T22:31:12Z"
     },
     {
       "id": "cve:CVE-2026-142755",
@@ -2390,32 +2097,6 @@
       ],
       "fetched": "2026-12-27T04:01:24Z",
       "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
-    },
-    {
-      "id": "cve:CVE-2026-160401",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-160401",
-      "status": "Received",
-      "published": "2026-12-26T22:18:37.710",
-      "last_modified": "2026-12-26T22:18:37.710",
-      "cvss": 7.0,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:L/UI:N/VC:H/VI:N/VA:N/SC:H/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-639"
-      ],
-      "cpes": [],
-      "description": "m3u-editor before 0.14.13 contains an authorization bypass vulnerability in M3uProxyService::resolveMediaServerUpstreamUrl() that rewrites /webdav-media/<id>/stream/ channel URLs using any WebDAV integration's stored credentials. Authenticated users with use_proxy permission can create custom channels pointing at such paths to read files from other users' WebDAV shares.",
-      "exploited": [],
-      "references": [
-        "https://github.com/m3ue/m3u-editor/blob/v0.14.12/app/Services/M3uProxyService.php#L3158-L3185",
-        "https://github.com/m3ue/m3u-editor/commit/8aea98b9c8e3a99b69ef2379365c057dac0cfbb7",
-        "https://github.com/m3ue/m3u-editor/releases/tag/v0.14.13",
-        "https://github.com/m3ue/m3u-editor/security/advisories/GHSA-h853-4wfw-63wv",
-        "https://www.vulncheck.com/advisories/m3u-editor-before-0.14.13-authorization-bypass-via-webdav-media-channel-url"
-      ],
-      "fetched": "2026-12-26T22:31:12Z"
     }
   ],
   "osv": [
@@ -2514,7 +2195,7 @@
   ],
   "counts": {
     "news": 7,
-    "cve": 90,
+    "cve": 78,
     "osv": 5
   },
   "briefings": []
