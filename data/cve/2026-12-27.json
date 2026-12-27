@@ -187,5 +187,83 @@
     ],
     "fetched": "2026-12-27T03:16:00Z",
     "changes": "NVD Initial Analysis: added CVSS V3.1 score, affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-141674",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-141674",
+    "status": "Analyzed",
+    "published": "2026-12-08T18:23:19.187",
+    "last_modified": "2026-12-27T03:29:42.520",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-653"
+    ],
+    "cpes": [
+      "microsoft:powershell"
+    ],
+    "description": "Improper isolation or compartmentalization in Microsoft PowerShell allows an authorized attacker to bypass a security feature locally.",
+    "exploited": [],
+    "references": [
+      "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141674"
+    ],
+    "fetched": "2026-12-27T03:31:14Z",
+    "changes": "NVD Initial Analysis: added CVSS V3.1 score, affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-142658",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-142658",
+    "status": "Analyzed",
+    "published": "2026-12-08T18:23:19.520",
+    "last_modified": "2026-12-27T03:24:23.733",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-1287"
+    ],
+    "cpes": [
+      "microsoft:powershell"
+    ],
+    "description": "Improper input validation in Microsoft PowerShell allows an unauthorized attacker to execute code over a network.",
+    "exploited": [],
+    "references": [
+      "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142658"
+    ],
+    "fetched": "2026-12-27T03:31:14Z",
+    "changes": "NVD Initial Analysis: added CVSS V3.1 score, affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-142756",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-142756",
+    "status": "Analyzed",
+    "published": "2026-12-08T18:23:31.517",
+    "last_modified": "2026-12-27T03:18:16.340",
+    "cvss": 7.5,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-89"
+    ],
+    "cpes": [
+      "microsoft:sql_server_2017",
+      "microsoft:sql_server_2019",
+      "microsoft:sql_server_2022",
+      "microsoft:sql_server_2025"
+    ],
+    "description": "Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an authorized attacker to elevate privileges over a network.",
+    "exploited": [],
+    "references": [
+      "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142756"
+    ],
+    "fetched": "2026-12-27T03:31:14Z",
+    "changes": "NVD Initial Analysis: added CVSS V3.1 score, affected products (CPE), reference tags"
   }
 ]
