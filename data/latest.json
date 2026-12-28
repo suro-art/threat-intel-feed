@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-28T03:16:04Z",
+  "generated": "2026-12-28T03:31:30Z",
   "window_hours": 24,
   "news": [
     {
@@ -266,6 +266,33 @@
       "fetched": "2026-12-28T02:31:21Z"
     },
     {
+      "id": "cve:CVE-2026-160487",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-160487",
+      "status": "Deferred",
+      "published": "2026-12-28T03:18:03.160",
+      "last_modified": "2026-12-28T03:18:03.417",
+      "cvss": 9.3,
+      "severity": "CRITICAL",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-862",
+        "CWE-863"
+      ],
+      "cpes": [],
+      "description": "A security vulnerability has been detected in TRENDnet TEW-632BRP 1.10B32. Impacted is the function httpd_main of the file /sbin/httpd of the component HNAP Handler. Such manipulation leads to missing authorization. It is possible to launch the attack remotely. The exploit has been disclosed publicly and may be used. TRENDnet confirmed that the TEW-632BRP has been EOL since 2012 and that there is no way for them to check whether the vulnerability exists or any method for them to patch it, confirming that no fix is planned for this product. This vulnerability only affects products that are no longer supported by the maintainer.",
+      "exploited": [],
+      "references": [
+        "https://github.com/limou89/vul/blob/main/TRENDnet_TEW-632BRP_HNAP1_Authentication_Bypass.md",
+        "https://vuldb.com/cve/CVE-2026-160487",
+        "https://vuldb.com/submit/1124761",
+        "https://vuldb.com/vuln/465801",
+        "https://vuldb.com/vuln/465801/cti"
+      ],
+      "fetched": "2026-12-28T03:31:30Z"
+    },
+    {
       "id": "cve:CVE-2026-160176",
       "type": "cve",
       "source": "NVD",
@@ -449,56 +476,6 @@
         "https://www.vulncheck.com/advisories/nasa-cryptolib-through-1.5.2-aes-gcm-nonce-reuse-via-iv-counter-rollover"
       ],
       "fetched": "2026-12-27T14:31:30Z"
-    },
-    {
-      "id": "cve:CVE-2026-141674",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-141674",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:23:19.187",
-      "last_modified": "2026-12-27T03:29:42.520",
-      "cvss": 8.8,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-653"
-      ],
-      "cpes": [
-        "microsoft:powershell"
-      ],
-      "description": "Improper isolation or compartmentalization in Microsoft PowerShell allows an authorized attacker to bypass a security feature locally.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141674"
-      ],
-      "fetched": "2026-12-27T03:31:14Z",
-      "changes": "NVD Initial Analysis: added CVSS V3.1 score, affected products (CPE), reference tags"
-    },
-    {
-      "id": "cve:CVE-2026-142658",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-142658",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:23:19.520",
-      "last_modified": "2026-12-27T03:24:23.733",
-      "cvss": 8.8,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-1287"
-      ],
-      "cpes": [
-        "microsoft:powershell"
-      ],
-      "description": "Improper input validation in Microsoft PowerShell allows an unauthorized attacker to execute code over a network.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142658"
-      ],
-      "fetched": "2026-12-27T03:31:14Z",
-      "changes": "NVD Initial Analysis: added CVSS V3.1 score, affected products (CPE), reference tags"
     },
     {
       "id": "cve:CVE-2026-142659",
@@ -2388,6 +2365,28 @@
       "fetched": "2026-12-27T18:31:34Z"
     },
     {
+      "id": "cve:CVE-2026-138588",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-138588",
+      "status": "Received",
+      "published": "2026-12-28T03:18:02.643",
+      "last_modified": "2026-12-28T03:18:02.643",
+      "cvss": 7.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-77"
+      ],
+      "cpes": [],
+      "description": "Pexip Infinity before 41.2, plus 42.0, is affected by improper input validation (for an internal service) that allows a local attacker to execute code as a privileged user on a Pexip Infinity Conferencing Node.",
+      "exploited": [],
+      "references": [
+        "https://docs.pexip.com/admin/security_bulletins.htm"
+      ],
+      "fetched": "2026-12-28T03:31:30Z"
+    },
+    {
       "id": "cve:CVE-2026-141576",
       "type": "cve",
       "source": "NVD",
@@ -2615,32 +2614,48 @@
       "fetched": "2026-12-28T02:31:21Z"
     },
     {
-      "id": "cve:CVE-2026-142756",
+      "id": "cve:CVE-2026-138589",
       "type": "cve",
       "source": "NVD",
-      "cve_id": "CVE-2026-142756",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:23:31.517",
-      "last_modified": "2026-12-27T03:18:16.340",
+      "cve_id": "CVE-2026-138589",
+      "status": "Received",
+      "published": "2026-12-28T03:18:02.803",
+      "last_modified": "2026-12-28T03:18:02.803",
       "cvss": 7.5,
       "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
       "cwe": [
-        "CWE-89"
+        "CWE-1286"
       ],
-      "cpes": [
-        "microsoft:sql_server_2017",
-        "microsoft:sql_server_2019",
-        "microsoft:sql_server_2022",
-        "microsoft:sql_server_2025"
-      ],
-      "description": "Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an authorized attacker to elevate privileges over a network.",
+      "cpes": [],
+      "description": "Pexip Infinity before 42.1 is affected by improper input validation in the signaling implementation that allows a remote attacker to trigger a software abort, resulting in a denial of service.",
       "exploited": [],
       "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142756"
+        "https://docs.pexip.com/admin/security_bulletins.htm"
       ],
-      "fetched": "2026-12-27T03:31:14Z",
-      "changes": "NVD Initial Analysis: added CVSS V3.1 score, affected products (CPE), reference tags"
+      "fetched": "2026-12-28T03:31:30Z"
+    },
+    {
+      "id": "cve:CVE-2026-138592",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-138592",
+      "status": "Received",
+      "published": "2026-12-28T03:18:02.973",
+      "last_modified": "2026-12-28T03:18:02.973",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "cwe": [
+        "CWE-1287"
+      ],
+      "cpes": [],
+      "description": "SIP in Pexip Infinity before 42.1 is affected by improper input validation in the signaling implementation that allows a remote attacker to trigger a software abort resulting in a denial of service.",
+      "exploited": [],
+      "references": [
+        "https://docs.pexip.com/admin/security_bulletins.htm"
+      ],
+      "fetched": "2026-12-28T03:31:30Z"
     },
     {
       "id": "cve:CVE-2026-133125",
@@ -3459,7 +3474,7 @@
   ],
   "counts": {
     "news": 8,
-    "cve": 127,
+    "cve": 128,
     "osv": 5
   },
   "briefings": []
