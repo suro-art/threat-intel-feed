@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-28T17:31:18Z",
+  "generated": "2026-12-28T17:46:00Z",
   "window_hours": 24,
   "news": [
     {
@@ -1735,6 +1735,28 @@
       "changes": "secure CVE Modified: added Affected"
     },
     {
+      "id": "cve:CVE-2026-84255",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-84255",
+      "status": "Received",
+      "published": "2026-12-28T06:18:24.373",
+      "last_modified": "2026-12-28T17:31:32.990",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-287"
+      ],
+      "cpes": [],
+      "description": "The PrivateContent Free WordPress plugin before 1.6.0, Private Content WordPress plugin before 9.11.0 do not correctly validate a token before issuing an authentication cookie for a user identifier taken from the request, allowing unauthenticated attackers to obtain a session as any user, including administrators.",
+      "exploited": [],
+      "references": [
+        "https://wpscan.com/vulnerability/6d45e49b-6ee0-4371-8de2-aa4c9f127058/"
+      ],
+      "fetched": "2026-12-28T17:46:00Z"
+    },
+    {
       "id": "cve:CVE-2026-160691",
       "type": "cve",
       "source": "NVD",
@@ -3466,37 +3488,6 @@
         "https://jvn.jp/en/vu/JVNVU91629745/"
       ],
       "fetched": "2026-12-28T04:31:19Z"
-    },
-    {
-      "id": "cve:CVE-2026-160196",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-160196",
-      "status": "Deferred",
-      "published": "2026-12-27T17:18:00.140",
-      "last_modified": "2026-12-27T17:18:00.377",
-      "cvss": 8.6,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-862",
-        "CWE-863"
-      ],
-      "cpes": [],
-      "description": "A vulnerability was found in OrchestratorInc agent-orchestrator up to 0.14.5. This impacts the function terminalMuxHandler of the file backend/internal/httpd/terminal_mux.go of the component Terminal Mux WebSocket. Performing a manipulation results in missing authorization. The attack is possible to be carried out remotely. The exploit has been made public and could be used. Upgrading to version 0.14.6 will fix this issue. The patch is named b087ce794d2eb21d4868cb07a9e57feb24887454. Upgrading the affected component is advised.",
-      "exploited": [],
-      "references": [
-        "https://github.com/OrchestrInc/agent-orchestrator/commit/b087ce794d2eb21d4868cb07a9e57feb24887454",
-        "https://github.com/OrchestrInc/agent-orchestrator/releases/tag/v0.14.6",
-        "https://github.com/OrchestratorInc/agent-orchestrator/",
-        "https://github.com/OrchestratorInc/agent-orchestrator/issues/6688",
-        "https://github.com/OrchestratorInc/agent-orchestrator/pull/7105",
-        "https://vuldb.com/cve/CVE-2026-160196",
-        "https://vuldb.com/submit/1164942",
-        "https://vuldb.com/vuln/465508",
-        "https://vuldb.com/vuln/465508/cti"
-      ],
-      "fetched": "2026-12-27T17:31:50Z"
     },
     {
       "id": "cve:CVE-2026-160242",

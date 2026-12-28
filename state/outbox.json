@@ -1,1 +1,24 @@
-[]
+[
+  {
+    "id": "cve:CVE-2026-84255",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-84255",
+    "status": "Received",
+    "published": "2026-12-28T06:18:24.373",
+    "last_modified": "2026-12-28T17:31:32.990",
+    "cvss": 9.8,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-287"
+    ],
+    "cpes": [],
+    "description": "The PrivateContent Free WordPress plugin before 1.6.0, Private Content WordPress plugin before 9.11.0 do not correctly validate a token before issuing an authentication cookie for a user identifier taken from the request, allowing unauthenticated attackers to obtain a session as any user, including administrators.",
+    "exploited": [],
+    "references": [
+      "https://wpscan.com/vulnerability/6d45e49b-6ee0-4371-8de2-aa4c9f127058/"
+    ],
+    "fetched": "2026-12-28T17:46:00Z"
+  }
+]
