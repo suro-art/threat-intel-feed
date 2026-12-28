@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-28T16:01:41Z",
+  "generated": "2026-12-28T16:16:02Z",
   "window_hours": 24,
   "news": [
     {
@@ -1600,6 +1600,42 @@
         "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132566"
       ],
       "fetched": "2026-12-28T14:31:38Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+    },
+    {
+      "id": "cve:CVE-2026-135353",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-135353",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:22:35.770",
+      "last_modified": "2026-12-28T16:14:37.827",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-787"
+      ],
+      "cpes": [
+        "microsoft:windows_10_1607",
+        "microsoft:windows_10_1809",
+        "microsoft:windows_10_21h2",
+        "microsoft:windows_10_22h2",
+        "microsoft:windows_11_24h2",
+        "microsoft:windows_11_25h2",
+        "microsoft:windows_11_26h1",
+        "microsoft:windows_11_26h2",
+        "microsoft:windows_server_2016",
+        "microsoft:windows_server_2019",
+        "microsoft:windows_server_2022",
+        "microsoft:windows_server_2025"
+      ],
+      "description": "Out-of-bounds write in Windows OLE allows an unauthorized attacker to execute code over a network.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135353"
+      ],
+      "fetched": "2026-12-28T16:16:02Z",
       "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
@@ -4328,7 +4364,7 @@
   ],
   "counts": {
     "news": 99,
-    "cve": 112,
+    "cve": 113,
     "osv": 5
   },
   "briefings": []
