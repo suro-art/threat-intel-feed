@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-28T07:15:59Z",
+  "generated": "2026-12-28T07:31:19Z",
   "window_hours": 24,
   "news": [
     {
@@ -93,6 +93,28 @@
         "CERT-In"
       ],
       "fetched": "2026-12-28T06:31:40Z"
+    },
+    {
+      "id": "news:326c56aec448e66a",
+      "type": "news",
+      "source": "SecurityWeek",
+      "title": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks",
+      "url": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/",
+      "published": "2026-12-28T07:27:09Z",
+      "summary": "PaperCut recommends disconnecting servers from the internet until patches are released on December 28. The post PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks appeared first on SecurityWeek .",
+      "exploited": [
+        "zero-day"
+      ],
+      "tags": [
+        "Vulnerabilities",
+        "AI",
+        "exploited",
+        "Featured",
+        "PaperCut",
+        "vulnerability",
+        "Zero-Day"
+      ],
+      "fetched": "2026-12-28T07:31:19Z"
     },
     {
       "id": "news:7e7016a3c9b0972a",
@@ -211,6 +233,32 @@
         "https://www.vulncheck.com/advisories/sshpiper-before-1.6.4-authentication-bypass-via-kubernetes-and-yaml-plugin-testpassword"
       ],
       "fetched": "2026-12-28T02:31:21Z"
+    },
+    {
+      "id": "cve:CVE-2026-160603",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-160603",
+      "status": "Deferred",
+      "published": "2026-12-28T07:18:29.130",
+      "last_modified": "2026-12-28T07:18:29.467",
+      "cvss": 10.0,
+      "severity": "CRITICAL",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-77",
+        "CWE-78"
+      ],
+      "cpes": [],
+      "description": "A vulnerability was detected in Mercury MAX1500G 1.0_1.0.3_Build_20240624_Rel.41062. This vulnerability affects unknown code of the component dms. The manipulation results in os command injection. The attack may be launched remotely. The vendor was contacted early about this disclosure but did not respond in any way.",
+      "exploited": [],
+      "references": [
+        "https://vuldb.com/cve/CVE-2026-160603",
+        "https://vuldb.com/submit/1130779",
+        "https://vuldb.com/vuln/465865",
+        "https://vuldb.com/vuln/465865/cti"
+      ],
+      "fetched": "2026-12-28T07:31:19Z"
     },
     {
       "id": "cve:CVE-2026-160317",
@@ -3213,50 +3261,6 @@
       "fetched": "2026-12-28T05:31:19Z"
     },
     {
-      "id": "cve:CVE-2026-159407",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-159407",
-      "status": "Deferred",
-      "published": "2026-12-27T07:17:21.773",
-      "last_modified": "2026-12-27T07:17:22.010",
-      "cvss": 7.1,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:L",
-      "cwe": [
-        "CWE-79"
-      ],
-      "cpes": [],
-      "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Kings Plugins B2BKing b2bking-wholesale-for-woocommerce allows Reflected XSS.This issue affects B2BKing: from n/a before 5.2.90.",
-      "exploited": [],
-      "references": [
-        "https://patchstack.com/database/wordpress/plugin/b2bking-wholesale-for-woocommerce/vulnerability/wordpress-b2bking-plugin-5-2-90-cross-site-scripting-xss-vulnerability?_s_id=cve"
-      ],
-      "fetched": "2026-12-27T07:31:17Z"
-    },
-    {
-      "id": "cve:CVE-2026-159412",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-159412",
-      "status": "Deferred",
-      "published": "2026-12-27T07:17:22.053",
-      "last_modified": "2026-12-27T07:17:22.270",
-      "cvss": 7.1,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:L",
-      "cwe": [
-        "CWE-79"
-      ],
-      "cpes": [],
-      "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in CodePeople2 Sell Downloads sell-downloads allows Reflected XSS.This issue affects Sell Downloads: from n/a before 1.2.9.",
-      "exploited": [],
-      "references": [
-        "https://patchstack.com/database/wordpress/plugin/sell-downloads/vulnerability/wordpress-sell-downloads-plugin-1-2-9-cross-site-scripting-xss-vulnerability?_s_id=cve"
-      ],
-      "fetched": "2026-12-27T07:31:17Z"
-    },
-    {
       "id": "cve:CVE-2026-159667",
       "type": "cve",
       "source": "NVD",
@@ -3522,8 +3526,8 @@
     }
   ],
   "counts": {
-    "news": 14,
-    "cve": 128,
+    "news": 15,
+    "cve": 127,
     "osv": 5
   },
   "briefings": []
