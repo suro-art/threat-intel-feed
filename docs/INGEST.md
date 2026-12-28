@@ -10,8 +10,8 @@ Base URL: `https://raw.githubusercontent.com/suro-art/threat-intel-feed/main/`
 |---|---|
 | `data/latest.json` | Everything fetched in the last 24 h |
 | `data/news/YYYY-MM-DD.json` | News items and vendor advisories fetched that day (UTC) |
-| `data/cve/YYYY-MM-DD.json` | NVD CVEs (CVSS ≥ 7) and CISA KEV additions |
-| `data/osv/YYYY-MM-DD.json` | OSV.dev malicious packages and HIGH/CRITICAL advisories |
+| `data/cve/YYYY-MM-DD.json` | NVD CVEs that are CVSS ≥ 9 or actively exploited, and CISA KEV additions |
+| `data/osv/YYYY-MM-DD.json` | OSV.dev malicious packages and CRITICAL advisories |
 
 No authentication is required. The raw CDN caches responses for about 5 minutes.
 

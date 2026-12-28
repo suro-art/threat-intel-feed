@@ -143,7 +143,11 @@ def fetch_news(sources: list[dict], max_age_h: int) -> tuple[list[dict], list[st
 
 # --------------------------------------------------------------------------- CVE: NVD
 
-def fetch_nvd(cfg: dict, since: datetime) -> tuple[list[dict], list[str]]:
+def fetch_nvd(cfg: dict, since: datetime, kev_ids: set[str] | None = None) -> tuple[list[dict], list[str]]:
+    """New NVD CVEs with CVSS >= min_cvss, plus any lower-scored (or unscored) CVE that is
+    actively exploited: in CISA KEV (NVD's cisaExploitAdd, or kev_ids) or its description
+    reports in-the-wild exploitation."""
+    kev_ids = kev_ids or set()
     headers = {"User-Agent": UA}
     if os.environ.get("NVD_API_KEY"):
         headers["apiKey"] = os.environ["NVD_API_KEY"]
@@ -175,9 +179,12 @@ def fetch_nvd(cfg: dict, since: datetime) -> tuple[list[dict], list[str]]:
             if (c.get("published") or "")[:19] < oldest[:19]:
                 continue
             score, severity, vector = _cvss(c.get("metrics", {}))
-            if min_cvss > 0 and (score is None or score < min_cvss):
-                continue
             desc = next((d["value"] for d in c.get("descriptions", []) if d.get("lang") == "en"), "")
+            signals = exploit_signals(desc)
+            if c.get("cisaExploitAdd") or c["id"] in kev_ids:
+                signals = list(dict.fromkeys(signals + ["in CISA KEV"]))
+            if min_cvss > 0 and (score is None or score < min_cvss) and not signals:
+                continue
             out.append({
                 "id": "cve:" + c["id"],
                 "type": "cve",
@@ -192,7 +199,7 @@ def fetch_nvd(cfg: dict, since: datetime) -> tuple[list[dict], list[str]]:
                 "cwe": sorted({d["value"] for w in c.get("weaknesses", []) for d in w.get("description", [])}),
                 "cpes": _cpes(c),
                 "description": desc,
-                "exploited": exploit_signals(desc),
+                "exploited": signals,
                 "references": [ref["url"] for ref in c.get("references", [])][:10],
                 "fetched": iso(NOW),
             })
@@ -393,12 +400,15 @@ def main() -> int:
 
     cves: list[dict] = []
     cve_cfg = cfg.get("cve", {})
-    if cve_cfg.get("nvd", {}).get("enabled"):
-        got, e = fetch_nvd(cve_cfg["nvd"], since)
-        cves += got
-        errors += e
+    # KEV first: its CVE IDs let NVD keep exploited CVEs below the CVSS cut-off.
+    kev_ids: set[str] = set()
     if cve_cfg.get("cisa_kev", {}).get("enabled"):
         got, e = fetch_kev(cve_cfg["cisa_kev"])
+        kev_ids = {k["cve_id"] for k in got}
+        cves += got
+        errors += e
+    if cve_cfg.get("nvd", {}).get("enabled"):
+        got, e = fetch_nvd(cve_cfg["nvd"], since, kev_ids)
         cves += got
         errors += e
 

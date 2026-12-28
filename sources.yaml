@@ -59,9 +59,10 @@ advisories:
 cve:
   nvd:
     enabled: true
-    # Only keep CVEs at or above this CVSS base score (0 = keep everything).
-    # Unscored CVEs are skipped when > 0. CISA KEV entries are never filtered.
-    min_cvss: 7.0
+    # Keep a CVE only if its CVSS base score is at least this, OR it is actively exploited
+    # (in CISA KEV, or its description reports in-the-wild exploitation), whatever its score.
+    # 0 = keep everything. CISA KEV entries themselves are never filtered.
+    min_cvss: 9.0
     # Ignore CVEs published longer ago than this (NVD re-surfaces old CVEs when re-analysed).
     max_age_days: 30
   cisa_kev:
@@ -73,7 +74,7 @@ osv:
   # Only newly *published* entries are kept (OSV's change log is mostly re-index noise).
   ecosystems: [npm, PyPI, Maven, Go, crates.io, NuGet, RubyGems, Packagist, GitHub Actions, Pub, Hex]
   include_malicious: true     # MAL-* malicious package reports (always kept, no severity)
-  min_severity: HIGH          # for normal advisories: LOW | MODERATE | HIGH | CRITICAL
+  min_severity: CRITICAL      # for normal advisories: LOW | MODERATE | HIGH | CRITICAL (CRITICAL ~ CVSS 9+)
   max_per_run: 300            # safety cap on OSV API lookups per run
 
 settings:

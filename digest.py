@@ -717,6 +717,28 @@ def _setting(key: str, default: int) -> int:
         return default
 
 
+def _vuln_bar(items: list[dict]) -> list[dict]:
+    """Apply the current CVE bar to everything (also items queued before it changed):
+    NVD CVEs need CVSS >= cve.nvd.min_cvss or exploitation; OSV advisories need
+    osv.min_severity. KEV entries, malicious packages and news always pass."""
+    try:
+        import yaml
+        cfg = yaml.safe_load((ROOT / "sources.yaml").read_text(encoding="utf-8")) or {}
+    except Exception:
+        return items
+    min_cvss = float(((cfg.get("cve") or {}).get("nvd") or {}).get("min_cvss", 0))
+    rank = {"LOW": 0, "MODERATE": 1, "MEDIUM": 1, "HIGH": 2, "CRITICAL": 3}
+    min_osv = rank.get(str((cfg.get("osv") or {}).get("min_severity", "LOW")).upper(), 0)
+    keep = []
+    for i in items:
+        if i["type"] == "cve" and min_cvss > 0 and (i.get("cvss") or 0) < min_cvss and not i.get("exploited"):
+            continue
+        if i["type"] == "osv" and not i.get("malicious") and rank.get((i.get("severity") or "").upper(), 0) < min_osv:
+            continue
+        keep.append(i)
+    return keep
+
+
 def _late_days() -> int:
     return _setting("email_late_cve_days", 3)
 
@@ -753,6 +775,12 @@ def main() -> int:
         items = latest.get("news", []) + latest.get("cve", []) + latest.get("osv", [])
     else:
         items = json.loads(OUTBOX_FILE.read_text(encoding="utf-8")) if OUTBOX_FILE.exists() else []
+    queued = len(items)
+    items = _vuln_bar(items)
+    if queued != len(items):
+        print(f"Dropped {queued - len(items)} queued CVE/advisory item(s) below the CVSS 9 / not-exploited bar.")
+        if not test:  # keep the queue clean even when this run holds or sends nothing
+            OUTBOX_FILE.write_text(json.dumps(items, ensure_ascii=False) + "\n", encoding="utf-8")
     if not items:
         print("Outbox empty: nothing new, no email sent.")
         return 0

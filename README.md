@@ -9,8 +9,8 @@ Threat intel collector (every 15 minutes) running on GitHub Actions. It fetches 
 | `sources.yaml` | **Edit this** to add or remove feeds |
 | `data/latest.json` | Rolling last-24h snapshot. **Point your AI tool here** |
 | `data/news/YYYY-MM-DD.json` | All new news items, grouped by UTC fetch day |
-| `data/cve/YYYY-MM-DD.json` | New CVEs (NVD, CVSS ≥ 7) and new KEV entries |
-| `data/osv/YYYY-MM-DD.json` | New OSV.dev malicious-package reports and HIGH/CRITICAL package advisories |
+| `data/cve/YYYY-MM-DD.json` | New CVEs (NVD) that are CVSS ≥ 9 **or** actively exploited, and new KEV entries |
+| `data/osv/YYYY-MM-DD.json` | New OSV.dev malicious-package reports and CRITICAL package advisories |
 | `state/state.json` | Last run time, de-dup memory, and last errors |
 | `state/outbox.json` | Items waiting to be emailed |
 
