@@ -1,7 +1,19 @@
 {
-  "generated": "2026-12-28T03:01:30Z",
+  "generated": "2026-12-28T03:16:04Z",
   "window_hours": 24,
   "news": [
+    {
+      "id": "news:a7016433e97b5adc",
+      "type": "news",
+      "source": "The Hacker News",
+      "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+      "url": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+      "published": "2026-12-28T03:04:29Z",
+      "summary": "Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim project warned yesterday. The editor's strict modeline setting, which limits what a file is allowed to change, does not prevent it. Patch 9.2.1608 fixes the flaw. The flaw, tracked as CVE-2026-160591 and rated 8.5 (High) on the",
+      "exploited": [],
+      "tags": [],
+      "fetched": "2026-12-28T03:16:04Z"
+    },
     {
       "id": "news:7e7016a3c9b0972a",
       "type": "news",
@@ -2376,33 +2388,6 @@
       "fetched": "2026-12-27T18:31:34Z"
     },
     {
-      "id": "cve:CVE-2026-142749",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-142749",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:23:30.333",
-      "last_modified": "2026-12-27T03:06:40.487",
-      "cvss": 7.8,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-122"
-      ],
-      "cpes": [
-        "microsoft:visual_studio_2019",
-        "microsoft:visual_studio_2022",
-        "microsoft:visual_studio_2026"
-      ],
-      "description": "Heap-based buffer overflow in Visual Studio allows an authorized attacker to elevate privileges locally.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142749"
-      ],
-      "fetched": "2026-12-27T03:16:00Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
-    },
-    {
       "id": "cve:CVE-2026-141576",
       "type": "cve",
       "source": "NVD",
@@ -3012,34 +2997,6 @@
       "fetched": "2026-12-28T02:31:21Z"
     },
     {
-      "id": "cve:CVE-2026-142755",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-142755",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:23:31.340",
-      "last_modified": "2026-12-27T03:15:15.857",
-      "cvss": 7.1,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:R/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-89"
-      ],
-      "cpes": [
-        "microsoft:sql_server_2017",
-        "microsoft:sql_server_2019",
-        "microsoft:sql_server_2022",
-        "microsoft:sql_server_2025"
-      ],
-      "description": "Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an authorized attacker to elevate privileges over a network.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142755"
-      ],
-      "fetched": "2026-12-27T03:16:00Z",
-      "changes": "NVD Initial Analysis: added CVSS V3.1 score, affected products (CPE), reference tags"
-    },
-    {
       "id": "cve:CVE-2026-160452",
       "type": "cve",
       "source": "NVD",
@@ -3350,32 +3307,6 @@
       "fetched": "2026-12-27T14:31:30Z"
     },
     {
-      "id": "cve:CVE-2026-142750",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-142750",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:23:30.493",
-      "last_modified": "2026-12-27T03:03:43.670",
-      "cvss": 7.0,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-416"
-      ],
-      "cpes": [
-        "microsoft:visual_studio_2022",
-        "microsoft:visual_studio_2026"
-      ],
-      "description": "Use after free in Visual Studio allows an authorized attacker to elevate privileges locally.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142750"
-      ],
-      "fetched": "2026-12-27T03:16:00Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
-    },
-    {
       "id": "cve:CVE-2026-141575",
       "type": "cve",
       "source": "NVD",
@@ -3527,8 +3458,8 @@
     }
   ],
   "counts": {
-    "news": 7,
-    "cve": 130,
+    "news": 8,
+    "cve": 127,
     "osv": 5
   },
   "briefings": []
