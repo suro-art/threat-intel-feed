@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-28T01:16:26Z",
+  "generated": "2026-12-28T01:31:12Z",
   "window_hours": 24,
   "news": [
     {
@@ -1424,6 +1424,28 @@
       "fetched": "2026-12-28T00:45:59Z"
     },
     {
+      "id": "cve:CVE-2026-93906",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-93906",
+      "status": "Received",
+      "published": "2026-12-28T01:18:35.470",
+      "last_modified": "2026-12-28T01:18:35.470",
+      "cvss": 8.1,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:H",
+      "cwe": [
+        "CWE-1049"
+      ],
+      "cpes": [],
+      "description": "An unbound SQL query in XWiki Task Manager Application before 3.11.0 allows remote attackers to slow down the instance by requesting many tasks.",
+      "exploited": [],
+      "references": [
+        "https://github.com/xwikisas/application-task/security/advisories/GHSA-w9jq-cr68-gj7f"
+      ],
+      "fetched": "2026-12-28T01:31:12Z"
+    },
+    {
       "id": "cve:CVE-2026-113878",
       "type": "cve",
       "source": "NVD",
@@ -2660,7 +2682,7 @@
   ],
   "counts": {
     "news": 7,
-    "cve": 96,
+    "cve": 97,
     "osv": 5
   },
   "briefings": []
