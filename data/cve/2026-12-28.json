@@ -1820,5 +1820,28 @@
       "https://vuldb.com/vuln/465865/cti"
     ],
     "fetched": "2026-12-28T07:31:19Z"
+  },
+  {
+    "id": "cve:CVE-2026-152831",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-152831",
+    "status": "Received",
+    "published": "2026-12-28T09:18:00.137",
+    "last_modified": "2026-12-28T09:18:00.137",
+    "cvss": 7.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-73"
+    ],
+    "cpes": [],
+    "description": "The Export Objects dialog \"Preview\" feature could execute code in 5.0.0 and 4.6.0 to 4.6.10 allows code execution",
+    "exploited": [],
+    "references": [
+      "https://gitlab.com/wireshark/wireshark/-/work_items/21815",
+      "https://www.wireshark.org/security/wnpa-sec-2026-165.html"
+    ],
+    "fetched": "2026-12-28T09:31:28Z"
   }
 ]
