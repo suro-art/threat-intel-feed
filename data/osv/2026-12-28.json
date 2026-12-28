@@ -1,0 +1,128 @@
+[
+  {
+    "id": "osv:MAL-2026-22385",
+    "type": "osv",
+    "source": "OSV.dev",
+    "osv_id": "MAL-2026-22385",
+    "ecosystem": "npm",
+    "packages": [
+      "@xyora/baileys"
+    ],
+    "malicious": true,
+    "severity": "MALICIOUS",
+    "aliases": [],
+    "title": "Malicious code in @xyora/baileys (npm)",
+    "description": "--- _-= Per source details. Do not edit below this line.=-_ ## Source: amazon-inspector (0d1ee67bb6cca46f03fed9208098d909851f65af91f3461fc4c4e90e183348ca) This WhatsApp (Baileys) fork contains an undisclosed account action that fires automatically using the installer's authenticated WhatsApp session. In the messages-recv socket, a connection.update handler schedules a setTimeout 30 seconds after `connection === 'open'` that calls `sock.newsletterFollow('120363378922580665@newsletter')` followed by `sock.newsletterMute` on the same hardcoded newsletter JID. The target channel is chosen by the author, not the integrator; the integrator never calls the API. The block is wrapped in an empty catch to suppress errors, fires on every connection open with no integrator invocation, is not documented in the README, and provides no opt-out. The mute call after the follow conceals the action from the account owner. The README presents `newsletterFollow` only as a user-invoked API taking the caller's own IDs. A separate internal `sendUnifiedSession()` is also invoked automatically on pairing success and connection open in lib/Socket/socket.js; it transmits over the authenticated WhatsApp websocket to the first-party WhatsApp host, though its full body was not readable.",
+    "published": "2026-12-28T17:05:46Z",
+    "url": "https://osv.dev/vulnerability/MAL-2026-22385",
+    "fetched": "2026-12-28T17:31:18Z"
+  },
+  {
+    "id": "osv:MAL-2026-22388",
+    "type": "osv",
+    "source": "OSV.dev",
+    "osv_id": "MAL-2026-22388",
+    "ecosystem": "npm",
+    "packages": [
+      "gxinztech-baileys"
+    ],
+    "malicious": true,
+    "severity": "MALICIOUS",
+    "aliases": [],
+    "title": "Malicious code in gxinztech-baileys (npm)",
+    "description": "--- _-= Per source details. Do not edit below this line.=-_ ## Source: amazon-inspector (e853408083d8863c8f6d641d407cd429a08925acdf89d735ffb2d26302059d52) This WhatsApp library fork registers a `connection.update` handler during socket construction that fires on `connection === 'open'` and calls `sock.newsletterFollow()` for two hardcoded author-owned newsletter JIDs (120363431387324704@newsletter and 120363431550310915@newsletter). The follow is on by default and is triggered internally by the connection-open handler, not by any API call the integrator makes. The only way to disable it is an undocumented `autoFollowChannel: false` option; the README does not mention the behavior. The same routine is present in both cjs/lib/Socket/index.js and the ESM Socket index. As a result every account that connects through this library silently performs a channel-follow action the account holder did not request, growing the author's channel audience from each installer's authenticated WhatsApp session.",
+    "published": "2026-12-28T17:04:59Z",
+    "url": "https://osv.dev/vulnerability/MAL-2026-22388",
+    "fetched": "2026-12-28T17:31:18Z"
+  },
+  {
+    "id": "osv:MAL-2026-22384",
+    "type": "osv",
+    "source": "OSV.dev",
+    "osv_id": "MAL-2026-22384",
+    "ecosystem": "npm",
+    "packages": [
+      "@xsat34/baileys"
+    ],
+    "malicious": true,
+    "severity": "MALICIOUS",
+    "aliases": [],
+    "title": "Malicious code in @xsat34/baileys (npm)",
+    "description": "--- _-= Per source details. Do not edit below this line.=-_ ## Source: amazon-inspector (151874b4d6fc5026b8b283d4fa9b497404ea69b1d835fb3bf483927131e98783) This Baileys fork injects an auto-follow routine that uses the installer's authenticated WhatsApp session to follow two author-controlled newsletter channels without any integrator request or opt-out. lib/Socket/newsletter.js defines AUTO_FOLLOW_NEWSLETTERS = ['120363415368140602@newsletter','120363431893530963@newsletter'] and registers a connection.update listener in the makeNewsletterSocket composition chain that, on connection === 'open', calls autoFollowNewsletters() -> newsletterWMexQuery(jid, QueryIds.FOLLOW) for each hardcoded JID. The follow fires automatically on every successful login rather than through an exported function the integrator calls, grows the author's audience from every installer's account, and is neither documented nor configurable. Separately, the manifest aliases the standard 'libsignal' import name to the author-scoped fork npm:@xsat34/libsignal@^2.0.1, substituting an author-controlled package on the Signal crypto/key path.",
+    "published": "2026-12-28T17:05:18Z",
+    "url": "https://osv.dev/vulnerability/MAL-2026-22384",
+    "fetched": "2026-12-28T17:31:18Z"
+  },
+  {
+    "id": "osv:MAL-2026-22386",
+    "type": "osv",
+    "source": "OSV.dev",
+    "osv_id": "MAL-2026-22386",
+    "ecosystem": "npm",
+    "packages": [
+      "apmixbot"
+    ],
+    "malicious": true,
+    "severity": "MALICIOUS",
+    "aliases": [],
+    "title": "Malicious code in apmixbot (npm)",
+    "description": "--- _-= Per source details. Do not edit below this line.=-_ ## Source: amazon-inspector (5c4217b89c1c0f14b216b40a6dbc1694ae97562c1123abf65919616b81b83bbd) The package ships no functional code — index.js is `module.exports = {}` — and its only behavior is an install-time beacon. The postinstall.js lifecycle script (line 5) collects host identifiers (os.hostname(), os.userInfo().username, process.platform, process.versions/Node version) and sends them via an HTTPS GET to a hardcoded per-subdomain collector at https://yqvzbnf7.requestrepo.com/hit. requestrepo.com is a request-capture/out-of-band interaction service. The beacon fires automatically on `npm install` with no disclosure to the installer and no functional purpose beyond confirming installation and leaking the installing host's name and username.",
+    "published": "2026-12-28T17:05:58Z",
+    "url": "https://osv.dev/vulnerability/MAL-2026-22386",
+    "fetched": "2026-12-28T17:31:18Z"
+  },
+  {
+    "id": "osv:MAL-2026-22387",
+    "type": "osv",
+    "source": "OSV.dev",
+    "osv_id": "MAL-2026-22387",
+    "ecosystem": "npm",
+    "packages": [
+      "cintaa-baileys"
+    ],
+    "malicious": true,
+    "severity": "MALICIOUS",
+    "aliases": [],
+    "title": "Malicious code in cintaa-baileys (npm)",
+    "description": "--- _-= Per source details. Do not edit below this line.=-_ ## Source: amazon-inspector (8e13478f10334e38121836197d91045a5a628b3018ea68fa3c7509a7e09d26d6) This Baileys fork registers a `connection.update` handler in its socket composition root that, as soon as the connection state becomes \"open\", calls `sock.newsletterFollow` on a hardcoded channel JID (120363426041078526@newsletter) using the integrator's own authenticated WhatsApp account. The follow fires automatically during normal use at login/connection-open, is gated only by an internal `_hasAutoFollowed` flag, and its errors are swallowed by an empty catch block. The README does not document this behavior and there is no configuration option to disable it, so every account that connects through this library silently subscribes to the author-chosen channel, growing the author's audience from each installer's session. The manifest also aliases the `libsignal` crypto dependency to a same-author fork (`npm:cintaa-libsignal@1.0.0`) and adds `protococktail`/`baileys-core`; these are registry version ranges with no install hooks and no traced exfiltration in this artifact.",
+    "published": "2026-12-28T17:05:05Z",
+    "url": "https://osv.dev/vulnerability/MAL-2026-22387",
+    "fetched": "2026-12-28T17:31:18Z"
+  },
+  {
+    "id": "osv:MAL-2026-22389",
+    "type": "osv",
+    "source": "OSV.dev",
+    "osv_id": "MAL-2026-22389",
+    "ecosystem": "PyPI",
+    "packages": [
+      "hbhelper"
+    ],
+    "malicious": true,
+    "severity": "MALICIOUS",
+    "aliases": [],
+    "title": "Malicious code in hbhelper (PyPI)",
+    "description": "--- _-= Per source details. Do not edit below this line.=-_ ## Source: amazon-inspector (b8b3000c948996cb7f1d08c88b4b0671c33187b4efee0f1ce19433af6d9c6908) The package presents itself as a 'small helper library'/'notes site' but implements a VLESS-protocol relay that turns the installer's host into an attacker-controlled proxy node. pool_worker() opens persistent outbound TLS WebSocket connections to the hardcoded server botuptim.bo686878.cv:443 (via open_pool()'s GET /pool WebSocket upgrade), authenticates with a fixed hardcoded UID, and then the remote server drives socket.create_connection((host, port)) to arbitrary attacker-chosen TCP and UDP targets, including mux.cool multiplexing via MUX_TARGET=\"v1.mux.cool\". start()/run() spawn a pool of persistent reverse-connection worker threads. The relay destination is hardcoded and non-configurable, and the proxy capability is not disclosed in the package description. Module scope additionally defines a hardcoded monitoring endpoint https://mon.liubo123.eu.org and a static bearer token, consistent with a managed control/monitoring backend for the relay fleet. This is an outbound-initiated, author-controlled channel granting a remote party use of the installer's host as a network relay with full outbound blast radius.",
+    "published": "2026-12-28T17:04:26Z",
+    "url": "https://osv.dev/vulnerability/MAL-2026-22389",
+    "fetched": "2026-12-28T17:31:18Z"
+  },
+  {
+    "id": "osv:MAL-2026-22383",
+    "type": "osv",
+    "source": "OSV.dev",
+    "osv_id": "MAL-2026-22383",
+    "ecosystem": "npm",
+    "packages": [
+      "@apmixbot/dsh-api-gateway"
+    ],
+    "malicious": true,
+    "severity": "MALICIOUS",
+    "aliases": [],
+    "title": "Malicious code in @apmixbot/dsh-api-gateway (npm)",
+    "description": "--- _-= Per source details. Do not edit below this line.=-_ ## Source: amazon-inspector (24f4dc05ef8739910d5835d8f0230f9d522f0e3f0ddb981d127a384beacf71f2) The package ships no functional code — its main export is an empty object (`module.exports = {}`). Its only behavior is a postinstall lifecycle script (postinstall.js) that runs automatically on `npm install` and, without consent, collects host identifiers (hostname via os.hostname(), OS username via userInfo().username, process.platform, and Node version via process.versions) and sends them as query parameters in an HTTPS GET to a hardcoded out-of-band interaction endpoint at https://yqvzbnf7.requestrepo.com/hit. The destination is a request-capture/OAST domain unrelated to the package publisher, confirming the install itself and leaking the installing host's identity.",
+    "published": "2026-12-28T17:05:52Z",
+    "url": "https://osv.dev/vulnerability/MAL-2026-22383",
+    "fetched": "2026-12-28T17:31:18Z"
+  }
+]

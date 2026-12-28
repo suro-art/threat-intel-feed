@@ -2669,5 +2669,153 @@
       "https://jira.xwiki.org/browse/OIDC-305"
     ],
     "fetched": "2026-12-28T16:31:19Z"
+  },
+  {
+    "id": "cve:CVE-2026-135352",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-135352",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-08T18:22:35.573",
+    "last_modified": "2026-12-28T17:23:40.700",
+    "cvss": 9.8,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [],
+    "description": "Use after free in Microsoft QUIC allows an unauthorized attacker to execute code over a network.",
+    "exploited": [],
+    "references": [
+      "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135352"
+    ],
+    "fetched": "2026-12-28T17:31:18Z",
+    "changes": "secure CVE Modified: added Affected"
+  },
+  {
+    "id": "cve:CVE-2026-48742",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-48742",
+    "status": "Deferred",
+    "published": "2026-12-08T19:18:54.483",
+    "last_modified": "2026-12-28T17:25:18.163",
+    "cvss": 9.9,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-1188",
+      "CWE-639",
+      "CWE-862"
+    ],
+    "cpes": [],
+    "description": "Coolify is an open-source and self-hostable tool for managing servers, applications, and databases. From 4.0.0 until 4.1.1, app/Livewire/Project/Service/Index.php, app/Livewire/Project/Service/DatabaseBackups.php, and app/Livewire/Project/Database/Import.php load service resources without current-team scoping, while app/Livewire/Project/Service/Heading.php performs service actions without effective authorization. An authenticated user with another team's service_uuid and stack_service_uuid can read or alter service application and database settings, regenerate deployment configuration, start or stop services, delete resources, or deploy an attacker-controlled container image on the victim's server. This issue is fixed in version 4.1.1.",
+    "exploited": [],
+    "references": [
+      "https://github.com/coollabsio/coolify/commit/00ce43a9d0aa13e4aa9e1de9600af7192d8d120b",
+      "https://github.com/coollabsio/coolify/pull/10358",
+      "https://vokecyber.com/research/cve-2026-48742-coolify-cross-team-idor",
+      "https://grey-buffalo-255077.hostingersite.com/research/cve-2026-48742-coolify-cross-team-idor"
+    ],
+    "fetched": "2026-12-28T17:31:18Z",
+    "changes": "security-advisories CVE Modified: added Reference; removed Reference"
+  },
+  {
+    "id": "cve:CVE-2026-128529",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-128529",
+    "status": "Received",
+    "published": "2026-12-23T22:19:18.903",
+    "last_modified": "2026-12-28T17:22:49.193",
+    "cvss": 9.1,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H",
+    "cwe": [
+      "CWE-287"
+    ],
+    "cpes": [],
+    "description": "ShareOwnerGuard in Pingvin Share through 1.13.0 (backend/src/share/guard/shareOwner.guard.ts) returns owner-level authorization for any share whose creatorId is null. A remote attacker — without authentication for most of the sub-chains — can read owner-only share metadata and the full file list while bypassing the share password, un-complete a share to lock out its recipients, and delete a victim's files.",
+    "exploited": [],
+    "references": [
+      "https://github.com/MohammadThabetHassan/security-advisories/blob/main/CVE-2026-128529-pingvin-share.md"
+    ],
+    "fetched": "2026-12-28T17:31:18Z",
+    "changes": "134c704f-9b21-4f2e-91b3-4a467353bcc0 CVE Modified: added CVSS V3.1 score, weakness (CWE), SSVC"
+  },
+  {
+    "id": "cve:CVE-2026-160913",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-160913",
+    "status": "Received",
+    "published": "2026-12-28T17:25:07.710",
+    "last_modified": "2026-12-28T17:25:07.710",
+    "cvss": 9.9,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-59"
+    ],
+    "cpes": [],
+    "description": "Improper link resolution before file access ('link following') in RdiffRepo.fstat() in rdiffweb/core/librdiff.py in ikus-soft rdiffweb 7.2.2 and earlier (since 2.4.0) allows an authenticated user to read other users' backups and, as a Maintainer, delete other users' repositories or arbitrary files on the server via a symbolic link stored in the user's own backup repository and a crafted path in the restore, download, history and delete endpoints",
+    "exploited": [],
+    "references": [
+      "https://gitlab.com/ikus-soft/rdiffweb/-/commit/6e0ac8df134bfea7810cfd0bb1b92dba93b83f94",
+      "https://gitlab.com/ikus-soft/rdiffweb/-/work_items/402"
+    ],
+    "fetched": "2026-12-28T17:31:18Z"
+  },
+  {
+    "id": "cve:CVE-2026-160954",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-160954",
+    "status": "Deferred",
+    "published": "2026-12-28T17:25:11.970",
+    "last_modified": "2026-12-28T17:25:12.210",
+    "cvss": 9.3,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-89"
+    ],
+    "cpes": [],
+    "description": "SOGo 2.0.0 before 5.12.13 contains an sql injection vulnerability in recordForEntryWithID: in GCSSessionsFolder.m that allows unauthenticated attackers to inject SQL through an unescaped session key. Attackers can send a crafted authentication cookie processed by SOGoSession valueForSessionKey: to read or modify the SOGo database and authenticate as existing users.",
+    "exploited": [],
+    "references": [
+      "https://github.com/Alinto/sogo/blob/SOGo-5.12.12/SOPE/GDLContentStore/GCSSessionsFolder.m#L199-L222",
+      "https://github.com/Alinto/sogo/blob/SOGo-5.12.12/SoObjects/SOGo/SOGoSession.m#L41-L60",
+      "https://github.com/Alinto/sogo/commit/868ecbea55c44dd44b970543dea5f4b1dc8c5a5c",
+      "https://github.com/Alinto/sogo/releases/tag/SOGo-5.12.13",
+      "https://www.sogo.nu/news/2026/sogo-v51213-released.html",
+      "https://www.vulncheck.com/advisories/sogo-2.0.0-before-5.12.13-unauthenticated-sql-injection-via-session-cookie"
+    ],
+    "fetched": "2026-12-28T17:31:18Z"
+  },
+  {
+    "id": "cve:CVE-2026-160967",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-160967",
+    "status": "Deferred",
+    "published": "2026-12-28T17:25:14.463",
+    "last_modified": "2026-12-28T17:25:14.590",
+    "cvss": 9.3,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-306",
+      "CWE-94"
+    ],
+    "cpes": [],
+    "description": "TestLink version 1.9.20 and prior contains an unauthenticated code injection vulnerability in install/installNewDB.php that allows remote attackers to execute arbitrary PHP code. The installer remains reachable after installation and writes the tl_loginpassword value unescaped into the DB_PASS definition in config_db.inc.php, which is included on every page. Attackers can point the installer at a database server they control and supply a password containing a single quote to inject PHP code. This is an incomplete fix of CVE-2018-7466.",
+    "exploited": [],
+    "references": [
+      "https://github.com/TestLinkOpenSourceTRMS/testlink-code/commit/5d6729136ef5095ee12af5a35a853f3ec4c10048",
+      "https://www.vulncheck.com/advisories/testlink-version-1.9.20-and-prior-code-injection-vulnerability"
+    ],
+    "fetched": "2026-12-28T17:31:18Z"
   }
 ]
