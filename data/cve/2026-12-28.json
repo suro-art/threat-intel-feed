@@ -3029,5 +3029,28 @@
     ],
     "fetched": "2026-12-28T20:16:00Z",
     "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-160357",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-160357",
+    "status": "Received",
+    "published": "2026-12-28T20:19:29.793",
+    "last_modified": "2026-12-28T20:19:29.793",
+    "cvss": 9.3,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-287",
+      "CWE-94"
+    ],
+    "cpes": [],
+    "description": "The issue involves the HCP metadata query (MQE Search) interface. The vulnerability results from the combined exploitation of an authentication bypass and the Apache Solr CoreAdmin functionality, which may allow an unauthorized party to place and execute malicious files on the affected system without presenting valid credentials. Product Security has reproduced it in its laboratory.",
+    "exploited": [],
+    "references": [
+      "https://knowledge.hitachivantara.com/portal/app/portlets/results/viewsolution.jsp?solutionid=261228141630363&page=1&position=1&q=CVE-2026-160357&isfavorite=false"
+    ],
+    "fetched": "2026-12-28T20:31:20Z"
   }
 ]
