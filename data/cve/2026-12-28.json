@@ -3000,5 +3000,34 @@
     "description": "Rocket Software Rocket Terminal Emulator Web Edition (RTE Web) contains a missing authentication for critical function vulnerability that could allow a remote, unauthenticated attacker to use the vulnerable application as a proxy to establish TCP connections via WebSocket to any address accessible by the application, including otherwise unreachable networks and hosts.",
     "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
     "fetched": "2026-12-28T19:46:02Z"
+  },
+  {
+    "id": "cve:CVE-2026-155261",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-155261",
+    "status": "Analyzed",
+    "published": "2026-12-18T17:18:19.860",
+    "last_modified": "2026-12-28T20:04:46.303",
+    "cvss": 6.9,
+    "severity": "MEDIUM",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:L/VA:N/SC:L/SI:L/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-306",
+      "CWE-441"
+    ],
+    "cpes": [
+      "rocketsoftware:rocket_terminal_emulator"
+    ],
+    "description": "Rocket Terminal Emulator Web Edition (RTE Web)  allow a remote, unauthenticated attacker to make WebSocket TCP connections to any addresses accessible by a vulnerable RTE Web application. An attacker could enumerate and make TCP connections to otherwise unreachable networks and hosts. All 10.* versions of RTE Web are affected.",
+    "exploited": [
+      "in CISA KEV"
+    ],
+    "references": [
+      "https://community.rocketsoftware.com/rocket-host-access-24/rocket-te-web-rte-web-and-rocket-web-deployment-manager-wdm-security-vulnerability-36712",
+      "https://www.cve.org/CVERecord?id=CVE-2026-155261"
+    ],
+    "fetched": "2026-12-28T20:16:00Z",
+    "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
   }
 ]
