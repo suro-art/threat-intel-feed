@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-28T13:31:19Z",
+  "generated": "2026-12-28T13:46:01Z",
   "window_hours": 24,
   "news": [
     {
@@ -223,16 +223,18 @@
       "fetched": "2026-12-28T13:16:07Z"
     },
     {
-      "id": "news:7e7016a3c9b0972a",
+      "id": "news:a10e6d78103dae6e",
       "type": "news",
-      "source": "Kevin Beaumont (Mastodon)",
-      "title": "Beat SWIV after 35 years, beat the military industrial complex. That was more challenging than Elden Ring 🤣",
-      "url": "https://cyberplace.social/@GossiTheDog/117858530858580770",
-      "published": "2026-12-27T13:34:21Z",
-      "summary": "Beat SWIV after 35 years, beat the military industrial complex. That was more challenging than Elden Ring 🤣",
+      "source": "BleepingComputer",
+      "title": "Microsoft Teams now lets admins block custom file extensions",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/",
+      "published": "2026-12-28T13:28:56Z",
+      "summary": "Microsoft Teams now lets administrators modify the list of file extensions commonly associated with security threats to meet their company's security requirements. [...]",
       "exploited": [],
-      "tags": [],
-      "fetched": "2026-12-27T13:46:00Z"
+      "tags": [
+        "Microsoft"
+      ],
+      "fetched": "2026-12-28T13:46:01Z"
     },
     {
       "id": "news:f3a6a4f5a1c8a7d8",
@@ -1021,6 +1023,33 @@
         "https://github.com/vcmb-cyclo/com_contentbuilderng/releases"
       ],
       "fetched": "2026-12-28T13:31:19Z"
+    },
+    {
+      "id": "cve:CVE-2026-141671",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-141671",
+      "status": "Analyzed",
+      "published": "2026-12-08T18:23:18.687",
+      "last_modified": "2026-12-28T13:32:45.747",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-190"
+      ],
+      "cpes": [
+        "microsoft:microsoft_365",
+        "microsoft:office_2021",
+        "microsoft:office_2024"
+      ],
+      "description": "Integer overflow or wraparound in Windows Text Shaping allows an unauthorized attacker to execute code over a network.",
+      "exploited": [],
+      "references": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141671"
+      ],
+      "fetched": "2026-12-28T13:46:01Z",
+      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
       "id": "cve:CVE-2026-160553",
@@ -3811,7 +3840,7 @@
   ],
   "counts": {
     "news": 21,
-    "cve": 134,
+    "cve": 135,
     "osv": 5
   },
   "briefings": []

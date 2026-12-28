@@ -2114,5 +2114,32 @@
       "https://siberguvenlik.gov.tr/guvenlik-bildirimleri/detay/tr-26-1824"
     ],
     "fetched": "2026-12-28T13:31:19Z"
+  },
+  {
+    "id": "cve:CVE-2026-141671",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-141671",
+    "status": "Analyzed",
+    "published": "2026-12-08T18:23:18.687",
+    "last_modified": "2026-12-28T13:32:45.747",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-190"
+    ],
+    "cpes": [
+      "microsoft:microsoft_365",
+      "microsoft:office_2021",
+      "microsoft:office_2024"
+    ],
+    "description": "Integer overflow or wraparound in Windows Text Shaping allows an unauthorized attacker to execute code over a network.",
+    "exploited": [],
+    "references": [
+      "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141671"
+    ],
+    "fetched": "2026-12-28T13:46:01Z",
+    "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
   }
 ]
