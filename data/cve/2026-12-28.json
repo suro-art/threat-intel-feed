@@ -2933,5 +2933,27 @@
       "https://github.com/marcpope/borgbackupserver/security/advisories/GHSA-w6m3-j4cx-8m67"
     ],
     "fetched": "2026-12-28T18:31:20Z"
+  },
+  {
+    "id": "cve:CVE-2026-124824",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-124824",
+    "status": "Received",
+    "published": "2026-12-27T06:18:04.073",
+    "last_modified": "2026-12-28T19:18:11.253",
+    "cvss": 9.8,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-434"
+    ],
+    "cpes": [],
+    "description": "The IndyPress WordPress plugin through 1.1.0 does not properly validate the type and extension of uploaded files in an AJAX action available to unauthenticated users, allowing them to upload arbitrary files such as PHP and achieve remote code execution on sites running PHP versions below 8.0.",
+    "exploited": [],
+    "references": [
+      "https://wpscan.com/vulnerability/e1e927bb-6aae-4cd5-8c62-1136617971b1/"
+    ],
+    "fetched": "2026-12-28T19:31:22Z"
   }
 ]

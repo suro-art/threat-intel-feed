@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-28T19:16:00Z",
+  "generated": "2026-12-28T19:31:22Z",
   "window_hours": 24,
   "news": [
     {
@@ -1432,18 +1432,6 @@
       "fetched": "2026-12-28T18:31:20Z"
     },
     {
-      "id": "news:f9ca3ef5ee022ecd",
-      "type": "news",
-      "source": "Kevin Beaumont (Mastodon)",
-      "title": "",
-      "url": "https://cyberplace.social/@GossiTheDog/117859858191799328",
-      "published": "2026-12-27T19:11:55Z",
-      "summary": "",
-      "exploited": [],
-      "tags": [],
-      "fetched": "2026-12-27T19:16:17Z"
-    },
-    {
       "id": "news:78b10a83f28e12c2",
       "type": "news",
       "source": "Kevin Beaumont (Mastodon)",
@@ -1864,6 +1852,28 @@
         "https://wpscan.com/vulnerability/948f0af2-97d1-4b0b-8a0a-37085ea65c2c/"
       ],
       "fetched": "2026-12-28T18:31:20Z"
+    },
+    {
+      "id": "cve:CVE-2026-124824",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-124824",
+      "status": "Received",
+      "published": "2026-12-27T06:18:04.073",
+      "last_modified": "2026-12-28T19:18:11.253",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-434"
+      ],
+      "cpes": [],
+      "description": "The IndyPress WordPress plugin through 1.1.0 does not properly validate the type and extension of uploaded files in an AJAX action available to unauthenticated users, allowing them to upload arbitrary files such as PHP and achieve remote code execution on sites running PHP versions below 8.0.",
+      "exploited": [],
+      "references": [
+        "https://wpscan.com/vulnerability/e1e927bb-6aae-4cd5-8c62-1136617971b1/"
+      ],
+      "fetched": "2026-12-28T19:31:22Z"
     },
     {
       "id": "cve:CVE-2026-160691",
@@ -4980,8 +4990,8 @@
     }
   ],
   "counts": {
-    "news": 104,
-    "cve": 131,
+    "news": 103,
+    "cve": 132,
     "osv": 11
   },
   "briefings": []
