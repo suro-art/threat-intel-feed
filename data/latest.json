@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-28T15:16:03Z",
+  "generated": "2026-12-28T15:31:27Z",
   "window_hours": 24,
   "news": [
     {
@@ -296,6 +296,20 @@
       "fetched": "2026-12-28T15:16:03Z"
     },
     {
+      "id": "news:d4219c9c6918bb93",
+      "type": "news",
+      "source": "BleepingComputer",
+      "title": "Anthropic removes Claude app system scanner after backlash",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+      "published": "2026-12-28T15:23:54Z",
+      "summary": "Anthropic has disabled a device-fingerprinting mechanism in Claude Desktop for Windows and macOS after a researcher uncovered an extensive data-collection module called Umber Finch. [...]",
+      "exploited": [],
+      "tags": [
+        "Security"
+      ],
+      "fetched": "2026-12-28T15:31:27Z"
+    },
+    {
       "id": "news:f3a6a4f5a1c8a7d8",
       "type": "news",
       "source": "BleepingComputer",
@@ -426,6 +440,34 @@
         "https://vuldb.com/vuln/465865/cti"
       ],
       "fetched": "2026-12-28T07:31:19Z"
+    },
+    {
+      "id": "cve:CVE-2026-145722",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-145722",
+      "status": "Received",
+      "published": "2026-12-28T15:18:11.833",
+      "last_modified": "2026-12-28T15:18:11.833",
+      "cvss": 10.0,
+      "severity": "CRITICAL",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:A/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-829"
+      ],
+      "cpes": [],
+      "description": "Local file inclusion in the mediation server of Systancia CyberElements Gate (formerly IPdiva) through 8.9.1 and CyberElements Cleanroom through 4.6.1. A remote attacker could exploit it in order to execute arbitrary commands on the server with \"zope\" user privileges. When chained with CVE-2026-145723, this leads to arbitrary command execution as root. This vulnerability has been exploited in the wild.",
+      "exploited": [
+        "exploited",
+        "exploited in the wild"
+      ],
+      "references": [
+        "https://advisories.orangecyberdefense.com/advisories/171",
+        "https://www.systancia.com/cstd-rce-pre-authentifiee-avec-elevation-de-privilege-pour-les-produits-cyberelements-gate-et-cyberelements-cleanroom/",
+        "https://www.systancia.com/cyberelements-cleanroom/",
+        "https://www.systancia.com/cyberelements-gate/"
+      ],
+      "fetched": "2026-12-28T15:31:27Z"
     },
     {
       "id": "cve:CVE-2026-160317",
@@ -840,6 +882,26 @@
       "fetched": "2026-12-28T14:31:38Z"
     },
     {
+      "id": "cve:CVE-2026-140889",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-140889",
+      "status": "Received",
+      "published": "2026-12-28T15:18:11.497",
+      "last_modified": "2026-12-28T15:18:11.497",
+      "cvss": 9.3,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:H/A:N",
+      "cwe": [],
+      "cpes": [],
+      "description": "In HCL Digital Experience and HCL Digital Experience Compose, Web Content Manager presentation templates are vulnerable to stored cross-site scripting (XSS).",
+      "exploited": [],
+      "references": [
+        "https://support.hcl-software.com/csm?id=kb_article&sysparm_article=KB0136116"
+      ],
+      "fetched": "2026-12-28T15:31:27Z"
+    },
+    {
       "id": "cve:CVE-2026-160320",
       "type": "cve",
       "source": "NVD",
@@ -912,6 +974,26 @@
         "https://github.com/ggodpl/geode-server-security-advisory/blob/main/advisories/03-ip-bound-login-attempts.md"
       ],
       "fetched": "2026-12-28T04:31:19Z"
+    },
+    {
+      "id": "cve:CVE-2026-140888",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-140888",
+      "status": "Received",
+      "published": "2026-12-28T15:18:11.340",
+      "last_modified": "2026-12-28T15:18:11.340",
+      "cvss": 9.0,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:H",
+      "cwe": [],
+      "cpes": [],
+      "description": "Insufficient encryption controls in HCL Digital Experience Compose could enable user impersonation, including of administrators, under specific conditions.",
+      "exploited": [],
+      "references": [
+        "https://support.hcl-software.com/csm?id=kb_article&sysparm_article=KB0136116"
+      ],
+      "fetched": "2026-12-28T15:31:27Z"
     },
     {
       "id": "cve:CVE-2026-86559",
@@ -1869,64 +1951,6 @@
       "fetched": "2026-12-28T04:31:19Z"
     },
     {
-      "id": "cve:CVE-2026-141600",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-141600",
-      "status": "Deferred",
-      "published": "2026-12-02T02:17:43.530",
-      "last_modified": "2026-12-27T15:18:06.660",
-      "cvss": 8.6,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-78"
-      ],
-      "cpes": [],
-      "description": "CyberPanel 2.4.2 before 3.0.12 contains an OS command injection vulnerability in the AI Scanner worker file API in aiScanner/api.py that allows holders of a scan file-access token or scanner API key to execute shell commands. Attackers can supply a path containing double quotes and command substitution to the list, content, or file handlers, bypassing secure_path_check and running commands as the website's Linux user.",
-      "exploited": [],
-      "references": [
-        "https://cyberpanel.net/KnowledgeBase/home/change-logs/#elementor-toc__heading-anchor-61",
-        "https://github.com/usmannasir/cyberpanel/blob/677605cbab6e28e597e02f15907598e7f6565647/aiScanner/api.py#L395-L396",
-        "https://github.com/usmannasir/cyberpanel/commit/47db7a77869d30c53fd5e898cba50d652fc32989",
-        "https://github.com/usmannasir/cyberpanel/commit/f179bfab8ec71c654af59c75b36e5e5aa4a231a0",
-        "https://www.vulncheck.com/advisories/cyberpanel-2.4.2-before-3.0.12-os-command-injection-via-ai-scanner-file-api"
-      ],
-      "fetched": "2026-12-27T15:31:17Z",
-      "changes": "disclosure CVE Modified: added Reference"
-    },
-    {
-      "id": "cve:CVE-2026-160185",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-160185",
-      "status": "Deferred",
-      "published": "2026-12-27T15:18:08.020",
-      "last_modified": "2026-12-27T15:18:08.243",
-      "cvss": 8.6,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-77",
-        "CWE-78"
-      ],
-      "cpes": [],
-      "description": "A vulnerability was determined in HestiaCP up to 1.10.5. Affected by this issue is some unknown functionality of the file /bin/v-change-web-domain-ftp-path. This manipulation of the argument ftp_path causes os command injection. It is possible to initiate the attack remotely. The exploit has been publicly disclosed and may be utilized. Upgrading to version 1.10.6 can resolve this issue. Patch name: cd8970d37cf1d12584071ee057a186f68e42ee5f. It is recommended to upgrade the affected component.",
-      "exploited": [],
-      "references": [
-        "https://github.com/hestiacp/hestiacp/",
-        "https://github.com/hestiacp/hestiacp/commit/cd8970d37cf1d12584071ee057a186f68e42ee5f",
-        "https://github.com/hestiacp/hestiacp/pull/5777",
-        "https://github.com/hestiacp/hestiacp/releases/tag/1.10.6",
-        "https://github.com/hestiacp/hestiacp/security/advisories/GHSA-jhgf-cvhh-vr4x",
-        "https://vuldb.com/cve/CVE-2026-160185",
-        "https://vuldb.com/submit/1162934",
-        "https://vuldb.com/vuln/465500",
-        "https://vuldb.com/vuln/465500/cti"
-      ],
-      "fetched": "2026-12-27T15:31:17Z"
-    },
-    {
       "id": "cve:CVE-2026-160196",
       "type": "cve",
       "source": "NVD",
@@ -2198,6 +2222,35 @@
         "https://www.vulncheck.com/advisories/trek-5.0.0-before-5.2.0-authentication-bypass-via-sso-link-backfill-migration"
       ],
       "fetched": "2026-12-28T02:31:21Z"
+    },
+    {
+      "id": "cve:CVE-2026-145723",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-145723",
+      "status": "Received",
+      "published": "2026-12-28T15:18:11.977",
+      "last_modified": "2026-12-28T15:18:11.977",
+      "cvss": 8.5,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:A/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-250",
+        "CWE-276"
+      ],
+      "cpes": [],
+      "description": "Incorrect permission assignment vulnerability in Systancia CyberElements Gate (formerly IPdiva) through 8.9.1 and CyberElements Cleanroom through 4.6.1. A local attacker, with \"zope\" privileges, could expoit it in order to elevate their privileges to root. A script owned by the zope user is executed with root privileges by a systemd service. An attacker controlling the zope account can modify this script to insert arbitrary commands, which are then executed as root. This vulnerability can be chained with CVE-2026-145722 to achieve remote code execution as root. This vulnerability has been exploited in the wild.",
+      "exploited": [
+        "exploited",
+        "exploited in the wild"
+      ],
+      "references": [
+        "https://advisories.orangecyberdefense.com/advisories/172",
+        "https://www.systancia.com/cstd-rce-pre-authentifiee-avec-elevation-de-privilege-pour-les-produits-cyberelements-gate-et-cyberelements-cleanroom/",
+        "https://www.systancia.com/cyberelements-cleanroom/",
+        "https://www.systancia.com/cyberelements-gate/"
+      ],
+      "fetched": "2026-12-28T15:31:27Z"
     },
     {
       "id": "cve:CVE-2026-160591",
@@ -2900,37 +2953,6 @@
       "fetched": "2026-12-28T13:31:19Z"
     },
     {
-      "id": "cve:CVE-2026-160184",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-160184",
-      "status": "Deferred",
-      "published": "2026-12-27T15:18:07.733",
-      "last_modified": "2026-12-27T15:18:07.983",
-      "cvss": 7.4,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-77",
-        "CWE-78"
-      ],
-      "cpes": [],
-      "description": "A vulnerability was found in HestiaCP up to 1.10.5. Affected by this vulnerability is an unknown functionality of the file /bin/v-delete-user-ssh-key of the component SSH Key Deletion Handler. The manipulation of the argument keyid results in os command injection. The attack may be performed from remote. The exploit has been made public and could be used. Upgrading to version 1.10.6 addresses this issue. The patch is identified as e351af96c90fb489a790263ead3a045779cae0fe. Upgrading the affected component is recommended.",
-      "exploited": [],
-      "references": [
-        "https://github.com/hestiacp/hestiacp/",
-        "https://github.com/hestiacp/hestiacp/commit/e351af96c90fb489a790263ead3a045779cae0fe",
-        "https://github.com/hestiacp/hestiacp/pull/5743",
-        "https://github.com/hestiacp/hestiacp/releases/tag/1.10.6",
-        "https://github.com/hestiacp/hestiacp/security/advisories/GHSA-54r9-vp89-25w2",
-        "https://vuldb.com/cve/CVE-2026-160184",
-        "https://vuldb.com/submit/1162930",
-        "https://vuldb.com/vuln/465499",
-        "https://vuldb.com/vuln/465499/cti"
-      ],
-      "fetched": "2026-12-27T15:31:17Z"
-    },
-    {
       "id": "cve:CVE-2026-160624",
       "type": "cve",
       "source": "NVD",
@@ -3283,8 +3305,8 @@
     }
   ],
   "counts": {
-    "news": 25,
-    "cve": 111,
+    "news": 26,
+    "cve": 112,
     "osv": 5
   },
   "briefings": []
