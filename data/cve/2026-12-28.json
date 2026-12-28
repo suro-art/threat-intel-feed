@@ -3052,5 +3052,212 @@
       "https://knowledge.hitachivantara.com/portal/app/portlets/results/viewsolution.jsp?solutionid=261228141630363&page=1&position=1&q=CVE-2026-160357&isfavorite=false"
     ],
     "fetched": "2026-12-28T20:31:20Z"
+  },
+  {
+    "id": "cve:CVE-2026-160777",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-160777",
+    "status": "Received",
+    "published": "2026-12-28T22:19:27.153",
+    "last_modified": "2026-12-28T22:19:27.153",
+    "cvss": 9.3,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-288"
+    ],
+    "cpes": [],
+    "description": "HaloPSA prior to 2.250.115, and beta builds prior to 2.264.9, contains an authentication bypass vulnerability in the /api/Tickets endpoint, where setting the Slack import flags _isimport and _importtype to slack causes an anonymous request to be treated as a trusted import. Unauthenticated attackers can submit nested extra_actions, including asset records with caller-defined custom fields whose sqllookup value runs arbitrary SQL as the HaloPSA database login, to create an Administrator API application, reset administrator passwords, and delete tickets.",
+    "exploited": [],
+    "references": [
+      "https://blog.previdian.com/halo2shell-halopsa/",
+      "https://github.com/MSPNightmare/CVEs/tree/main/0-Days/Halo/Halo2Shell",
+      "https://status.haloservicesolutions.com/pages/incident/63ef45da7ee94905308a1a4a/6b318584f2a4d403d2308306",
+      "https://www.huntress.com/blog/halo2shell-halopsa",
+      "https://www.vulncheck.com/advisories/halopsa-2.250.115-and-beta-2.264.9-unauthenticated-authentication-bypass-via-slack-import-in-api-tickets"
+    ],
+    "fetched": "2026-12-28T22:31:41Z"
+  },
+  {
+    "id": "cve:CVE-2026-160778",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-160778",
+    "status": "Received",
+    "published": "2026-12-28T22:19:27.337",
+    "last_modified": "2026-12-28T22:19:27.337",
+    "cvss": 9.2,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-862"
+    ],
+    "cpes": [],
+    "description": "HaloPSA prior to 2.250.115, and beta builds prior to 2.264.9, contains a missing authorization vulnerability in the anonymous /api/kbarticle/vote endpoint, where the ticket created from negative knowledge base article feedback accepts additional actions supplied in the request and processes them with permission checks skipped. Unauthenticated attackers can exploit this on instances with the required feedback configuration to perform privileged actions without authentication.",
+    "exploited": [],
+    "references": [
+      "https://status.haloservicesolutions.com/pages/incident/63ef45da7ee94905308a1a4a/6b318584f2a4d403d2308306",
+      "https://www.huntress.com/blog/halo2shell-halopsa",
+      "https://www.vulncheck.com/advisories/halopsa-2.250.115-and-beta-2.264.9-missing-authorization-via-knowledge-base-article-vote-in-api-kbarticle-vote"
+    ],
+    "fetched": "2026-12-28T22:31:41Z"
+  },
+  {
+    "id": "cve:CVE-2026-161211",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-161211",
+    "status": "Received",
+    "published": "2026-12-28T22:19:27.943",
+    "last_modified": "2026-12-28T22:19:27.943",
+    "cvss": 9.8,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-73",
+      "CWE-94"
+    ],
+    "cpes": [],
+    "description": "The Nu Html Checker (vnu) checks HTML, CSS, and SVG documents for conformance. Prior to 26.12.22, web-service deployments using nu.validator.servlet.Main, vnu.war, or the Docker image accepted untrusted schema locations through the schema and preset request parameters. The checker fetched and compiled the referenced schemas. When processing Schematron schemas with bundled Saxon 9.1, an unauthenticated remote attacker could execute commands with the checker service account’s privileges or disclose local files readable by that account. The nu.validator:validator Maven artifact with its declared Saxon-HE dependency blocks command execution through Java extensions but remains affected by local-file disclosure. Standalone command-line use is not affected when only a trusted operator selects schemas, but services that pass untrusted schema locations to the command-line checker or SimpleDocumentValidator are affected. This issue is fixed in version 26.12.22.",
+    "exploited": [],
+    "references": [
+      "https://github.com/validator/validator/commit/cf8fa88594121556003c3cd852aab6e014b925c1",
+      "https://github.com/validator/validator/commit/d604c23c94a5430b094d41c2497657cb58ce3671",
+      "https://github.com/validator/validator/commit/f180e4c48fecf49e4d19f5d87a5f93d16fc4abba",
+      "https://github.com/validator/validator/releases/tag/26.12.22",
+      "https://github.com/validator/validator/security/advisories/GHSA-h42g-x9f9-rgvr"
+    ],
+    "fetched": "2026-12-28T22:31:41Z"
+  },
+  {
+    "id": "cve:CVE-2026-161262",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-161262",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-28T22:19:29.247",
+    "last_modified": "2026-12-28T22:19:29.393",
+    "cvss": 9.9,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-863"
+    ],
+    "cpes": [],
+    "description": "ArangoDB is a native multi-model database for documents, graphs, and key-values. From 3.12.0 until 3.12.10, requests under /_admin/aardvark/ receive an internal superuser context before authorization. An authenticated user can use AQL-capable routes under that prefix to read, modify, or delete data in databases and collections outside the user's granted permissions. ArangoDB also identifies affected releases in the end-of-life 3.10 and 3.11 lines without specifying exact version ranges. Version 3.12.10 fixes the 3.12 release line; the affected 3.10 and 3.11 releases will not receive fixes.",
+    "exploited": [],
+    "references": [
+      "https://github.com/arangodb/arangodb/commit/76e20e70c5862e2bb9c2d4629b466694dc6837bd",
+      "https://github.com/arangodb/arangodb/releases/tag/v3.12.10",
+      "https://github.com/arangodb/arangodb/security/advisories/GHSA-4xhx-8cv5-wh62"
+    ],
+    "fetched": "2026-12-28T22:31:41Z"
+  },
+  {
+    "id": "cve:CVE-2026-161268",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-161268",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-28T22:19:30.280",
+    "last_modified": "2026-12-28T22:19:30.437",
+    "cvss": 9.9,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-250",
+      "CWE-269",
+      "CWE-552",
+      "CWE-862"
+    ],
+    "cpes": [],
+    "description": "ArangoDB is a native multi-model database for documents, graphs, and key-values. Prior to 3.12.12, Foxx management actions under /_admin/foxx/ lack an authorization check for running service JavaScript in the unrestricted internal context. An authenticated user with database read access can invoke installed service code through the affected actions; installing service code requires database write access. Code invoked in this context can read or write host files with the privileges of the arangod process and make unrestricted outbound requests. This issue is fixed in version 3.12.12.",
+    "exploited": [],
+    "references": [
+      "https://github.com/arangodb/arangodb/commit/fffe3e46092511732d7bc90fc2fda87fa0a2991e",
+      "https://github.com/arangodb/arangodb/releases/tag/v3.12.12",
+      "https://github.com/arangodb/arangodb/security/advisories/GHSA-7qxq-9hwh-278c"
+    ],
+    "fetched": "2026-12-28T22:31:41Z"
+  },
+  {
+    "id": "cve:CVE-2026-161269",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-161269",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-28T22:19:30.467",
+    "last_modified": "2026-12-28T22:19:30.613",
+    "cvss": 9.8,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-327",
+      "CWE-347"
+    ],
+    "cpes": [],
+    "description": "ArangoDB is a native multi-model database for documents, graphs, and key-values. From 3.12.8 until 3.12.11, ES256 JWT folder mode trusts the token's algorithm header and can use an EC public-key PEM as an HS256 HMAC key. The affected implementation is also present on the development and 4.0 branches, while 3.12.7.2 and earlier do not support this path. A remote unauthenticated attacker who knows the public key can create a token accepted as a superuser or existing user, bypassing authentication and gaining database-wide privileges. This issue is fixed in version 3.12.11.",
+    "exploited": [],
+    "references": [
+      "https://github.com/arangodb/arangodb/commit/cbffcfac3abd75b5f9984a887a339df4e800917a",
+      "https://github.com/arangodb/arangodb/releases/tag/v3.12.11",
+      "https://github.com/arangodb/arangodb/security/advisories/GHSA-8v35-895w-232p"
+    ],
+    "fetched": "2026-12-28T22:31:41Z"
+  },
+  {
+    "id": "cve:CVE-2026-161273",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-161273",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-28T22:19:30.977",
+    "last_modified": "2026-12-28T22:19:31.127",
+    "cvss": 9.9,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-1188",
+      "CWE-552",
+      "CWE-918"
+    ],
+    "cpes": [],
+    "description": "ArangoDB is a native multi-model database for documents, graphs, and key-values. Prior to 3.12.9, self-hosted deployments that do not explicitly configure JavaScript security allowlists permit server-side JavaScript, including user-defined functions, to access files, environment variables, startup options, and outbound network endpoints with the arangod process's permissions. An authenticated user able to register user-defined functions can expose secrets, modify files, or make server-side requests, while managed AMP deployments are not affected. This issue is fixed in version 3.12.9.",
+    "exploited": [],
+    "references": [
+      "https://github.com/arangodb/arangodb/blob/v3.12.9/CHANGELOG",
+      "https://github.com/arangodb/arangodb/commit/3f7ed1ee30b2e1080fb584ab033039b14ba41d0f",
+      "https://github.com/arangodb/arangodb/releases/tag/v3.12.9",
+      "https://github.com/arangodb/arangodb/security/advisories/GHSA-j27p-6j6w-7fm4"
+    ],
+    "fetched": "2026-12-28T22:31:41Z"
+  },
+  {
+    "id": "cve:CVE-2026-161281",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-161281",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-28T22:19:32.227",
+    "last_modified": "2026-12-28T22:19:32.380",
+    "cvss": 9.9,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-250",
+      "CWE-269",
+      "CWE-552",
+      "CWE-862"
+    ],
+    "cpes": [],
+    "description": "ArangoDB is a native multi-model database for documents, graphs, and key-values. Prior to 3.12.11, POST /_api/tasks accepts a client-controlled isSystem flag and uses it to select the unrestricted internal JavaScript security context without checking that the caller is internal. Any authenticated user with write access to one database can run a task with the arangod process's filesystem and outbound-network privileges, allowing host file access and server compromise. This issue is fixed in version 3.12.11.",
+    "exploited": [],
+    "references": [
+      "https://github.com/arangodb/arangodb/commit/9f850ad103a7d21c3f9a137aca755f1466f7991e",
+      "https://github.com/arangodb/arangodb/releases/tag/v3.12.11",
+      "https://github.com/arangodb/arangodb/security/advisories/GHSA-rvhw-4hpw-9vrx"
+    ],
+    "fetched": "2026-12-28T22:31:41Z"
   }
 ]
