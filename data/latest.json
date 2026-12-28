@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-28T00:31:35Z",
+  "generated": "2026-12-28T00:45:59Z",
   "window_hours": 24,
   "news": [
     {
@@ -119,6 +119,32 @@
         "https://www.tek.com/en/support/software/firmware/7-series-dpo-nonwindows-firmware-v23014"
       ],
       "fetched": "2026-12-27T22:31:16Z"
+    },
+    {
+      "id": "cve:CVE-2026-160639",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-160639",
+      "status": "Deferred",
+      "published": "2026-12-28T00:19:12.723",
+      "last_modified": "2026-12-28T00:19:12.910",
+      "cvss": 9.4,
+      "severity": "CRITICAL",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:P/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-829"
+      ],
+      "cpes": [],
+      "description": "Radar 1.4.4 before 1.21.5 contains a remote code execution vulnerability that allows users who can edit Secrets to run commands via untrusted kubeconfig exec plugins in handleCAPIClusterConnect(). Attackers can plant a malicious <cluster>-kubeconfig Cluster API Secret whose exec plugin runs on the operator's workstation upon Connect, exposing kubeconfig and cloud credentials.",
+      "exploited": [],
+      "references": [
+        "https://github.com/skyhook-io/radar/blob/v1.21.4/internal/server/server.go#L5473-L5571",
+        "https://github.com/skyhook-io/radar/commit/a45e34f8fcf4d3ab724ea99d5f70a59d88cb4ca8",
+        "https://github.com/skyhook-io/radar/releases/tag/v1.21.5",
+        "https://github.com/skyhook-io/radar/security/advisories/GHSA-h4q4-5hfg-qpqc",
+        "https://www.vulncheck.com/advisories/radar-1.4.4-before-1.21.5-code-execution-via-cluster-api-kubeconfig-exec-plugin"
+      ],
+      "fetched": "2026-12-28T00:45:59Z"
     },
     {
       "id": "cve:CVE-2026-160176",
@@ -530,6 +556,59 @@
       "fetched": "2026-12-27T14:31:30Z"
     },
     {
+      "id": "cve:CVE-2026-160625",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-160625",
+      "status": "Received",
+      "published": "2026-12-28T00:19:09.373",
+      "last_modified": "2026-12-28T00:19:09.373",
+      "cvss": 8.7,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:A/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-1188"
+      ],
+      "cpes": [],
+      "description": "Aegra-cli before 0.14.1 contains an insecure default configuration vulnerability in the aegra dev command that binds to 0.0.0.0 with AUTH_TYPE=noop by copying .env.example. Attackers on the same network can access the unauthenticated API, /docs, /openapi.json and /mcp to read and modify assistants, threads and runs and start agent runs.",
+      "exploited": [],
+      "references": [
+        "https://github.com/aegra/aegra/blob/v0.14.0/.env.example#L49-L52",
+        "https://github.com/aegra/aegra/blob/v0.14.0/libs/aegra-cli/src/aegra_cli/cli.py#L374-L390",
+        "https://github.com/aegra/aegra/commit/3f9128e417bd22ddbd5f19aec1b7f39b741bd586",
+        "https://github.com/aegra/aegra/releases/tag/v0.14.1",
+        "https://github.com/aegra/aegra/security/advisories/GHSA-9cj3-3rqf-79m3",
+        "https://www.vulncheck.com/advisories/aegra-cli-before-0.14.1-unauthenticated-api-exposure-via-aegra-dev-defaults"
+      ],
+      "fetched": "2026-12-28T00:45:59Z"
+    },
+    {
+      "id": "cve:CVE-2026-160635",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-160635",
+      "status": "Received",
+      "published": "2026-12-28T00:19:11.780",
+      "last_modified": "2026-12-28T00:19:11.780",
+      "cvss": 8.7,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-915"
+      ],
+      "cpes": [],
+      "description": "facileManager before 6.0.11 contains an incorrect authorization vulnerability in fm_users::editUser() that allows authenticated non-admin users to modify authorization columns like user_group and account_id on their own account. Attackers can add a privileged group id as user_group in a type=users&action=edit profile update request to processPost.php to inherit capabilities such as manage_users or do_everything.",
+      "exploited": [],
+      "references": [
+        "https://github.com/facileManager/facileManager/blob/v6.0.10-complete/server/fm-modules/facileManager/classes/class_users.php#L362-L369",
+        "https://github.com/facileManager/facileManager/commit/a60b9a7c381f928c02c4f9641f599a4a470ad7f5",
+        "https://github.com/facileManager/facileManager/releases/tag/v6.0.11-complete",
+        "https://github.com/facileManager/facileManager/security/advisories/GHSA-cm3m-8j4x-5r23",
+        "https://www.vulncheck.com/advisories/facilemanager-before-6.0.11-privilege-escalation-via-profile-update-user-group-field"
+      ],
+      "fetched": "2026-12-28T00:45:59Z"
+    },
+    {
       "id": "cve:CVE-2026-160446",
       "type": "cve",
       "source": "NVD",
@@ -861,6 +940,60 @@
       "fetched": "2026-12-27T14:31:30Z"
     },
     {
+      "id": "cve:CVE-2026-160464",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-160464",
+      "status": "Deferred",
+      "published": "2026-12-28T00:19:08.253",
+      "last_modified": "2026-12-28T00:19:08.503",
+      "cvss": 8.6,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-77",
+        "CWE-78"
+      ],
+      "cpes": [],
+      "description": "A security flaw has been discovered in GL.iNet AR150, SF1200, S1300 and USB150 3.216/3.218. Impacted is an unknown function of the file /api/internet/ping of the component Ping/Traceroute. Performing a manipulation of the argument ping_addr/trace_addr results in os command injection. It is possible to initiate the attack remotely. The exploit has been released to the public and may be used for attacks. The vendor was contacted early about this disclosure.",
+      "exploited": [],
+      "references": [
+        "https://github.com/vuln-1/vuln/blob/main/GL.iNet/AR150_V3.216/report-1.md",
+        "https://vuldb.com/cve/CVE-2026-160464",
+        "https://vuldb.com/submit/1113689",
+        "https://vuldb.com/vuln/465790",
+        "https://vuldb.com/vuln/465790/cti"
+      ],
+      "fetched": "2026-12-28T00:45:59Z"
+    },
+    {
+      "id": "cve:CVE-2026-160628",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-160628",
+      "status": "Deferred",
+      "published": "2026-12-28T00:19:10.070",
+      "last_modified": "2026-12-28T00:19:10.273",
+      "cvss": 8.6,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-287"
+      ],
+      "cpes": [],
+      "description": "pH7Builder 1.4.0 before 18.5.0 contains an authentication bypass vulnerability in VerificationCodeFormProcess that trusts the account type from the URL during two-factor verification. Self-registered affiliates with two-factor enabled can complete their password step, then submit an empty-key TOTP code to log in as members or administrators sharing their numeric ID.",
+      "exploited": [],
+      "references": [
+        "https://github.com/pH7Software/pH7-Social-Dating-CMS/blob/v18.4.1/_protected/app/system/modules/affiliate/forms/processing/LoginFormProcess.php#L109",
+        "https://github.com/pH7Software/pH7-Social-Dating-CMS/blob/v18.4.1/_protected/app/system/modules/two-factor-auth/forms/processing/VerificationCodeFormProcess.php#L34-L66",
+        "https://github.com/pH7Software/pH7-Social-Dating-CMS/commit/61b3ff7cb623e7072d45de2103c54ea9811cd902",
+        "https://github.com/pH7Software/pH7-Social-Dating-CMS/commit/e80c009557409761b150c11749ad8dc639033b4c",
+        "https://github.com/pH7Software/pH7-Social-Dating-CMS/releases/tag/v18.5.0",
+        "https://www.vulncheck.com/advisories/ph7builder-1.4.0-before-18.5.0-authentication-bypass-via-two-factor-verification"
+      ],
+      "fetched": "2026-12-28T00:45:59Z"
+    },
+    {
       "id": "cve:CVE-2026-141600",
       "type": "cve",
       "source": "NVD",
@@ -1112,6 +1245,33 @@
       "fetched": "2026-12-27T23:31:24Z"
     },
     {
+      "id": "cve:CVE-2026-160465",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-160465",
+      "status": "Deferred",
+      "published": "2026-12-28T00:19:08.547",
+      "last_modified": "2026-12-28T00:19:08.800",
+      "cvss": 8.5,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-77",
+        "CWE-78"
+      ],
+      "cpes": [],
+      "description": "A weakness has been identified in GL.iNet GL-AR150, GL-S1300, GL-SF1200 and GL-USB150 3.216/3.218. The affected element is an unknown function of the file /www/api of the component DNS Set Handler. Executing a manipulation of the argument nextdns_id can lead to os command injection. It is possible to launch the attack remotely. The exploit has been made available to the public and could be used for attacks. The vendor was contacted early about this disclosure.",
+      "exploited": [],
+      "references": [
+        "https://github.com/vuln-1/vuln/blob/main/GL.iNet/AR150_V3.216/report-2.md",
+        "https://vuldb.com/cve/CVE-2026-160465",
+        "https://vuldb.com/submit/1113690",
+        "https://vuldb.com/vuln/465791",
+        "https://vuldb.com/vuln/465791/cti"
+      ],
+      "fetched": "2026-12-28T00:45:59Z"
+    },
+    {
       "id": "cve:CVE-2026-160591",
       "type": "cve",
       "source": "NVD",
@@ -1183,6 +1343,33 @@
       "fetched": "2026-12-27T14:31:30Z"
     },
     {
+      "id": "cve:CVE-2026-160626",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-160626",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-28T00:19:09.627",
+      "last_modified": "2026-12-28T00:19:09.803",
+      "cvss": 8.3,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-319"
+      ],
+      "cpes": [],
+      "description": "Nodemailer before 11.4.1 contains a cleartext transmission vulnerability in its well-known service presets, which omit requireTLS on STARTTLS submission ports for providers including Outlook365, SendGrid, iCloud, and Postmark. Network attackers can strip STARTTLS from the EHLO reply so SMTPConnection._actionEHLO() continues in plaintext, capturing AUTH passwords or API keys and reading or modifying messages.",
+      "exploited": [],
+      "references": [
+        "https://github.com/nodemailer/nodemailer/blob/v11.4.0/src/smtp-connection/index.ts#L2357-L2358",
+        "https://github.com/nodemailer/nodemailer/blob/v11.4.0/src/well-known/services.json#L360-L365",
+        "https://github.com/nodemailer/nodemailer/commit/12b3c0978178436cd8ca648b4fb2adecfe636a8e",
+        "https://github.com/nodemailer/nodemailer/releases/tag/v11.4.1",
+        "https://github.com/nodemailer/nodemailer/security/advisories/GHSA-66j7-cqp9-q65m",
+        "https://www.vulncheck.com/advisories/nodemailer-before-11.4.1-credential-disclosure-via-starttls-stripping-in-service-presets"
+      ],
+      "fetched": "2026-12-28T00:45:59Z"
+    },
+    {
       "id": "cve:CVE-2026-160449",
       "type": "cve",
       "source": "NVD",
@@ -1208,6 +1395,33 @@
         "https://www.vulncheck.com/advisories/portabase-1.38.0-before-1.39.3-master-key-disclosure-via-legacy-backup-restore"
       ],
       "fetched": "2026-12-27T04:31:13Z"
+    },
+    {
+      "id": "cve:CVE-2026-160627",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-160627",
+      "status": "Received",
+      "published": "2026-12-28T00:19:09.843",
+      "last_modified": "2026-12-28T00:19:09.843",
+      "cvss": 8.2,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-820"
+      ],
+      "cpes": [],
+      "description": "GLAuth 2.0.0 before 2.5.6 contains a race condition in the failed-bind limiter that allows remote unauthenticated attackers to crash the service via concurrent access to the unsynchronized sources map. When LimitFailedBinds is enabled, attackers can send simultaneous anonymous bind requests from many source addresses to trigger a fatal concurrent map write that terminates GLAuth.",
+      "exploited": [],
+      "references": [
+        "https://github.com/glauth/glauth/blob/GLAuth-v2.5.5/v2/pkg/handler/ldapopshelper.go#L1035-L1052",
+        "https://github.com/glauth/glauth/blob/GLAuth-v2.5.5/v2/pkg/handler/ldapopshelper.go#L317-L320",
+        "https://github.com/glauth/glauth/commit/c5249d4bc5861c6651c8ba168ae38b2fd4f8b091",
+        "https://github.com/glauth/glauth/releases/tag/GLAuth-v2.5.6",
+        "https://github.com/glauth/glauth/security/advisories/GHSA-q4p3-535j-qv7p",
+        "https://www.vulncheck.com/advisories/glauth-2.0.0-before-2.5.6-denial-of-service-via-failed-bind-limiter-race"
+      ],
+      "fetched": "2026-12-28T00:45:59Z"
     },
     {
       "id": "cve:CVE-2026-113878",
@@ -1663,6 +1877,163 @@
         "https://www.vulncheck.com/advisories/cyberpanel-through-3.0.22-authorization-bypass-via-incbackups-schedule-job-id"
       ],
       "fetched": "2026-12-27T14:31:30Z"
+    },
+    {
+      "id": "cve:CVE-2026-160624",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-160624",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-28T00:19:09.063",
+      "last_modified": "2026-12-28T00:19:09.313",
+      "cvss": 7.1,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-155"
+      ],
+      "cpes": [],
+      "description": "RabbitMQ Server 3.13.0 before 3.13.23, 4.1.0 before 4.1.19, 4.2.0 before 4.2.14, 4.3.0 before 4.3.9, and 4.4.0 before 4.4.2 contains a topic permission bypass vulnerability in check_topic_access/4, where expand_topic_permission/2 leaves the * and # wildcards unescaped when substituting the MQTT client ID into {client_id} patterns. Authenticated MQTT users can connect with a client ID of * or # and subscribe with a wildcard binding key to receive messages published to every other client's topics.",
+      "exploited": [],
+      "references": [
+        "https://github.com/rabbitmq/rabbitmq-server/blob/v4.4.1/deps/rabbit/src/rabbit_auth_backend_internal.erl#L188-L226",
+        "https://github.com/rabbitmq/rabbitmq-server/commit/158acb26692a50b9b8da932fdbec51b8eb8d8792",
+        "https://github.com/rabbitmq/rabbitmq-server/releases/tag/v4.3.9",
+        "https://github.com/rabbitmq/rabbitmq-server/releases/tag/v4.4.2",
+        "https://github.com/rabbitmq/rabbitmq-server/security/advisories/GHSA-qfch-6w85-wxqj",
+        "https://www.vulncheck.com/advisories/rabbitmq-server-before-3.13.23-4.1.19-4.2.14-4.3.9-4.4.2-topic-permission-bypass"
+      ],
+      "fetched": "2026-12-28T00:45:59Z"
+    },
+    {
+      "id": "cve:CVE-2026-160629",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-160629",
+      "status": "Deferred",
+      "published": "2026-12-28T00:19:10.313",
+      "last_modified": "2026-12-28T00:19:10.497",
+      "cvss": 7.1,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-862"
+      ],
+      "cpes": [],
+      "description": "pH7Builder before 19.4.0 contains a missing authorization vulnerability in MailModel::search() that allows authenticated members to read other members' private messages via the where parameter. Attackers can request /mail/main/result/ with a search term and a where value such as 0 to list messages between other members and recover full bodies character by character.",
+      "exploited": [],
+      "references": [
+        "https://github.com/pH7Software/pH7-Social-Dating-CMS/blob/v19.3.3/_protected/app/system/modules/mail/controllers/MainController.php#L279-L295",
+        "https://github.com/pH7Software/pH7-Social-Dating-CMS/blob/v19.3.3/_protected/app/system/modules/mail/models/MailModel.php#L244-L276",
+        "https://github.com/pH7Software/pH7-Social-Dating-CMS/commit/9ec79d60c2d1d16d8652b9b15c0bf6b8a8e31edf",
+        "https://github.com/pH7Software/pH7-Social-Dating-CMS/releases/tag/v19.4.0",
+        "https://www.vulncheck.com/advisories/ph7builder-before-19.4.0-missing-authorization-via-mail-search-where-parameter"
+      ],
+      "fetched": "2026-12-28T00:45:59Z"
+    },
+    {
+      "id": "cve:CVE-2026-160630",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-160630",
+      "status": "Deferred",
+      "published": "2026-12-28T00:19:10.533",
+      "last_modified": "2026-12-28T00:19:10.723",
+      "cvss": 7.1,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-349"
+      ],
+      "cpes": [],
+      "description": "pH7Builder 14.3.6 before 18.6.0 contains a web cache poisoning vulnerability that allows unauthenticated attackers to store attacker-controlled URLs by forging the HTTP Host header. Attackers can send one request to pages such as /forgot/user, poisoning Uri::get() cached URLs so later visitors' login forms post credentials to the attacker's host.",
+      "exploited": [],
+      "references": [
+        "https://github.com/pH7Software/pH7-Social-Dating-CMS/blob/v18.5.1/_install/data/configs/constants.php#L28-L85",
+        "https://github.com/pH7Software/pH7-Social-Dating-CMS/blob/v18.5.1/_protected/framework/Mvc/Router/Uri.class.php#L79-L124",
+        "https://github.com/pH7Software/pH7-Social-Dating-CMS/commit/8542596e47e83a33e640d621f5d2bfb197eb9ea3",
+        "https://github.com/pH7Software/pH7-Social-Dating-CMS/releases/tag/v18.6.0",
+        "https://www.vulncheck.com/advisories/ph7builder-14.3.6-before-18.6.0-web-cache-poisoning-via-host-header"
+      ],
+      "fetched": "2026-12-28T00:45:59Z"
+    },
+    {
+      "id": "cve:CVE-2026-160634",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-160634",
+      "status": "Deferred",
+      "published": "2026-12-28T00:19:11.550",
+      "last_modified": "2026-12-28T00:19:11.740",
+      "cvss": 7.1,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-347"
+      ],
+      "cpes": [],
+      "description": "pH7Builder before 18.2.0 contains an improper signature verification vulnerability in TwoCheckOut::valid() that accepts payment callbacks whose computed MD5 signature does not match the key parameter. Authenticated members can POST to /payment/main/process/2co with any incorrect key and chosen cart_order_id, even when 2Checkout is disabled, to obtain paid membership without payment.",
+      "exploited": [],
+      "references": [
+        "https://github.com/pH7Software/pH7-Social-Dating-CMS/blob/v18.1.0/_protected/app/system/modules/payment/controllers/MainController.php#L137-L139",
+        "https://github.com/pH7Software/pH7-Social-Dating-CMS/blob/v18.1.0/_protected/framework/Payment/Gateway/Api/TwoCheckOut.class.php#L94-L102",
+        "https://github.com/pH7Software/pH7-Social-Dating-CMS/commit/dc2f4e8127414e745c92c1da226862746a1db29e",
+        "https://github.com/pH7Software/pH7-Social-Dating-CMS/releases/tag/v18.2.0",
+        "https://www.vulncheck.com/advisories/ph7builder-before-18.2.0-payment-bypass-via-inverted-2checkout-signature-check"
+      ],
+      "fetched": "2026-12-28T00:45:59Z"
+    },
+    {
+      "id": "cve:CVE-2026-160636",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-160636",
+      "status": "Received",
+      "published": "2026-12-28T00:19:12.070",
+      "last_modified": "2026-12-28T00:19:12.070",
+      "cvss": 7.1,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:L/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-693"
+      ],
+      "cpes": [],
+      "description": "BorgBackup Server before 2.102.5 contains a protection mechanism failure that allows a compromised backup client to permanently delete its backups because borg serve --append-only in bin/bbs-ssh-gate still accepts deletions. Attackers with root on a client can use the agent SSH key to delete archives, which the weekly auto-compact job in scheduler.php then purges permanently while the web interface still lists them as restore points.",
+      "exploited": [],
+      "references": [
+        "https://cwasecurity.com/research/borgbackupserver-ghsa-j3qv-q6xh-wf9w/",
+        "https://github.com/marcpope/borgbackupserver/blob/v2.102.4/bin/bbs-ssh-gate#L25-L36",
+        "https://github.com/marcpope/borgbackupserver/blob/v2.102.4/scheduler.php#L1931-L1935",
+        "https://github.com/marcpope/borgbackupserver/blob/v2.102.4/scheduler.php#L3222-L3300",
+        "https://github.com/marcpope/borgbackupserver/commit/0d7a6520bf928ae615d8cf1dc5ffd8ec7ad9573f",
+        "https://github.com/marcpope/borgbackupserver/releases/tag/v2.102.5",
+        "https://github.com/marcpope/borgbackupserver/security/advisories/GHSA-j3qv-q6xh-wf9w",
+        "https://www.vulncheck.com/advisories/borgbackup-server-before-2.102.5-permanent-backup-deletion-via-append-only-bypass"
+      ],
+      "fetched": "2026-12-28T00:45:59Z"
+    },
+    {
+      "id": "cve:CVE-2026-55800",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-55800",
+      "status": "Received",
+      "published": "2026-12-28T00:19:13.373",
+      "last_modified": "2026-12-28T00:19:13.373",
+      "cvss": 7.1,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-862"
+      ],
+      "cpes": [],
+      "description": "MinIO AIStor before RELEASE.2026-05-28T20-50-32Z does not consistently require the s3:ReplicateObject permission for writes that carry the X-Amz-Replication-Status request header. PutObject checked the permission only for the value REPLICA, and multipart-upload initiation (CreateMultipartUpload) and CopyObject did not check it at all. An authenticated user holding only s3:PutObject, plus s3:GetObject on the source object for CopyObject, can set the header to REPLICA or REPLICA-EDGE so that the server treats the written object as a replica: depending on the value and operation, the object is recorded as a replica, is excluded from the bucket's outbound replication, or is not held under the bucket's default Object Lock retention.",
+      "exploited": [],
+      "references": [
+        "https://dl.min.io/security/advisories/MSA-2026-001",
+        "https://www.min.io/product/aistor"
+      ],
+      "fetched": "2026-12-28T00:45:59Z"
     },
     {
       "id": "cve:CVE-2026-142755",
@@ -2289,7 +2660,7 @@
   ],
   "counts": {
     "news": 7,
-    "cve": 82,
+    "cve": 96,
     "osv": 5
   },
   "briefings": []
