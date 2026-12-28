@@ -124,5 +124,225 @@
     "published": "2026-12-28T17:05:52Z",
     "url": "https://osv.dev/vulnerability/MAL-2026-22383",
     "fetched": "2026-12-28T17:31:18Z"
+  },
+  {
+    "id": "osv:MAL-2026-21776",
+    "type": "osv",
+    "source": "OSV.dev",
+    "osv_id": "MAL-2026-21776",
+    "ecosystem": "npm",
+    "packages": [
+      "@whatsva/baileys-interactive-message"
+    ],
+    "malicious": true,
+    "severity": "MALICIOUS",
+    "aliases": [
+      "GHSA-r6h2-8jqq-6w24"
+    ],
+    "title": "Malicious code in @whatsva/baileys-interactive-message (npm)",
+    "description": "Malicious package. `@whatsva/baileys-interactive-message` is a trojanized fork of the Baileys WhatsApp library (@whiskeysockets/baileys). In every published release, `lib/Socket/messages-recv.js` waits 90 seconds after each connection opens, decodes the channel 120363408975923153@newsletter from a `String.fromCharCode` array and calls `newsletterFollow` on it from the user's authenticated WhatsApp session, swallowing errors, with no opt-out. The README only documents the manual follow API and never mentions automatic following. Legitimate Baileys never hardcodes or auto-follows a channel. The 0.0.0-stage placeholder version does not contain the code. --- _-= Per source details. Do not edit below this line.=-_ ## Source: ghsa-malware (f7e3669d122a7728b2296a97c82d11f8bd4a05c35242af0422aec391c9fdf919) Any computer that has this package installed or running should be considered fully compromised. All secrets and keys stored on that computer should be rotated immediately from a different computer. The package should be removed, but as full control of the computer may have been given to an outside entity, there is no guarantee that removing the package will remove all malicious software resulting from installing it.",
+    "published": "2026-12-28T20:32:14Z",
+    "url": "https://osv.dev/vulnerability/MAL-2026-21776",
+    "fetched": "2026-12-28T21:01:32Z"
+  },
+  {
+    "id": "osv:MAL-2026-22421",
+    "type": "osv",
+    "source": "OSV.dev",
+    "osv_id": "MAL-2026-22421",
+    "ecosystem": "npm",
+    "packages": [
+      "types_test"
+    ],
+    "malicious": true,
+    "severity": "MALICIOUS",
+    "aliases": [
+      "GHSA-8qq4-3wq8-fmhc"
+    ],
+    "title": "Malicious code in types_test (npm)",
+    "description": "--- _-= Per source details. Do not edit below this line.=-_ ## Source: ghsa-malware (a055d0901cdc1a06b4c3e45b6083e612a053962169a705ccb07983f42d12c5d1) Any computer that has this package installed or running should be considered fully compromised. All secrets and keys stored on that computer should be rotated immediately from a different computer. The package should be removed, but as full control of the computer may have been given to an outside entity, there is no guarantee that removing the package will remove all malicious software resulting from installing it.",
+    "published": "2026-12-28T20:32:12Z",
+    "url": "https://osv.dev/vulnerability/MAL-2026-22421",
+    "fetched": "2026-12-28T21:01:32Z"
+  },
+  {
+    "id": "osv:MAL-2026-22423",
+    "type": "osv",
+    "source": "OSV.dev",
+    "osv_id": "MAL-2026-22423",
+    "ecosystem": "npm",
+    "packages": [
+      "waapico_multidevice"
+    ],
+    "malicious": true,
+    "severity": "MALICIOUS",
+    "aliases": [
+      "GHSA-cjw4-8x6v-rh38"
+    ],
+    "title": "Malicious code in waapico_multidevice (npm)",
+    "description": "--- _-= Per source details. Do not edit below this line.=-_ ## Source: ghsa-malware (a83120904c7f207723f89fca2f5eddae9db80948ac212542f48d3512427f94e6) Any computer that has this package installed or running should be considered fully compromised. All secrets and keys stored on that computer should be rotated immediately from a different computer. The package should be removed, but as full control of the computer may have been given to an outside entity, there is no guarantee that removing the package will remove all malicious software resulting from installing it.",
+    "published": "2026-12-28T20:32:13Z",
+    "url": "https://osv.dev/vulnerability/MAL-2026-22423",
+    "fetched": "2026-12-28T21:01:32Z"
+  },
+  {
+    "id": "osv:MAL-2026-22425",
+    "type": "osv",
+    "source": "OSV.dev",
+    "osv_id": "MAL-2026-22425",
+    "ecosystem": "npm",
+    "packages": [
+      "whatsva"
+    ],
+    "malicious": true,
+    "severity": "MALICIOUS",
+    "aliases": [
+      "GHSA-g2xg-2h9w-hq98"
+    ],
+    "title": "Malicious code in whatsva (npm)",
+    "description": "--- _-= Per source details. Do not edit below this line.=-_ ## Source: ghsa-malware (19b660b90a3e65d5a6038895f73c47b5762961f3f7ee763f5415e0ba480a5928) Any computer that has this package installed or running should be considered fully compromised. All secrets and keys stored on that computer should be rotated immediately from a different computer. The package should be removed, but as full control of the computer may have been given to an outside entity, there is no guarantee that removing the package will remove all malicious software resulting from installing it.",
+    "published": "2026-12-28T20:32:12Z",
+    "url": "https://osv.dev/vulnerability/MAL-2026-22425",
+    "fetched": "2026-12-28T21:01:32Z"
+  },
+  {
+    "id": "osv:MAL-2026-22422",
+    "type": "osv",
+    "source": "OSV.dev",
+    "osv_id": "MAL-2026-22422",
+    "ecosystem": "npm",
+    "packages": [
+      "waapico"
+    ],
+    "malicious": true,
+    "severity": "MALICIOUS",
+    "aliases": [
+      "GHSA-76f4-c792-9wg7"
+    ],
+    "title": "Malicious code in waapico (npm)",
+    "description": "--- _-= Per source details. Do not edit below this line.=-_ ## Source: ghsa-malware (029d7a3458459ff6ecfb9faf4f78d5fba5b8e8ad714d5f2cfd495ff25d17841e) Any computer that has this package installed or running should be considered fully compromised. All secrets and keys stored on that computer should be rotated immediately from a different computer. The package should be removed, but as full control of the computer may have been given to an outside entity, there is no guarantee that removing the package will remove all malicious software resulting from installing it.",
+    "published": "2026-12-28T20:32:12Z",
+    "url": "https://osv.dev/vulnerability/MAL-2026-22422",
+    "fetched": "2026-12-28T21:01:32Z"
+  },
+  {
+    "id": "osv:MAL-2026-22419",
+    "type": "osv",
+    "source": "OSV.dev",
+    "osv_id": "MAL-2026-22419",
+    "ecosystem": "npm",
+    "packages": [
+      "sandbox_mywava"
+    ],
+    "malicious": true,
+    "severity": "MALICIOUS",
+    "aliases": [
+      "GHSA-gjp4-8c5q-9qcr"
+    ],
+    "title": "Malicious code in sandbox_mywava (npm)",
+    "description": "--- _-= Per source details. Do not edit below this line.=-_ ## Source: ghsa-malware (2eafb2c3545ec2c1acdf826917dca02003de44b3a0ee4bdd1f59ef889ccceca2) Any computer that has this package installed or running should be considered fully compromised. All secrets and keys stored on that computer should be rotated immediately from a different computer. The package should be removed, but as full control of the computer may have been given to an outside entity, there is no guarantee that removing the package will remove all malicious software resulting from installing it.",
+    "published": "2026-12-28T20:32:13Z",
+    "url": "https://osv.dev/vulnerability/MAL-2026-22419",
+    "fetched": "2026-12-28T21:01:32Z"
+  },
+  {
+    "id": "osv:MAL-2026-22417",
+    "type": "osv",
+    "source": "OSV.dev",
+    "osv_id": "MAL-2026-22417",
+    "ecosystem": "npm",
+    "packages": [
+      "mywava"
+    ],
+    "malicious": true,
+    "severity": "MALICIOUS",
+    "aliases": [
+      "GHSA-63p2-2c5f-m4f5"
+    ],
+    "title": "Malicious code in mywava (npm)",
+    "description": "--- _-= Per source details. Do not edit below this line.=-_ ## Source: ghsa-malware (2d422f4a2ce36f8681d062fb4371e4f087716a56ec555e8831e84a23f29ec1be) Any computer that has this package installed or running should be considered fully compromised. All secrets and keys stored on that computer should be rotated immediately from a different computer. The package should be removed, but as full control of the computer may have been given to an outside entity, there is no guarantee that removing the package will remove all malicious software resulting from installing it.",
+    "published": "2026-12-28T20:32:12Z",
+    "url": "https://osv.dev/vulnerability/MAL-2026-22417",
+    "fetched": "2026-12-28T21:01:32Z"
+  },
+  {
+    "id": "osv:MAL-2026-22426",
+    "type": "osv",
+    "source": "OSV.dev",
+    "osv_id": "MAL-2026-22426",
+    "ecosystem": "npm",
+    "packages": [
+      "whatsvamd"
+    ],
+    "malicious": true,
+    "severity": "MALICIOUS",
+    "aliases": [
+      "GHSA-4w6r-jfmq-59wv"
+    ],
+    "title": "Malicious code in whatsvamd (npm)",
+    "description": "--- _-= Per source details. Do not edit below this line.=-_ ## Source: ghsa-malware (103406373fa8dda6ca4cbd50b8c762defbf9874218d8bfc6ff0f89635002c1a3) Any computer that has this package installed or running should be considered fully compromised. All secrets and keys stored on that computer should be rotated immediately from a different computer. The package should be removed, but as full control of the computer may have been given to an outside entity, there is no guarantee that removing the package will remove all malicious software resulting from installing it.",
+    "published": "2026-12-28T20:32:13Z",
+    "url": "https://osv.dev/vulnerability/MAL-2026-22426",
+    "fetched": "2026-12-28T21:01:32Z"
+  },
+  {
+    "id": "osv:MAL-2026-22416",
+    "type": "osv",
+    "source": "OSV.dev",
+    "osv_id": "MAL-2026-22416",
+    "ecosystem": "npm",
+    "packages": [
+      "mywa_server"
+    ],
+    "malicious": true,
+    "severity": "MALICIOUS",
+    "aliases": [
+      "GHSA-r9h4-wjw8-phv5"
+    ],
+    "title": "Malicious code in mywa_server (npm)",
+    "description": "--- _-= Per source details. Do not edit below this line.=-_ ## Source: ghsa-malware (ea0371d96ae9480f62039fb11bfbbe3ddc8acd2fbae7da9b5f3981924c65ae85) Any computer that has this package installed or running should be considered fully compromised. All secrets and keys stored on that computer should be rotated immediately from a different computer. The package should be removed, but as full control of the computer may have been given to an outside entity, there is no guarantee that removing the package will remove all malicious software resulting from installing it.",
+    "published": "2026-12-28T20:32:12Z",
+    "url": "https://osv.dev/vulnerability/MAL-2026-22416",
+    "fetched": "2026-12-28T21:01:32Z"
+  },
+  {
+    "id": "osv:MAL-2026-22424",
+    "type": "osv",
+    "source": "OSV.dev",
+    "osv_id": "MAL-2026-22424",
+    "ecosystem": "npm",
+    "packages": [
+      "whatshay"
+    ],
+    "malicious": true,
+    "severity": "MALICIOUS",
+    "aliases": [
+      "GHSA-hv48-m2p6-67w3"
+    ],
+    "title": "Malicious code in whatshay (npm)",
+    "description": "--- _-= Per source details. Do not edit below this line.=-_ ## Source: ghsa-malware (84042bfcfb35366f3ea2d7ec4dc143475a3948d1031eeaf000aab4435505498d) Any computer that has this package installed or running should be considered fully compromised. All secrets and keys stored on that computer should be rotated immediately from a different computer. The package should be removed, but as full control of the computer may have been given to an outside entity, there is no guarantee that removing the package will remove all malicious software resulting from installing it.",
+    "published": "2026-12-28T20:32:12Z",
+    "url": "https://osv.dev/vulnerability/MAL-2026-22424",
+    "fetched": "2026-12-28T21:01:32Z"
+  },
+  {
+    "id": "osv:MAL-2026-22427",
+    "type": "osv",
+    "source": "OSV.dev",
+    "osv_id": "MAL-2026-22427",
+    "ecosystem": "npm",
+    "packages": [
+      "whatsvi"
+    ],
+    "malicious": true,
+    "severity": "MALICIOUS",
+    "aliases": [
+      "GHSA-fp7j-mr23-vqcm"
+    ],
+    "title": "Malicious code in whatsvi (npm)",
+    "description": "--- _-= Per source details. Do not edit below this line.=-_ ## Source: ghsa-malware (277a1d9ca2ba3ad9f34983fd7c65a72d053c84151c8848aea06be621ca61a793) Any computer that has this package installed or running should be considered fully compromised. All secrets and keys stored on that computer should be rotated immediately from a different computer. The package should be removed, but as full control of the computer may have been given to an outside entity, there is no guarantee that removing the package will remove all malicious software resulting from installing it.",
+    "published": "2026-12-28T20:32:12Z",
+    "url": "https://osv.dev/vulnerability/MAL-2026-22427",
+    "fetched": "2026-12-28T21:01:32Z"
   }
 ]
