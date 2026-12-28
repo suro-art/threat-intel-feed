@@ -1866,5 +1866,253 @@
       "https://www.wftpserver.com/"
     ],
     "fetched": "2026-12-28T11:31:22Z"
+  },
+  {
+    "id": "cve:CVE-2026-141580",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-141580",
+    "status": "Analyzed",
+    "published": "2026-12-08T18:23:14.093",
+    "last_modified": "2026-12-28T13:24:58.827",
+    "cvss": 7.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-822"
+    ],
+    "cpes": [
+      "microsoft:365_copilot",
+      "microsoft:microsoft_365",
+      "microsoft:office_2021",
+      "microsoft:office_2024"
+    ],
+    "description": "Untrusted pointer dereference in Microsoft Graphics Component allows an authorized attacker to execute code locally.",
+    "exploited": [],
+    "references": [
+      "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141580"
+    ],
+    "fetched": "2026-12-28T13:31:19Z",
+    "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-141584",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-141584",
+    "status": "Analyzed",
+    "published": "2026-12-08T18:23:14.810",
+    "last_modified": "2026-12-28T13:25:43.610",
+    "cvss": 7.0,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-122"
+    ],
+    "cpes": [
+      "microsoft:microsoft_365",
+      "microsoft:office_2021",
+      "microsoft:office_2024"
+    ],
+    "description": "Heap-based buffer overflow in Microsoft Graphics Component allows an authorized attacker to execute code locally.",
+    "exploited": [],
+    "references": [
+      "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141584"
+    ],
+    "fetched": "2026-12-28T13:31:19Z",
+    "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-141666",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-141666",
+    "status": "Analyzed",
+    "published": "2026-12-08T18:23:17.867",
+    "last_modified": "2026-12-28T13:26:28.517",
+    "cvss": 9.8,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-122"
+    ],
+    "cpes": [
+      "microsoft:365_copilot"
+    ],
+    "description": "Heap-based buffer overflow in Windows Imaging Component allows an unauthorized attacker to execute code over a network.",
+    "exploited": [],
+    "references": [
+      "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141666"
+    ],
+    "fetched": "2026-12-28T13:31:19Z",
+    "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-141667",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-141667",
+    "status": "Analyzed",
+    "published": "2026-12-08T18:23:18.033",
+    "last_modified": "2026-12-28T13:28:10.213",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-122"
+    ],
+    "cpes": [
+      "microsoft:365_copilot"
+    ],
+    "description": "Heap-based buffer overflow in Windows Imaging Component allows an unauthorized attacker to execute code over a network.",
+    "exploited": [],
+    "references": [
+      "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141667"
+    ],
+    "fetched": "2026-12-28T13:31:19Z",
+    "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-141668",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-141668",
+    "status": "Analyzed",
+    "published": "2026-12-08T18:23:18.200",
+    "last_modified": "2026-12-28T13:28:39.380",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-416"
+    ],
+    "cpes": [
+      "microsoft:365_copilot"
+    ],
+    "description": "Use after free in Windows Imaging Component allows an unauthorized attacker to execute code over a network.",
+    "exploited": [],
+    "references": [
+      "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141668"
+    ],
+    "fetched": "2026-12-28T13:31:19Z",
+    "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-141669",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-141669",
+    "status": "Analyzed",
+    "published": "2026-12-08T18:23:18.360",
+    "last_modified": "2026-12-28T13:29:08.283",
+    "cvss": 7.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-197"
+    ],
+    "cpes": [
+      "microsoft:365_copilot"
+    ],
+    "description": "Numeric truncation error in Windows Imaging Component allows an authorized attacker to execute code locally.",
+    "exploited": [],
+    "references": [
+      "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141669"
+    ],
+    "fetched": "2026-12-28T13:31:19Z",
+    "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-141670",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-141670",
+    "status": "Analyzed",
+    "published": "2026-12-08T18:23:18.520",
+    "last_modified": "2026-12-28T13:29:40.570",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-122"
+    ],
+    "cpes": [
+      "microsoft:365_copilot"
+    ],
+    "description": "Heap-based buffer overflow in Windows Imaging Component allows an unauthorized attacker to execute code over a network.",
+    "exploited": [],
+    "references": [
+      "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141670"
+    ],
+    "fetched": "2026-12-28T13:31:19Z",
+    "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
+  },
+  {
+    "id": "cve:CVE-2026-158930",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-158930",
+    "status": "Received",
+    "published": "2026-12-28T13:18:10.717",
+    "last_modified": "2026-12-28T13:18:10.717",
+    "cvss": 8.7,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-862"
+    ],
+    "cpes": [],
+    "description": "Joomla Extension - vcmb.fr - Missing authorization in the XLSX export in ContentBuilder NG extension 6.1.3-6.1.22.5 - The export controller of the site had no permission check and did not honour the export setting of the view. Unauthenticated users can download all records of a published view as XLSX file, for ContentBuilder storages and BreezingForms data. No stable fixed version is available yet, the fix is contained in the pre-releases of version 6.1.23.",
+    "exploited": [],
+    "references": [
+      "https://breezingforms-ng.vcmb.fr/",
+      "https://github.com/vcmb-cyclo/com_contentbuilderng/releases"
+    ],
+    "fetched": "2026-12-28T13:31:19Z"
+  },
+  {
+    "id": "cve:CVE-2026-158931",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-158931",
+    "status": "Received",
+    "published": "2026-12-28T13:18:10.850",
+    "last_modified": "2026-12-28T13:18:10.850",
+    "cvss": 8.8,
+    "severity": "HIGH",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-862"
+    ],
+    "cpes": [],
+    "description": "Joomla Extension - vcmb.fr - Missing authorization for direct storage access in ContentBuilder NG extension 6.1.8-6.1.22.5 - Frontend requests with a storage id resolved or created a published view for that storage without a signed preview, and the resulting list ignored the ownership and publication filters. Unauthenticated users can read all records of a storage. No stable fixed version is available yet, the fix is contained in the pre-releases of version 6.1.23.",
+    "exploited": [],
+    "references": [
+      "https://breezingforms-ng.vcmb.fr/",
+      "https://github.com/vcmb-cyclo/com_contentbuilderng/releases"
+    ],
+    "fetched": "2026-12-28T13:31:19Z"
+  },
+  {
+    "id": "cve:CVE-2026-19242",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-19242",
+    "status": "Received",
+    "published": "2026-12-28T13:18:14.963",
+    "last_modified": "2026-12-28T13:18:14.963",
+    "cvss": 7.4,
+    "severity": "HIGH",
+    "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
+    "cwe": [
+      "CWE-798"
+    ],
+    "cpes": [],
+    "description": "Use of Hard-coded Credentials vulnerability in Vadi Kurumsal Bilgi Sistemleri Digismart allows Read Sensitive Constants Within an Executable.\n\nThis issue affects Digismart: from 4.4.1 through 2026-12-28. NOTE: The vendor was contacted early about this disclosure but did not respond in any way.",
+    "exploited": [],
+    "references": [
+      "https://siberguvenlik.gov.tr/guvenlik-bildirimleri/detay/tr-26-1824"
+    ],
+    "fetched": "2026-12-28T13:31:19Z"
   }
 ]
