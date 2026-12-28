@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-28T04:16:02Z",
+  "generated": "2026-12-28T04:31:19Z",
   "window_hours": 24,
   "news": [
     {
@@ -183,6 +183,30 @@
       "fetched": "2026-12-28T02:31:21Z"
     },
     {
+      "id": "cve:CVE-2026-160691",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-160691",
+      "status": "Received",
+      "published": "2026-12-28T04:18:04.037",
+      "last_modified": "2026-12-28T04:18:04.037",
+      "cvss": 9.5,
+      "severity": "CRITICAL",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-1390"
+      ],
+      "cpes": [],
+      "description": "Geode Server (geode-sdk/server) 0.39.2 before 0.61.2 treats a GitHub app installation token scoped to a single repository, including a GitHub Actions GITHUB_TOKEN, as proof of the repository owner's identity when the POST /v1/login/github/token endpoint cannot determine a user from the submitted token. A remote attacker who can run a GitHub Actions workflow in any repository owned by the victim (for example, as a collaborator or as a contributor whose pull requests trigger workflows), or who obtains a leaked token for such a repository, can exchange the token for a Geode authentication token and take over the repository owner's Geode account. For repositories owned by an organization, the attacker gains access to the organization's Geode account, which is created if it does not exist.",
+      "exploited": [],
+      "references": [
+        "https://github.com/geode-sdk/server/commit/7aa519a482b10e24edfa527dfe6421fa03f30b56",
+        "https://github.com/geode-sdk/server/releases/tag/v0.61.2",
+        "https://github.com/ggodpl/geode-server-security-advisory/blob/main/advisories/02-repo-token-owner-fallback.md"
+      ],
+      "fetched": "2026-12-28T04:31:19Z"
+    },
+    {
       "id": "cve:CVE-2026-160639",
       "type": "cve",
       "source": "NVD",
@@ -207,6 +231,30 @@
         "https://www.vulncheck.com/advisories/radar-1.4.4-before-1.21.5-code-execution-via-cluster-api-kubeconfig-exec-plugin"
       ],
       "fetched": "2026-12-28T00:45:59Z"
+    },
+    {
+      "id": "cve:CVE-2026-160690",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-160690",
+      "status": "Received",
+      "published": "2026-12-28T04:18:03.797",
+      "last_modified": "2026-12-28T04:18:03.797",
+      "cvss": 9.4,
+      "severity": "CRITICAL",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:A/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-346"
+      ],
+      "cpes": [],
+      "description": "Geode Server (geode-sdk/server) 0.36.0 before 0.61.2 does not verify that a GitHub access token submitted to the POST /v1/login/github/token endpoint was issued to the server's own OAuth application. A remote attacker who obtains any valid GitHub access token for a victim's account, including a token with no scopes (for example, by getting the victim to authorize an attacker-controlled OAuth application), can exchange it for a Geode authentication token and take over the victim's Geode account, including verified developer, index staff, or administrator accounts that can publish or approve mod and loader updates.",
+      "exploited": [],
+      "references": [
+        "https://github.com/geode-sdk/server/commit/7aa519a482b10e24edfa527dfe6421fa03f30b56",
+        "https://github.com/geode-sdk/server/releases/tag/v0.61.2",
+        "https://github.com/ggodpl/geode-server-security-advisory/blob/main/advisories/01-github-token-audience.md"
+      ],
+      "fetched": "2026-12-28T04:31:19Z"
     },
     {
       "id": "cve:CVE-2026-160657",
@@ -478,30 +526,50 @@
       "fetched": "2026-12-27T14:31:30Z"
     },
     {
-      "id": "cve:CVE-2026-160445",
+      "id": "cve:CVE-2026-160692",
       "type": "cve",
       "source": "NVD",
-      "cve_id": "CVE-2026-160445",
+      "cve_id": "CVE-2026-160692",
       "status": "Received",
-      "published": "2026-12-27T04:18:05.563",
-      "last_modified": "2026-12-27T04:18:05.563",
-      "cvss": 8.8,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "published": "2026-12-28T04:18:04.263",
+      "last_modified": "2026-12-28T04:18:04.263",
+      "cvss": 9.0,
+      "severity": "CRITICAL",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
       "cwe": [
-        "CWE-287"
+        "CWE-291"
       ],
       "cpes": [],
-      "description": "Mouthful 1.1.1 through 1.2.0 contains an authentication bypass vulnerability in Router.Login() that ignores the disablePasswordLogin setting on OAuth-only instances. Unauthenticated attackers can send an empty or sample password to POST /v1/admin/login to obtain an administrator session and read, publish, edit, or delete comments.",
+      "description": "Geode Server (geode-sdk/server) 0.1.0 before 0.61.3 keys GitHub device-flow login attempts by client IP address, and the POST /v1/login/github endpoint returns an existing unexpired login attempt to any client with the same IP address. A remote attacker who shares a public IP address with a victim (for example, behind CGNAT, a VPN, or a campus or corporate network), or who spoofs the victim's IP address, can obtain the victim's login attempt identifier and poll POST /v1/login/github/poll to receive the victim's Geode session once the victim completes GitHub authorization, resulting in account takeover.",
       "exploited": [],
       "references": [
-        "https://github.com/vkuznecovas/mouthful/blob/1.2.0/api/router.go#L416-L435",
-        "https://github.com/vkuznecovas/mouthful/blob/1.2.0/api/server.go#L150-L154",
-        "https://github.com/vkuznecovas/mouthful/blob/1.2.0/api/server.go#L27-L36",
-        "https://github.com/vkuznecovas/mouthful/issues/151",
-        "https://www.vulncheck.com/advisories/mouthful-1.1.1-through-1.2.0-authentication-bypass-via-password-login-on-oauth-only-instances"
+        "https://github.com/geode-sdk/server/commit/6b04c513423715e5c66a3c15ca663435fa923efa",
+        "https://github.com/geode-sdk/server/releases/tag/v0.61.3",
+        "https://github.com/ggodpl/geode-server-security-advisory/blob/main/advisories/03-ip-bound-login-attempts.md"
       ],
-      "fetched": "2026-12-27T04:31:13Z"
+      "fetched": "2026-12-28T04:31:19Z"
+    },
+    {
+      "id": "cve:CVE-2026-86559",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-86559",
+      "status": "Received",
+      "published": "2026-12-28T04:18:04.737",
+      "last_modified": "2026-12-28T04:18:04.737",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-89"
+      ],
+      "cpes": [],
+      "description": "The ZTE ZXSCP 1.0 product contains an unauthenticated interface, enabling attackers to spoof certain camera models to access the system.",
+      "exploited": [],
+      "references": [
+        "https://support.zte.com.cn/zte-iccp-isupport-webui/bulletin/detail/253061713738878987"
+      ],
+      "fetched": "2026-12-28T04:31:19Z"
     },
     {
       "id": "cve:CVE-2026-152549",
@@ -1085,32 +1153,29 @@
       "fetched": "2026-12-28T02:31:21Z"
     },
     {
-      "id": "cve:CVE-2026-160446",
+      "id": "cve:CVE-2026-160687",
       "type": "cve",
       "source": "NVD",
-      "cve_id": "CVE-2026-160446",
+      "cve_id": "CVE-2026-160687",
       "status": "Received",
-      "published": "2026-12-27T04:18:05.757",
-      "last_modified": "2026-12-27T04:18:05.757",
+      "published": "2026-12-28T04:18:03.140",
+      "last_modified": "2026-12-28T04:18:03.140",
       "cvss": 8.7,
       "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
       "cwe": [
-        "CWE-345"
+        "CWE-799"
       ],
       "cpes": [],
-      "description": "L-Shop 1.0.0-beta2 contains an insufficient verification of data authenticity vulnerability that allows unauthenticated attackers to forge payment callbacks via /payment/result/{payer}. Attackers can compute a valid Robokassa SignatureValue using the default empty validation_password to mark pending purchases as paid without payment.",
+      "description": "Geode Server (geode-sdk/server) 0.1.0 before 0.61.4 does not effectively rate-limit the POST /v1/login/github/poll endpoint. The last poll time is recorded inside a database transaction that is rolled back whenever GitHub responds with authorization_pending or slow_down, the interval check and update are not atomic, and slow_down responses are ignored. A remote unauthenticated attacker can poll a login attempt without throttling, causing the server to send unthrottled OAuth token requests to GitHub and exhaust the GitHub rate limit shared by all logins, which blocks authentication for all users for up to an hour and can be repeated.",
       "exploited": [],
       "references": [
-        "https://github.com/D3lph1/L-Shop/blob/1.0.0-beta2/app/Handlers/Frontend/Shop/Payment/ResultHandler.php#L60-L74",
-        "https://github.com/D3lph1/L-Shop/blob/1.0.0-beta2/app/Services/Purchasing/Payers/Pool.php#L27-L36",
-        "https://github.com/D3lph1/L-Shop/blob/1.0.0-beta2/app/Services/Purchasing/Payments/Robokassa/Checkout.php#L138-L151",
-        "https://github.com/D3lph1/L-Shop/blob/1.0.0-beta2/config/default.php#L100-L105",
-        "https://github.com/D3lph1/L-Shop/issues/131",
-        "https://github.com/D3lph1/L-Shop/releases/tag/1.0.0-beta2",
-        "https://www.vulncheck.com/advisories/l-shop-1.0.0-beta2-payment-callback-forgery-via-disabled-robokassa-payer"
+        "https://github.com/geode-sdk/server/commit/0e8ef6d6589f99a95764d8c270f8f9a5b04fb152",
+        "https://github.com/geode-sdk/server/pull/105",
+        "https://github.com/geode-sdk/server/releases/tag/v0.61.4",
+        "https://github.com/ggodpl/geode-server-security-advisory/blob/main/advisories/07-ineffective-poll-throttling.md"
       ],
-      "fetched": "2026-12-27T04:31:13Z"
+      "fetched": "2026-12-28T04:31:19Z"
     },
     {
       "id": "cve:CVE-2026-55802",
@@ -1601,6 +1666,30 @@
       "fetched": "2026-12-28T02:31:21Z"
     },
     {
+      "id": "cve:CVE-2026-158844",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-158844",
+      "status": "Deferred",
+      "published": "2026-12-28T04:18:01.063",
+      "last_modified": "2026-12-28T04:18:01.893",
+      "cvss": 8.6,
+      "severity": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-862"
+      ],
+      "cpes": [],
+      "description": "A missing authorization vulnerability exists in GROWI. If this vulnerability is exploited, a user with a valid login session on the affected product may be able to remove the restrictions set by an administrator on the user's own account. As a result, the user may view or edit pages restricted by the administrator.",
+      "exploited": [],
+      "references": [
+        "https://github.com/growilabs/growi/security/advisories/GHSA-fv4h-6phg-fmv2",
+        "https://growi.co.jp/news/54/",
+        "https://jvn.jp/en/vu/JVNVU91629745/"
+      ],
+      "fetched": "2026-12-28T04:31:19Z"
+    },
+    {
       "id": "cve:CVE-2026-141600",
       "type": "cve",
       "source": "NVD",
@@ -2006,28 +2095,6 @@
       "fetched": "2026-12-28T02:31:21Z"
     },
     {
-      "id": "cve:CVE-2026-159221",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-159221",
-      "status": "Received",
-      "published": "2026-12-27T04:18:04.130",
-      "last_modified": "2026-12-27T04:18:04.130",
-      "cvss": 8.4,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:L/VI:H/VA:H/SC:L/SI:L/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:N/AU:Y/R:I/V:D/RE:L/U:Green",
-      "cwe": [
-        "CWE-306"
-      ],
-      "cpes": [],
-      "description": "DBMail before 3.5.7 is vulnerable to an unauthenticated IMAP client sending an empty CRAM-MD5 response to log into any active account stored with cleartext passwords. Only configurations allowing AUTH=CRAM-MD5 with auth=sql using cleartext passwords are vulnerable. (CRAM-MD5 has been deprecated for over a decade and cleartext passwords should never be used in production environments.)",
-      "exploited": [],
-      "references": [
-        "https://dbmail.org/wws/arc/dbmail-announce/2026-12/msg00000.html"
-      ],
-      "fetched": "2026-12-27T04:31:13Z"
-    },
-    {
       "id": "cve:CVE-2026-160562",
       "type": "cve",
       "source": "NVD",
@@ -2127,33 +2194,6 @@
         "https://www.vulncheck.com/advisories/magic-before-24.5.19-mail-credential-disclosure-via-empty-server-override-fields"
       ],
       "fetched": "2026-12-28T02:31:21Z"
-    },
-    {
-      "id": "cve:CVE-2026-160449",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-160449",
-      "status": "Deferred",
-      "published": "2026-12-27T04:18:06.320",
-      "last_modified": "2026-12-27T04:18:06.473",
-      "cvss": 8.3,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:H/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-863"
-      ],
-      "cpes": [],
-      "description": "Portabase 1.38.0 before 1.39.3 contains an incorrect authorization vulnerability in restoreKeyFor() that allows organization managers to obtain the instance master key by restoring legacy encrypted backups. Attackers can restore a pre-1.38.0 backup, decrypt the master key with their own agent key, and decrypt database passwords and channel secrets of every organization.",
-      "exploited": [],
-      "references": [
-        "https://github.com/Portabase/portabase/blob/1.39.2/src/features/agents/utils/restore-key.ts#L16-L31",
-        "https://github.com/Portabase/portabase/blob/1.39.2/src/features/agents/utils/status/restoration.helpers.ts#L100-L111",
-        "https://github.com/Portabase/portabase/commit/85d52c3d61fd171f7bdcb8991756c5c54c1c688e",
-        "https://github.com/Portabase/portabase/releases/tag/1.39.3",
-        "https://github.com/Portabase/portabase/security/advisories/GHSA-gw5v-25xf-j659",
-        "https://www.vulncheck.com/advisories/portabase-1.38.0-before-1.39.3-master-key-disclosure-via-legacy-backup-restore"
-      ],
-      "fetched": "2026-12-27T04:31:13Z"
     },
     {
       "id": "cve:CVE-2026-160627",
@@ -2903,33 +2943,6 @@
       "fetched": "2026-12-28T02:31:21Z"
     },
     {
-      "id": "cve:CVE-2026-160452",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-160452",
-      "status": "Received",
-      "published": "2026-12-27T04:18:06.967",
-      "last_modified": "2026-12-27T04:18:06.967",
-      "cvss": 7.1,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-73"
-      ],
-      "cpes": [],
-      "description": "Yunion Cloudpods through 4.1.0-rc.4 contains an external control of file name vulnerability in the image service because SQemuImage.CheckNoBackingFile() ignores VMDK extent and qcow2 data-file references. Authenticated project users can import images referencing node paths, then download the image converted by qemu-img to read arbitrary node files.",
-      "exploited": [],
-      "references": [
-        "https://github.com/yunionio/cloudpods/blob/v4.0.4/pkg/image/models/storage.go#L134-L148",
-        "https://github.com/yunionio/cloudpods/blob/v4.0.4/pkg/util/qemuimg/qemuimg.go#L196-L207",
-        "https://github.com/yunionio/cloudpods/blob/v4.0.4/pkg/util/qemuimg/qemuimg.go#L272-L281",
-        "https://github.com/yunionio/cloudpods/commit/f0bbf507023fa55f3722a39bb4aa6728a79065d6",
-        "https://github.com/yunionio/cloudpods/issues/26651",
-        "https://www.vulncheck.com/advisories/yunion-cloudpods-through-4.1.0-rc.4-arbitrary-file-read-via-vmdk-extent-and-qcow2-data-file"
-      ],
-      "fetched": "2026-12-27T04:31:13Z"
-    },
-    {
       "id": "cve:CVE-2026-55801",
       "type": "cve",
       "source": "NVD",
@@ -3309,7 +3322,7 @@
   ],
   "counts": {
     "news": 8,
-    "cve": 122,
+    "cve": 123,
     "osv": 5
   },
   "briefings": []
