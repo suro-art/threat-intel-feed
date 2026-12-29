@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29T16:31:16Z",
+  "generated": "2026-12-29T16:45:57Z",
   "window_hours": 24,
   "news": [
     {
@@ -372,52 +372,19 @@
       "fetched": "2026-12-29T15:01:29Z"
     },
     {
-      "id": "news:25cd586db4c24d28",
+      "id": "news:20719502430677a8",
       "type": "news",
-      "source": "The Hacker News",
-      "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
-      "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
-      "published": "2026-12-28T16:27:40Z",
-      "summary": "Cybersecurity researchers have disclosed details of a cybersecurity campaign in which an unknown threat actor has been observed attempting to target artificial intelligence (AI) infrastructure with an aim to steal credentials and compromise cloud accounts. The activity, detailed by Broadcom's cybersecurity division, took place between October 10 and 16, 2026. It involved a single IP address (\"",
+      "source": "BleepingComputer",
+      "title": "Wyoming declares state of emergency after flood of cyberattacks",
+      "url": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
+      "published": "2026-12-29T16:32:43Z",
+      "summary": "The State of Wyoming declared a state of emergency on Monday following multiple cyberattacks, the most recent of which affected government systems this month. [...]",
       "exploited": [],
-      "tags": [],
-      "fetched": "2026-12-28T16:31:19Z"
-    },
-    {
-      "id": "news:4f0ea43b164b5f1a",
-      "type": "news",
-      "source": "The Hacker News",
-      "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
-      "url": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
-      "published": "2026-12-28T16:09:24Z",
-      "summary": "Unknown threat actors managed to push nine malicious versions of a Python library named adalflow over a span of two hours to push a credential stealer, according to findings from StepSecurity. The incident, which took place on December 24, 2026, involved backdoored versions 1.1.5 to 1.1.13 that run a credential stealer targeting artificial intelligence (AI) API keys, cloud credentials, SSH",
-      "exploited": [],
-      "tags": [],
-      "fetched": "2026-12-28T16:31:19Z"
-    },
-    {
-      "id": "news:574c930342af3379",
-      "type": "news",
-      "source": "The Hacker News",
-      "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
-      "url": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
-      "published": "2026-12-28T16:04:50Z",
-      "summary": "Cybersecurity researchers have disclosed details of a sophisticated malware campaign dubbed CryRaster that employs three seemingly harmless npm packages to distribute a Windows remote access trojan (RAT). The malware kit, according to SafeDep, is split across the three packages so that no single package detonates the attack. The packages in question, which have been taken down from npm, are",
-      "exploited": [],
-      "tags": [],
-      "fetched": "2026-12-28T16:31:19Z"
-    },
-    {
-      "id": "news:49fdd605ecb553e7",
-      "type": "news",
-      "source": "The Hacker News",
-      "title": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
-      "url": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
-      "published": "2026-12-28T15:47:05Z",
-      "summary": "Google on Sunday said it has started rolling out safeguards into its latest Gemini artificial intelligence (AI) models to prevent them from being used to crack widely-used cryptographic schemes, following similar moves by Anthropic and OpenAI. To that end, the company has updated its Generative AI Prohibited Use Policy to explicitly prohibit the use of its models to break or reduce the security",
-      "exploited": [],
-      "tags": [],
-      "fetched": "2026-12-28T16:31:19Z"
+      "tags": [
+        "Security",
+        "Government"
+      ],
+      "fetched": "2026-12-29T16:45:57Z"
     },
     {
       "id": "news:38d99e058ae28099",
@@ -792,6 +759,33 @@
       "fetched": "2026-12-28T22:31:41Z"
     },
     {
+      "id": "cve:CVE-2026-156972",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-156972",
+      "status": "Received",
+      "published": "2026-12-23T20:19:37.963",
+      "last_modified": "2026-12-29T16:19:54.857",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-620"
+      ],
+      "cpes": [],
+      "description": "Lemonldap::NG::Portal versions from 2.0.2 before 2.16.11, from 2.17.0 before 2.21.7, from 2.22.0 before 2.24.0 for Perl allow unauthenticated LDAP and Active Directory password changes via the login form when portalRequireOldPassword is disabled.\n\nThe login form can renew an expired password: an anonymous user submits a username, an old password and a new one. The LDAP and AD password modules skip the old password check when portalRequireOldPassword evaluates to false, so any old password is accepted and the new one is written. The password form of the authenticated menu is not affected.\n\nAn unauthenticated attacker can set the password of any user with a single POST request. portalRequireOldPassword defaults to 1.",
+      "exploited": [],
+      "references": [
+        "https://gitlab.ow2.org/lemonldap-ng/lemonldap-ng/-/issues/3881",
+        "https://gitlab.ow2.org/lemonldap-ng/lemonldap-ng/-/merge_requests/1236",
+        "https://gitlab.ow2.org/lemonldap-ng/lemonldap-ng/-/releases/v2.16.11",
+        "https://gitlab.ow2.org/lemonldap-ng/lemonldap-ng/-/releases/v2.21.7",
+        "https://gitlab.ow2.org/lemonldap-ng/lemonldap-ng/-/releases/v2.24.0"
+      ],
+      "fetched": "2026-12-29T16:45:57Z",
+      "changes": "134c704f-9b21-4f2e-91b3-4a467353bcc0 CVE Modified: added CVSS V3.1 score, SSVC"
+    },
+    {
       "id": "cve:CVE-2026-135352",
       "type": "cve",
       "source": "NVD",
@@ -984,6 +978,171 @@
       "changes": "134c704f-9b21-4f2e-91b3-4a467353bcc0 CVE Modified: added CVSS V3.1 score, SSVC"
     },
     {
+      "id": "cve:CVE-2026-135672",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-135672",
+      "status": "Received",
+      "published": "2026-12-23T20:19:35.727",
+      "last_modified": "2026-12-29T16:19:53.487",
+      "cvss": 9.6,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-288"
+      ],
+      "cpes": [],
+      "description": "Lemonldap::NG::Portal versions from 2.0.0 before 2.16.11, from 2.17.0 before 2.21.7, from 2.22.0 before 2.24.0 for Perl allow bypass of a mandatory second factor by replaying a second factor login token as a registration token.\n\nWhen a second factor is mandatory, a user without a usable one can register a device before the login completes. The registration flow reads its token from the lemonldappdata cookie, which the client writes, and only checks that the token is tied to a pending login. The one-time token shown in the second factor login form passes that check.\n\nAn attacker who knows a user's password can register their own second factor on that account and then log in with it. The device stays registered, so later logins only need the password. Only deployments that require a second factor and enable second factor self-registration are affected.\n\nSince version 2.0.16, the attack fails when the victim's existing second factor has an authentication level above the first factor's level. By default no such level is set.",
+      "exploited": [],
+      "references": [
+        "https://gitlab.ow2.org/lemonldap-ng/lemonldap-ng/-/issues/3855",
+        "https://gitlab.ow2.org/lemonldap-ng/lemonldap-ng/-/merge_requests/1200",
+        "https://gitlab.ow2.org/lemonldap-ng/lemonldap-ng/-/releases/v2.16.11",
+        "https://gitlab.ow2.org/lemonldap-ng/lemonldap-ng/-/releases/v2.21.7",
+        "https://gitlab.ow2.org/lemonldap-ng/lemonldap-ng/-/releases/v2.24.0"
+      ],
+      "fetched": "2026-12-29T16:45:57Z",
+      "changes": "134c704f-9b21-4f2e-91b3-4a467353bcc0 CVE Modified: added CVSS V3.1 score, SSVC"
+    },
+    {
+      "id": "cve:CVE-2026-135680",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-135680",
+      "status": "Received",
+      "published": "2026-12-23T20:19:35.833",
+      "last_modified": "2026-12-29T16:19:53.640",
+      "cvss": 9.6,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-863"
+      ],
+      "cpes": [],
+      "description": "Lemonldap::NG::Portal versions from 2.0.0 before 2.16.11, from 2.17.0 before 2.21.7, from 2.22.0 before 2.24.0 for Perl allow a CAS service ticket to be exchanged for a ticket valid for any other CAS service via /cas/proxy.\n\nService tickets, proxy-granting tickets and proxy tickets are stored in the same kind of session and told apart only by the prefix of the ticket string. /cas/proxy accepts a service ticket as a proxy-granting ticket, because its error responses are built but not returned, and issues a proxy ticket for any targetService. The validation endpoints accept that proxy ticket under an ST- prefix, and their answer lists no proxy.\n\nA website that receives a service ticket for a logged-in user can obtain tickets that other CAS applications accept, and log in to them as that user. Only deployments with the CAS issuer enabled are affected.",
+      "exploited": [],
+      "references": [
+        "https://gitlab.ow2.org/lemonldap-ng/lemonldap-ng/-/issues/3854",
+        "https://gitlab.ow2.org/lemonldap-ng/lemonldap-ng/-/merge_requests/1199",
+        "https://gitlab.ow2.org/lemonldap-ng/lemonldap-ng/-/releases/v2.16.11",
+        "https://gitlab.ow2.org/lemonldap-ng/lemonldap-ng/-/releases/v2.21.7",
+        "https://gitlab.ow2.org/lemonldap-ng/lemonldap-ng/-/releases/v2.24.0"
+      ],
+      "fetched": "2026-12-29T16:45:57Z",
+      "changes": "134c704f-9b21-4f2e-91b3-4a467353bcc0 CVE Modified: added CVSS V3.1 score, SSVC"
+    },
+    {
+      "id": "cve:CVE-2026-156971",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-156971",
+      "status": "Received",
+      "published": "2026-12-23T20:19:37.837",
+      "last_modified": "2026-12-29T16:19:54.703",
+      "cvss": 9.6,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-347"
+      ],
+      "cpes": [],
+      "description": "Lemonldap::NG::Portal versions from 2.0.16 before 2.16.11, from 2.17.0 before 2.21.7, from 2.22.0 before 2.24.0 for Perl accept unsigned SAML responses from Identity Providers loaded from federation metadata without a matching template.\n\nAn Identity Provider found in a federation metadata file takes its options from the template of that federation. When no template matches, the options are empty, and a missing samlIDPMetaDataOptionsCheckSSOMessageSignature is read as \"do not check the signature\". The same applies to an Identity Provider declared without this option in a configuration that was not written by the Manager.\n\nAn unauthenticated attacker can post a forged, unsigned response and log in as any user.",
+      "exploited": [],
+      "references": [
+        "https://gitlab.ow2.org/lemonldap-ng/lemonldap-ng/-/issues/3872",
+        "https://gitlab.ow2.org/lemonldap-ng/lemonldap-ng/-/issues/4022",
+        "https://gitlab.ow2.org/lemonldap-ng/lemonldap-ng/-/merge_requests/1223",
+        "https://gitlab.ow2.org/lemonldap-ng/lemonldap-ng/-/merge_requests/1301",
+        "https://gitlab.ow2.org/lemonldap-ng/lemonldap-ng/-/releases/v2.16.11",
+        "https://gitlab.ow2.org/lemonldap-ng/lemonldap-ng/-/releases/v2.21.7",
+        "https://gitlab.ow2.org/lemonldap-ng/lemonldap-ng/-/releases/v2.24.0"
+      ],
+      "fetched": "2026-12-29T16:45:57Z",
+      "changes": "134c704f-9b21-4f2e-91b3-4a467353bcc0 CVE Modified: added CVSS V3.1 score, SSVC"
+    },
+    {
+      "id": "cve:CVE-2026-156973",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-156973",
+      "status": "Received",
+      "published": "2026-12-23T20:19:38.070",
+      "last_modified": "2026-12-29T16:19:55.030",
+      "cvss": 9.6,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-625"
+      ],
+      "cpes": [],
+      "description": "Lemonldap::NG::Common versions from 2.0.7 before 2.16.11, from 2.17.0 before 2.21.7, from 2.22.0 before 2.24.0 for Perl allow bypass of access rules that use varIsInUri because the expected path is matched anywhere in the request URI.\n\nvarIsInUri is meant for rules such as \"each user can only access a path that contains their login\". It searches for the expected path anywhere in the request URI, query string included, so a request for another user's path that carries the caller's own path in the query string satisfies the rule.\n\nExample:\n\n  # user dwho reaches the path reserved for rtyler\n  GET /check-auth/rtyler/?x=/check-auth/dwho\n\nAn authenticated user can access the resources of other users.",
+      "exploited": [],
+      "references": [
+        "https://gitlab.ow2.org/lemonldap-ng/lemonldap-ng/-/issues/3891",
+        "https://gitlab.ow2.org/lemonldap-ng/lemonldap-ng/-/merge_requests/1230",
+        "https://gitlab.ow2.org/lemonldap-ng/lemonldap-ng/-/releases/v2.16.11",
+        "https://gitlab.ow2.org/lemonldap-ng/lemonldap-ng/-/releases/v2.21.7",
+        "https://gitlab.ow2.org/lemonldap-ng/lemonldap-ng/-/releases/v2.24.0"
+      ],
+      "fetched": "2026-12-29T16:45:57Z",
+      "changes": "134c704f-9b21-4f2e-91b3-4a467353bcc0 CVE Modified: added CVSS V3.1 score, SSVC"
+    },
+    {
+      "id": "cve:CVE-2026-156975",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-156975",
+      "status": "Received",
+      "published": "2026-12-23T20:19:38.303",
+      "last_modified": "2026-12-29T16:19:55.357",
+      "cvss": 9.6,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-331"
+      ],
+      "cpes": [],
+      "description": "Lemonldap::NG::Portal versions from 2.0.0 before 2.16.11, from 2.17.0 before 2.21.7, from 2.22.0 before 2.24.0 for Perl generate predictable one-time tokens from a timestamp and 16 random bits.\n\nWith tokenUseGlobalStorage at its default of 0, a token identifier is a timestamp in seconds followed by a number between 0 and 65535. These tokens hold the state of logins in progress, including second factor logins and registrations.\n\nA remote attacker can guess the token of a login in progress. When a second factor is mandatory, guessing the token of a user who is registering one lets the attacker register their own device for that user.\n\nCombined with CVE-2026-135672, the token of any second factor login is enough.",
+      "exploited": [],
+      "references": [
+        "https://gitlab.ow2.org/lemonldap-ng/lemonldap-ng/-/issues/3856",
+        "https://gitlab.ow2.org/lemonldap-ng/lemonldap-ng/-/merge_requests/1201",
+        "https://gitlab.ow2.org/lemonldap-ng/lemonldap-ng/-/releases/v2.16.11",
+        "https://gitlab.ow2.org/lemonldap-ng/lemonldap-ng/-/releases/v2.21.7",
+        "https://gitlab.ow2.org/lemonldap-ng/lemonldap-ng/-/releases/v2.24.0"
+      ],
+      "fetched": "2026-12-29T16:45:57Z",
+      "changes": "134c704f-9b21-4f2e-91b3-4a467353bcc0 CVE Modified: added CVSS V3.1 score, SSVC"
+    },
+    {
+      "id": "cve:CVE-2026-156976",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-156976",
+      "status": "Received",
+      "published": "2026-12-23T20:19:38.407",
+      "last_modified": "2026-12-29T16:19:55.527",
+      "cvss": 9.6,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-303",
+        "CWE-625"
+      ],
+      "cpes": [],
+      "description": "Lemonldap::NG::Portal versions from 2.0.0 before 2.16.11, from 2.17.0 before 2.21.7, from 2.22.0 before 2.24.0 for Perl allow bypass of the Slave authentication shared secret because the received control header is used as a regular expression.\n\nThe Slave module trusts HTTP headers set by another SSO in front of the portal, and can require a control header carrying a shared secret. The received header value is used as a regular expression matched against the secret, so a value such as `.*` is accepted.\n\nAn attacker who can send requests directly to the portal and knows the header names can log in as any user. A Slave module restricted to the addresses of the master with slaveMasterIP is not affected.",
+      "exploited": [],
+      "references": [
+        "https://gitlab.ow2.org/lemonldap-ng/lemonldap-ng/-/issues/3873",
+        "https://gitlab.ow2.org/lemonldap-ng/lemonldap-ng/-/merge_requests/1219",
+        "https://gitlab.ow2.org/lemonldap-ng/lemonldap-ng/-/releases/v2.16.11",
+        "https://gitlab.ow2.org/lemonldap-ng/lemonldap-ng/-/releases/v2.21.7",
+        "https://gitlab.ow2.org/lemonldap-ng/lemonldap-ng/-/releases/v2.24.0"
+      ],
+      "fetched": "2026-12-29T16:45:57Z",
+      "changes": "134c704f-9b21-4f2e-91b3-4a467353bcc0 CVE Modified: added CVSS V3.1 score, SSVC"
+    },
+    {
       "id": "cve:CVE-2026-161556",
       "type": "cve",
       "source": "NVD",
@@ -1007,31 +1166,6 @@
         "https://www.vulncheck.com/advisories/multica-desktop-through-0.19.0-local-file-read-and-token-theft-via-html-preview"
       ],
       "fetched": "2026-12-29T12:31:13Z"
-    },
-    {
-      "id": "cve:CVE-2026-160829",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-160829",
-      "status": "Received",
-      "published": "2026-12-28T16:19:50.263",
-      "last_modified": "2026-12-28T16:19:50.263",
-      "cvss": 9.4,
-      "severity": "CRITICAL",
-      "vector": "CVSS:4.0/AV:A/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-79"
-      ],
-      "cpes": [],
-      "description": "LuCI luci-app-firewall through 25.12.7 contains a stored cross-site scripting vulnerability in rule_src_txt() that places unescaped DHCP host names into a data-tooltip attribute rendered as HTML. Adjacent network attackers can set a malicious DHCP client host name on a device matched by a source MAC rule to run script in administrators' LuCI sessions viewing Traffic Rules or Port Forwards.",
-      "exploited": [],
-      "references": [
-        "https://github.com/openwrt/luci/blob/e49d51f11cd4b691397b419d29568d1e691ed8e5/applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/forwards.js#L52-L58",
-        "https://github.com/openwrt/luci/blob/e49d51f11cd4b691397b419d29568d1e691ed8e5/applications/luci-app-firewall/htdocs/luci-static/resources/view/firewall/rules.js#L64-L71",
-        "https://github.com/openwrt/luci/commit/a9da762336971a575a5f9a990a5358225ec7f7c7",
-        "https://www.vulncheck.com/advisories/luci-luci-app-firewall-through-25.12.7-stored-xss-via-dhcp-host-name-tooltip"
-      ],
-      "fetched": "2026-12-28T16:31:19Z"
     },
     {
       "id": "cve:CVE-2026-161347",
@@ -1260,110 +1394,6 @@
         "https://www.joomboost.com/joomla-components/1-joomvideos.html"
       ],
       "fetched": "2026-12-29T15:31:18Z"
-    },
-    {
-      "id": "cve:CVE-2026-160872",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-160872",
-      "status": "Received",
-      "published": "2026-12-28T16:20:00.273",
-      "last_modified": "2026-12-28T16:20:00.273",
-      "cvss": 9.3,
-      "severity": "CRITICAL",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-78"
-      ],
-      "cpes": [],
-      "description": "Little Backup Box through 1.0.0 contains an OS command injection vulnerability in exec_command() in scripts/cmd.php that allows unauthenticated attackers to run commands via PARAM2. Attackers can inject $() or backtick substitution that survives quoting inside sh -c, executing commands as root through www-data's passwordless sudo.",
-      "exploited": [],
-      "references": [
-        "https://github.com/outdoorbits/little-backup-box/blob/v1.0.0/scripts/cmd.php#L334",
-        "https://github.com/outdoorbits/little-backup-box/blob/v1.0.0/scripts/cmd.php#L550",
-        "https://github.com/outdoorbits/little-backup-box/blob/v1.0.0/scripts/sub-security.php#L20-L32",
-        "https://github.com/outdoorbits/little-backup-box/commit/eab195dc075516d103481af4dc324f871d37977e",
-        "https://github.com/outdoorbits/little-backup-box/security/advisories/GHSA-xvxv-mqgx-55xq",
-        "https://www.vulncheck.com/advisories/little-backup-box-through-1.0.0-os-command-injection-via-param2-in-cmd-php"
-      ],
-      "fetched": "2026-12-28T16:31:19Z"
-    },
-    {
-      "id": "cve:CVE-2026-160873",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-160873",
-      "status": "Received",
-      "published": "2026-12-28T16:20:00.503",
-      "last_modified": "2026-12-28T16:20:00.503",
-      "cvss": 9.3,
-      "severity": "CRITICAL",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-306"
-      ],
-      "cpes": [],
-      "description": "PCLink before 5.2.1 contains a missing authentication vulnerability in the /ui/pairing routes that allows unauthenticated attackers to approve their own pairing requests. Attackers who can reach the PCLink port can obtain a valid API key and abuse default macros permission with command-type macro steps to execute shell commands on the host.",
-      "exploited": [],
-      "references": [
-        "https://github.com/BYTEDz/PCLink/blob/v5.2.0/src/pclink/api_server/api.py#L250-L264",
-        "https://github.com/BYTEDz/PCLink/blob/v5.2.0/src/pclink/api_server/routers/pairing.py#L149-L165",
-        "https://github.com/BYTEDz/PCLink/commit/2a298cc90db6e397693915906706a6c00d5d55cf",
-        "https://github.com/BYTEDz/PCLink/releases/tag/v5.2.1",
-        "https://www.vulncheck.com/advisories/pclink-before-5.2.1-missing-authentication-via-ui-pairing-approve-leading-to-rce"
-      ],
-      "fetched": "2026-12-28T16:31:19Z"
-    },
-    {
-      "id": "cve:CVE-2026-160887",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-160887",
-      "status": "Deferred",
-      "published": "2026-12-28T16:20:03.330",
-      "last_modified": "2026-12-28T16:20:03.503",
-      "cvss": 9.3,
-      "severity": "CRITICAL",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:N/SC:H/SI:H/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-863"
-      ],
-      "cpes": [],
-      "description": "Pangolin 1.0.0-beta.9 before 1.26.0 contains an authentication bypass vulnerability in verifyResourceSession() that caches validated sessions by token alone, skipping resource binding checks on cache hits. Attackers holding a password, PIN, or email-whitelist session for any resource can reuse it within 5 seconds to access another organization's protected resource.",
-      "exploited": [],
-      "references": [
-        "https://github.com/fosrl/pangolin/blob/1.25.0/server/routers/badger/verifySession.ts#L723-L735",
-        "https://github.com/fosrl/pangolin/commit/a85b633ca0f09f810b104353679dae7d43865315",
-        "https://github.com/fosrl/pangolin/releases/tag/1.26.0",
-        "https://github.com/fosrl/pangolin/security/advisories/GHSA-fhv5-xx8r-wxfg",
-        "https://www.vulncheck.com/advisories/pangolin-1.0.0-beta.9-before-1.26.0-authentication-bypass-via-verifyresourcesession-cache"
-      ],
-      "fetched": "2026-12-28T16:31:19Z"
-    },
-    {
-      "id": "cve:CVE-2026-160938",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-160938",
-      "status": "Received",
-      "published": "2026-12-28T16:20:06.263",
-      "last_modified": "2026-12-28T16:20:06.263",
-      "cvss": 9.3,
-      "severity": "CRITICAL",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-347"
-      ],
-      "cpes": [],
-      "description": "The XWiki OpenID Connect extension provides various tools to use the OAuth2 and OpenID Connect protocols in XWiki. It is not bundled with XWiki Standard by default and must be installed manually; only instances using OpenID Connect Authenticator to authenticate users are affected.\n\n\n\nThe authenticator can accept an ID token received in the authentication response without verifying its signature. An unauthenticated attacker can use this to log in as any user, including administrators, and then execute arbitrary code on the server.\n\n\n\nThe vulnerability has been patched in OpenID Connect 2.26.0. Version 2.25.3 only contains a partial fix. There is no known workaround other than upgrading.",
-      "exploited": [],
-      "references": [
-        "https://github.com/xwiki-contrib/oidc/commit/292d1eb4bfa24484f91e4284ca46300e1708a696",
-        "https://github.com/xwiki-contrib/oidc/commit/d71eafeb51cef3d50f25e3f480d91ab62d4a83b4",
-        "https://github.com/xwiki-contrib/oidc/security/advisories/GHSA-89rh-j7g3-3hrm",
-        "https://jira.xwiki.org/browse/OIDC-305"
-      ],
-      "fetched": "2026-12-28T16:31:19Z"
     },
     {
       "id": "cve:CVE-2026-160954",
@@ -1610,57 +1640,34 @@
       "fetched": "2026-12-29T13:31:33Z"
     },
     {
-      "id": "cve:CVE-2026-160850",
+      "id": "cve:CVE-2026-161321",
       "type": "cve",
       "source": "NVD",
-      "cve_id": "CVE-2026-160850",
+      "cve_id": "CVE-2026-161321",
       "status": "Received",
-      "published": "2026-12-28T16:19:55.380",
-      "last_modified": "2026-12-28T16:19:55.380",
+      "published": "2026-12-29T16:19:59.923",
+      "last_modified": "2026-12-29T16:19:59.923",
       "cvss": 9.2,
       "severity": "CRITICAL",
-      "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
       "cwe": [
-        "CWE-94"
+        "CWE-617"
       ],
       "cpes": [],
-      "description": "phpxmlrpc before 4.11.8 contains a PHP code injection vulnerability in Wrapper::buildWrapMethodSource() that allows malicious XML-RPC servers to inject code via unescaped method signature types. Attackers can return system.methodSignature type strings containing the */ sequence to close generated doc comments, executing PHP in the client when return_source wrapper code is loaded.",
+      "description": "eProsima Fast DDS is a C++ implementation of the DDS (Data Distribution Service) standard of the OMG (Object Management Group). Prior to 2.6.13, 2.14.8, 3.2.6, and 3.6.3, crafted RTPS sequence-number values can reach uncapped arithmetic in SequenceNumber_t and trigger assertions. The assertion failure terminates affected reader processes. This issue is fixed in versions 2.6.13, 2.14.8, 3.2.6, and 3.6.3.",
       "exploited": [],
       "references": [
-        "https://github.com/gggeek/phpxmlrpc/blob/4.11.7/src/Wrapper.php#L1055-L1069",
-        "https://github.com/gggeek/phpxmlrpc/commit/31149d14743c18a09e8b0388dcf4d4ed2d66dbd3",
-        "https://github.com/gggeek/phpxmlrpc/releases/tag/4.11.8",
-        "https://github.com/gggeek/phpxmlrpc/security/advisories/GHSA-fcqg-mxvm-h8v9",
-        "https://www.vulncheck.com/advisories/phpxmlrpc-before-4.11.8-php-code-injection-via-wrapper-buildwrapmethodsource"
+        "https://github.com/eProsima/Fast-DDS/commit/100825354693dde6cde7bdfef12b37ce7e1d6706",
+        "https://github.com/eProsima/Fast-DDS/commit/276446dae5eb01bb24653caf712f2f6dd02b6fa7",
+        "https://github.com/eProsima/Fast-DDS/commit/8c2c9aba7690e52378abb43b107016fe0dde6f08",
+        "https://github.com/eProsima/Fast-DDS/commit/92790709c1ce4f951e17cba2b29926d1c4e3dbac",
+        "https://github.com/eProsima/Fast-DDS/releases/tag/v2.14.8",
+        "https://github.com/eProsima/Fast-DDS/releases/tag/v2.6.13",
+        "https://github.com/eProsima/Fast-DDS/releases/tag/v3.2.6",
+        "https://github.com/eProsima/Fast-DDS/releases/tag/v3.6.3",
+        "https://github.com/eProsima/Fast-DDS/security/advisories/GHSA-6m2p-wjv5-386v"
       ],
-      "fetched": "2026-12-28T16:31:19Z"
-    },
-    {
-      "id": "cve:CVE-2026-160861",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-160861",
-      "status": "Received",
-      "published": "2026-12-28T16:19:57.873",
-      "last_modified": "2026-12-28T16:19:57.873",
-      "cvss": 9.2,
-      "severity": "CRITICAL",
-      "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-306"
-      ],
-      "cpes": [],
-      "description": "Baihu Panel 1.1.17 before 1.8.2 contains a missing authentication vulnerability in TravelProxyMiddleware that allows unauthenticated attackers to proxy requests to child nodes with stored admin tokens. Attackers can set the active_interconnect_node_id cookie to a known child node ID to act as administrator, managing and running its scripts and tasks.",
-      "exploited": [],
-      "references": [
-        "https://github.com/engigu/baihu-panel/blob/v1.8.1/internal/middleware/travel_proxy.go#L23-L45",
-        "https://github.com/engigu/baihu-panel/blob/v1.8.1/internal/middleware/travel_proxy.go#L93-L104",
-        "https://github.com/engigu/baihu-panel/blob/v1.8.1/internal/router/router.go#L50",
-        "https://github.com/engigu/baihu-panel/commit/6ecbd7720d182b212b8dc4a29eb5102cc6abe144",
-        "https://github.com/engigu/baihu-panel/releases/tag/v1.8.2",
-        "https://www.vulncheck.com/advisories/baihu-panel-1.1.17-before-1.8.2-missing-authentication-via-travelproxymiddleware"
-      ],
-      "fetched": "2026-12-28T16:31:19Z"
+      "fetched": "2026-12-29T16:45:57Z"
     },
     {
       "id": "cve:CVE-2026-160778",
@@ -1713,111 +1720,85 @@
       "fetched": "2026-12-29T14:31:17Z"
     },
     {
-      "id": "cve:CVE-2026-160826",
+      "id": "cve:CVE-2026-156977",
       "type": "cve",
       "source": "NVD",
-      "cve_id": "CVE-2026-160826",
-      "status": "Deferred",
-      "published": "2026-12-28T16:19:49.577",
-      "last_modified": "2026-12-28T16:19:49.777",
-      "cvss": 9.1,
-      "severity": "CRITICAL",
-      "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-307"
-      ],
-      "cpes": [],
-      "description": "WonderCMS before 3.7.2 contains an improper restriction of excessive authentication attempts vulnerability in loginAction() in index.php that lacks throttling, delay, or lockout. Unauthenticated remote attackers can brute-force the single admin password at server response speed to gain administrative access when passwords are weak or reused.",
-      "exploited": [],
-      "references": [
-        "https://github.com/WonderCMS/wondercms/blob/3.7.1/index.php#L2386-L2429",
-        "https://github.com/WonderCMS/wondercms/commit/70f7be7006921b46a78dff422c94b3d7a6e45c1e",
-        "https://github.com/WonderCMS/wondercms/pull/414",
-        "https://github.com/WonderCMS/wondercms/releases/tag/3.7.2",
-        "https://github.com/WonderCMS/wondercms/security/advisories/GHSA-3ff8-68q8-x7hp",
-        "https://www.vulncheck.com/advisories/wondercms-before-3.7.2-missing-login-rate-limiting-via-loginaction"
-      ],
-      "fetched": "2026-12-28T16:31:19Z"
-    },
-    {
-      "id": "cve:CVE-2026-160890",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-160890",
+      "cve_id": "CVE-2026-156977",
       "status": "Received",
-      "published": "2026-12-28T16:20:03.933",
-      "last_modified": "2026-12-28T16:20:03.933",
+      "published": "2026-12-23T20:19:38.520",
+      "last_modified": "2026-12-29T16:19:55.687",
       "cvss": 9.1,
       "severity": "CRITICAL",
-      "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
       "cwe": [
-        "CWE-295"
+        "CWE-235"
       ],
       "cpes": [],
-      "description": "dumbproxy before 1.52.5 contains an improper certificate validation vulnerability in TLSFactoryFromURL() that skips server certificate verification when upstream URLs combine utls-fp with sni or peername. Man-in-the-middle attackers can impersonate the upstream proxy because VerifyConnection is not copied into the uTLS configuration, allowing them to read and modify proxied traffic.",
+      "description": "Lemonldap::NG::Portal versions from 2.0.4 before 2.16.11, from 2.17.0 before 2.21.7, from 2.22.0 before 2.24.0 for Perl allow a PKCE bypass via a repeated code_verifier parameter in the token request.\n\nThe token endpoint passes the code_verifier parameter to validatePKCEChallenge in list context. When the parameter is repeated, its second and third values replace the stored code challenge and challenge method, so a request carrying `code_verifier=x&code_verifier=x&code_verifier=plain` always validates, even when PKCE is required for the client.\n\nAn attacker who intercepts an authorization code issued to a public client can exchange it for tokens without the code verifier. Confidential clients are still protected by their secret.",
       "exploited": [],
       "references": [
-        "https://github.com/SenseUnit/dumbproxy/blob/v1.52.4/tlsutil/util.go#L211-L221",
-        "https://github.com/SenseUnit/dumbproxy/blob/v1.52.4/tlsutil/util.go#L371-L396",
-        "https://github.com/SenseUnit/dumbproxy/commit/894917012dcbb8e67627f252bd789c3f5ada59f0",
-        "https://github.com/SenseUnit/dumbproxy/releases/tag/v1.52.5",
-        "https://github.com/SenseUnit/dumbproxy/security/advisories/GHSA-678q-mq3q-jm96",
-        "https://www.vulncheck.com/advisories/dumbproxy-before-1.52.5-improper-certificate-validation-via-utls-fp-with-sni-or-peername"
+        "https://gitlab.ow2.org/lemonldap-ng/lemonldap-ng/-/issues/3823",
+        "https://gitlab.ow2.org/lemonldap-ng/lemonldap-ng/-/merge_requests/1167",
+        "https://gitlab.ow2.org/lemonldap-ng/lemonldap-ng/-/releases/v2.16.11",
+        "https://gitlab.ow2.org/lemonldap-ng/lemonldap-ng/-/releases/v2.21.7",
+        "https://gitlab.ow2.org/lemonldap-ng/lemonldap-ng/-/releases/v2.24.0",
+        "https://www.cve.org/CVERecord?id=CVE-2026-92289"
       ],
-      "fetched": "2026-12-28T16:31:19Z"
+      "fetched": "2026-12-29T16:45:57Z",
+      "changes": "134c704f-9b21-4f2e-91b3-4a467353bcc0 CVE Modified: added CVSS V3.1 score, SSVC"
     },
     {
-      "id": "cve:CVE-2026-160891",
+      "id": "cve:CVE-2026-158426",
       "type": "cve",
       "source": "NVD",
-      "cve_id": "CVE-2026-160891",
+      "cve_id": "CVE-2026-158426",
       "status": "Received",
-      "published": "2026-12-28T16:20:04.127",
-      "last_modified": "2026-12-28T16:20:04.127",
+      "published": "2026-12-23T20:19:39.453",
+      "last_modified": "2026-12-29T16:19:56.340",
       "cvss": 9.1,
       "severity": "CRITICAL",
-      "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
       "cwe": [
-        "CWE-297"
+        "CWE-915"
       ],
       "cpes": [],
-      "description": "RouteDNS before 1.0.6 contains an improper certificate hostname verification vulnerability in NewDTLSClient() in dtlsclient.go that sets the DTLS ServerName only when a bootstrap address is configured. Man-in-the-middle attackers holding any trusted CA-signed certificate can impersonate DNS-over-DTLS resolvers lacking bootstrap-address to read DNS queries and forge responses.",
+      "description": "Dist::AutomationPolicy versions before 0.2.3 for Perl allow a policy file to set the path it is saved to via a filename key in from_json.\n\nDist::AutomationPolicy generates and parses distribution automation policies.\n\nThe whole validated document is passed to the constructor, and the schema allows keys that are not part of the policy format. A filename key therefore sets the filename attribute, the path relative to the project root where the policy is saved. That path can lead outside the project root.\n\nA program that reads a policy from an untrusted source and saves it to the path in the filename attribute creates or overwrites a file at a location the policy's author chose.",
       "exploited": [],
       "references": [
-        "https://github.com/folbricht/routedns/blob/v1.0.5/dtlsclient.go#L64-L76",
-        "https://github.com/folbricht/routedns/commit/8f1eefdaaa8e195c5a4c19e916adaffc821ee4ee",
-        "https://github.com/folbricht/routedns/releases/tag/v1.0.6",
-        "https://github.com/folbricht/routedns/security/advisories/GHSA-x65j-4fx6-g975",
-        "https://www.vulncheck.com/advisories/routedns-before-1.0.6-improper-hostname-verification-in-dtls-client"
+        "https://github.com/robrwo/perl-Dist-AutomationPolicy/commit/5edcadd342777495013d7e6b2408c25b04a85d80.patch",
+        "https://metacpan.org/release/RRWO/Dist-AutomationPolicy-v0.2.3/changes",
+        "http://www.openwall.com/lists/oss-security/2026/12/24/3"
       ],
-      "fetched": "2026-12-28T16:31:19Z"
+      "fetched": "2026-12-29T16:45:57Z",
+      "changes": "134c704f-9b21-4f2e-91b3-4a467353bcc0 CVE Modified: added CVSS V3.1 score, SSVC"
     },
     {
-      "id": "cve:CVE-2026-160897",
+      "id": "cve:CVE-2026-161950",
       "type": "cve",
       "source": "NVD",
-      "cve_id": "CVE-2026-160897",
+      "cve_id": "CVE-2026-161950",
       "status": "Deferred",
-      "published": "2026-12-28T16:20:05.343",
-      "last_modified": "2026-12-28T16:20:05.513",
+      "published": "2026-12-29T16:20:24.817",
+      "last_modified": "2026-12-29T16:20:24.990",
       "cvss": 9.1,
       "severity": "CRITICAL",
       "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
       "cwe": [
-        "CWE-304"
+        "CWE-287"
       ],
       "cpes": [],
-      "description": "Authorizer 2.0.0-rc.1 before 2.5.4 contains an MFA bypass vulnerability that lets attackers obtain challenge sessions from ResendOTP by supplying only an e-mail or phone number. Attackers who can read a victim's e-mail or SMS can submit the code to VerifyOTP for full access tokens, bypassing TOTP, passkeys, and lock_mfa.",
+      "description": "Twenty before 2.36.0 contains an improper authentication vulnerability in AuthService.checkAccessForSignIn() that grants workspace access to unverified emails matching approved access domains. Unauthenticated attackers knowing a workspace ID can call signUpInWorkspace with an unowned address at the approved domain to join and modify CRM data.",
       "exploited": [],
       "references": [
-        "https://github.com/authorizerdev/authorizer/blob/2.5.3/internal/service/resend_otp.go#L150-L157",
-        "https://github.com/authorizerdev/authorizer/blob/2.5.3/internal/service/verify_otp.go#L137-L143",
-        "https://github.com/authorizerdev/authorizer/commit/a90f0986f26457e2ed0f031adc946660cbb8e552",
-        "https://github.com/authorizerdev/authorizer/releases/tag/2.5.4",
-        "https://github.com/authorizerdev/authorizer/security/advisories/GHSA-97j3-rmgg-rq56",
-        "https://www.vulncheck.com/advisories/authorizer-2.0.0-rc.1-before-2.5.4-mfa-bypass-via-resend-otp-challenge-session"
+        "https://github.com/twentyhq/twenty/blob/twenty/v2.35.2/packages/twenty-server/src/engine/core-modules/auth/services/auth.service.ts#L886-L914",
+        "https://github.com/twentyhq/twenty/blob/twenty/v2.35.2/packages/twenty-server/src/engine/core-modules/twenty-config/config-variables.ts#L92-L95",
+        "https://github.com/twentyhq/twenty/commit/f9fb59ffcb8150ec33863bc82647a26b79fbecc5",
+        "https://github.com/twentyhq/twenty/pull/24789",
+        "https://github.com/twentyhq/twenty/releases/tag/twenty/v2.36.0",
+        "https://github.com/twentyhq/twenty/security/advisories/GHSA-586f-gqvq-vgpw",
+        "https://www.vulncheck.com/advisories/twenty-before-2.36.0-improper-authentication-via-approved-access-domain-sign-up"
       ],
-      "fetched": "2026-12-28T16:31:19Z"
+      "fetched": "2026-12-29T16:45:57Z"
     },
     {
       "id": "cve:CVE-2026-128529",
@@ -2296,7 +2277,7 @@
     }
   ],
   "counts": {
-    "news": 38,
+    "news": 35,
     "cve": 57,
     "osv": 18
   },
