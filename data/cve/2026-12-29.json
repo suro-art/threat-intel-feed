@@ -448,5 +448,81 @@
       "https://www.vulncheck.com/advisories/pulumi-mcp-server-0.3.0-unauthenticated-remote-code-execution-via-http-transport"
     ],
     "fetched": "2026-12-29T14:31:17Z"
+  },
+  {
+    "id": "cve:CVE-2026-129497",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-129497",
+    "status": "Received",
+    "published": "2026-12-23T19:18:05.233",
+    "last_modified": "2026-12-29T15:18:07.083",
+    "cvss": 9.6,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-863"
+    ],
+    "cpes": [],
+    "description": "Lemonldap::NG::Portal versions from 2.0.0 before 2.16.11, from 2.17.0 before 2.21.7, from 2.22.0 before 2.24.0 for Perl allow a Relying Party to skip the OpenID Connect and OpenID 2.0 user consent page via a confirm parameter in the authorization request.\n\nThe consent page is treated as accepted when the authorization request carries a confirm parameter, either the literal value 1 or a confirmation stamp generated in another user's session and replayed within 10 minutes. The portal then records the user's consent for all requested scopes, offline_access included, even when prompt=consent is requested, and reuses it for later logins.\n\nA Relying Party can obtain consent the user never gave. Released claims remain limited to those the administrator configured for that Relying Party. Only deployments relying on user consent are affected, typically with third-party Relying Parties.",
+    "exploited": [],
+    "references": [
+      "https://gitlab.ow2.org/lemonldap-ng/lemonldap-ng/-/issues/3822",
+      "https://gitlab.ow2.org/lemonldap-ng/lemonldap-ng/-/merge_requests/1164",
+      "https://gitlab.ow2.org/lemonldap-ng/lemonldap-ng/-/releases/v2.16.11",
+      "https://gitlab.ow2.org/lemonldap-ng/lemonldap-ng/-/releases/v2.21.7",
+      "https://gitlab.ow2.org/lemonldap-ng/lemonldap-ng/-/releases/v2.24.0"
+    ],
+    "fetched": "2026-12-29T15:31:18Z",
+    "changes": "134c704f-9b21-4f2e-91b3-4a467353bcc0 CVE Modified: added CVSS V3.1 score, SSVC"
+  },
+  {
+    "id": "cve:CVE-2026-160368",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-160368",
+    "status": "Received",
+    "published": "2026-12-29T15:18:16.887",
+    "last_modified": "2026-12-29T15:18:16.887",
+    "cvss": 9.3,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-89"
+    ],
+    "cpes": [],
+    "description": "Joomla Extension - joomboost.com - SQL injection in list sorting in JoomVideos extension 1.0.0-6.1.7 - The sort column of lists on the site and in the administrator was used in database queries without being limited to known columns, allowing the execution of arbitrary SQL statements. The issue is fixed in version 6.1.8.",
+    "exploited": [],
+    "references": [
+      "https://mysites.guru/blog/joomvideos-6-1-9-security-release/",
+      "https://www.joomboost.com/components-changelogs/8-joomvideos-changelog/release-1080.html",
+      "https://www.joomboost.com/components-changelogs/8-joomvideos-changelog/release-1082.html",
+      "https://www.joomboost.com/joomla-components/1-joomvideos.html"
+    ],
+    "fetched": "2026-12-29T15:31:18Z"
+  },
+  {
+    "id": "cve:CVE-2026-160370",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-160370",
+    "status": "Received",
+    "published": "2026-12-29T15:18:17.153",
+    "last_modified": "2026-12-29T15:18:17.153",
+    "cvss": 9.0,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-434"
+    ],
+    "cpes": [],
+    "description": "Joomla Extension - joomboost.com - Unrestricted file upload in uploads and imports in JoomVideos extension 1.0.0-6.1.8 - Uploads and imports did not consistently check the form token, the rights of the member, the allowed file types, the file size and the quotas, allowing the upload of files of unintended types. The issue is fixed in version 6.1.9.",
+    "exploited": [],
+    "references": [
+      "https://mysites.guru/blog/joomvideos-6-1-9-security-release/",
+      "https://www.joomboost.com/components-changelogs/8-joomvideos-changelog/release-1082.html",
+      "https://www.joomboost.com/joomla-components/1-joomvideos.html"
+    ],
+    "fetched": "2026-12-29T15:31:18Z"
   }
 ]
