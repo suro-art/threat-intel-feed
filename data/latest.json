@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29T05:31:13Z",
+  "generated": "2026-12-29T05:45:58Z",
   "window_hours": 24,
   "news": [
     {
@@ -2221,56 +2221,6 @@
       "fetched": "2026-12-29T02:31:15Z"
     },
     {
-      "id": "cve:CVE-2026-157206",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-157206",
-      "status": "Received",
-      "published": "2026-12-28T05:19:38.513",
-      "last_modified": "2026-12-28T05:19:38.513",
-      "cvss": 9.3,
-      "severity": "CRITICAL",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-37",
-        "CWE-89"
-      ],
-      "cpes": [],
-      "description": "Path traversal: '/absolute/pathname/here' and Improper neutralization of special elements used in an SQL command ('SQL injection') vulnerability in thinkm MiAPS Hybrid allows Path Traversal and SQL Injection.\n\nThis issue affects MiAPS Hybrid: from MiAPS Enterprise Server 5.0.0 before MiAPS Enterprise Server 5.1.0.",
-      "exploited": [],
-      "references": [
-        "https://www.thinkm.co.kr/solutions"
-      ],
-      "fetched": "2026-12-28T05:31:19Z"
-    },
-    {
-      "id": "cve:CVE-2026-160697",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-160697",
-      "status": "Received",
-      "published": "2026-12-28T05:19:40.997",
-      "last_modified": "2026-12-28T05:19:40.997",
-      "cvss": 9.3,
-      "severity": "CRITICAL",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-306"
-      ],
-      "cpes": [],
-      "description": "LeedRSS Leed before 1.16.1 allows unauthenticated remote code execution because the installPlugin action in action.php omits an authentication check, allowing a remote user to invoke Plugin::install() in Plugin.class.php with an arbitrary archive URL that is extracted into the plugins/ directory and automatically included via common.php when declared with @type component.",
-      "exploited": [],
-      "references": [
-        "https://github.com/LeedRSS/Leed/commit/2018afbb629d27d72eb4111da4475414f1806293",
-        "https://github.com/LeedRSS/Leed/commit/d596d5912d0090fcd87d1cf75b54d2311c4302d6",
-        "https://github.com/LeedRSS/Leed/compare/v1.16.0...v1.16.1",
-        "https://github.com/LeedRSS/Leed/releases/tag/v1.16.1",
-        "https://github.com/LeedRSS/Leed/releases/tag/v1.16.2",
-        "https://github.com/taejun1/CVE-Advisories/blob/main/LeedRSS-Leed/Leed-v1.16.0-Unauthenticated-Plugin-Install-RCE.md"
-      ],
-      "fetched": "2026-12-28T05:31:19Z"
-    },
-    {
       "id": "cve:CVE-2026-157923",
       "type": "cve",
       "source": "NVD",
@@ -2712,30 +2662,6 @@
       "fetched": "2026-12-28T22:31:41Z"
     },
     {
-      "id": "cve:CVE-2026-160694",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-160694",
-      "status": "Received",
-      "published": "2026-12-28T05:19:40.343",
-      "last_modified": "2026-12-28T05:19:40.343",
-      "cvss": 9.1,
-      "severity": "CRITICAL",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
-      "cwe": [
-        "CWE-347"
-      ],
-      "cpes": [],
-      "description": "ITfoxtec.Identity.Saml2 before 4.23.1 verifies the signature of an HTTP-Redirect binding message over a query string rebuilt by its own regex-based parser, but reads the SAML message itself from the web framework's parsed query collection. A remote attacker who holds any HTTP-Redirect SAMLResponse signed by a trusted identity provider, for example a signed LogoutResponse, can place a forged, unsigned SAMLResponse in front of it with a percent-encoded parameter name or a second '?' in the query string. The signature check passes on the genuine message and the forged one is processed, which allows authentication as any user at a service provider whose assertion consumer service accepts GET requests, as in the project's sample application. The ASP.NET Core (MvcCore) and .NET Framework (Mvc) packages are affected.",
-      "exploited": [],
-      "references": [
-        "https://github.com/ITfoxtec/ITfoxtec.Identity.Saml2",
-        "https://github.com/ITfoxtec/ITfoxtec.Identity.Saml2/releases/tag/4.23.1",
-        "https://www.nuget.org/packages/ITfoxtec.Identity.Saml2/4.23.1"
-      ],
-      "fetched": "2026-12-28T05:31:19Z"
-    },
-    {
       "id": "cve:CVE-2026-160826",
       "type": "cve",
       "source": "NVD",
@@ -2909,31 +2835,6 @@
       "fetched": "2026-12-28T15:31:27Z"
     },
     {
-      "id": "cve:CVE-2026-160695",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-160695",
-      "status": "Received",
-      "published": "2026-12-28T05:19:40.560",
-      "last_modified": "2026-12-28T05:19:40.560",
-      "cvss": 8.8,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-306"
-      ],
-      "cpes": [],
-      "description": "The local API server in BloopAI Vibe Kanban (npm package vibe-kanban) before 0.1.47 listens on 127.0.0.1 without authentication and relied only on an Origin check, which also accepted any request whose Origin matched its Host header. A remote attacker can use DNS rebinding so that a web page visited by the user sends requests to the local server with both Host and Origin set to the attacker's domain. While Vibe Kanban is running, this lets the page use the local API as that user to read machine and configuration information, list directories, change the app config, add MCP servers with attacker-chosen commands to coding-agent configuration, and run commands on the machine through the terminal WebSocket.",
-      "exploited": [],
-      "references": [
-        "https://github.com/BloopAI/vibe-kanban/commit/f1e02193d5373244454c73c25e0c72bf2f799ac6",
-        "https://github.com/BloopAI/vibe-kanban/pull/3513",
-        "https://github.com/BloopAI/vibe-kanban/releases/tag/v0.1.47.1795936102",
-        "https://github.com/BloopAI/vibe-kanban/security/advisories/GHSA-6x2m-grfc-8m6f"
-      ],
-      "fetched": "2026-12-28T05:31:19Z"
-    },
-    {
       "id": "cve:CVE-2026-141667",
       "type": "cve",
       "source": "NVD",
@@ -3057,74 +2958,6 @@
       ],
       "fetched": "2026-12-28T13:46:01Z",
       "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
-    },
-    {
-      "id": "cve:CVE-2026-137692",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-137692",
-      "status": "Received",
-      "published": "2026-12-28T05:19:36.640",
-      "last_modified": "2026-12-28T05:19:36.640",
-      "cvss": 8.7,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-191"
-      ],
-      "cpes": [],
-      "description": "TTSSH2 provided by TeraTerm Project contains an integer underflow vulnerability in an error handler. If a user connects to a malicious server, Tera Term may crash, or arbitrary code may be executed.",
-      "exploited": [],
-      "references": [
-        "https://jvn.jp/en/jp/JVN95360045/",
-        "https://teratermproject.github.io/SA/SA_2026-12-07_en.html"
-      ],
-      "fetched": "2026-12-28T05:31:19Z"
-    },
-    {
-      "id": "cve:CVE-2026-137693",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-137693",
-      "status": "Received",
-      "published": "2026-12-28T05:19:36.907",
-      "last_modified": "2026-12-28T05:19:36.907",
-      "cvss": 8.7,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-787"
-      ],
-      "cpes": [],
-      "description": "Tera Term and UTF-8 TeraTerm Pro provided by TeraTerm Project contain an out-of-bounds write vulnerability. If a user connects to a malicious server, the affected product may crash, or arbitrary code may be executed.",
-      "exploited": [],
-      "references": [
-        "https://jvn.jp/en/jp/JVN95360045/",
-        "https://teratermproject.github.io/SA/SA_2026-12-07_en.html"
-      ],
-      "fetched": "2026-12-28T05:31:19Z"
-    },
-    {
-      "id": "cve:CVE-2026-157205",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-157205",
-      "status": "Received",
-      "published": "2026-12-28T05:19:38.357",
-      "last_modified": "2026-12-28T05:19:38.357",
-      "cvss": 8.7,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-548"
-      ],
-      "cpes": [],
-      "description": "Exposure of information through directory listing vulnerability in thinkm MiAPS Hybrid allows Directory Indexing.\n\nThis issue affects MiAPS Hybrid: from MiAPS Enterprise Server 5.0.0 before MiAPS Enterprise Server 5.1.0.",
-      "exploited": [],
-      "references": [
-        "https://www.thinkm.co.kr/solutions"
-      ],
-      "fetched": "2026-12-28T05:31:19Z"
     },
     {
       "id": "cve:CVE-2026-158930",
@@ -3275,52 +3108,6 @@
         "https://siberguvenlik.gov.tr/guvenlik-bildirimleri/detay/tr-26-1824"
       ],
       "fetched": "2026-12-28T13:31:19Z"
-    },
-    {
-      "id": "cve:CVE-2026-157204",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-157204",
-      "status": "Received",
-      "published": "2026-12-28T05:19:38.207",
-      "last_modified": "2026-12-28T05:19:38.207",
-      "cvss": 7.1,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:A/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-302"
-      ],
-      "cpes": [],
-      "description": "Authentication bypass by Assumed-Immutable data vulnerability in jiransecurity OfficeHARD VEX allows Accessing/Intercepting/Modifying HTTP Cookies.\n\nThis issue affects OfficeHARD VEX: from 3.0.06-18 through 3.0.06-36.",
-      "exploited": [],
-      "references": [
-        "https://www.jiransecurity.com/products/officehard"
-      ],
-      "fetched": "2026-12-28T05:31:19Z"
-    },
-    {
-      "id": "cve:CVE-2026-160696",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-160696",
-      "status": "Deferred",
-      "published": "2026-12-28T05:19:40.770",
-      "last_modified": "2026-12-28T05:19:40.950",
-      "cvss": 7.1,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:L/A:N",
-      "cwe": [
-        "CWE-863"
-      ],
-      "cpes": [],
-      "description": "In MaxKB before 2.10.11-lts, an incorrect authorization vulnerability in TaskSourceTriggerView.get and TaskSourceTriggerView.Operate.get (apps/trigger/views/trigger.py) allows any authenticated low-privilege workspace member holding the default USER role to read trigger configurations of private applications and tools owned by other users or administrators in the same workspace, because bare RoleConstants.USER.get_workspace_role() was passed directly into the OR-evaluated @has_permissions decorator without an Operate.SELF resource ownership constraint. Successful exploitation discloses cleartext webhook authentication secret tokens (trigger_setting.token, enabling unauthorized webhook invocation of private workflows via /admin/api/trigger/v1/webhook/{trigger_id}) and private application workflow definitions (application_task_list[].work_flow).",
-      "exploited": [],
-      "references": [
-        "https://gist.github.com/chenyuan07gis/549e02be6f073fc8e2a96b527df89438",
-        "https://github.com/1Panel-dev/MaxKB/commit/ec5d7b14f28090f3d9049c83a62e813e4bcb23d4",
-        "https://github.com/1Panel-dev/MaxKB/releases/tag/v2.10.11-lts"
-      ],
-      "fetched": "2026-12-28T05:31:19Z"
     },
     {
       "id": "cve:CVE-2026-141584",
@@ -3729,7 +3516,7 @@
   ],
   "counts": {
     "news": 110,
-    "cve": 74,
+    "cve": 65,
     "osv": 18
   },
   "briefings": []
