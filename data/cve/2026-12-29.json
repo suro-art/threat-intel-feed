@@ -121,5 +121,29 @@
       "https://www.vulncheck.com/advisories/drytrix-timetracker-5.20.0-before-5.23.0-authentication-bypass-via-saml-login"
     ],
     "fetched": "2026-12-29T02:31:15Z"
+  },
+  {
+    "id": "cve:CVE-2026-156984",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-156984",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-29T04:18:10.530",
+    "last_modified": "2026-12-29T04:18:10.680",
+    "cvss": 9.6,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-117",
+      "CWE-79"
+    ],
+    "cpes": [],
+    "description": "The debug server under /debug/ is limited to root-org SERVER_ADMIN users. The server displays a number of debug \"profile\"s. The logs profile shows the server’s in-memory log ring. It is possible to inject unsanitized html into the server's log without authenticating, such that when viewed by the user XSS occurs.",
+    "exploited": [],
+    "references": [
+      "http://docs.velociraptor.app/announcements/advisories/cve-2026-156984",
+      "https://github.com/Velocidex/velociraptor/commit/0fd40593a8e2a6d8271c04937938a275cfafa6d8"
+    ],
+    "fetched": "2026-12-29T04:31:14Z"
   }
 ]
