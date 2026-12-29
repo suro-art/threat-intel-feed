@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29T18:31:15Z",
+  "generated": "2026-12-29T18:46:03Z",
   "window_hours": 24,
   "news": [
     {
@@ -625,18 +625,6 @@
       "fetched": "2026-12-29T18:31:15Z"
     },
     {
-      "id": "news:8722ae4586e32b40",
-      "type": "news",
-      "source": "Kevin Beaumont (Mastodon)",
-      "title": "Clown town. https://www. wsj.com/livecoverage/us-cuba-c onflict-latest-news/card/dozens-of-newly-created-polymarket-accounts-won-bets-on-u-s…",
-      "url": "https://cyberplace.social/@GossiTheDog/117865355799097753",
-      "published": "2026-12-28T18:30:01Z",
-      "summary": "Clown town. https://www. wsj.com/livecoverage/us-cuba-c onflict-latest-news/card/dozens-of-newly-created-polymarket-accounts-won-bets-on-u-s-cuba-conflict-jODWC6IHOSoYhJbzvy3w",
-      "exploited": [],
-      "tags": [],
-      "fetched": "2026-12-28T18:31:20Z"
-    },
-    {
       "id": "news:0b60a59ac9f2ddcb",
       "type": "news",
       "source": "Kevin Beaumont (Mastodon)",
@@ -849,55 +837,6 @@
       "changes": "134c704f-9b21-4f2e-91b3-4a467353bcc0 CVE Modified: added CVSS V3.1 score, SSVC"
     },
     {
-      "id": "cve:CVE-2026-161178",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-161178",
-      "status": "Received",
-      "published": "2026-12-28T18:19:53.853",
-      "last_modified": "2026-12-28T18:19:53.853",
-      "cvss": 9.9,
-      "severity": "CRITICAL",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-78",
-        "CWE-88"
-      ],
-      "cpes": [],
-      "description": "Arkeep is a self-hosted backup management tool for multiple servers built on Restic and Rclone. Prior to 0.6.0, an authenticated user with the non-admin user role can execute arbitrary shell commands on any agent host by placing a restic command-line flag in a backup policy's sources list. The agent passed source paths to restic in buildBackupArgs in agent/internal/restic/wrapper.go without an end-of-options delimiter, so an entry such as --password-command was parsed by restic as a flag and its value was run through a shell, bypassing the restriction that only admins may configure pre/post-backup hooks. Both the server and every agent must be upgraded. This issue is fixed in version 0.6.0.",
-      "exploited": [],
-      "references": [
-        "https://github.com/arkeep-io/arkeep/commit/b08fc4761ddaaf95a3efb6d266ccd09257eeb16f",
-        "https://github.com/arkeep-io/arkeep/security/advisories/GHSA-75rg-4ppf-pq7g",
-        "https://github.com/arkeep-io/arkeep/security/advisories/GHSA-75rg-4ppf-pq7g"
-      ],
-      "fetched": "2026-12-28T18:31:20Z"
-    },
-    {
-      "id": "cve:CVE-2026-161180",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-161180",
-      "status": "Received",
-      "published": "2026-12-28T18:19:54.187",
-      "last_modified": "2026-12-28T18:19:54.187",
-      "cvss": 9.9,
-      "severity": "CRITICAL",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-88"
-      ],
-      "cpes": [],
-      "description": "Borg Backup Server is a GUI manager for multiple Borg endpoints. Prior to 2.94.1, an authenticated non-admin user with access to an agent and the agent-scoped manage_plans permission can execute operating-system commands on the associated client machine by placing Borg's --content-from-command option in a backup plan's advanced_options field, or as a line in the newline-separated directories field, and placing a command plus its arguments in the directories field. The server stores both fields without a security allowlist, BorgCommandBuilder appends them to the Borg argument list without an end-of-options delimiter, and the agent executes Borg without validating the arguments. The default Linux systemd unit runs the agent as root. This issue is fixed in version 2.94.1.",
-      "exploited": [],
-      "references": [
-        "http://github.com/marcpope/borgbackupserver/commit/0c323fb141c0589fae0a4c0aa93f4c8df2510dda",
-        "https://github.com/marcpope/borgbackupserver/releases/tag/v2.94.1",
-        "https://github.com/marcpope/borgbackupserver/security/advisories/GHSA-w6m3-j4cx-8m67"
-      ],
-      "fetched": "2026-12-28T18:31:20Z"
-    },
-    {
       "id": "cve:CVE-2026-161262",
       "type": "cve",
       "source": "NVD",
@@ -1075,28 +1014,6 @@
         "https://metacpan.org/release/ATOOMIC/Template-Toolkit-3.107/changes"
       ],
       "fetched": "2026-12-29T17:31:17Z"
-    },
-    {
-      "id": "cve:CVE-2026-124821",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-124821",
-      "status": "Received",
-      "published": "2026-12-27T06:18:03.957",
-      "last_modified": "2026-12-28T18:19:40.773",
-      "cvss": 9.8,
-      "severity": "CRITICAL",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-863"
-      ],
-      "cpes": [],
-      "description": "The Ultimate Addons for Elementor Forms WordPress plugin through 1.0.9 does not ensure an activation key is actually stored before accepting an account activation request, allowing unauthenticated users to re-activate any account an administrator has deactivated through the Ultimate Addons for Elementor Forms WordPress plugin through 1.0.9.",
-      "exploited": [],
-      "references": [
-        "https://wpscan.com/vulnerability/948f0af2-97d1-4b0b-8a0a-37085ea65c2c/"
-      ],
-      "fetched": "2026-12-28T18:31:20Z"
     },
     {
       "id": "cve:CVE-2026-124824",
@@ -2169,29 +2086,6 @@
       "changes": "134c704f-9b21-4f2e-91b3-4a467353bcc0 CVE Modified: added CVSS V3.1 score, SSVC"
     },
     {
-      "id": "cve:CVE-2026-115737",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-115737",
-      "status": "Received",
-      "published": "2026-12-25T06:18:21.063",
-      "last_modified": "2026-12-28T18:19:39.900",
-      "cvss": 9.1,
-      "severity": "CRITICAL",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
-      "cwe": [
-        "CWE-284"
-      ],
-      "cpes": [],
-      "description": "The Bigship REST API WordPress plugin before 1.0.11 does not correctly restrict access to several of its REST API routes, as their shared permission check fails to deny unauthenticated requests, allowing any unauthenticated user to disclose a store administrator's WooCommerce API credentials, change the status of arbitrary orders, and delete WooCommerce API keys.",
-      "exploited": [],
-      "references": [
-        "https://wpscan.com/vulnerability/cfa38564-8e33-472c-8155-8c8818ca83d4/"
-      ],
-      "fetched": "2026-12-28T18:31:20Z",
-      "changes": "134c704f-9b21-4f2e-91b3-4a467353bcc0 CVE Modified: added CVSS V3.1 score, weakness (CWE), SSVC"
-    },
-    {
       "id": "cve:CVE-2026-161548",
       "type": "cve",
       "source": "NVD",
@@ -2496,8 +2390,8 @@
     }
   ],
   "counts": {
-    "news": 50,
-    "cve": 64,
+    "news": 49,
+    "cve": 60,
     "osv": 11
   },
   "briefings": []
