@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29T07:31:13Z",
+  "generated": "2026-12-29T07:44:35Z",
   "window_hours": 24,
   "news": [
     {
@@ -87,28 +87,6 @@
       "exploited": [],
       "tags": [],
       "fetched": "2026-12-29T04:46:15Z"
-    },
-    {
-      "id": "news:326c56aec448e66a",
-      "type": "news",
-      "source": "SecurityWeek",
-      "title": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks",
-      "url": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/",
-      "published": "2026-12-28T07:27:09Z",
-      "summary": "PaperCut recommends disconnecting servers from the internet until patches are released on December 28. The post PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks appeared first on SecurityWeek .",
-      "exploited": [
-        "zero-day"
-      ],
-      "tags": [
-        "Vulnerabilities",
-        "AI",
-        "exploited",
-        "Featured",
-        "PaperCut",
-        "vulnerability",
-        "Zero-Day"
-      ],
-      "fetched": "2026-12-28T07:31:19Z"
     },
     {
       "id": "news:968a9a7a58ab1b97",
@@ -1553,32 +1531,6 @@
       "description": "Rocket Software Rocket Terminal Emulator Web Edition (RTE Web) contains a missing authentication for critical function vulnerability that could allow a remote, unauthenticated attacker to use the vulnerable application as a proxy to establish TCP connections via WebSocket to any address accessible by the application, including otherwise unreachable networks and hosts.",
       "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
       "fetched": "2026-12-28T19:46:02Z"
-    },
-    {
-      "id": "cve:CVE-2026-160603",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-160603",
-      "status": "Deferred",
-      "published": "2026-12-28T07:18:29.130",
-      "last_modified": "2026-12-28T07:18:29.467",
-      "cvss": 10.0,
-      "severity": "CRITICAL",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-77",
-        "CWE-78"
-      ],
-      "cpes": [],
-      "description": "A vulnerability was detected in Mercury MAX1500G 1.0_1.0.3_Build_20240624_Rel.41062. This vulnerability affects unknown code of the component dms. The manipulation results in os command injection. The attack may be launched remotely. The vendor was contacted early about this disclosure but did not respond in any way.",
-      "exploited": [],
-      "references": [
-        "https://vuldb.com/cve/CVE-2026-160603",
-        "https://vuldb.com/submit/1130779",
-        "https://vuldb.com/vuln/465865",
-        "https://vuldb.com/vuln/465865/cti"
-      ],
-      "fetched": "2026-12-28T07:31:19Z"
     },
     {
       "id": "cve:CVE-2026-145722",
@@ -3471,8 +3423,8 @@
     }
   ],
   "counts": {
-    "news": 107,
-    "cve": 65,
+    "news": 106,
+    "cve": 64,
     "osv": 18
   },
   "briefings": []
