@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29T04:31:14Z",
+  "generated": "2026-12-29T04:46:15Z",
   "window_hours": 24,
   "news": [
     {
@@ -13,6 +13,80 @@
       "exploited": [],
       "tags": [],
       "fetched": "2026-12-29T03:16:02Z"
+    },
+    {
+      "id": "news:456897b9712a47f6",
+      "type": "news",
+      "source": "The Hacker News",
+      "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+      "url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
+      "published": "2026-12-29T04:18:04Z",
+      "summary": "Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform. \"Exploitation of the zero-day vulnerability published yesterday has now been observed in some unpatched self-hosted instances,\" the company said in an update. \"Hosted instances are all patched and show no evidence of",
+      "exploited": [
+        "zero-day"
+      ],
+      "tags": [],
+      "fetched": "2026-12-29T04:46:15Z"
+    },
+    {
+      "id": "news:3bc5bd7cdf774012",
+      "type": "news",
+      "source": "The Hacker News",
+      "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
+      "url": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
+      "published": "2026-12-29T04:07:44Z",
+      "summary": "Lantern, a nonprofit VPN built to get around internet censorship, kept signing the Android app on its own download channel with a key exposed in its December breach. A test build released on Sunday still carries that signature, a check by The Hacker News confirmed today. There is no public evidence that anyone has used the key to push a fake update. The developers left the key in place on",
+      "exploited": [],
+      "tags": [],
+      "fetched": "2026-12-29T04:46:15Z"
+    },
+    {
+      "id": "news:25292a9e203e600b",
+      "type": "news",
+      "source": "The Hacker News",
+      "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
+      "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
+      "published": "2026-12-29T03:48:40Z",
+      "summary": "An attacker broke into Citrix Endpoint Management (CEM), a cloud service that companies use to manage employee devices, and copied customer data last Thursday, Citrix said on Monday. The theft affected some customers, but the advice is for all of them: rotate every credential configured through the service, even at organizations the company has not contacted. The service stores secrets that",
+      "exploited": [],
+      "tags": [],
+      "fetched": "2026-12-29T04:46:15Z"
+    },
+    {
+      "id": "news:2eedbe0bb410e440",
+      "type": "news",
+      "source": "The Hacker News",
+      "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
+      "url": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
+      "published": "2026-12-29T03:36:54Z",
+      "summary": "PaperCut has released security updates for its NG and MF print management software after attackers chained up to four vulnerabilities to run code remotely on internet-facing servers, the company said. The updates, versions 26.0.8 and 25.0.15, went out today and address seven vulnerabilities, two of them rated critical. The company is aware of a small number of targeted attacks and has not",
+      "exploited": [],
+      "tags": [],
+      "fetched": "2026-12-29T04:46:15Z"
+    },
+    {
+      "id": "news:507c76e35e2e8a71",
+      "type": "news",
+      "source": "The Hacker News",
+      "title": "What Happens When Security Teams Give AI a Goal Instead of a Task",
+      "url": "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html",
+      "published": "2026-12-29T03:18:00Z",
+      "summary": "At 2 a.m., an attacker points AI at a target and lets the campaign run itself. It finds an exposed VPN gateway, tries an exploit, fails, automatically rewrites it, and tries again. Twenty minutes later it's inside, and nobody on the attacking side has touched a keyboard. Defenders have AI too, mostly as agents that take one task at a time: summarize an advisory, write a detection, hunt a hash",
+      "exploited": [],
+      "tags": [],
+      "fetched": "2026-12-29T04:46:15Z"
+    },
+    {
+      "id": "news:4421ce592d73d19d",
+      "type": "news",
+      "source": "The Hacker News",
+      "title": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens",
+      "url": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
+      "published": "2026-12-29T03:17:05Z",
+      "summary": "Attackers compromised Ansible Galaxy, the public registry where teams download shared Ansible automation code, and uploaded collections built to run on its servers and steal credentials, security company StepSecurity said yesterday. The last of the uploads queries Galaxy's database for users' GitHub OAuth tokens, the access keys created when someone signs in to Galaxy with a GitHub account.",
+      "exploited": [],
+      "tags": [],
+      "fetched": "2026-12-29T04:46:15Z"
     },
     {
       "id": "news:c9236509423e6aa4",
@@ -2082,54 +2156,6 @@
       "fetched": "2026-12-29T04:31:14Z"
     },
     {
-      "id": "cve:CVE-2026-160691",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-160691",
-      "status": "Received",
-      "published": "2026-12-28T04:18:04.037",
-      "last_modified": "2026-12-28T04:18:04.037",
-      "cvss": 9.5,
-      "severity": "CRITICAL",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-1390"
-      ],
-      "cpes": [],
-      "description": "Geode Server (geode-sdk/server) 0.39.2 before 0.61.2 treats a GitHub app installation token scoped to a single repository, including a GitHub Actions GITHUB_TOKEN, as proof of the repository owner's identity when the POST /v1/login/github/token endpoint cannot determine a user from the submitted token. A remote attacker who can run a GitHub Actions workflow in any repository owned by the victim (for example, as a collaborator or as a contributor whose pull requests trigger workflows), or who obtains a leaked token for such a repository, can exchange the token for a Geode authentication token and take over the repository owner's Geode account. For repositories owned by an organization, the attacker gains access to the organization's Geode account, which is created if it does not exist.",
-      "exploited": [],
-      "references": [
-        "https://github.com/geode-sdk/server/commit/7aa519a482b10e24edfa527dfe6421fa03f30b56",
-        "https://github.com/geode-sdk/server/releases/tag/v0.61.2",
-        "https://github.com/ggodpl/geode-server-security-advisory/blob/main/advisories/02-repo-token-owner-fallback.md"
-      ],
-      "fetched": "2026-12-28T04:31:19Z"
-    },
-    {
-      "id": "cve:CVE-2026-160690",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-160690",
-      "status": "Received",
-      "published": "2026-12-28T04:18:03.797",
-      "last_modified": "2026-12-28T04:18:03.797",
-      "cvss": 9.4,
-      "severity": "CRITICAL",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:A/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-346"
-      ],
-      "cpes": [],
-      "description": "Geode Server (geode-sdk/server) 0.36.0 before 0.61.2 does not verify that a GitHub access token submitted to the POST /v1/login/github/token endpoint was issued to the server's own OAuth application. A remote attacker who obtains any valid GitHub access token for a victim's account, including a token with no scopes (for example, by getting the victim to authorize an attacker-controlled OAuth application), can exchange it for a Geode authentication token and take over the victim's Geode account, including verified developer, index staff, or administrator accounts that can publish or approve mod and loader updates.",
-      "exploited": [],
-      "references": [
-        "https://github.com/geode-sdk/server/commit/7aa519a482b10e24edfa527dfe6421fa03f30b56",
-        "https://github.com/geode-sdk/server/releases/tag/v0.61.2",
-        "https://github.com/ggodpl/geode-server-security-advisory/blob/main/advisories/01-github-token-audience.md"
-      ],
-      "fetched": "2026-12-28T04:31:19Z"
-    },
-    {
       "id": "cve:CVE-2026-149663",
       "type": "cve",
       "source": "NVD",
@@ -2899,30 +2925,6 @@
       "changes": "134c704f-9b21-4f2e-91b3-4a467353bcc0 CVE Modified: added CVSS V3.1 score, weakness (CWE), SSVC"
     },
     {
-      "id": "cve:CVE-2026-160692",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-160692",
-      "status": "Received",
-      "published": "2026-12-28T04:18:04.263",
-      "last_modified": "2026-12-28T04:18:04.263",
-      "cvss": 9.0,
-      "severity": "CRITICAL",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-291"
-      ],
-      "cpes": [],
-      "description": "Geode Server (geode-sdk/server) 0.1.0 before 0.61.3 keys GitHub device-flow login attempts by client IP address, and the POST /v1/login/github endpoint returns an existing unexpired login attempt to any client with the same IP address. A remote attacker who shares a public IP address with a victim (for example, behind CGNAT, a VPN, or a campus or corporate network), or who spoofs the victim's IP address, can obtain the victim's login attempt identifier and poll POST /v1/login/github/poll to receive the victim's Geode session once the victim completes GitHub authorization, resulting in account takeover.",
-      "exploited": [],
-      "references": [
-        "https://github.com/geode-sdk/server/commit/6b04c513423715e5c66a3c15ca663435fa923efa",
-        "https://github.com/geode-sdk/server/releases/tag/v0.61.3",
-        "https://github.com/ggodpl/geode-server-security-advisory/blob/main/advisories/03-ip-bound-login-attempts.md"
-      ],
-      "fetched": "2026-12-28T04:31:19Z"
-    },
-    {
       "id": "cve:CVE-2026-140888",
       "type": "cve",
       "source": "NVD",
@@ -2941,28 +2943,6 @@
         "https://support.hcl-software.com/csm?id=kb_article&sysparm_article=KB0136116"
       ],
       "fetched": "2026-12-28T15:31:27Z"
-    },
-    {
-      "id": "cve:CVE-2026-86559",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-86559",
-      "status": "Received",
-      "published": "2026-12-28T04:18:04.737",
-      "last_modified": "2026-12-28T04:18:04.737",
-      "cvss": 8.8,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-89"
-      ],
-      "cpes": [],
-      "description": "The ZTE ZXSCP 1.0 product contains an unauthenticated interface, enabling attackers to spoof certain camera models to access the system.",
-      "exploited": [],
-      "references": [
-        "https://support.zte.com.cn/zte-iccp-isupport-webui/bulletin/detail/253061713738878987"
-      ],
-      "fetched": "2026-12-28T04:31:19Z"
     },
     {
       "id": "cve:CVE-2026-160695",
@@ -3115,31 +3095,6 @@
       "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     },
     {
-      "id": "cve:CVE-2026-160687",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-160687",
-      "status": "Received",
-      "published": "2026-12-28T04:18:03.140",
-      "last_modified": "2026-12-28T04:18:03.140",
-      "cvss": 8.7,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-799"
-      ],
-      "cpes": [],
-      "description": "Geode Server (geode-sdk/server) 0.1.0 before 0.61.4 does not effectively rate-limit the POST /v1/login/github/poll endpoint. The last poll time is recorded inside a database transaction that is rolled back whenever GitHub responds with authorization_pending or slow_down, the interval check and update are not atomic, and slow_down responses are ignored. A remote unauthenticated attacker can poll a login attempt without throttling, causing the server to send unthrottled OAuth token requests to GitHub and exhaust the GitHub rate limit shared by all logins, which blocks authentication for all users for up to an hour and can be repeated.",
-      "exploited": [],
-      "references": [
-        "https://github.com/geode-sdk/server/commit/0e8ef6d6589f99a95764d8c270f8f9a5b04fb152",
-        "https://github.com/geode-sdk/server/pull/105",
-        "https://github.com/geode-sdk/server/releases/tag/v0.61.4",
-        "https://github.com/ggodpl/geode-server-security-advisory/blob/main/advisories/07-ineffective-poll-throttling.md"
-      ],
-      "fetched": "2026-12-28T04:31:19Z"
-    },
-    {
       "id": "cve:CVE-2026-137692",
       "type": "cve",
       "source": "NVD",
@@ -3229,30 +3184,6 @@
         "https://github.com/vcmb-cyclo/com_contentbuilderng/releases"
       ],
       "fetched": "2026-12-28T13:31:19Z"
-    },
-    {
-      "id": "cve:CVE-2026-158844",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-158844",
-      "status": "Deferred",
-      "published": "2026-12-28T04:18:01.063",
-      "last_modified": "2026-12-28T04:18:01.893",
-      "cvss": 8.6,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-862"
-      ],
-      "cpes": [],
-      "description": "A missing authorization vulnerability exists in GROWI. If this vulnerability is exploited, a user with a valid login session on the affected product may be able to remove the restrictions set by an administrator on the user's own account. As a result, the user may view or edit pages restricted by the administrator.",
-      "exploited": [],
-      "references": [
-        "https://github.com/growilabs/growi/security/advisories/GHSA-fv4h-6phg-fmv2",
-        "https://growi.co.jp/news/54/",
-        "https://jvn.jp/en/vu/JVNVU91629745/"
-      ],
-      "fetched": "2026-12-28T04:31:19Z"
     },
     {
       "id": "cve:CVE-2026-145723",
@@ -3833,8 +3764,8 @@
     }
   ],
   "counts": {
-    "news": 107,
-    "cve": 80,
+    "news": 113,
+    "cve": 74,
     "osv": 18
   },
   "briefings": []
