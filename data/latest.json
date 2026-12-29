@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29T20:01:46Z",
+  "generated": "2026-12-29T20:16:14Z",
   "window_hours": 24,
   "news": [
     {
@@ -637,22 +637,6 @@
         "Security"
       ],
       "fetched": "2026-12-29T19:31:19Z"
-    },
-    {
-      "id": "news:88d1867898fb0b68",
-      "type": "news",
-      "source": "BleepingComputer",
-      "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
-      "published": "2026-12-28T19:59:35Z",
-      "summary": "Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms used by IT service providers, after the exploit code became publicly available. [...]",
-      "exploited": [
-        "zero-day"
-      ],
-      "tags": [
-        "Security"
-      ],
-      "fetched": "2026-12-28T20:01:48Z"
     },
     {
       "id": "news:fe0500f066b85751",
@@ -2507,35 +2491,6 @@
         "https://www.joomboost.com/joomla-components/1-joomvideos.html"
       ],
       "fetched": "2026-12-29T15:31:18Z"
-    },
-    {
-      "id": "cve:CVE-2026-155261",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-155261",
-      "status": "Analyzed",
-      "published": "2026-12-18T17:18:19.860",
-      "last_modified": "2026-12-28T20:04:46.303",
-      "cvss": 6.9,
-      "severity": "MEDIUM",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:L/VA:N/SC:L/SI:L/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-306",
-        "CWE-441"
-      ],
-      "cpes": [
-        "rocketsoftware:rocket_terminal_emulator"
-      ],
-      "description": "Rocket Terminal Emulator Web Edition (RTE Web)  allow a remote, unauthenticated attacker to make WebSocket TCP connections to any addresses accessible by a vulnerable RTE Web application. An attacker could enumerate and make TCP connections to otherwise unreachable networks and hosts. All 10.* versions of RTE Web are affected.",
-      "exploited": [
-        "in CISA KEV"
-      ],
-      "references": [
-        "https://community.rocketsoftware.com/rocket-host-access-24/rocket-te-web-rte-web-and-rocket-web-deployment-manager-wdm-security-vulnerability-36712",
-        "https://www.cve.org/CVERecord?id=CVE-2026-155261"
-      ],
-      "fetched": "2026-12-28T20:16:00Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
     }
   ],
   "osv": [
@@ -2761,8 +2716,8 @@
     }
   ],
   "counts": {
-    "news": 49,
-    "cve": 74,
+    "news": 48,
+    "cve": 73,
     "osv": 11
   },
   "briefings": []
