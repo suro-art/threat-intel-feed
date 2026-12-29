@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29T20:16:14Z",
+  "generated": "2026-12-29T20:31:27Z",
   "window_hours": 24,
   "news": [
     {
@@ -1097,6 +1097,285 @@
       "fetched": "2026-12-29T19:31:19Z"
     },
     {
+      "id": "cve:CVE-2026-137445",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-137445",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-27T19:18:08.150",
+      "last_modified": "2026-12-29T20:19:12.073",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-863"
+      ],
+      "cpes": [],
+      "description": "In the Apache Airflow Keycloak provider 0.7.2 through 0.14.0, the default permissions created by `airflow keycloak-auth-manager create-all` and `create-permissions` in single-team mode gave the Viewer, User and Op roles an unrestricted read-only permission, and admin-only views were limited to administrators only when multi-team mode was enabled. A user with the Viewer role could therefore read the audit log, Variable values and Connection details. Deployments are affected when they use the Keycloak auth manager without multi-team mode, provisioned the Keycloak permissions with the provider's CLI, and use the AFFIRMATIVE decision strategy. This is the single-team counterpart of CVE-2026-92228, whose fix covered only team provisioning. Users are recommended to upgrade apache-airflow-providers-keycloak to 0.15.0 or later, which also includes the fix for CVE-2026-92228, and to re-run `airflow keycloak-auth-manager create-permissions` so existing realms get the narrowed permissions.",
+      "exploited": [],
+      "references": [
+        "https://github.com/apache/airflow/pull/79082",
+        "https://lists.apache.org/thread/mn54gd3k5b0t6hhnvj2v82wb336zl3kb",
+        "https://www.cve.org/CVERecord?id=CVE-2026-92228"
+      ],
+      "fetched": "2026-12-29T20:31:27Z"
+    },
+    {
+      "id": "cve:CVE-2026-146890",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-146890",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-27T19:18:10.423",
+      "last_modified": "2026-12-29T20:19:13.767",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-522"
+      ],
+      "cpes": [],
+      "description": "The Apache Kafka provider decided that a broker was Google Managed Kafka whenever the bootstrap.servers setting merely contained the strings \"managedkafka\" and \"cloud.goog\", without checking that the host belongs to Google. A user allowed to edit a Kafka connection but not to read the google_cloud_default connection could set the broker to a host they own with a name containing those strings (with SASL_SSL and OAUTHBEARER enabled). The hook then sent the current Google OAuth access token from google_cloud_default to that broker. The token could be used against Google Cloud APIs with the service account's permissions until it expired. Users are advised to upgrade apache-airflow-providers-apache-kafka to 3.2.0 or later.",
+      "exploited": [],
+      "references": [
+        "https://github.com/apache/airflow/pull/78222",
+        "https://lists.apache.org/thread/woy68wcrr464k369jpv8byy2to4z37br"
+      ],
+      "fetched": "2026-12-29T20:31:27Z"
+    },
+    {
+      "id": "cve:CVE-2026-149383",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-149383",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-27T19:18:10.583",
+      "last_modified": "2026-12-29T20:19:14.860",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-78"
+      ],
+      "cpes": [],
+      "description": "The Teradata provider's TdLoadOperator ran tdload on a remote host over SSH by joining `tdload_options` and the job name into one shell command without quoting them. A user who can trigger a Dag and pass run configuration that is templated into these fields could run arbitrary commands on the remote host as the SSH connection user. This affects Dags that use TdLoadOperator with an SSH connection to a remote host. Users are advised to upgrade to apache-airflow-providers-teradata 3.7.3 or later.",
+      "exploited": [],
+      "references": [
+        "https://github.com/apache/airflow/pull/78230",
+        "https://github.com/apache/airflow/pull/78261",
+        "https://lists.apache.org/thread/7x6vv5hwwotcko14p97tlfgzxjcz061g"
+      ],
+      "fetched": "2026-12-29T20:31:27Z"
+    },
+    {
+      "id": "cve:CVE-2026-149384",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-149384",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-27T19:18:10.740",
+      "last_modified": "2026-12-29T20:19:15.010",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-22"
+      ],
+      "cpes": [],
+      "description": "The fix for CVE-2026-49818 in the Samba provider's GCSToSambaOperator rejected `..` path segments in GCS object names, but not segments written with backslashes, which the SMB client also treats as path separators. Someone able to create objects in the source GCS bucket could name an object with `..\\` segments and make the operator write files outside the configured `destination_path` on the Samba share when the operator ran. Users who already upgraded to apache-airflow-providers-samba 4.12.6 for CVE-2026-49818 should also upgrade to apache-airflow-providers-samba 4.15.0 or later.",
+      "exploited": [],
+      "references": [
+        "https://github.com/apache/airflow/pull/78271",
+        "https://lists.apache.org/thread/on03tqqwghmlgo0kdv0hqw90jsfclxqr",
+        "https://www.cve.org/CVERecord?id=CVE-2026-49818"
+      ],
+      "fetched": "2026-12-29T20:31:27Z"
+    },
+    {
+      "id": "cve:CVE-2026-149386",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-149386",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-27T19:18:11.027",
+      "last_modified": "2026-12-29T20:19:15.290",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-89"
+      ],
+      "cpes": [],
+      "description": "The fix for CVE-2025-50213 in the Snowflake provider's CopyFromExternalStageToSnowflakeOperator quoted each entry of `files` but did not escape backslashes, so a file name containing a backslash could end the quoted string early in the generated COPY INTO statement. Someone who controls the file names passed to the operator, for example through run configuration templated into `files`, could inject SQL that runs with the Snowflake connection's privileges. Users who already upgraded for CVE-2025-50213 should also upgrade to apache-airflow-providers-snowflake 6.22.1 or later.",
+      "exploited": [],
+      "references": [
+        "https://github.com/apache/airflow/pull/78214",
+        "https://lists.apache.org/thread/ny8ny0pjz0p7gzctf20o0zykr95rx61n",
+        "https://www.cve.org/CVERecord?id=CVE-2025-50213"
+      ],
+      "fetched": "2026-12-29T20:31:27Z"
+    },
+    {
+      "id": "cve:CVE-2026-148953",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-148953",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-27T20:19:37.643",
+      "last_modified": "2026-12-29T20:19:14.223",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-502"
+      ],
+      "cpes": [],
+      "description": "A deserialization allowlist bypass in the activemq-client component of Apache ActiveMQ Classic allows an attacker able to supply a crafted serialized messageto bypass trusted-package restrictions on dynamic proxy interfaces. ClassLoadingAwareObjectInputStream.resolveProxyClass() validates only the generated proxy class, without validating each declared interface. By combining a non-public interface from a trusted package with an otherwise disallowed public interface, an attacker can cause the generated proxy to pass the trusted-package check. When an application deserializes the payload through ObjectMessage or ObjectStreamWireFormat, this can introduce proxies implementing disallowed interfaces and trigger interface initialization. Impact depends on the interfaces and initialization code present on the receiving application's classpath.\n\n\n\nThis issue affects Apache ActiveMQ Client: before 5.19.13, from 6..0.0 before 6.4.1; Apache ActiveMQ All: before 5.19.13, from 6.0.0 before 6.4.1; Apache ActiveMQ: before 5.19.13, from 6.0.0 before 6.4.1.\n\n\n\nUsers are recommended to upgrade to version 6.4.1, which fixes the issue.",
+      "exploited": [],
+      "references": [
+        "https://lists.apache.org/thread.html/8bj9z61frp06go9zlfpr5czo004z310j"
+      ],
+      "fetched": "2026-12-29T20:31:27Z"
+    },
+    {
+      "id": "cve:CVE-2026-154290",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-154290",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-27T20:19:38.903",
+      "last_modified": "2026-12-29T20:19:16.450",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-358"
+      ],
+      "cpes": [],
+      "description": "A stronger security context may be inadvertently lost in Apache ActiveMQ server in Apache ActiveMQ 6.4.0 on all platforms may lead to unintentional dropping of stricter TLS client requirements when a connector is stopped and started using an administrative operation via JMX or Jolokia, such as mandatory two-way mtls required and allow lower security connections to establish.\n\n\n\n\nUsers are recommended to upgrade to version 6.4.1 which fixes this issue.",
+      "exploited": [],
+      "references": [
+        "https://lists.apache.org/thread.html/p47boj3213nhfjp819ld8q1nbkbzfmkt"
+      ],
+      "fetched": "2026-12-29T20:31:27Z"
+    },
+    {
+      "id": "cve:CVE-2026-159183",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-159183",
+      "status": "Received",
+      "published": "2026-12-28T01:18:34.147",
+      "last_modified": "2026-12-29T20:19:18.367",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-89"
+      ],
+      "cpes": [],
+      "description": "SQL::Abstract versions from 1.69 before 2.000004 for Perl allow SQL injection via a hashref column value in insert and update.\n\nA hashref column value is expanded as an SQL expression instead of being bound. Its keys are read as operators, and both the keys and their arguments can end up in the SQL text. A decoded JSON object such as `{\"-literal\":[\"(SELECT ...)\"]}` or `{\"-and\":[\"is_admin = 1\",2]}` is such a value.\n\nHashref and arrayref column values in the rowvalues rows of SQL::Abstract::Plugin::ExtraClauses, and in the -values rows of insert, are expanded the same way, as are a rowvalues row that is itself a hashref and a -op key in the hash passed to update().\n\nupdate() with a hashref column value is affected from version 1.69. insert(), the rowvalues rows and the -op key are affected from version 1.90_01.\n\nAn attacker who controls a column value, for example in a JSON request body, can copy data from other tables into the row, or set other columns in an update.",
+      "exploited": [],
+      "references": [
+        "https://github.com/dbsrgits/sql-abstract/commit/538f23c6ea8d60e9799b9526c59257f344fa12f2.patch",
+        "https://metacpan.org/release/GETTY/SQL-Abstract-2.000004/changes",
+        "https://www.cve.org/CVERecord?id=CVE-2026-121265"
+      ],
+      "fetched": "2026-12-29T20:31:27Z"
+    },
+    {
+      "id": "cve:CVE-2026-156475",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-156475",
+      "status": "Received",
+      "published": "2026-12-28T11:18:20.773",
+      "last_modified": "2026-12-29T20:19:17.937",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-304"
+      ],
+      "cpes": [],
+      "description": "Missing critical step in authentication vulnerability in Apache Answer.\n\n\n\nThis issue affects Apache Answer: through 2.0.3.\n\n\n\nIn private mode, insufficient account status validation allows users with existing sessions to continue accessing private content after their accounts have been suspended or deleted in the integrated User Center.\n\n\n\nUsers are recommended to upgrade to version 2.0.4, which fixes the issue.",
+      "exploited": [],
+      "references": [
+        "https://lists.apache.org/thread.html/m9sqodxs0bdbpjbhlnpqj05r3q3ot4zp"
+      ],
+      "fetched": "2026-12-29T20:31:27Z"
+    },
+    {
+      "id": "cve:CVE-2026-151086",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-151086",
+      "status": "Received",
+      "published": "2026-12-28T13:18:08.370",
+      "last_modified": "2026-12-29T20:19:15.677",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-122"
+      ],
+      "cpes": [],
+      "description": "Heap-based buffer overflow vulnerability in Apache Perl.\n\n\n\nThis issue affects Apache Perl: from 1.99_11 through 2.0.14.\n\n\n\nUsers are recommended to upgrade to version 2.0.15, which fixes the issue.",
+      "exploited": [],
+      "references": [
+        "https://lists.apache.org/thread.html/8q1ngctpm9wgx9f28tt6ntc805c5jp1v",
+        "http://www.openwall.com/lists/oss-security/2026/12/28/7"
+      ],
+      "fetched": "2026-12-29T20:31:27Z"
+    },
+    {
+      "id": "cve:CVE-2026-136273",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-136273",
+      "status": "Received",
+      "published": "2026-12-28T21:18:07.563",
+      "last_modified": "2026-12-29T20:19:11.430",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-754"
+      ],
+      "cpes": [],
+      "description": "Mojo::UserAgent versions before 9.54 for Perl accept truncated responses as complete when the connection is closed early.\n\nMojo::UserAgent is a non-blocking HTTP and WebSocket user agent.\n\nA closed connection is only reported as an error if no status line has been received. A response cut short in the headers or the body is returned without an error, even if it is shorter than its Content-Length or its last chunk is missing.\n\nAn attacker who can interrupt the connection, including one protected by TLS, can make an application use partial data as if it were complete.",
+      "exploited": [],
+      "references": [
+        "https://github.com/mojolicious/mojo/commit/e6d5a54f0eb7209b8895eb135f6428a0c21d85de.patch",
+        "https://metacpan.org/release/SRI/Mojolicious-9.54/changes"
+      ],
+      "fetched": "2026-12-29T20:31:27Z"
+    },
+    {
+      "id": "cve:CVE-2026-155617",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-155617",
+      "status": "Received",
+      "published": "2026-12-28T22:19:26.313",
+      "last_modified": "2026-12-29T20:19:17.483",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-1287"
+      ],
+      "cpes": [],
+      "description": "Template::Plugin::Dumper versions before 3.107 for Perl allow templates to run Perl with EVAL_PERL disabled via a Sortkeys code reference.\n\nTemplate::Plugin::Dumper is the plugin interface to Data::Dumper.\n\nThe plugin passes every option, Sortkeys and Freezer included, to the Data::Dumper object unchecked, and get_dump_obj returns that object to the template. Data::Dumper calls a code reference given as Sortkeys with each hash it dumps, so a template-made closure used to dump the plugin itself receives the plugin's private Template::Context.\n\nA template author can use that context to turn EVAL_PERL back on and run arbitrary Perl in the rendering process.",
+      "exploited": [],
+      "references": [
+        "https://github.com/cpan-authors/Template2/commit/a62e5c22019c69fcbfc35cf42f12390104286aef.patch",
+        "https://github.com/cpan-authors/Template2/security/advisories/GHSA-wc32-rfvm-c9q9",
+        "https://metacpan.org/release/ATOOMIC/Template-Toolkit-3.107/changes"
+      ],
+      "fetched": "2026-12-29T20:31:27Z"
+    },
+    {
       "id": "cve:CVE-2026-161211",
       "type": "cve",
       "source": "NVD",
@@ -1819,27 +2098,34 @@
       "fetched": "2026-12-29T19:31:19Z"
     },
     {
-      "id": "cve:CVE-2026-160357",
+      "id": "cve:CVE-2026-126502",
       "type": "cve",
       "source": "NVD",
-      "cve_id": "CVE-2026-160357",
+      "cve_id": "CVE-2026-126502",
       "status": "Received",
-      "published": "2026-12-28T20:19:29.793",
-      "last_modified": "2026-12-28T20:19:29.793",
+      "published": "2026-12-29T20:19:08.787",
+      "last_modified": "2026-12-29T20:19:08.787",
       "cvss": 9.3,
       "severity": "CRITICAL",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:L/SI:L/SA:L/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
       "cwe": [
-        "CWE-287",
-        "CWE-94"
+        "CWE-470"
       ],
       "cpes": [],
-      "description": "The issue involves the HCP metadata query (MQE Search) interface. The vulnerability results from the combined exploitation of an authentication bypass and the Apache Solr CoreAdmin functionality, which may allow an unauthorized party to place and execute malicious files on the affected system without presenting valid credentials. Product Security has reproduced it in its laboratory.",
+      "description": "The Omada Controller contains an arbitrary code execution vulnerability in its internal cluster-coordination service due to insufficient validation of class and method names during reflective method invocation. Successful exploitation may allow an attacker with access to the affected service to execute arbitrary code on the Controller.",
       "exploited": [],
       "references": [
-        "https://knowledge.hitachivantara.com/portal/app/portlets/results/viewsolution.jsp?solutionid=261228141630363&page=1&position=1&q=CVE-2026-160357&isfavorite=false"
+        "https://support.omadanetworks.com/en/download/software/omada-controller",
+        "https://support.omadanetworks.com/en/product/oc220/?resourceType=download",
+        "https://support.omadanetworks.com/en/product/oc300/?resourceType=download",
+        "https://support.omadanetworks.com/en/product/oc400/?resourceType=download",
+        "https://support.omadanetworks.com/us/download/software/omada-controller",
+        "https://support.omadanetworks.com/us/product/oc220/?resourceType=download",
+        "https://support.omadanetworks.com/us/product/oc300/?resourceType=download",
+        "https://support.omadanetworks.com/us/product/oc400/?resourceType=download",
+        "https://www.tp-link.com/us/support/faq/5454/"
       ],
-      "fetched": "2026-12-28T20:31:20Z"
+      "fetched": "2026-12-29T20:31:27Z"
     },
     {
       "id": "cve:CVE-2026-160777",
@@ -2064,6 +2350,32 @@
         "https://www.vulncheck.com/advisories/rasa-through-3.6.21-path-traversal-via-model-server-filename-header"
       ],
       "fetched": "2026-12-29T19:31:19Z"
+    },
+    {
+      "id": "cve:CVE-2026-161295",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-161295",
+      "status": "Received",
+      "published": "2026-12-29T20:19:18.727",
+      "last_modified": "2026-12-29T20:19:18.727",
+      "cvss": 9.2,
+      "severity": "CRITICAL",
+      "vector": "CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-257",
+        "CWE-312",
+        "CWE-798"
+      ],
+      "cpes": [],
+      "description": "Rocket Terminal Emulator Web Edition (RTE Web) and Rocket Web Deployment Manager (WDM) store a hard-coded secret service token in plaintext or in an easily recoverable format. The same token is shared across installations. An attacker can use this token (possibly with other access provided by CVE-2026-161293 or CVE-2026-161294) to gain access to administrative API routes. Fixed in 10.3.1.5.",
+      "exploited": [],
+      "references": [
+        "https://community.rocketsoftware.com/rocket-host-access-24/cve-2026-155261-rocket-te-web-rte-web-and-rocket-web-deployment-manager-wdm-security-vulnerabilities-update-36712",
+        "https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/IT/white/2026/va-26-351-01.json",
+        "https://www.cve.org/CVERecord?id=CVE-2026-161295"
+      ],
+      "fetched": "2026-12-29T20:31:27Z"
     },
     {
       "id": "cve:CVE-2026-160778",
@@ -2441,6 +2753,257 @@
       "changes": "134c704f-9b21-4f2e-91b3-4a467353bcc0 CVE Modified: added CVSS V3.1 score, SSVC"
     },
     {
+      "id": "cve:CVE-2026-146869",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-146869",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-27T19:18:09.870",
+      "last_modified": "2026-12-29T20:19:13.177",
+      "cvss": 9.1,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+      "cwe": [
+        "CWE-502"
+      ],
+      "cpes": [],
+      "description": "With CeleryExecutor, the scheduler decoded whole Celery result-backend entries written by workers instead of reading only the task state. A task running on a Celery worker, such as a Dag author's code, could overwrite its own result entry so that the scheduler ran attacker-controlled code. With a database result backend the scheduler unpickled the data. With a Redis or file result backend, Celery's exception rebuilding made the scheduler import installed modules, and in some deployments run the Dag file's code. This exposed the scheduler's JWT signing key and metadata database credentials in deployments that keep these away from workers. Users are advised to upgrade apache-airflow-providers-celery to 4.1.0 or later.",
+      "exploited": [],
+      "references": [
+        "https://github.com/apache/airflow/pull/78087",
+        "https://lists.apache.org/thread/f3qo3yrsvks4lw5oh4cb0mlhnlpw4orb"
+      ],
+      "fetched": "2026-12-29T20:31:27Z"
+    },
+    {
+      "id": "cve:CVE-2026-146871",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-146871",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-27T19:18:09.997",
+      "last_modified": "2026-12-29T20:19:13.320",
+      "cvss": 9.1,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+      "cwe": [
+        "CWE-297"
+      ],
+      "cpes": [],
+      "description": "With [celery] ssl_active enabled and a RabbitMQ (AMQP) broker, the Celery provider checked that the broker's TLS certificate chained to a trusted CA but not that it was issued for the broker's host name. A network attacker able to answer connections meant for the broker could impersonate it and receive the broker user name and password from the scheduler and Celery workers. The attacker only needed any certificate from a trusted CA, or any publicly trusted certificate when ssl_cacert was empty. The fixed version checks the host name by default, can be turned off with the new [celery] ssl_check_hostname option, and does not apply the check to semicolon-separated broker failover lists. Users are advised to upgrade apache-airflow-providers-celery to 4.1.0 or later.",
+      "exploited": [],
+      "references": [
+        "https://github.com/apache/airflow/pull/79013",
+        "https://lists.apache.org/thread/2fh3n8ht0vk5rj2ldy03pjwyk3omtchv"
+      ],
+      "fetched": "2026-12-29T20:31:27Z"
+    },
+    {
+      "id": "cve:CVE-2026-149385",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-149385",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-27T19:18:10.883",
+      "last_modified": "2026-12-29T20:19:15.150",
+      "cvss": 9.1,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+      "cwe": [
+        "CWE-22"
+      ],
+      "cpes": [],
+      "description": "The Microsoft Azure provider's GCSToAzureBlobStorageOperator and S3ToAzureBlobStorageOperator built destination blob names from source object names without rejecting `..` segments. Someone able to create objects in the source GCS or S3 bucket could make the operator write blobs outside the configured blob prefix, including into other containers the Azure connection can write to, when the operator ran. Users are advised to upgrade to apache-airflow-providers-microsoft-azure 15.6.0 or later.",
+      "exploited": [],
+      "references": [
+        "https://github.com/apache/airflow/pull/78260",
+        "https://lists.apache.org/thread/w760kk38rfrxz4zlw21g27hxxlbl45zk"
+      ],
+      "fetched": "2026-12-29T20:31:27Z"
+    },
+    {
+      "id": "cve:CVE-2026-148989",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-148989",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-27T20:19:37.790",
+      "last_modified": "2026-12-29T20:19:14.380",
+      "cvss": 9.1,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H",
+      "cwe": [
+        "CWE-455"
+      ],
+      "cpes": [],
+      "description": "Apache ActiveMQ contains a startup-ordering and error-handling flaw in its blocking SSL transport. The transport can start processing protocol commands before the initial TLS handshake completes. If the handshake subsequently fails with a Java Error, such as an OutOfMemoryError, cleanup may not stop command processing. A remote attacker able to trigger this condition could bypass TLS client-certificate authentication on connectors configured with needClientAuth=true, potentially accessing or consuming messages subject to the broker’s additional authentication and authorization controls.\n\n\n\nThis issue affects Apache ActiveMQ Client: before 5.19.13, from 6.0.0 before 6.4.1; Apache ActiveMQ Broker: before 5.19.13, from 6.0.0 before 6.4.1; Apache ActiveMQ All: before 5.19.3, from 6.0.0 before 6.4.1; Apache ActiveMQ: before 5.19.3, from 6.0.0 before 6.4.1.\n\n\n\nUsers are recommended to upgrade to version 5.19.13 or 6.4.1, which fixes the issue.",
+      "exploited": [],
+      "references": [
+        "https://lists.apache.org/thread.html/18d5jmwo6ghh68pwclvxvdh7hn3ts6mp"
+      ],
+      "fetched": "2026-12-29T20:31:27Z"
+    },
+    {
+      "id": "cve:CVE-2026-149112",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-149112",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-27T20:19:37.950",
+      "last_modified": "2026-12-29T20:19:14.547",
+      "cvss": 9.1,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+      "cwe": [
+        "CWE-252"
+      ],
+      "cpes": [],
+      "description": "Apache ActiveMQ  may accept unauthenticated clients when a broker uses LDAPLoginModule or EncryptableLDAPLoginModule with a missing or empty userSearchMatching setting. The login module ignores a failed authentication result and accepts the client-supplied username without verifying the client’s LDAP credentials. This can grant access to operations that require only an authenticated connection. The bypass does not grant LDAP groups or, by itself, bypass destination ACLs that require group membership.\n\n\n\nThis issue affects Apache ActiveMQ JAAS: before 5.19.13, from 6.0.0 before 6.4.1; Apache ActiveMQ All: before 5.19.13, from 6.0.0 before 6.4.1; Apache ActiveMQ: before 5.19.13, from 6.0.0 before 6.4.1.\n\n\n\nUsers are recommended to upgrade to version 5.19.13 or 6.4.1, which fixes the issue.",
+      "exploited": [],
+      "references": [
+        "https://lists.apache.org/thread.html/3dlfkvbkwwzq0c0q7lg5q0dhkp1cw38c"
+      ],
+      "fetched": "2026-12-29T20:31:27Z"
+    },
+    {
+      "id": "cve:CVE-2026-158212",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-158212",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-27T20:19:39.447",
+      "last_modified": "2026-12-29T20:19:18.220",
+      "cvss": 9.1,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+      "cwe": [
+        "CWE-20"
+      ],
+      "cpes": [],
+      "description": "Connection take over by connectionId in ActiveMQ Broker in Apache ActiveMQ versions before 6.4.1 and 5.19.13 on all allows an to close other client connections values via spoofing connectionIds in connection attempts. Active connectionIds must be known to the attacker.\n\n\n\n\nThis issue affects Apache ActiveMQ: before 5.19.13, from 6.4.0 before 6.4.1; Apache ActiveMQ Broker: before 5.19.13, from 6.4.0 before 6.4.1; Apache ActiveMQ All: before 5.19.13, from 6.4.0 before 6.4.1.\n\n\n\n\n\n\nUsers are recommended to upgrade to version 6.4.1 or 5.19.13, which fixes this issue.",
+      "exploited": [],
+      "references": [
+        "https://lists.apache.org/thread.html/oj2mjh3ldz91xpys7dph0rc2mt33gobk"
+      ],
+      "fetched": "2026-12-29T20:31:27Z"
+    },
+    {
+      "id": "cve:CVE-2026-128840",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-128840",
+      "status": "Received",
+      "published": "2026-12-28T11:18:07.097",
+      "last_modified": "2026-12-29T20:19:09.813",
+      "cvss": 9.1,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+      "cwe": [
+        "CWE-918"
+      ],
+      "cpes": [],
+      "description": "Server-Side request forgery (SSRF) vulnerability in Apache Answer.\n\n\n\nThis issue affects Apache Answer: through 2.0.3.\n\n\n\nAn authenticated user could configure an official notification integration to send a server-side request to an unintended destination.\n\n\n\nUsers are recommended to upgrade to version 2.0.4, which fixes the issue.",
+      "exploited": [],
+      "references": [
+        "https://lists.apache.org/thread.html/l1ovnt975m3ltkq8d0j7tvgqh0rbh6d4"
+      ],
+      "fetched": "2026-12-29T20:31:27Z"
+    },
+    {
+      "id": "cve:CVE-2026-135274",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-135274",
+      "status": "Awaiting Analysis",
+      "published": "2026-12-28T11:18:07.347",
+      "last_modified": "2026-12-29T20:19:10.907",
+      "cvss": 9.1,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-862"
+      ],
+      "cpes": [],
+      "description": "An authorization bypass in the Apache Karaf shell allows an authenticated console user holding only the viewer (and ssh) role to execute arbitrary operating system commands as the Karaf process user, write arbitrary files, and escalate privileges to \"admin\" (for example by modifying etc/users.properties).\n\n\nThis is an incomplete fix for CVE-2018-11786. SecuredSessionFactoryImpl checks the shell:.invoke (reflection) and shell:.redirect (IO redirection) ACL rules, but those entries were omitted from the shipped etc/org.apache.karaf.command.acl.shell.cfg configuration and child instance templates. Because Karaf command ACLs fail open on Specificity.NO_MATCH by default, any authenticated console user could use Gogo reflection and redirection. Additionally, shell:addCommand, shell:removeCommand, and shell:alias -p/--persist lacked ACL restrictions in the shipped shell ACL.\n\nMitigationUpgrade to Apache Karaf 4.4.14 or 4.5.1.\n\n\n\n\nAs a workaround on existing deployments, add the following entries to etc/org.apache.karaf.command.acl.shell.cfg (and any child instances):\n\n\n\n\n    \n\n  addCommand = admin\n  \n\n  removeCommand = admin\n  \n\n  alias[/.*(-p|--persist).*/] = admin\n  \n\n  alias = viewer\n  \n\n  .invoke = admin\n \n\n  .redirect = admin\n\n\n  \n    \n\n\n\n\nand comment out the unused max_colors / right-prompt reflection block in etc/shell.init.script.",
+      "exploited": [],
+      "references": [
+        "https://lists.apache.org/thread.html/y69cdmo5xb1nbdsbjx22cfhqkx88gyv4"
+      ],
+      "fetched": "2026-12-29T20:31:27Z"
+    },
+    {
+      "id": "cve:CVE-2026-135460",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-135460",
+      "status": "Received",
+      "published": "2026-12-28T14:19:22.497",
+      "last_modified": "2026-12-29T20:19:11.093",
+      "cvss": 9.1,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+      "cwe": [
+        "CWE-295"
+      ],
+      "cpes": [],
+      "description": "Improper Certificate Validation in SpkiPinningClientTlsStrategy in Apache HttpClient 5.6 through 5.6.5, and 5.7.0-alpha1 through 5.7.0-beta1, allows a server already trusted for the target host to defeat certificate pinning via an appended certificate.\n\nSpkiPinningClientTlsStrategy matched a configured SPKI pin against every certificate in the chain presented by the peer (SSLSession#getPeerCertificates()), not the certificate path actually validated by PKIX. A server already trusted for the host could append the public bytes of the pinned certificate to the chain it sends, without holding its private key, and the pin check would wrongly accept it.\n\n\n\n\nPinning is now restricted to the peer's end-entity (leaf) certificate, the only certificate the TLS handshake signature actually authenticates. This is a behavioral change: a pin configured against an intermediate or CA certificate will no longer match.\n\n\n\n\nUsers are recommended to upgrade to version 5.6.6, which fixes this issue.",
+      "exploited": [],
+      "references": [
+        "https://github.com/apache/httpcomponents-client/pull/933",
+        "https://lists.apache.org/thread.html/849nlw2m21fvdp2nx3drn0218qygb599",
+        "http://www.openwall.com/lists/oss-security/2026/12/28/11"
+      ],
+      "fetched": "2026-12-29T20:31:27Z"
+    },
+    {
+      "id": "cve:CVE-2026-110271",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-110271",
+      "status": "Received",
+      "published": "2026-12-28T21:18:07.110",
+      "last_modified": "2026-12-29T20:19:05.527",
+      "cvss": 9.1,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H",
+      "cwe": [
+        "CWE-404"
+      ],
+      "cpes": [],
+      "description": "Mojo::Server::Daemon versions before 9.51 for Perl do not emit the finish event of WebSockets when data is sent together with the handshake.\n\nMojo::Server::Daemon is a non-blocking HTTP and WebSocket server.\n\nData that arrives with the handshake request is parsed as a new HTTP request, which replaces the WebSocket as the transaction of the connection. The WebSocket is then not closed when the connection ends.\n\nA remote client can make an application that frees resources in a finish handler keep them for every such connection.",
+      "exploited": [],
+      "references": [
+        "https://github.com/mojolicious/mojo/commit/d2b9779bb0902a94017f060207cf90eac6d55798.patch",
+        "https://metacpan.org/release/SRI/Mojolicious-9.51/changes"
+      ],
+      "fetched": "2026-12-29T20:31:27Z"
+    },
+    {
+      "id": "cve:CVE-2026-155614",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-155614",
+      "status": "Received",
+      "published": "2026-12-28T22:19:26.007",
+      "last_modified": "2026-12-29T20:19:17.047",
+      "cvss": 9.1,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+      "cwe": [
+        "CWE-367"
+      ],
+      "cpes": [],
+      "description": "Template::Filters versions before 3.107 for Perl allow templates to write files outside OUTPUT_PATH via a redirect file name that changes after its check.\n\nTemplate::Filters implements the post-processing filters for template blocks, including redirect, which writes the output of a FILTER block to a file below OUTPUT_PATH.\n\nThe redirect filter rejects a file name containing ../ when the filter is created, but reads the name again only after the FILTER block has run. A name with overloaded stringification, such as a String plugin object or the error exception in a CATCH block, can be extended inside the block, so the name opened is not the name checked. INSERT and USE check and then read their names in the same way.\n\nA template author can create or overwrite any file the rendering process can write, with chosen content.",
+      "exploited": [],
+      "references": [
+        "https://github.com/cpan-authors/Template2/commit/2ead39ae185a95e500f9bc45348a675edecc678f.patch",
+        "https://github.com/cpan-authors/Template2/security/advisories/GHSA-r5r5-3w5x-x8vg",
+        "https://metacpan.org/release/ATOOMIC/Template-Toolkit-3.107/changes",
+        "https://github.com/cpan-authors/Template2/security/advisories/GHSA-r5r5-3w5x-x8vg"
+      ],
+      "fetched": "2026-12-29T20:31:27Z"
+    },
+    {
       "id": "cve:CVE-2026-161548",
       "type": "cve",
       "source": "NVD",
@@ -2717,7 +3280,7 @@
   ],
   "counts": {
     "news": 48,
-    "cve": 73,
+    "cve": 97,
     "osv": 11
   },
   "briefings": []
