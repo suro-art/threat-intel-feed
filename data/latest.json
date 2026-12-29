@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29T23:31:16Z",
+  "generated": "2026-12-29T23:46:01Z",
   "window_hours": 24,
   "news": [
     {
@@ -679,6 +679,30 @@
       "exploited": [],
       "tags": [],
       "fetched": "2026-12-29T21:31:18Z"
+    },
+    {
+      "id": "news:9a59869ea9aef365",
+      "type": "news",
+      "source": "Kevin Beaumont (Mastodon)",
+      "title": "",
+      "url": "https://cyberplace.social/@GossiTheDog/117872218971831675",
+      "published": "2026-12-29T23:35:25Z",
+      "summary": "",
+      "exploited": [],
+      "tags": [],
+      "fetched": "2026-12-29T23:46:01Z"
+    },
+    {
+      "id": "news:ad9d803f067f9dfa",
+      "type": "news",
+      "source": "Kevin Beaumont (Mastodon)",
+      "title": "The vendor advisory vs the CVE.",
+      "url": "https://cyberplace.social/@GossiTheDog/117872214632752938",
+      "published": "2026-12-29T23:34:19Z",
+      "summary": "The vendor advisory vs the CVE.",
+      "exploited": [],
+      "tags": [],
+      "fetched": "2026-12-29T23:46:01Z"
     }
   ],
   "cve": [
@@ -3760,12 +3784,41 @@
       "published": "2026-12-29T22:09:15Z",
       "url": "https://osv.dev/vulnerability/MAL-2026-22471",
       "fetched": "2026-12-29T22:31:12Z"
+    },
+    {
+      "id": "osv:GHSA-x524-jrqf-vwq6",
+      "type": "osv",
+      "source": "OSV.dev",
+      "osv_id": "GHSA-x524-jrqf-vwq6",
+      "ecosystem": "Maven",
+      "packages": [
+        "com.aayushatharva.brotli4j:all",
+        "com.aayushatharva.brotli4j:brotli4j",
+        "com.aayushatharva.brotli4j:native-linux-aarch64",
+        "com.aayushatharva.brotli4j:native-linux-armv7",
+        "com.aayushatharva.brotli4j:native-linux-ppc64le",
+        "com.aayushatharva.brotli4j:native-linux-riscv64",
+        "com.aayushatharva.brotli4j:native-linux-s390x",
+        "com.aayushatharva.brotli4j:native-linux-x86_64",
+        "com.aayushatharva.brotli4j:native-osx-aarch64",
+        "com.aayushatharva.brotli4j:native-osx-x86_64",
+        "com.aayushatharva.brotli4j:native-windows-aarch64",
+        "com.aayushatharva.brotli4j:native-windows-x86_64"
+      ],
+      "malicious": false,
+      "severity": "CRITICAL",
+      "aliases": [],
+      "title": "Brotli4j has out-of-bounds write in bundled Brotli decoder (CVE-2026-111497)",
+      "description": "### Impact Brotli4j bundles its own native build of the Brotli C library. Every release up to and including 1.23.0 ships a decoder from Brotli 1.0.9, 1.1.0 or 1.2.0. All of them contain CVE-2026-111497, an out-of-bounds write in the decoder. A crafted compressed stream can corrupt memory in the process that decodes it. Upstream rates this as critical and states it can lead to remote code execution. Any code path that decompresses untrusted data is exposed: Decoder, DirectDecompress, BrotliInputStream, BrotliDecoderChannel and DecoderJNI. Typical entry points are HTTP servers and clients that handle Content-Encoding: br through Netty or Apache HttpClient, and anything that parses untrusted files containing Brotli streams. The encoder is not affected. Patching the operating system's libbrotli does not help, because Brotli4j loads the copy bundled in the native-* jars. Java's memory safety does not help either, because the decoder runs in native code through JNI. ### Patches Fixed in Brotli4j 1.24.0, which syncs the vendored sources to Brotli 1.2.1. Upgrade brotli4j and every native-* artifact you ship to 1.24.0 or later. If you import brotli4j-bom, bump the BOM. ### Workarounds None within Brotli4j. Until you can upgrade, do not decompress Brotli data from untrusted sources. For HTTP stacks, remove br from the accepted Content-Encoding values. ### References - https://nvd.nist.gov/vuln/detail/CVE-2026-111497 - https://github.com/google/brotli/releases/tag/v1.2.1 - https://githu",
+      "published": "2026-12-29T23:20:38Z",
+      "url": "https://osv.dev/vulnerability/GHSA-x524-jrqf-vwq6",
+      "fetched": "2026-12-29T23:46:01Z"
     }
   ],
   "counts": {
-    "news": 47,
+    "news": 49,
     "cve": 125,
-    "osv": 1
+    "osv": 2
   },
   "briefings": []
 }
