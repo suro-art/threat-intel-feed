@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29T14:31:17Z",
+  "generated": "2026-12-29T14:46:03Z",
   "window_hours": 24,
   "news": [
     {
@@ -342,16 +342,19 @@
       "fetched": "2026-12-29T13:16:03Z"
     },
     {
-      "id": "news:69b5c9a8f2469525",
+      "id": "news:2f3dff4861db88da",
       "type": "news",
-      "source": "Kevin Beaumont (Mastodon)",
-      "title": "Freshdesk got essentially Artex’d, the notification is buried in their support site https:// support.freshdesk.com/support/ solutions/articl…",
-      "url": "https://cyberplace.social/@GossiTheDog/117864406114733342",
-      "published": "2026-12-28T14:28:30Z",
-      "summary": "Freshdesk got essentially Artex’d, the notification is buried in their support site https:// support.freshdesk.com/support/ solutions/articles/50000014592-freshdesk-security-notification-faq",
+      "source": "BleepingComputer",
+      "title": "Hidden Claude Code data collector used on less than 10% of users",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
+      "published": "2026-12-29T14:43:10Z",
+      "summary": "Anthropic confirmed that it removed the device-fingerprinting mechanism in Claude Desktop and is deleting all data collected during the test. [...]",
       "exploited": [],
-      "tags": [],
-      "fetched": "2026-12-28T14:31:38Z"
+      "tags": [
+        "Security",
+        "Artificial Intelligence"
+      ],
+      "fetched": "2026-12-29T14:46:03Z"
     },
     {
       "id": "news:8acc890e49f2f172",
@@ -1899,42 +1902,6 @@
       "fetched": "2026-12-28T22:31:41Z"
     },
     {
-      "id": "cve:CVE-2026-132566",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-132566",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:22:03.143",
-      "last_modified": "2026-12-28T14:24:54.947",
-      "cvss": 9.8,
-      "severity": "CRITICAL",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-787"
-      ],
-      "cpes": [
-        "microsoft:windows_10_1607",
-        "microsoft:windows_10_1809",
-        "microsoft:windows_10_21h2",
-        "microsoft:windows_10_22h2",
-        "microsoft:windows_11_24h2",
-        "microsoft:windows_11_25h2",
-        "microsoft:windows_11_26h1",
-        "microsoft:windows_11_26h2",
-        "microsoft:windows_server_2016",
-        "microsoft:windows_server_2019",
-        "microsoft:windows_server_2022",
-        "microsoft:windows_server_2025"
-      ],
-      "description": "Out-of-bounds write in Windows Kerberos allows an unauthorized attacker to execute code over a network.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132566"
-      ],
-      "fetched": "2026-12-28T14:31:38Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
-    },
-    {
       "id": "cve:CVE-2026-135353",
       "type": "cve",
       "source": "NVD",
@@ -2387,76 +2354,6 @@
         "https://www.vulncheck.com/advisories/pulumi-mcp-server-0.3.0-unauthenticated-remote-code-execution-via-http-transport"
       ],
       "fetched": "2026-12-29T14:31:17Z"
-    },
-    {
-      "id": "cve:CVE-2026-157923",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-157923",
-      "status": "Received",
-      "published": "2026-12-28T14:19:25.167",
-      "last_modified": "2026-12-28T14:19:25.167",
-      "cvss": 9.3,
-      "severity": "CRITICAL",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-89"
-      ],
-      "cpes": [],
-      "description": "Joomla Extension - templaza.com - Unauthenticated SQL injection in the Date view in TZ Portfolio+ extension 1.0.0-2.7.5 - The char request value of the site Date view was concatenated into a database query without quoting. Unauthenticated users can execute arbitrary SQL statements. The issue is fixed in version 2.7.6.",
-      "exploited": [],
-      "references": [
-        "https://github.com/templaza/tz_portfolio",
-        "https://www.templaza.com/"
-      ],
-      "fetched": "2026-12-28T14:31:38Z"
-    },
-    {
-      "id": "cve:CVE-2026-157948",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-157948",
-      "status": "Received",
-      "published": "2026-12-28T14:19:25.910",
-      "last_modified": "2026-12-28T14:19:25.910",
-      "cvss": 9.3,
-      "severity": "CRITICAL",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-89"
-      ],
-      "cpes": [],
-      "description": "Joomla Extension - templaza.com - Unauthenticated SQL injection in the Date view in TZ Portfolio extension 4.0.0-5.0.1 - The char request value of the site Date view was concatenated into a database query without quoting. Unauthenticated users can execute arbitrary SQL statements. The issue is fixed in version 5.1.0.",
-      "exploited": [],
-      "references": [
-        "https://github.com/templaza/tz_portfolio",
-        "https://www.templaza.com/"
-      ],
-      "fetched": "2026-12-28T14:31:38Z"
-    },
-    {
-      "id": "cve:CVE-2026-160819",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-160819",
-      "status": "Deferred",
-      "published": "2026-12-28T14:19:42.610",
-      "last_modified": "2026-12-28T14:19:42.723",
-      "cvss": 9.3,
-      "severity": "CRITICAL",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:L/SI:L/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-94"
-      ],
-      "cpes": [],
-      "description": "XWiki Platform is a generic wiki platform.\n\n\n\nAny user with view right on the page WikiManager.CreateWiki, which includes unauthenticated users by default, can execute arbitrary code on the server with the rights of the author of that page, through the wikiId URL parameter. This compromises the confidentiality, integrity and availability of the whole XWiki installation.\n\n\n\nThe vulnerability has been patched in XWiki 16.10.18, 17.10.9 and 18.4.0-rc-1.\n\n\n\nAs a workaround, the page WikiManager.CreateWiki can be deleted on instances that do not need to create wikis.",
-      "exploited": [],
-      "references": [
-        "https://github.com/xwiki/xwiki-platform/commit/91ae16ac4702b43bf10fef7b0fd72d80774f5fec",
-        "https://github.com/xwiki/xwiki-platform/security/advisories/GHSA-4q5f-cqm8-gc83",
-        "https://jira.xwiki.org/browse/XWIKI-24236"
-      ],
-      "fetched": "2026-12-28T14:31:38Z"
     },
     {
       "id": "cve:CVE-2026-140889",
@@ -3539,7 +3436,7 @@
   ],
   "counts": {
     "news": 115,
-    "cve": 63,
+    "cve": 59,
     "osv": 18
   },
   "briefings": []
