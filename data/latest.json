@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29T12:46:01Z",
+  "generated": "2026-12-29T13:01:30Z",
   "window_hours": 24,
   "news": [
     {
@@ -254,6 +254,56 @@
         "Security"
       ],
       "fetched": "2026-12-29T12:31:13Z"
+    },
+    {
+      "id": "news:de7af41a0586752a",
+      "type": "news",
+      "source": "The Hacker News",
+      "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
+      "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
+      "published": "2026-12-29T12:46:39Z",
+      "summary": "A flaw in the Linux kernel can let traffic from the public IPv6 internet reach an SSH service that the server's own firewall blocks, researchers at Ikotas Labs, a security research firm, demonstrated yesterday. The flaw, called BunkerBuster and tracked as CVE-2026-157642, needs its own fix, separate from an earlier IPv6 firewall bypass patched this month. The demonstration stopped at SSH's",
+      "exploited": [],
+      "tags": [],
+      "fetched": "2026-12-29T13:01:30Z"
+    },
+    {
+      "id": "news:9b064897a592f374",
+      "type": "news",
+      "source": "The Hacker News",
+      "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
+      "url": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
+      "published": "2026-12-29T12:31:15Z",
+      "summary": "Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code execution. The vulnerability, which does not have a CVE identifier, is tracked by the GitHub Security Advisories (GHSA) identifier GHSA-cj62-77f8-5j8p. It has been described as a shortcoming arising from the use of unvalidated external",
+      "exploited": [],
+      "tags": [],
+      "fetched": "2026-12-29T13:01:30Z"
+    },
+    {
+      "id": "news:be18a232f8b69f2f",
+      "type": "news",
+      "source": "The Hacker News",
+      "title": "A Defensive Framework to Mitigate Agentic Attacks",
+      "url": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
+      "published": "2026-12-29T12:15:11Z",
+      "summary": "The intrusion attack no longer needs a person Attackers now hand the whole intrusion to software. Agentic offensive frameworks give AI agents a goal and a set of ordinary hacking tools. The agents scan, try, read the result and try again, day and night, with a planner assigning each one its next job. To understand the agentic attacks, imagine an orchestra of Agents each with their expertise and",
+      "exploited": [],
+      "tags": [],
+      "fetched": "2026-12-29T13:01:30Z"
+    },
+    {
+      "id": "news:d64f7e627609de26",
+      "type": "news",
+      "source": "The Hacker News",
+      "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type and Rocket Software Flaws",
+      "url": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
+      "published": "2026-12-29T12:03:05Z",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added three security flaws impacting Six Apart Movable Type, SonicWall Secure Mobile Access 1000 (SMA 1000) series appliances, and Rocket Software Rocket Terminal Emulator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below -",
+      "exploited": [
+        "actively exploited"
+      ],
+      "tags": [],
+      "fetched": "2026-12-29T13:01:30Z"
     },
     {
       "id": "news:0dedfcf6a7e46499",
@@ -3614,7 +3664,7 @@
     }
   ],
   "counts": {
-    "news": 111,
+    "news": 115,
     "cve": 68,
     "osv": 18
   },
