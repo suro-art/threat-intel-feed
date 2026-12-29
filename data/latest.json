@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29T13:31:33Z",
+  "generated": "2026-12-29T13:46:01Z",
   "window_hours": 24,
   "news": [
     {
@@ -340,20 +340,6 @@
         "vulnerability"
       ],
       "fetched": "2026-12-29T13:16:03Z"
-    },
-    {
-      "id": "news:a10e6d78103dae6e",
-      "type": "news",
-      "source": "BleepingComputer",
-      "title": "Microsoft Teams now lets admins block custom file extensions",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/",
-      "published": "2026-12-28T13:28:56Z",
-      "summary": "Microsoft Teams now lets administrators modify the list of file extensions commonly associated with security threats to meet their company's security requirements. [...]",
-      "exploited": [],
-      "tags": [
-        "Microsoft"
-      ],
-      "fetched": "2026-12-28T13:46:01Z"
     },
     {
       "id": "news:69b5c9a8f2469525",
@@ -3045,33 +3031,6 @@
       "fetched": "2026-12-28T15:31:27Z"
     },
     {
-      "id": "cve:CVE-2026-141671",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-141671",
-      "status": "Analyzed",
-      "published": "2026-12-08T18:23:18.687",
-      "last_modified": "2026-12-28T13:32:45.747",
-      "cvss": 8.8,
-      "severity": "HIGH",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-190"
-      ],
-      "cpes": [
-        "microsoft:microsoft_365",
-        "microsoft:office_2021",
-        "microsoft:office_2024"
-      ],
-      "description": "Integer overflow or wraparound in Windows Text Shaping allows an unauthorized attacker to execute code over a network.",
-      "exploited": [],
-      "references": [
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141671"
-      ],
-      "fetched": "2026-12-28T13:46:01Z",
-      "changes": "NVD Initial Analysis: added affected products (CPE), reference tags"
-    },
-    {
       "id": "cve:CVE-2026-145723",
       "type": "cve",
       "source": "NVD",
@@ -3479,8 +3438,8 @@
     }
   ],
   "counts": {
-    "news": 116,
-    "cve": 60,
+    "news": 115,
+    "cve": 59,
     "osv": 18
   },
   "briefings": []
