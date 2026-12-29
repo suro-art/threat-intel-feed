@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29T21:16:02Z",
+  "generated": "2026-12-29T21:31:18Z",
   "window_hours": 24,
   "news": [
     {
@@ -655,6 +655,30 @@
         "Security"
       ],
       "fetched": "2026-12-29T20:45:58Z"
+    },
+    {
+      "id": "news:c1cca29129b7ccf9",
+      "type": "news",
+      "source": "Kevin Beaumont (Mastodon)",
+      "title": "There’s a similar story brewing for an executive at another company who called staff who haven’t adopted AI the “low IQ crowd”. A former exe…",
+      "url": "https://cyberplace.social/@GossiTheDog/117871719528079923",
+      "published": "2026-12-29T21:28:24Z",
+      "summary": "There’s a similar story brewing for an executive at another company who called staff who haven’t adopted AI the “low IQ crowd”. A former executive, should I say, since he’s such a genius.",
+      "exploited": [],
+      "tags": [],
+      "fetched": "2026-12-29T21:31:18Z"
+    },
+    {
+      "id": "news:849fd00a1d7fab9a",
+      "type": "news",
+      "source": "Kevin Beaumont (Mastodon)",
+      "title": "Meta AI execs calls humans “retards” who AI will replace. https://www. nytimes.com/2026/12/29/science /alexandr-wang-meta-leaked-audio.html",
+      "url": "https://cyberplace.social/@GossiTheDog/117871674027561733",
+      "published": "2026-12-29T21:16:50Z",
+      "summary": "Meta AI execs calls humans “retards” who AI will replace. https://www. nytimes.com/2026/12/29/science /alexandr-wang-meta-leaked-audio.html",
+      "exploited": [],
+      "tags": [],
+      "fetched": "2026-12-29T21:31:18Z"
     },
     {
       "id": "news:fe0500f066b85751",
@@ -1392,6 +1416,179 @@
         "https://metacpan.org/release/ATOOMIC/Template-Toolkit-3.107/changes"
       ],
       "fetched": "2026-12-29T20:31:27Z"
+    },
+    {
+      "id": "cve:CVE-2026-154397",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-154397",
+      "status": "Received",
+      "published": "2026-12-28T13:18:09.093",
+      "last_modified": "2026-12-29T21:18:40.723",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-78"
+      ],
+      "cpes": [],
+      "description": "Arbitrary shell command execution vulnerability in Apache Perl.\n\n\n\nThis issue affects Apache Perl: from 1.99_09 through 2.0.14.\n\n\n\nUsers are recommended to upgrade to version 2.0.15, which fixes the issue.",
+      "exploited": [],
+      "references": [
+        "https://lists.apache.org/thread.html/4g2c4d1v0y8pddh3vmctnzvmv71yk55y",
+        "http://www.openwall.com/lists/oss-security/2026/12/28/9"
+      ],
+      "fetched": "2026-12-29T21:31:18Z"
+    },
+    {
+      "id": "cve:CVE-2026-155567",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-155567",
+      "status": "Received",
+      "published": "2026-12-28T22:19:24.363",
+      "last_modified": "2026-12-29T21:18:41.377",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-94"
+      ],
+      "cpes": [],
+      "description": "Template::Directive versions before 3.107 for Perl allow templates to run Perl with EVAL_PERL disabled via a double-quoted string with nothing to interpolate.\n\nTemplate::Directive generates the Perl code for template directives.\n\nquoted() returns no Perl term for a double-quoted string that yields no items, such as \"$\". The operator and operand that follow are joined onto the preceding generated code, so \"$\" / '...' compiles to a Perl pattern match on the single-quoted text, and a (?{ }) block in it runs as Perl.\n\nA template author can run arbitrary Perl with the permissions of the rendering process.",
+      "exploited": [],
+      "references": [
+        "https://github.com/cpan-authors/Template2/commit/3e0c0b7d130d7aad9f2626b62e0e3b9e2c9e791a.patch",
+        "https://github.com/cpan-authors/Template2/security/advisories/GHSA-fmc3-frh9-p276",
+        "https://metacpan.org/release/ATOOMIC/Template-Toolkit-3.107/changes",
+        "https://github.com/cpan-authors/Template2/security/advisories/GHSA-fmc3-frh9-p276"
+      ],
+      "fetched": "2026-12-29T21:31:18Z"
+    },
+    {
+      "id": "cve:CVE-2026-155603",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-155603",
+      "status": "Received",
+      "published": "2026-12-28T22:19:24.800",
+      "last_modified": "2026-12-29T21:18:41.980",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-471"
+      ],
+      "cpes": [],
+      "description": "Template::Plugins versions before 3.107 for Perl allow templates to run Perl with EVAL_PERL disabled when a chained plugin provider declines a plugin.\n\nTemplate::Plugins loads plugins for the USE directive.\n\nfetch() puts the Template::Context at the front of the caller's argument list before it knows whether it can serve the request, and leaves it there when it declines. When LOAD_PLUGINS chains two providers and the first declines, the second adds the context again. The plugin then receives it in place of the template's first argument, so the template can read the private context back from the plugin.\n\nA template author can use that context to run arbitrary Perl with the permissions of the rendering process.",
+      "exploited": [],
+      "references": [
+        "https://github.com/cpan-authors/Template2/commit/8f850d97b262bda6d4299cde6858c7e7cb51fb2a.patch",
+        "https://github.com/cpan-authors/Template2/security/advisories/GHSA-jj4c-pxm7-24cw",
+        "https://metacpan.org/release/ATOOMIC/Template-Toolkit-3.107/changes",
+        "https://github.com/cpan-authors/Template2/security/advisories/GHSA-jj4c-pxm7-24cw"
+      ],
+      "fetched": "2026-12-29T21:31:18Z"
+    },
+    {
+      "id": "cve:CVE-2026-155605",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-155605",
+      "status": "Received",
+      "published": "2026-12-28T22:19:24.927",
+      "last_modified": "2026-12-29T21:18:42.127",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-706"
+      ],
+      "cpes": [],
+      "description": "Template::Provider versions before 3.107 for Perl serve a cached template from outside a per-request INCLUDE_PATH when the requested name spells its relative path.\n\nTemplate::Provider loads and compiles templates for Template Toolkit.\n\n_fetch() caches each compiled file template under its path, the INCLUDE_PATH directory joined with the name, and _fetch_path() looks a requested name up in that cache before searching the INCLUDE_PATH. With a relative directory such as tenants/alice, that cache key is also a valid template name.\n\nWhere an application reuses one Template object and picks a relative INCLUDE_PATH per request, such as per tenant, a user who controls the template name can render another tenant's templates once they are cached.",
+      "exploited": [],
+      "references": [
+        "https://github.com/cpan-authors/Template2/commit/b55f4ee1930ce73c77511355c5c1a5adcc71878e.patch",
+        "https://github.com/cpan-authors/Template2/security/advisories/GHSA-jxpg-wpfc-wgcx",
+        "https://metacpan.org/release/ATOOMIC/Template-Toolkit-3.107/changes",
+        "https://github.com/cpan-authors/Template2/security/advisories/GHSA-jxpg-wpfc-wgcx"
+      ],
+      "fetched": "2026-12-29T21:31:18Z"
+    },
+    {
+      "id": "cve:CVE-2026-155606",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-155606",
+      "status": "Received",
+      "published": "2026-12-28T22:19:25.050",
+      "last_modified": "2026-12-29T21:18:42.270",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-705"
+      ],
+      "cpes": [],
+      "description": "Template::Directive versions before 3.107 for Perl leak one request's variables into later requests when LAST or NEXT is used inside a MACRO.\n\nTemplate::Directive generates the Perl code for template directives.\n\nA MACRO body is compiled into an eval between calls that localise and restore the variable stash. A LAST, NEXT or BREAK in the body becomes a Perl loop jump that leaves the eval and the macro before the stash is restored. process() then restores only one level, so the context stays on the request's stash.\n\nLater requests on the same Template object see the earlier request's variables, such as a signed-in user's name or CSRF token, wherever they do not set them themselves.",
+      "exploited": [],
+      "references": [
+        "https://github.com/cpan-authors/Template2/commit/081b1d42476ef5dc6d6465b7eacbf545475a7517.patch",
+        "https://github.com/cpan-authors/Template2/security/advisories/GHSA-mjjc-rj22-3r9q",
+        "https://metacpan.org/release/ATOOMIC/Template-Toolkit-3.107/changes",
+        "https://github.com/cpan-authors/Template2/security/advisories/GHSA-mjjc-rj22-3r9q"
+      ],
+      "fetched": "2026-12-29T21:31:18Z"
+    },
+    {
+      "id": "cve:CVE-2026-155610",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-155610",
+      "status": "Received",
+      "published": "2026-12-28T22:19:25.590",
+      "last_modified": "2026-12-29T21:18:42.863",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-94"
+      ],
+      "cpes": [],
+      "description": "Template::Parser versions before 3.107 for Perl allow a template file name containing a line feed to run Perl with EVAL_PERL disabled.\n\nTemplate::Parser compiles template documents into Perl code.\n\nlocation() writes the template's file name unescaped into the #line comment emitted before each directive, which the default FILE_INFO option enables. A line feed in the name ends the comment, so the rest of the name is compiled as Perl. With directive debugging on, _parse() also writes the name unescaped into a single-quoted string, where a quote breaks out the same way.\n\nSomeone who can name a file that the application later renders as a template can run arbitrary Perl with the permissions of the rendering process.",
+      "exploited": [],
+      "references": [
+        "https://github.com/cpan-authors/Template2/commit/7d83b3282ba84a5091c7d8e55c8c7c2d30dde55a.patch",
+        "https://github.com/cpan-authors/Template2/security/advisories/GHSA-q69r-g675-m78m",
+        "https://metacpan.org/release/ATOOMIC/Template-Toolkit-3.107/changes",
+        "https://github.com/cpan-authors/Template2/security/advisories/GHSA-q69r-g675-m78m"
+      ],
+      "fetched": "2026-12-29T21:31:18Z"
+    },
+    {
+      "id": "cve:CVE-2026-155611",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-155611",
+      "status": "Received",
+      "published": "2026-12-28T22:19:25.697",
+      "last_modified": "2026-12-29T21:18:43.010",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-416"
+      ],
+      "cpes": [],
+      "description": "Template::VMethods versions before 3.107 for Perl allow templates to run Perl with EVAL_PERL disabled via a use after free in the list sort method.\n\nTemplate::VMethods implements the virtual methods that templates call on variables.\n\nlist.sort reads items from the caller's live list without holding a reference to them. Sorting a String plugin object runs its output filter, where template code can splice the remaining items out of the list and free them while the sort still uses them. Several other list methods and the List and URL plugins share this pattern.\n\nA template author can crash the rendering process, or place the Template::Context in a freed slot and use it to run arbitrary Perl.",
+      "exploited": [],
+      "references": [
+        "https://github.com/cpan-authors/Template2/commit/fb88a5679051400a4e33bdc79152c606794fde9d.patch",
+        "https://github.com/cpan-authors/Template2/security/advisories/GHSA-q95v-7fh4-gwqc",
+        "https://metacpan.org/release/ATOOMIC/Template-Toolkit-3.107/changes",
+        "https://github.com/cpan-authors/Template2/security/advisories/GHSA-q95v-7fh4-gwqc"
+      ],
+      "fetched": "2026-12-29T21:31:18Z"
     },
     {
       "id": "cve:CVE-2026-161211",
@@ -2144,6 +2341,107 @@
         "https://www.tp-link.com/us/support/faq/5454/"
       ],
       "fetched": "2026-12-29T20:31:27Z"
+    },
+    {
+      "id": "cve:CVE-2026-61522",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-61522",
+      "status": "Received",
+      "published": "2026-12-29T21:18:49.303",
+      "last_modified": "2026-12-29T21:18:49.303",
+      "cvss": 9.3,
+      "severity": "CRITICAL",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-693"
+      ],
+      "cpes": [],
+      "description": "cohere-terrarium through 1.0.1 contains a sandbox escape vulnerability in its Pyodide-based Python sandbox that allows attackers who can submit code for execution to run arbitrary code on the host. The ctypes module is not blocked, so sandboxed code can call ctypes.CDLL(None) to load the main program's symbol table and invoke emscripten_run_script and related functions, which execute arbitrary JavaScript in the host Node.js process. The project is no longer maintained and the repository is archived.",
+      "exploited": [],
+      "references": [
+        "https://github.com/cohere-ai/cohere-terrarium",
+        "https://www.cyera.com/research/sandcastles-not-sandboxes-how-one-architectural-flaw-exposed-seven-products",
+        "https://www.vulncheck.com/advisories/cohere-terrarium-through-1.0.1-sandbox-escape-via-unrestricted-ctypes-module"
+      ],
+      "fetched": "2026-12-29T21:31:18Z"
+    },
+    {
+      "id": "cve:CVE-2026-65691",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-65691",
+      "status": "Deferred",
+      "published": "2026-12-29T21:18:49.560",
+      "last_modified": "2026-12-29T21:18:49.733",
+      "cvss": 9.3,
+      "severity": "CRITICAL",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-470"
+      ],
+      "cpes": [],
+      "description": "Microweber CMS before 2.0.21 contains an unsafe reflection vulnerability in the /api/{all} route handled by ApiController::api() that allows unauthenticated attackers to invoke methods of arbitrary already-loaded PHP classes. The route is in the public.web middleware group with no authentication or CSRF check, and the dispatcher's class_is_already_here branch instantiates the class named in the URL path and calls the requested method with attacker-controlled request parameters without checking the api_expose allow-list that the autoload branch enforces. Attackers can call classes such as DatabaseManager to read and write the database directly, for example to create an administrator account.",
+      "exploited": [],
+      "references": [
+        "https://github.com/microweber/microweber",
+        "https://github.com/microweber/microweber/commit/e639d26e61b989b100f8b6f6bb78c0cecca79b99",
+        "https://github.com/microweber/microweber/releases/tag/v2.0.21",
+        "https://www.vulncheck.com/advisories/microweber-cms-before-2.0.21-unauthenticated-arbitrary-class-method-invocation-via-api-dispatcher"
+      ],
+      "fetched": "2026-12-29T21:31:18Z"
+    },
+    {
+      "id": "cve:CVE-2026-89014",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-89014",
+      "status": "Received",
+      "published": "2026-12-29T21:18:50.330",
+      "last_modified": "2026-12-29T21:18:50.330",
+      "cvss": 9.3,
+      "severity": "CRITICAL",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-78"
+      ],
+      "cpes": [],
+      "description": "DrayTek VigorAP 805, 905, and 962C running DrayOS5 firmware before 5.1.2 contain an unauthenticated OS command injection vulnerability in the json_proc handler of the libseeds.so web-management library. The handler builds a cp shell command from the pid request field without quoting or validation and runs it through popen() before the requested operation is dispatched, and operation 552 of /cgi-bin/webproc.cgi is exempt from the session check. Remote unauthenticated attackers can send a single crafted request to execute arbitrary commands as root.",
+      "exploited": [],
+      "references": [
+        "https://www.draytek.com/",
+        "https://www.draytek.nl/storage/DrayTek_VigorAP-805_V5.1.2_release-note.pdf",
+        "https://www.draytek.nl/storage/DrayTek_VigorAP-905_V5.1.2_release-note.pdf",
+        "https://www.draytek.nl/storage/DrayTek_VigorAP-962C_V5.1.2_release-note.pdf",
+        "https://www.vulncheck.com/advisories/draytek-vigorap-drayos5-before-5.1.2-unauthenticated-os-command-injection-via-pid-parameter"
+      ],
+      "fetched": "2026-12-29T21:31:18Z"
+    },
+    {
+      "id": "cve:CVE-2026-89015",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-89015",
+      "status": "Received",
+      "published": "2026-12-29T21:18:50.547",
+      "last_modified": "2026-12-29T21:18:50.547",
+      "cvss": 9.3,
+      "severity": "CRITICAL",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-287"
+      ],
+      "cpes": [],
+      "description": "DrayTek VigorAP 805, 905, and 962C running DrayOS5 firmware before 5.1.2 contain an authentication bypass vulnerability in /cgi-bin/webproc.cgi. Operation 552 is on the pre-authentication exception list, and a request to it with an empty body returns a success code that the web wrapper treats as a successful login, issuing a valid session cookie and CSRF token without checking any password. Remote unauthenticated attackers can obtain an administrative session to read the device configuration and secrets and change settings.",
+      "exploited": [],
+      "references": [
+        "https://www.draytek.com/",
+        "https://www.draytek.nl/storage/DrayTek_VigorAP-805_V5.1.2_release-note.pdf",
+        "https://www.draytek.nl/storage/DrayTek_VigorAP-905_V5.1.2_release-note.pdf",
+        "https://www.draytek.nl/storage/DrayTek_VigorAP-962C_V5.1.2_release-note.pdf",
+        "https://www.vulncheck.com/advisories/draytek-vigorap-drayos5-before-5.1.2-authentication-bypass-via-empty-op-552-request"
+      ],
+      "fetched": "2026-12-29T21:31:18Z"
     },
     {
       "id": "cve:CVE-2026-160777",
@@ -3022,6 +3320,56 @@
       "fetched": "2026-12-29T20:31:27Z"
     },
     {
+      "id": "cve:CVE-2026-155563",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-155563",
+      "status": "Received",
+      "published": "2026-12-28T22:19:24.150",
+      "last_modified": "2026-12-29T21:18:41.077",
+      "cvss": 9.1,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H",
+      "cwe": [
+        "CWE-915"
+      ],
+      "cpes": [],
+      "description": "Template::Stash versions before 3.107 for Perl leak one request's variables into later requests via a key in imported data that replaces the stash parent link.\n\nTemplate::Stash holds the variables of a template.\n\nThe stash keeps the link to its parent as the _PARENT member of the same hash that holds the variables, and restores that parent at the end of each process() call. update(), the import virtual method and the short FOREACH form, which imports each item, copy every key of a hash into the stash, _PARENT included.\n\nAn attacker who supplies a data record with a false _PARENT value keeps that request's stash, with its variables, as the base for later requests on the same Template object. Any other non-stash value makes every later process() call die.",
+      "exploited": [],
+      "references": [
+        "https://github.com/cpan-authors/Template2/commit/396aeabe754f485f09180baf1565855dd22e7297.patch",
+        "https://github.com/cpan-authors/Template2/security/advisories/GHSA-cjhm-389j-72rh",
+        "https://metacpan.org/release/ATOOMIC/Template-Toolkit-3.107/changes",
+        "https://github.com/cpan-authors/Template2/security/advisories/GHSA-cjhm-389j-72rh"
+      ],
+      "fetched": "2026-12-29T21:31:18Z"
+    },
+    {
+      "id": "cve:CVE-2026-155601",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-155601",
+      "status": "Received",
+      "published": "2026-12-28T22:19:24.570",
+      "last_modified": "2026-12-29T21:18:41.680",
+      "cvss": 9.1,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H",
+      "cwe": [
+        "CWE-843"
+      ],
+      "cpes": [],
+      "description": "Template::Directive versions before 3.107 for Perl let the string Template::Iterator in FOREACH data make template processing fail.\n\nTemplate::Directive generates the Perl code for template directives.\n\nThe code generated for FOREACH uses the list value as an existing iterator when UNIVERSAL::isa() reports it as a Template::Iterator. That is also true of the class name as a plain string once the class is loaded, which any earlier FOREACH does, so the string is called as an iterator object and the loop dies.\n\nAn attacker who stores the string Template::Iterator in a value that a template loops over, such as a form field, makes that page fail for every visitor until the value is removed.",
+      "exploited": [],
+      "references": [
+        "https://github.com/cpan-authors/Template2/commit/d95d879483daffd0f34c8a9124181dcb916894a0.patch",
+        "https://github.com/cpan-authors/Template2/security/advisories/GHSA-gc4q-76xh-8568",
+        "https://metacpan.org/release/ATOOMIC/Template-Toolkit-3.107/changes",
+        "https://github.com/cpan-authors/Template2/security/advisories/GHSA-gc4q-76xh-8568"
+      ],
+      "fetched": "2026-12-29T21:31:18Z"
+    },
+    {
       "id": "cve:CVE-2026-161548",
       "type": "cve",
       "source": "NVD",
@@ -3072,12 +3420,41 @@
         "https://www.joomboost.com/joomla-components/1-joomvideos.html"
       ],
       "fetched": "2026-12-29T15:31:18Z"
+    },
+    {
+      "id": "cve:CVE-2026-146879",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-146879",
+      "status": "Analyzed",
+      "published": "2026-12-18T16:18:00.943",
+      "last_modified": "2026-12-29T21:18:39.990",
+      "cvss": 6.5,
+      "severity": "MEDIUM",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N",
+      "cwe": [
+        "CWE-798"
+      ],
+      "cpes": [
+        "mitel:micollab"
+      ],
+      "description": "A use of hard-coded credentials vulnerability in the Audio, Web and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated remote attacker to gain unauthorized access to conferencing functionality due to the embedded service account credentials. A successful exploit could allow an attacker to create and schedule conferences, which may result in unauthorized use of conferencing resources and access to conference metadata. It was exploited in the wild in December 2026.",
+      "exploited": [
+        "exploited in the wild",
+        "in CISA KEV"
+      ],
+      "references": [
+        "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015",
+        "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-146879"
+      ],
+      "fetched": "2026-12-29T21:31:18Z",
+      "changes": "134c704f-9b21-4f2e-91b3-4a467353bcc0 CVE Modified: removed SSVC; added SSVC"
     }
   ],
   "osv": [],
   "counts": {
-    "news": 49,
-    "cve": 97,
+    "news": 51,
+    "cve": 111,
     "osv": 0
   },
   "briefings": []
