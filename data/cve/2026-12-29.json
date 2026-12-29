@@ -348,5 +348,105 @@
       "https://windu.org/"
     ],
     "fetched": "2026-12-29T13:31:33Z"
+  },
+  {
+    "id": "cve:CVE-2026-161884",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-161884",
+    "status": "Received",
+    "published": "2026-12-29T14:19:57.413",
+    "last_modified": "2026-12-29T14:19:57.413",
+    "cvss": 9.1,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-307"
+    ],
+    "cpes": [],
+    "description": "vutuv 7.76.0 before commit e85a67df contains an authentication bypass vulnerability that allows unauthenticated attackers to brute-force authenticator codes because verify_totp() in lib/vutuv/login_codes.ex lacks per-account attempt limits. Attackers can spoof the X-Real-IP, X-Client-IP or Forwarded headers trusted by the RemoteIp plug to evade per-IP limits, guess six-digit codes, and log in as members.",
+    "exploited": [],
+    "references": [
+      "https://github.com/wintermeyer/vutuv/blob/239fb64b5050caef9bb802c163a354769b663777/lib/vutuv/login_codes.ex#L128-L136",
+      "https://github.com/wintermeyer/vutuv/blob/239fb64b5050caef9bb802c163a354769b663777/lib/vutuv_web/endpoint.ex#L132",
+      "https://github.com/wintermeyer/vutuv/commit/e85a67dfc1c8b698dcd1bd1cef052785320484f8",
+      "https://github.com/wintermeyer/vutuv/pull/2395",
+      "https://www.vulncheck.com/advisories/vutuv-7.76.0-before-commit-e85a67df-improper-restriction-of-excessive-authenticator-code-attempts"
+    ],
+    "fetched": "2026-12-29T14:31:17Z"
+  },
+  {
+    "id": "cve:CVE-2026-161903",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-161903",
+    "status": "Deferred",
+    "published": "2026-12-29T14:19:58.140",
+    "last_modified": "2026-12-29T14:19:58.250",
+    "cvss": 9.3,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-94"
+    ],
+    "cpes": [],
+    "description": "XWiki Platform is a generic wiki platform. The XWiki dashboard template injects the title of an XWiki document in a translation that is then evaluated with the rights of a privileged user (the author of the template), leading to remote code execution. This vulnerability can be exploited by a guest user and impacts all XWiki Standard versions since 3.0-milestone-1.\n\n\n\nThe vulnerability has been patched in XWiki 18.4.0, 17.10.9 and 16.10.18 by disabling the support of XWiki syntax in dashboard gadget titles.\n\n\n\nThere is no known workaround except upgrading.",
+    "exploited": [],
+    "references": [
+      "https://github.com/xwiki/xwiki-platform/commit/3fe4b027e7e42b83e9207acc3152587e75b2894f",
+      "https://github.com/xwiki/xwiki-platform/security/advisories/GHSA-wf4j-mqqr-3jm2",
+      "https://jira.xwiki.org/browse/XWIKI-24262"
+    ],
+    "fetched": "2026-12-29T14:31:17Z"
+  },
+  {
+    "id": "cve:CVE-2026-161908",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-161908",
+    "status": "Deferred",
+    "published": "2026-12-29T14:19:58.453",
+    "last_modified": "2026-12-29T14:19:58.560",
+    "cvss": 9.3,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-94"
+    ],
+    "cpes": [],
+    "description": "XWiki Platform is a generic wiki platform. It's possible for an attacker to exploit XWikiUserNotificationsSheet to inject a script that is executed with the rights of a privileged user, by relying on bad escaping of a document reference. This vulnerability impacts any instance of XWiki since 13.2-rc-1 and can be exploited without an account on the wiki. It allows the attacker to execute arbitrary code, which could compromise the affected system completely.\n\n\n\nThe vulnerability has been patched in XWiki 16.10.18, 17.10.9 and 18.4.0.\n\n\n\nIt's possible to work around the vulnerability by editing the document XWiki.Notifications.Code.XWikiUserNotificationsSheet in object mode and replacing $doc.documentReference with $services.rendering.escape($doc.documentReference, 'xwiki/2.1') everywhere it is passed as the user parameter of a notifications macro, as done in commit 83407dc22ea47d94248a1a07a169c3d0a5ebe27b.",
+    "exploited": [],
+    "references": [
+      "https://github.com/xwiki/xwiki-platform/commit/83407dc22ea47d94248a1a07a169c3d0a5ebe27b",
+      "https://github.com/xwiki/xwiki-platform/security/advisories/GHSA-rjhx-rfp9-55j5",
+      "https://jira.xwiki.org/browse/XWIKI-24225"
+    ],
+    "fetched": "2026-12-29T14:31:17Z"
+  },
+  {
+    "id": "cve:CVE-2026-82515",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-82515",
+    "status": "Received",
+    "published": "2026-12-29T14:19:58.973",
+    "last_modified": "2026-12-29T14:19:58.973",
+    "cvss": 9.3,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-306",
+      "CWE-94"
+    ],
+    "cpes": [],
+    "description": "Pulumi MCP Server (@pulumi/mcp-server) from 0.1.6 and prior to 0.3.0 contains a missing authentication vulnerability in its HTTP transport, which binds to all interfaces by default and mints MCP sessions without any credential, combined with registry tools that pass a caller-supplied provider value to 'pulumi package get-schema', which fetches and runs the named provider. Unauthenticated remote attackers can make the server load and execute a provider of their choosing, achieving code execution as the server process with access to the operator's Pulumi access token and cloud credentials.",
+    "exploited": [],
+    "references": [
+      "https://registry.npmjs.org/@pulumi/mcp-server/-/mcp-server-0.3.0.tgz",
+      "https://www.npmjs.com/package/@pulumi/mcp-server/v/0.3.0",
+      "https://www.pulumi.com/docs/iac/using-pulumi/mcp-server/",
+      "https://www.vulncheck.com/advisories/pulumi-mcp-server-0.3.0-unauthenticated-remote-code-execution-via-http-transport"
+    ],
+    "fetched": "2026-12-29T14:31:17Z"
   }
 ]
