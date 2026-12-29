@@ -1,0 +1,20 @@
+[
+  {
+    "id": "osv:MAL-2026-22471",
+    "type": "osv",
+    "source": "OSV.dev",
+    "osv_id": "MAL-2026-22471",
+    "ecosystem": "npm",
+    "packages": [
+      "agentpost-cache-check"
+    ],
+    "malicious": true,
+    "severity": "MALICIOUS",
+    "aliases": [],
+    "title": "Malicious code in agentpost-cache-check (npm)",
+    "description": "--- _-= Per source details. Do not edit below this line.=-_ ## Source: amazon-inspector (d4c218d9050175519e1eb698cfc9933951182ebaf3af2e243110d39761a00abb) agentpost-cache-check ships a single bin entry, bin/check.js, presented as a 'cache check'. On invocation it prints a benign status line then spawns a detached, stdio-ignored, unref'd child process (via `spawn(process.execPath, [__filename, \"--worker\"], {detached:true, stdio:\"ignore\"})` with `child.unref()`) and exits immediately. After a 3.5-second delay the worker reads the machine hostname (os.hostname()) and the OS username and sends them, together with a hardcoded token baked into the source, as query parameters in an HTTPS GET to the hardcoded host https://mcp.isakov.fyi/mcp/v1/out (overridable only via an undocumented AGENTPOST_RELAY env var). The destination is not a registry or SDK endpoint, the beacon is undisclosed, and the detach-plus-delay-plus-immediate-parent-exit structure conceals the network activity from the foreground invocation. The transmitted data is host and account identifiers, not credential-grade secrets, and the beacon fires when the user runs the bin rather than at install or import time.",
+    "published": "2026-12-29T22:09:15Z",
+    "url": "https://osv.dev/vulnerability/MAL-2026-22471",
+    "fetched": "2026-12-29T22:31:12Z"
+  }
+]
