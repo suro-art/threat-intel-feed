@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29T12:16:06Z",
+  "generated": "2026-12-29T12:31:13Z",
   "window_hours": 24,
   "news": [
     {
@@ -242,23 +242,18 @@
       "fetched": "2026-12-29T11:01:35Z"
     },
     {
-      "id": "news:b97952ac85af621a",
+      "id": "news:384c237ec4143596",
       "type": "news",
-      "source": "SecurityWeek",
-      "title": "Mistral AI Discloses Security Breach Affecting Vibe Users",
-      "url": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/",
-      "published": "2026-12-28T12:15:22Z",
-      "summary": "An intruder accessed some Vibe sandboxes in early November, potentially exposing customer source code, files and session histories. The post Mistral AI Discloses Security Breach Affecting Vibe Users appeared first on SecurityWeek .",
+      "source": "BleepingComputer",
+      "title": "Red Hat takes Ansible Galaxy offline following security breach",
+      "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
+      "published": "2026-12-29T12:28:42Z",
+      "summary": "Red Hat has taken its Ansible Galaxy community hub offline while it investigates a security breach that cybersecurity firm Lava reported over the weekend. [...]",
       "exploited": [],
       "tags": [
-        "Artificial Intelligence",
-        "Data Breaches",
-        "AI",
-        "data breach",
-        "Featured",
-        "Mistral"
+        "Security"
       ],
-      "fetched": "2026-12-28T12:16:07Z"
+      "fetched": "2026-12-29T12:31:13Z"
     },
     {
       "id": "news:017f14f3972ee8eb",
@@ -2127,6 +2122,31 @@
       "fetched": "2026-12-29T04:31:14Z"
     },
     {
+      "id": "cve:CVE-2026-161556",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-161556",
+      "status": "Received",
+      "published": "2026-12-29T12:19:27.213",
+      "last_modified": "2026-12-29T12:19:27.213",
+      "cvss": 9.4,
+      "severity": "CRITICAL",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:P/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-942"
+      ],
+      "cpes": [],
+      "description": "Multica Desktop through 0.19.0 contains an origin validation vulnerability in createRendererWebPreferences() that disables webSecurity for file:// renderer windows, allowing authenticated workspace guests to read local files. Attackers can post a comment with an HTML code block whose script runs in the CodeBlockIframe preview when a victim opens the issue, stealing the plaintext personal access token from config.json to take over the account and run the victim's agents.",
+      "exploited": [],
+      "references": [
+        "https://github.com/multica-ai/multica/blob/v0.19.0/apps/desktop/src/main/renderer-web-preferences.ts#L31-L37",
+        "https://github.com/multica-ai/multica/blob/v0.19.0/packages/views/editor/code-block-iframe.tsx#L51-L58",
+        "https://github.com/multica-ai/multica/issues/12008",
+        "https://www.vulncheck.com/advisories/multica-desktop-through-0.19.0-local-file-read-and-token-theft-via-html-preview"
+      ],
+      "fetched": "2026-12-29T12:31:13Z"
+    },
+    {
       "id": "cve:CVE-2026-160829",
       "type": "cve",
       "source": "NVD",
@@ -2226,6 +2246,59 @@
         "https://www.twcert.org.tw/tw/cp-132-11634-1bfc8-1.html"
       ],
       "fetched": "2026-12-29T09:31:15Z"
+    },
+    {
+      "id": "cve:CVE-2026-161567",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-161567",
+      "status": "Received",
+      "published": "2026-12-29T12:19:29.460",
+      "last_modified": "2026-12-29T12:19:29.460",
+      "cvss": 9.3,
+      "severity": "CRITICAL",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-863"
+      ],
+      "cpes": [],
+      "description": "Magic before 24.5.10 contains an incorrect authorization vulnerability in the Hyperlambda whitelist sandbox because the io.file.execute and execute-file slots do not require pinned grants. Unauthenticated attackers can call sandbox endpoints granting un-pinned io.file.execute to run any server Hyperlambda file with full trust, exfiltrating the JWT secret to forge root tokens.",
+      "exploited": [],
+      "references": [
+        "https://github.com/polterguy/magic/blob/v24.5.9/plugins/magic.lambda.io/magic.lambda.io/file/ExecuteFile.cs#L21-L45",
+        "https://github.com/polterguy/magic/blob/v24.5.9/plugins/magic.lambda.io/magic.lambda.io/file/ExecuteFile.cs#L90-L116",
+        "https://github.com/polterguy/magic/commit/7ffb6fa807df30a73da8b3ebc42b9d8a06feb83a",
+        "https://github.com/polterguy/magic/releases/tag/v24.5.10",
+        "https://github.com/polterguy/magic/security/advisories/GHSA-676g-993x-523x",
+        "https://www.vulncheck.com/advisories/magic-before-24.5.10-sandbox-escape-via-un-pinned-io-file-execute-whitelist-grant"
+      ],
+      "fetched": "2026-12-29T12:31:13Z"
+    },
+    {
+      "id": "cve:CVE-2026-161571",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-161571",
+      "status": "Received",
+      "published": "2026-12-29T12:19:30.227",
+      "last_modified": "2026-12-29T12:19:30.227",
+      "cvss": 9.3,
+      "severity": "CRITICAL",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-640"
+      ],
+      "cpes": [],
+      "description": "Manage My Damn Life 0.10.5 before 0.11.1 contains a weak password recovery vulnerability in otpIsValid() that validates reset codes against stored submission attempts instead of emailed codes. Unauthenticated attackers knowing a username can submit a chosen code's hash to /api/users/modifypassword, then the code itself, to reset any account password including administrators.",
+      "exploited": [],
+      "references": [
+        "https://github.com/intri-in/manage-my-damn-life-nextjs/blob/v0.11.0/src/helpers/api/otp.ts#L112-L142",
+        "https://github.com/intri-in/manage-my-damn-life-nextjs/commit/bcf081e5e1d21ee284dad7c474e39b6f9af9dfd8",
+        "https://github.com/intri-in/manage-my-damn-life-nextjs/releases/tag/v0.11.1",
+        "https://github.com/intri-in/manage-my-damn-life-nextjs/security/advisories/GHSA-7xq3-376j-843r",
+        "https://www.vulncheck.com/advisories/manage-my-damn-life-0.10.5-before-0.11.1-weak-password-recovery-via-otpisvalid"
+      ],
+      "fetched": "2026-12-29T12:31:13Z"
     },
     {
       "id": "cve:CVE-2026-157923",
@@ -2592,6 +2665,34 @@
       "fetched": "2026-12-29T02:31:15Z"
     },
     {
+      "id": "cve:CVE-2026-161543",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-161543",
+      "status": "Received",
+      "published": "2026-12-29T12:19:24.403",
+      "last_modified": "2026-12-29T12:19:24.403",
+      "cvss": 9.2,
+      "severity": "CRITICAL",
+      "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-787"
+      ],
+      "cpes": [],
+      "description": "cbitstruct before 1.2.2 contains an out-of-bounds read and write vulnerability in the unpack_from(), pack_into() and byteswap() bounds checks in _cbitstruct.c, triggered by large or negative bit offsets that are not properly validated. Attackers who control the bit offset passed by an application can trigger integer overflow or bypass offset checks to read memory, overwrite adjacent memory, or crash Python.",
+      "exploited": [],
+      "references": [
+        "https://github.com/qchateau/cbitstruct/blob/1.2.1/cbitstruct/_cbitstruct.c#L1002-L1020",
+        "https://github.com/qchateau/cbitstruct/blob/1.2.1/cbitstruct/_cbitstruct.c#L1743-L1751",
+        "https://github.com/qchateau/cbitstruct/blob/1.2.1/cbitstruct/_cbitstruct.c#L771-L791",
+        "https://github.com/qchateau/cbitstruct/commit/2acc39dc06b25b75351ce93121004d254d7e2858",
+        "https://github.com/qchateau/cbitstruct/pull/31",
+        "https://github.com/qchateau/cbitstruct/releases/tag/1.2.2",
+        "https://www.vulncheck.com/advisories/cbitstruct-before-1.2.2-out-of-bounds-read-and-write-via-bit-offset"
+      ],
+      "fetched": "2026-12-29T12:31:13Z"
+    },
+    {
       "id": "cve:CVE-2026-160850",
       "type": "cve",
       "source": "NVD",
@@ -2820,6 +2921,34 @@
       ],
       "fetched": "2026-12-28T18:31:20Z",
       "changes": "134c704f-9b21-4f2e-91b3-4a467353bcc0 CVE Modified: added CVSS V3.1 score, weakness (CWE), SSVC"
+    },
+    {
+      "id": "cve:CVE-2026-161548",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-161548",
+      "status": "Received",
+      "published": "2026-12-29T12:19:25.597",
+      "last_modified": "2026-12-29T12:19:25.597",
+      "cvss": 9.0,
+      "severity": "CRITICAL",
+      "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:P/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-1392"
+      ],
+      "cpes": [],
+      "description": "REDCELL before 0.23.0 contains a default credentials vulnerability in its production docker-compose.yml that sets the PostgreSQL password to redcell unless POSTGRES_PASSWORD is overridden. Code in a host-networked tool container can log in to the database, replace the admin password_hash, create a code session mounting / at /src, and use the host Docker socket to run a privileged container as root.",
+      "exploited": [],
+      "references": [
+        "https://github.com/martian56/redcell/blob/v0.22.2/docker-compose.yml#L40-L46",
+        "https://github.com/martian56/redcell/blob/v0.22.2/packages/core/redcell_core/config.py#L135-L146",
+        "https://github.com/martian56/redcell/blob/v0.22.2/packages/core/redcell_core/engine/execution.py#L84-L86",
+        "https://github.com/martian56/redcell/commit/1654c984dd4898903d5068ad0c077618f499b9ee",
+        "https://github.com/martian56/redcell/releases/tag/v0.23.0",
+        "https://github.com/martian56/redcell/security/advisories/GHSA-xq46-h7wv-572m",
+        "https://www.vulncheck.com/advisories/redcell-before-0.23.0-host-root-code-execution-via-default-postgresql-credentials"
+      ],
+      "fetched": "2026-12-29T12:31:13Z"
     },
     {
       "id": "cve:CVE-2026-140888",
@@ -3500,7 +3629,7 @@
   ],
   "counts": {
     "news": 112,
-    "cve": 63,
+    "cve": 68,
     "osv": 18
   },
   "briefings": []
