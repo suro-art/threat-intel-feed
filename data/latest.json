@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29T11:31:14Z",
+  "generated": "2026-12-29T11:46:02Z",
   "window_hours": 24,
   "news": [
     {
@@ -2127,29 +2127,6 @@
       "fetched": "2026-12-29T04:31:14Z"
     },
     {
-      "id": "cve:CVE-2026-149663",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-149663",
-      "status": "Received",
-      "published": "2026-12-28T11:18:10.497",
-      "last_modified": "2026-12-28T11:18:10.497",
-      "cvss": 9.4,
-      "severity": "CRITICAL",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-94"
-      ],
-      "cpes": [],
-      "description": "Wing FTP Server is vulnerable to Privilege Escalation. The web panel stores its session files in Lua format and loads them with the loadfile() function without escaping their contents, so any data written into a session file is executed as code. In addition, the session folders can be renamed and replaced by local, unprivileged users. An attacker with a regular (non-admin) service account can replace a session folder and inject a command into a session file. The injected command is executed with root privileges when a logged-in user or an administrator reloads the web panel, which allows the attacker to run arbitrary commands as root on the system.\n\n\nThis issue was fixed in version 8.2.7.",
-      "exploited": [],
-      "references": [
-        "https://cert.pl/posts/2026/12/CVE-2026-149663",
-        "https://www.wftpserver.com/"
-      ],
-      "fetched": "2026-12-28T11:31:22Z"
-    },
-    {
       "id": "cve:CVE-2026-160829",
       "type": "cve",
       "source": "NVD",
@@ -3523,7 +3500,7 @@
   ],
   "counts": {
     "news": 112,
-    "cve": 64,
+    "cve": 63,
     "osv": 18
   },
   "briefings": []
