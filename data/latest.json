@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29T09:16:04Z",
+  "generated": "2026-12-29T09:31:15Z",
   "window_hours": 24,
   "news": [
     {
@@ -166,6 +166,22 @@
         "Zero-Day"
       ],
       "fetched": "2026-12-29T08:46:03Z"
+    },
+    {
+      "id": "news:f1b4936fcbbad5c8",
+      "type": "news",
+      "source": "BleepingComputer",
+      "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
+      "published": "2026-12-29T09:16:32Z",
+      "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that a recently patched SonicWall authentication bypass flaw is now being exploited in attacks and ordered federal agencies to secure their systems by Thursday. [...]",
+      "exploited": [
+        "exploited"
+      ],
+      "tags": [
+        "Security"
+      ],
+      "fetched": "2026-12-29T09:31:15Z"
     },
     {
       "id": "news:d10ac5ce3fe1f402",
@@ -2171,6 +2187,29 @@
       "fetched": "2026-12-29T02:31:15Z"
     },
     {
+      "id": "cve:CVE-2026-161469",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-161469",
+      "status": "Received",
+      "published": "2026-12-29T09:18:04.570",
+      "last_modified": "2026-12-29T09:18:04.570",
+      "cvss": 9.3,
+      "severity": "CRITICAL",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-321"
+      ],
+      "cpes": [],
+      "description": "The MeetingHub developed by HAMASTAR Technology has a Use of Hard-coded Cryptographic Key vulnerability. Unauthenticated remote attackers can use this hard-coded key to encrypt the username they intend to query and send requests to the system API to retrieve user sensitive data, such as usernames and plain text passwords.",
+      "exploited": [],
+      "references": [
+        "https://www.twcert.org.tw/en/cp-139-11635-2d6bd-2.html",
+        "https://www.twcert.org.tw/tw/cp-132-11634-1bfc8-1.html"
+      ],
+      "fetched": "2026-12-29T09:31:15Z"
+    },
+    {
       "id": "cve:CVE-2026-157923",
       "type": "cve",
       "source": "NVD",
@@ -3465,8 +3504,8 @@
     }
   ],
   "counts": {
-    "news": 109,
-    "cve": 64,
+    "news": 110,
+    "cve": 65,
     "osv": 18
   },
   "briefings": []
