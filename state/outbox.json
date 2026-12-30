@@ -27,5 +27,116 @@
       "Security"
     ],
     "fetched": "2026-12-30T13:16:01Z"
+  },
+  {
+    "id": "cve:CVE-2026-147485",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-147485",
+    "status": "Received",
+    "published": "2026-12-30T13:18:06.833",
+    "last_modified": "2026-12-30T13:18:06.833",
+    "cvss": 9.3,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-23"
+    ],
+    "cpes": [],
+    "description": "Path traversal in Alchemy Phraseanet 4.1.20 and lower allowing an authenticated remote attacker to write arbitrary file outside the intended directory and execute arbitrary code as app user by overwriting www/api.php file.",
+    "exploited": [],
+    "references": [
+      "https://advisories.orangecyberdefense.com/advisories/179",
+      "https://github.com/alchemy-fr/Phraseanet/releases/tag/4.1.21"
+    ],
+    "fetched": "2026-12-30T13:31:18Z"
+  },
+  {
+    "id": "cve:CVE-2026-159730",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-159730",
+    "status": "Deferred",
+    "published": "2026-12-30T13:18:10.703",
+    "last_modified": "2026-12-30T13:18:10.853",
+    "cvss": 9.8,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-502"
+    ],
+    "cpes": [],
+    "description": "Deserialization of Untrusted Data vulnerability in Ruben Garcia AutomatorWP automatorwp allows Object Injection.This issue affects AutomatorWP: from n/a through 6.1.7.",
+    "exploited": [],
+    "references": [
+      "https://patchstack.com/database/wordpress/plugin/automatorwp/vulnerability/wordpress-automatorwp-plugin-6-1-7-php-object-injection-vulnerability?_s_id=cve"
+    ],
+    "fetched": "2026-12-30T13:31:18Z"
+  },
+  {
+    "id": "cve:CVE-2026-159746",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-159746",
+    "status": "Deferred",
+    "published": "2026-12-30T13:18:11.097",
+    "last_modified": "2026-12-30T13:18:11.870",
+    "cvss": 9.3,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:L",
+    "cwe": [
+      "CWE-89"
+    ],
+    "cpes": [],
+    "description": "Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in WP Mailster WP Mailster wp-mailster allows SQL Injection.This issue affects WP Mailster: from n/a through 1.9.2.0.",
+    "exploited": [],
+    "references": [
+      "https://patchstack.com/database/wordpress/plugin/wp-mailster/vulnerability/wordpress-wp-mailster-plugin-1-9-2-0-sql-injection-vulnerability?_s_id=cve"
+    ],
+    "fetched": "2026-12-30T13:31:18Z"
+  },
+  {
+    "id": "cve:CVE-2026-159755",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-159755",
+    "status": "Deferred",
+    "published": "2026-12-30T13:18:12.100",
+    "last_modified": "2026-12-30T13:18:12.253",
+    "cvss": 9.8,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-266"
+    ],
+    "cpes": [],
+    "description": "Incorrect Privilege Assignment vulnerability in Dimitri Grassi Salon booking system salon-booking-system allows Privilege Escalation.This issue affects Salon booking system: from n/a through 10.33.2.",
+    "exploited": [],
+    "references": [
+      "https://patchstack.com/database/wordpress/plugin/salon-booking-system/vulnerability/wordpress-salon-booking-system-plugin-10-33-2-privilege-escalation-vulnerability?_s_id=cve"
+    ],
+    "fetched": "2026-12-30T13:31:18Z"
+  },
+  {
+    "id": "cve:CVE-2026-160019",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-160019",
+    "status": "Deferred",
+    "published": "2026-12-30T13:18:12.663",
+    "last_modified": "2026-12-30T13:18:12.817",
+    "cvss": 9.8,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-502"
+    ],
+    "cpes": [],
+    "description": "Deserialization of Untrusted Data vulnerability in Bas Elbers Invoices for WooCommerce woocommerce-pdf-invoices allows Object Injection.This issue affects Invoices for WooCommerce: from n/a through 3.2.1.",
+    "exploited": [],
+    "references": [
+      "https://patchstack.com/database/wordpress/plugin/woocommerce-pdf-invoices/vulnerability/wordpress-invoices-for-woocommerce-plugin-3-2-1-php-object-injection-vulnerability?_s_id=cve"
+    ],
+    "fetched": "2026-12-30T13:31:18Z"
   }
 ]
