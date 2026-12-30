@@ -1,1 +1,53 @@
-[]
+[
+  {
+    "id": "cve:CVE-2026-156502",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-156502",
+    "status": "Received",
+    "published": "2026-12-30T11:18:01.030",
+    "last_modified": "2026-12-30T11:18:01.030",
+    "cvss": 9.2,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:H/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-22"
+    ],
+    "cpes": [],
+    "description": "ZKTeco DL-852Q28B-LP camera is vulnerable to Path Traversal in the file-read function. An unauthenticated attacker can use traversal sequences to bypass authentication and read arbitrary files on the server.\n\n\nThis issue was fixed in version 5.0.2.1 20261216.",
+    "exploited": [],
+    "references": [
+      "https://cert.pl/en/posts/2026/12/CVE-2026-156502",
+      "https://www.zkteco.com/en/LPRCamera/DL-852Q28B-LP",
+      "https://www.zkteco.com/en/Security_Bulletinsibs/29"
+    ],
+    "fetched": "2026-12-30T11:31:13Z"
+  },
+  {
+    "id": "cve:CVE-2026-162124",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-162124",
+    "status": "Deferred",
+    "published": "2026-12-30T11:18:02.397",
+    "last_modified": "2026-12-30T11:18:02.703",
+    "cvss": 9.3,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-77",
+      "CWE-78"
+    ],
+    "cpes": [],
+    "description": "A flaw has been found in Universidad de Chile SUCHAI Flight Software up to 3.0.0.rc-2. Affected is the function tm_merge_file of the file src/system/cmdTM.c. Executing a manipulation of the argument file_name can lead to os command injection. The attack may be launched remotely. The exploit has been published and may be used. The vendor was contacted early about this disclosure but did not respond in any way.",
+    "exploited": [],
+    "references": [
+      "https://github.com/Axelioc/CVE/blob/main/SUCHAI/suchai-fsw/tm_merge_file/tm_merge_file.md",
+      "https://vuldb.com/cve/CVE-2026-162124",
+      "https://vuldb.com/submit/1140880",
+      "https://vuldb.com/vuln/467225",
+      "https://vuldb.com/vuln/467225/cti"
+    ],
+    "fetched": "2026-12-30T11:31:13Z"
+  }
+]
