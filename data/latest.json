@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30T23:16:06Z",
+  "generated": "2026-12-30T23:31:19Z",
   "window_hours": 24,
   "news": [
     {
@@ -471,6 +471,18 @@
       "exploited": [],
       "tags": [],
       "fetched": "2026-12-30T23:16:06Z"
+    },
+    {
+      "id": "news:8691c573b0143d56",
+      "type": "news",
+      "source": "Kevin Beaumont (Mastodon)",
+      "title": "This is not to say I believe LLMs and GenAI are bad. There are some use cases. There are also many cool people who work in that space, and h…",
+      "url": "https://cyberplace.social/@GossiTheDog/117877828495112522",
+      "published": "2026-12-30T23:22:00Z",
+      "summary": "This is not to say I believe LLMs and GenAI are bad. There are some use cases. There are also many cool people who work in that space, and have for decades. The efficiency - cost saving - gains marketed to businesses aren’t going to materialise. Everything has been hijacked by a bunch of guys trying to play at being God. They basically learnt how to make and monetise porn on LinkedIn.",
+      "exploited": [],
+      "tags": [],
+      "fetched": "2026-12-30T23:31:19Z"
     },
     {
       "id": "news:9a59869ea9aef365",
@@ -1089,28 +1101,6 @@
         "https://metacpan.org/release/SRI/Mojolicious-9.56/changes"
       ],
       "fetched": "2026-12-30T20:31:21Z"
-    },
-    {
-      "id": "cve:CVE-2026-155693",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-155693",
-      "status": "Deferred",
-      "published": "2026-12-29T12:19:04.793",
-      "last_modified": "2026-12-29T23:18:06.880",
-      "cvss": 9.8,
-      "severity": "CRITICAL",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-416"
-      ],
-      "cpes": [],
-      "description": "In proxygen prior to v2026.12.28.00, a use-after-free vulnerability existed in the coroutine HTTP/3 stream-codec lifecycle. A remote HTTP/3 peer could trigger callback-driven removal of a stream codec while that codec was still processing input or completing header decoding. Subsequent use of the freed codec caused invalid memory access and could terminate the affected application process.",
-      "exploited": [],
-      "references": [
-        "https://www.facebook.com/security/advisories/cve-2026-155693"
-      ],
-      "fetched": "2026-12-29T23:31:16Z"
     },
     {
       "id": "cve:CVE-2026-162355",
@@ -1870,33 +1860,6 @@
       "fetched": "2026-12-30T20:31:21Z"
     },
     {
-      "id": "cve:CVE-2026-161531",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-161531",
-      "status": "Deferred",
-      "published": "2026-12-29T23:18:09.977",
-      "last_modified": "2026-12-29T23:18:10.220",
-      "cvss": 9.3,
-      "severity": "CRITICAL",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-862",
-        "CWE-863"
-      ],
-      "cpes": [],
-      "description": "A vulnerability was determined in TRENDnet TEW-673GRU 1.00B40. The affected element is an unknown function of the component httpd HNAP handler. This manipulation causes missing authorization. Remote exploitation of the attack is possible. The exploit has been publicly disclosed and may be utilized. TRENDnet confirmed that the TEW-673GRU has been EOL since 2012 and that there is no way for them to check whether such a vulnerability exists or any method for them to patch the potential vulnerability, confirming that no fix is planned for this product. This vulnerability only affects products that are no longer supported by the maintainer.",
-      "exploited": [],
-      "references": [
-        "https://github.com/limou89/vul/blob/main/TRENDnet_TEW-673GRU_HNAP1_Authentication_Bypass.md",
-        "https://vuldb.com/cve/CVE-2026-161531",
-        "https://vuldb.com/submit/1126291",
-        "https://vuldb.com/vuln/466616",
-        "https://vuldb.com/vuln/466616/cti"
-      ],
-      "fetched": "2026-12-29T23:31:16Z"
-    },
-    {
       "id": "cve:CVE-2026-156502",
       "type": "cve",
       "source": "NVD",
@@ -2389,53 +2352,6 @@
       "fetched": "2026-12-30T21:31:17Z"
     },
     {
-      "id": "cve:CVE-2026-149136",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-149136",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-09T22:17:57.573",
-      "last_modified": "2026-12-29T23:18:06.147",
-      "cvss": 9.1,
-      "severity": "CRITICAL",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
-      "cwe": [
-        "CWE-287"
-      ],
-      "cpes": [],
-      "description": "An improper authentication vulnerability in Fortinet FortiAnalyzer 8.0.0, FortiAnalyzer 7.6.0 through 7.6.7, FortiAnalyzer 7.4.0 through 7.4.11, FortiAnalyzer 7.2.0 through 7.2.13, FortiManager 8.0.0, FortiManager 7.6.0 through 7.6.7, FortiManager 7.4.0 through 7.4.11, FortiManager 7.2.0 through 7.2.13 may allow an unauthenticated attacker to authenticate to the oftp port via crafted oftp requests.",
-      "exploited": [],
-      "references": [
-        "https://fortiguard.fortinet.com/psirt/#7577"
-      ],
-      "fetched": "2026-12-29T23:31:16Z",
-      "changes": "psirt CVE Modified: changed description; added Affected"
-    },
-    {
-      "id": "cve:CVE-2026-63468",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-63468",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-29T23:18:20.830",
-      "last_modified": "2026-12-29T23:18:21.000",
-      "cvss": 9.1,
-      "severity": "CRITICAL",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-470"
-      ],
-      "cpes": [],
-      "description": "Open Access Management (OpenAM) is an access management solution. Prior to 16.1.2, the /xacml/policies import endpoint allows a realm administrator to select Java classes through the DataType attribute of AttributeValue elements in an imported XACML policy. XACMLPrivilegeUtils.createDefaultObject() invokes Class.forName(className).newInstance() before checking the entitlement type, so static initializers and no-argument constructors execute before a later instanceof check can reject the class. The ResourceAttributeUtil resource-attribute path exposes a related sink through the same import. A class must be present on the OpenAM classpath with a no-argument constructor, and importing a crafted policy can escalate policy-administration privileges to code execution on the OpenAM host. This issue is fixed in version 16.1.2.",
-      "exploited": [],
-      "references": [
-        "https://github.com/OpenIdentityPlatform/OpenAM/commit/1f5a848402ed185ebc1614591ee69dcfdd2fd9cd",
-        "https://github.com/OpenIdentityPlatform/OpenAM/releases/tag/16.1.2",
-        "https://github.com/OpenIdentityPlatform/OpenAM/security/advisories/GHSA-f4gj-9m66-8rcx"
-      ],
-      "fetched": "2026-12-29T23:31:16Z"
-    },
-    {
       "id": "cve:CVE-2026-162357",
       "type": "cve",
       "source": "NVD",
@@ -2600,8 +2516,8 @@
     }
   ],
   "counts": {
-    "news": 36,
-    "cve": 87,
+    "news": 37,
+    "cve": 83,
     "osv": 4
   },
   "briefings": []
