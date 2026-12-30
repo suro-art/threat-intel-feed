@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30T00:15:59Z",
+  "generated": "2026-12-30T00:31:19Z",
   "window_hours": 24,
   "news": [
     {
@@ -765,6 +765,33 @@
       "description": "CAREL boss supervisors contain a use of weak credentials vulnerability that allows a remote attacker with access to the web management interface to use predictable credentials for a built-in privileged account. Successful exploitation can provide administrative access, expose supervision data, and allow changes to settings such as set points, schedules, and alarms, potentially disrupting refrigeration and HVAC supervision.",
       "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
       "fetched": "2026-12-29T18:31:15Z"
+    },
+    {
+      "id": "cve:CVE-2026-161581",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-161581",
+      "status": "Deferred",
+      "published": "2026-12-30T00:19:15.360",
+      "last_modified": "2026-12-30T00:19:15.610",
+      "cvss": 10.0,
+      "severity": "CRITICAL",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-285",
+        "CWE-863"
+      ],
+      "cpes": [],
+      "description": "A vulnerability was identified in Mercury B360G 1.0.5 Build 20241220 Rel.16619. Impacted is the function uhttpdSetPassword of the component Dms Web Management Daemon. The manipulation of the argument Password leads to incorrect authorization. Remote exploitation of the attack is possible. The vendor was contacted early about this disclosure but did not respond in any way.",
+      "exploited": [],
+      "references": [
+        "https://github.com/xiaobai718-ab/CVE-2026-161581",
+        "https://vuldb.com/cve/CVE-2026-161581",
+        "https://vuldb.com/submit/1131084",
+        "https://vuldb.com/vuln/466626",
+        "https://vuldb.com/vuln/466626/cti"
+      ],
+      "fetched": "2026-12-30T00:31:19Z"
     },
     {
       "id": "cve:CVE-2026-149378",
@@ -1970,6 +1997,63 @@
       "fetched": "2026-12-29T12:31:13Z"
     },
     {
+      "id": "cve:CVE-2023-54432",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2023-54432",
+      "status": "Received",
+      "published": "2026-12-30T00:19:13.773",
+      "last_modified": "2026-12-30T00:19:13.773",
+      "cvss": 9.3,
+      "severity": "CRITICAL",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-1394"
+      ],
+      "cpes": [],
+      "description": "PGYER CodeFever before commit 21078db contains an authentication bypass vulnerability that allows unauthenticated attackers to reset account passwords by predicting TOTP-based reset codes derived from a default salt. Attackers can compute a valid code offline from an account e-mail such as root@codefever.cn and submit it to resetPassword() to take over administrator accounts.",
+      "exploited": [],
+      "references": [
+        "https://github.com/PGYER/codefever/blob/5045eab84cfc4bf7565ed9f8b80d940fb46c2a9a/Dockerfile#L54-L57",
+        "https://github.com/PGYER/codefever/blob/5045eab84cfc4bf7565ed9f8b80d940fb46c2a9a/application/controllers/user.php#L240-L268",
+        "https://github.com/PGYER/codefever/blob/5045eab84cfc4bf7565ed9f8b80d940fb46c2a9a/application/libraries/service/Utility/TOTP.php#L7-L21",
+        "https://github.com/PGYER/codefever/blob/5045eab84cfc4bf7565ed9f8b80d940fb46c2a9a/env.template.yaml#L27-L29",
+        "https://github.com/PGYER/codefever/commit/21078db3eb0a32c872ebd1c4149b526595779733",
+        "https://github.com/PGYER/codefever/issues/135",
+        "https://github.com/PGYER/codefever/issues/242",
+        "https://github.com/PGYER/codefever/pull/240",
+        "https://www.vulncheck.com/advisories/pgyer-codefever-before-commit-21078db-account-takeover-via-predictable-password-reset-code"
+      ],
+      "fetched": "2026-12-30T00:31:19Z"
+    },
+    {
+      "id": "cve:CVE-2026-161538",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-161538",
+      "status": "Deferred",
+      "published": "2026-12-30T00:19:14.583",
+      "last_modified": "2026-12-30T00:19:14.810",
+      "cvss": 9.3,
+      "severity": "CRITICAL",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-259",
+        "CWE-798"
+      ],
+      "cpes": [],
+      "description": "A flaw has been found in Star Micronics TSP100 up to 20261202. Affected by this issue is some unknown functionality of the component Telnet Service/Web Management Interface. This manipulation causes hard-coded credentials. The attack can be initiated remotely. The exploit has been published and may be used. The vendor was contacted early about this disclosure but did not respond in any way.",
+      "exploited": [],
+      "references": [
+        "https://github.com/DavCloudz/cve/blob/main/Star%20Micronics/TSP100-default-credentials.md",
+        "https://vuldb.com/cve/CVE-2026-161538",
+        "https://vuldb.com/submit/1130813",
+        "https://vuldb.com/vuln/466622",
+        "https://vuldb.com/vuln/466622/cti"
+      ],
+      "fetched": "2026-12-30T00:31:19Z"
+    },
+    {
       "id": "cve:CVE-2026-161347",
       "type": "cve",
       "source": "NVD",
@@ -2585,50 +2669,6 @@
         "https://vuldb.com/vuln/466616/cti"
       ],
       "fetched": "2026-12-29T23:31:16Z"
-    },
-    {
-      "id": "cve:CVE-2026-160619",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-160619",
-      "status": "Received",
-      "published": "2026-12-29T00:18:45.793",
-      "last_modified": "2026-12-29T00:18:45.793",
-      "cvss": 9.2,
-      "severity": "CRITICAL",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-502"
-      ],
-      "cpes": [],
-      "description": "Under some circumstances, a PaperCut MF device integration will deserialize untrusted data.\nThis allows an unauthenticated attacker with network access and the ability to write a crafted file into a sensitive location to execute arbitrary code with the privileges of the application server.",
-      "exploited": [],
-      "references": [
-        "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/"
-      ],
-      "fetched": "2026-12-29T00:31:16Z"
-    },
-    {
-      "id": "cve:CVE-2026-160620",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-160620",
-      "status": "Received",
-      "published": "2026-12-29T00:18:45.910",
-      "last_modified": "2026-12-29T00:18:45.910",
-      "cvss": 9.2,
-      "severity": "CRITICAL",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-176"
-      ],
-      "cpes": [],
-      "description": "PaperCut MF/NG determines a user's access rights from a normalized form of their username rather than from the authenticated account. This allows an attacker to register a user, whose name normalizes to that of an administrator.",
-      "exploited": [],
-      "references": [
-        "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/"
-      ],
-      "fetched": "2026-12-29T00:31:16Z"
     },
     {
       "id": "cve:CVE-2026-161355",
@@ -3817,7 +3857,7 @@
   ],
   "counts": {
     "news": 49,
-    "cve": 125,
+    "cve": 126,
     "osv": 2
   },
   "briefings": []
