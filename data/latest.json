@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30T20:16:18Z",
+  "generated": "2026-12-30T20:31:21Z",
   "window_hours": 24,
   "news": [
     {
@@ -941,6 +941,52 @@
         "https://metacpan.org/release/SRI/Mojolicious-9.56/changes"
       ],
       "fetched": "2026-12-30T19:31:16Z"
+    },
+    {
+      "id": "cve:CVE-2026-110272",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-110272",
+      "status": "Received",
+      "published": "2026-12-30T00:19:14.227",
+      "last_modified": "2026-12-30T20:19:49.270",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-706"
+      ],
+      "cpes": [],
+      "description": "Mojo::Message::Request versions before 9.51 for Perl remove a SCRIPT_NAME prefix from PATH_INFO under CGI and PSGI even if the server has already removed it.\n\nMojo::Message::Request represents an HTTP request.\n\nAny text at the start of PATH_INFO that matches SCRIPT_NAME is removed, without requiring a separator after it. With an application mounted at /app, requests for /app/app/admin and /app/appadmin are both dispatched to the route for /admin.\n\nA remote client can bypass a path rule for /app/admin in the web server or a reverse proxy.",
+      "exploited": [],
+      "references": [
+        "https://github.com/mojolicious/mojo/commit/4321f03f6a1c60148342ce83cfc5426df813c282.patch",
+        "https://metacpan.org/release/SRI/Mojolicious-9.51/changes"
+      ],
+      "fetched": "2026-12-30T20:31:21Z"
+    },
+    {
+      "id": "cve:CVE-2026-160261",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-160261",
+      "status": "Received",
+      "published": "2026-12-30T01:18:06.220",
+      "last_modified": "2026-12-30T20:19:51.160",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-201"
+      ],
+      "cpes": [],
+      "description": "Mojo::UserAgent versions before 9.56 for Perl send proxy credentials to the target server when a proxy tunnel is reused.\n\nMojo::UserAgent is a non-blocking HTTP and WebSocket user agent.\n\nA Proxy-Authorization header is generated from the credentials in the proxy URL. It is suppressed for the request that opens the tunnel to an HTTPS server, but not for later requests sent through the same connection.\n\nA server that receives a second request on a kept-alive connection gets the user name and password of the proxy.",
+      "exploited": [],
+      "references": [
+        "https://github.com/mojolicious/mojo/commit/139a8bdb2bc06bb6b757dd86af85d0814bb28019.patch",
+        "https://metacpan.org/release/SRI/Mojolicious-9.56/changes"
+      ],
+      "fetched": "2026-12-30T20:31:21Z"
     },
     {
       "id": "cve:CVE-2026-137445",
@@ -2375,6 +2421,29 @@
       "fetched": "2026-12-30T19:31:16Z"
     },
     {
+      "id": "cve:CVE-2026-160258",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-160258",
+      "status": "Received",
+      "published": "2026-12-30T01:18:06.117",
+      "last_modified": "2026-12-30T20:19:51.000",
+      "cvss": 9.3,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:L/A:N",
+      "cwe": [
+        "CWE-201"
+      ],
+      "cpes": [],
+      "description": "Mojo::UserAgent versions before 9.56 for Perl send proxy credentials to the target of a redirect.\n\nMojo::UserAgent is a non-blocking HTTP and WebSocket user agent.\n\nThe Proxy-Authorization header generated from the proxy URL is stored in the headers of the request. When max_redirects is set, these headers are copied to the next request and Proxy-Authorization is not removed. It reaches the new server if that server is contacted over HTTPS or without the proxy.\n\nA server that answers a proxied request can redirect it to obtain the user name and password of the proxy.",
+      "exploited": [],
+      "references": [
+        "https://github.com/mojolicious/mojo/commit/139a8bdb2bc06bb6b757dd86af85d0814bb28019.patch",
+        "https://metacpan.org/release/SRI/Mojolicious-9.56/changes"
+      ],
+      "fetched": "2026-12-30T20:31:21Z"
+    },
+    {
       "id": "cve:CVE-2026-126502",
       "type": "cve",
       "source": "NVD",
@@ -3065,6 +3134,52 @@
       "fetched": "2026-12-30T19:31:16Z"
     },
     {
+      "id": "cve:CVE-2026-160253",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-160253",
+      "status": "Received",
+      "published": "2026-12-30T01:18:05.697",
+      "last_modified": "2026-12-30T20:19:50.350",
+      "cvss": 9.1,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+      "cwe": [
+        "CWE-187"
+      ],
+      "cpes": [],
+      "description": "Mojolicious versions before 9.56 for Perl route paths that only share a prefix with a mounted application to that application.\n\nMojolicious is a web framework.\n\nA partial route, the kind Mojolicious::Plugin::Mount creates, matches its prefix without requiring a separator after it. With an application mounted at /app, a request for /appadmin is dispatched to its /admin route.\n\nA remote client can bypass an access check on /app/admin in the host application or in a reverse proxy.",
+      "exploited": [],
+      "references": [
+        "https://github.com/mojolicious/mojo/commit/28711bc6f697c02254f9ae1aa2e4188085a57214.patch",
+        "https://metacpan.org/release/SRI/Mojolicious-9.56/changes"
+      ],
+      "fetched": "2026-12-30T20:31:21Z"
+    },
+    {
+      "id": "cve:CVE-2026-160256",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-160256",
+      "status": "Received",
+      "published": "2026-12-30T01:18:05.903",
+      "last_modified": "2026-12-30T20:19:50.683",
+      "cvss": 9.1,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+      "cwe": [
+        "CWE-601"
+      ],
+      "cpes": [],
+      "description": "Mojo::URL versions before 9.56 for Perl render a path that starts with two slashes as a link to another host.\n\nMojo::URL parses and generates URLs.\n\nA URL without a host is written out with its path unchanged, so the path //example.com/x becomes a reference to the host example.com. In an application with a wildcard route at the root, url_for, url_with and redirect_to for the current route produce such a URL from the request path.\n\nAn attacker can craft a link to the application whose response redirects to, or contains links and form actions for, a host the attacker chose.",
+      "exploited": [],
+      "references": [
+        "https://github.com/mojolicious/mojo/commit/28711bc6f697c02254f9ae1aa2e4188085a57214.patch",
+        "https://metacpan.org/release/SRI/Mojolicious-9.56/changes"
+      ],
+      "fetched": "2026-12-30T20:31:21Z"
+    },
+    {
       "id": "cve:CVE-2026-146869",
       "type": "cve",
       "source": "NVD",
@@ -3712,7 +3827,7 @@
   ],
   "counts": {
     "news": 28,
-    "cve": 137,
+    "cve": 142,
     "osv": 3
   },
   "briefings": []
