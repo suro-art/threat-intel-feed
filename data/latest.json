@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30T15:31:17Z",
+  "generated": "2026-12-30T15:46:01Z",
   "window_hours": 24,
   "news": [
     {
@@ -206,6 +206,56 @@
         "Security"
       ],
       "fetched": "2026-12-30T15:31:17Z"
+    },
+    {
+      "id": "news:730228ec4da37a71",
+      "type": "news",
+      "source": "The Hacker News",
+      "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+      "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+      "published": "2026-12-30T15:18:58Z",
+      "summary": "A mass exploitation campaign has targeted thousands of Citrix NetScaler endpoints using a now-patched authentication bypass vulnerability, according to new findings from SOCRadar. The activity, which took place on December 24, 2026, scanned 9,337 Citrix NetScaler endpoints located in 69 countries for CVE-2026-19490 (CVSS score: 9.3), an authentication bypass vulnerability that was patched by",
+      "exploited": [
+        "mass exploitation"
+      ],
+      "tags": [],
+      "fetched": "2026-12-30T15:46:01Z"
+    },
+    {
+      "id": "news:ba716f0bd7e73a89",
+      "type": "news",
+      "source": "The Hacker News",
+      "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+      "url": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
+      "published": "2026-12-30T15:07:26Z",
+      "summary": "UniFi has released security updates to address 10 security flaws in UniFi OS, including critical bugs that could be exploited to expose sensitive information and bypass authentication. The list of critical- and high-severity flaws is below - CVE-2026-162355 (CVSS score: 9.6) - An external control of file name or path vulnerability that could be exploited by an attacker with access to the",
+      "exploited": [],
+      "tags": [],
+      "fetched": "2026-12-30T15:46:01Z"
+    },
+    {
+      "id": "news:578f197c225050bc",
+      "type": "news",
+      "source": "Kevin Beaumont (Mastodon)",
+      "title": "yikes I have 80k followers on here i'm so sorry for my toots",
+      "url": "https://cyberplace.social/@GossiTheDog/117876007491892016",
+      "published": "2026-12-30T15:38:53Z",
+      "summary": "yikes I have 80k followers on here i'm so sorry for my toots",
+      "exploited": [],
+      "tags": [],
+      "fetched": "2026-12-30T15:46:01Z"
+    },
+    {
+      "id": "news:0958804aad4e291e",
+      "type": "news",
+      "source": "Kevin Beaumont (Mastodon)",
+      "title": "gotta up my shitposting game next year",
+      "url": "https://cyberplace.social/@GossiTheDog/117875995398907647",
+      "published": "2026-12-30T15:35:49Z",
+      "summary": "gotta up my shitposting game next year",
+      "exploited": [],
+      "tags": [],
+      "fetched": "2026-12-30T15:46:01Z"
     },
     {
       "id": "news:20719502430677a8",
@@ -1884,33 +1934,6 @@
       "fetched": "2026-12-30T09:31:33Z"
     },
     {
-      "id": "cve:CVE-2026-129497",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-129497",
-      "status": "Received",
-      "published": "2026-12-23T19:18:05.233",
-      "last_modified": "2026-12-29T15:18:07.083",
-      "cvss": 9.6,
-      "severity": "CRITICAL",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-863"
-      ],
-      "cpes": [],
-      "description": "Lemonldap::NG::Portal versions from 2.0.0 before 2.16.11, from 2.17.0 before 2.21.7, from 2.22.0 before 2.24.0 for Perl allow a Relying Party to skip the OpenID Connect and OpenID 2.0 user consent page via a confirm parameter in the authorization request.\n\nThe consent page is treated as accepted when the authorization request carries a confirm parameter, either the literal value 1 or a confirmation stamp generated in another user's session and replayed within 10 minutes. The portal then records the user's consent for all requested scopes, offline_access included, even when prompt=consent is requested, and reuses it for later logins.\n\nA Relying Party can obtain consent the user never gave. Released claims remain limited to those the administrator configured for that Relying Party. Only deployments relying on user consent are affected, typically with third-party Relying Parties.",
-      "exploited": [],
-      "references": [
-        "https://gitlab.ow2.org/lemonldap-ng/lemonldap-ng/-/issues/3822",
-        "https://gitlab.ow2.org/lemonldap-ng/lemonldap-ng/-/merge_requests/1164",
-        "https://gitlab.ow2.org/lemonldap-ng/lemonldap-ng/-/releases/v2.16.11",
-        "https://gitlab.ow2.org/lemonldap-ng/lemonldap-ng/-/releases/v2.21.7",
-        "https://gitlab.ow2.org/lemonldap-ng/lemonldap-ng/-/releases/v2.24.0"
-      ],
-      "fetched": "2026-12-29T15:31:18Z",
-      "changes": "134c704f-9b21-4f2e-91b3-4a467353bcc0 CVE Modified: added CVSS V3.1 score, SSVC"
-    },
-    {
       "id": "cve:CVE-2026-135672",
       "type": "cve",
       "source": "NVD",
@@ -2580,31 +2603,6 @@
         "https://patchstack.com/database/wordpress/plugin/wp-mailster/vulnerability/wordpress-wp-mailster-plugin-1-9-2-0-sql-injection-vulnerability?_s_id=cve"
       ],
       "fetched": "2026-12-30T13:31:18Z"
-    },
-    {
-      "id": "cve:CVE-2026-160368",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-160368",
-      "status": "Received",
-      "published": "2026-12-29T15:18:16.887",
-      "last_modified": "2026-12-29T15:18:16.887",
-      "cvss": 9.3,
-      "severity": "CRITICAL",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-89"
-      ],
-      "cpes": [],
-      "description": "Joomla Extension - joomboost.com - SQL injection in list sorting in JoomVideos extension 1.0.0-6.1.7 - The sort column of lists on the site and in the administrator was used in database queries without being limited to known columns, allowing the execution of arbitrary SQL statements. The issue is fixed in version 6.1.8.",
-      "exploited": [],
-      "references": [
-        "https://mysites.guru/blog/joomvideos-6-1-9-security-release/",
-        "https://www.joomboost.com/components-changelogs/8-joomvideos-changelog/release-1080.html",
-        "https://www.joomboost.com/components-changelogs/8-joomvideos-changelog/release-1082.html",
-        "https://www.joomboost.com/joomla-components/1-joomvideos.html"
-      ],
-      "fetched": "2026-12-29T15:31:18Z"
     },
     {
       "id": "cve:CVE-2026-155580",
@@ -3997,30 +3995,6 @@
       "fetched": "2026-12-30T09:31:33Z"
     },
     {
-      "id": "cve:CVE-2026-160370",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-160370",
-      "status": "Received",
-      "published": "2026-12-29T15:18:17.153",
-      "last_modified": "2026-12-29T15:18:17.153",
-      "cvss": 9.0,
-      "severity": "CRITICAL",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-434"
-      ],
-      "cpes": [],
-      "description": "Joomla Extension - joomboost.com - Unrestricted file upload in uploads and imports in JoomVideos extension 1.0.0-6.1.8 - Uploads and imports did not consistently check the form token, the rights of the member, the allowed file types, the file size and the quotas, allowing the upload of files of unintended types. The issue is fixed in version 6.1.9.",
-      "exploited": [],
-      "references": [
-        "https://mysites.guru/blog/joomvideos-6-1-9-security-release/",
-        "https://www.joomboost.com/components-changelogs/8-joomvideos-changelog/release-1082.html",
-        "https://www.joomboost.com/joomla-components/1-joomvideos.html"
-      ],
-      "fetched": "2026-12-29T15:31:18Z"
-    },
-    {
       "id": "cve:CVE-2026-146879",
       "type": "cve",
       "source": "NVD",
@@ -4100,8 +4074,8 @@
     }
   ],
   "counts": {
-    "news": 38,
-    "cve": 145,
+    "news": 42,
+    "cve": 142,
     "osv": 2
   },
   "briefings": []
