@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30T02:16:24Z",
+  "generated": "2026-12-30T02:31:16Z",
   "window_hours": 24,
   "news": [
     {
@@ -2054,59 +2054,6 @@
       "fetched": "2026-12-30T00:31:19Z"
     },
     {
-      "id": "cve:CVE-2026-161347",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-161347",
-      "status": "Received",
-      "published": "2026-12-29T02:25:32.563",
-      "last_modified": "2026-12-29T02:25:32.563",
-      "cvss": 9.3,
-      "severity": "CRITICAL",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-89"
-      ],
-      "cpes": [],
-      "description": "Unmark before 2026.2 contains an SQL injection vulnerability in Plain_Controller::getUserInfo() that allows unauthenticated attackers to inject SQL through the user_token parameter. Attackers can read any database data, including private bookmarks and password reset tokens, and use reset tokens to take over accounts.",
-      "exploited": [],
-      "references": [
-        "https://github.com/cdevroe/unmark/blob/2026.1/application/core/Plain_Controller.php#L256-L270",
-        "https://github.com/cdevroe/unmark/blob/2026.1/application/core/Plain_Controller.php#L352-L370",
-        "https://github.com/cdevroe/unmark/commit/ab3b5943500a26ac1a8cbb78f5942341ed5fbd7e",
-        "https://github.com/cdevroe/unmark/releases/tag/2026.2",
-        "https://www.vulncheck.com/advisories/unmark-before-2026.2-unauthenticated-sql-injection-via-user-token"
-      ],
-      "fetched": "2026-12-29T02:31:15Z"
-    },
-    {
-      "id": "cve:CVE-2026-161356",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-161356",
-      "status": "Received",
-      "published": "2026-12-29T02:25:34.437",
-      "last_modified": "2026-12-29T02:25:34.437",
-      "cvss": 9.3,
-      "severity": "CRITICAL",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-288"
-      ],
-      "cpes": [],
-      "description": "DRYTRIX TimeTracker 5.20.0 before 5.23.0 contains an authentication bypass vulnerability in the login() view of app/routes/auth.py when AUTH_METHOD is saml. Unauthenticated attackers can send POST /login with a valid username such as admin and no password to obtain an authenticated session for accounts without two-factor authentication.",
-      "exploited": [],
-      "references": [
-        "https://github.com/DRYTRIX/TimeTracker/blob/v5.22.0/app/routes/auth.py#L379-L388",
-        "https://github.com/DRYTRIX/TimeTracker/blob/v5.22.0/app/routes/auth.py#L630-L636",
-        "https://github.com/DRYTRIX/TimeTracker/blob/v5.22.0/app/utils/auth_method.py#L34-L37",
-        "https://github.com/DRYTRIX/TimeTracker/commit/c5ff0eba3b770070373bc4e57034aa13863e65b2",
-        "https://github.com/DRYTRIX/TimeTracker/releases/tag/v5.23.0",
-        "https://www.vulncheck.com/advisories/drytrix-timetracker-5.20.0-before-5.23.0-authentication-bypass-via-saml-login"
-      ],
-      "fetched": "2026-12-29T02:31:15Z"
-    },
-    {
       "id": "cve:CVE-2026-161469",
       "type": "cve",
       "source": "NVD",
@@ -2669,32 +2616,6 @@
         "https://vuldb.com/vuln/466616/cti"
       ],
       "fetched": "2026-12-29T23:31:16Z"
-    },
-    {
-      "id": "cve:CVE-2026-161355",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-161355",
-      "status": "Received",
-      "published": "2026-12-29T02:25:34.220",
-      "last_modified": "2026-12-29T02:25:34.220",
-      "cvss": 9.2,
-      "severity": "CRITICAL",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:H/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-522"
-      ],
-      "cpes": [],
-      "description": "Tunarr before 2026.12.1 contains an insufficiently protected credentials vulnerability that allows unauthenticated attackers to change a media source uri without supplying a new accessToken. Attackers can send PUT requests to /api/media-sources/:id to rebind Plex, Jellyfin or Emby sources to their server, capturing the stored access token.",
-      "exploited": [],
-      "references": [
-        "https://github.com/chrisbenincasa/tunarr/blob/v2026.12.0/server/src/api/mediaSourceApi.ts#L825-L842",
-        "https://github.com/chrisbenincasa/tunarr/blob/v2026.12.0/server/src/db/mediaSourceDB.ts#L386-L410",
-        "https://github.com/chrisbenincasa/tunarr/commit/5abe0e6c9b56e894330b494988e5f613b402a378",
-        "https://github.com/chrisbenincasa/tunarr/releases/tag/v2026.12.1",
-        "https://www.vulncheck.com/advisories/tunarr-before-2026.12.1-credential-exposure-via-media-source-uri-rebinding"
-      ],
-      "fetched": "2026-12-29T02:31:15Z"
     },
     {
       "id": "cve:CVE-2026-161543",
@@ -3857,7 +3778,7 @@
   ],
   "counts": {
     "news": 49,
-    "cve": 126,
+    "cve": 123,
     "osv": 2
   },
   "briefings": []
