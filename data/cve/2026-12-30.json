@@ -1268,5 +1268,207 @@
       "https://www.vulncheck.com/advisories/robustel-m1200-before-5.3.7-unauthenticated-os-command-injection-via-login-username"
     ],
     "fetched": "2026-12-30T17:31:23Z"
+  },
+  {
+    "id": "cve:CVE-2026-160433",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-160433",
+    "status": "Received",
+    "published": "2026-12-30T01:18:11.383",
+    "last_modified": "2026-12-30T18:19:08.277",
+    "cvss": 9.1,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+    "cwe": [
+      "CWE-706"
+    ],
+    "cpes": [],
+    "description": "Mojo::Message::Request versions from 9.51 before 9.56 for Perl remove the SCRIPT_NAME prefix twice from some request paths under CGI and PSGI.\n\nMojo::Message::Request represents an HTTP request.\n\nThe prefix is removed from PATH_INFO unless REQUEST_URI starts with SCRIPT_NAME followed by PATH_INFO. A path with additional slashes or dot segments does not pass this comparison. With an application mounted at /app, a request for /app//app/admin is dispatched to the route for /admin.\n\nA remote client can bypass a path rule for /app/admin in the web server or a reverse proxy.",
+    "exploited": [],
+    "references": [
+      "https://github.com/mojolicious/mojo/commit/f755553d10f5d9c56d4c8494b34bb6207b2b15fd.patch",
+      "https://metacpan.org/release/SRI/Mojolicious-9.56/changes"
+    ],
+    "fetched": "2026-12-30T18:31:25Z"
+  },
+  {
+    "id": "cve:CVE-2026-160434",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-160434",
+    "status": "Received",
+    "published": "2026-12-30T01:18:11.490",
+    "last_modified": "2026-12-30T18:19:09.890",
+    "cvss": 9.8,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-116"
+    ],
+    "cpes": [],
+    "description": "Mojolicious::Routes::Pattern versions before 9.56 for Perl do not escape placeholder values in generated paths.\n\nMojolicious::Routes::Pattern renders the paths that url_for generates from routes.\n\nValues are inserted into the path unchanged, including slashes and dot segments. For a route /user/:id, the value \"../admin\" gives the path /user/../admin, which clients resolve to /admin.\n\nAn attacker who controls a placeholder value can make links and redirects of an application point to a different resource.",
+    "exploited": [],
+    "references": [
+      "https://github.com/mojolicious/mojo/commit/28711bc6f697c02254f9ae1aa2e4188085a57214.patch",
+      "https://metacpan.org/release/SRI/Mojolicious-9.56/changes"
+    ],
+    "fetched": "2026-12-30T18:31:25Z"
+  },
+  {
+    "id": "cve:CVE-2026-160435",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-160435",
+    "status": "Received",
+    "published": "2026-12-30T01:18:11.600",
+    "last_modified": "2026-12-30T18:19:11.093",
+    "cvss": 9.1,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H",
+    "cwe": [
+      "CWE-1284"
+    ],
+    "cpes": [],
+    "description": "Mojo::Date versions before 9.56 for Perl accept years with more than four digits, causing later dates to be parsed incorrectly.\n\nMojo::Date parses and generates HTTP dates.\n\nparse passes the year to Time::Local, which caches a value for each month and does not distinguish years that are 65536 apart. After a date in the year 67562 has been parsed, dates in the same month of 2026 are 65536 years off until the process is restarted.\n\nA remote client can use a header such as If-Modified-Since to make date comparisons in a server process give wrong results.",
+    "exploited": [],
+    "references": [
+      "https://github.com/mojolicious/mojo/commit/50313c6f8b6d57bfc69437836de3044027269d23.patch",
+      "https://metacpan.org/release/SRI/Mojolicious-9.56/changes"
+    ],
+    "fetched": "2026-12-30T18:31:25Z"
+  },
+  {
+    "id": "cve:CVE-2026-160437",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-160437",
+    "status": "Received",
+    "published": "2026-12-30T01:18:11.833",
+    "last_modified": "2026-12-30T18:19:13.350",
+    "cvss": 9.1,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H",
+    "cwe": [
+      "CWE-158"
+    ],
+    "cpes": [],
+    "description": "Mojo::UserAgent versions before 9.56 for Perl send cookies to the wrong host for URLs with a null character in the host name.\n\nMojo::UserAgent is a non-blocking HTTP and WebSocket user agent.\n\nThe host name is not checked for null characters. The cookie jar compares the whole name, while the connection is made to the part before the null character. For \"192.0.2.1%00.example.com\" the cookies for example.com are sent to 192.0.2.1.\n\nAn attacker who controls a URL or a redirect that the user agent follows can read cookies stored for another domain.",
+    "exploited": [],
+    "references": [
+      "https://github.com/mojolicious/mojo/commit/139a8bdb2bc06bb6b757dd86af85d0814bb28019.patch",
+      "https://metacpan.org/release/SRI/Mojolicious-9.56/changes"
+    ],
+    "fetched": "2026-12-30T18:31:25Z"
+  },
+  {
+    "id": "cve:CVE-2026-160443",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-160443",
+    "status": "Received",
+    "published": "2026-12-30T01:18:12.783",
+    "last_modified": "2026-12-30T18:19:21.223",
+    "cvss": 9.8,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-770"
+    ],
+    "cpes": [],
+    "description": "Mojolicious::Plugin::DefaultHelpers versions from 8.18 before 9.56 for Perl buffer whole backend responses in memory for HEAD requests in the proxy helpers.\n\nMojolicious::Plugin::DefaultHelpers provides the default helpers of Mojolicious, including proxy->get_p, proxy->post_p and proxy->start_p, which forward a request to a backend server.\n\nThe helpers copy the data they receive from the backend to the response for the client. The body of a response to a HEAD request is never sent, so the data stays in memory.\n\nA remote client can exhaust the memory of an application that forwards large resources by sending HEAD requests.",
+    "exploited": [],
+    "references": [
+      "https://github.com/mojolicious/mojo/commit/139a8bdb2bc06bb6b757dd86af85d0814bb28019.patch",
+      "https://metacpan.org/release/SRI/Mojolicious-9.56/changes"
+    ],
+    "fetched": "2026-12-30T18:31:25Z"
+  },
+  {
+    "id": "cve:CVE-2026-162631",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-162631",
+    "status": "Received",
+    "published": "2026-12-30T18:19:39.847",
+    "last_modified": "2026-12-30T18:19:39.847",
+    "cvss": 9.8,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-121",
+      "CWE-191",
+      "CWE-787"
+    ],
+    "cpes": [],
+    "description": "eProsima Fast DDS is a C++ implementation of the DDS (Data Distribution Service) standard of the OMG (Object Management Group). Prior to 2.6.13, 2.14.8, 3.2.6, and 3.6.3, a remote unauthenticated sender can include a malformed EDS_* static endpoint property in an SPDP DATA(p) participant announcement when Static Endpoint Discovery is enabled. EDPStaticProperty::fromProperty parses an unbounded number of dot-separated integer segments into a four-byte entity ID, and an unsigned index underflow permits attacker-controlled writes beyond that stack buffer, causing a crash and potentially code execution. This issue is fixed in versions 2.6.13, 2.14.8, 3.2.6, and 3.6.3.",
+    "exploited": [],
+    "references": [
+      "https://github.com/eProsima/Fast-DDS/commit/0dfa6320b88ba530e5b22f71b5f76931b1517129",
+      "https://github.com/eProsima/Fast-DDS/commit/65010b234f171a837d0850e201e6406aee5462c0",
+      "https://github.com/eProsima/Fast-DDS/commit/78dee2529fbc5e6c8495ce9724ca404158a2eff0",
+      "https://github.com/eProsima/Fast-DDS/commit/cc068e944925e524ec4ac9aa7a4336b9f18e1b33",
+      "https://github.com/eProsima/Fast-DDS/releases/tag/v2.14.8",
+      "https://github.com/eProsima/Fast-DDS/releases/tag/v2.6.13",
+      "https://github.com/eProsima/Fast-DDS/releases/tag/v3.2.6",
+      "https://github.com/eProsima/Fast-DDS/releases/tag/v3.6.3",
+      "https://github.com/eProsima/Fast-DDS/security/advisories/GHSA-f5r5-m785-f5wg"
+    ],
+    "fetched": "2026-12-30T18:31:25Z"
+  },
+  {
+    "id": "cve:CVE-2026-162644",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-162644",
+    "status": "Received",
+    "published": "2026-12-30T18:19:40.497",
+    "last_modified": "2026-12-30T18:19:40.497",
+    "cvss": 9.3,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-122",
+      "CWE-787"
+    ],
+    "cpes": [],
+    "description": "eProsima Fast DDS is a C++ implementation of the DDS (Data Distribution Service) standard of the OMG (Object Management Group). Prior to 2.6.13, 2.14.8, 3.2.6, and 3.6.3, an unauthenticated sender can provide a one-to-three-byte DATA_FRAG single-fragment sample. CacheChange_t::calculate_required_fragmented_payload_size allocates only the payload length, while setFragmentSize unconditionally writes a four-byte fragment index into that buffer, causing an out-of-bounds heap write and possible process termination. This issue is fixed in versions 2.6.13, 2.14.8, 3.2.6, and 3.6.3.",
+    "exploited": [],
+    "references": [
+      "https://github.com/eProsima/Fast-DDS/commit/1eb667d95f6fb6d9bc043794e0d276ad88060e8d",
+      "https://github.com/eProsima/Fast-DDS/commit/4282bbbbd1392d64ea61513d9c0aac57bd1102ba",
+      "https://github.com/eProsima/Fast-DDS/commit/59afd9d1e14c17798376e6c5e72f0c7d14e455a4",
+      "https://github.com/eProsima/Fast-DDS/commit/e1c701d529a0f0864be58d89b1eb35267f9fdc95",
+      "https://github.com/eProsima/Fast-DDS/releases/tag/v2.14.8",
+      "https://github.com/eProsima/Fast-DDS/releases/tag/v2.6.13",
+      "https://github.com/eProsima/Fast-DDS/releases/tag/v3.2.6",
+      "https://github.com/eProsima/Fast-DDS/releases/tag/v3.6.3",
+      "https://github.com/eProsima/Fast-DDS/security/advisories/GHSA-f5r6-qvhq-mx93"
+    ],
+    "fetched": "2026-12-30T18:31:25Z"
+  },
+  {
+    "id": "cve:CVE-2026-82030",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-82030",
+    "status": "Received",
+    "published": "2026-12-30T18:19:44.377",
+    "last_modified": "2026-12-30T18:19:44.377",
+    "cvss": 9.1,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-308"
+    ],
+    "cpes": [],
+    "description": "Invoice Ninja through 5.14.3 contains a two-factor authentication bypass vulnerability in the OAuth login endpoint POST /api/v1/oauth_login. The password login calls verifyTwoFactor() before returning an API token, but the Google, Microsoft, and Apple sign-in paths in existingOauthUser(), handleGoogleOauth(), and loginOrCreateFromSocialite() log the user in and return an API token without checking whether the account has two-factor authentication enabled. Attackers who obtain a valid sign-in token for the victim's linked Google, Microsoft, or Apple identity can log in without the one-time password and gain full access to the victim's Invoice Ninja account.",
+    "exploited": [],
+    "references": [
+      "https://gist.github.com/mtholmquist/d1d92cf9a8de21fc960b0e0d3ed35e76",
+      "https://github.com/invoiceninja/invoiceninja",
+      "https://www.vulncheck.com/advisories/invoice-ninja-through-5.14.3-two-factor-authentication-bypass-via-oauth-login"
+    ],
+    "fetched": "2026-12-30T18:31:25Z"
   }
 ]
