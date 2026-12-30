@@ -498,5 +498,25 @@
       "https://www.vulncheck.com/advisories/aralez-before-0.96.2-incorrect-authorization-via-forward-auth-x-forwarded-uri"
     ],
     "fetched": "2026-12-30T19:31:16Z"
+  },
+  {
+    "id": "osv:GHSA-rc5x-vh5v-473f",
+    "type": "osv",
+    "source": "OSV.dev",
+    "osv_id": "GHSA-rc5x-vh5v-473f",
+    "ecosystem": "Packagist",
+    "packages": [
+      "wwbn/avideo"
+    ],
+    "malicious": false,
+    "severity": "CRITICAL",
+    "aliases": [
+      "CVE-2026-64625"
+    ],
+    "title": "AVideo has an incomplete fix for CVE-2026-45578: `execAsync()` re-wrapping in `sh -c \"…\"`",
+    "description": "# Responsible-disclosure draft — AVideo **Title:** Incomplete fix for CVE-2026-45578: `execAsync()` re-wrapping in `sh -c \"…\"` re-enables OS command injection via `$()`/backtick despite `escapeshellarg()` **Summary** The remediation for CVE-2026-45578 (GHSA-xw67-cg5f-4m2r) replaced unsafe single-quote interpolation in `plugin/Live/on_publish.php` with `escapeshellarg()` per token — the primitive the advisory recommended and that the project already uses in ~137 places. However, the patched code forwards the assembled command to the shared helper `execAsync()` (`objects/functionsExec.php`), which re-embeds the whole string inside an **outer double-quoted** `sh -c`: ```php $command = addcslashes($command, '\"'); // escapes only \" $cmd = \"nohup sh -c \\\"$command & echo \\\\$!\\\" > /dev/null 2>&1 &\"; exec($cmd); ``` Inside those double quotes, `$( … )` command substitution and backticks remain active even when the value is wrapped in `escapeshellarg()`'s single quotes, and `addcslashes($command,'\"')` does not neutralise `$` or `` ` ``. A value carrying a `$( … )` payload therefore executes arbitrary commands — same sink, same impact as the original CVE. This affects every `execAsync()` caller that forwards attacker-influenced data protected only by `escapeshellarg()`. The standalone FFmpeg path (`sanitizeFFmpegCommand()`) is the lone predecessor that strips `$()`/`` ` ``, and is not affected. **Proof (benign)** Running the unmodified upstream `execAsync()` with a command built exactly",
+    "published": "2026-12-30T19:18:29Z",
+    "url": "https://osv.dev/vulnerability/GHSA-rc5x-vh5v-473f",
+    "fetched": "2026-12-30T19:46:18Z"
   }
 ]

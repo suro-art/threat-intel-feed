@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30T19:31:16Z",
+  "generated": "2026-12-30T19:46:18Z",
   "window_hours": 24,
   "news": [
     {
@@ -301,20 +301,6 @@
         "vulnerability"
       ],
       "fetched": "2026-12-30T17:46:03Z"
-    },
-    {
-      "id": "news:eaf74871c5d0baa0",
-      "type": "news",
-      "source": "BleepingComputer",
-      "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
-      "published": "2026-12-29T19:17:32Z",
-      "summary": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]",
-      "exploited": [],
-      "tags": [
-        "Security"
-      ],
-      "fetched": "2026-12-29T19:31:19Z"
     },
     {
       "id": "news:4366badecf792280",
@@ -929,146 +915,6 @@
         "https://metacpan.org/release/SRI/Mojolicious-9.56/changes"
       ],
       "fetched": "2026-12-30T19:31:16Z"
-    },
-    {
-      "id": "cve:CVE-2026-110722",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-110722",
-      "status": "Received",
-      "published": "2026-12-23T21:18:37.127",
-      "last_modified": "2026-12-29T19:20:28.620",
-      "cvss": 9.8,
-      "severity": "CRITICAL",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-863"
-      ],
-      "cpes": [],
-      "description": "When an unauthenticated attacker sends an MQTT CONNECT packet with a known subscriber's client ID and fails authentication, the broker inadvertently removes the subscriber's persistent subscription state, forcing the subscriber to re-subscribe when it reconnects.\n\nThis issue affects Apache Artemis: from 2.50.0 through 2.57.0; Apache ActiveMQ Artemis: from 2.24.0 through 2.44.0.\n\nUsers are recommended to upgrade to version 2.58.0, which fixes the issue.",
-      "exploited": [],
-      "references": [
-        "https://lists.apache.org/thread.html/q3sqot2cqfo8jzf4fxg5frgjnm2zkjkf"
-      ],
-      "fetched": "2026-12-29T19:31:19Z",
-      "changes": "134c704f-9b21-4f2e-91b3-4a467353bcc0 CVE Modified: added CVSS V3.1 score, SSVC"
-    },
-    {
-      "id": "cve:CVE-2026-146782",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-146782",
-      "status": "Received",
-      "published": "2026-12-23T21:18:40.303",
-      "last_modified": "2026-12-29T19:25:32.227",
-      "cvss": 9.8,
-      "severity": "CRITICAL",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-93"
-      ],
-      "cpes": [],
-      "description": "Improper neutralization of CRLF sequences ('CRLF injection') vulnerability in Apache Beam Java SDK ElasticsearchIO (org.apache.beam:beam-sdks-java-io-elasticsearch).\n\n\nThis issue affects Apache Beam Java SDK ElasticsearchIO: from 0.5.0 before 2.79.0.\n\n\nIn affected versions, `ElasticsearchIO.write()` and `ElasticsearchIO.docToBulk()` interpolate input elements directly into Elasticsearch newline-delimited `_bulk` API requests and JSON action wrappers without validating that each element is a single JSON object or neutralizing raw line breaks. In pipelines that forward untrusted, unvalidated strings (for example, from messaging queues or external inputs) and without compact JSON re-serialization or line splitting to `ElasticsearchIO`, an attacker who controls input elements can inject arbitrary `_bulk` actions (such as cross-index `delete`, `index`, or `update` requests, including inline Painless scripts if enabled on the cluster) or break out of JSON wrappers on partial-update and scripted-upsert paths, within the permissions of the Elasticsearch credentials configured for the pipeline.\n\n\nThis vulnerability affects only the write transforms (`ElasticsearchIO.write()` and `ElasticsearchIO.docToBulk()`) in the Java SDK ElasticsearchIO connector artifact (`org.apache.beam:beam-sdks-java-io-elasticsearch`). Pipelines that only use `ElasticsearchIO.read()` are not affected. Apache Beam pipelines and deployments that do not use `org.apache.beam:beam-sdks-java-io-elasticsearch` — including other Beam Java SDK modules and I/O connectors, as well as the other SDKs — are not affected.\n\n\nUsers are recommended to upgrade `org.apache.beam:beam-sdks-java-io-elasticsearch` to Apache Beam version 2.79.0, which validates every input element as a single JSON object with no trailing tokens, compacts valid multi-line JSON objects onto a single line, and adds `ErrorHandler` support via `withErrorHandler(...)`.\n\n\nMitigation:\n\n\nUpgrade `org.apache.beam:beam-sdks-java-io-elasticsearch` to version 2.79.0 or later.\n\n\nIf an immediate upgrade is not possible, validate and serialize each input element as a compact (single-line) RFC 8259 JSON object with no trailing tokens before passing it to `ElasticsearchIO.write()` or `ElasticsearchIO.docToBulk()`, and restrict the Elasticsearch credentials used by the pipeline to least-privilege index permissions.",
-      "exploited": [],
-      "references": [
-        "https://lists.apache.org/thread.html/q8r567b457jwpokdv58fmf1jwj1lwnmo",
-        "http://www.openwall.com/lists/oss-security/2026/12/23/11"
-      ],
-      "fetched": "2026-12-29T19:31:19Z",
-      "changes": "134c704f-9b21-4f2e-91b3-4a467353bcc0 CVE Modified: added CVSS V3.1 score, SSVC"
-    },
-    {
-      "id": "cve:CVE-2026-149380",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-149380",
-      "status": "Received",
-      "published": "2026-12-24T01:18:03.690",
-      "last_modified": "2026-12-29T19:25:34.057",
-      "cvss": 9.8,
-      "severity": "CRITICAL",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-1286",
-        "CWE-1289"
-      ],
-      "cpes": [],
-      "description": "JSON::Schema::Validate versions before 0.9.3 for Perl accept non-ASCII digits in the ipv4 format and out-of-range octets in IPv6 addresses with an embedded IPv4 address.\n\nJSON::Schema::Validate is a JSON Schema validator.\n\nThe ipv4 format installed by register_builtin_formats matches octets with \\d, which matches any Unicode decimal digit in a decoded JSON string, so an address written in Arabic-Indic digits passes. The ipv6 format checks an embedded IPv4 address only for one to three digits per octet, so ::ffff:999.999.999.999 passes.\n\nAn application that relies on these formats before using the value in an allow-list or address lookup receives a value that converts to a different address or to none.",
-      "exploited": [],
-      "references": [
-        "https://metacpan.org/release/JDEGUEST/JSON-Schema-Validate-v0.9.3/changes"
-      ],
-      "fetched": "2026-12-29T19:31:19Z",
-      "changes": "134c704f-9b21-4f2e-91b3-4a467353bcc0 CVE Modified: added CVSS V3.1 score, SSVC"
-    },
-    {
-      "id": "cve:CVE-2026-160349",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-160349",
-      "status": "Received",
-      "published": "2026-12-26T22:18:35.183",
-      "last_modified": "2026-12-29T19:25:44.047",
-      "cvss": 9.8,
-      "severity": "CRITICAL",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-230",
-        "CWE-88"
-      ],
-      "cpes": [],
-      "description": "MooX::Cmd versions before 1.002 for Perl drop empty command line arguments, so an option given an empty value takes the next argument as its value.\n\nMooX::Cmd is an easy Moo way to build command organized CLI apps.\n\nnew_with_cmd joins @ARGV with spaces and splits the result on white space before the command classes parse their options. An empty string leaves only an extra space, so it disappears and the arguments after it move up one place. With `report --owner '' --dry_run`, the owner option is set to \"--dry_run\" and the dry_run flag is not set.\n\nAn attacker who can supply an empty value to an application that passes it to such a command can change the value of that option and suppress the argument that follows it.",
-      "exploited": [],
-      "references": [
-        "https://github.com/Getty/p5-moox-cmd/commit/b58702dbaa08f06d9694a8517031de42b8861ec1.patch",
-        "https://metacpan.org/release/GETTY/MooX-Cmd-1.002/changes"
-      ],
-      "fetched": "2026-12-29T19:31:19Z"
-    },
-    {
-      "id": "cve:CVE-2026-160350",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-160350",
-      "status": "Received",
-      "published": "2026-12-26T22:18:35.320",
-      "last_modified": "2026-12-29T19:25:44.253",
-      "cvss": 9.8,
-      "severity": "CRITICAL",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-88"
-      ],
-      "cpes": [],
-      "description": "MooX::Cmd versions before 0.009 for Perl allow argument injection via white space in a command line argument.\n\nMooX::Cmd is an easy Moo way to build command organized CLI apps.\n\nnew_with_cmd joins @ARGV with spaces, without quoting, and splits the result on white space before it looks for a subcommand and the command classes parse their options. A single argument that contains white space becomes several. With `report --owner 'bob --admin'`, the owner option is set to \"bob\" and the admin flag is set.\n\nAn attacker who can supply an argument value to an application that runs such a command can add options or select a different subcommand, even when the application passes the arguments as a list without a shell.",
-      "exploited": [],
-      "references": [
-        "https://github.com/Getty/p5-moox-cmd/commit/0abd26c7a29d6b2d9b225af320891f224194996a.patch",
-        "https://metacpan.org/release/REHSACK/MooX-Cmd-0.009/changes"
-      ],
-      "fetched": "2026-12-29T19:31:19Z"
-    },
-    {
-      "id": "cve:CVE-2026-61395",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-61395",
-      "status": "Received",
-      "published": "2026-12-28T10:18:02.963",
-      "last_modified": "2026-12-29T19:26:19.897",
-      "cvss": 9.8,
-      "severity": "CRITICAL",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-1320"
-      ],
-      "cpes": [],
-      "description": "A Key management weakness vulnerability discovered in CMM versions prior to CMM25.7.0.15/ CMM26.7.0.4. Successful exploitation may result in disclosure or modification of administrative session content.",
-      "exploited": [],
-      "references": [
-        "https://www.nokia.com/we-are-nokia/security/product-security-advisory/cve-2026-61395/"
-      ],
-      "fetched": "2026-12-29T19:31:19Z"
     },
     {
       "id": "cve:CVE-2026-137445",
@@ -2503,84 +2349,6 @@
       "fetched": "2026-12-30T19:31:16Z"
     },
     {
-      "id": "cve:CVE-2026-162051",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-162051",
-      "status": "Deferred",
-      "published": "2026-12-29T19:25:50.030",
-      "last_modified": "2026-12-29T19:25:50.237",
-      "cvss": 9.3,
-      "severity": "CRITICAL",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-862"
-      ],
-      "cpes": [],
-      "description": "NocoBase @nocobase/plugin-ai 2.1.0 before 2.2.66 contains a missing authorization vulnerability that allows logged-in users to escalate privileges via the aiWorkflowTasks resource. Attackers with the default member role can call aiWorkflowTasks:create with updateAssociationValues set to users and users.roles to grant themselves admin, or read and modify other users' AI workflow tasks.",
-      "exploited": [],
-      "references": [
-        "https://github.com/nocobase/nocobase/blob/v2.2.65/packages/plugins/@nocobase/plugin-ai/src/server/plugin.ts#L317",
-        "https://github.com/nocobase/nocobase/blob/v2.2.65/packages/plugins/@nocobase/plugin-ai/src/server/resource/aiWorkflowTasks.ts#L30-L60",
-        "https://github.com/nocobase/nocobase/commit/8554c99e991b9a7177eca140ccee9c6c60a4ecf8",
-        "https://github.com/nocobase/nocobase/pull/12594",
-        "https://github.com/nocobase/nocobase/releases/tag/v2.2.66",
-        "https://www.vulncheck.com/advisories/nocobase-plugin-ai-2.1.0-before-2.2.66-privilege-escalation-via-aiworkflowtasks-create"
-      ],
-      "fetched": "2026-12-29T19:31:19Z"
-    },
-    {
-      "id": "cve:CVE-2026-162065",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-162065",
-      "status": "Received",
-      "published": "2026-12-29T19:25:53.527",
-      "last_modified": "2026-12-29T19:25:53.527",
-      "cvss": 9.3,
-      "severity": "CRITICAL",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-306"
-      ],
-      "cpes": [],
-      "description": "jiuwenswarm through 0.2.11 contains a missing authentication vulnerability in the JiuwenBox sandbox server, which listens on all interfaces and skips token checks when JIUWENBOX_API_TOKEN is unset. Unauthenticated attackers can call the /api/v1/sandboxes routes to manage sandboxes, transfer files, and execute arbitrary commands via the exec endpoint.",
-      "exploited": [],
-      "references": [
-        "https://github.com/openJiuwen-ai/jiuwenswarm/blob/v0.2.11/jiuwenbox/src/jiuwenbox/server/auth.py#L44-L59",
-        "https://github.com/openJiuwen-ai/jiuwenswarm/blob/v0.2.11/jiuwenbox/src/jiuwenbox/server/launcher.py#L38-L39",
-        "https://github.com/openJiuwen-ai/jiuwenswarm/blob/v0.2.11/jiuwenbox/src/jiuwenbox/server/routes/sandbox.py#L139-L151",
-        "https://github.com/openJiuwen-ai/jiuwenswarm/issues/7736",
-        "https://www.vulncheck.com/advisories/jiuwenswarm-through-0.2.11-missing-authentication-via-jiuwenbox-sandbox-management-api"
-      ],
-      "fetched": "2026-12-29T19:31:19Z"
-    },
-    {
-      "id": "cve:CVE-2026-162078",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-162078",
-      "status": "Received",
-      "published": "2026-12-29T19:25:56.797",
-      "last_modified": "2026-12-29T19:25:56.797",
-      "cvss": 9.3,
-      "severity": "CRITICAL",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-22"
-      ],
-      "cpes": [],
-      "description": "UVdesk core-framework through 1.1.7 contains a path traversal vulnerability in TicketService::saveThreadEmailAttachments() that allows unauthenticated attackers to write files using unsanitized Microsoft 365 attachment names. Attackers can email a helpdesk mailbox with an attachment filename containing ../ sequences to write a PHP file into the web root for remote code execution.",
-      "exploited": [],
-      "references": [
-        "https://github.com/uvdesk/core-framework/blob/v1.1.7/Services/TicketService.php#L515-L530",
-        "https://github.com/uvdesk/core-framework/commit/37ecb624caa1d2921bdd0f34d5d5e85c5f55502f",
-        "https://github.com/uvdesk/core-framework/issues/726",
-        "https://www.vulncheck.com/advisories/uvdesk-core-framework-through-1.1.7-path-traversal-via-microsoft-365-email-attachment-filename"
-      ],
-      "fetched": "2026-12-29T19:31:19Z"
-    },
-    {
       "id": "cve:CVE-2026-126502",
       "type": "cve",
       "source": "NVD",
@@ -2872,30 +2640,6 @@
         "https://www.vulncheck.com/advisories/dibi-sql-injection-via-lmt-ofs-modifiers"
       ],
       "fetched": "2026-12-30T16:31:22Z"
-    },
-    {
-      "id": "cve:CVE-2026-162076",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-162076",
-      "status": "Received",
-      "published": "2026-12-29T19:25:56.340",
-      "last_modified": "2026-12-29T19:25:56.340",
-      "cvss": 9.2,
-      "severity": "CRITICAL",
-      "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-22"
-      ],
-      "cpes": [],
-      "description": "Rasa through 3.6.21 contains a path traversal vulnerability in _pull_model_and_fingerprint() in rasa/core/agent.py that allows arbitrary file writes via unsanitized model server filename headers. Attackers controlling or intercepting model server responses can supply absolute paths or ../ sequences to overwrite cron or startup files, leading to code execution.",
-      "exploited": [],
-      "references": [
-        "https://github.com/RasaHQ/rasa/blob/3.6.21/rasa/core/agent.py#L150-L154",
-        "https://github.com/RasaHQ/rasa/issues/13185",
-        "https://www.vulncheck.com/advisories/rasa-through-3.6.21-path-traversal-via-model-server-filename-header"
-      ],
-      "fetched": "2026-12-29T19:31:19Z"
     },
     {
       "id": "cve:CVE-2026-161295",
@@ -3293,200 +3037,6 @@
         "https://metacpan.org/release/SRI/Mojolicious-9.56/changes"
       ],
       "fetched": "2026-12-30T19:31:16Z"
-    },
-    {
-      "id": "cve:CVE-2026-118033",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-118033",
-      "status": "Received",
-      "published": "2026-12-23T21:18:37.523",
-      "last_modified": "2026-12-29T19:21:09.907",
-      "cvss": 9.1,
-      "severity": "CRITICAL",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H",
-      "cwe": [
-        "CWE-770"
-      ],
-      "cpes": [],
-      "description": "An unauthenticated MQTT client can cause the broker to buffer up to 256 MB of heap per connection before authentication occurs.\n\nThis issue affects Apache Artemis: from 2.50.0 through 2.57.0; Apache ActiveMQ Artemis: from 1.1.0 through 2.44.0.\n\nUsers are recommended to upgrade to version 2.58.0, which fixes the issue.",
-      "exploited": [],
-      "references": [
-        "https://lists.apache.org/thread.html/t22z2wdgrhrrqxb529ymmww8tjbgpcoj"
-      ],
-      "fetched": "2026-12-29T19:31:19Z",
-      "changes": "134c704f-9b21-4f2e-91b3-4a467353bcc0 CVE Modified: added CVSS V3.1 score, SSVC"
-    },
-    {
-      "id": "cve:CVE-2026-159126",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-159126",
-      "status": "Received",
-      "published": "2026-12-24T14:19:35.763",
-      "last_modified": "2026-12-29T19:25:41.140",
-      "cvss": 9.1,
-      "severity": "CRITICAL",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
-      "cwe": [
-        "CWE-164"
-      ],
-      "cpes": [],
-      "description": "Improper neutralization of internal special elements vulnerability in Apache Commons Lang. An attacker that could influence the exception message of an exception formatted with ExceptionUtils.getRootCauseStackTrace could trick it into showing invalid frames and dropping valid frames.\n\n\n\nThis issue affects Apache Commons Lang: before 3.22.0.\n\n\n\nUsers are recommended to upgrade to version 3.22.0 or later, which fix the issue.",
-      "exploited": [],
-      "references": [
-        "https://lists.apache.org/thread/624yzrfl6osm4fy6sqbvl5d4q00vchw3",
-        "http://www.openwall.com/lists/oss-security/2026/12/24/18"
-      ],
-      "fetched": "2026-12-29T19:31:19Z",
-      "changes": "134c704f-9b21-4f2e-91b3-4a467353bcc0 CVE Modified: added CVSS V3.1 score, SSVC"
-    },
-    {
-      "id": "cve:CVE-2026-158688",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-158688",
-      "status": "Received",
-      "published": "2026-12-24T21:18:02.737",
-      "last_modified": "2026-12-29T19:25:39.747",
-      "cvss": 9.1,
-      "severity": "CRITICAL",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H",
-      "cwe": [
-        "CWE-777"
-      ],
-      "cpes": [],
-      "description": "Net::Netmask versions before 3.000 for Perl create 0.0.0.0/0 from a malformed hexadecimal netmask.\n\nNet::Netmask parses, manipulates and looks up IP network blocks.\n\nA netmask passed as a separate argument is treated as hexadecimal when \"0x\" and a hexadecimal digit appear anywhere in it. The whole string is then converted, and a string that does not start with a hexadecimal number converts to 0, the netmask of 0.0.0.0/0. safe_new('10.1.2.3', 'x0xffffff00') returns 0.0.0.0/0 without an error.\n\nA rule built from such a netmask covers every IPv4 address.",
-      "exploited": [],
-      "references": [
-        "https://metacpan.org/release/JMASLAK/Net-Netmask-3.000/changes"
-      ],
-      "fetched": "2026-12-29T19:31:19Z",
-      "changes": "134c704f-9b21-4f2e-91b3-4a467353bcc0 CVE Modified: added CVSS V3.1 score, SSVC"
-    },
-    {
-      "id": "cve:CVE-2026-118506",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-118506",
-      "status": "Received",
-      "published": "2026-12-26T16:19:26.013",
-      "last_modified": "2026-12-29T19:21:25.857",
-      "cvss": 9.1,
-      "severity": "CRITICAL",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
-      "cwe": [
-        "CWE-340"
-      ],
-      "cpes": [],
-      "description": "MIME::Lite versions before 3.039 for Perl allow text in a message part to add MIME parts via a predictable multipart boundary.\n\nMIME::Lite is a low-calorie MIME generator.\n\ngen_boundary builds the boundary from the time in seconds, the process id and a counter, so each message from a process that sends several reveals the boundaries of the next ones. A text/plain part with no Encoding is written unencoded, and nothing checks its content for the boundary.\n\nAn attacker who supplies the text of a part, such as through a contact form, and has seen an earlier message from the application can end that part and add parts of their own, such as an HTML body or an attachment.",
-      "exploited": [],
-      "references": [
-        "https://github.com/rjbs/MIME-Lite/commit/5c23371b29ce20e33f0d7abd3711ed5dcc7da352.patch",
-        "https://metacpan.org/release/RJBS/MIME-Lite-3.039/changes"
-      ],
-      "fetched": "2026-12-29T19:31:19Z",
-      "changes": "134c704f-9b21-4f2e-91b3-4a467353bcc0 CVE Modified: added CVSS V3.1 score, SSVC"
-    },
-    {
-      "id": "cve:CVE-2026-162050",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-162050",
-      "status": "Received",
-      "published": "2026-12-29T19:25:49.577",
-      "last_modified": "2026-12-29T19:25:49.577",
-      "cvss": 9.1,
-      "severity": "CRITICAL",
-      "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-294"
-      ],
-      "cpes": [],
-      "description": "dj-rest-auth 7.2.0 before 7.3.2 contains an authentication bypass by capture-replay vulnerability in TOTP.validate_code() that lets attackers reuse previously used TOTP codes. Attackers knowing the victim's password can replay an observed code in parallel requests or after a newer code is used to obtain an authenticated session.",
-      "exploited": [],
-      "references": [
-        "https://github.com/iMerica/dj-rest-auth/blob/7.3.0/dj_rest_auth/mfa/totp.py#L25-L75",
-        "https://github.com/iMerica/dj-rest-auth/commit/2389d39fcb60deb9989cc8619827697e363bcc97",
-        "https://github.com/iMerica/dj-rest-auth/commit/2f19d33ddf7bf0692fdfde48bb7cc4ad4d7eeb96",
-        "https://github.com/iMerica/dj-rest-auth/releases/tag/7.3.2",
-        "https://www.vulncheck.com/advisories/dj-rest-auth-7.2.0-before-7.3.2-totp-code-replay-via-totp-validate-code"
-      ],
-      "fetched": "2026-12-29T19:31:19Z"
-    },
-    {
-      "id": "cve:CVE-2026-162058",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-162058",
-      "status": "Received",
-      "published": "2026-12-29T19:25:51.843",
-      "last_modified": "2026-12-29T19:25:51.843",
-      "cvss": 9.1,
-      "severity": "CRITICAL",
-      "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-288"
-      ],
-      "cpes": [],
-      "description": "Nebulynk before 0.8.6 contains an authentication bypass vulnerability in backend/src/authentication.js that exposes the Feathers local strategy without the second-factor challenge enforced by POST /auth/login. Attackers knowing an account password can send credentials with strategy local to POST /authentication over REST or Socket.IO to obtain access tokens and change the account password.",
-      "exploited": [],
-      "references": [
-        "https://cwasecurity.com/research/nebulynk-two-factor-bypass/",
-        "https://github.com/sapientorius/Nebulynk/blob/v0.8.5/backend/src/authentication.js#L112-L130",
-        "https://github.com/sapientorius/Nebulynk/commit/e77bfea884a6c47fe73402f1542cbd57bdc080c0",
-        "https://github.com/sapientorius/Nebulynk/releases/tag/v0.8.6",
-        "https://www.vulncheck.com/advisories/nebulynk-before-0.8.6-two-factor-authentication-bypass-via-post-authentication"
-      ],
-      "fetched": "2026-12-29T19:31:19Z"
-    },
-    {
-      "id": "cve:CVE-2026-162081",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-162081",
-      "status": "Received",
-      "published": "2026-12-29T19:25:57.523",
-      "last_modified": "2026-12-29T19:25:57.523",
-      "cvss": 9.1,
-      "severity": "CRITICAL",
-      "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-295"
-      ],
-      "cpes": [],
-      "description": "CoAI through 4.0.0 contains an improper certificate validation vulnerability in newClient() in utils/net.go that disables TLS verification by setting InsecureSkipVerify to true for all outbound provider HTTP clients and http.DefaultTransport. Man-in-the-middle attackers between CoAI and AI providers can present any certificate to read provider API keys and prompts and return forged model responses.",
-      "exploited": [],
-      "references": [
-        "https://github.com/coaidev/coai/blob/v4.0.0/utils/net.go#L20-L30",
-        "https://github.com/coaidev/coai/blob/v4.0.0/utils/net.go#L232",
-        "https://github.com/coaidev/coai/issues/423",
-        "https://www.vulncheck.com/advisories/coai-through-4.0.0-improper-certificate-validation-via-newclient-in-utils-net-go"
-      ],
-      "fetched": "2026-12-29T19:31:19Z"
-    },
-    {
-      "id": "cve:CVE-2026-97684",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-97684",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-23T21:18:46.763",
-      "last_modified": "2026-12-29T19:33:15.917",
-      "cvss": 9.1,
-      "severity": "CRITICAL",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
-      "cwe": [
-        "CWE-862"
-      ],
-      "cpes": [],
-      "description": "When a broker has automatic address creation enabled (the default) it is supposed to require the createAddress permission any time a client action would cause a new address to be created, or an existing address to be updated to support an additional routing type. However, this check is not applied when a client creates a shared queue. This is the mechanism used for JMS 2.0 shared and shared-durable subscriptions, and for the equivalent shared-queue features in the Core and AMQP protocols. A user who has the createDurableQueue or createNonDurableQueue permission but not createAddress permission can use this path to implicitly create a brand-new address or add a routing type to an existing address.\n\nThis issue affects Apache ActiveMQ: from 2.50.0 through 2.57.0; Apache ActiveMQ Artemis: from 1.0.0 through 2.44.0.\n\nUsers are recommended to upgrade to version 2.58.0, which fixes the issue.",
-      "exploited": [],
-      "references": [
-        "https://lists.apache.org/thread.html/hccpwo59yq3dwkps64pydm9ogfc72g55"
-      ],
-      "fetched": "2026-12-29T19:46:04Z",
-      "changes": "134c704f-9b21-4f2e-91b3-4a467353bcc0 CVE Modified: added CVSS V3.1 score, SSVC"
     },
     {
       "id": "cve:CVE-2026-146869",
@@ -4067,6 +3617,26 @@
   ],
   "osv": [
     {
+      "id": "osv:GHSA-rc5x-vh5v-473f",
+      "type": "osv",
+      "source": "OSV.dev",
+      "osv_id": "GHSA-rc5x-vh5v-473f",
+      "ecosystem": "Packagist",
+      "packages": [
+        "wwbn/avideo"
+      ],
+      "malicious": false,
+      "severity": "CRITICAL",
+      "aliases": [
+        "CVE-2026-64625"
+      ],
+      "title": "AVideo has an incomplete fix for CVE-2026-45578: `execAsync()` re-wrapping in `sh -c \"…\"`",
+      "description": "# Responsible-disclosure draft — AVideo **Title:** Incomplete fix for CVE-2026-45578: `execAsync()` re-wrapping in `sh -c \"…\"` re-enables OS command injection via `$()`/backtick despite `escapeshellarg()` **Summary** The remediation for CVE-2026-45578 (GHSA-xw67-cg5f-4m2r) replaced unsafe single-quote interpolation in `plugin/Live/on_publish.php` with `escapeshellarg()` per token — the primitive the advisory recommended and that the project already uses in ~137 places. However, the patched code forwards the assembled command to the shared helper `execAsync()` (`objects/functionsExec.php`), which re-embeds the whole string inside an **outer double-quoted** `sh -c`: ```php $command = addcslashes($command, '\"'); // escapes only \" $cmd = \"nohup sh -c \\\"$command & echo \\\\$!\\\" > /dev/null 2>&1 &\"; exec($cmd); ``` Inside those double quotes, `$( … )` command substitution and backticks remain active even when the value is wrapped in `escapeshellarg()`'s single quotes, and `addcslashes($command,'\"')` does not neutralise `$` or `` ` ``. A value carrying a `$( … )` payload therefore executes arbitrary commands — same sink, same impact as the original CVE. This affects every `execAsync()` caller that forwards attacker-influenced data protected only by `escapeshellarg()`. The standalone FFmpeg path (`sanitizeFFmpegCommand()`) is the lone predecessor that strips `$()`/`` ` ``, and is not affected. **Proof (benign)** Running the unmodified upstream `execAsync()` with a command built exactly",
+      "published": "2026-12-30T19:18:29Z",
+      "url": "https://osv.dev/vulnerability/GHSA-rc5x-vh5v-473f",
+      "fetched": "2026-12-30T19:46:18Z"
+    },
+    {
       "id": "osv:MAL-2026-22471",
       "type": "osv",
       "source": "OSV.dev",
@@ -4115,9 +3685,9 @@
     }
   ],
   "counts": {
-    "news": 27,
-    "cve": 155,
-    "osv": 2
+    "news": 26,
+    "cve": 137,
+    "osv": 3
   },
   "briefings": []
 }
