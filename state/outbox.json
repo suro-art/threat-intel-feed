@@ -33,5 +33,86 @@
       "Wyoming"
     ],
     "fetched": "2026-12-30T09:16:00Z"
+  },
+  {
+    "id": "news:e302be09ecac19b0",
+    "type": "news",
+    "source": "BleepingComputer",
+    "title": "Coinbase says Christmas Day hack didn't affect customer funds",
+    "url": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
+    "published": "2026-12-30T09:16:32Z",
+    "summary": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers behind a crypto theft incident on Christmas Day didn't steal any customer funds. [...]",
+    "exploited": [],
+    "tags": [
+      "Security",
+      "CryptoCurrency"
+    ],
+    "fetched": "2026-12-30T09:31:33Z"
+  },
+  {
+    "id": "cve:CVE-2026-162355",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-162355",
+    "status": "Received",
+    "published": "2026-12-30T09:18:21.523",
+    "last_modified": "2026-12-30T09:18:21.523",
+    "cvss": 9.6,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:N",
+    "cwe": [
+      "CWE-73"
+    ],
+    "cpes": [],
+    "description": "A malicious actor with access to the network and low privileges could exploit an External Control of File Name or Path vulnerability found in UniFi OS to obtain sensitive information that could be used to make unauthorized changes to user accounts in an external directory.",
+    "exploited": [],
+    "references": [
+      "https://community.ui.com/releases/Security-Advisory-Bulletin-075/b532d872-07a2-4281-aa7a-c276010e5ee6"
+    ],
+    "fetched": "2026-12-30T09:31:33Z"
+  },
+  {
+    "id": "cve:CVE-2026-162356",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-162356",
+    "status": "Received",
+    "published": "2026-12-30T09:18:21.713",
+    "last_modified": "2026-12-30T09:18:21.713",
+    "cvss": 9.6,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:N",
+    "cwe": [
+      "CWE-862"
+    ],
+    "cpes": [],
+    "description": "A malicious actor with access to the network and low privileges could exploit a Missing Authorization vulnerability found in UniFi OS to obtain sensitive information that could be used to make unauthorized changes to user accounts in an external directory.",
+    "exploited": [],
+    "references": [
+      "https://community.ui.com/releases/Security-Advisory-Bulletin-075/b532d872-07a2-4281-aa7a-c276010e5ee6"
+    ],
+    "fetched": "2026-12-30T09:31:33Z"
+  },
+  {
+    "id": "cve:CVE-2026-162357",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-162357",
+    "status": "Received",
+    "published": "2026-12-30T09:18:21.883",
+    "last_modified": "2026-12-30T09:18:21.883",
+    "cvss": 9.0,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-488"
+    ],
+    "cpes": [],
+    "description": "A malicious actor with access to the network could, under certain conditions, exploit a Session Isolation vulnerability found in UniFi OS to bypass authentication and gain unauthorized access to the host device.",
+    "exploited": [],
+    "references": [
+      "https://community.ui.com/releases/Security-Advisory-Bulletin-075/b532d872-07a2-4281-aa7a-c276010e5ee6"
+    ],
+    "fetched": "2026-12-30T09:31:33Z"
   }
 ]

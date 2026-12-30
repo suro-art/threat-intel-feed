@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30T09:16:00Z",
+  "generated": "2026-12-30T09:31:33Z",
   "window_hours": 24,
   "news": [
     {
@@ -124,20 +124,19 @@
       "fetched": "2026-12-30T09:16:00Z"
     },
     {
-      "id": "news:f1b4936fcbbad5c8",
+      "id": "news:e302be09ecac19b0",
       "type": "news",
       "source": "BleepingComputer",
-      "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
-      "published": "2026-12-29T09:16:32Z",
-      "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that a recently patched SonicWall authentication bypass flaw is now being exploited in attacks and ordered federal agencies to secure their systems by Thursday. [...]",
-      "exploited": [
-        "exploited"
-      ],
+      "title": "Coinbase says Christmas Day hack didn't affect customer funds",
+      "url": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
+      "published": "2026-12-30T09:16:32Z",
+      "summary": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers behind a crypto theft incident on Christmas Day didn't steal any customer funds. [...]",
+      "exploited": [],
       "tags": [
-        "Security"
+        "Security",
+        "CryptoCurrency"
       ],
-      "fetched": "2026-12-29T09:31:15Z"
+      "fetched": "2026-12-30T09:31:33Z"
     },
     {
       "id": "news:feba290500b72706",
@@ -1732,6 +1731,50 @@
       "fetched": "2026-12-29T23:31:16Z"
     },
     {
+      "id": "cve:CVE-2026-162355",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-162355",
+      "status": "Received",
+      "published": "2026-12-30T09:18:21.523",
+      "last_modified": "2026-12-30T09:18:21.523",
+      "cvss": 9.6,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:N",
+      "cwe": [
+        "CWE-73"
+      ],
+      "cpes": [],
+      "description": "A malicious actor with access to the network and low privileges could exploit an External Control of File Name or Path vulnerability found in UniFi OS to obtain sensitive information that could be used to make unauthorized changes to user accounts in an external directory.",
+      "exploited": [],
+      "references": [
+        "https://community.ui.com/releases/Security-Advisory-Bulletin-075/b532d872-07a2-4281-aa7a-c276010e5ee6"
+      ],
+      "fetched": "2026-12-30T09:31:33Z"
+    },
+    {
+      "id": "cve:CVE-2026-162356",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-162356",
+      "status": "Received",
+      "published": "2026-12-30T09:18:21.713",
+      "last_modified": "2026-12-30T09:18:21.713",
+      "cvss": 9.6,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:N",
+      "cwe": [
+        "CWE-862"
+      ],
+      "cpes": [],
+      "description": "A malicious actor with access to the network and low privileges could exploit a Missing Authorization vulnerability found in UniFi OS to obtain sensitive information that could be used to make unauthorized changes to user accounts in an external directory.",
+      "exploited": [],
+      "references": [
+        "https://community.ui.com/releases/Security-Advisory-Bulletin-075/b532d872-07a2-4281-aa7a-c276010e5ee6"
+      ],
+      "fetched": "2026-12-30T09:31:33Z"
+    },
+    {
       "id": "cve:CVE-2026-129497",
       "type": "cve",
       "source": "NVD",
@@ -2141,29 +2184,6 @@
         "https://patchstack.com/database/wordpress/theme/parabola/vulnerability/wordpress-parabola-theme-2-4-3-sql-injection-vulnerability?_s_id=cve"
       ],
       "fetched": "2026-12-30T08:31:17Z"
-    },
-    {
-      "id": "cve:CVE-2026-161469",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-161469",
-      "status": "Received",
-      "published": "2026-12-29T09:18:04.570",
-      "last_modified": "2026-12-29T09:18:04.570",
-      "cvss": 9.3,
-      "severity": "CRITICAL",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-321"
-      ],
-      "cpes": [],
-      "description": "The MeetingHub developed by HAMASTAR Technology has a Use of Hard-coded Cryptographic Key vulnerability. Unauthenticated remote attackers can use this hard-coded key to encrypt the username they intend to query and send requests to the system API to retrieve user sensitive data, such as usernames and plain text passwords.",
-      "exploited": [],
-      "references": [
-        "https://www.twcert.org.tw/en/cp-139-11635-2d6bd-2.html",
-        "https://www.twcert.org.tw/tw/cp-132-11634-1bfc8-1.html"
-      ],
-      "fetched": "2026-12-29T09:31:15Z"
     },
     {
       "id": "cve:CVE-2026-161567",
@@ -3735,6 +3755,28 @@
       "fetched": "2026-12-29T23:31:16Z"
     },
     {
+      "id": "cve:CVE-2026-162357",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-162357",
+      "status": "Received",
+      "published": "2026-12-30T09:18:21.883",
+      "last_modified": "2026-12-30T09:18:21.883",
+      "cvss": 9.0,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-488"
+      ],
+      "cpes": [],
+      "description": "A malicious actor with access to the network could, under certain conditions, exploit a Session Isolation vulnerability found in UniFi OS to bypass authentication and gain unauthorized access to the host device.",
+      "exploited": [],
+      "references": [
+        "https://community.ui.com/releases/Security-Advisory-Bulletin-075/b532d872-07a2-4281-aa7a-c276010e5ee6"
+      ],
+      "fetched": "2026-12-30T09:31:33Z"
+    },
+    {
       "id": "cve:CVE-2026-161548",
       "type": "cve",
       "source": "NVD",
@@ -3867,7 +3909,7 @@
   ],
   "counts": {
     "news": 45,
-    "cve": 129,
+    "cve": 131,
     "osv": 2
   },
   "briefings": []
