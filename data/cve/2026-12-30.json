@@ -609,5 +609,130 @@
       "https://vuldb.com/vuln/467225/cti"
     ],
     "fetched": "2026-12-30T11:31:13Z"
+  },
+  {
+    "id": "cve:CVE-2026-162129",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-162129",
+    "status": "Deferred",
+    "published": "2026-12-30T12:19:21.480",
+    "last_modified": "2026-12-30T12:19:21.803",
+    "cvss": 9.3,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-119",
+      "CWE-121"
+    ],
+    "cpes": [],
+    "description": "A security flaw has been discovered in Vantiva SBG10 9.1.103AA72. This issue affects the function cmWEB_ValidCredential in the library libarris_web.so of the component CM Web UI credential handler. Performing a manipulation of the argument credential results in stack-based buffer overflow. It is possible to initiate the attack remotely. The exploit has been released to the public and may be used for attacks. The vendor explains: \"The cited SURFboard device is no longer supported or in production and is not sold through our authorized retail channels. Units may still be available through third-party sellers; however, such sales do not change the device's support status or extend its product lifecycle. Because the device is out of support, we do not provide ongoing maintenance, security updates, or firmware updates for it. We recommend replacing it with a currently supported product.\" This vulnerability only affects products that are no longer supported by the maintainer.",
+    "exploited": [],
+    "references": [
+      "https://gist.github.com/yerodin/ce99cc7a235ff86a94b0c57bbaf475ea",
+      "https://vuldb.com/cve/CVE-2026-162129",
+      "https://vuldb.com/submit/1141476",
+      "https://vuldb.com/vuln/467230",
+      "https://vuldb.com/vuln/467230/cti"
+    ],
+    "fetched": "2026-12-30T12:31:20Z"
+  },
+  {
+    "id": "cve:CVE-2026-162432",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-162432",
+    "status": "Received",
+    "published": "2026-12-30T12:19:27.550",
+    "last_modified": "2026-12-30T12:19:27.550",
+    "cvss": 9.3,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-288"
+    ],
+    "cpes": [],
+    "description": "Nessie before 0.110.2 contains an authentication bypass vulnerability in NessieAuthMechanism.authenticate() because checkPath() matches anonymous paths against the raw request path instead of the normalized path. Unauthenticated remote attackers can send requests starting with an anonymous prefix like /nessie-openapi containing dot segments to reach protected Nessie REST API endpoints.",
+    "exploited": [],
+    "references": [
+      "https://github.com/projectnessie/nessie/blob/nessie-0.110.1/servers/quarkus-authn/src/main/java/org/projectnessie/server/authn/NessieAuthMechanism.java#L113-L123",
+      "https://github.com/projectnessie/nessie/blob/nessie-0.110.1/servers/quarkus-server/src/main/resources/application.properties#L341-L346",
+      "https://github.com/projectnessie/nessie/commit/ceac701d40fc18cc1beca18fa1a37b66b0c4f602",
+      "https://github.com/projectnessie/nessie/pull/13508",
+      "https://github.com/projectnessie/nessie/releases/tag/nessie-0.110.2",
+      "https://www.vulncheck.com/advisories/nessie-before-0.110.2-authentication-bypass-via-dot-segments-in-anonymous-path-matching"
+    ],
+    "fetched": "2026-12-30T12:31:20Z"
+  },
+  {
+    "id": "cve:CVE-2026-162435",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-162435",
+    "status": "Deferred",
+    "published": "2026-12-30T12:19:28.593",
+    "last_modified": "2026-12-30T12:19:28.883",
+    "cvss": 9.2,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:H/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-647"
+    ],
+    "cpes": [],
+    "description": "Pangolin before 1.29.0 contains an authentication bypass vulnerability in isPathAllowed() path rule matching that allows unauthenticated attackers to evade resource authentication by using ..; path segments. Attackers can request paths like /public/..;/admin/ that match a Bypass Auth rule while servlet containers such as Tomcat route them to protected backend resources.",
+    "exploited": [],
+    "references": [
+      "https://github.com/fosrl/pangolin/blob/1.28.3/server/lib/pathMatch.ts#L47-L72",
+      "https://github.com/fosrl/pangolin/blob/1.28.3/server/routers/badger/verifySession.ts#L1689-L1694",
+      "https://github.com/fosrl/pangolin/commit/146322ff11e34f4c32f6b5f9c516fdd93b253f4e",
+      "https://github.com/fosrl/pangolin/releases/tag/1.29.0",
+      "https://github.com/fosrl/pangolin/security/advisories/GHSA-8w2p-g68x-r9xv",
+      "https://www.vulncheck.com/advisories/pangolin-before-1.29.0-authentication-bypass-via-path-segments-in-rules"
+    ],
+    "fetched": "2026-12-30T12:31:20Z"
+  },
+  {
+    "id": "cve:CVE-2026-162484",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-162484",
+    "status": "Received",
+    "published": "2026-12-30T12:19:37.740",
+    "last_modified": "2026-12-30T12:19:37.740",
+    "cvss": 9.3,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-22"
+    ],
+    "cpes": [],
+    "description": "In COPA-DATA zenon, STRATONRT.EXE, which listens on TCP port 1200, does not properly validate file names supplied in file operation requests. An unauthenticated remote attacker can use directory traversal sequences to read and delete arbitrary files on the drive used by STRATONRT.EXE, and to create or overwrite files, including executables, anywhere within the top-level directory of its working path. These operations are performed in the security context of the user running STRATONRT.EXE.\n\nThis issue affects zenon before 16 build 714421.",
+    "exploited": [],
+    "references": [
+      "https://www.tenable.com/security/research/tra-2026-80"
+    ],
+    "fetched": "2026-12-30T12:31:20Z"
+  },
+  {
+    "id": "cve:CVE-2026-162487",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-162487",
+    "status": "Received",
+    "published": "2026-12-30T12:19:38.420",
+    "last_modified": "2026-12-30T12:19:38.420",
+    "cvss": 9.3,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-1392"
+    ],
+    "cpes": [],
+    "description": "COPA-DATA zenon uses default credentials for the built-in zenOnSrv account of the ZENON_2022 SQL Server instance. An unauthenticated remote attacker with network access to the instance can use these credentials to access the product databases it hosts.\n\nThis issue affects zenon before 16 build 714421.",
+    "exploited": [],
+    "references": [
+      "https://www.tenable.com/security/research/tra-2026-80"
+    ],
+    "fetched": "2026-12-30T12:31:20Z"
   }
 ]
