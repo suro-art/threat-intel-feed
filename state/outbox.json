@@ -217,5 +217,286 @@
       "https://www.vulncheck.com/advisories/invoice-ninja-through-5.14.3-two-factor-authentication-bypass-via-oauth-login"
     ],
     "fetched": "2026-12-30T18:31:25Z"
+  },
+  {
+    "id": "cve:CVE-2026-160283",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-160283",
+    "status": "Received",
+    "published": "2026-12-30T01:18:08.113",
+    "last_modified": "2026-12-30T19:18:15.960",
+    "cvss": 9.1,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+    "cwe": [
+      "CWE-444"
+    ],
+    "cpes": [],
+    "description": "Mojo::Content versions before 9.56 for Perl allow HTTP request smuggling via repeated or malformed Content-Length headers.\n\nMojo::Content is the base class for HTTP message content.\n\nA Content-Length that is not a number, including the joined value of two Content-Length headers, is treated as 0 and the request is accepted. Mojo::Server::Daemon then parses the body as the next request on the connection.\n\nBehind a reverse proxy that forwards such a request and frames it by the first value, an attacker can send a request the proxy did not inspect.",
+    "exploited": [],
+    "references": [
+      "https://github.com/mojolicious/mojo/commit/4561daa0658a1ee8350717009c4bdd548be79972.patch",
+      "https://metacpan.org/release/SRI/Mojolicious-9.56/changes"
+    ],
+    "fetched": "2026-12-30T19:31:16Z"
+  },
+  {
+    "id": "cve:CVE-2026-160288",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-160288",
+    "status": "Received",
+    "published": "2026-12-30T01:18:08.347",
+    "last_modified": "2026-12-30T19:18:16.233",
+    "cvss": 9.1,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H",
+    "cwe": [
+      "CWE-674"
+    ],
+    "cpes": [],
+    "description": "Mojo::UserAgent versions before 9.56 for Perl allow memory exhaustion via many 1xx informational responses in one read.\n\nMojo::UserAgent is a non-blocking HTTP and WebSocket user agent.\n\nclient_read calls itself for each 1xx response left in the data it was given, with no limit on their number. Many short 1xx responses in one read drive the recursion until memory runs out.\n\nA server can exhaust the memory of a client that sends it a request.",
+    "exploited": [],
+    "references": [
+      "https://github.com/mojolicious/mojo/commit/139a8bdb2bc06bb6b757dd86af85d0814bb28019.patch",
+      "https://metacpan.org/release/SRI/Mojolicious-9.56/changes"
+    ],
+    "fetched": "2026-12-30T19:31:16Z"
+  },
+  {
+    "id": "cve:CVE-2026-160289",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-160289",
+    "status": "Received",
+    "published": "2026-12-30T01:18:08.460",
+    "last_modified": "2026-12-30T19:18:16.373",
+    "cvss": 9.1,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+    "cwe": [
+      "CWE-295"
+    ],
+    "cpes": [],
+    "description": "Mojo::UserAgent versions from 9.31 before 9.56 for Perl keep TLS certificate verification disabled after the insecure attribute is turned off.\n\nMojo::UserAgent is a non-blocking HTTP and WebSocket user agent.\n\nWith insecure set, the user agent writes SSL_verify_mode 0 into the hash held by its tls_options attribute, not into a copy. The setting stays there when insecure is cleared and applies to every later connection.\n\nAn application that reuses one user agent for an unverified request and then for verified ones accepts any certificate on the later connections.",
+    "exploited": [],
+    "references": [
+      "https://github.com/mojolicious/mojo/commit/139a8bdb2bc06bb6b757dd86af85d0814bb28019.patch",
+      "https://github.com/mojolicious/mojo/commit/3ccf436d2ac46b989e414ea388e5e9a0eefe0a71.patch",
+      "https://metacpan.org/release/SRI/Mojolicious-9.56/changes"
+    ],
+    "fetched": "2026-12-30T19:31:16Z"
+  },
+  {
+    "id": "cve:CVE-2026-160302",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-160302",
+    "status": "Received",
+    "published": "2026-12-30T01:18:08.893",
+    "last_modified": "2026-12-30T19:18:16.987",
+    "cvss": 9.1,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+    "cwe": [
+      "CWE-348"
+    ],
+    "cpes": [],
+    "description": "Mojo::Server versions from 8.72 before 9.56 for Perl accept the X-Forwarded-Proto header from clients that are not trusted proxies.\n\nMojo::Server is the base class of the Mojolicious HTTP servers.\n\nSetting trusted_proxies turns on reverse_proxy for every connection. The list is used to evaluate X-Forwarded-For, but \"X-Forwarded-Proto: https\" sets the request scheme whoever sent it.\n\nA client that connects to the server directly can make a plaintext request appear as HTTPS to is_secure, and bypass redirects or checks that require HTTPS.",
+    "exploited": [],
+    "references": [
+      "https://github.com/mojolicious/mojo/commit/139a8bdb2bc06bb6b757dd86af85d0814bb28019.patch",
+      "https://metacpan.org/release/SRI/Mojolicious-9.56/changes"
+    ],
+    "fetched": "2026-12-30T19:31:16Z"
+  },
+  {
+    "id": "cve:CVE-2026-160305",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-160305",
+    "status": "Received",
+    "published": "2026-12-30T01:18:09.213",
+    "last_modified": "2026-12-30T19:18:17.450",
+    "cvss": 9.8,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-754"
+    ],
+    "cpes": [],
+    "description": "Mojolicious::Plugin::DefaultHelpers versions from 8.18 before 9.56 for Perl relay truncated chunked responses as complete in the proxy helpers.\n\nMojolicious::Plugin::DefaultHelpers provides the default helpers of Mojolicious, including proxy->get_p, proxy->post_p and proxy->start_p, which forward a request to a backend server.\n\nWhen the backend response ends, the helpers write the final chunk to the client without checking for an error. A response cut short by a closed connection or a timeout is ended the same way as a complete one.\n\nAn attacker who can interrupt the connection to the backend can make clients and caches accept a truncated response as complete.",
+    "exploited": [],
+    "references": [
+      "https://github.com/mojolicious/mojo/commit/139a8bdb2bc06bb6b757dd86af85d0814bb28019.patch",
+      "https://metacpan.org/release/SRI/Mojolicious-9.56/changes"
+    ],
+    "fetched": "2026-12-30T19:31:16Z"
+  },
+  {
+    "id": "cve:CVE-2026-160322",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-160322",
+    "status": "Received",
+    "published": "2026-12-30T01:18:09.317",
+    "last_modified": "2026-12-30T19:18:17.583",
+    "cvss": 9.8,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-775"
+    ],
+    "cpes": [],
+    "description": "Mojo::IOLoop::Server versions before 9.56 for Perl keep connections with an unfinished TLS handshake open without a timeout.\n\nMojo::IOLoop::Server is the non-blocking TCP server used by the Mojolicious HTTP servers.\n\nNo timer is started when a connection to a TLS listener is accepted. The inactivity timeout only applies once the handshake has finished, so a connection that sends nothing, or stops partway through the handshake, stays open until the client closes it.\n\nA remote client can use up the file descriptors of a server by opening idle connections.",
+    "exploited": [],
+    "references": [
+      "https://github.com/mojolicious/mojo/commit/2bf8a6436df947ffdde83501c1442ab6d834dfb2.patch",
+      "https://metacpan.org/release/SRI/Mojolicious-9.56/changes"
+    ],
+    "fetched": "2026-12-30T19:31:16Z"
+  },
+  {
+    "id": "cve:CVE-2026-160334",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-160334",
+    "status": "Received",
+    "published": "2026-12-30T01:18:09.640",
+    "last_modified": "2026-12-30T19:18:18.223",
+    "cvss": 9.1,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H",
+    "cwe": [
+      "CWE-770"
+    ],
+    "cpes": [],
+    "description": "Mojo::UserAgent versions before 9.56 for Perl allow memory exhaustion via WebSocket servers that send pings without reading the replies.\n\nMojo::UserAgent is a non-blocking HTTP and WebSocket user agent.\n\nEach ping frame is answered with a pong frame, and the number of pong frames waiting to be written is not limited. When the server does not read them, they are queued in memory.\n\nA server can exhaust the memory of a client that opens a WebSocket to it.",
+    "exploited": [],
+    "references": [
+      "https://github.com/mojolicious/mojo/commit/139a8bdb2bc06bb6b757dd86af85d0814bb28019.patch",
+      "https://metacpan.org/release/SRI/Mojolicious-9.56/changes"
+    ],
+    "fetched": "2026-12-30T19:31:16Z"
+  },
+  {
+    "id": "cve:CVE-2026-160338",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-160338",
+    "status": "Received",
+    "published": "2026-12-30T01:18:10.067",
+    "last_modified": "2026-12-30T19:18:18.807",
+    "cvss": 9.1,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H",
+    "cwe": [
+      "CWE-489"
+    ],
+    "cpes": [],
+    "description": "Mojolicious::Command::Author::generate::dockerfile versions from 8.65 before 9.56 for Perl generate a Dockerfile that runs the application in development mode.\n\nMojolicious::Command::Author::generate::dockerfile is the command that creates a Dockerfile for a Mojolicious application.\n\nThe generated Dockerfile starts the prefork server without a mode, and the default is development. In this mode the error page for an exception shows the configuration of the application.\n\nA remote client that can trigger an exception can read secrets from the configuration, such as the session secret, and use that to forge session cookies.",
+    "exploited": [],
+    "references": [
+      "https://github.com/mojolicious/mojo/commit/139a8bdb2bc06bb6b757dd86af85d0814bb28019.patch",
+      "https://metacpan.org/release/SRI/Mojolicious-9.56/changes"
+    ],
+    "fetched": "2026-12-30T19:31:16Z"
+  },
+  {
+    "id": "cve:CVE-2026-160427",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-160427",
+    "status": "Received",
+    "published": "2026-12-30T01:18:10.733",
+    "last_modified": "2026-12-30T19:18:20.577",
+    "cvss": 9.1,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H",
+    "cwe": [
+      "CWE-770"
+    ],
+    "cpes": [],
+    "description": "Mojo::UserAgent::CookieJar versions before 9.56 for Perl store an unlimited number of cookies, allowing CPU exhaustion.\n\nMojo::UserAgent::CookieJar is the cookie jar of Mojo::UserAgent.\n\nadd compares each new cookie with every cookie already stored for the domain, and there is no limit on their number. The time to store cookies is quadratic in their number.\n\nA server that sets many cookies over several responses can block a client for seconds.",
+    "exploited": [],
+    "references": [
+      "https://github.com/mojolicious/mojo/commit/139a8bdb2bc06bb6b757dd86af85d0814bb28019.patch",
+      "https://metacpan.org/release/SRI/Mojolicious-9.56/changes"
+    ],
+    "fetched": "2026-12-30T19:31:16Z"
+  },
+  {
+    "id": "cve:CVE-2026-160431",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-160431",
+    "status": "Received",
+    "published": "2026-12-30T01:18:11.167",
+    "last_modified": "2026-12-30T19:18:21.177",
+    "cvss": 9.1,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+    "cwe": [
+      "CWE-177"
+    ],
+    "cpes": [],
+    "description": "Mojo::Message::Request versions before 9.56 for Perl keep the request path percent-encoded, allowing access checks on the path to be bypassed.\n\nMojo::Message::Request represents an HTTP request.\n\nThe path of the request URL is a string as the client sent it, while the router decodes it before matching. A request for \"/%61dmin\" is dispatched to the route for /admin, but its path does not compare equal to \"/admin\".\n\nA remote client can bypass access checks that compare the request path in a hook or an under callback.",
+    "exploited": [],
+    "references": [
+      "https://github.com/mojolicious/mojo/commit/28711bc6f697c02254f9ae1aa2e4188085a57214.patch",
+      "https://metacpan.org/release/SRI/Mojolicious-9.56/changes"
+    ],
+    "fetched": "2026-12-30T19:31:16Z"
+  },
+  {
+    "id": "cve:CVE-2026-160432",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-160432",
+    "status": "Received",
+    "published": "2026-12-30T01:18:11.277",
+    "last_modified": "2026-12-30T19:18:21.320",
+    "cvss": 9.1,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+    "cwe": [
+      "CWE-174"
+    ],
+    "cpes": [],
+    "description": "Mojo::Message::Request versions before 9.56 for Perl decode the request path twice under CGI and PSGI, allowing access checks of a web server to be bypassed.\n\nMojo::Message::Request represents an HTTP request.\n\nPATH_INFO has already been percent-decoded by the web server, but it is parsed as an encoded path and decoded again. A request for \"/%2561dmin\" arrives as \"/%61dmin\" and is dispatched to the route for /admin.\n\nA remote client can bypass a path rule for /admin in the web server or a reverse proxy.",
+    "exploited": [],
+    "references": [
+      "https://github.com/mojolicious/mojo/commit/28711bc6f697c02254f9ae1aa2e4188085a57214.patch",
+      "https://metacpan.org/release/SRI/Mojolicious-9.56/changes"
+    ],
+    "fetched": "2026-12-30T19:31:16Z"
+  },
+  {
+    "id": "cve:CVE-2026-162663",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-162663",
+    "status": "Received",
+    "published": "2026-12-30T19:18:45.207",
+    "last_modified": "2026-12-30T19:18:45.207",
+    "cvss": 9.3,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-863"
+    ],
+    "cpes": [],
+    "description": "Aralez before 0.96.2 contains an incorrect authorization vulnerability in ForwardAuth::validate() that sets X-Forwarded-Uri to the auth endpoint path instead of the requested path. Unauthenticated attackers can bypass path-based auth rules when the auth service permits its own endpoint, reading protected responses and invoking protected upstream operations.",
+    "exploited": [],
+    "references": [
+      "https://github.com/sadoyan/aralez/blob/v.0.96.1/src/auth/forward.rs#L30-L34",
+      "https://github.com/sadoyan/aralez/blob/v.0.96.1/src/auth/forward.rs#L59-L62",
+      "https://github.com/sadoyan/aralez/commit/b85ef26a8131a22d87340bb5d958afe2da61b3f2",
+      "https://github.com/sadoyan/aralez/releases/tag/v.0.96.2",
+      "https://github.com/sadoyan/aralez/security/advisories/GHSA-7grq-7wfg-q3mv",
+      "https://www.vulncheck.com/advisories/aralez-before-0.96.2-incorrect-authorization-via-forward-auth-x-forwarded-uri"
+    ],
+    "fetched": "2026-12-30T19:31:16Z"
   }
 ]
