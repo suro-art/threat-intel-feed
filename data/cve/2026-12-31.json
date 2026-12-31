@@ -1143,5 +1143,33 @@
       "https://www.hckrt.com/hacktivity/HCKRT-WDKKQE"
     ],
     "fetched": "2026-12-31T18:31:17Z"
+  },
+  {
+    "id": "cve:CVE-2026-163630",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-163630",
+    "status": "Received",
+    "published": "2026-12-31T19:18:38.280",
+    "last_modified": "2026-12-31T19:18:38.280",
+    "cvss": 9.3,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-1392"
+    ],
+    "cpes": [],
+    "description": "imagemagick-webui before 1.1.10 contains an authentication bypass vulnerability that allows unauthenticated attackers to forge login tokens using a default, publicly published jwt_secret value. Attackers can sign HS256 tokens for any user id to impersonate that user and read, modify, or delete their images, even with REQUIRE_LOGIN enabled.",
+    "exploited": [],
+    "references": [
+      "https://github.com/PrzemekSkw/imagemagick-webui/blob/v1.1.9/backend/app/core/config.py#L17",
+      "https://github.com/PrzemekSkw/imagemagick-webui/blob/v1.1.9/docker-compose.yml#L20",
+      "https://github.com/PrzemekSkw/imagemagick-webui/commit/0883fb544123f3ff6cf31243d0676f46832ac20a",
+      "https://github.com/PrzemekSkw/imagemagick-webui/pull/133",
+      "https://github.com/PrzemekSkw/imagemagick-webui/releases/tag/v1.1.10",
+      "https://github.com/PrzemekSkw/imagemagick-webui/security/advisories/GHSA-jxq5-gjj5-mrrg",
+      "https://www.vulncheck.com/advisories/imagemagick-webui-before-1.1.10-authentication-bypass-via-default-jwt-secret"
+    ],
+    "fetched": "2026-12-31T19:31:33Z"
   }
 ]
