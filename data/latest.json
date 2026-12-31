@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31T07:15:57Z",
+  "generated": "2026-12-31T07:31:19Z",
   "window_hours": 24,
   "news": [
     {
@@ -615,6 +615,358 @@
       "description": "PaperCut MF contains a deserialization of untrusted data vulnerability that can allow an attacker able to place a crafted file in a sensitive location to execute arbitrary code with Application Server privileges.",
       "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
       "fetched": "2026-12-30T16:15:59Z"
+    },
+    {
+      "id": "cve:CVE-2026-128801",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-128801",
+      "status": "Received",
+      "published": "2026-12-31T07:18:37.997",
+      "last_modified": "2026-12-31T07:18:37.997",
+      "cvss": 10.0,
+      "severity": "CRITICAL",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-78"
+      ],
+      "cpes": [],
+      "description": "OS Command Injection in the Tools API endpoint of ICP DAS U-7526M firmware version before 16.0.3.0 allows remote attackers to execute arbitrary OS commands with root privileges.",
+      "exploited": [],
+      "references": [
+        "https://zuso.ai/cve-advisory/advisory"
+      ],
+      "fetched": "2026-12-31T07:31:19Z"
+    },
+    {
+      "id": "cve:CVE-2026-128802",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-128802",
+      "status": "Received",
+      "published": "2026-12-31T07:18:38.130",
+      "last_modified": "2026-12-31T07:18:38.130",
+      "cvss": 10.0,
+      "severity": "CRITICAL",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-78"
+      ],
+      "cpes": [],
+      "description": "OS Command Injection in the Ping function API endpoint of ICP DAS U-7526M firmware version before 16.0.3.0 allows remote attackers to execute arbitrary OS commands with root privileges.",
+      "exploited": [],
+      "references": [
+        "https://zuso.ai/cve-advisory/advisory"
+      ],
+      "fetched": "2026-12-31T07:31:19Z"
+    },
+    {
+      "id": "cve:CVE-2026-128803",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-128803",
+      "status": "Received",
+      "published": "2026-12-31T07:18:38.267",
+      "last_modified": "2026-12-31T07:18:38.267",
+      "cvss": 10.0,
+      "severity": "CRITICAL",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-78"
+      ],
+      "cpes": [],
+      "description": "OS Command Injection in the SetHostname function API endpoint of ICP DAS U-7526M firmware version before 16.0.3.0 allows remote attackers to execute arbitrary OS commands with root privileges.",
+      "exploited": [],
+      "references": [
+        "https://zuso.ai/cve-advisory/advisory"
+      ],
+      "fetched": "2026-12-31T07:31:19Z"
+    },
+    {
+      "id": "cve:CVE-2026-128804",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-128804",
+      "status": "Received",
+      "published": "2026-12-31T07:18:38.390",
+      "last_modified": "2026-12-31T07:18:38.390",
+      "cvss": 10.0,
+      "severity": "CRITICAL",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-78"
+      ],
+      "cpes": [],
+      "description": "OS Command Injection in the SetTime function API endpoint of ICP DAS U-7526M firmware version before 16.0.3.0 allows remote attackers to execute arbitrary OS commands with root privileges.",
+      "exploited": [],
+      "references": [
+        "https://zuso.ai/cve-advisory/advisory"
+      ],
+      "fetched": "2026-12-31T07:31:19Z"
+    },
+    {
+      "id": "cve:CVE-2026-128805",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-128805",
+      "status": "Received",
+      "published": "2026-12-31T07:18:38.533",
+      "last_modified": "2026-12-31T07:18:38.533",
+      "cvss": 10.0,
+      "severity": "CRITICAL",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-78"
+      ],
+      "cpes": [],
+      "description": "OS Command Injection in the TestEmail function API endpoint of ICP DAS U-7526M firmware version before 16.0.3.0 allows remote attackers to execute arbitrary OS commands with root privileges.",
+      "exploited": [],
+      "references": [
+        "https://zuso.ai/cve-advisory/advisory"
+      ],
+      "fetched": "2026-12-31T07:31:19Z"
+    },
+    {
+      "id": "cve:CVE-2026-128806",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-128806",
+      "status": "Received",
+      "published": "2026-12-31T07:18:38.670",
+      "last_modified": "2026-12-31T07:18:38.670",
+      "cvss": 10.0,
+      "severity": "CRITICAL",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-78"
+      ],
+      "cpes": [],
+      "description": "OS Command Injection in the TestTelegram function API endpoint of ICP DAS U-7526M firmware version before 16.0.3.0 allows remote attackers to execute arbitrary OS commands with root privileges.",
+      "exploited": [],
+      "references": [
+        "https://zuso.ai/cve-advisory/advisory"
+      ],
+      "fetched": "2026-12-31T07:31:19Z"
+    },
+    {
+      "id": "cve:CVE-2026-128807",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-128807",
+      "status": "Received",
+      "published": "2026-12-31T07:18:38.817",
+      "last_modified": "2026-12-31T07:18:38.817",
+      "cvss": 10.0,
+      "severity": "CRITICAL",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-78"
+      ],
+      "cpes": [],
+      "description": "OS Command Injection in the SetAIEnable function API endpoint of ICP DAS U-7526M firmware version before 16.0.3.0 allows remote attackers to execute arbitrary OS commands with root privileges.",
+      "exploited": [],
+      "references": [
+        "https://zuso.ai/cve-advisory/advisory"
+      ],
+      "fetched": "2026-12-31T07:31:19Z"
+    },
+    {
+      "id": "cve:CVE-2026-128808",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-128808",
+      "status": "Received",
+      "published": "2026-12-31T07:18:38.960",
+      "last_modified": "2026-12-31T07:18:38.960",
+      "cvss": 10.0,
+      "severity": "CRITICAL",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-78"
+      ],
+      "cpes": [],
+      "description": "OS Command Injection in the VariableInformation API endpoint of ICP DAS U-7526M firmware version before 16.0.3.0 allows remote attackers to execute arbitrary OS commands with root privileges.",
+      "exploited": [],
+      "references": [
+        "https://zuso.ai/cve-advisory/advisory"
+      ],
+      "fetched": "2026-12-31T07:31:19Z"
+    },
+    {
+      "id": "cve:CVE-2026-128809",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-128809",
+      "status": "Received",
+      "published": "2026-12-31T07:18:39.100",
+      "last_modified": "2026-12-31T07:18:39.100",
+      "cvss": 10.0,
+      "severity": "CRITICAL",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-78"
+      ],
+      "cpes": [],
+      "description": "OS Command Injection in the file operation function API endpoints of ICP DAS U-7526M firmware version before 16.0.3.0 allows remote attackers to execute arbitrary OS commands with root privileges.",
+      "exploited": [],
+      "references": [
+        "https://zuso.ai/cve-advisory/advisory"
+      ],
+      "fetched": "2026-12-31T07:31:19Z"
+    },
+    {
+      "id": "cve:CVE-2026-128810",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-128810",
+      "status": "Received",
+      "published": "2026-12-31T07:18:39.243",
+      "last_modified": "2026-12-31T07:18:39.243",
+      "cvss": 10.0,
+      "severity": "CRITICAL",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-78"
+      ],
+      "cpes": [],
+      "description": "OS Command Injection in the archive operation function API endpoints of ICP DAS U-7526M firmware version before 16.0.3.0 allows remote attackers to execute arbitrary OS commands with root privileges.",
+      "exploited": [],
+      "references": [
+        "https://zuso.ai/cve-advisory/advisory"
+      ],
+      "fetched": "2026-12-31T07:31:19Z"
+    },
+    {
+      "id": "cve:CVE-2026-128811",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-128811",
+      "status": "Received",
+      "published": "2026-12-31T07:18:39.370",
+      "last_modified": "2026-12-31T07:18:39.370",
+      "cvss": 10.0,
+      "severity": "CRITICAL",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-78"
+      ],
+      "cpes": [],
+      "description": "OS Command Injection in the Curl function API endpoint of ICP DAS U-7526M firmware version before 16.0.3.0 allows remote attackers to execute arbitrary OS commands with root privileges.",
+      "exploited": [],
+      "references": [
+        "https://zuso.ai/cve-advisory/advisory"
+      ],
+      "fetched": "2026-12-31T07:31:19Z"
+    },
+    {
+      "id": "cve:CVE-2026-128812",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-128812",
+      "status": "Received",
+      "published": "2026-12-31T07:18:39.547",
+      "last_modified": "2026-12-31T07:18:39.547",
+      "cvss": 10.0,
+      "severity": "CRITICAL",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-78"
+      ],
+      "cpes": [],
+      "description": "OS Command Injection in the MqttConnectionTest function API endpoint of ICP DAS U-7526M firmware version before 16.0.3.0 allows remote attackers to execute arbitrary OS commands with root privileges.",
+      "exploited": [],
+      "references": [
+        "https://zuso.ai/cve-advisory/advisory"
+      ],
+      "fetched": "2026-12-31T07:31:19Z"
+    },
+    {
+      "id": "cve:CVE-2026-128813",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-128813",
+      "status": "Received",
+      "published": "2026-12-31T07:18:39.733",
+      "last_modified": "2026-12-31T07:18:39.733",
+      "cvss": 10.0,
+      "severity": "CRITICAL",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-78"
+      ],
+      "cpes": [],
+      "description": "OS Command Injection in the GenerateHttpsCertificate function API endpoint of ICP DAS U-7526M firmware version before 16.0.3.0 allows remote attackers to execute arbitrary OS commands with root privileges.",
+      "exploited": [],
+      "references": [
+        "https://zuso.ai/cve-advisory/advisory"
+      ],
+      "fetched": "2026-12-31T07:31:19Z"
+    },
+    {
+      "id": "cve:CVE-2026-128814",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-128814",
+      "status": "Received",
+      "published": "2026-12-31T07:18:39.880",
+      "last_modified": "2026-12-31T07:18:39.880",
+      "cvss": 10.0,
+      "severity": "CRITICAL",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-78"
+      ],
+      "cpes": [],
+      "description": "OS Command Injection in the ReadRuntimeData and WriteRuntimeData function API endpoints of ICP DAS U-7526M firmware version before 16.0.3.0 allows remote attackers to execute arbitrary OS commands with root privileges.",
+      "exploited": [],
+      "references": [
+        "https://zuso.ai/cve-advisory/advisory"
+      ],
+      "fetched": "2026-12-31T07:31:19Z"
+    },
+    {
+      "id": "cve:CVE-2026-128815",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-128815",
+      "status": "Received",
+      "published": "2026-12-31T07:18:40.013",
+      "last_modified": "2026-12-31T07:18:40.013",
+      "cvss": 10.0,
+      "severity": "CRITICAL",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-78"
+      ],
+      "cpes": [],
+      "description": "OS Command Injection in the TestLine function API endpoint of ICP DAS U-7526M firmware version before 16.0.3.0 allows remote attackers to execute arbitrary OS commands with root privileges.",
+      "exploited": [],
+      "references": [
+        "https://zuso.ai/cve-advisory/advisory"
+      ],
+      "fetched": "2026-12-31T07:31:19Z"
+    },
+    {
+      "id": "cve:CVE-2026-128816",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-128816",
+      "status": "Received",
+      "published": "2026-12-31T07:18:40.147",
+      "last_modified": "2026-12-31T07:18:40.147",
+      "cvss": 10.0,
+      "severity": "CRITICAL",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-78"
+      ],
+      "cpes": [],
+      "description": "OS Command Injection in the WebAllCommandSh function API endpoint of ICP DAS U-7526M firmware version before 16.0.3.0 allows remote attackers to execute arbitrary OS commands with root privileges.",
+      "exploited": [],
+      "references": [
+        "https://zuso.ai/cve-advisory/advisory"
+      ],
+      "fetched": "2026-12-31T07:31:19Z"
     },
     {
       "id": "cve:CVE-2026-159389",
@@ -1418,6 +1770,50 @@
         "https://vuldb.com/vuln/467726/cti"
       ],
       "fetched": "2026-12-31T06:31:13Z"
+    },
+    {
+      "id": "cve:CVE-2026-128800",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-128800",
+      "status": "Received",
+      "published": "2026-12-31T07:18:37.560",
+      "last_modified": "2026-12-31T07:18:37.560",
+      "cvss": 9.3,
+      "severity": "CRITICAL",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+      "cwe": [
+        "CWE-306"
+      ],
+      "cpes": [],
+      "description": "Missing Authentication for Critical Function in the web management API of ICP DAS U-7526M firmware version before 16.0.3.0 allows remote attackers to invoke administrative functions via crafted API requests.",
+      "exploited": [],
+      "references": [
+        "https://zuso.ai/cve-advisory/advisory"
+      ],
+      "fetched": "2026-12-31T07:31:19Z"
+    },
+    {
+      "id": "cve:CVE-2026-152453",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-152453",
+      "status": "Deferred",
+      "published": "2026-12-31T07:18:40.530",
+      "last_modified": "2026-12-31T07:18:40.713",
+      "cvss": 9.3,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:L",
+      "cwe": [
+        "CWE-89"
+      ],
+      "cpes": [],
+      "description": "Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in impleCode Product Catalog Simple post-type-x allows Blind SQL Injection.This issue affects Product Catalog Simple: from n/a through 1.9.3.",
+      "exploited": [],
+      "references": [
+        "https://patchstack.com/database/wordpress/plugin/post-type-x/vulnerability/wordpress-product-catalog-simple-plugin-1-9-3-sql-injection-vulnerability?_s_id=cve"
+      ],
+      "fetched": "2026-12-31T07:31:19Z"
     },
     {
       "id": "cve:CVE-2026-157129",
@@ -2861,7 +3257,7 @@
   ],
   "counts": {
     "news": 36,
-    "cve": 98,
+    "cve": 116,
     "osv": 3
   },
   "briefings": []
