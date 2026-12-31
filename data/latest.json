@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31T16:01:26Z",
+  "generated": "2026-12-31T16:16:00Z",
   "window_hours": 24,
   "news": [
     {
@@ -241,18 +241,18 @@
       "fetched": "2026-12-31T16:01:26Z"
     },
     {
-      "id": "news:7ed117f0ba107f85",
+      "id": "news:58c9aaacdb16caa3",
       "type": "news",
-      "source": "Kevin Beaumont (Mastodon)",
-      "title": "waiting for somebody to have a melt down over my skeet what happened with Mythos (essentially, nothing of value) and AOFs like Artex (probab…",
-      "url": "https://cyberplace.social/@GossiTheDog/117876042764691426",
-      "published": "2026-12-30T15:47:52Z",
-      "summary": "waiting for somebody to have a melt down over my skeet what happened with Mythos (essentially, nothing of value) and AOFs like Artex (probably another year+ of big breaches) is entirely predictable - and it's kinda a shame the IR industry didn't clock it and staff up for it. Zero days? Orgs still haven't patched their internet facing systems from 2 years ago. And don't know what APIs they made. And they're outsourcing developers to vibe coding. Of course they're in a mess.",
-      "exploited": [
-        "zero-day"
+      "source": "BleepingComputer",
+      "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+      "published": "2026-12-31T16:14:11Z",
+      "summary": "Anthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two of its Gemini AI models. [...]",
+      "exploited": [],
+      "tags": [
+        "Security"
       ],
-      "tags": [],
-      "fetched": "2026-12-30T16:01:52Z"
+      "fetched": "2026-12-31T16:16:00Z"
     },
     {
       "id": "news:629a24309f39db1d",
@@ -469,126 +469,6 @@
     }
   ],
   "cve": [
-    {
-      "id": "kev:CVE-2026-107105",
-      "type": "kev",
-      "source": "CISA KEV",
-      "cve_id": "CVE-2026-107105",
-      "vendor": "Trellix",
-      "product": "Trellix HX Console",
-      "title": "Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
-      "date_added": "2026-12-30",
-      "due_date": "2027-01-02",
-      "ransomware_use": "Unknown",
-      "description": "Trellix HX Console contains an authentication bypass using an alternate path or channel vulnerability. An unauthenticated remote attacker with network access to an affected HX Console may send specially crafted data to bypass application authorization controls and upload arbitrary files to the security-content update directory. This vulnerability can be chained with CVE-2026-107101 and CVE-2026-13403.",
-      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "fetched": "2026-12-30T16:15:59Z"
-    },
-    {
-      "id": "kev:CVE-2026-149566",
-      "type": "kev",
-      "source": "CISA KEV",
-      "cve_id": "CVE-2026-149566",
-      "vendor": "Broadcom",
-      "product": "VMware vCenter",
-      "title": "Broadcom VMware vCenter OS Command Injection Vulnerability",
-      "date_added": "2026-12-30",
-      "due_date": "2027-01-02",
-      "ransomware_use": "Unknown",
-      "description": "Broadcom VMware vCenter contains an OS command injection vulnerability in the sendmail workflow that allows an authenticated attacker with administrative privileges and network access to execute arbitrary commands on vCenter.",
-      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "fetched": "2026-12-30T16:15:59Z"
-    },
-    {
-      "id": "kev:CVE-2026-13403",
-      "type": "kev",
-      "source": "CISA KEV",
-      "cve_id": "CVE-2026-13403",
-      "vendor": "Trellix",
-      "product": "Trellix HX Console",
-      "title": "Trellix HX Console Server-Side Request Forgery Vulnerability",
-      "date_added": "2026-12-30",
-      "due_date": "2027-01-02",
-      "ransomware_use": "Unknown",
-      "description": "Trellix HX Console contains a server-side request forgery vulnerability in an unauthenticated PDF generation endpoint. An unauthenticated remote attacker can supply an arbitrary code query parameter that causes server-side requests and permits arbitrary command execution. This vulnerability can be chained with CVE-2026-107101 and CVE-2026-107105.",
-      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "fetched": "2026-12-30T16:15:59Z"
-    },
-    {
-      "id": "kev:CVE-2026-107101",
-      "type": "kev",
-      "source": "CISA KEV",
-      "cve_id": "CVE-2026-107101",
-      "vendor": "Trellix",
-      "product": "Trellix HX Console",
-      "title": "Trellix HX Console Authentication Bypass by Spoofing Vulnerability",
-      "date_added": "2026-12-30",
-      "due_date": "2027-01-02",
-      "ransomware_use": "Unknown",
-      "description": "Trellix HX Console contains an authentication bypass by spoofing vulnerability caused by improper Host header validation. An unauthenticated remote attacker can inject a crafted Host header to bypass authentication and gain access to protected information. This vulnerability can be chained with CVE-2026-107105 and CVE-2026-13403.",
-      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "fetched": "2026-12-30T16:15:59Z"
-    },
-    {
-      "id": "kev:CVE-2026-94182",
-      "type": "kev",
-      "source": "CISA KEV",
-      "cve_id": "CVE-2026-94182",
-      "vendor": "PaperCut",
-      "product": "PaperCut NG/MF",
-      "title": "PaperCut NG/MF Weak Authentication Vulnerability",
-      "date_added": "2026-12-30",
-      "due_date": "2027-01-02",
-      "ransomware_use": "Unknown",
-      "description": "PaperCut NG/MF contains a weak authentication vulnerability in its Release Station XML-RPC functionality that can allow an unauthenticated remote attacker to obtain a valid authentication token and access protected application functionality.",
-      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "fetched": "2026-12-30T16:15:59Z"
-    },
-    {
-      "id": "kev:CVE-2026-160616",
-      "type": "kev",
-      "source": "CISA KEV",
-      "cve_id": "CVE-2026-160616",
-      "vendor": "PaperCut",
-      "product": "PaperCut NG/MF",
-      "title": "PaperCut NG/MF Insufficient Granularity of Access Control Vulnerability",
-      "date_added": "2026-12-30",
-      "due_date": "2027-01-13",
-      "ransomware_use": "Unknown",
-      "description": "PaperCut NG/MF contains an insufficient granularity of access control vulnerability in an external API that allows an authenticated nonprivileged attacker to modify restricted configuration and security settings.",
-      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "fetched": "2026-12-30T16:15:59Z"
-    },
-    {
-      "id": "kev:CVE-2026-160618",
-      "type": "kev",
-      "source": "CISA KEV",
-      "cve_id": "CVE-2026-160618",
-      "vendor": "PaperCut",
-      "product": "NG/MF",
-      "title": "PaperCut MF External Control of File Name or Path Vulnerability",
-      "date_added": "2026-12-30",
-      "due_date": "2027-01-13",
-      "ransomware_use": "Unknown",
-      "description": "PaperCut MF contains an external control of file name or path vulnerability that can allow a privileged attacker to write attacker-controlled content to locations writable by the Application Server account.",
-      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "fetched": "2026-12-30T16:15:59Z"
-    },
-    {
-      "id": "kev:CVE-2026-160619",
-      "type": "kev",
-      "source": "CISA KEV",
-      "cve_id": "CVE-2026-160619",
-      "vendor": "PaperCut",
-      "product": "MF",
-      "title": "PaperCut MF Deserialization of Untrusted Data Vulnerability",
-      "date_added": "2026-12-30",
-      "due_date": "2027-01-02",
-      "ransomware_use": "Unknown",
-      "description": "PaperCut MF contains a deserialization of untrusted data vulnerability that can allow an attacker able to place a crafted file in a sensitive location to execute arbitrary code with Application Server privileges.",
-      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "fetched": "2026-12-30T16:15:59Z"
-    },
     {
       "id": "cve:CVE-2026-128801",
       "type": "cve",
@@ -2630,7 +2510,7 @@
   ],
   "counts": {
     "news": 33,
-    "cve": 89,
+    "cve": 81,
     "osv": 3
   },
   "briefings": []
