@@ -1,1 +1,82 @@
-[]
+[
+  {
+    "id": "cve:CVE-2026-162910",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-162910",
+    "status": "Received",
+    "published": "2026-12-31T04:18:03.860",
+    "last_modified": "2026-12-31T04:18:03.860",
+    "cvss": 9.4,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:P/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-79"
+    ],
+    "cpes": [],
+    "description": "MikoPBX 2026.1.223 before 2026.12.32 contains a stored cross-site scripting vulnerability that allows attackers with SIP extension credentials to inject scripts via the device User-Agent header. When administrators view the employee page, unescaped User-Agent values from getStatus and getHistory run in their session, enabling REST API calls including system:executeBashCommand as root.",
+    "exploited": [],
+    "references": [
+      "https://github.com/mikopbx/Core/blob/2026.11.1/sites/admin-cabinet/assets/js/src/Extensions/extension-modify-status-monitor.js#L307-L312",
+      "https://github.com/mikopbx/Core/commit/78f784a1c2cb7691a20abaf8fc6f1ece295d5443",
+      "https://github.com/mikopbx/Core/releases/tag/2026.12.32",
+      "https://github.com/mikopbx/Core/security/advisories/GHSA-98c7-3q58-9w54",
+      "https://www.vulncheck.com/advisories/mikopbx-2026.1.223-before-2026.12.32-stored-xss-via-sip-user-agent"
+    ],
+    "fetched": "2026-12-31T04:31:16Z"
+  },
+  {
+    "id": "cve:CVE-2026-162911",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-162911",
+    "status": "Received",
+    "published": "2026-12-31T04:18:04.053",
+    "last_modified": "2026-12-31T04:18:04.053",
+    "cvss": 9.3,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-94"
+    ],
+    "cpes": [],
+    "description": "MikoPBX 2021.1.54 before 2026.12.32 contains a dialplan injection vulnerability that allows unauthenticated attackers to inject Asterisk applications by embedding unfiltered SIP call data in ExecIf() and $[...] expressions. Attackers calling through a trunk can send a crafted caller number containing ')' and ':' characters to add a MixMonitor application that executes OS commands as root.",
+    "exploited": [],
+    "references": [
+      "https://github.com/mikopbx/Core/blob/2026.11.1/src/Core/Asterisk/Configs/Generators/Extensions/IncomingContexts.php#L280",
+      "https://github.com/mikopbx/Core/commit/ce550b03562445fefec12a770439f15319d34e6b",
+      "https://github.com/mikopbx/Core/commit/f9fb8eb18f7af7d59b4c76f7dc6f3adc2a0a82db",
+      "https://github.com/mikopbx/Core/releases/tag/2026.12.32",
+      "https://github.com/mikopbx/Core/security/advisories/GHSA-985j-8p6c-989x",
+      "https://www.vulncheck.com/advisories/mikopbx-2021.1.54-before-2026.12.32-unauthenticated-dialplan-injection-via-caller-number"
+    ],
+    "fetched": "2026-12-31T04:31:16Z"
+  },
+  {
+    "id": "cve:CVE-2026-52351",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-52351",
+    "status": "Deferred",
+    "published": "2026-12-31T04:18:04.780",
+    "last_modified": "2026-12-31T04:18:04.950",
+    "cvss": 9.3,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:L",
+    "cwe": [
+      "CWE-89"
+    ],
+    "cpes": [],
+    "description": "ILIAS before 9.20, 10 before 10.8 and 11 before 11.1 allows SQL injection in the MyStaff lists. ilTable2GUI::determineOffsetAndOrder() takes the sort field from an attacker-controlled table navigation request parameter, for example myst_lu_table_nav, and the in_array($order, $this->sortable_fields) allowlist is only applied when that parameter is empty, so setting it bypasses the allowlist. The unvalidated value is then concatenated into the ORDER BY clause of raw queries in ilMStListUsers::getData(), ilMStListCourses::getData(), and ilMStListCompetencesSkills::getData(). This allows arbitrary database content to be read, including password hashes and active session identifiers from usr_data and usr_session, which enables takeover of an administrator session. Because the manipulated sort value is persisted in the session by storeProperty(), the injected ORDER BY keeps executing on subsequent requests. (ILIAS 8 is also affected.)",
+    "exploited": [],
+    "references": [
+      "https://github.com/ILIAS-eLearning/ILIAS/commit/ca3210b0fed02daeff58c87055577a1ed759af9f",
+      "https://github.com/ILIAS-eLearning/ILIAS/releases/tag/v10.8",
+      "https://github.com/ILIAS-eLearning/ILIAS/releases/tag/v11.1",
+      "https://github.com/ILIAS-eLearning/ILIAS/releases/tag/v9.20",
+      "https://mantis.ilias.de/view.php?id=47691",
+      "https://turingpoint.de/advisories/tp-2026-005/"
+    ],
+    "fetched": "2026-12-31T04:31:16Z"
+  }
+]
