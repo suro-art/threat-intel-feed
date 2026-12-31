@@ -98,5 +98,222 @@
       "https://www.vulncheck.com/advisories/baarai-artex-0.7.2-shared-browser-filename-argument-guard-bypass-leading-to-rce"
     ],
     "fetched": "2026-12-31T01:31:36Z"
+  },
+  {
+    "id": "cve:CVE-2022-51038",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2022-51038",
+    "status": "Received",
+    "published": "2026-12-31T03:18:06.590",
+    "last_modified": "2026-12-31T03:18:06.590",
+    "cvss": 9.3,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-321"
+    ],
+    "cpes": [],
+    "description": "Virto Commerce Platform 3.0.0 before 3.216.0 contains an authentication bypass vulnerability that allows unauthenticated attackers to forge JWT access tokens using a hard-coded signing key. Attackers can sign tokens with the shipped virtocommerce.pfx key carrying the __administrator role to list accounts and create administrator accounts via the platform API.",
+    "exploited": [],
+    "references": [
+      "https://github.com/VirtoCommerce/vc-platform/blob/3.215.0/src/VirtoCommerce.Platform.Web/Startup.cs#L219-L245",
+      "https://github.com/VirtoCommerce/vc-platform/blob/3.215.0/src/VirtoCommerce.Platform.Web/Startup.cs#L353-L366",
+      "https://github.com/VirtoCommerce/vc-platform/blob/3.215.0/src/VirtoCommerce.Platform.Web/appsettings.json#L61-L69",
+      "https://github.com/VirtoCommerce/vc-platform/commit/a2d3ff71b747fae42de86c3e7a9ebd37facaf79e",
+      "https://github.com/VirtoCommerce/vc-platform/pull/2501",
+      "https://github.com/VirtoCommerce/vc-platform/releases/tag/3.216.0",
+      "https://www.vulncheck.com/advisories/virto-commerce-platform-3.0.0-before-3.216.0-authentication-bypass-via-hard-coded-jwt-key"
+    ],
+    "fetched": "2026-12-31T03:31:21Z"
+  },
+  {
+    "id": "cve:CVE-2026-162879",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-162879",
+    "status": "Received",
+    "published": "2026-12-31T03:18:09.103",
+    "last_modified": "2026-12-31T03:18:09.103",
+    "cvss": 9.3,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-22"
+    ],
+    "cpes": [],
+    "description": "Magic before 23.5.19 contains a path traversal vulnerability in the unauthenticated download-pdf and download-txt endpoints that allows attackers to read any file under the files/ root via ../ sequences in the file parameter. Attackers can read files/config/appsettings.json to obtain the magic:auth:secret signing key, forge a root JWT, and execute Hyperlambda code through the evaluator endpoint.",
+    "exploited": [],
+    "references": [
+      "https://github.com/polterguy/magic/blob/v23.5.18/backend/files/system/openai/download-pdf.get.hl#L12-L28",
+      "https://github.com/polterguy/magic/blob/v23.5.18/backend/files/system/openai/download-txt.get.hl#L12-L28",
+      "https://github.com/polterguy/magic/commit/a2e07fae642229cc8582c0cd41f66ff4d03fb455",
+      "https://github.com/polterguy/magic/releases/tag/v23.5.19",
+      "https://github.com/polterguy/magic/security/advisories/GHSA-8vp3-87h4-27jc",
+      "https://www.vulncheck.com/advisories/magic-before-23.5.19-unauthenticated-path-traversal-via-download-pdf-and-download-txt"
+    ],
+    "fetched": "2026-12-31T03:31:21Z"
+  },
+  {
+    "id": "cve:CVE-2026-162888",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-162888",
+    "status": "Deferred",
+    "published": "2026-12-31T03:18:10.860",
+    "last_modified": "2026-12-31T03:18:11.020",
+    "cvss": 9.1,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-295"
+    ],
+    "cpes": [],
+    "description": "Semaphore UI before 2.20.23 contains an improper certificate validation vulnerability in tryFindLDAPUser() in api/login.go, which hardcodes InsecureSkipVerify when ldap_needtls is enabled. Man-in-the-middle attackers can present any certificate to capture bind DN and user passwords, and forge LDAP bind responses to log in as any user including administrators.",
+    "exploited": [],
+    "references": [
+      "https://github.com/semaphoreui/semaphore/blob/v2.18.5/api/login.go#L52-L56",
+      "https://github.com/semaphoreui/semaphore/blob/v2.19.21/api/login.go#L52-L56",
+      "https://github.com/semaphoreui/semaphore/commit/048df99552d9f0f91e71f413bfdb589a4c81394c",
+      "https://github.com/semaphoreui/semaphore/releases/tag/v2.20.23",
+      "https://www.vulncheck.com/advisories/semaphore-ui-before-2.20.23-improper-certificate-validation-in-ldap-tls-connection"
+    ],
+    "fetched": "2026-12-31T03:31:21Z"
+  },
+  {
+    "id": "cve:CVE-2026-162891",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-162891",
+    "status": "Awaiting Analysis",
+    "published": "2026-12-31T03:18:11.437",
+    "last_modified": "2026-12-31T03:18:11.597",
+    "cvss": 9.3,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-287"
+    ],
+    "cpes": [],
+    "description": "LibreChat before 0.9.0 contains an authentication bypass vulnerability that allows unauthenticated attackers to sign in as other users by supplying unverified provider emails during Discord or OpenID login. Attackers can set a victim's email unverified on their own Discord or OpenID account to hijack Discord-registered or unbound pre-created OpenID accounts, including administrators, and bypass registration.allowedDomains.",
+    "exploited": [],
+    "references": [
+      "https://github.com/LibreChat-AI/LibreChat/blob/v0.8.9/api/strategies/discordStrategy.js#L15-L22",
+      "https://github.com/LibreChat-AI/LibreChat/blob/v0.8.9/api/strategies/socialLogin.js#L55-L91",
+      "https://github.com/LibreChat-AI/LibreChat/blob/v0.8.9/packages/api/src/auth/openid.ts#L270-L307",
+      "https://github.com/LibreChat-AI/LibreChat/commit/a0065b602bd8fda9a10322ca99e68ed2f3f4da97",
+      "https://github.com/LibreChat-AI/LibreChat/releases/tag/v0.9.0",
+      "https://github.com/LibreChat-AI/LibreChat/security/advisories/GHSA-mwcv-vvc2-f95v",
+      "https://www.vulncheck.com/advisories/librechat-before-0.9.0-authentication-bypass-via-unverified-social-and-openid-emails"
+    ],
+    "fetched": "2026-12-31T03:31:21Z"
+  },
+  {
+    "id": "cve:CVE-2026-162892",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-162892",
+    "status": "Received",
+    "published": "2026-12-31T03:18:11.630",
+    "last_modified": "2026-12-31T03:18:11.630",
+    "cvss": 9.1,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-307"
+    ],
+    "cpes": [],
+    "description": "Itsaplan through 2.2.0 contains an improper restriction of excessive authentication attempts vulnerability in packages/auth/src/index.ts that keys sign-in rate limits on the client-supplied X-Forwarded-For header. Unauthenticated attackers can rotate X-Forwarded-For values on each POST /api/auth/sign-in/email request to make unlimited password guesses against any account, including administrators.",
+    "exploited": [],
+    "references": [
+      "https://github.com/croffasia/itsaplan/blob/v2.2.0/packages/auth/src/index.ts#L1149-L1152",
+      "https://github.com/croffasia/itsaplan/blob/v2.2.0/packages/auth/src/index.ts#L91-L96",
+      "https://github.com/croffasia/itsaplan/security/advisories/GHSA-hg85-39c4-qm6q",
+      "https://www.vulncheck.com/advisories/itsaplan-through-2.2.0-authentication-rate-limit-bypass-via-x-forwarded-for-header"
+    ],
+    "fetched": "2026-12-31T03:31:21Z"
+  },
+  {
+    "id": "cve:CVE-2026-162896",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-162896",
+    "status": "Received",
+    "published": "2026-12-31T03:18:12.383",
+    "last_modified": "2026-12-31T03:18:12.383",
+    "cvss": 9.3,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-180"
+    ],
+    "cpes": [],
+    "description": "OAuth2 Proxy 7.5.1 before 7.15.5 contains an authentication bypass vulnerability that allows unauthenticated attackers to reach protected resources by exploiting inconsistent skip-auth path interpretation in isAllowedPath() and GetRequestPath(). Attackers can send paths with encoded dot segments, leading double slashes, or servlet matrix parameters that match --skip-auth-route or --skip-auth-regex exemptions while downstream components resolve them to protected resources.",
+    "exploited": [],
+    "references": [
+      "https://github.com/oauth2-proxy/oauth2-proxy/blob/v7.15.4/oauthproxy.go#L598-L616",
+      "https://github.com/oauth2-proxy/oauth2-proxy/blob/v7.15.4/pkg/requests/util/util.go#L51-L61",
+      "https://github.com/oauth2-proxy/oauth2-proxy/commit/bea3f04bf87b93f5354f392fe2216a88e6031350",
+      "https://github.com/oauth2-proxy/oauth2-proxy/releases/tag/v7.15.5",
+      "https://github.com/oauth2-proxy/oauth2-proxy/security/advisories/GHSA-63jm-59jj-478j",
+      "https://www.vulncheck.com/advisories/oauth2-proxy-7.5.1-before-7.15.5-authentication-bypass-via-skip-auth-path-matching"
+    ],
+    "fetched": "2026-12-31T03:31:21Z"
+  },
+  {
+    "id": "cve:CVE-2026-162900",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-162900",
+    "status": "Received",
+    "published": "2026-12-31T03:18:13.170",
+    "last_modified": "2026-12-31T03:18:13.170",
+    "cvss": 9.2,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-290"
+    ],
+    "cpes": [],
+    "description": "Gately 0.3.0 before 0.8.3 contains an authentication bypass vulnerability in GitHub sign-in that allows attackers to spoof allowed identities by matching numeric IDs. Attackers can register a GitHub account whose login name equals an allow-listed numeric account ID, which allowed() in internal/thirdauth/allow.go accepts, to obtain an administrator console session.",
+    "exploited": [],
+    "references": [
+      "https://github.com/wangwanjie/gately/blob/v0.8.1/internal/app/thirdlogin.go#L200-L211",
+      "https://github.com/wangwanjie/gately/blob/v0.8.1/internal/thirdauth/allow.go#L45-L59",
+      "https://github.com/wangwanjie/gately/blob/v0.8.1/internal/thirdauth/provider.go#L326-L329",
+      "https://github.com/wangwanjie/gately/commit/d7df14b4b62247907a416b2358a3bf9489982e2f",
+      "https://github.com/wangwanjie/gately/releases/tag/v0.8.3",
+      "https://github.com/wangwanjie/gately/security/advisories/GHSA-hpg6-hf78-4xpp",
+      "https://www.vulncheck.com/advisories/gately-0.3.0-before-0.8.3-authentication-bypass-via-all-digit-github-login-name"
+    ],
+    "fetched": "2026-12-31T03:31:21Z"
+  },
+  {
+    "id": "cve:CVE-2026-162901",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-162901",
+    "status": "Deferred",
+    "published": "2026-12-31T03:18:13.363",
+    "last_modified": "2026-12-31T03:18:13.823",
+    "cvss": 9.2,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-287"
+    ],
+    "cpes": [],
+    "description": "Dolibarr ERP CRM 18.0.0 through 24.0.4 contains an authentication bypass vulnerability in google_oauthcallback.php that reads the id_token email claim without checking it exists. Unauthenticated attackers with any accepted Google account can supply a state parameter omitting the email scope, causing User::fetch() with an empty email to log them in as the single user, normally the administrator.",
+    "exploited": [],
+    "references": [
+      "https://github.com/Dolibarr/dolibarr/blob/24.0.4/htdocs/core/modules/oauth/google_oauthcallback.php#L105-L113",
+      "https://github.com/Dolibarr/dolibarr/blob/24.0.4/htdocs/core/modules/oauth/google_oauthcallback.php#L294-L302",
+      "https://github.com/Dolibarr/dolibarr/blob/24.0.4/htdocs/core/modules/oauth/google_oauthcallback.php#L355-L368",
+      "https://github.com/Dolibarr/dolibarr/blob/24.0.4/htdocs/user/class/user.class.php#L620-L650",
+      "https://github.com/Dolibarr/dolibarr/commit/63c7ba0bb70d488dbd07141dc7bfcc3e43e83edd",
+      "https://github.com/Dolibarr/dolibarr/pull/44649",
+      "https://www.vulncheck.com/advisories/dolibarr-erp-crm-18.0.0-through-24.0.4-authentication-bypass-via-google-oauth-callback"
+    ],
+    "fetched": "2026-12-31T03:31:21Z"
   }
 ]
