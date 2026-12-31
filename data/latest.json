@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31T10:31:13Z",
+  "generated": "2026-12-31T10:46:31Z",
   "window_hours": 24,
   "news": [
     {
@@ -124,6 +124,25 @@
         "Zoho"
       ],
       "fetched": "2026-12-31T10:15:59Z"
+    },
+    {
+      "id": "news:1159f282ca7b285f",
+      "type": "news",
+      "source": "SecurityWeek",
+      "title": "Third VMware vCenter Flaw Flagged as Exploited in Two Months",
+      "url": "https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/",
+      "published": "2026-12-31T10:30:44Z",
+      "summary": "CVE-2026-149566 is a high-severity authenticated command injection in sendmail workflow that leads to arbitrary command execution. The post Third VMware vCenter Flaw Flagged as Exploited in Two Months appeared first on SecurityWeek .",
+      "exploited": [],
+      "tags": [
+        "Vulnerabilities",
+        "CISA KEV",
+        "exploited",
+        "Featured",
+        "VMware",
+        "vulnerability"
+      ],
+      "fetched": "2026-12-31T10:46:31Z"
     },
     {
       "id": "news:ffd98c4b9480cf0b",
@@ -946,28 +965,6 @@
       "fetched": "2026-12-31T07:31:19Z"
     },
     {
-      "id": "cve:CVE-2026-159389",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-159389",
-      "status": "Deferred",
-      "published": "2026-12-30T10:18:07.717",
-      "last_modified": "2026-12-30T10:18:07.880",
-      "cvss": 9.9,
-      "severity": "CRITICAL",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-94"
-      ],
-      "cpes": [],
-      "description": "Improper Control of Generation of Code ('Code Injection') vulnerability in ShortPixel ShortPixel Image Optimizer shortpixel-image-optimiser allows Remote Code Inclusion.This issue affects ShortPixel Image Optimizer: from n/a through 6.6.3.",
-      "exploited": [],
-      "references": [
-        "https://patchstack.com/database/wordpress/plugin/shortpixel-image-optimiser/vulnerability/wordpress-shortpixel-image-optimizer-plugin-6-6-3-remote-code-execution-rce-vulnerability?_s_id=cve"
-      ],
-      "fetched": "2026-12-30T10:31:19Z"
-    },
-    {
       "id": "cve:CVE-2026-162920",
       "type": "cve",
       "source": "NVD",
@@ -990,95 +987,6 @@
         "https://github.com/yuzutech/kroki/security/advisories/GHSA-h3hf-44rq-5jfq"
       ],
       "fetched": "2026-12-31T05:31:27Z"
-    },
-    {
-      "id": "cve:CVE-2026-157155",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-157155",
-      "status": "Deferred",
-      "published": "2026-12-30T10:18:06.480",
-      "last_modified": "2026-12-30T10:18:06.630",
-      "cvss": 9.8,
-      "severity": "CRITICAL",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-502"
-      ],
-      "cpes": [],
-      "description": "Deserialization of Untrusted Data vulnerability in KaizenCoders Update URLs & Quick and Easy way to search old links and replace them with new links in WordPress update-urls allows Object Injection.This issue affects Update URLs & Quick and Easy way to search old links and replace them with new links in WordPress: from n/a before 1.5.6.",
-      "exploited": [],
-      "references": [
-        "https://patchstack.com/database/wordpress/plugin/update-urls/vulnerability/wordpress-update-urls-quick-and-easy-way-to-search-old-links-and-replace-them-with-new-links-in-wordpress-plugin-1-5-6-php-object-injection-vulnerability?_s_id=cve"
-      ],
-      "fetched": "2026-12-30T10:31:19Z"
-    },
-    {
-      "id": "cve:CVE-2026-158502",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-158502",
-      "status": "Deferred",
-      "published": "2026-12-30T10:18:06.663",
-      "last_modified": "2026-12-30T10:18:06.813",
-      "cvss": 9.8,
-      "severity": "CRITICAL",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-502"
-      ],
-      "cpes": [],
-      "description": "Deserialization of Untrusted Data vulnerability in Pepro Dev. Group PeproDev Ultimate Invoice pepro-ultimate-invoice allows Object Injection.This issue affects PeproDev Ultimate Invoice: from n/a through 3.2.56.",
-      "exploited": [],
-      "references": [
-        "https://patchstack.com/database/wordpress/plugin/pepro-ultimate-invoice/vulnerability/wordpress-peprodev-ultimate-invoice-plugin-3-2-56-php-object-injection-vulnerability?_s_id=cve"
-      ],
-      "fetched": "2026-12-30T10:31:19Z"
-    },
-    {
-      "id": "cve:CVE-2026-158972",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-158972",
-      "status": "Deferred",
-      "published": "2026-12-30T10:18:06.847",
-      "last_modified": "2026-12-30T10:18:07.010",
-      "cvss": 9.8,
-      "severity": "CRITICAL",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-266"
-      ],
-      "cpes": [],
-      "description": "Incorrect Privilege Assignment vulnerability in WordLift Srl WordLift wordlift allows Privilege Escalation.This issue affects WordLift: from n/a through 3.54.20.",
-      "exploited": [],
-      "references": [
-        "https://patchstack.com/database/wordpress/plugin/wordlift/vulnerability/wordpress-wordlift-plugin-3-54-20-privilege-escalation-vulnerability?_s_id=cve"
-      ],
-      "fetched": "2026-12-30T10:31:19Z"
-    },
-    {
-      "id": "cve:CVE-2026-162399",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-162399",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-30T10:18:10.000",
-      "last_modified": "2026-12-30T10:18:10.187",
-      "cvss": 9.8,
-      "severity": "CRITICAL",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-      "cwe": [
-        "CWE-78"
-      ],
-      "cpes": [],
-      "description": "A flaw was found in the redis resource agent in resource-agents, which is used to manage Redis or Valkey servers in Pacemaker clusters. The agent processes the managed server's INFO response in an unsafe way, allowing a client of the managed server to execute arbitrary commands as root on the cluster node. An attacker needs client access to the managed server with permission to run a small set of database commands; on servers without authentication configured, any client that can reach the server port can exploit this flaw to gain root privileges on the cluster node.",
-      "exploited": [],
-      "references": [
-        "https://access.redhat.com/security/cve/CVE-2026-162399",
-        "https://bugzilla.redhat.com/show_bug.cgi?id=2609109"
-      ],
-      "fetched": "2026-12-30T10:31:19Z"
     },
     {
       "id": "cve:CVE-2026-159730",
@@ -1754,148 +1662,6 @@
         "https://vuldb.com/vuln/467777/cti"
       ],
       "fetched": "2026-12-31T08:31:16Z"
-    },
-    {
-      "id": "cve:CVE-2026-159305",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-159305",
-      "status": "Deferred",
-      "published": "2026-12-30T10:18:07.057",
-      "last_modified": "2026-12-30T10:18:07.680",
-      "cvss": 9.3,
-      "severity": "CRITICAL",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:L",
-      "cwe": [
-        "CWE-89"
-      ],
-      "cpes": [],
-      "description": "Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in Ultimate Member JobBoardWP – Job Board Listings and Submissions jobboardwp allows Blind SQL Injection.This issue affects JobBoardWP – Job Board Listings and Submissions: from n/a through 1.3.7.",
-      "exploited": [],
-      "references": [
-        "https://patchstack.com/database/wordpress/plugin/jobboardwp/vulnerability/wordpress-jobboardwp-job-board-listings-and-submissions-plugin-1-3-7-sql-injection-vulnerability?_s_id=cve"
-      ],
-      "fetched": "2026-12-30T10:31:19Z"
-    },
-    {
-      "id": "cve:CVE-2026-159678",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-159678",
-      "status": "Deferred",
-      "published": "2026-12-30T10:18:07.910",
-      "last_modified": "2026-12-30T10:18:08.100",
-      "cvss": 9.3,
-      "severity": "CRITICAL",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:L",
-      "cwe": [
-        "CWE-89"
-      ],
-      "cpes": [],
-      "description": "Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in Podlove org Podlove Podcast Publisher podlove-podcasting-plugin-for-wordpress allows SQL Injection.This issue affects Podlove Podcast Publisher: from n/a through 4.5.10.",
-      "exploited": [],
-      "references": [
-        "https://patchstack.com/database/wordpress/plugin/podlove-podcasting-plugin-for-wordpress/vulnerability/wordpress-podlove-podcast-publisher-plugin-4-5-10-sql-injection-vulnerability?_s_id=cve"
-      ],
-      "fetched": "2026-12-30T10:31:19Z"
-    },
-    {
-      "id": "cve:CVE-2026-159725",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-159725",
-      "status": "Deferred",
-      "published": "2026-12-30T10:18:08.130",
-      "last_modified": "2026-12-30T10:18:08.280",
-      "cvss": 9.3,
-      "severity": "CRITICAL",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:L",
-      "cwe": [
-        "CWE-89"
-      ],
-      "cpes": [],
-      "description": "Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in Groundhogg Groundhogg groundhogg allows SQL Injection.This issue affects Groundhogg: from n/a through 4.14.3.",
-      "exploited": [],
-      "references": [
-        "https://patchstack.com/database/wordpress/plugin/groundhogg/vulnerability/wordpress-groundhogg-plugin-4-14-3-sql-injection-vulnerability?_s_id=cve"
-      ],
-      "fetched": "2026-12-30T10:31:19Z"
-    },
-    {
-      "id": "cve:CVE-2026-159748",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-159748",
-      "status": "Deferred",
-      "published": "2026-12-30T10:18:08.487",
-      "last_modified": "2026-12-30T10:18:08.640",
-      "cvss": 9.3,
-      "severity": "CRITICAL",
-      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:L",
-      "cwe": [
-        "CWE-89"
-      ],
-      "cpes": [],
-      "description": "Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in plainware Locatoraid Store Locator locatoraid allows SQL Injection.This issue affects Locatoraid Store Locator: from n/a through 3.9.77.",
-      "exploited": [],
-      "references": [
-        "https://patchstack.com/database/wordpress/plugin/locatoraid/vulnerability/wordpress-locatoraid-store-locator-plugin-3-9-77-sql-injection-vulnerability?_s_id=cve"
-      ],
-      "fetched": "2026-12-30T10:31:19Z"
-    },
-    {
-      "id": "cve:CVE-2026-162121",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-162121",
-      "status": "Deferred",
-      "published": "2026-12-30T10:18:09.207",
-      "last_modified": "2026-12-30T10:18:09.443",
-      "cvss": 9.3,
-      "severity": "CRITICAL",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-77",
-        "CWE-78"
-      ],
-      "cpes": [],
-      "description": "A weakness has been identified in Mercury MAC1200R 2.0_150228/2.0_161124. The impacted element is an unknown function of the file /bin/ated. This manipulation causes os command injection. The attack can be initiated remotely. The exploit has been made available to the public and could be used for attacks. The vendor was contacted early about this disclosure but did not respond in any way.",
-      "exploited": [],
-      "references": [
-        "https://gist.github.com/aaaakkun/0b757621a24fb677d9b4652e213dad89",
-        "https://vuldb.com/cve/CVE-2026-162121",
-        "https://vuldb.com/submit/1140130",
-        "https://vuldb.com/vuln/467222",
-        "https://vuldb.com/vuln/467222/cti"
-      ],
-      "fetched": "2026-12-30T10:31:19Z"
-    },
-    {
-      "id": "cve:CVE-2026-162122",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-162122",
-      "status": "Deferred",
-      "published": "2026-12-30T10:18:09.480",
-      "last_modified": "2026-12-30T10:18:09.707",
-      "cvss": 9.3,
-      "severity": "CRITICAL",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-77",
-        "CWE-78"
-      ],
-      "cpes": [],
-      "description": "A security vulnerability has been detected in Universidad de Chile SUCHAI Flight Software up to 3.0.0.rc-2. This affects the function obc_system of the file src/system/cmdOBC.c of the component OBC Command Handler. Such manipulation leads to os command injection. The attack can be launched remotely. The exploit has been disclosed publicly and may be used. The vendor was contacted early about this disclosure but did not respond in any way.",
-      "exploited": [],
-      "references": [
-        "https://github.com/Axelioc/CVE/blob/main/SUCHAI/suchai-fsw/obc_system/obc_system.md",
-        "https://vuldb.com/cve/CVE-2026-162122",
-        "https://vuldb.com/submit/1140712",
-        "https://vuldb.com/vuln/467223",
-        "https://vuldb.com/vuln/467223/cti"
-      ],
-      "fetched": "2026-12-30T10:31:19Z"
     },
     {
       "id": "cve:CVE-2026-162124",
@@ -3064,8 +2830,8 @@
     }
   ],
   "counts": {
-    "news": 35,
-    "cve": 108,
+    "news": 36,
+    "cve": 97,
     "osv": 3
   },
   "briefings": []
