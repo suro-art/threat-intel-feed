@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31T17:15:53Z",
+  "generated": "2026-12-31T17:31:33Z",
   "window_hours": 24,
   "news": [
     {
@@ -1065,29 +1065,6 @@
       "fetched": "2026-12-31T04:31:16Z"
     },
     {
-      "id": "cve:CVE-2026-160460",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-160460",
-      "status": "Received",
-      "published": "2026-12-30T17:18:11.910",
-      "last_modified": "2026-12-30T17:18:11.910",
-      "cvss": 9.4,
-      "severity": "CRITICAL",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-1321"
-      ],
-      "cpes": [],
-      "description": "An issue has been discovered in Langfuse that, under certain conditions, could allow an authenticated user with dataset-editing permissions to execute arbitrary code on the Langfuse worker. A user can provide a specially crafted field mapping and dataset schema that lead to arbitrary code execution within the shared worker process, exposing data belonging to other projects and organizations in the same deployment.",
-      "exploited": [],
-      "references": [
-        "https://github.com/langfuse/langfuse/releases/tag/v3.227.3",
-        "https://github.com/langfuse/langfuse/releases/tag/v4.106.0"
-      ],
-      "fetched": "2026-12-30T17:31:23Z"
-    },
-    {
       "id": "cve:CVE-2026-162819",
       "type": "cve",
       "source": "NVD",
@@ -1585,30 +1562,6 @@
         "https://www.vulncheck.com/advisories/monai-label-0.1.0-before-0.8.9-unauthenticated-access-via-insecure-default-bind-address"
       ],
       "fetched": "2026-12-31T13:31:13Z"
-    },
-    {
-      "id": "cve:CVE-2026-71999",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-71999",
-      "status": "Received",
-      "published": "2026-12-30T17:18:20.977",
-      "last_modified": "2026-12-30T17:18:20.977",
-      "cvss": 9.3,
-      "severity": "CRITICAL",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-78"
-      ],
-      "cpes": [],
-      "description": "Robustel M1200 firmware before 5.3.7 contains an OS command injection vulnerability in the /weblogin endpoint that allows unauthenticated remote attackers to execute arbitrary commands as root. When username validation or authentication fails, weblogin.lua concatenates the original, unvalidated username parameter into a double-quoted argument of a /usr/bin/black_box command run through os.execute, where shell command substitution remains active. Attackers can send a login request with a username containing $(...) command substitution to execute commands in the root nginx process.",
-      "exploited": [],
-      "references": [
-        "https://support.robustel.com/portal/en/kb/articles/m1200-firmware-download",
-        "https://support.robustel.com/portal/en/kb/vulnerability-reports",
-        "https://www.vulncheck.com/advisories/robustel-m1200-before-5.3.7-unauthenticated-os-command-injection-via-login-username"
-      ],
-      "fetched": "2026-12-30T17:31:23Z"
     },
     {
       "id": "cve:CVE-2026-162644",
@@ -2286,56 +2239,6 @@
         "https://www.joomboost.com/joomla-components/1-joomvideos.html"
       ],
       "fetched": "2026-12-31T16:31:40Z"
-    },
-    {
-      "id": "cve:CVE-2026-160616",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-160616",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-29T00:18:45.430",
-      "last_modified": "2026-12-30T17:19:38.957",
-      "cvss": 7.1,
-      "severity": "HIGH",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-1220"
-      ],
-      "cpes": [],
-      "description": "An external API in PaperCut MF/NG doesn’t enforce all permission checks.\nThis can allow an authenticated, non-privileged attacker with network access to the API to modify restricted configuration and integration settings as well as remove security controls.",
-      "exploited": [
-        "in CISA KEV"
-      ],
-      "references": [
-        "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/",
-        "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-160616"
-      ],
-      "fetched": "2026-12-30T17:31:23Z"
-    },
-    {
-      "id": "cve:CVE-2026-160618",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-160618",
-      "status": "Awaiting Analysis",
-      "published": "2026-12-29T00:18:45.673",
-      "last_modified": "2026-12-30T17:19:38.957",
-      "cvss": 5.9,
-      "severity": "MEDIUM",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:H/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-73"
-      ],
-      "cpes": [],
-      "description": "PaperCut MF does not adequately validate the destination folder supplied with scan jobs submitted through an external API.\nOn servers with a scan-to-folder action configured, this allows an attacker with privileged access and network access to the API to write files with attacker-controlled content to any folder writable by the Application Server account.",
-      "exploited": [
-        "in CISA KEV"
-      ],
-      "references": [
-        "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/",
-        "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-160618"
-      ],
-      "fetched": "2026-12-30T17:31:23Z"
     }
   ],
   "osv": [
@@ -2402,7 +2305,7 @@
   ],
   "counts": {
     "news": 33,
-    "cve": 77,
+    "cve": 73,
     "osv": 3
   },
   "briefings": []
