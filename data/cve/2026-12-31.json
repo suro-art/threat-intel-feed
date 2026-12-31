@@ -395,5 +395,52 @@
       "https://turingpoint.de/advisories/tp-2026-005/"
     ],
     "fetched": "2026-12-31T04:31:16Z"
+  },
+  {
+    "id": "cve:CVE-2026-162918",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-162918",
+    "status": "Received",
+    "published": "2026-12-31T05:19:38.017",
+    "last_modified": "2026-12-31T05:19:38.017",
+    "cvss": 9.2,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-306"
+    ],
+    "cpes": [],
+    "description": "OpenSID before 2607.0.1 exposes the PlaywrightController test-support endpoints (/playwright/artisan, /playwright/query, /playwright/select and /playwright/user) without any authentication or authorization check. The controller only verifies that ENVIRONMENT is \"development\" or \"testing\" (or that demo mode is enabled), so any remote unauthenticated attacker who can reach an instance running in such a configuration - which includes the project's Docker deployment, where CI_ENV is set to development - can invoke arbitrary Laravel Artisan commands and execute arbitrary SQL statements, including writes, against the application database. This permits disclosure and modification of all stored data (for example, user password hashes, the application key, SMTP credentials, and third-party API tokens) and execution of destructive commands such as migrate:fresh or db:wipe, resulting in a complete loss of confidentiality, integrity, and availability of the application and its database.",
+    "exploited": [],
+    "references": [
+      "https://github.com/OpenSID/OpenSID/blob/v2607.0.0/donjo-app/controllers/PlaywrightController.php",
+      "https://github.com/OpenSID/OpenSID/releases/tag/v2607.0.1"
+    ],
+    "fetched": "2026-12-31T05:31:27Z"
+  },
+  {
+    "id": "cve:CVE-2026-162920",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-162920",
+    "status": "Deferred",
+    "published": "2026-12-31T05:19:38.447",
+    "last_modified": "2026-12-31T05:19:38.623",
+    "cvss": 9.8,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-78"
+    ],
+    "cpes": [],
+    "description": "Kroki Server before 0.37.1 has an unauthenticated remote command execution vulnerability in the default TikZ rendering endpoint. Kroki removes PostScript specials only from the top-level DVI file before invoking dvisvgm. An attacker-controlled TeX document can write a virtual-font file in the renderer's permitted temporary working directory. dvisvgm resolves that file after Kroki's sanitizer has completed, and executes its character packet as a nested DVI fragment. A nested PostScript special can therefore reach the Ghostscript-backed handler and execute an attacker-supplied OS command. The issue is reachable through POST /tikz/svg without authentication in the stock official image with secure mode enabled. 0.37.1 fixes the issue by rendering the sanitized DVI from an attacker-free directory. Attack prerequisites are only network access to the default TikZ endpoint. No authentication, user interaction, unsafe-mode setting, plugin, account, companion service, or writable host mount is required. The impact is that an unauthenticated remote attacker can execute arbitrary commands as the kroki container user, compromising confidentiality, integrity, and availability within that account's authority. (Container escape, host compromise, and privilege escalation have not been demonstrated and are not claimed.)",
+    "exploited": [],
+    "references": [
+      "https://github.com/mgieseki/dvisvgm/pull/306",
+      "https://github.com/yuzutech/kroki/releases/tag/v0.37.1",
+      "https://github.com/yuzutech/kroki/security/advisories/GHSA-h3hf-44rq-5jfq"
+    ],
+    "fetched": "2026-12-31T05:31:27Z"
   }
 ]
