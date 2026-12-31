@@ -1079,5 +1079,29 @@
       "https://www.vulncheck.com/advisories/monai-label-0.1.0-before-0.8.9-unauthenticated-access-via-insecure-default-bind-address"
     ],
     "fetched": "2026-12-31T13:31:13Z"
+  },
+  {
+    "id": "cve:CVE-2026-160909",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-160909",
+    "status": "Received",
+    "published": "2026-12-31T16:22:07.683",
+    "last_modified": "2026-12-31T16:22:07.683",
+    "cvss": 9.0,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-434"
+    ],
+    "cpes": [],
+    "description": "Joomla Extension - joomboost.com - Uploads, imports and embed codes bypass member rights, file type and quota checks in JoomVideos extension 1.0.0-6.2.0 - Not every form for uploads, imports and embed codes applied the rights of the member, the allowed file types and the quotas. The issue is fixed in version 6.2.1.",
+    "exploited": [],
+    "references": [
+      "https://mysites.guru/blog/joomvideos-6-2-1-security-release/",
+      "https://www.joomboost.com/components-changelogs/8-joomvideos-changelog/release-1084.html",
+      "https://www.joomboost.com/joomla-components/1-joomvideos.html"
+    ],
+    "fetched": "2026-12-31T16:31:40Z"
   }
 ]
