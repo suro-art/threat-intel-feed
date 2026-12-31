@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31T20:15:53Z",
+  "generated": "2026-12-31T20:31:13Z",
   "window_hours": 24,
   "news": [
     {
@@ -838,6 +838,28 @@
         "https://github.com/yuzutech/kroki/security/advisories/GHSA-h3hf-44rq-5jfq"
       ],
       "fetched": "2026-12-31T05:31:27Z"
+    },
+    {
+      "id": "cve:CVE-2026-163672",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-163672",
+      "status": "Received",
+      "published": "2026-12-31T20:19:16.047",
+      "last_modified": "2026-12-31T20:19:16.047",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-89"
+      ],
+      "cpes": [],
+      "description": "Improper neutralization of special elements used in an SQL command ('SQL injection') vulnerability in eanygo SadernT.\n\nThis issue affects SadernT: 4.2.27.25 and earlier.",
+      "exploited": [],
+      "references": [
+        "https://www.gov.il/en/departments/dynamiccollectors/cve_advisories_listing?skip=0"
+      ],
+      "fetched": "2026-12-31T20:31:13Z"
     },
     {
       "id": "cve:CVE-2026-110272",
@@ -1826,7 +1848,7 @@
   ],
   "counts": {
     "news": 31,
-    "cve": 55,
+    "cve": 56,
     "osv": 2
   },
   "briefings": []
