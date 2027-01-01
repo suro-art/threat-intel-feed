@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01T08:31:06Z",
+  "generated": "2027-01-01T08:45:53Z",
   "window_hours": 24,
   "news": [
     {
@@ -51,37 +51,6 @@
       "exploited": [],
       "tags": [],
       "fetched": "2027-01-01T07:15:11Z"
-    },
-    {
-      "id": "news:16068588fa302a3d",
-      "type": "news",
-      "source": "BleepingComputer",
-      "title": "Vim flaw lets a crafted text file run commands when opened",
-      "url": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
-      "published": "2026-12-31T08:15:23Z",
-      "summary": "A vulnerability in the terminal-based Vim text editor for Linux and other Unix-like systems allows attackers to execute arbitrary operating system commands when users open specially crafted text files. [...]",
-      "exploited": [],
-      "tags": [
-        "Security"
-      ],
-      "fetched": "2026-12-31T08:31:16Z"
-    },
-    {
-      "id": "news:3c157befa77bc269",
-      "type": "news",
-      "source": "SecurityWeek",
-      "title": "US Government Names Crypto Algorithms at Risk From AI Discoveries",
-      "url": "https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries/",
-      "published": "2026-12-31T08:33:19Z",
-      "summary": "Agencies say DSA, old Diffie-Hellman groups and pairing-based cryptography need immediate attention, with P-256 and Ed25519 next. The post US Government Names Crypto Algorithms at Risk From AI Discoveries appeared first on SecurityWeek .",
-      "exploited": [],
-      "tags": [
-        "Data Protection",
-        "Government",
-        "Featured",
-        "PQC"
-      ],
-      "fetched": "2026-12-31T08:45:53Z"
     },
     {
       "id": "news:561b229bfefdece7",
@@ -474,60 +443,6 @@
       "fetched": "2027-01-01T03:31:12Z"
     },
     {
-      "id": "cve:CVE-2026-162739",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-162739",
-      "status": "Deferred",
-      "published": "2026-12-31T08:19:17.603",
-      "last_modified": "2026-12-31T08:19:17.820",
-      "cvss": 9.3,
-      "severity": "CRITICAL",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-77",
-        "CWE-78"
-      ],
-      "cpes": [],
-      "description": "A vulnerability was found in ICP DAS UA-2200 1.5.6.5/1.5.9.2. Affected by this vulnerability is the function Lan1_SetIpv4StaticIp/Lan2_SetIpv4StaticIp of the file /app/Web/Server/ArmAngstromInstructionSet.js of the component LAN IPv4 Static IP Command. Performing a manipulation of the argument ParameterArray results in os command injection. Remote exploitation of the attack is possible. The exploit has been made public and could be used. The vendor was contacted early about this disclosure but did not respond in any way.",
-      "exploited": [],
-      "references": [
-        "https://github.com/Zimo-666/cves/tree/main/icpdas-ua-2200/01-lan-ipv4-static-command-injection",
-        "https://vuldb.com/cve/CVE-2026-162739",
-        "https://vuldb.com/submit/1143724",
-        "https://vuldb.com/vuln/467776",
-        "https://vuldb.com/vuln/467776/cti"
-      ],
-      "fetched": "2026-12-31T08:31:16Z"
-    },
-    {
-      "id": "cve:CVE-2026-162740",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-162740",
-      "status": "Deferred",
-      "published": "2026-12-31T08:19:17.853",
-      "last_modified": "2026-12-31T08:19:18.070",
-      "cvss": 9.3,
-      "severity": "CRITICAL",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-77",
-        "CWE-78"
-      ],
-      "cpes": [],
-      "description": "A vulnerability was determined in ICP DAS UA-5200 1.5.6.5/1.5.8.7. Affected by this issue is the function _GetWebAllLink_ of the file /app/Web/Server/ArmAngstromInstructionSet.js of the component Web Server CGI Interface. Executing a manipulation of the argument ParameterArray can lead to os command injection. The attack can be executed remotely. The exploit has been publicly disclosed and may be utilized. The vendor was contacted early about this disclosure but did not respond in any way.",
-      "exploited": [],
-      "references": [
-        "https://github.com/Zimo-666/cves/tree/main/icpdas-ua-5200/01-getweballlink-command-injection",
-        "https://vuldb.com/cve/CVE-2026-162740",
-        "https://vuldb.com/submit/1143726",
-        "https://vuldb.com/vuln/467777",
-        "https://vuldb.com/vuln/467777/cti"
-      ],
-      "fetched": "2026-12-31T08:31:16Z"
-    },
-    {
       "id": "cve:CVE-2026-163464",
       "type": "cve",
       "source": "NVD",
@@ -823,8 +738,8 @@
   ],
   "osv": [],
   "counts": {
-    "news": 22,
-    "cve": 19,
+    "news": 20,
+    "cve": 17,
     "osv": 0
   },
   "briefings": []
