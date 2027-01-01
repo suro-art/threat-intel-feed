@@ -34,5 +34,57 @@
       "https://patchstack.com/database/wordpress/plugin/contest-gallery/vulnerability/wordpress-contest-gallery-plugin-35-0-3-remote-code-execution-rce-vulnerability?_s_id=cve"
     ],
     "fetched": "2027-01-01T14:31:08Z"
+  },
+  {
+    "id": "cve:CVE-2026-163891",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-163891",
+    "status": "Received",
+    "published": "2027-01-01T15:17:29.323",
+    "last_modified": "2027-01-01T15:17:29.323",
+    "cvss": 9.1,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-307"
+    ],
+    "cpes": [],
+    "description": "PGYER CodeFever before commit a698d5a contains a two-factor authentication bypass vulnerability that allows attackers with a user's password to brute force verification codes. Attackers can send repeated requests to POST /user/verify without attempt limits, or authenticate via Git over HTTP using only credentials, to access accounts and repositories.",
+    "exploited": [],
+    "references": [
+      "https://github.com/PGYER/codefever/blob/21078db3eb0a32c872ebd1c4149b526595779733/application/controllers/apiv1/internal.php#L81-L92",
+      "https://github.com/PGYER/codefever/blob/21078db3eb0a32c872ebd1c4149b526595779733/application/controllers/user.php#L55-L58",
+      "https://github.com/PGYER/codefever/blob/21078db3eb0a32c872ebd1c4149b526595779733/application/controllers/user.php#L88-L115",
+      "https://github.com/PGYER/codefever/commit/4ef24c537d707caa63f94b53b387f560564323ea",
+      "https://github.com/PGYER/codefever/pull/241",
+      "https://www.vulncheck.com/advisories/CVE-2026-163891"
+    ],
+    "fetched": "2027-01-01T15:31:07Z"
+  },
+  {
+    "id": "cve:CVE-2026-163905",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-163905",
+    "status": "Deferred",
+    "published": "2027-01-01T15:17:32.033",
+    "last_modified": "2027-01-01T15:17:32.190",
+    "cvss": 9.3,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-863"
+    ],
+    "cpes": [],
+    "description": "NocoBase before 2.2.59 contains an incorrect authorization vulnerability in the @nocobase/database Repository that allows authenticated users to access unauthorized collections by supplying a targetCollection or values.__collection override. Attackers with self sign-up accounts can call actions like uiSchemaTemplates:get to read other users' e-mails and roles and grant themselves the admin role.",
+    "exploited": [],
+    "references": [
+      "https://github.com/nocobase/nocobase/blob/v2.2.58/packages/core/database/src/repository.ts#L543-L546",
+      "https://github.com/nocobase/nocobase/commit/b5f353b063741417f868fa45463c423d93c338b3",
+      "https://github.com/nocobase/nocobase/releases/tag/v2.2.59",
+      "https://www.vulncheck.com/advisories/CVE-2026-163905"
+    ],
+    "fetched": "2027-01-01T15:31:07Z"
   }
 ]
