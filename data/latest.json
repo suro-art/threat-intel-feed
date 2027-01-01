@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01T14:15:51Z",
+  "generated": "2027-01-01T14:31:08Z",
   "window_hours": 24,
   "news": [
     {
@@ -272,6 +272,28 @@
       "description": "Halo Service Solutions HaloPSA contains an authentication bypass using an alternate path or channel vulnerability in the /api/Tickets endpoint that allows an unauthenticated attacker to access trusted ticket-import functionality and execute attacker-controlled SQL operations as the HaloPSA database login. This can be used to create an Administrator API application, reset administrator passwords, and delete tickets.",
       "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
       "fetched": "2026-12-31T16:46:13Z"
+    },
+    {
+      "id": "cve:CVE-2026-160013",
+      "type": "cve",
+      "source": "NVD",
+      "cve_id": "CVE-2026-160013",
+      "status": "Deferred",
+      "published": "2027-01-01T14:18:42.440",
+      "last_modified": "2027-01-01T14:18:42.593",
+      "cvss": 9.9,
+      "severity": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+      "cwe": [
+        "CWE-94"
+      ],
+      "cpes": [],
+      "description": "Improper Control of Generation of Code ('Code Injection') vulnerability in Wasiliy Strecker Contest Gallery contest-gallery allows Remote Code Inclusion.This issue affects Contest Gallery: from n/a before 35.0.3.",
+      "exploited": [],
+      "references": [
+        "https://patchstack.com/database/wordpress/plugin/contest-gallery/vulnerability/wordpress-contest-gallery-plugin-35-0-3-remote-code-execution-rce-vulnerability?_s_id=cve"
+      ],
+      "fetched": "2027-01-01T14:31:08Z"
     },
     {
       "id": "cve:CVE-2026-156884",
@@ -561,7 +583,7 @@
   "osv": [],
   "counts": {
     "news": 18,
-    "cve": 12,
+    "cve": 13,
     "osv": 0
   },
   "briefings": []
