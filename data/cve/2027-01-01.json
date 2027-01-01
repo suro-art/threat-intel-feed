@@ -80,5 +80,27 @@
       "https://www.vulncheck.com/advisories/CVE-2026-163768"
     ],
     "fetched": "2027-01-01T03:31:12Z"
+  },
+  {
+    "id": "cve:CVE-2026-156884",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-156884",
+    "status": "Received",
+    "published": "2027-01-01T07:18:08.633",
+    "last_modified": "2027-01-01T07:18:08.633",
+    "cvss": 9.8,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "cwe": [
+      "CWE-787"
+    ],
+    "cpes": [],
+    "description": "Pexip Infinity before 41.3, plus 42.0 and 42.1, is affected by improper input validation that allows a remote attacker to trigger an abort or execute code remotely as an unprivileged user on a Pexip Infinity Conferencing Node.",
+    "exploited": [],
+    "references": [
+      "https://docs.pexip.com/admin/security_bulletins.htm"
+    ],
+    "fetched": "2027-01-01T07:31:25Z"
   }
 ]
