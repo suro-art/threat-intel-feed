@@ -1,0 +1,84 @@
+[
+  {
+    "id": "cve:CVE-2026-163740",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-163740",
+    "status": "Deferred",
+    "published": "2027-01-01T03:17:37.237",
+    "last_modified": "2027-01-01T03:17:37.407",
+    "cvss": 9.3,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-287"
+    ],
+    "cpes": [],
+    "description": "Dolibarr ERP CRM 8.0.0 through 24.0.4 contains an authentication bypass vulnerability in check_user_password_ldap() that allows unauthenticated attackers to log in by submitting an empty password. Attackers who know a login name, including an administrator's, can exploit directories treating empty-password binds as unauthenticated success via WebDAV, SOAP, or OpenID-enabled logins to open that user's session.",
+    "exploited": [],
+    "references": [
+      "https://github.com/Dolibarr/dolibarr/blob/24.0.4/htdocs/core/login/functions_ldap.php#L140-L157",
+      "https://github.com/Dolibarr/dolibarr/blob/24.0.4/htdocs/dav/fileserver.php#L150-L155",
+      "https://github.com/Dolibarr/dolibarr/blob/24.0.4/htdocs/main.inc.php#L845",
+      "https://github.com/Dolibarr/dolibarr/commit/5d83bee60d62730b0ebcf5897d996ffe096af1da",
+      "https://github.com/Dolibarr/dolibarr/pull/44939",
+      "https://www.vulncheck.com/advisories/CVE-2026-163740"
+    ],
+    "fetched": "2027-01-01T03:31:12Z"
+  },
+  {
+    "id": "cve:CVE-2026-163741",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-163741",
+    "status": "Received",
+    "published": "2027-01-01T03:17:37.440",
+    "last_modified": "2027-01-01T03:17:37.440",
+    "cvss": 9.3,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-306"
+    ],
+    "cpes": [],
+    "description": "OpenGRC before 1.1.0 contains a missing authentication vulnerability in the vendor portal survey access page that allows unauthenticated attackers to overwrite vendor user passwords via the setPassword() action. Attackers who know or enumerate a survey ID can take over the respondent's vendor account or register a new one, then read and modify that vendor's surveys, answers and documents.",
+    "exploited": [],
+    "references": [
+      "https://github.com/LeeMangold/OpenGRC/blob/v0.1.0-alpha-3/app/Filament/Vendor/Pages/Auth/SurveyAccess.php#L260-L354",
+      "https://github.com/LeeMangold/OpenGRC/blob/v0.1.0-alpha-3/app/Filament/Vendor/Pages/Auth/SurveyAccess.php#L80-L100",
+      "https://github.com/LeeMangold/OpenGRC/blob/v0.1.0-alpha-3/routes/web.php#L69-L71",
+      "https://github.com/LeeMangold/OpenGRC/commit/34a9696a1d8fbb6012027fa7df7ecbbd6b5f2c51",
+      "https://github.com/LeeMangold/OpenGRC/releases/tag/v1.1.0",
+      "https://github.com/LeeMangold/OpenGRC/security/advisories/GHSA-7ww2-x6x4-x7rw",
+      "https://www.vulncheck.com/advisories/CVE-2026-163741"
+    ],
+    "fetched": "2027-01-01T03:31:12Z"
+  },
+  {
+    "id": "cve:CVE-2026-163768",
+    "type": "cve",
+    "source": "NVD",
+    "cve_id": "CVE-2026-163768",
+    "status": "Received",
+    "published": "2027-01-01T03:17:42.807",
+    "last_modified": "2027-01-01T03:17:42.807",
+    "cvss": 9.3,
+    "severity": "CRITICAL",
+    "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+    "cwe": [
+      "CWE-307"
+    ],
+    "cpes": [],
+    "description": "WGDashboard 4.3.0 before 4.3.5 contains an improper restriction of excessive authentication attempts vulnerability that allows unauthenticated attackers to take over client accounts by brute-forcing six-digit reset tokens. Attackers knowing a client's email can request a token, guess all values via /client/api/resetPassword, reset the password and TOTP secret, and read WireGuard private keys.",
+    "exploited": [],
+    "references": [
+      "https://github.com/WGDashboard/WGDashboard/blob/v4.3.4/src/client.py#L98-L160",
+      "https://github.com/WGDashboard/WGDashboard/blob/v4.3.4/src/modules/DashboardClients.py#L418-L460",
+      "https://github.com/WGDashboard/WGDashboard/commit/0a9f37cd2eee67af9440370a0525e48c23501656",
+      "https://github.com/WGDashboard/WGDashboard/releases/tag/v4.3.5",
+      "https://github.com/WGDashboard/WGDashboard/security/advisories/GHSA-6r42-rh28-558x",
+      "https://www.vulncheck.com/advisories/CVE-2026-163768"
+    ],
+    "fetched": "2027-01-01T03:31:12Z"
+  }
+]
