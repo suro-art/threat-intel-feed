@@ -1,19 +1,7 @@
 {
-  "generated": "2027-01-01T01:31:30Z",
+  "generated": "2027-01-01T01:45:52Z",
   "window_hours": 24,
   "news": [
-    {
-      "id": "news:2dc73d200a53e785",
-      "type": "news",
-      "source": "The Hacker News",
-      "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
-      "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
-      "published": "2026-12-31T01:14:13Z",
-      "summary": "An artificial intelligence (AI)-assisted operation has abused the anonymous ticket-creation functionality on HaloPSA 24 days before details of Halo2Shell became public. The activity involved Numa, an AI agent harness that's assessed to be used by a Russian-speaking operator to break into websites. It was observed on December 3, 2026, between 6:59 to 7:31 p.m. UTC, when anonymous POST \"/api/",
-      "exploited": [],
-      "tags": [],
-      "fetched": "2026-12-31T01:31:36Z"
-    },
     {
       "id": "news:153918d6176a89fe",
       "type": "news",
@@ -758,56 +746,6 @@
       "fetched": "2026-12-31T04:31:16Z"
     },
     {
-      "id": "cve:CVE-2026-162819",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-162819",
-      "status": "Deferred",
-      "published": "2026-12-31T01:18:21.077",
-      "last_modified": "2026-12-31T01:18:21.297",
-      "cvss": 9.3,
-      "severity": "CRITICAL",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:N/SC:H/SI:H/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-749"
-      ],
-      "cpes": [],
-      "description": "BaaRai ARTEX 0.7.2 contains a sandbox escape vulnerability that allows remote attackers to execute server-side JavaScript in the panel process by abusing unfiltered shared-browser Playwright MCP tools. Attacker-influenced target content can prompt-inject agents into calling browser_run_code_unsafe, browser_file_upload or browser_drop to access other engagements' workspaces, browser profiles and audit data.",
-      "exploited": [],
-      "references": [
-        "https://github.com/BaaRai/ARTEX/commit/64b5e5dee50bf027015aaad75b4380ca17df086b",
-        "https://github.com/BaaRai/ARTEX/releases/tag/v0.7.3",
-        "https://github.com/BaaRai/ARTEX/security/advisories/GHSA-gm49-hfpg-94jq",
-        "https://www.vulncheck.com/advisories/baarai-artex-0.7.2-sandbox-escape-via-shared-browser-playwright-mcp-tools"
-      ],
-      "fetched": "2026-12-31T01:31:36Z"
-    },
-    {
-      "id": "cve:CVE-2026-162826",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-162826",
-      "status": "Deferred",
-      "published": "2026-12-31T01:18:22.520",
-      "last_modified": "2026-12-31T01:18:22.687",
-      "cvss": 9.3,
-      "severity": "CRITICAL",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:N/SC:H/SI:H/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-73"
-      ],
-      "cpes": [],
-      "description": "BaaRai ARTEX 0.7.2 contains a remote code execution vulnerability because sandboxCheckBrowserInput inspects only URL arguments and ignores the filename argument of shared-browser MCP tools. A malicious scanned page can steer the agent into browser_network_request writing attacker bytes into the panel, planting a PKCS#11 module that Chromium loads to run code as the executor.",
-      "exploited": [],
-      "references": [
-        "https://github.com/BaaRai/ARTEX/commit/ff4c32097aa87881b6e71fc947f429dbf93e2af7",
-        "https://github.com/BaaRai/ARTEX/releases/tag/v0.7.3",
-        "https://github.com/BaaRai/ARTEX/security/advisories/GHSA-pvm4-cqq9-43gf",
-        "https://www.vulncheck.com/advisories/baarai-artex-0.7.2-shared-browser-filename-argument-guard-bypass-leading-to-rce"
-      ],
-      "fetched": "2026-12-31T01:31:36Z"
-    },
-    {
       "id": "cve:CVE-2022-51038",
       "type": "cve",
       "source": "NVD",
@@ -1366,31 +1304,6 @@
       "fetched": "2026-12-31T23:31:29Z"
     },
     {
-      "id": "cve:CVE-2026-162808",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-162808",
-      "status": "Deferred",
-      "published": "2026-12-31T01:18:18.827",
-      "last_modified": "2026-12-31T01:18:18.993",
-      "cvss": 9.2,
-      "severity": "CRITICAL",
-      "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-307"
-      ],
-      "cpes": [],
-      "description": "BaaRai ARTEX from 0.5.1 before 0.7.3 contains a rate limit bypass vulnerability that allows remote attackers to brute force the admin password by rotating IPv6 addresses. The loginLimiter.allow function keys buckets on full client addresses, so attackers can send POST requests to /api/auth/login from one /64 without triggering 429 responses.",
-      "exploited": [],
-      "references": [
-        "https://github.com/BaaRai/ARTEX/commit/fb082dc3d45e6cbf05230d83ca9c40b38318f3a4",
-        "https://github.com/BaaRai/ARTEX/releases/tag/v0.7.3",
-        "https://github.com/BaaRai/ARTEX/security/advisories/GHSA-4rw7-fmfh-3qqq",
-        "https://www.vulncheck.com/advisories/baarai-artex-from-0.5.1-before-0.7.3-login-rate-limit-bypass-via-ipv6-rotation"
-      ],
-      "fetched": "2026-12-31T01:31:36Z"
-    },
-    {
       "id": "cve:CVE-2026-162900",
       "type": "cve",
       "source": "NVD",
@@ -1470,31 +1383,6 @@
       "fetched": "2026-12-31T05:31:27Z"
     },
     {
-      "id": "cve:CVE-2026-162809",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-162809",
-      "status": "Deferred",
-      "published": "2026-12-31T01:18:19.023",
-      "last_modified": "2026-12-31T01:18:19.190",
-      "cvss": 9.1,
-      "severity": "CRITICAL",
-      "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-295"
-      ],
-      "cpes": [],
-      "description": "BaaRai ARTEX before 0.7.3 contains an improper certificate validation vulnerability that allows man-in-the-middle attackers to impersonate the configured HTTPS global egress proxy because InsecureSkipVerify and SslInsecure are enabled. Attackers intercepting the direct/pinned and recorder upstream paths can capture Basic Proxy-Authorization credentials sent after CONNECT and read or alter proxied traffic.",
-      "exploited": [],
-      "references": [
-        "https://github.com/BaaRai/ARTEX/commit/ab7de6e39150045bcc83df2647aa8289d25c0450",
-        "https://github.com/BaaRai/ARTEX/releases/tag/v0.7.3",
-        "https://github.com/BaaRai/ARTEX/security/advisories/GHSA-6p7p-3gxm-pc52",
-        "https://www.vulncheck.com/advisories/baarai-artex-before-0.7.3-improper-certificate-validation-in-https-global-egress-proxy"
-      ],
-      "fetched": "2026-12-31T01:31:36Z"
-    },
-    {
       "id": "cve:CVE-2026-162888",
       "type": "cve",
       "source": "NVD",
@@ -1572,8 +1460,8 @@
   ],
   "osv": [],
   "counts": {
-    "news": 21,
-    "cve": 51,
+    "news": 20,
+    "cve": 47,
     "osv": 0
   },
   "briefings": []
