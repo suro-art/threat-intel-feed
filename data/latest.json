@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01T13:31:09Z",
+  "generated": "2027-01-01T13:45:50Z",
   "window_hours": 24,
   "news": [
     {
@@ -99,6 +99,20 @@
       "exploited": [],
       "tags": [],
       "fetched": "2027-01-01T11:46:02Z"
+    },
+    {
+      "id": "news:96c37ed15d188963",
+      "type": "news",
+      "source": "BleepingComputer",
+      "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+      "url": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
+      "published": "2027-01-01T13:31:39Z",
+      "summary": "A new iOS 27 exploit kit named \"d0wnp0ur\" is being deployed on hacked websites, allowing attackers to target vulnerable iPhones in attempts to steal session cookies and hijack online accounts. [...]",
+      "exploited": [],
+      "tags": [
+        "Security"
+      ],
+      "fetched": "2027-01-01T13:45:50Z"
     },
     {
       "id": "news:016367f8df8f297f",
@@ -411,166 +425,6 @@
       "fetched": "2027-01-01T12:31:25Z"
     },
     {
-      "id": "cve:CVE-2026-163464",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-163464",
-      "status": "Received",
-      "published": "2026-12-31T13:17:53.717",
-      "last_modified": "2026-12-31T13:17:53.717",
-      "cvss": 9.3,
-      "severity": "CRITICAL",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-306"
-      ],
-      "cpes": [],
-      "description": "Guaardvark before 3.6.0 contains a missing authentication vulnerability that allows unauthenticated remote attackers to reach POST /api/swarm/launch because auth_guard.py omits it from protected route lists. Attackers can submit a plan that swarm coding agents execute with permission prompts disabled, achieving remote code execution as the Guaardvark user.",
-      "exploited": [],
-      "references": [
-        "https://github.com/guaardvark/guaardvark/blob/v3.5.2/backend/api/swarm_api.py#L223-L233",
-        "https://github.com/guaardvark/guaardvark/blob/v3.5.2/backend/utils/auth_guard.py#L256-L270",
-        "https://github.com/guaardvark/guaardvark/commit/2d7742d7337b6b4d451e92efff34c85b0d31a111",
-        "https://github.com/guaardvark/guaardvark/releases/tag/v3.6.0",
-        "https://github.com/guaardvark/guaardvark/security/advisories/GHSA-r8wc-h9f9-7fj8",
-        "https://www.vulncheck.com/advisories/guaardvark-before-3.6.0-missing-authentication-via-swarm-launch-endpoint"
-      ],
-      "fetched": "2026-12-31T13:31:13Z"
-    },
-    {
-      "id": "cve:CVE-2026-163465",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-163465",
-      "status": "Received",
-      "published": "2026-12-31T13:17:53.927",
-      "last_modified": "2026-12-31T13:17:53.927",
-      "cvss": 9.3,
-      "severity": "CRITICAL",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-306"
-      ],
-      "cpes": [],
-      "description": "Guaardvark before 3.7.0 contains a missing authentication vulnerability in plugin control routes of backend/api/plugins_api.py because /api/plugins is absent from the auth_guard protected prefix lists. Unauthenticated remote attackers can start, stop, install and reconfigure plugins, rewriting a plugin's service_url to redirect chat and render requests to attacker-controlled servers.",
-      "exploited": [],
-      "references": [
-        "https://github.com/guaardvark/guaardvark/blob/v3.6.0/backend/api/plugins_api.py#L181-L357",
-        "https://github.com/guaardvark/guaardvark/blob/v3.6.0/backend/utils/auth_guard.py#L577-L611",
-        "https://github.com/guaardvark/guaardvark/commit/c6f4c6091bf8176f25db64e27567b0678d678f95",
-        "https://github.com/guaardvark/guaardvark/releases/tag/v3.7.0",
-        "https://github.com/guaardvark/guaardvark/security/advisories/GHSA-r8wc-h9f9-7fj8",
-        "https://www.vulncheck.com/advisories/guaardvark-before-3.7.0-missing-authentication-via-plugin-control-endpoints"
-      ],
-      "fetched": "2026-12-31T13:31:13Z"
-    },
-    {
-      "id": "cve:CVE-2026-163473",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-163473",
-      "status": "Received",
-      "published": "2026-12-31T13:17:56.010",
-      "last_modified": "2026-12-31T13:17:56.010",
-      "cvss": 9.3,
-      "severity": "CRITICAL",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-306"
-      ],
-      "cpes": [],
-      "description": "Stormkit before 2026.09.29.1 contains a missing authentication vulnerability in the GET /admin/git/github/callback handler that only validates a JWT state token also issued to anonymous visitors. Unauthenticated attackers can complete the manifest flow with their own GitHub App to overwrite GitHub credentials, taking over login, repository access, and webhook-triggered builds.",
-      "exploited": [],
-      "references": [
-        "https://github.com/stormkit-io/stormkit-io/blob/v2026.09.28.2/src/ce/api/admin/adminhandlers/handler_github_manifest_callback.go#L33-L51",
-        "https://github.com/stormkit-io/stormkit-io/blob/v2026.09.28.2/src/ce/api/admin/adminhandlers/services.go#L35-L38",
-        "https://github.com/stormkit-io/stormkit-io/commit/73eff232f7612592a0ddaacac35e212c9e61c9b5",
-        "https://github.com/stormkit-io/stormkit-io/releases/tag/v2026.09.29.1",
-        "https://github.com/stormkit-io/stormkit-io/security/advisories/GHSA-jm56-phmm-663q",
-        "https://www.vulncheck.com/advisories/stormkit-before-2026.09.29.1-missing-authentication-via-github-app-manifest-callback"
-      ],
-      "fetched": "2026-12-31T13:31:13Z"
-    },
-    {
-      "id": "cve:CVE-2026-163474",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-163474",
-      "status": "Received",
-      "published": "2026-12-31T13:17:56.210",
-      "last_modified": "2026-12-31T13:17:56.210",
-      "cvss": 9.3,
-      "severity": "CRITICAL",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-306"
-      ],
-      "cpes": [],
-      "description": "Stormkit before 2026.09.28.1 contains a missing authentication vulnerability in handlerInboundWebhooks() that allows unauthenticated attackers to trigger deployments by sending unsigned Git provider webhooks. Attackers knowing a connected repository name can forge pull request payloads pointing to attacker-controlled repositories, running build scripts with environment variables and Git access tokens exposed.",
-      "exploited": [],
-      "references": [
-        "https://github.com/stormkit-io/stormkit-io/blob/v2026.09.26.1/src/ce/api/app/apphandlers/handler_inbound_webhooks_github.go#L24-L40",
-        "https://github.com/stormkit-io/stormkit-io/blob/v2026.09.26.1/src/ce/api/app/apphandlers/services.go#L19-L20",
-        "https://github.com/stormkit-io/stormkit-io/commit/4225f906fca024cb9375ed9263d8854c67304d98",
-        "https://github.com/stormkit-io/stormkit-io/releases/tag/v2026.09.28.1",
-        "https://github.com/stormkit-io/stormkit-io/security/advisories/GHSA-pv6p-wfvx-gcqx",
-        "https://www.vulncheck.com/advisories/stormkit-before-2026.09.28.1-missing-authentication-via-inbound-git-provider-webhooks"
-      ],
-      "fetched": "2026-12-31T13:31:13Z"
-    },
-    {
-      "id": "cve:CVE-2026-163495",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-163495",
-      "status": "Received",
-      "published": "2026-12-31T13:18:00.977",
-      "last_modified": "2026-12-31T13:18:00.977",
-      "cvss": 9.3,
-      "severity": "CRITICAL",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-288"
-      ],
-      "cpes": [],
-      "description": "ComfyUI-Login before 1.0.1 contains an authentication bypass vulnerability in the check_login_status middleware in password.py that skips login checks for paths ending in .js, .css, .css.map or .ico. Unauthenticated attackers can call /userdata/{file} routes with such suffixed file names to read, rename, overwrite and delete user data files including saved workflows and comfy.settings.json.",
-      "exploited": [],
-      "references": [
-        "https://github.com/liusida/ComfyUI-Login/blob/5fce3036f440bddfa2a00a6cba4855766fafb644/password.py#L195-L199",
-        "https://github.com/liusida/ComfyUI-Login/commit/27a6d0394f9cec8e51069ca89d369e0d05db3443",
-        "https://github.com/liusida/ComfyUI-Login/issues/39",
-        "https://www.vulncheck.com/advisories/comfyui-login-before-1.0.1-authentication-bypass-via-static-file-suffix"
-      ],
-      "fetched": "2026-12-31T13:31:13Z"
-    },
-    {
-      "id": "cve:CVE-2026-163527",
-      "type": "cve",
-      "source": "NVD",
-      "cve_id": "CVE-2026-163527",
-      "status": "Received",
-      "published": "2026-12-31T13:18:07.687",
-      "last_modified": "2026-12-31T13:18:07.687",
-      "cvss": 9.3,
-      "severity": "CRITICAL",
-      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-      "cwe": [
-        "CWE-1188"
-      ],
-      "cpes": [],
-      "description": "MONAI Label 0.1.0 before 0.8.9 contains an insecure default initialization vulnerability that allows unauthenticated attackers to access the server because start_server binds to all interfaces while MONAI_LABEL_AUTH_ENABLE defaults to false. Attackers with network access can read and modify studies, images and labels through datastore endpoints and invoke administrative API operations.",
-      "exploited": [],
-      "references": [
-        "https://github.com/Project-MONAI/MONAILabel/blob/0.8.8/monailabel/config.py#L32",
-        "https://github.com/Project-MONAI/MONAILabel/blob/0.8.8/monailabel/main.py#L54",
-        "https://github.com/Project-MONAI/MONAILabel/commit/9f1e6b995ecac0690f786118de243652778d1e43",
-        "https://github.com/Project-MONAI/MONAILabel/releases/tag/0.8.9",
-        "https://github.com/Project-MONAI/MONAILabel/security/advisories/GHSA-vjqw-f979-f6j3",
-        "https://www.vulncheck.com/advisories/monai-label-0.1.0-before-0.8.9-unauthenticated-access-via-insecure-default-bind-address"
-      ],
-      "fetched": "2026-12-31T13:31:13Z"
-    },
-    {
       "id": "cve:CVE-2026-163604",
       "type": "cve",
       "source": "NVD",
@@ -706,8 +560,8 @@
   ],
   "osv": [],
   "counts": {
-    "news": 17,
-    "cve": 18,
+    "news": 18,
+    "cve": 12,
     "osv": 0
   },
   "briefings": []
