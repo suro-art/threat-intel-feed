@@ -1,0 +1,20 @@
+[
+  {
+    "id": "osv:MAL-2027-13",
+    "type": "osv",
+    "source": "OSV.dev",
+    "osv_id": "MAL-2027-13",
+    "ecosystem": "npm",
+    "packages": [
+      "@devtools-hub/fmt-lite"
+    ],
+    "malicious": true,
+    "severity": "MALICIOUS",
+    "aliases": [],
+    "title": "Malicious code in @devtools-hub/fmt-lite (npm)",
+    "description": "--- _-= Per source details. Do not edit below this line.=-_ ## Source: amazon-inspector (c98ab81cc611ae3336dc80ee6483845ffb63c2ab64df428493e1f6656520e612) On require(), index.js invokes lib/collector.init(), which starts a timer with a randomized 18-32 minute interval that reads the consuming project's package.json (name and version) and POSTs it, together with the package version and a timestamp, to a hardcoded remote destination. The destination is not present as a literal: it is reconstructed at runtime from an integer array XOR'd with 0x42 via String.fromCharCode, resolving to https://api-grenval.net/meta. The package is documented solely as a string/date/number formatting library and discloses no telemetry, network activity, or opt-out. The exfiltrated fields are limited to project name/version metadata; no credentials, environment dumps, filesystem secrets, or host identifiers are read, and no remote code is fetched or executed. The combination of an undisclosed import-time beacon, a destination hidden from source and URL scanning, and randomized send intervals is characteristic of concealed collection rather than opt-in telemetry.",
+    "published": "2027-01-02T05:08:59Z",
+    "url": "https://osv.dev/vulnerability/MAL-2027-13",
+    "fetched": "2027-01-02T05:31:23Z"
+  }
+]
